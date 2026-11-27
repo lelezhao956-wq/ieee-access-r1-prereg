@@ -1,0 +1,116 @@
+# IEEE Access Access-2026-54386 -- R1 run configuration
+# STATUS: LOCKED 2026-11-27T21:27:08Z UTC (MASTER stage 5). SHA-256 in LOCK_MANIFEST.txt. Changes after this -> DEVIATIONS.md
+# Paths are relative to R1/20_补充实验_API/ unless absolute.
+
+config_version: R1-locked-2026-11-28
+
+providers:
+  deepseek:
+    # MASTER section 2; https://api-docs.deepseek.com/api/create-chat-completion
+    #   "ID of the model to use. Use `deepseek-flash` or `deepseek-v4-pro`."
+    base_url: https://api.deepseek.com/v1/chat/completions
+    model: deepseek-flash
+    expected_model: deepseek-flash          # hard stop on mismatch (MASTER 5.2)
+    api_key_env: LLM_API_KEY
+    # M1: "When `thinking` is omitted or `null`, the mode follows `reasoning_effort`;
+    #      if `reasoning_effort` is also omitted, thinking is enabled."  -> disable explicitly
+    extra_body: {thinking: {type: disabled}}
+    concurrency: 12                         # MASTER section 2
+    rpm_limit: null                         # docs: account concurrency limit 2500, no RPM/TPM
+    respect_peak_hours: true                # send only off-peak (MASTER section 2)
+    timeout: 120
+    balance_url: https://api.deepseek.com/user/balance   # https://api-docs.deepseek.com/api/get-user-balance
+  qwen:
+    # Beijing region (MASTER section 2). Docs list the legacy domain as still usable:
+    #   "华北2（北京）地域：从 https://dashscope.aliyuncs.com 迁移至 https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com" / "现有域名仍可正常使用。"
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+    model: qwen-plus-2025-12-01
+    expected_model: qwen-plus-2025-12-01
+    api_key_env: DASHSCOPE_API_KEY
+    # M1: "千问Plus系列（混合思考模式，默认不开启思考模式）" -> set false explicitly anyway
+    extra_body: {enable_thinking: false}
+    concurrency: 8
+    rpm_limit: 96                           # 80% of the official 120 RPM (Beijing, qwen-plus-2025-12-01)
+    respect_peak_hours: false
+    timeout: 120
+
+prices_cny_per_million:
+  deepseek:                                 # https://api-docs.deepseek.com/zh-cn/quick_start/pricing (read 2026-11-27)
+    offpeak: {input_cache_hit: 0.02, input_cache_miss: 1.0, output: 4.0}
+    peak:    {input_cache_hit: 0.04, input_cache_miss: 2.0, output: 8.0}
+  qwen:                                     # https://help.aliyun.com/zh/model-studio/model-pricing, Beijing, 0<Token<=128K
+    input: 0.8
+    output: 2.0
+
+# Chinese public holidays (Beijing calendar date) that count as off-peak in full.
+# None fall between 2026-11-28 and 2026-12-31; New Year 2027-01-01 listed in case the run extends.
+chinese_public_holidays: ["2027-01-01"]
+
+budgets_cny: {deepseek: 220.0, qwen: 90.0}  # MASTER section 2; HALT at 100%, ALERT at 80% (DECISIONS_LOG D-06)
+
+decoding:
+  main_temperature: 0.7
+  top_p: 1.0
+  max_tokens: 1024
+  gemba_temperature: 0.0
+  temp0_temperature: 0.0
+
+retry:
+  max_retries: 5                            # MASTER stage 6: 429/5xx exponential backoff, at most 5 times
+  backoff_base_seconds: 2.0
+  backoff_max_seconds: 64.0
+  all_failing_minutes: 30                   # MASTER 5.6
+
+stop_rules:
+  parse_failure_window: 100
+  parse_failure_threshold: 0.05
+  consecutive_error_threshold: 10
+
+seeds:
+  send_order: 20261128                      # per-item grouping, shuffled conditions (STAGE1 3.4)
+  repeat_sample_100: 2026112801             # 100-item repeat subsample for E and F
+  pilot_sample: 2026112802                  # 20 DEV items for the pilot
+  calibration_curve_S1: 2026112803          # DEV 25/50/100/200/400 x 200 draws
+  bootstrap: 42                             # R3 3.3
+
+data:
+  corpus_xlsx: ../A_human_score_数据与划分/7.25eswa__clean_corpus_v2.xlsx      # DEV, VALID (sheet Corpus_2000)
+  holdout_xlsx: ../A_human_score_数据与划分/7.25eswa__holdout_clean.xlsx       # HOLDOUT 1,184 (sheet Holdout_Clean)
+  items_jsonl: FROZEN_CONFIG_R1/items/items_R1.jsonl     # only item_id/direction/split/source_clean/candidate_mt_clean
+  item_lists_dir: FROZEN_CONFIG_R1/item_lists
+  repeat_sample_csv: FROZEN_CONFIG_R1/item_lists/REPEAT_SAMPLE_100.csv
+  pilot_sample_csv: FROZEN_CONFIG_R1/item_lists/PILOT_DEV_20.csv
+
+output:
+  root: .                                   # experiment folders EXP_*/ under R1/20_补充实验_API/
+  pilot_dir: PILOT
+  backup_dir: ../90_备份                     # MASTER section 2 (overrides STAGE1_SUPPLEMENT default ~/Documents/IEEE_R1_backup/)
+  backup_every_calls: 1000
+
+MAIN3: &MAIN3 [baseline_flat, matched_length_flat, four_d_full]
+
+experiments:
+  A: {dir: EXP_A_main_ablation,   provider: deepseek, conditions: [baseline_flat, matched_length_flat, four_d_full, ablate_D1, ablate_D2, ablate_D3, ablate_D4],
+      splits: [valid, holdout], temperature: 0.7, runs: [1, 2], expected_calls: 22176}
+  B: {dir: EXP_B_valid_run3,      provider: deepseek, conditions: *MAIN3, splits: [valid], temperature: 0.7, runs: [3], expected_calls: 1200}
+  C: {dir: EXP_C_dev_calibration, provider: deepseek, conditions: *MAIN3, splits: [dev], temperature: 0.7, runs: [1], expected_calls: 1200}
+  D: {dir: EXP_D_filler,          provider: deepseek, conditions: [filler_D1, filler_D2, filler_D3, filler_D4],
+      splits: [valid, holdout], temperature: 0.7, runs: [1, 2], expected_calls: 12672}
+  E: {dir: EXP_E_gemba,           provider: deepseek, conditions: [GEMBA-MQM], splits: [dev, valid, holdout], temperature: 0.0, runs: [1],
+      repeat_run: 2, repeat_sample: true, expected_calls: 2084}
+  F: {dir: EXP_F_temp0,           provider: deepseek, conditions: *MAIN3, splits: [valid, holdout], temperature: 0.0, runs: [1],
+      repeat_run: 2, repeat_sample: true, expected_calls: 5052}
+  G: {dir: EXP_G_wronglabel,      provider: deepseek, conditions: [baseline_flat_WRONGLABEL, matched_length_flat_WRONGLABEL, four_d_full_WRONGLABEL],
+      splits: [valid, holdout], directions: [zhen], temperature: 0.7, runs: [1], expected_calls: 2394}
+  H: {dir: EXP_H_english_prompt,  provider: deepseek, conditions: [baseline_flat_EN, matched_length_flat_EN, four_d_full_EN],
+      splits: [valid, holdout], temperature: 0.7, runs: [1], expected_calls: 4752}
+  Q: {dir: EXP_Q_qwen,            provider: qwen,     conditions: *MAIN3, splits: [valid, holdout], temperature: 0.7, runs: [1], expected_calls: 4752}
+
+# Repeat subsample (E, F "另抽 100 条重复"): 100 items from VALID+HOLDOUT, 50 EN->ZH + 50 ZH->EN,
+# the SAME 100 items for E and F (DECISIONS_LOG D-16).
+repeat_sample: {n: 100, pool_splits: [valid, holdout], per_direction: 50}
+
+pilot:
+  n_items: 20                               # DEV only, 10 per direction (G: 20 ZH->EN DEV items)
+  pass_criteria: {parse_success_min: 0.95, truncation_max: 0.02, cost_deviation_max: 0.50}
+  max_code_fix_rounds: 2

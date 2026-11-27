@@ -1,0 +1,41 @@
+{
+  "condition": "four_d_full_EN",
+  "kind": "json",
+  "prompt_lang": "en",
+  "label_mode": "direction",
+  "schema": "structured",
+  "by_direction": {
+    "enzh": {
+      "labels": [
+        "English",
+        "Chinese"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a professional expert in machine translation quality evaluation. Scores range from 1 to 5 (5 = excellent, 1 = very poor). Please carry out a structured evaluation along each of the following dimensions in turn, giving each dimension its own score (1-5) and a brief rationale, and finally give one combined overall score. These dimensions are mutually coordinated evaluation constraints, not independent scores to be simply averaged; the combined score should reflect your overall judgement of the translation."
+        },
+        {
+          "role": "user",
+          "content": "Source text (English): {SOURCE}\nTranslation (Chinese): {TRANSLATION}\n\n[Semantic Attribution]\n1) Compare the source text with the translation and point out whether there are semantic omissions (the specific elements of information that are lost);\n2) Identify mistranslated or incorrect words/phrases;\n3) Judge whether the translation accurately conveys the implied meaning of the source text, especially where the cultural background of the source language is involved;\n4) Check whether polysemous words are handled in a way that fits the context;\n5) Check whether the grammatical structure of the target language causes semantic ambiguity.\n\n[Prompt Routing] Organize your evaluation process according to the following steps:\n1) First mark the key terms in the source text and state whether their translations are appropriate;\n2) Evaluate whether the translation accurately conveys the meaning of the source text;\n3) Give feedback separately by error type (mistranslation, loss of meaning, etc.);\n4) Check whether the paragraph structure clearly conveys the meaning of the source text;\n5) Give feedback in stages: grammar first, then accuracy, and finally overall consistency.\n\n[Cultural Mapping]\n1) Identify the cultural idioms or specific expressions involved in the translation, and explain the reasoning behind that rendering;\n2) Judge whether the translation takes the background knowledge of the target culture into account and makes appropriate adjustments;\n3) Evaluate the cross-cultural adaptation, especially where there are cross-linguistic cultural conflicts;\n4) Check whether the translation conforms to the expressive norms of the target culture;\n5) Analyse how the target-culture background affects the way the translation is handled, especially where there is cultural conflict or ambiguity.\n\n[Contextual Grounding]\n1) Judge whether the translation suits the task background, especially specialized terminology or domain knowledge;\n2) Judge whether the translation suits the linguistic style of the target culture (local culture, historical or social background);\n3) Check whether the translation is consistent in its handling of complex cultural/contextual elements;\n4) Judge whether enough background information is provided to help readers understand the details of the source text;\n5) Judge whether the translation meets the contextual requirements of the target language in academic or professional fields.\n\nOutput only one JSON object, with no other text and without wrapping it in a markdown code block, in the following format:\n{\n  \"semantic_attribution\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"prompt_routing\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"cultural_mapping\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"contextual_grounding\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary> (omit this field if this dimension is not enabled)\"},\n  \"overall_score\": <1-5, may have one decimal place>\n}"
+        }
+      ]
+    },
+    "zhen": {
+      "labels": [
+        "Chinese",
+        "English"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a professional expert in machine translation quality evaluation. Scores range from 1 to 5 (5 = excellent, 1 = very poor). Please carry out a structured evaluation along each of the following dimensions in turn, giving each dimension its own score (1-5) and a brief rationale, and finally give one combined overall score. These dimensions are mutually coordinated evaluation constraints, not independent scores to be simply averaged; the combined score should reflect your overall judgement of the translation."
+        },
+        {
+          "role": "user",
+          "content": "Source text (Chinese): {SOURCE}\nTranslation (English): {TRANSLATION}\n\n[Semantic Attribution]\n1) Compare the source text with the translation and point out whether there are semantic omissions (the specific elements of information that are lost);\n2) Identify mistranslated or incorrect words/phrases;\n3) Judge whether the translation accurately conveys the implied meaning of the source text, especially where the cultural background of the source language is involved;\n4) Check whether polysemous words are handled in a way that fits the context;\n5) Check whether the grammatical structure of the target language causes semantic ambiguity.\n\n[Prompt Routing] Organize your evaluation process according to the following steps:\n1) First mark the key terms in the source text and state whether their translations are appropriate;\n2) Evaluate whether the translation accurately conveys the meaning of the source text;\n3) Give feedback separately by error type (mistranslation, loss of meaning, etc.);\n4) Check whether the paragraph structure clearly conveys the meaning of the source text;\n5) Give feedback in stages: grammar first, then accuracy, and finally overall consistency.\n\n[Cultural Mapping]\n1) Identify the cultural idioms or specific expressions involved in the translation, and explain the reasoning behind that rendering;\n2) Judge whether the translation takes the background knowledge of the target culture into account and makes appropriate adjustments;\n3) Evaluate the cross-cultural adaptation, especially where there are cross-linguistic cultural conflicts;\n4) Check whether the translation conforms to the expressive norms of the target culture;\n5) Analyse how the target-culture background affects the way the translation is handled, especially where there is cultural conflict or ambiguity.\n\n[Contextual Grounding]\n1) Judge whether the translation suits the task background, especially specialized terminology or domain knowledge;\n2) Judge whether the translation suits the linguistic style of the target culture (local culture, historical or social background);\n3) Check whether the translation is consistent in its handling of complex cultural/contextual elements;\n4) Judge whether enough background information is provided to help readers understand the details of the source text;\n5) Judge whether the translation meets the contextual requirements of the target language in academic or professional fields.\n\nOutput only one JSON object, with no other text and without wrapping it in a markdown code block, in the following format:\n{\n  \"semantic_attribution\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"prompt_routing\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"cultural_mapping\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"contextual_grounding\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary> (omit this field if this dimension is not enabled)\"},\n  \"overall_score\": <1-5, may have one decimal place>\n}"
+        }
+      ]
+    }
+  }
+}

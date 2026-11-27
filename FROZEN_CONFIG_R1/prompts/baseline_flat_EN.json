@@ -1,0 +1,41 @@
+{
+  "condition": "baseline_flat_EN",
+  "kind": "json",
+  "prompt_lang": "en",
+  "label_mode": "direction",
+  "schema": "flat",
+  "by_direction": {
+    "enzh": {
+      "labels": [
+        "English",
+        "Chinese"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a professional expert in machine translation quality evaluation. Scores range from 1 to 5 (5 = excellent, 1 = very poor). Please give only one overall quality score; no per-dimension scores and no rationale are needed."
+        },
+        {
+          "role": "user",
+          "content": "Source text (English): {SOURCE}\nTranslation (Chinese): {TRANSLATION}\n\nPlease give an overall quality score for this translation.\nOutput only one JSON object, with no other text, in the following format:\n{\"overall_score\": <a number from 1 to 5, may have one decimal place>}"
+        }
+      ]
+    },
+    "zhen": {
+      "labels": [
+        "Chinese",
+        "English"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a professional expert in machine translation quality evaluation. Scores range from 1 to 5 (5 = excellent, 1 = very poor). Please give only one overall quality score; no per-dimension scores and no rationale are needed."
+        },
+        {
+          "role": "user",
+          "content": "Source text (Chinese): {SOURCE}\nTranslation (English): {TRANSLATION}\n\nPlease give an overall quality score for this translation.\nOutput only one JSON object, with no other text, in the following format:\n{\"overall_score\": <a number from 1 to 5, may have one decimal place>}"
+        }
+      ]
+    }
+  }
+}

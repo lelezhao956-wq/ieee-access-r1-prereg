@@ -1,0 +1,41 @@
+{
+  "condition": "matched_length_flat_EN",
+  "kind": "json",
+  "prompt_lang": "en",
+  "label_mode": "direction",
+  "schema": "structured",
+  "by_direction": {
+    "enzh": {
+      "labels": [
+        "English",
+        "Chinese"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a professional expert in machine translation quality evaluation. Scores range from 1 to 5 (5 = excellent, 1 = very poor). Please give sub-scores for the four aspects and one overall score in the JSON structure below, giving each aspect its own score (1-5) and a brief explanation."
+        },
+        {
+          "role": "user",
+          "content": "Source text (English): {SOURCE}\nTranslation (Chinese): {TRANSLATION}\n\n[Semantic Attribution]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\n[Prompt Routing]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\n[Cultural Mapping]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\n[Contextual Grounding]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\nOutput only one JSON object, with no other text and without wrapping it in a markdown code block, in the following format:\n{\n  \"semantic_attribution\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"prompt_routing\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"cultural_mapping\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"contextual_grounding\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary> (omit this field if this dimension is not enabled)\"},\n  \"overall_score\": <1-5, may have one decimal place>\n}"
+        }
+      ]
+    },
+    "zhen": {
+      "labels": [
+        "Chinese",
+        "English"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a professional expert in machine translation quality evaluation. Scores range from 1 to 5 (5 = excellent, 1 = very poor). Please give sub-scores for the four aspects and one overall score in the JSON structure below, giving each aspect its own score (1-5) and a brief explanation."
+        },
+        {
+          "role": "user",
+          "content": "Source text (Chinese): {SOURCE}\nTranslation (English): {TRANSLATION}\n\n[Semantic Attribution]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\n[Prompt Routing]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\n[Cultural Mapping]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\n[Contextual Grounding]\n1) Please carefully read through the entire source text from beginning to end;\n2) Please carefully read through the entire translation;\n3) Please compare the source text and the translation as a whole, rather than looking only at parts;\n4) Please give a score of 1-5 for this aspect based on your overall impression after reading;\n5) If the source text or the translation is long, please take particular care not to miss details;\n6) Please confirm your judgement once more before giving the score, and give a one-sentence summary.\n\nOutput only one JSON object, with no other text and without wrapping it in a markdown code block, in the following format:\n{\n  \"semantic_attribution\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"prompt_routing\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"cultural_mapping\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary>\"},\n  \"contextual_grounding\": {\"score\": <1-5>, \"rationale\": \"<one-sentence summary> (omit this field if this dimension is not enabled)\"},\n  \"overall_score\": <1-5, may have one decimal place>\n}"
+        }
+      ]
+    }
+  }
+}

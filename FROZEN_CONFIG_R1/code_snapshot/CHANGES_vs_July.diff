@@ -1,0 +1,1017 @@
+diff -ru -x __pycache__ fourdpof_july_verbatim/checkpoint_manager.py fourdpof/checkpoint_manager.py
+--- fourdpof_july_verbatim/checkpoint_manager.py	2026-07-21 01:09:42
++++ fourdpof/checkpoint_manager.py	2026-11-28 00:32:13
+@@ -58,6 +58,26 @@
+     "repair_attempted",
+     "repair_used",
+     "original_raw_json",
++    # --- R1 additions (STAGE1 step 3.3 / R3 2.2) ---
++    "response_model",
++    "system_fingerprint",
++    "request_sent_utc",
++    "temperature",
++    "experiment",
++    "provider",
++    "response_received_utc",
++    "http_status",
++    "finish_reason",
++    "n_api_attempts",
++    "prompt_sha256",
++    "prompt_cache_hit_tokens",
++    "prompt_cache_miss_tokens",
++    "cost_cny",
++    "is_valid_schema",
++    "repair_score_changed",
++    "reasoning_present",
++    "gemba_raw_score",
++    "raw_response_path",
+ ]
+ 
+ STATUS_COMPLETED = "completed"
+@@ -85,6 +105,26 @@
+     repair_attempted: bool = False
+     repair_used: bool = False
+     original_raw_json: str = ""
++    # R1 additions
++    response_model: str = ""
++    system_fingerprint: str = ""
++    request_sent_utc: str = ""
++    temperature: float = 0.7
++    experiment: str = ""
++    provider: str = ""
++    response_received_utc: str = ""
++    http_status: Optional[int] = None
++    finish_reason: str = ""
++    n_api_attempts: Optional[int] = None
++    prompt_sha256: str = ""
++    prompt_cache_hit_tokens: Optional[int] = None
++    prompt_cache_miss_tokens: Optional[int] = None
++    cost_cny: Optional[float] = None
++    is_valid_schema: Optional[bool] = None
++    repair_score_changed: Optional[bool] = None
++    reasoning_present: Optional[bool] = None
++    gemba_raw_score: Optional[float] = None
++    raw_response_path: str = ""
+ 
+     def as_row(self) -> dict:
+         row = {f.name: getattr(self, f.name) for f in fields(self)}
+@@ -106,8 +146,9 @@
+         self._all_rows: list[dict] = []
+         self._load_existing()
+ 
+-    def _key(self, item_id, condition, run) -> tuple:
+-        return (str(item_id), str(condition), int(run))
++    def _key(self, item_id, condition, run, temperature=0.7) -> tuple:
++        # R1 change: resume key is (item, condition, run, temperature) (STAGE1 3.6)
++        return (str(item_id), str(condition), int(run), round(float(temperature), 3))
+ 
+     def _load_existing(self) -> None:
+         if not os.path.exists(self.checkpoint_path):
+@@ -118,14 +159,14 @@
+                 self._all_rows.append(row)
+                 if row.get("status") == STATUS_COMPLETED:
+                     self._completed_keys.add(
+-                        self._key(row["item_id"], row["condition"], row["run"])
++                        self._key(row["item_id"], row["condition"], row["run"], row.get("temperature") or 0.7)
+                     )
+ 
+-    def is_completed(self, item_id, condition, run) -> bool:
++    def is_completed(self, item_id, condition, run, temperature=0.7) -> bool:
+         """True if this exact (item_id, condition, run) already has
+         status == 'completed' in the checkpoint. Callers must skip the
+         LLM call entirely when this returns True."""
+-        return self._key(item_id, condition, run) in self._completed_keys
++        return self._key(item_id, condition, run, temperature) in self._completed_keys
+ 
+     def n_completed(self) -> int:
+         return len(self._completed_keys)
+@@ -135,6 +176,7 @@
+         file_exists = os.path.exists(self.checkpoint_path)
+         with self._lock:
+             os.makedirs(os.path.dirname(self.checkpoint_path) or ".", exist_ok=True)
++            file_exists = os.path.exists(self.checkpoint_path)   # R1: re-check inside lock (no duplicate header, cf. July Q9)
+             with open(self.checkpoint_path, "a", newline="", encoding="utf-8-sig") as f:
+                 writer = csv.DictWriter(f, fieldnames=SCHEMA_FIELDS)
+                 if not file_exists or os.path.getsize(self.checkpoint_path) == 0:
+@@ -143,7 +185,7 @@
+             self._all_rows.append(row)
+             if row["status"] == STATUS_COMPLETED:
+                 self._completed_keys.add(
+-                    self._key(row["item_id"], row["condition"], row["run"])
++                    self._key(row["item_id"], row["condition"], row["run"], row.get("temperature") or 0.7)
+                 )
+ 
+     def all_rows(self) -> list[dict]:
+Only in fourdpof: conditions_r1.py
+diff -ru -x __pycache__ fourdpof_july_verbatim/llm_client_dev.py fourdpof/llm_client_dev.py
+--- fourdpof_july_verbatim/llm_client_dev.py	2026-07-21 01:33:44
++++ fourdpof/llm_client_dev.py	2026-11-28 00:32:00
+@@ -1,44 +1,35 @@
+ """
+-DEV-execution LLM calling: retry-on-API-failure + token-usage capture +
+-one-shot JSON repair.
++R1 LLM client (replaces the July llm_client_dev.py; July file kept verbatim
++in engine_R1/fourdpof_july_verbatim/llm_client_dev.py).
+ 
+-This is NEW code, separate from fourdpof/llm_client.py (which stays
+-untouched, verbatim, per the algorithm-freeze rule). It exists because
+-call_llm() only returns the message content string -- it does not expose
+-the `usage` field the DEV execution rules require us to save. Rather than
+-modify call_llm, this module makes its own HTTP request (same endpoint,
+-same headers, same payload shape as call_llm) and additionally returns
+-token usage and wall-clock latency.
++R1 changes (STAGE1 step 3.3, 3.8; R3 2.1-2.3, M1; MASTER stage 6):
++  - full request logging: model, all parameters, every message, prompt
++    SHA-256, send/receive time (UTC) per attempt; the API key is never
++    stored (only the env-var NAME is).
++  - full response logging: the complete JSON envelope (model,
++    system_fingerprint, id, created, finish_reason, usage, ...), HTTP status.
++  - every attempt recorded (time, status, error, latency).
++  - retries: HTTP 429 / 5xx / network errors -> exponential backoff, at most
++    5 retries (MASTER stage 6). 401/402 -> HardStop (MASTER 5.4). Other 4xx:
++    not retried.
++  - thinking mode explicitly disabled per provider through `extra_body`
++    (DeepSeek: {"thinking": {"type": "disabled"}}; Qwen: {"enable_thinking": false}).
++  - multi-provider config (endpoint, model, key env-var, limits) kept apart.
+ 
+-Two independent failure-handling mechanisms, per the DEV execution rules:
+-  - API failure (network error / non-2xx / malformed API envelope):
+-    retried up to 2 times (3 attempts total), same request each time.
+-  - JSON failure (the model's content isn't valid/complete JSON for the
+-    condition's schema): ONE repair attempt -- a second, separate API call
+-    asking the model to reformat its own prior output into valid JSON.
+-    The repair call itself is also subject to the same API-failure retry
+-    policy. Both the original and the repaired response are always kept
+-    (see CheckpointRecord.raw_json / original_raw_json).
++The JSON-repair prompt is unchanged from July (lines kept verbatim).
+ """
+ from __future__ import annotations
+ 
++import hashlib
+ import json
++import os
++import random
+ import time
+ from dataclasses import dataclass, field
+-from typing import Optional
++from datetime import datetime, timezone
++from typing import Callable, Optional
+ 
+-import requests
+-
+-from .llm_client import LLMConfig
+-
+-MAX_API_RETRIES = 2  # i.e. up to 3 total attempts
+-RETRY_DELAY_SECONDS = 2.0
+-
+-# Updated per explicit VALID-prep instruction: this is the ONLY prompt
+-# touched in this phase (baseline_flat/matched_length_flat/four_d_full
+-# prompts, scoring criteria, model, temperature, and generation
+-# parameters are all unchanged). The four mandated sentences below are
+-# included verbatim, exactly as specified.
++# --- unchanged from July (fourdpof_july_verbatim/llm_client_dev.py:42-57) ---
+ REPAIR_SYSTEM_PROMPT = (
+     "你是一个JSON格式修复助手。你的唯一任务是把输入的文本转换成合法的JSON对象，"
+     "修复格式问题（例如多余文字、代码块围栏、未转义的引号、缺失引号、多余逗号等）。\n"
+@@ -55,78 +46,176 @@
+         "请只输出修复后的合法JSON对象，不要输出任何其他文字、不要使用代码块围栏：\n\n"
+         f"{broken_text}"
+     )
++# --- end unchanged block ---
+ 
+ 
++class HardStop(Exception):
++    """Raised for MASTER section-5 hard-stop conditions."""
++    def __init__(self, reason: str, detail: str = ""):
++        super().__init__(f"{reason}: {detail}")
++        self.reason = reason
++        self.detail = detail
++
++
+ @dataclass
+-class ApiCallOutcome:
+-    api_ok: bool
+-    content: str = ""
+-    error_message: str = ""
+-    n_attempts: int = 0
+-    latency_seconds: float = 0.0
+-    prompt_tokens: Optional[int] = None
+-    completion_tokens: Optional[int] = None
+-    total_tokens: Optional[int] = None
+-    raw_envelope: dict = field(default_factory=dict)
++class ProviderConfig:
++    name: str                      # "deepseek" | "qwen"
++    base_url: str                  # full .../chat/completions URL
++    model: str
++    expected_model: str
++    api_key_env: str
++    extra_body: dict = field(default_factory=dict)
++    timeout: int = 120
++    max_retries: int = 5
++    backoff_base: float = 2.0
++    backoff_max: float = 64.0
+ 
++    def api_key(self) -> Optional[str]:
++        return os.environ.get(self.api_key_env)
+ 
+-def _single_request(system_prompt: str, user_prompt: str, cfg: LLMConfig) -> dict:
+-    """One HTTP call. Raises on any failure (network, HTTP status, envelope
+-    shape) -- caller (call_with_retry) is responsible for retrying."""
+-    if not cfg.api_key:
+-        raise RuntimeError("no api_key on LLMConfig (LLM_API_KEY not set)")
+-    headers = {
+-        "Authorization": f"Bearer {cfg.api_key}",
+-        "Content-Type": "application/json",
+-    }
++
++def utcnow() -> str:
++    return datetime.now(timezone.utc).isoformat(timespec="milliseconds")
++
++
++def messages_sha256(messages: list) -> str:
++    blob = json.dumps(messages, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
++    return hashlib.sha256(blob.encode("utf-8")).hexdigest()
++
++
++def build_payload(messages: list, cfg: ProviderConfig, temperature: float, top_p: float, max_tokens: int) -> dict:
+     payload = {
+         "model": cfg.model,
+-        "temperature": cfg.temperature,
+-        "top_p": cfg.top_p,
+-        "max_tokens": cfg.max_tokens,
+-        "messages": [
+-            {"role": "system", "content": system_prompt},
+-            {"role": "user", "content": user_prompt},
+-        ],
++        "messages": messages,
++        "temperature": temperature,
++        "top_p": top_p,
++        "max_tokens": max_tokens,
++        "stream": False,
+     }
+-    resp = requests.post(cfg.resolved_base_url(), headers=headers, json=payload, timeout=cfg.timeout)
+-    resp.raise_for_status()
+-    return resp.json()
++    payload.update(cfg.extra_body)       # thinking switch etc.
++    return payload
+ 
+ 
+-def call_with_retry(system_prompt: str, user_prompt: str, cfg: LLMConfig) -> ApiCallOutcome:
+-    """Up to 1 + MAX_API_RETRIES attempts. Returns an ApiCallOutcome that is
+-    always populated (api_ok=False on total failure, never raises)."""
+-    last_error = ""
+-    t0 = time.perf_counter()
+-    for attempt in range(1, MAX_API_RETRIES + 2):
++@dataclass
++class CallRecord:
++    ok: bool
++    request: dict                       # payload actually sent (no key)
++    prompt_sha256: str
++    content: str = ""
++    reasoning_content: str = ""
++    finish_reason: Optional[str] = None
++    response_model: Optional[str] = None
++    system_fingerprint: Optional[str] = None
++    response_id: Optional[str] = None
++    created: Optional[int] = None
++    usage: dict = field(default_factory=dict)
++    http_status: Optional[int] = None
++    request_sent_utc: Optional[str] = None       # send time of the attempt that produced the result
++    response_received_utc: Optional[str] = None
++    first_request_sent_utc: Optional[str] = None
++    latency_seconds: float = 0.0
++    attempts: list = field(default_factory=list)
++    envelope: dict = field(default_factory=dict)
++    error: str = ""
++
++    @property
++    def n_attempts(self) -> int:
++        return len(self.attempts)
++
++    def to_log(self) -> dict:
++        return {
++            "ok": self.ok, "request": self.request, "prompt_sha256": self.prompt_sha256,
++            "http_status": self.http_status, "request_sent_utc": self.request_sent_utc,
++            "response_received_utc": self.response_received_utc,
++            "first_request_sent_utc": self.first_request_sent_utc,
++            "latency_seconds": self.latency_seconds, "attempts": self.attempts,
++            "response_envelope": self.envelope, "error": self.error,
++        }
++
++
++def _default_transport(url: str, headers: dict, payload: dict, timeout: int):
++    import requests
++    resp = requests.post(url, headers=headers, json=payload, timeout=timeout)
++    try:
++        body = resp.json()
++    except ValueError:
++        body = {"_non_json_body": resp.text[:2000]}
++    return resp.status_code, body
++
++
++def call_chat(messages: list, cfg: ProviderConfig, temperature: float, top_p: float, max_tokens: int,
++              transport: Optional[Callable] = None, sleep: Callable = time.sleep) -> CallRecord:
++    transport = transport or _default_transport
++    payload = build_payload(messages, cfg, temperature, top_p, max_tokens)
++    rec = CallRecord(ok=False, request=payload, prompt_sha256=messages_sha256(messages))
++    key = cfg.api_key()
++    if not key:
++        raise HardStop("missing_api_key", f"environment variable {cfg.api_key_env} is not set")
++    headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
++    t_start = time.perf_counter()
++    for attempt in range(1, cfg.max_retries + 2):
++        sent = utcnow()
++        if rec.first_request_sent_utc is None:
++            rec.first_request_sent_utc = sent
++        t0 = time.perf_counter()
++        status, body, err = None, None, ""
+         try:
+-            data = _single_request(system_prompt, user_prompt, cfg)
+-            latency = time.perf_counter() - t0
+-            content = data["choices"][0]["message"]["content"]
+-            usage = data.get("usage", {}) or {}
+-            return ApiCallOutcome(
+-                api_ok=True,
+-                content=content,
+-                n_attempts=attempt,
+-                latency_seconds=latency,
+-                prompt_tokens=usage.get("prompt_tokens"),
+-                completion_tokens=usage.get("completion_tokens"),
+-                total_tokens=usage.get("total_tokens"),
+-                raw_envelope=data,
+-            )
+-        except Exception as exc:  # noqa: BLE001 -- network/HTTP/shape errors all retry the same way
+-            last_error = f"{type(exc).__name__}: {exc}"
+-            if attempt <= MAX_API_RETRIES:
+-                time.sleep(RETRY_DELAY_SECONDS)
+-    latency = time.perf_counter() - t0
+-    return ApiCallOutcome(
+-        api_ok=False, error_message=last_error, n_attempts=MAX_API_RETRIES + 1, latency_seconds=latency,
+-    )
++            status, body = transport(cfg.base_url, headers, payload, cfg.timeout)
++        except Exception as exc:  # noqa: BLE001  network / timeout
++            err = f"{type(exc).__name__}: {exc}"
++        received = utcnow()
++        att = {"attempt": attempt, "sent_utc": sent, "received_utc": received, "http_status": status,
++               "latency_seconds": round(time.perf_counter() - t0, 3), "error": err}
++        if status is not None and status != 200:
++            att["error"] = f"HTTP {status}: {json.dumps(body, ensure_ascii=False)[:500]}"
++        rec.attempts.append(att)
+ 
++        if status == 200 and isinstance(body, dict) and body.get("choices"):
++            try:
++                msg = body["choices"][0].get("message", {}) or {}
++                rec.content = msg.get("content") or ""
++                rec.reasoning_content = msg.get("reasoning_content") or ""
++                rec.finish_reason = body["choices"][0].get("finish_reason")
++            except (KeyError, IndexError, TypeError, AttributeError) as exc:
++                att["error"] = f"malformed envelope: {exc}"
++                retryable = True
++            else:
++                rec.ok = True
++                rec.envelope = body
++                rec.response_model = body.get("model")
++                rec.system_fingerprint = body.get("system_fingerprint")
++                rec.response_id = body.get("id")
++                rec.created = body.get("created")
++                rec.usage = body.get("usage") or {}
++                rec.http_status = status
++                rec.request_sent_utc = sent
++                rec.response_received_utc = received
++                rec.latency_seconds = round(time.perf_counter() - t_start, 3)
++                return rec
++        elif status in (401, 402):
++            rec.http_status = status
++            rec.envelope = body if isinstance(body, dict) else {}
++            rec.error = att["error"]
++            raise HardStop("auth_or_balance", f"{cfg.name} HTTP {status}")
++        if status == 200:
++            retryable = True                        # 200 without choices: malformed
++            att["error"] = att["error"] or "HTTP 200 without choices"
++        elif status is None:
++            retryable = True                        # network error / timeout
++        else:
++            retryable = status == 429 or status >= 500
++        rec.http_status = status
++        rec.error = att["error"]
++        if not retryable or attempt > cfg.max_retries:
++            break
++        delay = min(cfg.backoff_max, cfg.backoff_base ** attempt) * (0.75 + 0.5 * random.random())
++        sleep(delay)
++    rec.latency_seconds = round(time.perf_counter() - t_start, 3)
++    return rec
+ 
+-def attempt_json_repair(broken_content: str, cfg: LLMConfig) -> ApiCallOutcome:
+-    """One repair attempt: a fresh API call (itself retried on API failure
+-    per call_with_retry) asking the model to reformat broken_content into
+-    valid JSON. Does not touch scoring content/instructions."""
+-    return call_with_retry(REPAIR_SYSTEM_PROMPT, _repair_user_prompt(broken_content), cfg)
++
++def call_repair(broken_content: str, cfg: ProviderConfig, temperature: float, top_p: float, max_tokens: int,
++                transport: Optional[Callable] = None, sleep: Callable = time.sleep) -> CallRecord:
++    msgs = [{"role": "system", "content": REPAIR_SYSTEM_PROMPT},
++            {"role": "user", "content": _repair_user_prompt(broken_content)}]
++    return call_chat(msgs, cfg, temperature, top_p, max_tokens, transport=transport, sleep=sleep)
+diff -ru -x __pycache__ fourdpof_july_verbatim/prompts_ablation.py fourdpof/prompts_ablation.py
+--- fourdpof_july_verbatim/prompts_ablation.py	2026-07-21 04:52:24
++++ fourdpof/prompts_ablation.py	2026-11-28 00:28:34
+@@ -50,11 +50,12 @@
+ 
+ # DIMENSIONS index: 0=D1 semantic_attribution, 1=D2 prompt_routing,
+ # 2=D3 cultural_mapping, 3=D4 contextual_grounding
++# R1 change (direction fix, F-1): language names are passed through.
+ ABLATE_CONDITIONS = {
+-    "ablate_D1": lambda s, t: _build_ablation_prompt(s, t, exclude_index=0),
+-    "ablate_D2": lambda s, t: _build_ablation_prompt(s, t, exclude_index=1),
+-    "ablate_D3": lambda s, t: _build_ablation_prompt(s, t, exclude_index=2),
+-    "ablate_D4": lambda s, t: _build_ablation_prompt(s, t, exclude_index=3),
++    "ablate_D1": lambda s, t, sl="英语", tl="中文": _build_ablation_prompt(s, t, exclude_index=0, src_lang=sl, tgt_lang=tl),
++    "ablate_D2": lambda s, t, sl="英语", tl="中文": _build_ablation_prompt(s, t, exclude_index=1, src_lang=sl, tgt_lang=tl),
++    "ablate_D3": lambda s, t, sl="英语", tl="中文": _build_ablation_prompt(s, t, exclude_index=2, src_lang=sl, tgt_lang=tl),
++    "ablate_D4": lambda s, t, sl="英语", tl="中文": _build_ablation_prompt(s, t, exclude_index=3, src_lang=sl, tgt_lang=tl),
+ }
+ 
+ # which 3 dimension field names remain (and are therefore REQUIRED in the
+diff -ru -x __pycache__ fourdpof_july_verbatim/prompts_dev.py fourdpof/prompts_dev.py
+--- fourdpof_july_verbatim/prompts_dev.py	2026-07-21 04:53:42
++++ fourdpof/prompts_dev.py	2026-11-28 00:28:34
+@@ -98,10 +98,13 @@
+     return build_four_d_prompt(source, translation, src_lang, tgt_lang, include_contextual_grounding=True)
+ 
+ 
++# R1 change (direction fix, F-1): every builder now receives the source /
++# target language names. Defaults stay "英语"/"中文" so a 2-argument call
++# reproduces the July behaviour byte-for-byte (used only by *_WRONGLABEL).
+ DEV_CONDITIONS = {
+-    "baseline_flat": lambda s, t: build_baseline_flat_prompt(s, t),
+-    "matched_length_flat": lambda s, t: build_matched_length_flat_prompt(s, t),
+-    "four_d_full": lambda s, t: build_four_d_full_prompt(s, t),
++    "baseline_flat": lambda s, t, sl="英语", tl="中文": build_baseline_flat_prompt(s, t, sl, tl),
++    "matched_length_flat": lambda s, t, sl="英语", tl="中文": build_matched_length_flat_prompt(s, t, sl, tl),
++    "four_d_full": lambda s, t, sl="英语", tl="中文": build_four_d_full_prompt(s, t, sl, tl),
+ }
+ 
+ # which JSON schema each DEV condition's response is expected to follow
+Only in fourdpof: prompts_en.py
+diff -ru -x __pycache__ fourdpof_july_verbatim/prompts_filler_ablation.py fourdpof/prompts_filler_ablation.py
+--- fourdpof_july_verbatim/prompts_filler_ablation.py	2026-07-22 10:34:14
++++ fourdpof/prompts_filler_ablation.py	2026-11-28 00:28:34
+@@ -85,11 +85,12 @@
+     return system, user
+ 
+ 
++# R1 change (direction fix, F-1): language names are passed through.
+ FILLER_CONDITIONS = {
+-    "filler_D1": lambda s, t: _build_filler_prompt(s, t, replace_index=0),
+-    "filler_D2": lambda s, t: _build_filler_prompt(s, t, replace_index=1),
+-    "filler_D3": lambda s, t: _build_filler_prompt(s, t, replace_index=2),
+-    "filler_D4": lambda s, t: _build_filler_prompt(s, t, replace_index=3),
++    "filler_D1": lambda s, t, sl="英语", tl="中文": _build_filler_prompt(s, t, replace_index=0, src_lang=sl, tgt_lang=tl),
++    "filler_D2": lambda s, t, sl="英语", tl="中文": _build_filler_prompt(s, t, replace_index=1, src_lang=sl, tgt_lang=tl),
++    "filler_D3": lambda s, t, sl="英语", tl="中文": _build_filler_prompt(s, t, replace_index=2, src_lang=sl, tgt_lang=tl),
++    "filler_D4": lambda s, t, sl="英语", tl="中文": _build_filler_prompt(s, t, replace_index=3, src_lang=sl, tgt_lang=tl),
+ }
+ 
+ # Reuse the EXACT same schema names as ablate_Dn (not a new schema
+Only in fourdpof: prompts_gemba.py
+diff -ru -x __pycache__ fourdpof_july_verbatim/run_engine.py fourdpof/run_engine.py
+--- fourdpof_july_verbatim/run_engine.py	2026-07-21 01:35:16
++++ fourdpof/run_engine.py	2026-11-28 00:33:49
+@@ -1,307 +1,276 @@
+ """
+-Shared execution engine for DEV and VALID runs.
++R1 execution engine (replaces the July run_engine.py; July file kept verbatim
++in engine_R1/fourdpof_july_verbatim/run_engine.py).
+ 
+-Factored out of scripts/12_dev_run.py so DEV and VALID use IDENTICAL
+-per-call logic (checkpoint gating, retry, repair, incremental saving) --
+-only the dataset, output paths, and run_id differ between callers.
+-
+-New in this module (VALID prep): a post-repair score-consistency check.
+-The repair instruction (fourdpof.llm_client_dev.REPAIR_SYSTEM_PROMPT) now
+-explicitly forbids the repair call from changing any score value. This
+-module cannot force compliance, but it CAN detect non-compliance: when a
+-repair is used, the original response's own best-effort overall_score
+-(whatever parse_response could salvage, even via its regex fallback) is
+-compared to the repaired overall_score. A mismatch is flagged
+-(`repair_score_changed`) and logged -- never silently discarded, but also
+-never silently trusted. It does not overwrite the repaired result; it only
+-makes the discrepancy visible for downstream filtering/audit.
++R1 changes vs July process_one (run_engine.py:80-224 in July):
++  - prompt built through conditions_r1.build_messages() with the language
++    labels taken from item["direction"] (July line 88 passed no labels);
++  - one task = (experiment, item, condition, run, temperature, provider);
++    the resume key includes temperature (STAGE1 3.6);
++  - full request + response logging per call, including the repair call
++    and GEMBA truncation retries (STAGE1 3.3, R3 2.2);
++  - new checkpoint columns (response_model, system_fingerprint,
++    request_sent_utc, ...);
++  - score rule (M2, verified on July code): the score is the model's own
++    `overall_score` field (parsing.py:61-65), or the July regex fallback
++    (parsing.py:46-50) when JSON cannot be parsed even after the one repair
++    call -- exactly as July analysis consumed it (all non-null
++    overall_score rows; e.g. scripts/17_valid_analysis.py:145,
++    20_holdout_analysis.py:129). Same rule for every JSON condition.
++    is_valid_schema is stored so a strict-validity sensitivity can be run.
++  - GEMBA: no JSON repair; finish_reason == "length" -> max_tokens + 200,
++    at most 2 times (gpt_api.py:116-122; DECISIONS_LOG D-12).
+ """
+ from __future__ import annotations
+ 
+ import csv
+ import json
+ import os
++import threading
++from dataclasses import dataclass, field
+ from datetime import datetime, timezone
+-from typing import Optional
++from typing import Callable, Optional
+ 
+-import pandas as pd
+-
+ from .checkpoint_manager import CheckpointManager, CheckpointRecord, STATUS_COMPLETED, STATUS_FAILED
+-from .llm_client import LLMConfig
+-from .llm_client_dev import call_with_retry, attempt_json_repair
++from .conditions_r1 import REGISTRY, build_messages, lang_labels
++from .llm_client_dev import ProviderConfig, CallRecord, call_chat, call_repair, HardStop
+ from .parsing import parse_response, EvalResult
+-from .prompts_dev import DEV_CONDITIONS, DEV_CONDITION_SCHEMA
++from .prompts_gemba import parse_mqm_answer, gemba_parse_ok, gemba_to_1_5
+ from .response_validator import validate_result
+-from .result_writer import ResultWriter
+ 
+ SCORE_MATCH_TOLERANCE = 1e-6
++GEMBA_TRUNCATION_STEP = 200
++GEMBA_MAX_TRUNCATION_RETRIES = 2
+ 
+-RAW_RESULTS_FIELDS = [
+-    "item_id", "condition", "run", "direction", "split", "quality_band", "domain", "system",
+-    "status", "api_ok", "n_api_attempts", "api_error",
+-    "parse_ok", "is_valid_schema", "overall_score",
+-    "repair_attempted", "repair_used", "repair_score_changed",
+-    "latency_seconds", "prompt_tokens", "completion_tokens", "total_tokens",
+-    "timestamp", "raw_response", "original_raw_response",
++RESULTS_FIELDS = [
++    "experiment", "provider", "item_id", "condition", "run", "temperature", "direction", "split",
++    "status", "api_ok", "parse_ok", "is_valid_schema", "overall_score", "gemba_raw_score",
++    "repair_attempted", "repair_used", "repair_score_changed", "finish_reason",
++    "response_model", "system_fingerprint", "request_sent_utc", "response_received_utc",
++    "prompt_tokens", "completion_tokens", "prompt_cache_hit_tokens", "prompt_cache_miss_tokens",
++    "cost_cny", "n_api_attempts", "latency_seconds", "prompt_sha256", "src_lang_label", "tgt_lang_label",
++    "reasoning_present", "raw_response_path",
+ ]
+ 
+ 
+-class RunPaths:
+-    def __init__(self, checkpoint_path: str, raw_results_csv: str, raw_response_dir: str, run_id: str):
+-        self.checkpoint_path = checkpoint_path
+-        self.raw_results_csv = raw_results_csv
+-        self.raw_response_dir = raw_response_dir
+-        self.run_id = run_id
++@dataclass
++class Task:
++    experiment: str
++    provider: str
++    condition: str
++    item: dict
++    run: int
++    temperature: float
++    top_p: float = 1.0
++    max_tokens: int = 1024
+ 
++    @property
++    def key(self) -> str:
++        return f"{self.experiment}|{self.item['item_id']}|{self.condition}|run{self.run}|T{self.temperature}"
+ 
+-def append_raw_results_row(paths: RunPaths, row: dict) -> None:
+-    file_exists = os.path.exists(paths.raw_results_csv)
+-    with open(paths.raw_results_csv, "a", newline="", encoding="utf-8-sig") as f:
+-        writer = csv.DictWriter(f, fieldnames=RAW_RESULTS_FIELDS)
+-        if not file_exists or os.path.getsize(paths.raw_results_csv) == 0:
+-            writer.writeheader()
+-        writer.writerow(row)
+ 
++@dataclass
++class RunContext:
++    provider_cfg: ProviderConfig
++    checkpoint: CheckpointManager
++    exp_dir: str
++    cost_fn: Callable            # (usage, when_utc: datetime) -> CNY
++    on_call: Callable            # (CallRecord, parse_ok|None, task) -> None  (stop monitor + cost tracker)
++    transport: Optional[Callable] = None
++    sleep: Optional[Callable] = None
++    lock: threading.Lock = field(default_factory=threading.Lock)
+ 
+-def write_raw_response_file(paths: RunPaths, item_id, condition, run, payload: dict) -> str:
+-    path = os.path.join(paths.raw_response_dir, f"{item_id}_{condition}_run{run}.json")
+-    os.makedirs(os.path.dirname(path), exist_ok=True)
+-    with open(path, "w", encoding="utf-8") as f:
+-        json.dump(payload, f, ensure_ascii=False, indent=2, default=str)
+-    return path
+ 
++def _utc_dt(s: Optional[str]) -> datetime:
++    if not s:
++        return datetime.now(timezone.utc)
++    return datetime.fromisoformat(s)
+ 
+-def _scores_differ(a: Optional[float], b: Optional[float]) -> bool:
++
++def _scores_differ(a, b) -> bool:
+     if a is None or b is None:
+-        return False  # can't compare -- not itself evidence of a change
++        return False
+     return abs(float(a) - float(b)) > SCORE_MATCH_TOLERANCE
+ 
+ 
+-def process_one(item: dict, condition: str, cfg: LLMConfig, checkpoint: CheckpointManager,
+-                 result_writer: ResultWriter, paths: RunPaths) -> None:
+-    item_id = item["item_id"]
+-    run = 1
+-    if checkpoint.is_completed(item_id, condition, run):
+-        return  # already done -- NO API call
++def _raw_path(ctx: RunContext, t: Task) -> str:
++    return os.path.join(ctx.exp_dir, "raw_response",
++                        f"{t.item['item_id']}__{t.condition}__run{t.run}__T{t.temperature}.json")
+ 
+-    schema = DEV_CONDITION_SCHEMA[condition]
+-    system, user = DEV_CONDITIONS[condition](item["source_clean"], item["candidate_mt_clean"])
+ 
+-    outcome = call_with_retry(system, user, cfg)
++def _append_results(ctx: RunContext, row: dict) -> None:
++    path = os.path.join(ctx.exp_dir, "raw_results.csv")
++    with ctx.lock:
++        exists = os.path.exists(path) and os.path.getsize(path) > 0
++        with open(path, "a", newline="", encoding="utf-8-sig") as f:
++            w = csv.DictWriter(f, fieldnames=RESULTS_FIELDS)
++            if not exists:
++                w.writeheader()
++            w.writerow({k: row.get(k, "") for k in RESULTS_FIELDS})
+ 
+-    if not outcome.api_ok:
+-        ts = datetime.now(timezone.utc).isoformat()
+-        write_raw_response_file(paths, item_id, condition, run, {
+-            "item_id": item_id, "condition": condition, "run": run,
+-            "api_ok": False, "error": outcome.error_message, "n_attempts": outcome.n_attempts,
+-        })
+-        checkpoint.append(CheckpointRecord(
+-            item_id=item_id, condition=condition, run=run,
+-            direction=item["direction"], split=item["split"],
+-            status=STATUS_FAILED, api_ok=False, parse_ok=False, overall_score=None,
+-            raw_json=f"__API_ERROR__: {outcome.error_message}", timestamp=ts,
+-            latency_seconds=outcome.latency_seconds,
+-        ))
+-        append_raw_results_row(paths, {
+-            "item_id": item_id, "condition": condition, "run": run,
+-            "direction": item["direction"], "split": item["split"],
+-            "quality_band": item.get("quality_band"), "domain": item.get("domain"), "system": item.get("system"),
+-            "status": STATUS_FAILED, "api_ok": False, "n_api_attempts": outcome.n_attempts,
+-            "api_error": outcome.error_message,
+-            "parse_ok": False, "is_valid_schema": False, "overall_score": "",
+-            "repair_attempted": False, "repair_used": False, "repair_score_changed": False,
+-            "latency_seconds": outcome.latency_seconds,
+-            "prompt_tokens": "", "completion_tokens": "", "total_tokens": "",
+-            "timestamp": ts, "raw_response": "", "original_raw_response": "",
+-        })
+-        result_writer.log(paths.run_id, f"API FAILURE item={item_id} condition={condition}: {outcome.error_message}")
+-        return
+ 
+-    original_content = outcome.content
+-    try:
+-        original_result = parse_response(original_content, condition)
+-    except Exception as exc:  # noqa: BLE001
+-        original_result = EvalResult(condition=condition, overall_score=None, raw_response=original_content, parse_ok=False)
+-        result_writer.log(paths.run_id, f"parse_response raised on ORIGINAL response, item={item_id} cond={condition}: {exc}")
+-    original_vr = validate_result(original_result, schema)
++def _kw(t: Task, ctx: RunContext):
++    kw = {}
++    if ctx.transport is not None:
++        kw["transport"] = ctx.transport
++    if ctx.sleep is not None:
++        kw["sleep"] = ctx.sleep
++    return kw
+ 
+-    repair_attempted = False
+-    repair_used = False
+-    repair_score_changed = False
+-    final_content = original_content
+-    final_result = original_result
+-    repaired_content = ""
+ 
+-    if not original_vr.is_valid:
+-        repair_attempted = True
+-        repair_outcome = attempt_json_repair(original_content, cfg)
+-        if repair_outcome.api_ok:
+-            repaired_content = repair_outcome.content
+-            try:
+-                repaired_result = parse_response(repaired_content, condition)
+-            except Exception as exc:  # noqa: BLE001
+-                repaired_result = EvalResult(condition=condition, overall_score=None, raw_response=repaired_content, parse_ok=False)
+-                result_writer.log(paths.run_id, f"parse_response raised on REPAIRED response, item={item_id} cond={condition}: {exc}")
+-            repaired_vr = validate_result(repaired_result, schema)
++def _usage_tokens(rec: CallRecord):
++    u = rec.usage or {}
++    hit = u.get("prompt_cache_hit_tokens")
++    miss = u.get("prompt_cache_miss_tokens")
++    if hit is None and isinstance(u.get("prompt_tokens_details"), dict):
++        hit = u["prompt_tokens_details"].get("cached_tokens")
++        if hit is not None and u.get("prompt_tokens") is not None:
++            miss = int(u["prompt_tokens"]) - int(hit)
++    return u.get("prompt_tokens"), u.get("completion_tokens"), hit, miss
+ 
+-            # score-consistency check: repair must not change score values
+-            if _scores_differ(original_result.overall_score, repaired_result.overall_score):
+-                repair_score_changed = True
+-                result_writer.log(
+-                    paths.run_id,
+-                    f"REPAIR SCORE MISMATCH item={item_id} cond={condition}: "
+-                    f"original_overall_score={original_result.overall_score} "
+-                    f"repaired_overall_score={repaired_result.overall_score} "
+-                    f"-- repair instruction says scores must not change; flagged, not silently trusted."
+-                )
+-            for dim, orig_val in original_result.dimension_scores.items():
+-                rep_val = repaired_result.dimension_scores.get(dim)
+-                if _scores_differ(orig_val, rep_val):
+-                    repair_score_changed = True
+-                    result_writer.log(
+-                        paths.run_id,
+-                        f"REPAIR SCORE MISMATCH item={item_id} cond={condition} dim={dim}: "
+-                        f"original={orig_val} repaired={rep_val}"
+-                    )
+ 
+-            if repaired_vr.is_valid:
+-                repair_used = True
+-                final_content = repaired_content
+-                final_result = repaired_result
+-        else:
+-            result_writer.log(paths.run_id, f"REPAIR API call failed item={item_id} cond={condition}: {repair_outcome.error_message}")
++def process_task(t: Task, ctx: RunContext) -> Optional[dict]:
++    """Run one task unless already completed. Returns the results row, or
++    None if skipped. Raises HardStop for MASTER section-5 conditions."""
++    item = t.item
++    if ctx.checkpoint.is_completed(item["item_id"], t.condition, t.run, t.temperature):
++        return None                                    # never re-call a completed combination
++    spec = REGISTRY[t.condition]
++    messages = build_messages(t.condition, item)
++    src_label, tgt_label = lang_labels(t.condition, item["direction"])
++    cfg = ctx.provider_cfg
++    kw = _kw(t, ctx)
+ 
+-    final_vr = validate_result(final_result, schema)
+-    ts = datetime.now(timezone.utc).isoformat()
++    calls = []                                         # every API call made for this task
++    total_cost = 0.0
+ 
+-    write_raw_response_file(paths, item_id, condition, run, {
+-        "item_id": item_id, "condition": condition, "run": run,
+-        "original_response": original_content,
+-        "repair_attempted": repair_attempted,
+-        "repaired_response": repaired_content,
+-        "repair_used": repair_used,
+-        "repair_score_changed": repair_score_changed,
+-        "final_response_used_for_scoring": final_content,
+-        "n_api_attempts": outcome.n_attempts,
+-        "latency_seconds": outcome.latency_seconds,
+-        "usage": {
+-            "prompt_tokens": outcome.prompt_tokens,
+-            "completion_tokens": outcome.completion_tokens,
+-            "total_tokens": outcome.total_tokens,
+-        },
+-    })
++    def do_call(msgs, max_tokens, repair_of=None):
++        nonlocal total_cost
++        if repair_of is None:
++            rec = call_chat(msgs, cfg, t.temperature, t.top_p, max_tokens, **kw)
++        else:
++            rec = call_repair(repair_of, cfg, t.temperature, t.top_p, max_tokens, **kw)
++        c = ctx.cost_fn(rec.usage, _utc_dt(rec.request_sent_utc)) if rec.ok else 0.0
++        total_cost += c
++        calls.append((rec, c))
++        return rec
+ 
+-    checkpoint.append(CheckpointRecord(
+-        item_id=item_id, condition=condition, run=run,
+-        direction=item["direction"], split=item["split"],
+-        status=STATUS_COMPLETED, api_ok=True,
+-        parse_ok=bool(final_result.parse_ok), overall_score=final_result.overall_score,
+-        raw_json=final_content, timestamp=ts,
+-        latency_seconds=outcome.latency_seconds,
+-        prompt_tokens=outcome.prompt_tokens, completion_tokens=outcome.completion_tokens,
+-        total_tokens=outcome.total_tokens,
+-        repair_attempted=repair_attempted, repair_used=repair_used,
+-        original_raw_json=original_content,
+-    ))
+-    append_raw_results_row(paths, {
+-        "item_id": item_id, "condition": condition, "run": run,
+-        "direction": item["direction"], "split": item["split"],
+-        "quality_band": item.get("quality_band"), "domain": item.get("domain"), "system": item.get("system"),
+-        "status": STATUS_COMPLETED, "api_ok": True, "n_api_attempts": outcome.n_attempts, "api_error": "",
+-        "parse_ok": bool(final_result.parse_ok), "is_valid_schema": bool(final_vr.is_valid),
+-        "overall_score": final_result.overall_score if final_result.overall_score is not None else "",
+-        "repair_attempted": repair_attempted, "repair_used": repair_used, "repair_score_changed": repair_score_changed,
+-        "latency_seconds": outcome.latency_seconds,
+-        "prompt_tokens": outcome.prompt_tokens, "completion_tokens": outcome.completion_tokens,
+-        "total_tokens": outcome.total_tokens,
+-        "timestamp": ts, "raw_response": final_content, "original_raw_response": original_content,
+-    })
+-    result_writer.log(
+-        paths.run_id,
+-        f"item={item_id} condition={condition} status=completed score={final_result.overall_score} "
+-        f"repair_attempted={repair_attempted} repair_used={repair_used} "
+-        f"repair_score_changed={repair_score_changed} latency={outcome.latency_seconds:.2f}s"
+-    )
++    main = do_call(messages, t.max_tokens)
++    parse_ok = None
++    score = None
++    gemba_raw = None
++    final_valid = False
++    repair_attempted = repair_used = repair_score_changed = False
++    original_content = main.content
++    final_content = main.content
++    repair_rec = None
++    truncation_retries = []
+ 
++    if main.ok and spec["kind"] == "gemba":
++        cur = main
++        mt = t.max_tokens
++        n = 0
++        while cur.finish_reason == "length" and n < GEMBA_MAX_TRUNCATION_RETRIES:
++            n += 1
++            mt += GEMBA_TRUNCATION_STEP
++            cur = do_call(messages, mt)
++            truncation_retries.append(cur)
++            if not cur.ok:
++                break
++        final_rec = cur if cur.ok else main
++        final_content = final_rec.content
++        parse_ok = gemba_parse_ok(final_content)
++        if parse_ok:
++            gemba_raw = parse_mqm_answer(final_content)
++            score = gemba_to_1_5(gemba_raw)
++        final_valid = bool(parse_ok)
++    elif main.ok:
++        try:
++            orig = parse_response(original_content, t.condition)
++        except Exception:  # noqa: BLE001
++            orig = EvalResult(condition=t.condition, overall_score=None, raw_response=original_content, parse_ok=False)
++        orig_vr = validate_result(orig, spec["schema"])
++        final = orig
++        if not orig_vr.is_valid:
++            repair_attempted = True
++            repair_rec = do_call(None, t.max_tokens, repair_of=original_content)
++            if repair_rec.ok:
++                try:
++                    rep = parse_response(repair_rec.content, t.condition)
++                except Exception:  # noqa: BLE001
++                    rep = EvalResult(condition=t.condition, overall_score=None, raw_response=repair_rec.content, parse_ok=False)
++                rep_vr = validate_result(rep, spec["schema"])
++                if _scores_differ(orig.overall_score, rep.overall_score):
++                    repair_score_changed = True
++                for dim, v in orig.dimension_scores.items():
++                    if _scores_differ(v, rep.dimension_scores.get(dim)):
++                        repair_score_changed = True
++                if rep_vr.is_valid:
++                    repair_used = True
++                    final = rep
++                    final_content = repair_rec.content
++        final_vr = validate_result(final, spec["schema"])
++        final_valid = bool(final_vr.is_valid)
++        parse_ok = bool(final.parse_ok)
++        score = final.overall_score                    # M2: model's overall field (July rule)
+ 
+-def rescale_1_5_to_100(score):
+-    if pd.isna(score):
+-        return None
+-    return (score - 1.0) / 4.0 * 100.0
++    reasoning_present = any(bool(r.reasoning_content) for r, _ in calls if r.ok)
++    used = main
++    if spec["kind"] == "gemba" and truncation_retries and truncation_retries[-1].ok:
++        used = truncation_retries[-1]
++    pt, ct, hit, miss = _usage_tokens(used)
++    raw_path = _raw_path(ctx, t)
++    model_ok = (not main.ok) or main.response_model == cfg.expected_model
++    status = STATUS_COMPLETED if (main.ok and model_ok) else STATUS_FAILED
+ 
++    payload = {
++        "experiment": t.experiment, "provider": t.provider, "item_id": item["item_id"],
++        "condition": t.condition, "run": t.run, "temperature": t.temperature,
++        "direction": item["direction"], "split": item["split"],
++        "src_lang_label": src_label, "tgt_lang_label": tgt_label,
++        "status": status, "main_call": main.to_log(),
++        "gemba_truncation_retries": [r.to_log() for r in truncation_retries],
++        "repair_attempted": repair_attempted,
++        "repair_call": repair_rec.to_log() if repair_rec is not None else None,
++        "repair_used": repair_used, "repair_score_changed": repair_score_changed,
++        "original_response": original_content,
++        "reasoning_content_main": main.reasoning_content,
++        "final_response_used_for_scoring": final_content,
++        "parse_ok": parse_ok, "is_valid_schema": final_valid,
++        "overall_score": score, "gemba_raw_score": gemba_raw,
++        "cost_cny_all_calls": round(total_cost, 8),
++        "api_key_env_var": cfg.api_key_env,
++    }
++    os.makedirs(os.path.dirname(raw_path), exist_ok=True)
++    with open(raw_path, "w", encoding="utf-8") as f:
++        json.dump(payload, f, ensure_ascii=False, indent=2, default=str)
+ 
+-def build_report_tables(df: pd.DataFrame) -> dict:
+-    df = df.copy()
+-    df["overall_score"] = pd.to_numeric(df["overall_score"], errors="coerce")
+-    df["score_0_100"] = df["overall_score"].apply(rescale_1_5_to_100)
+-
+-    overview = pd.DataFrame([{
+-        "n_rows": len(df),
+-        "n_items": df["item_id"].nunique(),
+-        "api_success_rate": df["api_ok"].mean(),
+-        "first_pass_parse_success_rate": _first_pass_rate(df),
+-        "repair_attempted_rate": df["repair_attempted"].mean(),
+-        "repair_success_rate": _repair_success_rate(df),
+-        "repair_score_changed_count": int(df["repair_score_changed"].astype(bool).sum()) if "repair_score_changed" in df else 0,
+-        "mean_score_1_5": df["overall_score"].mean(),
+-        "sd_score_1_5": df["overall_score"].std(),
+-        "pct_score_rescaled_ge_90": (df["score_0_100"] >= 90).mean() * 100 if df["score_0_100"].notna().any() else None,
+-        "pct_score_rescaled_le_10": (df["score_0_100"] <= 10).mean() * 100 if df["score_0_100"].notna().any() else None,
+-        "mean_latency_seconds": df["latency_seconds"].mean(),
+-        "total_prompt_tokens": df["prompt_tokens"].sum(),
+-        "total_completion_tokens": df["completion_tokens"].sum(),
+-    }])
+-
+-    by_condition = df.groupby("condition").agg(
+-        n=("item_id", "count"),
+-        api_success_rate=("api_ok", "mean"),
+-        mean_score=("overall_score", "mean"),
+-        sd_score=("overall_score", "std"),
+-        mean_latency_s=("latency_seconds", "mean"),
+-        total_prompt_tokens=("prompt_tokens", "sum"),
+-        total_completion_tokens=("completion_tokens", "sum"),
+-    ).reset_index()
+-
+-    by_direction = df.groupby("direction").agg(
+-        n=("item_id", "count"),
+-        api_success_rate=("api_ok", "mean"),
+-        mean_score=("overall_score", "mean"),
+-        sd_score=("overall_score", "std"),
+-    ).reset_index()
+-
+-    by_condition_direction = df.groupby(["condition", "direction"]).agg(
+-        n=("item_id", "count"),
+-        mean_score=("overall_score", "mean"),
+-        sd_score=("overall_score", "std"),
+-    ).reset_index()
+-
+-    score_bins = pd.cut(df["overall_score"], bins=[1, 1.8, 2.6, 3.4, 4.2, 5.0001], include_lowest=True,
+-                         labels=["1.0-1.8", "1.8-2.6", "2.6-3.4", "3.4-4.2", "4.2-5.0"])
+-    score_distribution = (
+-        df.assign(score_bin=score_bins)
+-        .groupby(["condition", "score_bin"], observed=False).size()
+-        .reset_index(name="count")
++    rec_row = CheckpointRecord(
++        item_id=item["item_id"], condition=t.condition, run=t.run,
++        direction=item["direction"], split=item["split"], status=status,
++        api_ok=main.ok, parse_ok=bool(parse_ok), overall_score=score,
++        raw_json=final_content if main.ok else f"__API_ERROR__: {main.error}",
++        timestamp=main.response_received_utc or main.first_request_sent_utc or "",
++        latency_seconds=main.latency_seconds, prompt_tokens=pt, completion_tokens=ct,
++        total_tokens=(used.usage or {}).get("total_tokens"),
++        repair_attempted=repair_attempted, repair_used=repair_used, original_raw_json=original_content,
++        response_model=main.response_model or "", system_fingerprint=main.system_fingerprint or "",
++        request_sent_utc=main.request_sent_utc or main.first_request_sent_utc or "",
++        temperature=t.temperature, experiment=t.experiment, provider=t.provider,
++        response_received_utc=main.response_received_utc or "", http_status=main.http_status,
++        finish_reason=used.finish_reason or "", n_api_attempts=sum(r.n_attempts for r, _ in calls),
++        prompt_sha256=main.prompt_sha256, prompt_cache_hit_tokens=hit, prompt_cache_miss_tokens=miss,
++        cost_cny=round(total_cost, 8), is_valid_schema=final_valid, repair_score_changed=repair_score_changed,
++        reasoning_present=reasoning_present, gemba_raw_score=gemba_raw, raw_response_path=os.path.relpath(raw_path, ctx.exp_dir),
+     )
++    ctx.checkpoint.append(rec_row)
++    row = {k: getattr(rec_row, k, "") for k in RESULTS_FIELDS if hasattr(rec_row, k)}
++    row.update({"src_lang_label": src_label, "tgt_lang_label": tgt_label,
++                "status": status, "overall_score": "" if score is None else score})
++    _append_results(ctx, row)
+ 
+-    return {
+-        "Overview": overview,
+-        "By_Condition": by_condition,
+-        "By_Direction": by_direction,
+-        "By_Cond_x_Direction": by_condition_direction,
+-        "Score_Distribution": score_distribution,
+-        "Raw_Rows": df.copy(),
+-    }
+-
+-
+-def _first_pass_rate(df: pd.DataFrame) -> float:
+-    ok = df[df["api_ok"] == True]  # noqa: E712
+-    if len(ok) == 0:
+-        return float("nan")
+-    return float((~ok["repair_attempted"].astype(bool)).mean())
+-
+-
+-def _repair_success_rate(df: pd.DataFrame) -> float:
+-    attempted = df[df["repair_attempted"] == True]  # noqa: E712
+-    if len(attempted) == 0:
+-        return float("nan")
+-    return float(attempted["repair_used"].astype(bool).mean())
++    # stop-rule / cost bookkeeping AFTER the record is safely on disk (a
++    # model mismatch is stored as status=failed, so a resumed run redoes it)
++    for rec, _c in calls:
++        ctx.on_call(rec, (final_valid if rec is main else None), t)
++    return row
