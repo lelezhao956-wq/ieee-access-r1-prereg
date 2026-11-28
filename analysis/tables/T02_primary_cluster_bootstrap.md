@@ -1,0 +1,16 @@
+# 主要终点的聚类 bootstrap（按 document_id、按 system 整簇重抽样，5,000 次，种子 42）
+
+数据来源：20_补充实验_API/EXP_A_main_ablation/raw_results.csv; run=1; T=0.7；人工分数：7.25eswa__clean_corpus_v2.xlsx / 7.25eswa__holdout_clean.xlsx（human_score）
+
+聚类 bootstrap 下 4 个终点的 p 都用 bootstrap p，再做 Holm。
+
+| scope                             | scores          | endpoint   | comparison                         | stat     |    n |   estimate |   ci95_lo |   ci95_hi |   ci90_lo |   ci90_hi |   p_raw |   p_holm | equiv_0.10   | equiv_0.05   | verdict   |   bias_target |   bias_cmp |   mae_target |   mae_cmp |
+|:----------------------------------|:----------------|:-----------|:-----------------------------------|:---------|-----:|-----------:|----------:|----------:|----------:|----------:|--------:|---------:|:-------------|:-------------|:----------|--------------:|-----------:|-------------:|----------:|
+| HOLDOUT 聚类 bootstrap: document_id | EXP_A run1 T0.7 | P1         | four_d_full vs baseline_flat       | dabsbias | 1184 |      0.014 |    -0.211 |     0.235 |    -0.173 |     0.198 |   0.877 |    1.000 | False        | False        | 无法判断      |        -0.251 |      0.237 |        0.986 |     0.963 |
+| HOLDOUT 聚类 bootstrap: document_id | EXP_A run1 T0.7 | P2         | four_d_full vs baseline_flat       | dmae     | 1184 |      0.022 |    -0.034 |     0.078 |    -0.024 |     0.069 |   0.437 |    1.000 | True         | False        | 等效        |        -0.251 |      0.237 |        0.986 |     0.963 |
+| HOLDOUT 聚类 bootstrap: document_id | EXP_A run1 T0.7 | P3         | four_d_full vs matched_length_flat | dabsbias | 1184 |     -0.174 |    -0.406 |     0.052 |    -0.364 |     0.015 |   0.127 |    0.509 | False        | False        | 无法判断      |        -0.251 |      0.424 |        0.986 |     0.993 |
+| HOLDOUT 聚类 bootstrap: document_id | EXP_A run1 T0.7 | P4         | four_d_full vs matched_length_flat | dmae     | 1184 |     -0.007 |    -0.076 |     0.061 |    -0.065 |     0.050 |   0.878 |    1.000 | True         | False        | 等效        |        -0.251 |      0.424 |        0.986 |     0.993 |
+| HOLDOUT 聚类 bootstrap: system      | EXP_A run1 T0.7 | P1         | four_d_full vs baseline_flat       | dabsbias | 1184 |      0.014 |    -0.146 |     0.167 |    -0.117 |     0.144 |   0.848 |    1.000 | False        | False        | 无法判断      |        -0.251 |      0.237 |        0.986 |     0.963 |
+| HOLDOUT 聚类 bootstrap: system      | EXP_A run1 T0.7 | P2         | four_d_full vs baseline_flat       | dmae     | 1184 |      0.022 |    -0.027 |     0.074 |    -0.019 |     0.066 |   0.374 |    1.000 | True         | False        | 等效        |        -0.251 |      0.237 |        0.986 |     0.963 |
+| HOLDOUT 聚类 bootstrap: system      | EXP_A run1 T0.7 | P3         | four_d_full vs matched_length_flat | dabsbias | 1184 |     -0.174 |    -0.347 |    -0.011 |    -0.318 |    -0.038 |   0.033 |    0.133 | False        | False        | 无法判断      |        -0.251 |      0.424 |        0.986 |     0.993 |
+| HOLDOUT 聚类 bootstrap: system      | EXP_A run1 T0.7 | P4         | four_d_full vs matched_length_flat | dmae     | 1184 |     -0.007 |    -0.072 |     0.060 |    -0.061 |     0.049 |   0.824 |    1.000 | True         | False        | 等效        |        -0.251 |      0.424 |        0.986 |     0.993 |

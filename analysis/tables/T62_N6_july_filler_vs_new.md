@@ -1,0 +1,92 @@
+# N6 用 7 月日志重新分析 filler 对照（重点 EN→ZH），与新实验 D 对比（VALID）
+
+数据来源：C_运行记录与filler/7.25eswa__experiment__filler_ablation_valid{,_d1v2}/checkpoint/*.csv、ablation_valid/checkpoint/ablation_valid_run.csv、B_逐条分数与校准/7.25eswa__valid_run.csv；数据来源：20_补充实验_API/EXP_A_main_ablation/raw_results.csv; 20_补充实验_API/EXP_D_filler/raw_results.csv; run=1; T=0.7；人工分数：7.25eswa__clean_corpus_v2.xlsx / 7.25eswa__holdout_clean.xlsx（human_score）
+
+7 月 ZH→EN 条目的方向标签错误（F-1），所以 7 月结论以 EN→ZH 为准。
+
+| source   | direction   | comparison                                           | stat   |   n |   estimate |   ci95_lo |   ci95_hi |   wilcoxon_p | equiv_0.10   |
+|:---------|:------------|:-----------------------------------------------------|:-------|----:|-----------:|----------:|----------:|-------------:|:-------------|
+| July     | enzh        | July filler_D1 − July four_d_full (ablation 同期对照)    | dbias  | 200 |      0.026 |    -0.030 |     0.080 |        0.246 | True         |
+| July     | enzh        | July filler_D1 − July four_d_full (ablation 同期对照)    | dmae   | 200 |     -0.050 |    -0.098 |    -0.001 |        0.089 | True         |
+| July     | enzh        | July filler_D1 − July four_d_full (VALID 主运行)        | dbias  | 199 |      0.015 |    -0.045 |     0.073 |        0.637 | True         |
+| July     | enzh        | July filler_D1 − July four_d_full (VALID 主运行)        | dmae   | 199 |     -0.053 |    -0.107 |    -0.003 |        0.049 | True         |
+| July     | enzh        | July filler_D1_v2 − July four_d_full (ablation 同期对照) | dbias  | 200 |      0.054 |    -0.002 |     0.113 |        0.061 | False        |
+| July     | enzh        | July filler_D1_v2 − July four_d_full (ablation 同期对照) | dmae   | 200 |     -0.003 |    -0.056 |     0.052 |        0.881 | True         |
+| July     | enzh        | July filler_D1_v2 − July four_d_full (VALID 主运行)     | dbias  | 199 |      0.037 |    -0.021 |     0.093 |        0.148 | True         |
+| July     | enzh        | July filler_D1_v2 − July four_d_full (VALID 主运行)     | dmae   | 199 |     -0.011 |    -0.063 |     0.040 |        0.706 | True         |
+| July     | enzh        | July filler_D2 − July four_d_full (ablation 同期对照)    | dbias  | 200 |      0.020 |    -0.043 |     0.084 |        0.551 | True         |
+| July     | enzh        | July filler_D2 − July four_d_full (ablation 同期对照)    | dmae   | 200 |     -0.019 |    -0.075 |     0.037 |        0.435 | True         |
+| July     | enzh        | July filler_D2 − July four_d_full (VALID 主运行)        | dbias  | 199 |      0.011 |    -0.053 |     0.075 |        0.820 | True         |
+| July     | enzh        | July filler_D2 − July four_d_full (VALID 主运行)        | dmae   | 199 |     -0.019 |    -0.073 |     0.034 |        0.646 | True         |
+| July     | enzh        | July filler_D3 − July four_d_full (ablation 同期对照)    | dbias  | 200 |     -0.008 |    -0.064 |     0.049 |        0.848 | True         |
+| July     | enzh        | July filler_D3 − July four_d_full (ablation 同期对照)    | dmae   | 200 |     -0.041 |    -0.092 |     0.007 |        0.081 | True         |
+| July     | enzh        | July filler_D3 − July four_d_full (VALID 主运行)        | dbias  | 199 |     -0.018 |    -0.072 |     0.036 |        0.504 | True         |
+| July     | enzh        | July filler_D3 − July four_d_full (VALID 主运行)        | dmae   | 199 |     -0.042 |    -0.090 |     0.006 |        0.056 | True         |
+| July     | enzh        | July filler_D4 − July four_d_full (ablation 同期对照)    | dbias  | 200 |      0.010 |    -0.054 |     0.076 |        0.775 | True         |
+| July     | enzh        | July filler_D4 − July four_d_full (ablation 同期对照)    | dmae   | 200 |      0.011 |    -0.044 |     0.067 |        0.637 | True         |
+| July     | enzh        | July filler_D4 − July four_d_full (VALID 主运行)        | dbias  | 199 |     -0.002 |    -0.058 |     0.057 |        0.857 | True         |
+| July     | enzh        | July filler_D4 − July four_d_full (VALID 主运行)        | dmae   | 199 |      0.008 |    -0.043 |     0.060 |        0.565 | True         |
+| R1 EXP_D | enzh        | R1 filler_D1 − four_d_full (VALID run1)              | dbias  | 200 |      0.212 |     0.127 |     0.292 |        0.000 | False        |
+| R1 EXP_D | enzh        | R1 filler_D1 − four_d_full (VALID run1)              | dmae   | 200 |     -0.058 |    -0.137 |     0.024 |        0.144 | False        |
+| R1 EXP_D | enzh        | R1 filler_D2 − four_d_full (VALID run1)              | dbias  | 200 |      0.184 |     0.111 |     0.257 |        0.000 | False        |
+| R1 EXP_D | enzh        | R1 filler_D2 − four_d_full (VALID run1)              | dmae   | 200 |     -0.021 |    -0.092 |     0.049 |        0.526 | True         |
+| R1 EXP_D | enzh        | R1 filler_D3 − four_d_full (VALID run1)              | dbias  | 200 |     -0.021 |    -0.101 |     0.058 |        0.548 | True         |
+| R1 EXP_D | enzh        | R1 filler_D3 − four_d_full (VALID run1)              | dmae   | 200 |      0.026 |    -0.046 |     0.094 |        0.493 | True         |
+| R1 EXP_D | enzh        | R1 filler_D4 − four_d_full (VALID run1)              | dbias  | 200 |      0.078 |     0.000 |     0.153 |        0.068 | False        |
+| R1 EXP_D | enzh        | R1 filler_D4 − four_d_full (VALID run1)              | dmae   | 200 |     -0.045 |    -0.113 |     0.024 |        0.240 | False        |
+| July     | zhen        | July filler_D1 − July four_d_full (ablation 同期对照)    | dbias  | 199 |     -0.252 |    -0.395 |    -0.114 |        0.005 | False        |
+| July     | zhen        | July filler_D1 − July four_d_full (ablation 同期对照)    | dmae   | 199 |      0.098 |    -0.018 |     0.221 |        0.392 | False        |
+| July     | zhen        | July filler_D1 − July four_d_full (VALID 主运行)        | dbias  | 199 |     -0.212 |    -0.354 |    -0.080 |        0.033 | False        |
+| July     | zhen        | July filler_D1 − July four_d_full (VALID 主运行)        | dmae   | 199 |      0.141 |     0.031 |     0.257 |        0.093 | False        |
+| July     | zhen        | July filler_D1_v2 − July four_d_full (ablation 同期对照) | dbias  | 199 |     -0.274 |    -0.420 |    -0.131 |        0.003 | False        |
+| July     | zhen        | July filler_D1_v2 − July four_d_full (ablation 同期对照) | dmae   | 199 |      0.127 |     0.004 |     0.257 |        0.293 | False        |
+| July     | zhen        | July filler_D1_v2 − July four_d_full (VALID 主运行)     | dbias  | 199 |     -0.234 |    -0.389 |    -0.090 |        0.020 | False        |
+| July     | zhen        | July filler_D1_v2 − July four_d_full (VALID 主运行)     | dmae   | 199 |      0.169 |     0.042 |     0.297 |        0.031 | False        |
+| July     | zhen        | July filler_D2 − July four_d_full (ablation 同期对照)    | dbias  | 199 |     -0.076 |    -0.208 |     0.047 |        0.631 | False        |
+| July     | zhen        | July filler_D2 − July four_d_full (ablation 同期对照)    | dmae   | 199 |      0.064 |    -0.041 |     0.171 |        0.254 | False        |
+| July     | zhen        | July filler_D2 − July four_d_full (VALID 主运行)        | dbias  | 199 |     -0.036 |    -0.182 |     0.103 |        0.424 | False        |
+| July     | zhen        | July filler_D2 − July four_d_full (VALID 主运行)        | dmae   | 199 |      0.106 |    -0.016 |     0.231 |        0.211 | False        |
+| July     | zhen        | July filler_D3 − July four_d_full (ablation 同期对照)    | dbias  | 199 |     -0.137 |    -0.250 |    -0.022 |        0.012 | False        |
+| July     | zhen        | July filler_D3 − July four_d_full (ablation 同期对照)    | dmae   | 199 |      0.001 |    -0.099 |     0.109 |        0.838 | True         |
+| July     | zhen        | July filler_D3 − July four_d_full (VALID 主运行)        | dbias  | 199 |     -0.096 |    -0.198 |     0.001 |        0.211 | False        |
+| July     | zhen        | July filler_D3 − July four_d_full (VALID 主运行)        | dmae   | 199 |      0.043 |    -0.041 |     0.130 |        0.730 | False        |
+| July     | zhen        | July filler_D4 − July four_d_full (ablation 同期对照)    | dbias  | 199 |     -0.117 |    -0.238 |    -0.006 |        0.318 | False        |
+| July     | zhen        | July filler_D4 − July four_d_full (ablation 同期对照)    | dmae   | 199 |     -0.025 |    -0.110 |     0.066 |        0.539 | True         |
+| July     | zhen        | July filler_D4 − July four_d_full (VALID 主运行)        | dbias  | 199 |     -0.077 |    -0.191 |     0.030 |        0.765 | False        |
+| July     | zhen        | July filler_D4 − July four_d_full (VALID 主运行)        | dmae   | 199 |      0.018 |    -0.064 |     0.097 |        0.965 | True         |
+| R1 EXP_D | zhen        | R1 filler_D1 − four_d_full (VALID run1)              | dbias  | 199 |      0.272 |     0.193 |     0.348 |        0.000 | False        |
+| R1 EXP_D | zhen        | R1 filler_D1 − four_d_full (VALID run1)              | dmae   | 199 |     -0.044 |    -0.125 |     0.037 |        0.325 | False        |
+| R1 EXP_D | zhen        | R1 filler_D2 − four_d_full (VALID run1)              | dbias  | 200 |      0.124 |     0.044 |     0.200 |        0.001 | False        |
+| R1 EXP_D | zhen        | R1 filler_D2 − four_d_full (VALID run1)              | dmae   | 200 |     -0.009 |    -0.082 |     0.064 |        0.527 | True         |
+| R1 EXP_D | zhen        | R1 filler_D3 − four_d_full (VALID run1)              | dbias  | 200 |     -0.057 |    -0.124 |     0.011 |        0.091 | False        |
+| R1 EXP_D | zhen        | R1 filler_D3 − four_d_full (VALID run1)              | dmae   | 200 |     -0.002 |    -0.066 |     0.061 |        0.858 | True         |
+| R1 EXP_D | zhen        | R1 filler_D4 − four_d_full (VALID run1)              | dbias  | 199 |      0.026 |    -0.045 |     0.097 |        0.338 | True         |
+| R1 EXP_D | zhen        | R1 filler_D4 − four_d_full (VALID run1)              | dmae   | 199 |      0.003 |    -0.065 |     0.071 |        0.998 | True         |
+| July     | both        | July filler_D1 − July four_d_full (ablation 同期对照)    | dbias  | 399 |     -0.113 |    -0.192 |    -0.039 |        0.087 | False        |
+| July     | both        | July filler_D1 − July four_d_full (ablation 同期对照)    | dmae   | 399 |      0.024 |    -0.036 |     0.088 |        0.806 | True         |
+| July     | both        | July filler_D1 − July four_d_full (VALID 主运行)        | dbias  | 398 |     -0.099 |    -0.172 |    -0.022 |        0.148 | False        |
+| July     | both        | July filler_D1 − July four_d_full (VALID 主运行)        | dmae   | 398 |      0.044 |    -0.017 |     0.107 |        0.791 | True         |
+| July     | both        | July filler_D1_v2 − July four_d_full (ablation 同期对照) | dbias  | 399 |     -0.110 |    -0.190 |    -0.036 |        0.166 | False        |
+| July     | both        | July filler_D1_v2 − July four_d_full (ablation 同期对照) | dmae   | 399 |      0.062 |    -0.007 |     0.130 |        0.434 | False        |
+| July     | both        | July filler_D1_v2 − July four_d_full (VALID 主运行)     | dbias  | 398 |     -0.098 |    -0.178 |    -0.018 |        0.231 | False        |
+| July     | both        | July filler_D1_v2 − July four_d_full (VALID 主运行)     | dmae   | 398 |      0.079 |     0.009 |     0.148 |        0.098 | False        |
+| July     | both        | July filler_D2 − July four_d_full (ablation 同期对照)    | dbias  | 399 |     -0.028 |    -0.098 |     0.040 |        0.990 | True         |
+| July     | both        | July filler_D2 − July four_d_full (ablation 同期对照)    | dmae   | 399 |      0.022 |    -0.035 |     0.083 |        0.631 | True         |
+| July     | both        | July filler_D2 − July four_d_full (VALID 主运行)        | dbias  | 398 |     -0.013 |    -0.093 |     0.065 |        0.404 | True         |
+| July     | both        | July filler_D2 − July four_d_full (VALID 主运行)        | dmae   | 398 |      0.043 |    -0.022 |     0.110 |        0.449 | True         |
+| July     | both        | July filler_D3 − July four_d_full (ablation 同期对照)    | dbias  | 399 |     -0.072 |    -0.136 |    -0.012 |        0.025 | False        |
+| July     | both        | July filler_D3 − July four_d_full (ablation 同期对照)    | dmae   | 399 |     -0.020 |    -0.076 |     0.039 |        0.253 | True         |
+| July     | both        | July filler_D3 − July four_d_full (VALID 主运行)        | dbias  | 398 |     -0.057 |    -0.114 |    -0.001 |        0.166 | False        |
+| July     | both        | July filler_D3 − July four_d_full (VALID 主运行)        | dmae   | 398 |      0.001 |    -0.048 |     0.052 |        0.441 | True         |
+| July     | both        | July filler_D4 − July four_d_full (ablation 同期对照)    | dbias  | 399 |     -0.053 |    -0.120 |     0.012 |        0.491 | False        |
+| July     | both        | July filler_D4 − July four_d_full (ablation 同期对照)    | dmae   | 399 |     -0.007 |    -0.061 |     0.046 |        0.842 | True         |
+| July     | both        | July filler_D4 − July four_d_full (VALID 主运行)        | dbias  | 398 |     -0.039 |    -0.102 |     0.022 |        0.716 | True         |
+| July     | both        | July filler_D4 − July four_d_full (VALID 主运行)        | dmae   | 398 |      0.013 |    -0.035 |     0.062 |        0.761 | True         |
+| R1 EXP_D | both        | R1 filler_D1 − four_d_full (VALID run1)              | dbias  | 399 |      0.242 |     0.186 |     0.299 |        0.000 | False        |
+| R1 EXP_D | both        | R1 filler_D1 − four_d_full (VALID run1)              | dmae   | 399 |     -0.051 |    -0.108 |     0.007 |        0.085 | True         |
+| R1 EXP_D | both        | R1 filler_D2 − four_d_full (VALID run1)              | dbias  | 400 |      0.154 |     0.101 |     0.207 |        0.000 | False        |
+| R1 EXP_D | both        | R1 filler_D2 − four_d_full (VALID run1)              | dmae   | 400 |     -0.015 |    -0.065 |     0.036 |        0.388 | True         |
+| R1 EXP_D | both        | R1 filler_D3 − four_d_full (VALID run1)              | dbias  | 400 |     -0.039 |    -0.089 |     0.014 |        0.120 | True         |
+| R1 EXP_D | both        | R1 filler_D3 − four_d_full (VALID run1)              | dmae   | 400 |      0.012 |    -0.036 |     0.059 |        0.549 | True         |
+| R1 EXP_D | both        | R1 filler_D4 − four_d_full (VALID run1)              | dbias  | 399 |      0.052 |    -0.001 |     0.104 |        0.044 | True         |
+| R1 EXP_D | both        | R1 filler_D4 − four_d_full (VALID run1)              | dmae   | 399 |     -0.021 |    -0.070 |     0.028 |        0.394 | True         |

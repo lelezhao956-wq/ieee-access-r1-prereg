@@ -1,0 +1,26 @@
+# A-1 EN→ZH inter-rater agreement (1–5 scale)
+
+source: WMT22 MQM google/wmt-mqm-human-evaluation@29acd69 (per-rater) matched to clean_corpus_v2.xlsx; script code/a1_n2_analysis.py. 95% CI: percentile bootstrap over items, 5,000 draws, seed 42. {"n_items": 1000, "n_distinct_raters": 6, "slot_definition": "within each item the 3 raters are ordered by rater_id and labelled A/B/C; identities rotate across items", "exact_agreement_all3_same_score": 0.567, "share_items_any_rater_at_floor_1.0": 0.185}
+
+| scope                | comparison                                   |    n |   pearson |   spearman |   mae |   pearson_ci_lo |   pearson_ci_hi |   spearman_ci_lo |   spearman_ci_hi |   mae_ci_lo |   mae_ci_hi |
+|:---------------------|:---------------------------------------------|-----:|----------:|-----------:|------:|----------------:|----------------:|-----------------:|-----------------:|------------:|------------:|
+| EN->ZH all 1000      | rater slot A vs B                            | 1000 |     0.929 |      0.940 | 0.198 |           0.910 |           0.947 |            0.924 |            0.952 |       0.168 |       0.229 |
+| EN->ZH all 1000      | rater slot A vs C                            | 1000 |     0.931 |      0.953 | 0.192 |           0.914 |           0.946 |            0.940 |            0.963 |       0.162 |       0.223 |
+| EN->ZH all 1000      | rater slot B vs C                            | 1000 |     0.944 |      0.956 | 0.161 |           0.928 |           0.958 |            0.943 |            0.965 |       0.134 |       0.190 |
+| EN->ZH all 1000      | each rater vs mean of other two (stacked 3x) | 3000 |     0.956 |      0.958 | 0.153 |           0.949 |           0.962 |            0.952 |            0.963 |       0.140 |       0.168 |
+| EN->ZH all 1000      | average of the 3 slot pairs                  | 1000 |     0.935 |      0.950 | 0.184 |         nan     |         nan     |          nan     |          nan     |     nan     |     nan     |
+| EN->ZH HOLDOUT (586) | rater slot A vs B                            |  586 |     0.928 |      0.942 | 0.211 |           0.903 |           0.947 |            0.922 |            0.957 |       0.171 |       0.254 |
+| EN->ZH HOLDOUT (586) | rater slot A vs C                            |  586 |     0.937 |      0.955 | 0.197 |           0.921 |           0.952 |            0.944 |            0.964 |       0.160 |       0.237 |
+| EN->ZH HOLDOUT (586) | rater slot B vs C                            |  586 |     0.936 |      0.950 | 0.171 |           0.913 |           0.956 |            0.931 |            0.965 |       0.135 |       0.209 |
+| EN->ZH HOLDOUT (586) | each rater vs mean of other two (stacked 3x) | 1758 |     0.955 |      0.958 | 0.160 |           0.946 |           0.962 |            0.951 |            0.964 |       0.143 |       0.179 |
+| EN->ZH HOLDOUT (586) | average of the 3 slot pairs                  |  586 |     0.934 |      0.949 | 0.193 |         nan     |         nan     |          nan     |          nan     |     nan     |     nan     |
+| EN->ZH VALID (200)   | rater slot A vs B                            |  200 |     0.937 |      0.948 | 0.187 |           0.900 |           0.967 |            0.926 |            0.963 |       0.130 |       0.251 |
+| EN->ZH VALID (200)   | rater slot A vs C                            |  200 |     0.933 |      0.963 | 0.184 |           0.906 |           0.960 |            0.944 |            0.977 |       0.120 |       0.251 |
+| EN->ZH VALID (200)   | rater slot B vs C                            |  200 |     0.940 |      0.960 | 0.176 |           0.906 |           0.968 |            0.942 |            0.974 |       0.116 |       0.243 |
+| EN->ZH VALID (200)   | each rater vs mean of other two (stacked 3x) |  600 |     0.958 |      0.963 | 0.151 |           0.944 |           0.970 |            0.955 |            0.970 |       0.121 |       0.183 |
+| EN->ZH VALID (200)   | average of the 3 slot pairs                  |  200 |     0.937 |      0.957 | 0.183 |         nan     |         nan     |          nan     |          nan     |     nan     |     nan     |
+| EN->ZH DEV (200)     | rater slot A vs B                            |  200 |     0.924 |      0.920 | 0.184 |           0.863 |           0.971 |            0.864 |            0.959 |       0.118 |       0.264 |
+| EN->ZH DEV (200)     | rater slot A vs C                            |  200 |     0.908 |      0.932 | 0.201 |           0.844 |           0.958 |            0.876 |            0.970 |       0.128 |       0.286 |
+| EN->ZH DEV (200)     | rater slot B vs C                            |  200 |     0.965 |      0.960 | 0.129 |           0.947 |           0.981 |            0.943 |            0.974 |       0.084 |       0.183 |
+| EN->ZH DEV (200)     | each rater vs mean of other two (stacked 3x) |  600 |     0.955 |      0.948 | 0.147 |           0.932 |           0.972 |            0.928 |            0.963 |       0.116 |       0.180 |
+| EN->ZH DEV (200)     | average of the 3 slot pairs                  |  200 |     0.932 |      0.937 | 0.171 |         nan     |         nan     |          nan     |          nan     |     nan     |     nan     |
