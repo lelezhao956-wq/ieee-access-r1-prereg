@@ -27,7 +27,7 @@ commit only adds files after that commit; no history was rewritten.
 | `EXP_A_main_ablation/` … `EXP_Q_qwen/` | One folder per experiment (A main + ablation, 2 runs; B VALID run 3; C DEV calibration; D filler; E GEMBA-MQM; F temperature 0; G wrong direction label; H English prompts; Q Qwen). Each folder holds `raw_results.csv` (one row per item × condition × run × temperature), `checkpoint.csv` (engine checkpoint, including the raw model output in `raw_json`), and `raw_response/*.json` (one file per call; see "Redaction" below). |
 | `PILOT/`, `VERIFY/`, `DRY_RUN/` | The 600-call pilot run before the lock, the 2 verification calls, and dry-run prompt hashes. |
 | `RUN_COMPLETENESS_REPORT.md`, `RUN_MISSING_COMBINATIONS.csv`, `cost_ledger.jsonl`, `STATUS.json`, `run_logs/` | Completeness accounting: 56,278 of 56,282 combinations completed; the 4 missing combinations are Qwen inputs blocked by the provider's content moderation. Also the per-call cost ledger, the run status, and the logs. |
-| `analysis/` | `code/` (analysis scripts; `run_analysis.py` runs the planned analysis; `an_t54b.py` and `an_prepdraft.py` add T54b and T65–T67), `tables/` (T00–T67, including T54b; CSV + Markdown, each with a data-source line), `figures/` (PNG + PDF + source note), `summary_*.json`, `ANALYSIS_RUN_LOG.json`, `N12_PROMPT_APPENDIX.md`, `N13_REFERENCE_VERIFICATION.md`. |
+| `analysis/` | `code/` (analysis scripts; `run_analysis.py` runs the planned analysis; `an_t54b.py`, `an_prepdraft.py` and `an_final.py` add T54b, T65–T69 and the manuscript figures MS_Fig4–7), `tables/` (T00–T69, including T54b; CSV + Markdown, each with a data-source line), `figures/` (PNG + PDF + source note), `summary_*.json`, `ANALYSIS_RUN_LOG.json`, `N12_PROMPT_APPENDIX.md`, `N13_REFERENCE_VERIFICATION.md`. |
 | `analysis_inputs/` | Local CometKiwi / COMET-22 scores (`LOCAL_EVAL_COMET/`, scores and code only) and the per-rater MQM reproduction (`ADDENDUM1_A1_N2/`, IDs and numbers only). |
 | `july_2026/` | The July 2026 checkpoints (deepseek-chat) behind the original submission that the analysis re-uses: DEV/VALID/HOLDOUT main runs, the VALID ablation and the filler runs. These contain model outputs only. |
 | `data/human_scores_R1.csv` | Human scores for the 1,984 run items (human_score, mqm_penalty, number of raters, rater SD, dominant dimension, quality band, error counts). They are derived from WMT22 MQM annotations (Apache-2.0). |
@@ -51,12 +51,12 @@ Requirements: Python ≥ 3.10 with `pandas numpy scipy statsmodels scikit-learn 
    `8bc6a9e1…cb2e2`. The rebuilt file is ignored by git; do not redistribute it.
 2. **Re-run the analysis from the published responses (no API key needed).**
    ```
-   cd analysis/code && python run_analysis.py && python an_t54b.py && python an_prepdraft.py
+   cd analysis/code && python run_analysis.py && python an_t54b.py && python an_prepdraft.py && python an_final.py
    ```
    - Results are written to `analysis/tables`, `analysis/figures` and `analysis/summary_*.json`. Bootstrap uses
      5,000 draws with seed 42 (`R1_BOOT` overrides the number of draws).
    - On the release check, all 45 CSV tables then present (T00–T64 and T54b) were byte-identical to the published
-     ones. T65–T67 were added later and checked the same way.
+     ones. T65–T69 were added later and checked the same way.
    - In this repository layout, `analysis/code/common.py` reads human scores from `data/human_scores_R1.csv`
      instead of the corpus workbook. This is the only code change made for the release; see the block marked
      "Public repository layout".
