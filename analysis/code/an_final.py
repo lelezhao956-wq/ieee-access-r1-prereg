@@ -13,7 +13,8 @@ import pandas as pd
 from matplotlib.patches import FancyBboxPatch
 
 from an_misc import july
-from common import FIG, MAIN3, TAB, items, paired, wide, write_table
+from common import FIG, MAIN3, TAB, boot, boot_p, holm, items, paired, wide, write_table
+from scipy import stats
 
 C = {"baseline_flat": "#257de0", "matched_length_flat": "#f47230", "four_d_full": "#00b894", "GEMBA-MQM": "#f2a600"}
 MK = {"baseline_flat": "o", "matched_length_flat": "s", "four_d_full": "D", "GEMBA-MQM": "^"}
@@ -62,11 +63,45 @@ def t68():
 
 
 # ---------------------------------------------------------------- T69
+PROFANITY = ["shit", "fuck", "bitch", "bastard", "asshole", "cunt", "dick", "piss", "crap", "damn", "whore", "slut",
+             "屎", "操你", "他妈", "妈的", "傻逼", "煞笔", "尼玛", "卧槽", "草泥马", "鸡巴", "狗日", "婊", "屌", "滚蛋"]
+
+
+def offensive_ids():
+    """IDs whose source, candidate or four_d_full response contains a word from PROFANITY (FINAL_FIXES_R1b item 4).
+    Computed where the WMT22 texts are available locally and cached as an ID list; never prints text."""
+    import json, re
+    from common import API
+    cache = os.path.join(TAB, "T69_excluded_offensive_ids.csv")
+    jl = os.path.join(API, "FROZEN_CONFIG_R1", "items", "items_R1.jsonl")
+    if os.path.exists(jl):
+        pat = re.compile("|".join(map(re.escape, PROFANITY)), re.I)
+        from common import results
+        r = results("A")
+        r = r[(r.run == 1) & (r.condition == "four_d_full")].set_index("item_id")
+        bad = []
+        for line in open(jl, encoding="utf-8"):
+            j = json.loads(line)
+            txt = str(j["source_clean"]) + " " + str(j["candidate_mt_clean"])
+            if j["item_id"] in r.index:
+                try:
+                    txt += " " + (json.load(open(os.path.join(API, "EXP_A_main_ablation", r.loc[j["item_id"], "raw_response_path"]), encoding="utf-8"))
+                                  .get("final_response_used_for_scoring") or "")
+                except Exception:
+                    pass
+            if pat.search(txt):
+                bad.append(j["item_id"])
+        pd.DataFrame({"item_id": sorted(bad)}).to_csv(cache, index=False)
+    return set(pd.read_csv(cache).item_id)
+
+
 def t69():
     it = items()
+    off = offensive_ids()
     W = wide("A", run=1, temperature=0.7, split="holdout")[MAIN3].dropna()
     m = W.join(it[["direction", "human_score", "system", "exact_duplicate_group"]])
     m = m[m.exact_duplicate_group.isna() | (m.exact_duplicate_group == "")]
+    m = m[~m.index.isin(off)]
     for c in MAIN3:
         m["e_" + c] = m[c] - m.human_score
     m["gain_vs_base"] = m.e_baseline_flat.abs() - m.e_four_d_full.abs()
@@ -93,7 +128,48 @@ def t69():
     T = pd.DataFrame(rows)
     write_table(T, "T69_error_case_selection", "T69：定性错误分析案例的客观选择规则与分数（HOLDOUT，实验 A 第 1 次运行；只含 ID 与分数）",
                 "数据来源：20_补充实验_API/EXP_A_main_ablation/raw_results.csv（run 1，T0.7）；人工分数同 T01",
-                "规则按顺序执行，已选条目不重复选；剔除精确重复条目；同分时取 item_id 最小者。原文、译文与模型理由只写入稿件（不进入公开仓库，WMT22 文本不再分发）。【待作者确认】案例选择与解读。")
+                "规则按顺序执行，已选条目不重复选；剔除精确重复条目；剔除原文、译文或 four_d_full 回复中含粗俗用语的条目（词表见 an_final.py:PROFANITY，ID 清单见 T69_excluded_offensive_ids.csv；FINAL_FIXES_R1b 第 4 项）；同分时取 item_id 最小者。原文、译文与模型理由只写入稿件（不进入公开仓库，WMT22 文本不再分发）。【待作者确认】案例选择与解读。")
+    return T
+
+
+# ---------------------------------------------------------------- T70
+def t70():
+    """Paired bootstrap of the difference in Spearman correlation with human_score (FINAL_FIXES_R1b item 3)."""
+    from common import API
+    H = items().human_score
+    ov = pd.read_csv(os.path.join(API, "FROZEN_CONFIG_R1", "item_lists", "GEMBA_FEWSHOT_OVERLAP_EXCLUDE.csv")).item_id.unique()
+    rows = []
+
+    def comp(scope, W, a, b):
+        m = W[[a, b]].join(H.rename("h")).dropna()
+        x, y, h = m[a].values, m[b].values, m.h.values
+        f = lambda i: stats.spearmanr(x[i], h[i])[0] - stats.spearmanr(y[i], h[i])[0]
+        v = boot(f, len(m))
+        est = f(np.arange(len(m)))
+        rows.append(dict(scope=scope, comparison=f"{a} − {b}", n=len(m), rho_a=stats.spearmanr(x, h)[0], rho_b=stats.spearmanr(y, h)[0],
+                         estimate=est, ci95_lo=np.nanpercentile(v, 2.5), ci95_hi=np.nanpercentile(v, 97.5), boot_p=boot_p(v)))
+
+    for split in ("holdout", "valid"):
+        W = wide("A", run=1, temperature=0.7, split=split)
+        for c in ("baseline_flat", "matched_length_flat"):
+            comp(f"{split.upper()} deepseek-flash T0.7 run1", W, "four_d_full", c)
+        Wq = wide("Q", run=1, temperature=0.7, split=split)
+        for c in ("baseline_flat", "matched_length_flat"):
+            comp(f"{split.upper()} qwen-plus T0.7 run1", Wq, "four_d_full", c)
+    F = wide("F", run=1, temperature=0.0, split="holdout")
+    E = wide("E", run=1, temperature=0.0, split="holdout")
+    FE = F.join(E["GEMBA-MQM"]).drop(index=[i for i in ov if i in F.index])
+    for c in ("baseline_flat", "matched_length_flat"):
+        comp("HOLDOUT deepseek-flash T0 (experiments F, E)", FE, "four_d_full", c)
+    for c in MAIN3:
+        comp("HOLDOUT deepseek-flash T0 (experiments F, E)", FE, "GEMBA-MQM", c)
+    T = pd.DataFrame(rows)
+    T["p_holm_within_scope"] = np.nan
+    for sc, g in T.groupby("scope"):
+        T.loc[g.index, "p_holm_within_scope"] = holm(g.boot_p.values)
+    write_table(T, "T70_spearman_differences", "T70：Spearman 相关差的配对 bootstrap（FINAL_FIXES_R1b 第 3 项；锁定方案之外，探索性）",
+                "数据来源：20_补充实验_API/EXP_A、EXP_Q、EXP_F、EXP_E 的 raw_results.csv（run 1）；人工分数同 T01",
+                "差值 = ρ(a) − ρ(b)，按条目配对重抽样 5,000 次、种子 42；p 为 bootstrap 双侧 p，Holm 在每个 scope 内校正。GEMBA 比较剔除 5 条 few-shot 重合条目。")
     return T
 
 
