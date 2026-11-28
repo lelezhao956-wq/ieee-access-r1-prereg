@@ -1,6 +1,6 @@
 # N12 prompt 附录（取自锁定的 FROZEN_CONFIG_R1/prompts，{SOURCE}/{TRANSLATION} 为占位符）
 
-每个条件、每个方向实际发送的消息模板。英文版（*_EN）由 Claude Code 翻译，尚待作者审定。GEMBA-MQM 取自 GEMBA a7a7eff（Apache-2.0）。
+每个条件、每个方向实际发送的消息模板。英文版（*_EN）由 Claude Code 翻译，尚待作者审定。GEMBA-MQM 取自 GEMBA a7a7eff（CC BY-SA 4.0）。
 
 ## GEMBA-MQM
 

@@ -248,7 +248,7 @@ def main():
     pd_ = os.path.join(API, "FROZEN_CONFIG_R1", "prompts")
     with open(os.path.join(OUT, "N12_PROMPT_APPENDIX.md"), "w", encoding="utf-8") as f:
         f.write("# N12 prompt 附录（取自锁定的 FROZEN_CONFIG_R1/prompts，{SOURCE}/{TRANSLATION} 为占位符）\n\n")
-        f.write("每个条件、每个方向实际发送的消息模板。英文版（*_EN）由 Claude Code 翻译，尚待作者审定。GEMBA-MQM 取自 GEMBA a7a7eff（Apache-2.0）。\n\n")
+        f.write("每个条件、每个方向实际发送的消息模板。英文版（*_EN）由 Claude Code 翻译，尚待作者审定。GEMBA-MQM 取自 GEMBA a7a7eff（CC BY-SA 4.0）。\n\n")
         for p in sorted(glob.glob(os.path.join(pd_, "*.json"))):
             j = json.load(open(p, encoding="utf-8"))
             f.write(f"## {os.path.basename(p)[:-5]}\n\n")
