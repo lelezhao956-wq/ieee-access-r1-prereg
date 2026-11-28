@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1090",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "203db0a49c0f5a2e0d052466ee6f36e4935f619cbd1f1ffc8dd46685a43f980e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ee26d851ccb38127c42ecee1b3c24132331b201cdc77a6501f1f9551edcc7789",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:59:05.231+00:00",
+  "response_received_utc": "2026-11-27T22:59:06.664+00:00",
+  "first_request_sent_utc": "2026-11-27T22:59:05.231+00:00",
+  "latency_seconds": 1.433,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:59:05.231+00:00",
+    "received_utc": "2026-11-27T22:59:06.664+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.433,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "246df8f7-efd7-4d2d-a21e-3c10fadca71d",
+   "object": "chat.completion",
+   "created": 1795820345,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译：将作者'彭懿'误作年龄（'by 3-6 year old Peng Yi'），'博洛尼亚获奖'误为'Bologna won the award'，丢失'精装插图'的修饰关系，整体语义支离破碎。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未按源文信息结构组织译文，关键成分（作者、适读年龄、获奖主体）错位或丢失，导致语义混乱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"'彭懿'是知名作者而非年龄，'博洛尼亚获奖'指绘本获奖而非城市获奖，译文未做任何文化背景调整，造成严重误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文不符合童书出版领域的专业表达，'Relay Press Genuine'等生硬直译无法在目标语境中传达正版授权信息。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 267,
+    "total_tokens": 863,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 468
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译：将作者'彭懿'误作年龄（'by 3-6 year old Peng Yi'），'博洛尼亚获奖'误为'Bologna won the award'，丢失'精装插图'的修饰关系，整体语义支离破碎。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未按源文信息结构组织译文，关键成分（作者、适读年龄、获奖主体）错位或丢失，导致语义混乱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"'彭懿'是知名作者而非年龄，'博洛尼亚获奖'指绘本获奖而非城市获奖，译文未做任何文化背景调整，造成严重误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文不符合童书出版领域的专业表达，'Relay Press Genuine'等生硬直译无法在目标语境中传达正版授权信息。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译：将作者'彭懿'误作年龄（'by 3-6 year old Peng Yi'），'博洛尼亚获奖'误为'Bologna won the award'，丢失'精装插图'的修饰关系，整体语义支离破碎。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未按源文信息结构组织译文，关键成分（作者、适读年龄、获奖主体）错位或丢失，导致语义混乱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"'彭懿'是知名作者而非年龄，'博洛尼亚获奖'指绘本获奖而非城市获奖，译文未做任何文化背景调整，造成严重误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文不符合童书出版领域的专业表达，'Relay Press Genuine'等生硬直译无法在目标语境中传达正版授权信息。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00153856,
+ "api_key_env_var": "LLM_API_KEY"
+}

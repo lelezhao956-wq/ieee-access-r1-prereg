@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1398",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "475ed4585fe773e8ae609e44267b551a6bc805849997f20f79bdcde191e649c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ac9e0002a01bdbc64c4bcc34f74b8ae573247440528ccfb40b015348c78a1ffb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:09.888+00:00",
+  "response_received_utc": "2026-11-27T22:15:18.997+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:09.888+00:00",
+  "latency_seconds": 9.11,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:09.888+00:00",
+    "received_utc": "2026-11-27T22:15:18.997+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.11,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息（7天退换货、质量问题及发错数量由店铺承担运费），但'due to... problems'结构在英语中易被理解为原因状语从句，暗示退换货本身是由这些问题导致的，而原文是条件限定（仅在发生此类问题时才免运费），语义逻辑稍有偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和指令性语序，未添加、删减或错置关键要素（如时间范围、责任主体、适用情形），仅在连接逻辑上略欠自然，属局部表达优化问题而非路由错误。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用符合英语电商场景的常规表述（'7-day return and exchange service', 'bears the freight'），无中式直译痕迹，术语选择（如'freight'虽偏正式但可接受；更常用'round-trip shipping cost'但非错误），文化适配得当。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于国际电商平台语境下整体合理，但'wrong quantity'略显生硬（native speakers更常说'incorrect quantity'或'shipped wrong quantity'），且未明确'7-day'指‘自收货起’这一隐含前提，语境锚定接近但未达最自然程度。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817710,
+   "id": "chatcmpl-455c4e01-5ae5-9f28-a951-2538a1b8cdc5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 702,
+    "total_tokens": 1054
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息（7天退换货、质量问题及发错数量由店铺承担运费），但'due to... problems'结构在英语中易被理解为原因状语从句，暗示退换货本身是由这些问题导致的，而原文是条件限定（仅在发生此类问题时才免运费），语义逻辑稍有偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和指令性语序，未添加、删减或错置关键要素（如时间范围、责任主体、适用情形），仅在连接逻辑上略欠自然，属局部表达优化问题而非路由错误。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用符合英语电商场景的常规表述（'7-day return and exchange service', 'bears the freight'），无中式直译痕迹，术语选择（如'freight'虽偏正式但可接受；更常用'round-trip shipping cost'但非错误），文化适配得当。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于国际电商平台语境下整体合理，但'wrong quantity'略显生硬（native speakers更常说'incorrect quantity'或'shipped wrong quantity'），且未明确'7-day'指‘自收货起’这一隐含前提，语境锚定接近但未达最自然程度。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息（7天退换货、质量问题及发错数量由店铺承担运费），但'due to... problems'结构在英语中易被理解为原因状语从句，暗示退换货本身是由这些问题导致的，而原文是条件限定（仅在发生此类问题时才免运费），语义逻辑稍有偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和指令性语序，未添加、删减或错置关键要素（如时间范围、责任主体、适用情形），仅在连接逻辑上略欠自然，属局部表达优化问题而非路由错误。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用符合英语电商场景的常规表述（'7-day return and exchange service', 'bears the freight'），无中式直译痕迹，术语选择（如'freight'虽偏正式但可接受；更常用'round-trip shipping cost'但非错误），文化适配得当。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于国际电商平台语境下整体合理，但'wrong quantity'略显生硬（native speakers更常说'incorrect quantity'或'shipped wrong quantity'），且未明确'7-day'指‘自收货起’这一隐含前提，语境锚定接近但未达最自然程度。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012656,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1554",
+ "condition": "filler_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b4fcf8addaf19f879e4e5166dd5180460a15bfb2f2b97ce4f9d357c0a789de26"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f377417e71dde84e0b1ac0d3c2d83eceef73d2ee1a9f7a371f321087ffb8f509",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:03.643+00:00",
+  "response_received_utc": "2026-11-27T22:57:05.650+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:03.643+00:00",
+  "latency_seconds": 2.007,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:03.643+00:00",
+    "received_utc": "2026-11-27T22:57:05.650+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.007,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "43457db3-a621-41fb-8357-d6e58f2ea337",
+   "object": "chat.completion",
+   "created": 1795820223,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'One of them'，并将强调重点从'虾饺只有一个'转移到'其中一个'，导致语义焦点偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键信息'虾饺就一个'被误译为'only one shrimp dumpling'但添加了'One of them'造成指代不明，属于误译和语义偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'虾饺'译为'shrimp dumpling'基本可接受，但未考虑目标文化对中式点心的认知差异，且'13元'直接保留未做货币说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'One of them'，破坏了原文感叹语境中'13元虾饺只有一个'的惊讶重点，指代不清影响理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 233,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 650
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'One of them'，并将强调重点从'虾饺只有一个'转移到'其中一个'，导致语义焦点偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键信息'虾饺就一个'被误译为'only one shrimp dumpling'但添加了'One of them'造成指代不明，属于误译和语义偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'虾饺'译为'shrimp dumpling'基本可接受，但未考虑目标文化对中式点心的认知差异，且'13元'直接保留未做货币说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'One of them'，破坏了原文感叹语境中'13元虾饺只有一个'的惊讶重点，指代不清影响理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'One of them'，并将强调重点从'虾饺只有一个'转移到'其中一个'，导致语义焦点偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键信息'虾饺就一个'被误译为'only one shrimp dumpling'但添加了'One of them'造成指代不明，属于误译和语义偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'虾饺'译为'shrimp dumpling'基本可接受，但未考虑目标文化对中式点心的认知差异，且'13元'直接保留未做货币说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'One of them'，破坏了原文感叹语境中'13元虾饺只有一个'的惊讶重点，指代不清影响理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001582,
+ "api_key_env_var": "LLM_API_KEY"
+}

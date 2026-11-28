@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0031",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d934ef526104713d56ce7724434a92a786095b47bb31deb3d26b2e65a491e039"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c8335dca78b1aea650e528b19e218d47b3b593107ed444adff9096d32103eca4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:16.770+00:00",
+  "response_received_utc": "2026-11-27T22:35:18.836+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:16.770+00:00",
+  "latency_seconds": 2.066,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:16.770+00:00",
+    "received_utc": "2026-11-27T22:35:18.836+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.066,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ef4728a8-ceba-421a-95d5-8f8f78630fd5",
+   "object": "chat.completion",
+   "created": 1795818916,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"多处严重误译：'capped by'误作'被...封盖'，'captivating try'误作'迷人的尝试'，'showed his class'误作'展示他的班级'，'one-way traffic'误作'单向交通'，导致核心语义完全扭曲。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'try'（达阵）、'class'（水准/风采）、'one-way traffic'（一边倒）均按字面硬译，未做任何语境化处理，译文不可理解。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"橄榄球术语和体育惯用表达完全未本地化，'班级''单向交通'等译法在目标文化中毫无对应，造成理解障碍。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"未识别体育报道文体，缺乏术语与背景适配，译文既不符合中文体育新闻语域，也无法帮助读者理解比赛细节。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 252,
+    "total_tokens": 880,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 244
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"多处严重误译：'capped by'误作'被...封盖'，'captivating try'误作'迷人的尝试'，'showed his class'误作'展示他的班级'，'one-way traffic'误作'单向交通'，导致核心语义完全扭曲。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'try'（达阵）、'class'（水准/风采）、'one-way traffic'（一边倒）均按字面硬译，未做任何语境化处理，译文不可理解。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"橄榄球术语和体育惯用表达完全未本地化，'班级''单向交通'等译法在目标文化中毫无对应，造成理解障碍。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"未识别体育报道文体，缺乏术语与背景适配，译文既不符合中文体育新闻语域，也无法帮助读者理解比赛细节。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"多处严重误译：'capped by'误作'被...封盖'，'captivating try'误作'迷人的尝试'，'showed his class'误作'展示他的班级'，'one-way traffic'误作'单向交通'，导致核心语义完全扭曲。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'try'（达阵）、'class'（水准/风采）、'one-way traffic'（一边倒）均按字面硬译，未做任何语境化处理，译文不可理解。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"橄榄球术语和体育惯用表达完全未本地化，'班级''单向交通'等译法在目标文化中毫无对应，造成理解障碍。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"未识别体育报道文体，缺乏术语与背景适配，译文既不符合中文体育新闻语域，也无法帮助读者理解比赛细节。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00125968,
+ "api_key_env_var": "LLM_API_KEY"
+}

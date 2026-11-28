@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "B",
+ "provider": "deepseek",
+ "item_id": "S0686",
+ "condition": "matched_length_flat",
+ "run": 3,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "407043634c34353b0eda7fa58f2c67b9895be32044d0e3519e27bba84710dcab"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "14551505f9a3aeaf94e844b0c3e4b3a235b5b9a3a1207ca2da64e6d648a1732a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:05:17.673+00:00",
+  "response_received_utc": "2026-11-27T23:05:19.762+00:00",
+  "first_request_sent_utc": "2026-11-27T23:05:17.673+00:00",
+  "latency_seconds": 2.09,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:05:17.673+00:00",
+    "received_utc": "2026-11-27T23:05:19.762+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.09,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "24028d78-04c7-4101-a148-0fff41933807",
+   "object": "chat.completion",
+   "created": 1795820717,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'rider'指骑手/配送员，译文误译为'乘客'，且'picking it up'的宾语指代在译文中丢失，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确传达了'尽快送达'的核心指令意图，整体任务路由基本正确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'rider'译为'乘客'反映了对配送场景中骑手角色的文化认知偏差，但'送达'一词体现了本地化配送语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将配送骑手误作乘客，且'it'的指代对象在译文中缺失，语境锚定出现明显错位。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 207,
+    "total_tokens": 841,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 250
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'rider'指骑手/配送员，译文误译为'乘客'，且'picking it up'的宾语指代在译文中丢失，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确传达了'尽快送达'的核心指令意图，整体任务路由基本正确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'rider'译为'乘客'反映了对配送场景中骑手角色的文化认知偏差，但'送达'一词体现了本地化配送语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将配送骑手误作乘客，且'it'的指代对象在译文中缺失，语境锚定出现明显错位。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'rider'指骑手/配送员，译文误译为'乘客'，且'picking it up'的宾语指代在译文中丢失，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确传达了'尽快送达'的核心指令意图，整体任务路由基本正确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'rider'译为'乘客'反映了对配送场景中骑手角色的文化认知偏差，但'送达'一词体现了本地化配送语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将配送骑手误作乘客，且'it'的指代对象在译文中缺失，语境锚定出现明显错位。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00108568,
+ "api_key_env_var": "LLM_API_KEY"
+}

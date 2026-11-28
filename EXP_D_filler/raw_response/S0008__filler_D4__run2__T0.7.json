@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0008",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fad8f2835bd480c8bab0f02b70c4ef405ad8c0565f9c1f8c2c9efd2d318ffc1a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ba7ab89016422f12864945355e0fa225f52edbb9d27b81f286663210e00dcbff",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:06.613+00:00",
+  "response_received_utc": "2026-11-27T21:57:09.824+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:06.613+00:00",
+  "latency_seconds": 3.211,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:06.613+00:00",
+    "received_utc": "2026-11-27T21:57:09.824+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.211,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "752fc318-4993-4e19-a1c7-5d5d9dfae786",
+   "object": "chat.completion",
+   "created": 1795816626,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：将“Worf and Data”未翻译且并列连词误作“and”，剧名拼写错误（“World”应为“Worlds”），且“从航天飞机内部可以看到航天飞机的发射”与源文“but the shuttle launch was seen from inside the shuttle”含义相反，源文指发射画面是从航天飞机内部视角看到的，译文却表达成从内部能看到发射，造成语义歧义和信息扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“shuttle”译为“航天飞机”在星际迷航语境下不准确（应为穿梭机），人名未译，剧名错误，且“从主穿梭舱发射航天飞机”结构生硬，整体准确传达源文含义的能力较差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别《星际迷航》专有名词（Worf、Data、shuttle）的文化背景，剧名翻译不规范，目标文化读者难以获得正确的背景知识，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后可见译文在专名、术语和关键句意上均有偏差，整体印象与源文不符，未能准确锚定上下文。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 693,
+    "completion_tokens": 314,
+    "total_tokens": 1007,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 437
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：将“Worf and Data”未翻译且并列连词误作“and”，剧名拼写错误（“World”应为“Worlds”），且“从航天飞机内部可以看到航天飞机的发射”与源文“but the shuttle launch was seen from inside the shuttle”含义相反，源文指发射画面是从航天飞机内部视角看到的，译文却表达成从内部能看到发射，造成语义歧义和信息扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“shuttle”译为“航天飞机”在星际迷航语境下不准确（应为穿梭机），人名未译，剧名错误，且“从主穿梭舱发射航天飞机”结构生硬，整体准确传达源文含义的能力较差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别《星际迷航》专有名词（Worf、Data、shuttle）的文化背景，剧名翻译不规范，目标文化读者难以获得正确的背景知识，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后可见译文在专名、术语和关键句意上均有偏差，整体印象与源文不符，未能准确锚定上下文。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：将“Worf and Data”未翻译且并列连词误作“and”，剧名拼写错误（“World”应为“Worlds”），且“从航天飞机内部可以看到航天飞机的发射”与源文“but the shuttle launch was seen from inside the shuttle”含义相反，源文指发射画面是从航天飞机内部视角看到的，译文却表达成从内部能看到发射，造成语义歧义和信息扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“shuttle”译为“航天飞机”在星际迷航语境下不准确（应为穿梭机），人名未译，剧名错误，且“从主穿梭舱发射航天飞机”结构生硬，整体准确传达源文含义的能力较差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别《星际迷航》专有名词（Worf、Data、shuttle）的文化背景，剧名翻译不规范，目标文化读者难以获得正确的背景知识，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后可见译文在专名、术语和关键句意上均有偏差，整体印象与源文不符，未能准确锚定上下文。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169812,
+ "api_key_env_var": "LLM_API_KEY"
+}

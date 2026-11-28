@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0175",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fb554aa094c7fa39e8ecf07eaf106fe9fdcf0d5c2e9ced671eb21742eeb68c9e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7cb9124e79b86e3938c883481f891201e24270c7d74c94831d9172b03f4bfdfc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:10.958+00:00",
+  "response_received_utc": "2026-11-27T22:23:22.545+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:10.958+00:00",
+  "latency_seconds": 11.587,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:10.958+00:00",
+    "received_utc": "2026-11-27T22:23:22.545+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.587,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（讽刺性重复强调‘我并未那样离开’却仍被指责）扭曲为不合逻辑的‘以我没有碍事的方式’，完全丢失源文的语义悖论、反讽语气和逻辑张力；'in the way' 被错误解读为‘碍事’而非此处指代具体方式/路径，且嵌套从句结构坍塌导致语义归因断裂\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'in the way' 未标注其在此处为回指性空位（anaphoric placeholder），译作‘碍事’属典型一词多义误判；语法上将嵌套宾语从句 'in the way that I didn't leave in the way' 简化为无逻辑主谓关系的偏正短语，造成结构性失真；整体未遵循分阶段分析路径，直接产出不可解译文\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文依赖英语口语中通过冗余重复制造荒诞谴责效果的修辞惯例（类似‘because I didn’t do X the way I didn’t do X’），而译文未识别该文化语用特征，亦未采用中文对应反讽策略（如‘你没那样走，偏要怪你那样走’类仿拟），反而强加目标语中不存在的文化预设（‘碍事’），违背中文责备语境的常规逻辑\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离口语叙事语境，未适配文学性对话中常见的非理性指控风格；未体现人物关系张力与情绪失控特征，也未为中文读者提供任何语境线索来理解该悖论式指责的戏剧效果，完全不符合叙事文本的语境锚定要求\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818191,
+   "id": "chatcmpl-426eee82-e628-9f2a-aa39-15bc50797d66",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 465,
+    "prompt_tokens": 727,
+    "total_tokens": 1192
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（讽刺性重复强调‘我并未那样离开’却仍被指责）扭曲为不合逻辑的‘以我没有碍事的方式’，完全丢失源文的语义悖论、反讽语气和逻辑张力；'in the way' 被错误解读为‘碍事’而非此处指代具体方式/路径，且嵌套从句结构坍塌导致语义归因断裂\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'in the way' 未标注其在此处为回指性空位（anaphoric placeholder），译作‘碍事’属典型一词多义误判；语法上将嵌套宾语从句 'in the way that I didn't leave in the way' 简化为无逻辑主谓关系的偏正短语，造成结构性失真；整体未遵循分阶段分析路径，直接产出不可解译文\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文依赖英语口语中通过冗余重复制造荒诞谴责效果的修辞惯例（类似‘because I didn’t do X the way I didn’t do X’），而译文未识别该文化语用特征，亦未采用中文对应反讽策略（如‘你没那样走，偏要怪你那样走’类仿拟），反而强加目标语中不存在的文化预设（‘碍事’），违背中文责备语境的常规逻辑\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离口语叙事语境，未适配文学性对话中常见的非理性指控风格；未体现人物关系张力与情绪失控特征，也未为中文读者提供任何语境线索来理解该悖论式指责的戏剧效果，完全不符合叙事文本的语境锚定要求\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（讽刺性重复强调‘我并未那样离开’却仍被指责）扭曲为不合逻辑的‘以我没有碍事的方式’，完全丢失源文的语义悖论、反讽语气和逻辑张力；'in the way' 被错误解读为‘碍事’而非此处指代具体方式/路径，且嵌套从句结构坍塌导致语义归因断裂\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'in the way' 未标注其在此处为回指性空位（anaphoric placeholder），译作‘碍事’属典型一词多义误判；语法上将嵌套宾语从句 'in the way that I didn't leave in the way' 简化为无逻辑主谓关系的偏正短语，造成结构性失真；整体未遵循分阶段分析路径，直接产出不可解译文\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文依赖英语口语中通过冗余重复制造荒诞谴责效果的修辞惯例（类似‘because I didn’t do X the way I didn’t do X’），而译文未识别该文化语用特征，亦未采用中文对应反讽策略（如‘你没那样走，偏要怪你那样走’类仿拟），反而强加目标语中不存在的文化预设（‘碍事’），违背中文责备语境的常规逻辑\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离口语叙事语境，未适配文学性对话中常见的非理性指控风格；未体现人物关系张力与情绪失控特征，也未为中文读者提供任何语境线索来理解该悖论式指责的戏剧效果，完全不符合叙事文本的语境锚定要求\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015116,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

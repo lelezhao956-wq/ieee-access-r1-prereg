@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1531",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ca111a775cc78d59924f3ae9b23e962b8f2529be08b7d986afa7ade4cf1acc2d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "18e11c6b13c144198d2825ce484e0ad6249c3b7fd69dd1c2f0b50be8f12468d9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:24.671+00:00",
+  "response_received_utc": "2026-11-27T22:15:35.583+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:24.671+00:00",
+  "latency_seconds": 10.912,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:24.671+00:00",
+    "received_utc": "2026-11-27T22:15:35.583+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.912,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'pass into the solvent'错误地将'通入'理解为‘使液体进入溶剂’，正确应为‘通入（芯片通道中）’；'the solvent that reacts chemically with the PC'语法不当且语义模糊，未体现‘与PC发生化学反应的溶剂’这一泛指禁令；缺少‘请勿使用’的强制语气和专业警示属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘微流控芯片上盖板’译为‘upper cover of the microfluidic chip’基本正确，但‘PC材质’应译为‘polycarbonate (PC)’以符合技术文档惯例；核心动词‘通入’被误译为‘pass into’（物理进入溶剂），实为‘introduce/flow through the chip’；句式断裂导致逻辑主语混乱，未体现‘禁止向芯片通入此类溶剂’的完整指令结构。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语或地域性表达，属通用技术安全提示；英语译文虽不准确，但采用祈使句结构（Please do not…）符合目标文化中设备安全警告的常规表达范式，仅因术语和动词错误削弱了规范性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符微流控领域专业语境：‘PC’未展开为‘polycarbonate’，违反工程文档首次出现缩写的规范；‘pass into the solvent’违背流体操控基本概念（溶剂是被通入的对象，而非容器），易引发操作误解；未采用行业惯用警示句式如‘Avoid introducing solvents that degrade polycarbonate’或‘Do not expose the PC cover to...’。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817725,
+   "id": "chatcmpl-61f4c757-8522-9467-acdd-26b4362bb565",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 433,
+    "prompt_tokens": 729,
+    "total_tokens": 1162
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'pass into the solvent'错误地将'通入'理解为‘使液体进入溶剂’，正确应为‘通入（芯片通道中）’；'the solvent that reacts chemically with the PC'语法不当且语义模糊，未体现‘与PC发生化学反应的溶剂’这一泛指禁令；缺少‘请勿使用’的强制语气和专业警示属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘微流控芯片上盖板’译为‘upper cover of the microfluidic chip’基本正确，但‘PC材质’应译为‘polycarbonate (PC)’以符合技术文档惯例；核心动词‘通入’被误译为‘pass into’（物理进入溶剂），实为‘introduce/flow through the chip’；句式断裂导致逻辑主语混乱，未体现‘禁止向芯片通入此类溶剂’的完整指令结构。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语或地域性表达，属通用技术安全提示；英语译文虽不准确，但采用祈使句结构（Please do not…）符合目标文化中设备安全警告的常规表达范式，仅因术语和动词错误削弱了规范性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符微流控领域专业语境：‘PC’未展开为‘polycarbonate’，违反工程文档首次出现缩写的规范；‘pass into the solvent’违背流体操控基本概念（溶剂是被通入的对象，而非容器），易引发操作误解；未采用行业惯用警示句式如‘Avoid introducing solvents that degrade polycarbonate’或‘Do not expose the PC cover to...’。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'pass into the solvent'错误地将'通入'理解为‘使液体进入溶剂’，正确应为‘通入（芯片通道中）’；'the solvent that reacts chemically with the PC'语法不当且语义模糊，未体现‘与PC发生化学反应的溶剂’这一泛指禁令；缺少‘请勿使用’的强制语气和专业警示属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘微流控芯片上盖板’译为‘upper cover of the microfluidic chip’基本正确，但‘PC材质’应译为‘polycarbonate (PC)’以符合技术文档惯例；核心动词‘通入’被误译为‘pass into’（物理进入溶剂），实为‘introduce/flow through the chip’；句式断裂导致逻辑主语混乱，未体现‘禁止向芯片通入此类溶剂’的完整指令结构。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语或地域性表达，属通用技术安全提示；英语译文虽不准确，但采用祈使句结构（Please do not…）符合目标文化中设备安全警告的常规表达范式，仅因术语和动词错误削弱了规范性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符微流控领域专业语境：‘PC’未展开为‘polycarbonate’，违反工程文档首次出现缩写的规范；‘pass into the solvent’违背流体操控基本概念（溶剂是被通入的对象，而非容器），易引发操作误解；未采用行业惯用警示句式如‘Avoid introducing solvents that degrade polycarbonate’或‘Do not expose the PC cover to...’。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014492,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

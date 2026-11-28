@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0013",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6a1223b9633b9d0420dd9c394f340e1eaf4ec074f967bb66697a45e4c7b2ea56"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c861a20c8eb1addc146842721b156a29b37903a4f713bd061d77a63f2983e92f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:26.789+00:00",
+  "response_received_utc": "2026-11-27T21:35:35.467+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:26.789+00:00",
+  "latency_seconds": 8.678,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:26.789+00:00",
+    "received_utc": "2026-11-27T21:35:35.467+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.678,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，语法混乱、逻辑断裂，如‘提供一个30天退款政策的项目’错误理解‘refund policy for items’，‘收到的原始条件，他们被运到’完全无法对应‘received back in the original condition they were shipped in’，关键条件（原包装、未被篡改）虽字面出现但语序错乱、语义失焦。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的信息结构和逻辑顺序，将并列条件（原状、原包装、未篡改）堆砌为无主句碎片，缺乏连接词与主谓框架，未能准确路由源文各成分至恰当中文表达单元。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘30天退款政策’是中文电商常见表述，符合本地消费者认知；‘原包装’‘未被篡改’等概念在中文售后语境中可直接对应，无文化错位或需本地化适配的禁忌/歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商客服文本的实际语境，未体现正式、清晰、用户友好的服务声明语气，反而呈现生硬直译导致的歧义与不专业感，无法支撑用户准确理解权利与义务。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815327,
+   "id": "chatcmpl-b8714b59-be2a-9503-815c-f4281c451dd3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 720,
+    "total_tokens": 1050
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，语法混乱、逻辑断裂，如‘提供一个30天退款政策的项目’错误理解‘refund policy for items’，‘收到的原始条件，他们被运到’完全无法对应‘received back in the original condition they were shipped in’，关键条件（原包装、未被篡改）虽字面出现但语序错乱、语义失焦。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的信息结构和逻辑顺序，将并列条件（原状、原包装、未篡改）堆砌为无主句碎片，缺乏连接词与主谓框架，未能准确路由源文各成分至恰当中文表达单元。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘30天退款政策’是中文电商常见表述，符合本地消费者认知；‘原包装’‘未被篡改’等概念在中文售后语境中可直接对应，无文化错位或需本地化适配的禁忌/歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商客服文本的实际语境，未体现正式、清晰、用户友好的服务声明语气，反而呈现生硬直译导致的歧义与不专业感，无法支撑用户准确理解权利与义务。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，语法混乱、逻辑断裂，如‘提供一个30天退款政策的项目’错误理解‘refund policy for items’，‘收到的原始条件，他们被运到’完全无法对应‘received back in the original condition they were shipped in’，关键条件（原包装、未被篡改）虽字面出现但语序错乱、语义失焦。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的信息结构和逻辑顺序，将并列条件（原状、原包装、未篡改）堆砌为无主句碎片，缺乏连接词与主谓框架，未能准确路由源文各成分至恰当中文表达单元。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘30天退款政策’是中文电商常见表述，符合本地消费者认知；‘原包装’‘未被篡改’等概念在中文售后语境中可直接对应，无文化错位或需本地化适配的禁忌/歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商客服文本的实际语境，未体现正式、清晰、用户友好的服务声明语气，反而呈现生硬直译导致的歧义与不专业感，无法支撑用户准确理解权利与义务。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

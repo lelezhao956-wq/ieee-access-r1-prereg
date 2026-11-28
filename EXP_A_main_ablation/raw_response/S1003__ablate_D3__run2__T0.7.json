@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1003",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "252e469cdfa9514099b029a2f7ba67e7dadd36a0955a84b8a991f05cc7455df0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e31d51e9d342635d8a78dfcb5bf4562369b815d100a18fe9edb8517c9b25c825",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:19.506+00:00",
+  "response_received_utc": "2026-11-27T21:44:22.071+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:19.506+00:00",
+  "latency_seconds": 2.565,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:19.506+00:00",
+    "received_utc": "2026-11-27T21:44:22.071+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.565,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "53167c43-3cf6-4efb-82b8-869497328563",
+   "object": "chat.completion",
+   "created": 1795815859,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键误译（如“青年党员”译为“youngKA members”、“跟党走”译为“follow the party chronicles”）和语义丢失（如“殷殷寄语”情感弱化、“青春奉献”误为“curved advice”），导致核心意义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“两个确立”直译而未加解释，“文化企业如何把握导向”误译为“guide the development”，且语法混乱（如“youngKA members”、“with槛 curved advice”）造成理解障碍。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"政治文化负载词“两个确立”、“跟党走”等处理生硬或错误，缺乏必要的背景说明，目标读者难以理解其内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配政治文献的正式语体，多处表述（如“eloquently expresses the advice”）风格不当，且存在乱码和语法错误，不符合专业领域语境要求。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 756,
+    "completion_tokens": 261,
+    "total_tokens": 1017,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 756
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键误译（如“青年党员”译为“youngKA members”、“跟党走”译为“follow the party chronicles”）和语义丢失（如“殷殷寄语”情感弱化、“青春奉献”误为“curved advice”），导致核心意义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“两个确立”直译而未加解释，“文化企业如何把握导向”误译为“guide the development”，且语法混乱（如“youngKA members”、“with槛 curved advice”）造成理解障碍。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"政治文化负载词“两个确立”、“跟党走”等处理生硬或错误，缺乏必要的背景说明，目标读者难以理解其内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配政治文献的正式语体，多处表述（如“eloquently expresses the advice”）风格不当，且存在乱码和语法错误，不符合专业领域语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键误译（如“青年党员”译为“youngKA members”、“跟党走”译为“follow the party chronicles”）和语义丢失（如“殷殷寄语”情感弱化、“青春奉献”误为“curved advice”），导致核心意义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“两个确立”直译而未加解释，“文化企业如何把握导向”误译为“guide the development”，且语法混乱（如“youngKA members”、“with槛 curved advice”）造成理解障碍。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"政治文化负载词“两个确立”、“跟党走”等处理生硬或错误，缺乏必要的背景说明，目标读者难以理解其内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配政治文献的正式语体，多处表述（如“eloquently expresses the advice”）风格不当，且存在乱码和语法错误，不符合专业领域语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018,
+ "api_key_env_var": "LLM_API_KEY"
+}

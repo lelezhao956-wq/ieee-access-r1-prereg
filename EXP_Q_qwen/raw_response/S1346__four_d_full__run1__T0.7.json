@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1346",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3cd1ce90dc2dba5c7918f1072e135248f71113bf45a1014344b107da12bb171d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2463ed81e0cfc5bc9ccc888f30a6a133e13e8cb42375bb124898cd8f6d97698b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:45.642+00:00",
+  "response_received_utc": "2026-11-27T22:28:55.957+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:45.642+00:00",
+  "latency_seconds": 10.314,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:45.642+00:00",
+    "received_utc": "2026-11-27T22:28:55.957+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.314,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文‘等’字所隐含的轻蔑/不耐烦语气，且‘etc’生硬直译，未传达口语中省略列举的随意感；‘#PRS_ORG#’位置保留但缺乏上下文说明，易致指代模糊；‘so I don't need to be here’弱化了源文中‘用不着在这儿’的强烈否定与情感排斥。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘我自己都可以…用不着…’译为‘I can…myself, so I don't need…’基本准确；语法结构清晰，但‘etc’属错误类型（误译+语义冗余），段落结构简洁传达主干逻辑，整体符合提示路由的分阶段评估要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘etc’是典型学术/列表式表达，与中文口语‘等’所承载的不耐烦、讽刺语气严重错配；英语母语者更倾向用‘waiting around here for #PRS_ORG#’或‘stuck here with #PRS_ORG#’等文化适配表达来传递情绪，当前译法未做跨文化语用调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配口语语境风格——源文是日常抱怨，而‘I can go out to buy food myself’过于中性正式；‘#PRS_ORG#’作为占位符未加注说明，影响专业任务中的可操作性；未提供足够语境锚点（如暗示说话人可能在单位/机构门口等待）以支撑理解。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818526,
+   "id": "chatcmpl-11925e2f-812e-9ab7-b156-a3b990b58304",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 406,
+    "prompt_tokens": 719,
+    "total_tokens": 1125
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文‘等’字所隐含的轻蔑/不耐烦语气，且‘etc’生硬直译，未传达口语中省略列举的随意感；‘#PRS_ORG#’位置保留但缺乏上下文说明，易致指代模糊；‘so I don't need to be here’弱化了源文中‘用不着在这儿’的强烈否定与情感排斥。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘我自己都可以…用不着…’译为‘I can…myself, so I don't need…’基本准确；语法结构清晰，但‘etc’属错误类型（误译+语义冗余），段落结构简洁传达主干逻辑，整体符合提示路由的分阶段评估要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘etc’是典型学术/列表式表达，与中文口语‘等’所承载的不耐烦、讽刺语气严重错配；英语母语者更倾向用‘waiting around here for #PRS_ORG#’或‘stuck here with #PRS_ORG#’等文化适配表达来传递情绪，当前译法未做跨文化语用调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配口语语境风格——源文是日常抱怨，而‘I can go out to buy food myself’过于中性正式；‘#PRS_ORG#’作为占位符未加注说明，影响专业任务中的可操作性；未提供足够语境锚点（如暗示说话人可能在单位/机构门口等待）以支撑理解。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文‘等’字所隐含的轻蔑/不耐烦语气，且‘etc’生硬直译，未传达口语中省略列举的随意感；‘#PRS_ORG#’位置保留但缺乏上下文说明，易致指代模糊；‘so I don't need to be here’弱化了源文中‘用不着在这儿’的强烈否定与情感排斥。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘我自己都可以…用不着…’译为‘I can…myself, so I don't need…’基本准确；语法结构清晰，但‘etc’属错误类型（误译+语义冗余），段落结构简洁传达主干逻辑，整体符合提示路由的分阶段评估要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘etc’是典型学术/列表式表达，与中文口语‘等’所承载的不耐烦、讽刺语气严重错配；英语母语者更倾向用‘waiting around here for #PRS_ORG#’或‘stuck here with #PRS_ORG#’等文化适配表达来传递情绪，当前译法未做跨文化语用调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配口语语境风格——源文是日常抱怨，而‘I can go out to buy food myself’过于中性正式；‘#PRS_ORG#’作为占位符未加注说明，影响专业任务中的可操作性；未提供足够语境锚点（如暗示说话人可能在单位/机构门口等待）以支撑理解。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

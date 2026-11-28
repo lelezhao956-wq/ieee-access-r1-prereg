@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0686",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fc4f4e21de1520779f32536a58b9a25e023836080b33ee83f8a4e2854817946b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d48a3fc8559df0e5326ac08afa1ee84930ae78706bade3f48fd2678f563bea3d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:48.055+00:00",
+  "response_received_utc": "2026-11-27T21:53:55.717+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:48.055+00:00",
+  "latency_seconds": 7.662,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:48.055+00:00",
+    "received_utc": "2026-11-27T21:53:55.717+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.662,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rider'被错译为'乘客'（应为'骑手/配送员'），'delivery'误作名词'送达'而非动词'配送'，且'will delivery'语法错误未被纠正，导致语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'ride'（此处指外卖/快递骑手）完全误译；语法层面未处理源文动词时态与拼写错误（'will delivery'→'will deliver'），准确性崩塌；段落结构虽简洁但掩盖了核心语义错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'骑手'作为中国本地化术语已广泛接受，但译者误用'乘客'暴露对O2O物流文化语境缺乏认知；未体现中文电商场景中'rider'特指末端配送人员的文化映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配物流/外卖专业语境，'乘客'违背行业常识；中文表达不符合平台订单通知等真实应用场景的语言规范，缺乏领域一致性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816429,
+   "id": "chatcmpl-89dfc946-0506-9df3-82b5-a07c711b3818",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 287,
+    "prompt_tokens": 697,
+    "total_tokens": 984
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rider'被错译为'乘客'（应为'骑手/配送员'），'delivery'误作名词'送达'而非动词'配送'，且'will delivery'语法错误未被纠正，导致语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'ride'（此处指外卖/快递骑手）完全误译；语法层面未处理源文动词时态与拼写错误（'will delivery'→'will deliver'），准确性崩塌；段落结构虽简洁但掩盖了核心语义错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'骑手'作为中国本地化术语已广泛接受，但译者误用'乘客'暴露对O2O物流文化语境缺乏认知；未体现中文电商场景中'rider'特指末端配送人员的文化映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配物流/外卖专业语境，'乘客'违背行业常识；中文表达不符合平台订单通知等真实应用场景的语言规范，缺乏领域一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rider'被错译为'乘客'（应为'骑手/配送员'），'delivery'误作名词'送达'而非动词'配送'，且'will delivery'语法错误未被纠正，导致语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'ride'（此处指外卖/快递骑手）完全误译；语法层面未处理源文动词时态与拼写错误（'will delivery'→'will deliver'），准确性崩塌；段落结构虽简洁但掩盖了核心语义错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'骑手'作为中国本地化术语已广泛接受，但译者误用'乘客'暴露对O2O物流文化语境缺乏认知；未体现中文电商场景中'rider'特指末端配送人员的文化映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配物流/外卖专业语境，'乘客'违背行业常识；中文表达不符合平台订单通知等真实应用场景的语言规范，缺乏领域一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011316,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

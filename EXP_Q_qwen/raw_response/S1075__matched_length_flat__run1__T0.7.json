@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1075",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7ea9f13b5ad4aa507cf5e083706796c86dcea0af4a592f957f54a5d3d3f32d59"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c487b038a1f6bbbd5b2d42859b96785a8a491fc89792fa1aa0df23f62fc2dd50",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:25.382+00:00",
+  "response_received_utc": "2026-11-27T21:43:36.418+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:25.382+00:00",
+  "latency_seconds": 11.036,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:25.382+00:00",
+    "received_utc": "2026-11-27T21:43:36.418+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.036,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'拍子'（racket，羽毛球/乒乓球拍）被错误译为'beat'（节拍/打击），导致核心概念完全错位；'友好'指球拍易用性（user-friendliness），译文未体现技术语境而字面直译；'工业垃圾'贬义强度被弱化为中性偏负面的'industrial waste'，丧失原文尖锐批判语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文为专业运动器材评论文本，错误将'拍子'映射至音乐领域'beat'，表明提示路由失效；形容词'不友好'未按体育用品评测惯例译为'less forgiving'或'harder to control'，而是采用日常词汇'Unfriendly'，暴露领域知识缺失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"中文'入门拍'隐含国内业余球类培训市场语境，需映射为英语母语者理解的'training racket'或'beginner-friendly racket'，但译文直译为'entry-level beat'彻底脱离文化参照系，且'工业垃圾'在中文里是强烈口语化贬义，英语'industrial waste'是环保术语，文化负载意义完全错配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离球类运动器材评测语境，未识别'价格与友好程度成正比'实为反讽（高价拍往往更硬更难控），反而字面理解为正向关系，导致逻辑矛盾；'贵的正常情况会比便宜的拍子友好'被译成荒谬的'expensive beat will normally be more friendly'，丧失原文反讽修辞和行业常识锚点。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815806,
+   "id": "chatcmpl-2aa65909-087c-960f-a5a9-abbe3fbb8f08",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 437,
+    "prompt_tokens": 742,
+    "total_tokens": 1179
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'拍子'（racket，羽毛球/乒乓球拍）被错误译为'beat'（节拍/打击），导致核心概念完全错位；'友好'指球拍易用性（user-friendliness），译文未体现技术语境而字面直译；'工业垃圾'贬义强度被弱化为中性偏负面的'industrial waste'，丧失原文尖锐批判语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文为专业运动器材评论文本，错误将'拍子'映射至音乐领域'beat'，表明提示路由失效；形容词'不友好'未按体育用品评测惯例译为'less forgiving'或'harder to control'，而是采用日常词汇'Unfriendly'，暴露领域知识缺失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"中文'入门拍'隐含国内业余球类培训市场语境，需映射为英语母语者理解的'training racket'或'beginner-friendly racket'，但译文直译为'entry-level beat'彻底脱离文化参照系，且'工业垃圾'在中文里是强烈口语化贬义，英语'industrial waste'是环保术语，文化负载意义完全错配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离球类运动器材评测语境，未识别'价格与友好程度成正比'实为反讽（高价拍往往更硬更难控），反而字面理解为正向关系，导致逻辑矛盾；'贵的正常情况会比便宜的拍子友好'被译成荒谬的'expensive beat will normally be more friendly'，丧失原文反讽修辞和行业常识锚点。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'拍子'（racket，羽毛球/乒乓球拍）被错误译为'beat'（节拍/打击），导致核心概念完全错位；'友好'指球拍易用性（user-friendliness），译文未体现技术语境而字面直译；'工业垃圾'贬义强度被弱化为中性偏负面的'industrial waste'，丧失原文尖锐批判语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文为专业运动器材评论文本，错误将'拍子'映射至音乐领域'beat'，表明提示路由失效；形容词'不友好'未按体育用品评测惯例译为'less forgiving'或'harder to control'，而是采用日常词汇'Unfriendly'，暴露领域知识缺失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"中文'入门拍'隐含国内业余球类培训市场语境，需映射为英语母语者理解的'training racket'或'beginner-friendly racket'，但译文直译为'entry-level beat'彻底脱离文化参照系，且'工业垃圾'在中文里是强烈口语化贬义，英语'industrial waste'是环保术语，文化负载意义完全错配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离球类运动器材评测语境，未识别'价格与友好程度成正比'实为反讽（高价拍往往更硬更难控），反而字面理解为正向关系，导致逻辑矛盾；'贵的正常情况会比便宜的拍子友好'被译成荒谬的'expensive beat will normally be more friendly'，丧失原文反讽修辞和行业常识锚点。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014676,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

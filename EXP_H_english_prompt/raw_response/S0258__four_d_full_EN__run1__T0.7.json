@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S0258",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ea9fa47228e4dd0c00ad971e161ad5ea95ab717a4fd8fcc69d529ec4bb71f0a7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e47fb159fe1d7bcd93dc0da14e4d331c375e348bdb4f27432549217c123b6c98",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:02.195+00:00",
+  "response_received_utc": "2026-11-27T22:22:04.401+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:02.195+00:00",
+  "latency_seconds": 2.206,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:02.195+00:00",
+    "received_utc": "2026-11-27T22:22:04.401+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.206,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e23b4983-3fc5-481f-a1a7-60da981ef310",
+   "object": "chat.completion",
+   "created": 1795818122,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'if I see them' as '是否看到他们' (whether I see them), turning a conditional into an embedded question and losing the habitual meaning of 'like I ask all my co-workers if I see them'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term 'if I see them' is rendered inappropriately; the translation fails to convey the source meaning accurately and introduces a grammatical ambiguity in Chinese.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation does not adapt the casual English conditional into a natural Chinese expression, resulting in an awkward and confusing rendering that violates target-language expressive norms.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the informal conversational context and provides no contextual adjustment to clarify the intended meaning.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 728,
+    "completion_tokens": 220,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'if I see them' as '是否看到他们' (whether I see them), turning a conditional into an embedded question and losing the habitual meaning of 'like I ask all my co-workers if I see them'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term 'if I see them' is rendered inappropriately; the translation fails to convey the source meaning accurately and introduces a grammatical ambiguity in Chinese.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation does not adapt the casual English conditional into a natural Chinese expression, resulting in an awkward and confusing rendering that violates target-language expressive norms.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the informal conversational context and provides no contextual adjustment to clarify the intended meaning.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'if I see them' as '是否看到他们' (whether I see them), turning a conditional into an embedded question and losing the habitual meaning of 'like I ask all my co-workers if I see them'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term 'if I see them' is rendered inappropriately; the translation fails to convey the source meaning accurately and introduces a grammatical ambiguity in Chinese.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation does not adapt the casual English conditional into a natural Chinese expression, resulting in an awkward and confusing rendering that violates target-language expressive norms.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the informal conversational context and provides no contextual adjustment to clarify the intended meaning.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00110624,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1206",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9b1dfc4f0e6c1ed51d38fabd2b1acb93e205e2cd616862dd50f9836de5d887b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "516c4c219ed279758194f6ebb89336d6ca83099119a6d8527e315c0c14d7c730",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:22.358+00:00",
+  "response_received_utc": "2026-11-27T22:16:32.597+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:22.358+00:00",
+  "latency_seconds": 10.239,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:22.358+00:00",
+    "received_utc": "2026-11-27T22:16:32.597+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.239,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'a vintage' 语法错误（vintage 为不可数名词），重复使用 'vintage' 替代 'ancient clothing' 或 'secondhand vintage clothing'，'please Baidu' 是中式直译，英语母语者不会用 Baidu 作动词，且未传达‘第一次购买古着者’的准确逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由源文中的关键指令性信息（'请百度……词条'）和受众限定条件（'第一次购买古着者'），导致指令主体模糊、动作对象错位（将‘百度词条’误译为动宾结构而忽略其作为信息获取方式的提示功能）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对‘古着’这一具有特定东亚二手时尚文化内涵的术语做适配性处理；直接重复 'vintage' 两次，既未区分中西方 vintage 概念差异（如日本古着强调年代性与保存状态），也未解释或补充说明，更未规避‘百度’这一中国特有平台在跨文化语境中的不可及性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商消费语境：源文面向中文网购用户，隐含平台为淘宝/小红书等，需引导新手理解术语；译文却生成一个英语母语者无法执行的指令（‘please Baidu’），且未提供替代方案（如‘look up the terms “vintage” or “ancient clothing” online’），丧失实际可用性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817783,
+   "id": "chatcmpl-7abbbf3d-ae2a-9fef-b44f-bb50ed21e596",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 701,
+    "total_tokens": 1099
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'a vintage' 语法错误（vintage 为不可数名词），重复使用 'vintage' 替代 'ancient clothing' 或 'secondhand vintage clothing'，'please Baidu' 是中式直译，英语母语者不会用 Baidu 作动词，且未传达‘第一次购买古着者’的准确逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由源文中的关键指令性信息（'请百度……词条'）和受众限定条件（'第一次购买古着者'），导致指令主体模糊、动作对象错位（将‘百度词条’误译为动宾结构而忽略其作为信息获取方式的提示功能）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对‘古着’这一具有特定东亚二手时尚文化内涵的术语做适配性处理；直接重复 'vintage' 两次，既未区分中西方 vintage 概念差异（如日本古着强调年代性与保存状态），也未解释或补充说明，更未规避‘百度’这一中国特有平台在跨文化语境中的不可及性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商消费语境：源文面向中文网购用户，隐含平台为淘宝/小红书等，需引导新手理解术语；译文却生成一个英语母语者无法执行的指令（‘please Baidu’），且未提供替代方案（如‘look up the terms “vintage” or “ancient clothing” online’），丧失实际可用性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'a vintage' 语法错误（vintage 为不可数名词），重复使用 'vintage' 替代 'ancient clothing' 或 'secondhand vintage clothing'，'please Baidu' 是中式直译，英语母语者不会用 Baidu 作动词，且未传达‘第一次购买古着者’的准确逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由源文中的关键指令性信息（'请百度……词条'）和受众限定条件（'第一次购买古着者'），导致指令主体模糊、动作对象错位（将‘百度词条’误译为动宾结构而忽略其作为信息获取方式的提示功能）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对‘古着’这一具有特定东亚二手时尚文化内涵的术语做适配性处理；直接重复 'vintage' 两次，既未区分中西方 vintage 概念差异（如日本古着强调年代性与保存状态），也未解释或补充说明，更未规避‘百度’这一中国特有平台在跨文化语境中的不可及性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商消费语境：源文面向中文网购用户，隐含平台为淘宝/小红书等，需引导新手理解术语；译文却生成一个英语母语者无法执行的指令（‘please Baidu’），且未提供替代方案（如‘look up the terms “vintage” or “ancient clothing” online’），丧失实际可用性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013568,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

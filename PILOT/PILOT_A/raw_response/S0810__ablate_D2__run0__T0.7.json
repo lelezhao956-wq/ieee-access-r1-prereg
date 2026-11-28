@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_A",
+ "provider": "deepseek",
+ "item_id": "S0810",
+ "condition": "ablate_D2",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e89cb6848b61dc9456092c22e6454e105fcbb18a4bff2058d7f1e6fa8e57a47e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9fe5c9b98ac1c1080cd0fda80c50b5b36ae7e9994d41b56070ac01673717f371",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:40.079+00:00",
+  "response_received_utc": "2026-11-27T21:24:41.506+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:40.079+00:00",
+  "latency_seconds": 1.426,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:40.079+00:00",
+    "received_utc": "2026-11-27T21:24:41.506+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.426,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "81254fa3-baa6-461f-9294-d9039d4fa55d",
+   "object": "chat.completion",
+   "created": 1795814680,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：Tortuga是产品名（可能为乌龟形状物品）而非“乌龟”，且“包括500澳元”完全错误，应为“包括运费和汇率”，信息严重丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体评估框架尚可，但未明确处理产品名与文化背景的关联，导致语义归因不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别Tortuga作为文化特定产品名，直译为“乌龟”造成文化误解，且未对澳大利亚货币文化做任何适配说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现电商购物语境，括号内重复“500澳元”且拆分错误，缺乏对价格构成（运费、汇率）的准确传达。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 574,
+    "completion_tokens": 219,
+    "total_tokens": 793,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 574
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：Tortuga是产品名（可能为乌龟形状物品）而非“乌龟”，且“包括500澳元”完全错误，应为“包括运费和汇率”，信息严重丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体评估框架尚可，但未明确处理产品名与文化背景的关联，导致语义归因不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别Tortuga作为文化特定产品名，直译为“乌龟”造成文化误解，且未对澳大利亚货币文化做任何适配说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现电商购物语境，括号内重复“500澳元”且拆分错误，缺乏对价格构成（运费、汇率）的准确传达。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：Tortuga是产品名（可能为乌龟形状物品）而非“乌龟”，且“包括500澳元”完全错误，应为“包括运费和汇率”，信息严重丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体评估框架尚可，但未明确处理产品名与文化背景的关联，导致语义归因不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别Tortuga作为文化特定产品名，直译为“乌龟”造成文化误解，且未对澳大利亚货币文化做任何适配说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现电商购物语境，括号内重复“500澳元”且拆分错误，缺乏对价格构成（运费、汇率）的准确传达。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145,
+ "api_key_env_var": "LLM_API_KEY"
+}

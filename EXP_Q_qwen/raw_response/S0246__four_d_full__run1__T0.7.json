@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0246",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "557b4d4ca9f01758c6acda7d741282d38f0cfce6c45e04dbe92d932366ca4820"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "eddca5bd8bef674a42a5066e1ec6f3dccf7ae511cac6c6b5f50d56d2386771a5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:07:13.148+00:00",
+  "response_received_utc": "2026-11-27T22:07:21.060+00:00",
+  "first_request_sent_utc": "2026-11-27T22:07:13.148+00:00",
+  "latency_seconds": 7.912,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:07:13.148+00:00",
+    "received_utc": "2026-11-27T22:07:21.060+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.912,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'close'在此语境中是动词过去式，意为‘关停（设备/产线）’，而非形容词‘接近的’；‘First shift’指‘早班’而非‘第一次轮班’；整句语义完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘first shift’和‘close’均处理错误；语法结构强行直译导致语义断裂；未识别动词用法与行业惯用义，准确性与结构清晰度均严重不足。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未映射制造业/工厂语境下‘close’作为‘关停产线’的行业习语，也未适配中文职场表达规范（如应译作‘早班时就让我负责关停’或‘早班就安排我关机’），文化适配彻底缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离制造业一线操作语境，未体现‘shift’和‘close’在生产调度中的专业含义，也未遵循中文技术指令类文本简洁、动作明确的语言风格。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817234,
+   "id": "chatcmpl-59d16a22-419a-939f-b11d-628022b1799c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 691,
+    "total_tokens": 984
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'close'在此语境中是动词过去式，意为‘关停（设备/产线）’，而非形容词‘接近的’；‘First shift’指‘早班’而非‘第一次轮班’；整句语义完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘first shift’和‘close’均处理错误；语法结构强行直译导致语义断裂；未识别动词用法与行业惯用义，准确性与结构清晰度均严重不足。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未映射制造业/工厂语境下‘close’作为‘关停产线’的行业习语，也未适配中文职场表达规范（如应译作‘早班时就让我负责关停’或‘早班就安排我关机’），文化适配彻底缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离制造业一线操作语境，未体现‘shift’和‘close’在生产调度中的专业含义，也未遵循中文技术指令类文本简洁、动作明确的语言风格。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'close'在此语境中是动词过去式，意为‘关停（设备/产线）’，而非形容词‘接近的’；‘First shift’指‘早班’而非‘第一次轮班’；整句语义完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘first shift’和‘close’均处理错误；语法结构强行直译导致语义断裂；未识别动词用法与行业惯用义，准确性与结构清晰度均严重不足。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未映射制造业/工厂语境下‘close’作为‘关停产线’的行业习语，也未适配中文职场表达规范（如应译作‘早班时就让我负责关停’或‘早班就安排我关机’），文化适配彻底缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离制造业一线操作语境，未体现‘shift’和‘close’在生产调度中的专业含义，也未遵循中文技术指令类文本简洁、动作明确的语言风格。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011388,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

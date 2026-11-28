@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1720",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4f65a411fa493d192a663151b6aed4f99fb360ef5f42bf9344befdba5ef76b8c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "37a1ba1063576076918138b2e11ddf9d713cee512c7efcb238c1581ec3437916",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:14.198+00:00",
+  "response_received_utc": "2026-11-27T21:34:16.270+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:14.198+00:00",
+  "latency_seconds": 2.072,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:14.198+00:00",
+    "received_utc": "2026-11-27T21:34:16.270+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.072,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1ee2117b-863c-4bdf-b6c2-a054d479dcf6",
+   "object": "chat.completion",
+   "created": 1795815254,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达邀请意图，但'your car'与'Friends'搭配造成人称不一致，'shoot a video'略偏专业，'welcome to contact us'结构稍显生硬。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'爱车'译为'your car'基本恰当，但'拍摄视频'用'shoot a video'可接受；主要问题在'Friends'与'your'的指代冲突导致语法歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'爱车'译为'your car'丢失了中文里对车的亲昵情感，'Friends'作为呼语在英文中略显突兀，未做充分文化适应。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 196,
+    "total_tokens": 740,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 416
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达邀请意图，但'your car'与'Friends'搭配造成人称不一致，'shoot a video'略偏专业，'welcome to contact us'结构稍显生硬。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'爱车'译为'your car'基本恰当，但'拍摄视频'用'shoot a video'可接受；主要问题在'Friends'与'your'的指代冲突导致语法歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'爱车'译为'your car'丢失了中文里对车的亲昵情感，'Friends'作为呼语在英文中略显突兀，未做充分文化适应。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达邀请意图，但'your car'与'Friends'搭配造成人称不一致，'shoot a video'略偏专业，'welcome to contact us'结构稍显生硬。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'爱车'译为'your car'基本恰当，但'拍摄视频'用'shoot a video'可接受；主要问题在'Friends'与'your'的指代冲突导致语法歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'爱车'译为'your car'丢失了中文里对车的亲昵情感，'Friends'作为呼语在英文中略显突兀，未做充分文化适应。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00120256,
+ "api_key_env_var": "LLM_API_KEY"
+}

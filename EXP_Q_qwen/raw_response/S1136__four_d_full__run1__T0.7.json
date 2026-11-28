@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1136",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5d455e9826a384d2bc76c326ee26e7cb39d2bd748bce477037aaba7e3e6756d3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2a8934b66fa5bd8704285b454fcee6e761a5cd6c2395e9325359608d5a6454e7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:38.549+00:00",
+  "response_received_utc": "2026-11-27T22:10:50.728+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:38.549+00:00",
+  "latency_seconds": 12.179,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:38.549+00:00",
+    "received_utc": "2026-11-27T22:10:50.728+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.179,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'小学升初中特长生入学比例'被错误译为'primary school students to junior high school students enrollment rate'，完全丢失'artistic/special-talent students'核心语义；'到校比例'误译为'proportion of students attending school'（应为'per-school allocation quota'或'school-level admission cap'），且逻辑关系混乱（'the planned enrollment number is 380'未说明是全区总数还是某校数量，与源文'计划招生人数为380人'指全区特长生总计划数不符）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'特长生'（special-talent students）、'入学比例'（admission quota as a percentage）、'到校比例'（school-level quota allocation）均未准确译出；语法结构松散，三个分句用逗号连接导致逻辑主语混淆（'the total enrollment rate... does not exceed..., the planned enrollment number is..., and the proportion... does not exceed...'），违背英语形合规范；段落未体现源文‘区级总量控制+校级上限’的两级约束逻辑\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘特长生’为中国基础教育特有招生政策概念（非字面‘special talent’即可传达），需加注或采用国际教育界可理解的术语如'arts-and-sports-specialized admissions'；目标文化（英语教育语境）中无直接对应制度，但译文未做必要解释性调整，仅直译造成文化不可通约\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配中国基础教育政策文本语境：'enrollment rate'错误套用教育统计术语（rate指比率，此处为quota/limit），'attending school'完全偏离政策文件中'分配至各校的名额比例'本义；未遵循教育政策英译惯例（如BEIS/UNESCO文件常用'admission quota', 'school-specific cap'等），学术严谨性缺失\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817439,
+   "id": "chatcmpl-a4c20c3d-5e7a-998a-905e-898930341e77",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 491,
+    "prompt_tokens": 791,
+    "total_tokens": 1282
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'小学升初中特长生入学比例'被错误译为'primary school students to junior high school students enrollment rate'，完全丢失'artistic/special-talent students'核心语义；'到校比例'误译为'proportion of students attending school'（应为'per-school allocation quota'或'school-level admission cap'），且逻辑关系混乱（'the planned enrollment number is 380'未说明是全区总数还是某校数量，与源文'计划招生人数为380人'指全区特长生总计划数不符）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'特长生'（special-talent students）、'入学比例'（admission quota as a percentage）、'到校比例'（school-level quota allocation）均未准确译出；语法结构松散，三个分句用逗号连接导致逻辑主语混淆（'the total enrollment rate... does not exceed..., the planned enrollment number is..., and the proportion... does not exceed...'），违背英语形合规范；段落未体现源文‘区级总量控制+校级上限’的两级约束逻辑\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘特长生’为中国基础教育特有招生政策概念（非字面‘special talent’即可传达），需加注或采用国际教育界可理解的术语如'arts-and-sports-specialized admissions'；目标文化（英语教育语境）中无直接对应制度，但译文未做必要解释性调整，仅直译造成文化不可通约\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配中国基础教育政策文本语境：'enrollment rate'错误套用教育统计术语（rate指比率，此处为quota/limit），'attending school'完全偏离政策文件中'分配至各校的名额比例'本义；未遵循教育政策英译惯例（如BEIS/UNESCO文件常用'admission quota', 'school-specific cap'等），学术严谨性缺失\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'小学升初中特长生入学比例'被错误译为'primary school students to junior high school students enrollment rate'，完全丢失'artistic/special-talent students'核心语义；'到校比例'误译为'proportion of students attending school'（应为'per-school allocation quota'或'school-level admission cap'），且逻辑关系混乱（'the planned enrollment number is 380'未说明是全区总数还是某校数量，与源文'计划招生人数为380人'指全区特长生总计划数不符）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'特长生'（special-talent students）、'入学比例'（admission quota as a percentage）、'到校比例'（school-level quota allocation）均未准确译出；语法结构松散，三个分句用逗号连接导致逻辑主语混淆（'the total enrollment rate... does not exceed..., the planned enrollment number is..., and the proportion... does not exceed...'），违背英语形合规范；段落未体现源文‘区级总量控制+校级上限’的两级约束逻辑\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘特长生’为中国基础教育特有招生政策概念（非字面‘special talent’即可传达），需加注或采用国际教育界可理解的术语如'arts-and-sports-specialized admissions'；目标文化（英语教育语境）中无直接对应制度，但译文未做必要解释性调整，仅直译造成文化不可通约\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配中国基础教育政策文本语境：'enrollment rate'错误套用教育统计术语（rate指比率，此处为quota/limit），'attending school'完全偏离政策文件中'分配至各校的名额比例'本义；未遵循教育政策英译惯例（如BEIS/UNESCO文件常用'admission quota', 'school-specific cap'等），学术严谨性缺失\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016148,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

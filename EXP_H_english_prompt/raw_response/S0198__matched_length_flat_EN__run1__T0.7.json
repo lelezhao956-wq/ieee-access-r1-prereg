@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S0198",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8faeeece9860b07836b26c31bdc377ae8efcd043a3fbf9ade6330fa9ce256efc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f2f3b2e75c5d4eb7c188588f233aed230348a9567961fe40295fc60b9cb57c55",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:36.166+00:00",
+  "response_received_utc": "2026-11-27T22:12:37.385+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:36.166+00:00",
+  "latency_seconds": 1.219,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:36.166+00:00",
+    "received_utc": "2026-11-27T22:12:37.385+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.219,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a13ed682-ac35-43df-8a9c-758dda8fd986",
+   "object": "chat.completion",
+   "created": 1795817556,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"The translation misinterprets 'peer to peer' as '同行' (peers/colleagues) and 'failed' as '失败', losing the technical meaning of a P2P connection failure.\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"The translation fails to convey that a peer-to-peer connection attempt failed, instead producing a vague statement about a colleague failing.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The term 'peer to peer' is a technical concept that should be rendered as '点对点' or '对等', not the culturally loaded '同行' meaning a person in the same profession.\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"In a technical context, 'peer to peer failed' indicates a network connection failure, but the translation suggests a person failed, completely misaligning with the intended context.\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 708,
+    "completion_tokens": 232,
+    "total_tokens": 940,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 708
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"The translation misinterprets 'peer to peer' as '同行' (peers/colleagues) and 'failed' as '失败', losing the technical meaning of a P2P connection failure.\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"The translation fails to convey that a peer-to-peer connection attempt failed, instead producing a vague statement about a colleague failing.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The term 'peer to peer' is a technical concept that should be rendered as '点对点' or '对等', not the culturally loaded '同行' meaning a person in the same profession.\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"In a technical context, 'peer to peer failed' indicates a network connection failure, but the translation suggests a person failed, completely misaligning with the intended context.\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"The translation misinterprets 'peer to peer' as '同行' (peers/colleagues) and 'failed' as '失败', losing the technical meaning of a P2P connection failure.\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"The translation fails to convey that a peer-to-peer connection attempt failed, instead producing a vague statement about a colleague failing.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The term 'peer to peer' is a technical concept that should be rendered as '点对点' or '对等', not the culturally loaded '同行' meaning a person in the same profession.\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"In a technical context, 'peer to peer failed' indicates a network connection failure, but the translation suggests a person failed, completely misaligning with the intended context.\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001636,
+ "api_key_env_var": "LLM_API_KEY"
+}

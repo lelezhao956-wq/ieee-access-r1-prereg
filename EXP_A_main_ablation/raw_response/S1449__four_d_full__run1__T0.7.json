@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1449",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d56aefcc6910989127d6c1186d2f0d4ffe49d40f3b0b6f7d3dd5df5a152f42fe"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74024c8759f2379a609ee0dae7d9d9c9e371d14d97a2116dc7c9b5e76603aac8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:10.975+00:00",
+  "response_received_utc": "2026-11-27T22:16:12.724+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:10.975+00:00",
+  "latency_seconds": 1.749,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:10.975+00:00",
+    "received_utc": "2026-11-27T22:16:12.724+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.749,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "21172ca4-f53e-47dd-8278-eaf7e06a02e7",
+   "object": "chat.completion",
+   "created": 1795817771,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达核心意思，但存在语义遗漏（未译出“对于”的针对性和“校方”的明确主体），且“rectification plan”可能隐含“整改”的负面含义，而源文“整改的方案”在高校语境中更中性，一词多义处理欠妥。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如“兰州交大”译为“Lanzhou Jiaotong University”恰当，“高度重视”译为“attaches great importance to”准确，但“校方”未单独译出，“rectification plan”的选词可商榷，整体结构清晰。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将“整改”直译为“rectification”，在目标文化中该词可能带有政治运动色彩，但结合高校语境尚可理解，跨文化适应基本恰当，未造成严重冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配高校行政语境，专业术语“rectification plan”在机构文件中常见，语言风格正式，前后一致，满足学术/专业领域要求。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 306,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 146
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达核心意思，但存在语义遗漏（未译出“对于”的针对性和“校方”的明确主体），且“rectification plan”可能隐含“整改”的负面含义，而源文“整改的方案”在高校语境中更中性，一词多义处理欠妥。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如“兰州交大”译为“Lanzhou Jiaotong University”恰当，“高度重视”译为“attaches great importance to”准确，但“校方”未单独译出，“rectification plan”的选词可商榷，整体结构清晰。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将“整改”直译为“rectification”，在目标文化中该词可能带有政治运动色彩，但结合高校语境尚可理解，跨文化适应基本恰当，未造成严重冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配高校行政语境，专业术语“rectification plan”在机构文件中常见，语言风格正式，前后一致，满足学术/专业领域要求。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达核心意思，但存在语义遗漏（未译出“对于”的针对性和“校方”的明确主体），且“rectification plan”可能隐含“整改”的负面含义，而源文“整改的方案”在高校语境中更中性，一词多义处理欠妥。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如“兰州交大”译为“Lanzhou Jiaotong University”恰当，“高度重视”译为“attaches great importance to”准确，但“校方”未单独译出，“rectification plan”的选词可商榷，整体结构清晰。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将“整改”直译为“rectification”，在目标文化中该词可能带有政治运动色彩，但结合高校语境尚可理解，跨文化适应基本恰当，未造成严重冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配高校行政语境，专业术语“rectification plan”在机构文件中常见，语言风格正式，前后一致，满足学术/专业领域要求。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138024,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1416",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "28bc3301158912ad8913c4f05f3e340becb34e1f76f350bd82546e21a9fe55cd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cdf944a5aad6915529029fd514debde527dc2dfd7e10ba5b335bd6bc11ef764f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:58.591+00:00",
+  "response_received_utc": "2026-11-27T22:36:08.408+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:58.591+00:00",
+  "latency_seconds": 9.817,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:58.591+00:00",
+    "received_utc": "2026-11-27T22:36:08.408+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.817,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将主语错误从‘餐厅’偷换为‘I’，导致核心责任主体完全错位；‘不断推迟’译为‘delayed repeatedly’虽字面可通，但丢失‘正在持续发生、尚未解决’的进行性与未完成感；未体现‘不知道原因’的客观陈述语气，而变成说话人主观不知，语义归因失准。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘餐厅’被误译为隐含主语‘I’，属严重误译；语法上主谓不一致（源文主语是‘餐厅’，译文却用第一人称）；准确性严重受损；段落结构虽简洁但意义坍塌；分阶段评估可见语法错误前置并主导了全部语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中用‘I don’t know why...’表达机构行为属非惯常搭配，文化上易被解读为顾客抱怨而非客观陈述，未按英语商务/服务场景惯例采用被动式或机构主语句式（e.g., ‘the restaurant has repeatedly delayed...’），跨文化适应不足但无明显文化冲突习语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在餐饮物流或客户服务语境下，准确归属责任主体（餐厅）至关重要，译文违背该领域基本表述规范；未适配英语母语者对服务延误描述的常规语序与主语选择（强调施事方），也未满足专业沟通所需的客观性与可追溯性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818959,
+   "id": "chatcmpl-c3b9b900-cd2a-9738-b627-0912493e0438",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 384,
+    "prompt_tokens": 699,
+    "total_tokens": 1083
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将主语错误从‘餐厅’偷换为‘I’，导致核心责任主体完全错位；‘不断推迟’译为‘delayed repeatedly’虽字面可通，但丢失‘正在持续发生、尚未解决’的进行性与未完成感；未体现‘不知道原因’的客观陈述语气，而变成说话人主观不知，语义归因失准。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘餐厅’被误译为隐含主语‘I’，属严重误译；语法上主谓不一致（源文主语是‘餐厅’，译文却用第一人称）；准确性严重受损；段落结构虽简洁但意义坍塌；分阶段评估可见语法错误前置并主导了全部语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中用‘I don’t know why...’表达机构行为属非惯常搭配，文化上易被解读为顾客抱怨而非客观陈述，未按英语商务/服务场景惯例采用被动式或机构主语句式（e.g., ‘the restaurant has repeatedly delayed...’），跨文化适应不足但无明显文化冲突习语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在餐饮物流或客户服务语境下，准确归属责任主体（餐厅）至关重要，译文违背该领域基本表述规范；未适配英语母语者对服务延误描述的常规语序与主语选择（强调施事方），也未满足专业沟通所需的客观性与可追溯性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将主语错误从‘餐厅’偷换为‘I’，导致核心责任主体完全错位；‘不断推迟’译为‘delayed repeatedly’虽字面可通，但丢失‘正在持续发生、尚未解决’的进行性与未完成感；未体现‘不知道原因’的客观陈述语气，而变成说话人主观不知，语义归因失准。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘餐厅’被误译为隐含主语‘I’，属严重误译；语法上主谓不一致（源文主语是‘餐厅’，译文却用第一人称）；准确性严重受损；段落结构虽简洁但意义坍塌；分阶段评估可见语法错误前置并主导了全部语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中用‘I don’t know why...’表达机构行为属非惯常搭配，文化上易被解读为顾客抱怨而非客观陈述，未按英语商务/服务场景惯例采用被动式或机构主语句式（e.g., ‘the restaurant has repeatedly delayed...’），跨文化适应不足但无明显文化冲突习语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在餐饮物流或客户服务语境下，准确归属责任主体（餐厅）至关重要，译文违背该领域基本表述规范；未适配英语母语者对服务延误描述的常规语序与主语选择（强调施事方），也未满足专业沟通所需的客观性与可追溯性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013272,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

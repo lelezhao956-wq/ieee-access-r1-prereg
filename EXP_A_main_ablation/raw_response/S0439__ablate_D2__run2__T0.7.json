@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0439",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "66edf5028da78497009580d5d11f174813d4994e44386ba3b4aaba7861f09bf6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5186da7c892c74aa080743c0b35e8312ba8ac0ce0a5df05fac3228ec53938c6c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:02.478+00:00",
+  "response_received_utc": "2026-11-27T22:37:04.000+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:02.478+00:00",
+  "latency_seconds": 1.522,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:02.478+00:00",
+    "received_utc": "2026-11-27T22:37:04.000+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.522,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "19bfbd53-eabe-4c16-97db-e82e3ca2c99f",
+   "object": "chat.completion",
+   "created": 1795819022,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了'选举人不得以欺诈方式授予'和'参议员7月发推'的核心意思，但'electors'译为'选举人'在中文语境下易被误解为'选民'，且源文引号结构不完整导致语义略有缺失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在评估框架中明确定义，但译文对'electors'等政治术语的处理缺乏领域适配性，未体现美国选举人团制度的专业背景。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'electors'直译为'选举人'未考虑中文读者对美国选举人团制度的陌生感，缺乏必要的文化背景调整，易造成理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供选举人团制度的背景信息，且'授予'的宾语缺失（源文被截断），在政治新闻语境下信息完整性不足。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 561,
+    "completion_tokens": 251,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了'选举人不得以欺诈方式授予'和'参议员7月发推'的核心意思，但'electors'译为'选举人'在中文语境下易被误解为'选民'，且源文引号结构不完整导致语义略有缺失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在评估框架中明确定义，但译文对'electors'等政治术语的处理缺乏领域适配性，未体现美国选举人团制度的专业背景。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'electors'直译为'选举人'未考虑中文读者对美国选举人团制度的陌生感，缺乏必要的文化背景调整，易造成理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供选举人团制度的背景信息，且'授予'的宾语缺失（源文被截断），在政治新闻语境下信息完整性不足。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了'选举人不得以欺诈方式授予'和'参议员7月发推'的核心意思，但'electors'译为'选举人'在中文语境下易被误解为'选民'，且源文引号结构不完整导致语义略有缺失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在评估框架中明确定义，但译文对'electors'等政治术语的处理缺乏领域适配性，未体现美国选举人团制度的专业背景。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'electors'直译为'选举人'未考虑中文读者对美国选举人团制度的陌生感，缺乏必要的文化背景调整，易造成理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供选举人团制度的背景信息，且'授予'的宾语缺失（源文被截断），在政治新闻语境下信息完整性不足。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118868,
+ "api_key_env_var": "LLM_API_KEY"
+}

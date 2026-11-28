@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1038",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8819172573f42e46f856d9e804957b27d0b46c182c82fc40fb8154f98c009901"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "73a4c6793e4de78535557109c5ad64be1be8299b7e9cf2c990de8f0ddc080a79",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:08.383+00:00",
+  "response_received_utc": "2026-11-27T21:31:11.333+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:08.383+00:00",
+  "latency_seconds": 2.95,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:08.383+00:00",
+    "received_utc": "2026-11-27T21:31:11.333+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.95,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "45e05013-3481-4c9c-87a0-3884e9de0c12",
+   "object": "chat.completion",
+   "created": 1795815068,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在术语误译（如“白木耳”应为Tremella而非Auricularia auricula）和部分中医术语翻译生硬（如“阴虚火旺”直译），且“不受参茸等温热滋补”的隐含意义（不宜用温补药）翻译不够准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构完整，覆盖了源文的大部分内容，但个别细节（如“味甘、性平”处理为“sweet taste, flat nature”）在目标语言中不够自然，且部分功效动词翻译略显机械。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"中医文化术语如“归经”“气虚”等采用直译，目标文化读者可能难以理解，但基本保留了中医概念；对“参茸”等文化特定词未加注释，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配中医药说明文的文体，但专业术语翻译不统一（如“补气”译作invigorating qi而非tonifying qi），且“Auricularia auricula”为误用，影响专业准确性。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 869,
+    "completion_tokens": 325,
+    "total_tokens": 1194,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 229
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在术语误译（如“白木耳”应为Tremella而非Auricularia auricula）和部分中医术语翻译生硬（如“阴虚火旺”直译），且“不受参茸等温热滋补”的隐含意义（不宜用温补药）翻译不够准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构完整，覆盖了源文的大部分内容，但个别细节（如“味甘、性平”处理为“sweet taste, flat nature”）在目标语言中不够自然，且部分功效动词翻译略显机械。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"中医文化术语如“归经”“气虚”等采用直译，目标文化读者可能难以理解，但基本保留了中医概念；对“参茸”等文化特定词未加注释，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配中医药说明文的文体，但专业术语翻译不统一（如“补气”译作invigorating qi而非tonifying qi），且“Auricularia auricula”为误用，影响专业准确性。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在术语误译（如“白木耳”应为Tremella而非Auricularia auricula）和部分中医术语翻译生硬（如“阴虚火旺”直译），且“不受参茸等温热滋补”的隐含意义（不宜用温补药）翻译不够准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构完整，覆盖了源文的大部分内容，但个别细节（如“味甘、性平”处理为“sweet taste, flat nature”）在目标语言中不够自然，且部分功效动词翻译略显机械。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"中医文化术语如“归经”“气虚”等采用直译，目标文化读者可能难以理解，但基本保留了中医概念；对“参茸”等文化特定词未加注释，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配中医药说明文的文体，但专业术语翻译不统一（如“补气”译作invigorating qi而非tonifying qi），且“Auricularia auricula”为误用，影响专业准确性。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015418,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0617",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1029514ffd9f10a50eef0cc7c44f56d71bf82d8e478e16a322052ed962b4836c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ba50326c5ab08f875e39fa4efd131a9c6036637dd70389b0ed21cb064635da41",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:22.422+00:00",
+  "response_received_utc": "2026-11-27T22:13:31.668+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:22.422+00:00",
+  "latency_seconds": 9.246,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:22.422+00:00",
+    "received_utc": "2026-11-27T22:13:31.668+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.246,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括‘无回应’‘质量考量’‘结束对话’‘欢迎进一步联系’及‘乐意协助’等要点，但‘release this chat’译为‘释放这个聊天’属直译不当，应为‘结束本次会话’或‘关闭当前对话’，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（礼貌告知中断对话+主动提供后续支持），功能路径清晰，仅‘please feel free to contact us for any inquiry or question’译为‘请随时联系我们的任何查询或问题’语序生硬、介词缺失（应为‘就任何疑问或咨询’），影响指令传达的自然性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文客服语境的礼貌表达（如‘请随时联系’‘非常乐意为您提供帮助’），避免直译导致的文化不适，语气得体、谦和且专业，完全适配目标语言用户的期待与接受习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体锚定在客户服务对话场景中，术语如‘聊天’‘联系’‘协助’均符合中文在线客服语境，但‘释放这个聊天’明显脱离真实中文客服用语习惯（实际常用‘已结束本次会话’‘已关闭对话’），削弱了语境真实性。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817603,
+   "id": "chatcmpl-c8536aa8-d439-943d-b75e-7d8d3c7f3f95",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 719,
+    "total_tokens": 1077
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括‘无回应’‘质量考量’‘结束对话’‘欢迎进一步联系’及‘乐意协助’等要点，但‘release this chat’译为‘释放这个聊天’属直译不当，应为‘结束本次会话’或‘关闭当前对话’，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（礼貌告知中断对话+主动提供后续支持），功能路径清晰，仅‘please feel free to contact us for any inquiry or question’译为‘请随时联系我们的任何查询或问题’语序生硬、介词缺失（应为‘就任何疑问或咨询’），影响指令传达的自然性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文客服语境的礼貌表达（如‘请随时联系’‘非常乐意为您提供帮助’），避免直译导致的文化不适，语气得体、谦和且专业，完全适配目标语言用户的期待与接受习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体锚定在客户服务对话场景中，术语如‘聊天’‘联系’‘协助’均符合中文在线客服语境，但‘释放这个聊天’明显脱离真实中文客服用语习惯（实际常用‘已结束本次会话’‘已关闭对话’），削弱了语境真实性。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括‘无回应’‘质量考量’‘结束对话’‘欢迎进一步联系’及‘乐意协助’等要点，但‘release this chat’译为‘释放这个聊天’属直译不当，应为‘结束本次会话’或‘关闭当前对话’，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（礼貌告知中断对话+主动提供后续支持），功能路径清晰，仅‘please feel free to contact us for any inquiry or question’译为‘请随时联系我们的任何查询或问题’语序生硬、介词缺失（应为‘就任何疑问或咨询’），影响指令传达的自然性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文客服语境的礼貌表达（如‘请随时联系’‘非常乐意为您提供帮助’），避免直译导致的文化不适，语气得体、谦和且专业，完全适配目标语言用户的期待与接受习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体锚定在客户服务对话场景中，术语如‘聊天’‘联系’‘协助’均符合中文在线客服语境，但‘释放这个聊天’明显脱离真实中文客服用语习惯（实际常用‘已结束本次会话’‘已关闭对话’），削弱了语境真实性。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012912,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

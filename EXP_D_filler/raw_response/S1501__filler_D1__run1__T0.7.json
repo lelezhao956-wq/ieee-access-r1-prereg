@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1501",
+ "condition": "filler_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "26433228e84e53b5d032e79db82bc0a6fd1d171597a7088c88fb88bb9ec16654"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c2443c20e6dd1cb86f9a89cea1f6f5e91d634d3947d27887faf4aefeba4b2d3d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:17.167+00:00",
+  "response_received_utc": "2026-11-27T22:27:18.901+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:17.167+00:00",
+  "latency_seconds": 1.734,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:17.167+00:00",
+    "received_utc": "2026-11-27T22:27:18.901+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.734,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "33ef3c82-38af-4f12-a690-cda3672f821f",
+   "object": "chat.completion",
+   "created": 1795818437,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了'再等20分钟就等于等了1小时#NUMBER#分钟'的核心意思，但'已经等了'与'is already'时态对应不够精确，且#NUMBER#占位符位置在源文中紧贴'1个小时'之后、译文中置于'1 hour'之后，语义关系略显松散。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'再等待20分钟'译为'waiting for another 20mins'基本恰当，但'#NUMBER# 分鐘'的量化关系在译文中被弱化，未清晰传达'1小时#NUMBER#分钟'的累加语义，存在语义丢失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用直译，未涉及明显文化习语冲突，'mins'缩写符合英语口语表达规范，但整体句式偏生硬，未按目标文化自然表达习惯调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配口语化任务背景，但'#NUMBER#'占位符在英语中位置和搭配不够自然，且'is already'与'waiting'搭配时态不一致，影响语境连贯性。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 299,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 662
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了'再等20分钟就等于等了1小时#NUMBER#分钟'的核心意思，但'已经等了'与'is already'时态对应不够精确，且#NUMBER#占位符位置在源文中紧贴'1个小时'之后、译文中置于'1 hour'之后，语义关系略显松散。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'再等待20分钟'译为'waiting for another 20mins'基本恰当，但'#NUMBER# 分鐘'的量化关系在译文中被弱化，未清晰传达'1小时#NUMBER#分钟'的累加语义，存在语义丢失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用直译，未涉及明显文化习语冲突，'mins'缩写符合英语口语表达规范，但整体句式偏生硬，未按目标文化自然表达习惯调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配口语化任务背景，但'#NUMBER#'占位符在英语中位置和搭配不够自然，且'is already'与'waiting'搭配时态不一致，影响语境连贯性。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了'再等20分钟就等于等了1小时#NUMBER#分钟'的核心意思，但'已经等了'与'is already'时态对应不够精确，且#NUMBER#占位符位置在源文中紧贴'1个小时'之后、译文中置于'1 hour'之后，语义关系略显松散。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'再等待20分钟'译为'waiting for another 20mins'基本恰当，但'#NUMBER# 分鐘'的量化关系在译文中被弱化，未清晰传达'1小时#NUMBER#分钟'的累加语义，存在语义丢失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用直译，未涉及明显文化习语冲突，'mins'缩写符合英语口语表达规范，但整体句式偏生硬，未按目标文化自然表达习惯调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配口语化任务背景，但'#NUMBER#'占位符在英语中位置和搭配不够自然，且'is already'与'waiting'搭配时态不一致，影响语境连贯性。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001858,
+ "api_key_env_var": "LLM_API_KEY"
+}

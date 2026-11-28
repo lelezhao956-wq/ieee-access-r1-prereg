@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1300",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3c50dc050130f43d29b1d68576c5598f7beff890ee280fd2fccebd09b58eac9d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2b32d55becf6d703300b31d804fbf199e989ed3f05c17914fd0b0e291dfb436a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:38.906+00:00",
+  "response_received_utc": "2026-11-27T21:33:50.077+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:38.906+00:00",
+  "latency_seconds": 11.171,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:38.906+00:00",
+    "received_utc": "2026-11-27T21:33:50.077+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.171,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'难属'被错误译为'refugees'（难民），实为'遇难者家属'的缩略，语义完全偏离；'在需要时，立即恢复'被简化为'resume it immediately when necessary'，丢失了'在需要时'所隐含的被动触发条件（如家属请求、调查进展等），且未体现'恢复'动作的主体与责任归属。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'难属'译为'refugees'属根本性误译；语法结构虽表面完整，但因核心词错误导致逻辑断裂；段落结构未传达源文谨慎、尊重、有条件让步的语气层次；整体未遵循先辨义、再构形、后调序的合理路由路径。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'难属'是中文灾难/事故语境下的特定社会身份称谓，承载哀悼伦理与制度回应义务，译为'refugees'强行嫁接国际人道主义框架，引发文化错位与伦理失当；英语中对应概念应为'next of kin of the deceased'或'families of victims'，需显化'deceased/victims'以锚定事件性质。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离事故响应/善后工作的专业语境，未体现政府或机构对遇难者家属的法定沟通义务与程序性承诺；'terminate/resume'用于项目管理场景，但此处‘项目’实指涉敏感公共事务（如事故调查、赔偿机制或纪念活动），需更审慎的措辞（如'discontinue the initiative'或'pause the program'并辅以条件说明）；目标语言未适配公共政策文本的庄重性与责任明确性要求。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815219,
+   "id": "chatcmpl-a18bc13b-8eab-90ed-86cc-e7e7b5f78a4c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 719,
+    "total_tokens": 1165
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'难属'被错误译为'refugees'（难民），实为'遇难者家属'的缩略，语义完全偏离；'在需要时，立即恢复'被简化为'resume it immediately when necessary'，丢失了'在需要时'所隐含的被动触发条件（如家属请求、调查进展等），且未体现'恢复'动作的主体与责任归属。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'难属'译为'refugees'属根本性误译；语法结构虽表面完整，但因核心词错误导致逻辑断裂；段落结构未传达源文谨慎、尊重、有条件让步的语气层次；整体未遵循先辨义、再构形、后调序的合理路由路径。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'难属'是中文灾难/事故语境下的特定社会身份称谓，承载哀悼伦理与制度回应义务，译为'refugees'强行嫁接国际人道主义框架，引发文化错位与伦理失当；英语中对应概念应为'next of kin of the deceased'或'families of victims'，需显化'deceased/victims'以锚定事件性质。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离事故响应/善后工作的专业语境，未体现政府或机构对遇难者家属的法定沟通义务与程序性承诺；'terminate/resume'用于项目管理场景，但此处‘项目’实指涉敏感公共事务（如事故调查、赔偿机制或纪念活动），需更审慎的措辞（如'discontinue the initiative'或'pause the program'并辅以条件说明）；目标语言未适配公共政策文本的庄重性与责任明确性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'难属'被错误译为'refugees'（难民），实为'遇难者家属'的缩略，语义完全偏离；'在需要时，立即恢复'被简化为'resume it immediately when necessary'，丢失了'在需要时'所隐含的被动触发条件（如家属请求、调查进展等），且未体现'恢复'动作的主体与责任归属。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'难属'译为'refugees'属根本性误译；语法结构虽表面完整，但因核心词错误导致逻辑断裂；段落结构未传达源文谨慎、尊重、有条件让步的语气层次；整体未遵循先辨义、再构形、后调序的合理路由路径。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'难属'是中文灾难/事故语境下的特定社会身份称谓，承载哀悼伦理与制度回应义务，译为'refugees'强行嫁接国际人道主义框架，引发文化错位与伦理失当；英语中对应概念应为'next of kin of the deceased'或'families of victims'，需显化'deceased/victims'以锚定事件性质。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离事故响应/善后工作的专业语境，未体现政府或机构对遇难者家属的法定沟通义务与程序性承诺；'terminate/resume'用于项目管理场景，但此处‘项目’实指涉敏感公共事务（如事故调查、赔偿机制或纪念活动），需更审慎的措辞（如'discontinue the initiative'或'pause the program'并辅以条件说明）；目标语言未适配公共政策文本的庄重性与责任明确性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014672,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

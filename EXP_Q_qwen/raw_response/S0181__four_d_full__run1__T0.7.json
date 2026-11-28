@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0181",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5c053f52dca2fd511e82f22e9498ed439ffdb270aa0486a68d6d677810a1308d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3c7f9cce1bc2875d53740d73416680bf238b7afeb1a73ad30f758771e422bb97",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:25.779+00:00",
+  "response_received_utc": "2026-11-27T22:08:35.098+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:25.779+00:00",
+  "latency_seconds": 9.319,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:25.779+00:00",
+    "received_utc": "2026-11-27T22:08:35.098+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.319,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills' 被直译为‘收银机’虽可接受，但更关键的是 'had some power' 被错译为‘有一些力量’（字面义），实际应指‘仍有电力供应/通电’，属严重语义失真；未传达源文关于断电故障场景的技术语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'tills' 和 'power' 均未按上下文正确归因（前者为零售业常用词指收银台/收银机，后者为电力术语）；语法结构虽完整，但准确性崩溃导致整体逻辑断裂，段落结构未弥补语义鸿沟。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Till' 在英式英语中特指带抽屉的收银台，中文‘收银机’勉强可接受，但‘力量’完全违背中文技术表达习惯，未映射目标文化中‘断电/供电异常’的常规表述，缺乏本地化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离零售/设施运维语境，未体现‘power’在此处是电力工程术语而非抽象概念，也未呼应中文专业场景下‘有电/没电’‘供电正常/中断’等标准表达，不符合技术沟通场景要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817306,
+   "id": "chatcmpl-93fdd98d-2c9e-993f-a43d-86f1e1892dc5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 710,
+    "total_tokens": 1057
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills' 被直译为‘收银机’虽可接受，但更关键的是 'had some power' 被错译为‘有一些力量’（字面义），实际应指‘仍有电力供应/通电’，属严重语义失真；未传达源文关于断电故障场景的技术语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'tills' 和 'power' 均未按上下文正确归因（前者为零售业常用词指收银台/收银机，后者为电力术语）；语法结构虽完整，但准确性崩溃导致整体逻辑断裂，段落结构未弥补语义鸿沟。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Till' 在英式英语中特指带抽屉的收银台，中文‘收银机’勉强可接受，但‘力量’完全违背中文技术表达习惯，未映射目标文化中‘断电/供电异常’的常规表述，缺乏本地化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离零售/设施运维语境，未体现‘power’在此处是电力工程术语而非抽象概念，也未呼应中文专业场景下‘有电/没电’‘供电正常/中断’等标准表达，不符合技术沟通场景要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills' 被直译为‘收银机’虽可接受，但更关键的是 'had some power' 被错译为‘有一些力量’（字面义），实际应指‘仍有电力供应/通电’，属严重语义失真；未传达源文关于断电故障场景的技术语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'tills' 和 'power' 均未按上下文正确归因（前者为零售业常用词指收银台/收银机，后者为电力术语）；语法结构虽完整，但准确性崩溃导致整体逻辑断裂，段落结构未弥补语义鸿沟。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Till' 在英式英语中特指带抽屉的收银台，中文‘收银机’勉强可接受，但‘力量’完全违背中文技术表达习惯，未映射目标文化中‘断电/供电异常’的常规表述，缺乏本地化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离零售/设施运维语境，未体现‘power’在此处是电力工程术语而非抽象概念，也未呼应中文专业场景下‘有电/没电’‘供电正常/中断’等标准表达，不符合技术沟通场景要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001262,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

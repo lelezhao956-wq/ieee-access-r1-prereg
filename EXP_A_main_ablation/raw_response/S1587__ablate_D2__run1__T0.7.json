@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1587",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "476e2b5a8cd2dfb9e903d2170b4c8d53dfa239ab0d21c0eccc63759186f04ac8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ae436c23b82c3f58aa3df07f7d1994fa21e538cbdcb85ae6d109c6c26390e90c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:42.588+00:00",
+  "response_received_utc": "2026-11-27T23:09:44.836+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:42.588+00:00",
+  "latency_seconds": 2.248,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:42.588+00:00",
+    "received_utc": "2026-11-27T23:09:44.836+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.248,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6adfb935-4b2a-4744-beef-3551d6ae22d0",
+   "object": "chat.completion",
+   "created": 1795820982,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了字面意思，但将“面对高利贷”译为“In the face of loan sharks”丢失了原文“面对高利贷（威胁/困境）”的隐含被动承受意味，且“是否有难处”译为“if there were any difficulties”弱化了“难处”在中文语境中特指隐情或困境的语义，存在轻微语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构清晰，问句逻辑与源文一致，但“In the face of loan sharks”作为状语置于句首略显生硬，可优化为更自然的英语表达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"将“高利贷”译为“loan sharks”是恰当的英语文化对应表达，但未对“报警”背后的社会文化语境（如对警方信任度）做任何补充，跨文化读者可能难以完全理解源文隐含的社会批评意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般性讨论电影情节的语境，术语处理得当，但缺乏对“电影里警察还特地问了”这一对比性语境（现实与电影反差）的显化，可能影响目标读者对源文意图的把握。\"\n  },\n  \"overall_score\": 3.7\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 334,
+    "total_tokens": 898,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 180
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了字面意思，但将“面对高利贷”译为“In the face of loan sharks”丢失了原文“面对高利贷（威胁/困境）”的隐含被动承受意味，且“是否有难处”译为“if there were any difficulties”弱化了“难处”在中文语境中特指隐情或困境的语义，存在轻微语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构清晰，问句逻辑与源文一致，但“In the face of loan sharks”作为状语置于句首略显生硬，可优化为更自然的英语表达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"将“高利贷”译为“loan sharks”是恰当的英语文化对应表达，但未对“报警”背后的社会文化语境（如对警方信任度）做任何补充，跨文化读者可能难以完全理解源文隐含的社会批评意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般性讨论电影情节的语境，术语处理得当，但缺乏对“电影里警察还特地问了”这一对比性语境（现实与电影反差）的显化，可能影响目标读者对源文意图的把握。\"\n  },\n  \"overall_score\": 3.7\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了字面意思，但将“面对高利贷”译为“In the face of loan sharks”丢失了原文“面对高利贷（威胁/困境）”的隐含被动承受意味，且“是否有难处”译为“if there were any difficulties”弱化了“难处”在中文语境中特指隐情或困境的语义，存在轻微语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构清晰，问句逻辑与源文一致，但“In the face of loan sharks”作为状语置于句首略显生硬，可优化为更自然的英语表达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"将“高利贷”译为“loan sharks”是恰当的英语文化对应表达，但未对“报警”背后的社会文化语境（如对警方信任度）做任何补充，跨文化读者可能难以完全理解源文隐含的社会批评意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般性讨论电影情节的语境，术语处理得当，但缺乏对“电影里警察还特地问了”这一对比性语境（现实与电影反差）的显化，可能影响目标读者对源文意图的把握。\"\n  },\n  \"overall_score\": 3.7\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.7,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00152368,
+ "api_key_env_var": "LLM_API_KEY"
+}

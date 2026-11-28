@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1231",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5e03a2d114373757cefed3d9b58d93b6a3afbd2c40a196c24f0c4b6603631ec7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f1ef84dc91aee8a5d5d4ef2a8b85c954a4567f5b1c32e62f90847891ae663d36",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:19.886+00:00",
+  "response_received_utc": "2026-11-27T22:03:21.205+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:19.886+00:00",
+  "latency_seconds": 1.319,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:19.886+00:00",
+    "received_utc": "2026-11-27T22:03:21.205+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.319,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "519926a8-f0d0-4d58-ba97-c696cc745689",
+   "object": "chat.completion",
+   "created": 1795817000,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了“怎么样”所询问的整体评价和“好用吗”所询问的易用性，并将“对表”误译为“pair watch”，仅保留了部分“好用”的含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“机械对表”被错误处理为“mechanical pair watch”，未传达“机械手表”和“情侣对表”的含义，且未反馈“怎么样”的评价询问。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“对表”在中文消费语境中指情侣配对手表，译文“pair watch”不符合目标文化的产品命名习惯，缺乏本地化适配。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配产品咨询的语境，未能提供“机械对表”的领域知识背景，且目标读者难以理解源文细节。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 250,
+    "total_tokens": 789,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了“怎么样”所询问的整体评价和“好用吗”所询问的易用性，并将“对表”误译为“pair watch”，仅保留了部分“好用”的含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“机械对表”被错误处理为“mechanical pair watch”，未传达“机械手表”和“情侣对表”的含义，且未反馈“怎么样”的评价询问。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“对表”在中文消费语境中指情侣配对手表，译文“pair watch”不符合目标文化的产品命名习惯，缺乏本地化适配。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配产品咨询的语境，未能提供“机械对表”的领域知识背景，且目标读者难以理解源文细节。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了“怎么样”所询问的整体评价和“好用吗”所询问的易用性，并将“对表”误译为“pair watch”，仅保留了部分“好用”的含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“机械对表”被错误处理为“mechanical pair watch”，未传达“机械手表”和“情侣对表”的含义，且未反馈“怎么样”的评价询问。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“对表”在中文消费语境中指情侣配对手表，译文“pair watch”不符合目标文化的产品命名习惯，缺乏本地化适配。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配产品咨询的语境，未能提供“机械对表”的领域知识背景，且目标读者难以理解源文细节。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116268,
+ "api_key_env_var": "LLM_API_KEY"
+}

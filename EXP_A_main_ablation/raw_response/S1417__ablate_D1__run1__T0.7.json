@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1417",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "16a925e51add86ab2963fcc1afbb09d18e246b73d381d4fe8592c28fbbc7702c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9e17085499c2fe3d77014661fde9b8dec2dac708a86ee37ca8e99c0ce8b1fba7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:34.411+00:00",
+  "response_received_utc": "2026-11-27T22:48:36.626+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:34.411+00:00",
+  "latency_seconds": 2.215,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:34.411+00:00",
+    "received_utc": "2026-11-27T22:48:36.626+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.215,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "01be15d3-49b8-4a34-afd2-576cdb392cc6",
+   "object": "chat.completion",
+   "created": 1795819714,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'都是使用另一间'的语义模糊，可能指'都需要使用另一个房间/系统'，译文'they use another room'将'都是'泛化为'they'，且丢失了'都'的全称含义，语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'系统'译为'system'恰当，但'都是使用另一间'的隐含主语和'都'的语义未准确处理，准确性评估显示存在语义丢失和指代模糊问题。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语，'another room'为直译，基本符合目标文化表达规范，但未处理源文省略名词（另一间什么）的歧义。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏上下文支撑，'another room'未说明与'system'的关系，读者难以理解'系统不便'与'使用另一间'之间的逻辑关联。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 253,
+    "total_tokens": 802,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'都是使用另一间'的语义模糊，可能指'都需要使用另一个房间/系统'，译文'they use another room'将'都是'泛化为'they'，且丢失了'都'的全称含义，语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'系统'译为'system'恰当，但'都是使用另一间'的隐含主语和'都'的语义未准确处理，准确性评估显示存在语义丢失和指代模糊问题。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语，'another room'为直译，基本符合目标文化表达规范，但未处理源文省略名词（另一间什么）的歧义。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏上下文支撑，'another room'未说明与'system'的关系，读者难以理解'系统不便'与'使用另一间'之间的逻辑关联。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'都是使用另一间'的语义模糊，可能指'都需要使用另一个房间/系统'，译文'they use another room'将'都是'泛化为'they'，且丢失了'都'的全称含义，语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'系统'译为'system'恰当，但'都是使用另一间'的隐含主语和'都'的语义未准确处理，准确性评估显示存在语义丢失和指代模糊问题。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语，'another room'为直译，基本符合目标文化表达规范，但未处理源文省略名词（另一间什么）的歧义。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏上下文支撑，'another room'未说明与'system'的关系，读者难以理解'系统不便'与'使用另一间'之间的逻辑关联。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118468,
+ "api_key_env_var": "LLM_API_KEY"
+}

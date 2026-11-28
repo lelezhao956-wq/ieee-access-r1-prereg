@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1554",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8512b4bad2aa5b160052564f1db4620825cc184a22da7fdf401b0748af25ad78"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "88fcb678ae73c541f2bfa467ae7d7e2e45273be8c47832b9eeec7febe74fddb8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:03.948+00:00",
+  "response_received_utc": "2026-11-27T22:57:05.755+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:03.948+00:00",
+  "latency_seconds": 1.807,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:03.948+00:00",
+    "received_utc": "2026-11-27T22:57:05.755+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.807,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0236242f-f1c2-4436-9814-f2decd48fd97",
+   "object": "chat.completion",
+   "created": 1795820224,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'其中13元的虾饺就一个'译为'One of them is only one shrimp dumpling for 13 yuan'，'其中'指代不明（'them'无先行词），'就一个'的强调语气（竟然只有一个）被弱化为'only one'，且'13元的虾饺'结构被拆解导致语义重心偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'虾饺'译为'shrimp dumpling'基本恰当，但'其中'的指代对象缺失、'就一个'的感叹语气未在语法层面体现，整体准确性因结构歧义而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虾饺作为广式点心的文化意象在'shrimp dumpling'中大致可传达，但源文对'13元仅一个'的惊讶/吐槽语气在译文中因'One of them'的模糊指代而削弱了文化语境中的消费体验表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对'其中'所指对象的背景锚定，'One of them'在无上下文时产生指代歧义，且未保留源文口语化吐槽的语域风格。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 314,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 515
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'其中13元的虾饺就一个'译为'One of them is only one shrimp dumpling for 13 yuan'，'其中'指代不明（'them'无先行词），'就一个'的强调语气（竟然只有一个）被弱化为'only one'，且'13元的虾饺'结构被拆解导致语义重心偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'虾饺'译为'shrimp dumpling'基本恰当，但'其中'的指代对象缺失、'就一个'的感叹语气未在语法层面体现，整体准确性因结构歧义而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虾饺作为广式点心的文化意象在'shrimp dumpling'中大致可传达，但源文对'13元仅一个'的惊讶/吐槽语气在译文中因'One of them'的模糊指代而削弱了文化语境中的消费体验表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对'其中'所指对象的背景锚定，'One of them'在无上下文时产生指代歧义，且未保留源文口语化吐槽的语域风格。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'其中13元的虾饺就一个'译为'One of them is only one shrimp dumpling for 13 yuan'，'其中'指代不明（'them'无先行词），'就一个'的强调语气（竟然只有一个）被弱化为'only one'，且'13元的虾饺'结构被拆解导致语义重心偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'虾饺'译为'shrimp dumpling'基本恰当，但'其中'的指代对象缺失、'就一个'的感叹语气未在语法层面体现，整体准确性因结构歧义而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虾饺作为广式点心的文化意象在'shrimp dumpling'中大致可传达，但源文对'13元仅一个'的惊讶/吐槽语气在译文中因'One of them'的模糊指代而削弱了文化语境中的消费体验表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对'其中'所指对象的背景锚定，'One of them'在无上下文时产生指代歧义，且未保留源文口语化吐槽的语域风格。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00177356,
+ "api_key_env_var": "LLM_API_KEY"
+}

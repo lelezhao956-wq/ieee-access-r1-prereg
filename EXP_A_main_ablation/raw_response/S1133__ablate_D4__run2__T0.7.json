@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1133",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5ff091c9f289c895396de75b975dca41ecf187a316140085f6f5ac194a72c22f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2becbc44ba6bfef4207d332c96fbcf862f0e43ae2587b15eee7042737752f018",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:12.465+00:00",
+  "response_received_utc": "2026-11-27T21:44:14.094+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:12.465+00:00",
+  "latency_seconds": 1.629,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:12.465+00:00",
+    "received_utc": "2026-11-27T21:44:14.094+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.629,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3e6a3005-ead6-4a21-a665-5ecc485470c3",
+   "object": "chat.completion",
+   "created": 1795815852,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'performing art'应为'performance art'，且作品标题《背后的故事系列之溪山无尽图》被误译为'The Story Behind the Series of Endless Pictures of Xishan'，丢失了'溪山无尽图'的画作名称含义；'reconstruct'译为'reconstruct'不准确，应为'reconstruct'或'recreate'，但'reconstruct'在上下文中尚可接受。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'装置艺术'译为'installation art'正确，但'表演艺术'误译为'performing art'（应为'performance art'）；标题翻译严重失真；'recycled materials'和'waste'处理尚可，但整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本传达了跨文化信息，但画作标题的翻译未能保留中国文化意象，'溪山无尽图'被生硬直译，目标文化读者难以理解其作为经典山水画的文化内涵。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 262,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 305
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'performing art'应为'performance art'，且作品标题《背后的故事系列之溪山无尽图》被误译为'The Story Behind the Series of Endless Pictures of Xishan'，丢失了'溪山无尽图'的画作名称含义；'reconstruct'译为'reconstruct'不准确，应为'reconstruct'或'recreate'，但'reconstruct'在上下文中尚可接受。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'装置艺术'译为'installation art'正确，但'表演艺术'误译为'performing art'（应为'performance art'）；标题翻译严重失真；'recycled materials'和'waste'处理尚可，但整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本传达了跨文化信息，但画作标题的翻译未能保留中国文化意象，'溪山无尽图'被生硬直译，目标文化读者难以理解其作为经典山水画的文化内涵。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'performing art'应为'performance art'，且作品标题《背后的故事系列之溪山无尽图》被误译为'The Story Behind the Series of Endless Pictures of Xishan'，丢失了'溪山无尽图'的画作名称含义；'reconstruct'译为'reconstruct'不准确，应为'reconstruct'或'recreate'，但'reconstruct'在上下文中尚可接受。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'装置艺术'译为'installation art'正确，但'表演艺术'误译为'performing art'（应为'performance art'）；标题翻译严重失真；'recycled materials'和'waste'处理尚可，但整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本传达了跨文化信息，但画作标题的翻译未能保留中国文化意象，'溪山无尽图'被生硬直译，目标文化读者难以理解其作为经典山水画的文化内涵。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00136068,
+ "api_key_env_var": "LLM_API_KEY"
+}

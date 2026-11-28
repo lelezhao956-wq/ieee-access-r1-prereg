@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0089",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f532f3df1ab9ea447e4163c3f6f4a6ba935a2949f4552eb0bcd8ae3a61af1781"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "60b6b7d99ce335c63a9dec683a37392550a29c5c95719f091b1c27a50d6eef8b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:45.217+00:00",
+  "response_received_utc": "2026-11-27T22:11:54.499+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:45.217+00:00",
+  "latency_seconds": 9.282,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:45.217+00:00",
+    "received_utc": "2026-11-27T22:11:54.499+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.282,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'order'在此语境中指‘配送订单’而非‘顺序’，'pick it up'指‘取货/接单’而非字面‘捡起它’，导致核心语义完全错位；'currently trying to pick it up now'出现冗余重复（currently + now）且动作逻辑矛盾，译文未修正。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'correct order'被误译为‘正确的订单’（应为‘该订单状态正常/无误’或‘订单信息准确’），'rider'虽译对但'pick it up'完全脱离O2O配送语境本义；语法结构直译导致中文语义荒谬，段落未传达源文实际意图（系统状态确认+骑手响应中）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未体现本地O2O平台常用表达（如‘已接单’‘正在取货’），直译‘捡起它’暴露文化映射缺失；但‘骑手’一词符合中文外卖场景习惯，文化适配部分成立。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配即时配送业务语境：'order'应理解为系统订单状态，'pick up'是标准物流动词（意为‘到店取货’），译文却按字面物理动作处理，违背专业领域语义规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817506,
+   "id": "chatcmpl-ee068a51-6b2a-9fbe-89de-74c793770a12",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 716,
+    "total_tokens": 1076
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'order'在此语境中指‘配送订单’而非‘顺序’，'pick it up'指‘取货/接单’而非字面‘捡起它’，导致核心语义完全错位；'currently trying to pick it up now'出现冗余重复（currently + now）且动作逻辑矛盾，译文未修正。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'correct order'被误译为‘正确的订单’（应为‘该订单状态正常/无误’或‘订单信息准确’），'rider'虽译对但'pick it up'完全脱离O2O配送语境本义；语法结构直译导致中文语义荒谬，段落未传达源文实际意图（系统状态确认+骑手响应中）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未体现本地O2O平台常用表达（如‘已接单’‘正在取货’），直译‘捡起它’暴露文化映射缺失；但‘骑手’一词符合中文外卖场景习惯，文化适配部分成立。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配即时配送业务语境：'order'应理解为系统订单状态，'pick up'是标准物流动词（意为‘到店取货’），译文却按字面物理动作处理，违背专业领域语义规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'order'在此语境中指‘配送订单’而非‘顺序’，'pick it up'指‘取货/接单’而非字面‘捡起它’，导致核心语义完全错位；'currently trying to pick it up now'出现冗余重复（currently + now）且动作逻辑矛盾，译文未修正。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'correct order'被误译为‘正确的订单’（应为‘该订单状态正常/无误’或‘订单信息准确’），'rider'虽译对但'pick it up'完全脱离O2O配送语境本义；语法结构直译导致中文语义荒谬，段落未传达源文实际意图（系统状态确认+骑手响应中）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未体现本地O2O平台常用表达（如‘已接单’‘正在取货’），直译‘捡起它’暴露文化映射缺失；但‘骑手’一词符合中文外卖场景习惯，文化适配部分成立。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配即时配送业务语境：'order'应理解为系统订单状态，'pick up'是标准物流动词（意为‘到店取货’），译文却按字面物理动作处理，违背专业领域语义规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012928,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

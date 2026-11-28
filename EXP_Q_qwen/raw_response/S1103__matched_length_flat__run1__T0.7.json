@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1103",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "879fa5c57a64c689885fd9aea6ffb3384ef1eb240bfcdafb22e09f18402038bc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "245726d04b862ec339b03c1bfa263b4593bf9dfa1e5ed8178103afe6db451d69",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:48.251+00:00",
+  "response_received_utc": "2026-11-27T21:29:58.745+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:48.251+00:00",
+  "latency_seconds": 10.494,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:48.251+00:00",
+    "received_utc": "2026-11-27T21:29:58.745+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.494,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文中三项原则的核心语义，但存在少量偏差：如‘以岗定人’译为'designating staffs according to positions'稍显生硬（'staffs'应为'personnel'或'staff'），'自愿公开'译为'voluntariness, publicity'未体现其作为并列行为准则的语境（更宜译为'voluntary participation and transparency'）；'谁开发、谁使用、谁负责'被简化为单数主语'the unit...'，弱化了责任主体的多元性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑层次（三大原则并列展开），术语统一（如position, dynamic management, unified management），句式处理得当，虽将中文四字短语直译略显冗余，但未破坏原意引导路径。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了中文政策文本特有的凝练口号式表达（如引号内短语），但未对‘按需设岗’‘一人一岗’等具有体制内治理文化内涵的表述作必要阐释或惯用英语政策术语适配（如'one position, one incumbent'比'one position with one staff'更符合国际公务员制度惯例），文化负载概念转化不够自然。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文准确锚定于行政规章语境，使用'new regulation', 'principles', 'unit'等术语符合政府文件英译惯例；'dynamic management'和'unified management'等表述在公共部门英文文献中有明确对应，整体契合岗位管理这一专业场景。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814989,
+   "id": "chatcmpl-0297e93a-daee-962c-9c0f-4a68bf57c38e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 415,
+    "prompt_tokens": 784,
+    "total_tokens": 1199
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文中三项原则的核心语义，但存在少量偏差：如‘以岗定人’译为'designating staffs according to positions'稍显生硬（'staffs'应为'personnel'或'staff'），'自愿公开'译为'voluntariness, publicity'未体现其作为并列行为准则的语境（更宜译为'voluntary participation and transparency'）；'谁开发、谁使用、谁负责'被简化为单数主语'the unit...'，弱化了责任主体的多元性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑层次（三大原则并列展开），术语统一（如position, dynamic management, unified management），句式处理得当，虽将中文四字短语直译略显冗余，但未破坏原意引导路径。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了中文政策文本特有的凝练口号式表达（如引号内短语），但未对‘按需设岗’‘一人一岗’等具有体制内治理文化内涵的表述作必要阐释或惯用英语政策术语适配（如'one position, one incumbent'比'one position with one staff'更符合国际公务员制度惯例），文化负载概念转化不够自然。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文准确锚定于行政规章语境，使用'new regulation', 'principles', 'unit'等术语符合政府文件英译惯例；'dynamic management'和'unified management'等表述在公共部门英文文献中有明确对应，整体契合岗位管理这一专业场景。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文中三项原则的核心语义，但存在少量偏差：如‘以岗定人’译为'designating staffs according to positions'稍显生硬（'staffs'应为'personnel'或'staff'），'自愿公开'译为'voluntariness, publicity'未体现其作为并列行为准则的语境（更宜译为'voluntary participation and transparency'）；'谁开发、谁使用、谁负责'被简化为单数主语'the unit...'，弱化了责任主体的多元性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑层次（三大原则并列展开），术语统一（如position, dynamic management, unified management），句式处理得当，虽将中文四字短语直译略显冗余，但未破坏原意引导路径。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了中文政策文本特有的凝练口号式表达（如引号内短语），但未对‘按需设岗’‘一人一岗’等具有体制内治理文化内涵的表述作必要阐释或惯用英语政策术语适配（如'one position, one incumbent'比'one position with one staff'更符合国际公务员制度惯例），文化负载概念转化不够自然。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文准确锚定于行政规章语境，使用'new regulation', 'principles', 'unit'等术语符合政府文件英译惯例；'dynamic management'和'unified management'等表述在公共部门英文文献中有明确对应，整体契合岗位管理这一专业场景。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014572,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1167",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b0d637afc973c4ac0e084ec09b35182e2ee4d71ea9d2cd24cf702fd0738f227f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ded4a92353182728716b176656f82fc8ad4df072cc699d27610c37fb2ec431bc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:18.614+00:00",
+  "response_received_utc": "2026-11-27T22:00:20.459+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:18.614+00:00",
+  "latency_seconds": 1.844,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:18.614+00:00",
+    "received_utc": "2026-11-27T22:00:20.459+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.844,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e6ac172f-273c-42e7-a177-45d56a6f51c4",
+   "object": "chat.completion",
+   "created": 1795816818,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但存在多处语义遗漏和误译，如漏译'精装插图'中的'精装'（hardcover已译但'插图'未明确）、'博洛尼亚获入选'结构混乱导致'获'的语义丢失、'新阅读基础目录'译为'new reading basic catalogue'不准确，且'接力出版社正版'中'正版'译为'Genuine Edition'生硬且可能引发歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本适配图书产品描述的任务背景，但术语处理不够专业，如'新阅读基础目录'和'正版'的译法不符合目标语言出版领域的惯用表达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对'博洛尼亚'这一文化专有项进行必要解释或调整，目标读者可能不了解其指博洛尼亚童书展，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏必要的背景信息补充，如'博洛尼亚'未明确为童书展，且整体表达不符合目标语言图书营销的语境规范，可读性较差。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 303,
+    "total_tokens": 902,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 471
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但存在多处语义遗漏和误译，如漏译'精装插图'中的'精装'（hardcover已译但'插图'未明确）、'博洛尼亚获入选'结构混乱导致'获'的语义丢失、'新阅读基础目录'译为'new reading basic catalogue'不准确，且'接力出版社正版'中'正版'译为'Genuine Edition'生硬且可能引发歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本适配图书产品描述的任务背景，但术语处理不够专业，如'新阅读基础目录'和'正版'的译法不符合目标语言出版领域的惯用表达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对'博洛尼亚'这一文化专有项进行必要解释或调整，目标读者可能不了解其指博洛尼亚童书展，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏必要的背景信息补充，如'博洛尼亚'未明确为童书展，且整体表达不符合目标语言图书营销的语境规范，可读性较差。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但存在多处语义遗漏和误译，如漏译'精装插图'中的'精装'（hardcover已译但'插图'未明确）、'博洛尼亚获入选'结构混乱导致'获'的语义丢失、'新阅读基础目录'译为'new reading basic catalogue'不准确，且'接力出版社正版'中'正版'译为'Genuine Edition'生硬且可能引发歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本适配图书产品描述的任务背景，但术语处理不够专业，如'新阅读基础目录'和'正版'的译法不符合目标语言出版领域的惯用表达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对'博洛尼亚'这一文化专有项进行必要解释或调整，目标读者可能不了解其指博洛尼亚童书展，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏必要的背景信息补充，如'博洛尼亚'未明确为童书展，且整体表达不符合目标语言图书营销的语境规范，可读性较差。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168556,
+ "api_key_env_var": "LLM_API_KEY"
+}

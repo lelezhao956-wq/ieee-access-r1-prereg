@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1429",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fe091def5c16856d8ccdbf14dad4611844c42dac0cd462916748af451bf11647"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "aabd393928d7abd296614cc79cf28dd905d921cc22121506410eca2142a06ade",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:33:49.536+00:00",
+  "response_received_utc": "2026-11-27T22:33:51.658+00:00",
+  "first_request_sent_utc": "2026-11-27T22:33:49.536+00:00",
+  "latency_seconds": 2.123,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:33:49.536+00:00",
+    "received_utc": "2026-11-27T22:33:51.658+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.123,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e7f0171a-a6ee-4f06-b4aa-f5d727b47ae7",
+   "object": "chat.completion",
+   "created": 1795818829,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文保留了'没想到'和'看不起晶圆制造服务'的基本意思，但'如今却也要开始做晶圆代工'被误译为'have to start foundry wafers'，丢失了'开始做'的动词含义，且'foundry wafers'作为动词短语不合语法，造成语义模糊。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'晶圆制造服务'译为'wafer manufacturing services'恰当，但'晶圆代工'应译为'wafer foundry'或'foundry business'，译文'foundry wafers'处理不当；整体语法结构'I didn't expect giants who...but now they also have to...'存在句法混乱，'but'连接不当。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文涉及半导体行业语境，译文基本传递了'巨头从看不起到不得不做'的对比，但'foundry wafers'未能准确体现'晶圆代工'的行业含义，目标读者可能难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配半导体专业语境，'foundry wafers'不符合行业术语表达，且句子结构不清晰，未能满足专业领域对准确性和可读性的要求。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 318,
+    "total_tokens": 885,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 439
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文保留了'没想到'和'看不起晶圆制造服务'的基本意思，但'如今却也要开始做晶圆代工'被误译为'have to start foundry wafers'，丢失了'开始做'的动词含义，且'foundry wafers'作为动词短语不合语法，造成语义模糊。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'晶圆制造服务'译为'wafer manufacturing services'恰当，但'晶圆代工'应译为'wafer foundry'或'foundry business'，译文'foundry wafers'处理不当；整体语法结构'I didn't expect giants who...but now they also have to...'存在句法混乱，'but'连接不当。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文涉及半导体行业语境，译文基本传递了'巨头从看不起到不得不做'的对比，但'foundry wafers'未能准确体现'晶圆代工'的行业含义，目标读者可能难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配半导体专业语境，'foundry wafers'不符合行业术语表达，且句子结构不清晰，未能满足专业领域对准确性和可读性的要求。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文保留了'没想到'和'看不起晶圆制造服务'的基本意思，但'如今却也要开始做晶圆代工'被误译为'have to start foundry wafers'，丢失了'开始做'的动词含义，且'foundry wafers'作为动词短语不合语法，造成语义模糊。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'晶圆制造服务'译为'wafer manufacturing services'恰当，但'晶圆代工'应译为'wafer foundry'或'foundry business'，译文'foundry wafers'处理不当；整体语法结构'I didn't expect giants who...but now they also have to...'存在句法混乱，'but'连接不当。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文涉及半导体行业语境，译文基本传递了'巨头从看不起到不得不做'的对比，但'foundry wafers'未能准确体现'晶圆代工'的行业含义，目标读者可能难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配半导体专业语境，'foundry wafers'不符合行业术语表达，且句子结构不清晰，未能满足专业领域对准确性和可读性的要求。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00171356,
+ "api_key_env_var": "LLM_API_KEY"
+}

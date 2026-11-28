@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1531",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2b560aa0d074649b3c84a093177041ca59045638e96b7f8cbae18c6c2417dea0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7520cfacdb1825d766981a0ee74acf9b9416f5d0a7fffd6c8ac2ca180234be16",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:49.449+00:00",
+  "response_received_utc": "2026-11-27T21:54:51.404+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:49.449+00:00",
+  "latency_seconds": 1.955,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:49.449+00:00",
+    "received_utc": "2026-11-27T21:54:51.404+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.955,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0e4c65ed-40b2-4377-a0a7-e56116b9091c",
+   "object": "chat.completion",
+   "created": 1795816489,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但'请勿通入'被误译为'Please do not pass into'，缺少宾语且无法表达'不要使溶剂流入芯片'的指令含义，属于核心动作语义的误译和结构歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上盖板''通入'处理不当，'upper cover'可接受但'pass into'未体现'引入/通入流体'的专业含义，语法上'pass into'缺宾语导致准确性受损。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"PC材质和化学兼容性警示属于通用技术表达，无特殊文化习语，译文基本符合英文技术说明书语域，但表达不够地道规范。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 197,
+    "total_tokens": 763,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但'请勿通入'被误译为'Please do not pass into'，缺少宾语且无法表达'不要使溶剂流入芯片'的指令含义，属于核心动作语义的误译和结构歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上盖板''通入'处理不当，'upper cover'可接受但'pass into'未体现'引入/通入流体'的专业含义，语法上'pass into'缺宾语导致准确性受损。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"PC材质和化学兼容性警示属于通用技术表达，无特殊文化习语，译文基本符合英文技术说明书语域，但表达不够地道规范。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但'请勿通入'被误译为'Please do not pass into'，缺少宾语且无法表达'不要使溶剂流入芯片'的指令含义，属于核心动作语义的误译和结构歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上盖板''通入'处理不当，'upper cover'可接受但'pass into'未体现'引入/通入流体'的专业含义，语法上'pass into'缺宾语导致准确性受损。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"PC材质和化学兼容性警示属于通用技术表达，无特殊文化习语，译文基本符合英文技术说明书语域，但表达不够地道规范。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00097768,
+ "api_key_env_var": "LLM_API_KEY"
+}

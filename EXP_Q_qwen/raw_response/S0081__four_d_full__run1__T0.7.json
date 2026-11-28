@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0081",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "11d184bddc49e09e174cb449eb41df94685404948e2e363387cc3a6fd3c379a0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3b62110a3ac00d92b9dd716cc804acd8c599889d8963ad0101c4aaf8485b10c2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:04.281+00:00",
+  "response_received_utc": "2026-11-27T22:24:13.562+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:04.281+00:00",
+  "latency_seconds": 9.281,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:04.281+00:00",
+    "received_utc": "2026-11-27T22:24:13.562+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.281,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'Take cover now!!' 误译为 '现在就盖住！'，完全曲解了 'cover' 作为安全防护动作（躲避、隐蔽）的语义，属严重误译；同时省略了原文中强调紧急性的感叹号层级和口语化播报语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'Take cover' 被错误对应为‘盖住’而非‘寻找掩体/立即躲避’；语法上中文动宾结构失当（‘盖住’缺宾语且语义荒谬），准确性崩溃，段落结构虽简短但未能传达原文指令性、紧迫性与媒体播报语境的一致性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Take cover now!!' 是美国气象应急广播的标准警示用语，需映射为中国公众熟知的防灾指令如‘立即就近躲避！’或‘马上躲进掩体！’；直译‘盖住’既无文化对应，也违背中国气象预警规范用语，未做任何跨文化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配灾害预警的专业语境，缺失‘龙卷风预警’在中国对应的应急响应术语（如‘紧急避险’‘进入防空洞/坚固建筑内’），语言风格不符合中国《国家气象灾害应急预案》的表述规范，也未体现公共广播所需的权威性与可执行性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818245,
+   "id": "chatcmpl-36b419e0-ef4f-9823-a188-9e7d0b6839ee",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 720,
+    "total_tokens": 1081
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'Take cover now!!' 误译为 '现在就盖住！'，完全曲解了 'cover' 作为安全防护动作（躲避、隐蔽）的语义，属严重误译；同时省略了原文中强调紧急性的感叹号层级和口语化播报语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'Take cover' 被错误对应为‘盖住’而非‘寻找掩体/立即躲避’；语法上中文动宾结构失当（‘盖住’缺宾语且语义荒谬），准确性崩溃，段落结构虽简短但未能传达原文指令性、紧迫性与媒体播报语境的一致性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Take cover now!!' 是美国气象应急广播的标准警示用语，需映射为中国公众熟知的防灾指令如‘立即就近躲避！’或‘马上躲进掩体！’；直译‘盖住’既无文化对应，也违背中国气象预警规范用语，未做任何跨文化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配灾害预警的专业语境，缺失‘龙卷风预警’在中国对应的应急响应术语（如‘紧急避险’‘进入防空洞/坚固建筑内’），语言风格不符合中国《国家气象灾害应急预案》的表述规范，也未体现公共广播所需的权威性与可执行性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'Take cover now!!' 误译为 '现在就盖住！'，完全曲解了 'cover' 作为安全防护动作（躲避、隐蔽）的语义，属严重误译；同时省略了原文中强调紧急性的感叹号层级和口语化播报语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'Take cover' 被错误对应为‘盖住’而非‘寻找掩体/立即躲避’；语法上中文动宾结构失当（‘盖住’缺宾语且语义荒谬），准确性崩溃，段落结构虽简短但未能传达原文指令性、紧迫性与媒体播报语境的一致性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Take cover now!!' 是美国气象应急广播的标准警示用语，需映射为中国公众熟知的防灾指令如‘立即就近躲避！’或‘马上躲进掩体！’；直译‘盖住’既无文化对应，也违背中国气象预警规范用语，未做任何跨文化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配灾害预警的专业语境，缺失‘龙卷风预警’在中国对应的应急响应术语（如‘紧急避险’‘进入防空洞/坚固建筑内’），语言风格不符合中国《国家气象灾害应急预案》的表述规范，也未体现公共广播所需的权威性与可执行性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001298,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

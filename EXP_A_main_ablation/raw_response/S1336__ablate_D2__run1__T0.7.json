@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1336",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9303c4e0aa189c81706913d86e64dc5cbbf9d7775c3334c6abe7aa46443968f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fa38a40a72f5b7e0ceacd71c8c5d41de31a56624e5b0158cca34552fd1babc92",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:25.977+00:00",
+  "response_received_utc": "2026-11-27T21:51:27.440+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:25.977+00:00",
+  "latency_seconds": 1.463,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:25.977+00:00",
+    "received_utc": "2026-11-27T21:51:27.440+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.463,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b444cabb-5e26-49a0-879f-f0747a563be3",
+   "object": "chat.completion",
+   "created": 1795816286,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文传达了'如果接不了就不要接'的基本意思，但'it'指代不明，且'not possible'弱化了'接不到'（无法接听/承接）的具体含义，存在轻微语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未明显偏离任务，但缺乏上下文锚定，'it'的指代和'接'的具体场景未明确，可能影响理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用直译，未涉及文化习语，但目标文化中'don't take it'可能被误解为'不要接受'，与'接听'场景有歧义风险。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未提供足够背景信息，'接'的具体含义（接电话/接任务）不明，在专业或日常语境中可能产生歧义。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 240,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文传达了'如果接不了就不要接'的基本意思，但'it'指代不明，且'not possible'弱化了'接不到'（无法接听/承接）的具体含义，存在轻微语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未明显偏离任务，但缺乏上下文锚定，'it'的指代和'接'的具体场景未明确，可能影响理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用直译，未涉及文化习语，但目标文化中'don't take it'可能被误解为'不要接受'，与'接听'场景有歧义风险。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未提供足够背景信息，'接'的具体含义（接电话/接任务）不明，在专业或日常语境中可能产生歧义。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文传达了'如果接不了就不要接'的基本意思，但'it'指代不明，且'not possible'弱化了'接不到'（无法接听/承接）的具体含义，存在轻微语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未明显偏离任务，但缺乏上下文锚定，'it'的指代和'接'的具体场景未明确，可能影响理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用直译，未涉及文化习语，但目标文化中'don't take it'可能被误解为'不要接受'，与'接听'场景有歧义风险。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未提供足够背景信息，'接'的具体含义（接电话/接任务）不明，在专业或日常语境中可能产生歧义。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00111468,
+ "api_key_env_var": "LLM_API_KEY"
+}

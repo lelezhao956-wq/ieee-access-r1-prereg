@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0602",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "954f898e0bb163c2ec5e39e9713be6b08525d3ae780819028babc9c1f8cc3c2f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6ab5f60cc732b33fa4ac54e55e93ee99d7e1d0e26632c10f213a49f64a577c7f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:53.146+00:00",
+  "response_received_utc": "2026-11-27T21:37:03.338+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:53.146+00:00",
+  "latency_seconds": 10.192,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:53.146+00:00",
+    "received_utc": "2026-11-27T21:37:03.338+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.192,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘line out the door’误译为‘一条线’而非‘排队长龙’），动词时态与逻辑关系错乱（‘they were taking breaks and talking’被切分为无连接的并列动作），且‘like we weren't even here’被曲解为‘我们甚至没来过这里’，实为强调被忽视/无视的现场存在感，隐含讽刺语气完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘line out the door’未识别为习语，译为字面‘一条线’属致命误译；语法层面主谓混乱、缺乏标点导致语义断裂；准确性全面崩溃；段落结构未反映原文紧凑讽刺的叙事节奏；各阶段反馈均显示基础处理失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘line out the door’为英语中表人潮拥挤的高频文化习语，也未将‘talking about random non-work related stuff like we weren't even here’这一美式职场讽刺表达转化为中文自然对应的‘当着我们的面聊八卦’或‘仿佛我们不存在似的’，文化适配完全缺失，目标语表达生硬违和。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配口语化叙事语境（如客户投诉、现场观察等常见场景），专业语感与社会语用脱节；未采用中文职场话语中惯用的轻讽刺表达（如‘压根儿没把我们当回事’），语言风格既不本地化也不符合真实交际场景要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815414,
+   "id": "chatcmpl-38b93b12-0988-91c4-b419-ec2a1dfe9e72",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 725,
+    "total_tokens": 1122
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘line out the door’误译为‘一条线’而非‘排队长龙’），动词时态与逻辑关系错乱（‘they were taking breaks and talking’被切分为无连接的并列动作），且‘like we weren't even here’被曲解为‘我们甚至没来过这里’，实为强调被忽视/无视的现场存在感，隐含讽刺语气完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘line out the door’未识别为习语，译为字面‘一条线’属致命误译；语法层面主谓混乱、缺乏标点导致语义断裂；准确性全面崩溃；段落结构未反映原文紧凑讽刺的叙事节奏；各阶段反馈均显示基础处理失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘line out the door’为英语中表人潮拥挤的高频文化习语，也未将‘talking about random non-work related stuff like we weren't even here’这一美式职场讽刺表达转化为中文自然对应的‘当着我们的面聊八卦’或‘仿佛我们不存在似的’，文化适配完全缺失，目标语表达生硬违和。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配口语化叙事语境（如客户投诉、现场观察等常见场景），专业语感与社会语用脱节；未采用中文职场话语中惯用的轻讽刺表达（如‘压根儿没把我们当回事’），语言风格既不本地化也不符合真实交际场景要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘line out the door’误译为‘一条线’而非‘排队长龙’），动词时态与逻辑关系错乱（‘they were taking breaks and talking’被切分为无连接的并列动作），且‘like we weren't even here’被曲解为‘我们甚至没来过这里’，实为强调被忽视/无视的现场存在感，隐含讽刺语气完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘line out the door’未识别为习语，译为字面‘一条线’属致命误译；语法层面主谓混乱、缺乏标点导致语义断裂；准确性全面崩溃；段落结构未反映原文紧凑讽刺的叙事节奏；各阶段反馈均显示基础处理失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘line out the door’为英语中表人潮拥挤的高频文化习语，也未将‘talking about random non-work related stuff like we weren't even here’这一美式职场讽刺表达转化为中文自然对应的‘当着我们的面聊八卦’或‘仿佛我们不存在似的’，文化适配完全缺失，目标语表达生硬违和。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配口语化叙事语境（如客户投诉、现场观察等常见场景），专业语感与社会语用脱节；未采用中文职场话语中惯用的轻讽刺表达（如‘压根儿没把我们当回事’），语言风格既不本地化也不符合真实交际场景要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001374,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

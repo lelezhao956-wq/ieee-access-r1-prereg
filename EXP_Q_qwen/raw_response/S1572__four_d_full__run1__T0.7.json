@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1572",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b8c0594c8e369ba2737a279053420323f4ff3facfca6c16fe29dc005a94ed4ff"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bf721e2e9824c7c83999a9fd1195639d1eef3159553514e1c4c66d53cf751b2e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:37.032+00:00",
+  "response_received_utc": "2026-11-27T22:02:46.233+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:37.032+00:00",
+  "latency_seconds": 9.202,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:37.032+00:00",
+    "received_utc": "2026-11-27T22:02:46.233+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.202,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了主语'I'和情态动词'can'，将源文的中性、简洁指令性短语异化为疑问句，引入源文未有的主观意愿与请求语气，造成显著语义偏移和信息冗余。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'取消订单'被误译为带主谓结构的疑问句，语法上虽正确但严重偏离源文零主语、无时态、纯动作短语的本质；准确性低，整体结构未能传达原指令/选项的简洁性与功能对等性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文界面常用省略主语的动宾短语（如‘或取消订单’）表达交互选项，英语本地化惯例应采用祈使式‘Cancel order’或名词短语‘Order cancellation’，译文采用口语化疑问句虽符合英语提问习惯，却违背UI文本的功能性文化规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在数字产品界面语境下，该译文不符合英语UI文案标准（应为无主语、首字母小写、无标点的动词短语），风格不一致、专业性不足，且未适配目标用户对操作按钮/链接的预期认知模型。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816957,
+   "id": "chatcmpl-91df59f2-5c47-9355-a294-997b600dc585",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 687,
+    "total_tokens": 1018
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了主语'I'和情态动词'can'，将源文的中性、简洁指令性短语异化为疑问句，引入源文未有的主观意愿与请求语气，造成显著语义偏移和信息冗余。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'取消订单'被误译为带主谓结构的疑问句，语法上虽正确但严重偏离源文零主语、无时态、纯动作短语的本质；准确性低，整体结构未能传达原指令/选项的简洁性与功能对等性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文界面常用省略主语的动宾短语（如‘或取消订单’）表达交互选项，英语本地化惯例应采用祈使式‘Cancel order’或名词短语‘Order cancellation’，译文采用口语化疑问句虽符合英语提问习惯，却违背UI文本的功能性文化规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在数字产品界面语境下，该译文不符合英语UI文案标准（应为无主语、首字母小写、无标点的动词短语），风格不一致、专业性不足，且未适配目标用户对操作按钮/链接的预期认知模型。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了主语'I'和情态动词'can'，将源文的中性、简洁指令性短语异化为疑问句，引入源文未有的主观意愿与请求语气，造成显著语义偏移和信息冗余。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'取消订单'被误译为带主谓结构的疑问句，语法上虽正确但严重偏离源文零主语、无时态、纯动作短语的本质；准确性低，整体结构未能传达原指令/选项的简洁性与功能对等性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文界面常用省略主语的动宾短语（如‘或取消订单’）表达交互选项，英语本地化惯例应采用祈使式‘Cancel order’或名词短语‘Order cancellation’，译文采用口语化疑问句虽符合英语提问习惯，却违背UI文本的功能性文化规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在数字产品界面语境下，该译文不符合英语UI文案标准（应为无主语、首字母小写、无标点的动词短语），风格不一致、专业性不足，且未适配目标用户对操作按钮/链接的预期认知模型。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012116,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

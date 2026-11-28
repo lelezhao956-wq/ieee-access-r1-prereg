@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1385",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "27c1d5abbab01b9452ff5096b2370e874122418f095a71b562cdfe52c09ee004"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c2f1cae3dcbafa56c3361eecb3f5f3b3a64541d95553b4818848391434443a32",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:24.532+00:00",
+  "response_received_utc": "2026-11-27T21:29:26.097+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:24.532+00:00",
+  "latency_seconds": 1.565,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:24.532+00:00",
+    "received_utc": "2026-11-27T21:29:26.097+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.565,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e8b0abc5-a0d7-407f-81f6-1a6c8fcd30e3",
+   "object": "chat.completion",
+   "created": 1795814964,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“他们说什么都不知道”误译为“they don't know what to say”，丢失了“他们什么都不知道”的语义，造成信息错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“订餐热线”译法恰当，但核心语义“他们什么都不知道”被误译，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“订餐热线”直译合理，但“they don't know what to say”在目标文化中可能被理解为不知说什么，而非不知情，文化适应一般。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 165,
+    "total_tokens": 709,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 288
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“他们说什么都不知道”误译为“they don't know what to say”，丢失了“他们什么都不知道”的语义，造成信息错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“订餐热线”译法恰当，但核心语义“他们什么都不知道”被误译，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“订餐热线”直译合理，但“they don't know what to say”在目标文化中可能被理解为不知说什么，而非不知情，文化适应一般。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“他们说什么都不知道”误译为“they don't know what to say”，丢失了“他们什么都不知道”的语义，造成信息错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“订餐热线”译法恰当，但核心语义“他们什么都不知道”被误译，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“订餐热线”直译合理，但“they don't know what to say”在目标文化中可能被理解为不知说什么，而非不知情，文化适应一般。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00095312,
+ "api_key_env_var": "LLM_API_KEY"
+}

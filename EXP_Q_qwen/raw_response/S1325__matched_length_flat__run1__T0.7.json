@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1325",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6fa443bc21603e96b357a0ad098abd76fd2200e637dcf794a88c5a500f88e2e7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5479591ae3d949042491b5d1bf972f74337507b8d464e2148d0482c118e64d9b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:28.130+00:00",
+  "response_received_utc": "2026-11-27T21:51:36.261+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:28.130+00:00",
+  "latency_seconds": 8.131,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:28.130+00:00",
+    "received_utc": "2026-11-27T21:51:36.261+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.131,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'It's a problem'完全曲解了源文'好的，麻烦了'的语义——源文是礼貌性应答与致歉，表达接受与体谅，而译文却传达出负面、困难甚至抱怨的含义，核心语义严重错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为对话中惯用客套应答的功能定位，错误将其处理为对问题的陈述，导致话语功能（acceptance + politeness mitigation）彻底丢失，任务路由失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文'麻烦了'承载谦逊礼让的文化语用负荷，对应英语应为'Thanks for your trouble'或'I appreciate the trouble'等，而'It's a problem'在英语文化中暗示障碍或责备，引发负面文化联想，映射严重失当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在常规对话语境中（如对方刚提出请求或协助），'好的，麻烦了'明确锚定于合作性人际互动，译文'It's a problem'破坏语境连贯性，使听者误判说话人态度，脱离真实交际场景。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816289,
+   "id": "chatcmpl-b19f9616-5094-9d31-bfda-d3b3e76f433e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 661,
+    "total_tokens": 970
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'It's a problem'完全曲解了源文'好的，麻烦了'的语义——源文是礼貌性应答与致歉，表达接受与体谅，而译文却传达出负面、困难甚至抱怨的含义，核心语义严重错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为对话中惯用客套应答的功能定位，错误将其处理为对问题的陈述，导致话语功能（acceptance + politeness mitigation）彻底丢失，任务路由失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文'麻烦了'承载谦逊礼让的文化语用负荷，对应英语应为'Thanks for your trouble'或'I appreciate the trouble'等，而'It's a problem'在英语文化中暗示障碍或责备，引发负面文化联想，映射严重失当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在常规对话语境中（如对方刚提出请求或协助），'好的，麻烦了'明确锚定于合作性人际互动，译文'It's a problem'破坏语境连贯性，使听者误判说话人态度，脱离真实交际场景。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'It's a problem'完全曲解了源文'好的，麻烦了'的语义——源文是礼貌性应答与致歉，表达接受与体谅，而译文却传达出负面、困难甚至抱怨的含义，核心语义严重错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为对话中惯用客套应答的功能定位，错误将其处理为对问题的陈述，导致话语功能（acceptance + politeness mitigation）彻底丢失，任务路由失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文'麻烦了'承载谦逊礼让的文化语用负荷，对应英语应为'Thanks for your trouble'或'I appreciate the trouble'等，而'It's a problem'在英语文化中暗示障碍或责备，引发负面文化联想，映射严重失当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在常规对话语境中（如对方刚提出请求或协助），'好的，麻烦了'明确锚定于合作性人际互动，译文'It's a problem'破坏语境连贯性，使听者误判说话人态度，脱离真实交际场景。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

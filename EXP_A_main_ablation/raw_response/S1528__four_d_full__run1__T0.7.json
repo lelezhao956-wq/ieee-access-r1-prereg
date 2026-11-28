@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1528",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d22a921d27c474774c15d88b563b5aea636f511719444695ddd18aa8572475bd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c75252f5e6e4b8283726e24975e59b9d02504dc9ede4791bbd54252b0c5c17b0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:39:50.162+00:00",
+  "response_received_utc": "2026-11-27T22:39:52.285+00:00",
+  "first_request_sent_utc": "2026-11-27T22:39:50.162+00:00",
+  "latency_seconds": 2.123,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:39:50.162+00:00",
+    "received_utc": "2026-11-27T22:39:52.285+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.123,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e5c261ca-7770-46f9-91b4-f8ce8c9b67cb",
+   "object": "chat.completion",
+   "created": 1795819190,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键实体误译：将“澳大”（澳门大学）误译为“Australia”（澳大利亚）和“University of Australia”，严重歪曲原意；同时“中医药”被简化为“medicine”，丢失文化专指含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“澳大”和“中医药”译法错误，导致信息严重失真；译文语法结构基本可读，但语义准确性极低。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将澳门大学误作澳大利亚大学，完全丢失地域文化指涉；中医药文化专有概念被泛化翻译，未做任何文化适应处理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配学术或专业语境，机构名称和核心术语误译使背景信息错误，无法帮助目标读者理解原文细节。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 730,
+    "completion_tokens": 230,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 474
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键实体误译：将“澳大”（澳门大学）误译为“Australia”（澳大利亚）和“University of Australia”，严重歪曲原意；同时“中医药”被简化为“medicine”，丢失文化专指含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“澳大”和“中医药”译法错误，导致信息严重失真；译文语法结构基本可读，但语义准确性极低。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将澳门大学误作澳大利亚大学，完全丢失地域文化指涉；中医药文化专有概念被泛化翻译，未做任何文化适应处理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配学术或专业语境，机构名称和核心术语误译使背景信息错误，无法帮助目标读者理解原文细节。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键实体误译：将“澳大”（澳门大学）误译为“Australia”（澳大利亚）和“University of Australia”，严重歪曲原意；同时“中医药”被简化为“medicine”，丢失文化专指含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“澳大”和“中医药”译法错误，导致信息严重失真；译文语法结构基本可读，但语义准确性极低。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将澳门大学误作澳大利亚大学，完全丢失地域文化指涉；中医药文化专有概念被泛化翻译，未做任何文化适应处理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配学术或专业语境，机构名称和核心术语误译使背景信息错误，无法帮助目标读者理解原文细节。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00139912,
+ "api_key_env_var": "LLM_API_KEY"
+}

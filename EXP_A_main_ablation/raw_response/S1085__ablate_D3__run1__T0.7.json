@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1085",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "795b2aee53e0dcd87d20731329eea9c8580587e30c67abef9641f3cd9cfbfbbe"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e46b188f8f5c7cc7e145b79b556e25ac753c0e59d370e681a440fa2d4e3b9036",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:49.703+00:00",
+  "response_received_utc": "2026-11-27T21:42:52.084+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:49.703+00:00",
+  "latency_seconds": 2.381,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:49.703+00:00",
+    "received_utc": "2026-11-27T21:42:52.084+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.381,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "54a7a1c0-b81f-45b1-8d1a-4bb2bf58a65e",
+   "object": "chat.completion",
+   "created": 1795815769,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要意思，但存在多处语义偏差：'都是泪'直译不当，丢失情感色彩；'后期给你算各种费用'误译为将来时且主语错误，导致语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'推卸责任'、'装修'译法基本恰当，但语法结构生硬，'I don't want to say all of them are tears'造成歧义，'I will calculate'时态和主语错误，影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'都是泪'是中文网络用语，直译未传达无奈情感，目标文化读者难以理解；整体语言风格口语化但不够地道，未适配英语表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了抱怨装修公司的日常语境，但未提供足够背景帮助理解'都是泪'等文化细节，且语法错误影响专业度。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 254,
+    "total_tokens": 869,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 487
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要意思，但存在多处语义偏差：'都是泪'直译不当，丢失情感色彩；'后期给你算各种费用'误译为将来时且主语错误，导致语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'推卸责任'、'装修'译法基本恰当，但语法结构生硬，'I don't want to say all of them are tears'造成歧义，'I will calculate'时态和主语错误，影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'都是泪'是中文网络用语，直译未传达无奈情感，目标文化读者难以理解；整体语言风格口语化但不够地道，未适配英语表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了抱怨装修公司的日常语境，但未提供足够背景帮助理解'都是泪'等文化细节，且语法错误影响专业度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要意思，但存在多处语义偏差：'都是泪'直译不当，丢失情感色彩；'后期给你算各种费用'误译为将来时且主语错误，导致语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'推卸责任'、'装修'译法基本恰当，但语法结构生硬，'I don't want to say all of them are tears'造成歧义，'I will calculate'时态和主语错误，影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'都是泪'是中文网络用语，直译未传达无奈情感，目标文化读者难以理解；整体语言风格口语化但不够地道，未适配英语表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了抱怨装修公司的日常语境，但未提供足够背景帮助理解'都是泪'等文化细节，且语法错误影响专业度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00150556,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0388",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2d81a5f2ed8fb63931191acc6bc0cb5a9e792db605a0888053dae3b8db068fed"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6e48b0c865408cd2faf9d71b95516e9efde5ad7cc9efd493d439ef430e0b3fe2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:12:29.815+00:00",
+  "response_received_utc": "2026-11-27T23:12:32.402+00:00",
+  "first_request_sent_utc": "2026-11-27T23:12:29.815+00:00",
+  "latency_seconds": 2.587,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:12:29.815+00:00",
+    "received_utc": "2026-11-27T23:12:32.402+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.587,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8a9c78c5-934d-4ffc-ae10-2db47962025a",
+   "object": "chat.completion",
+   "created": 1795821149,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"核心指令“继续点击图像位置”基本传达，但“are you able to see the images and follow where to tap”被译为“能否看到图像并跟随轻按的位置”，其中“follow where to tap”的动宾关系处理模糊，且“keep tapping”与“轻按”的力度语义略有偏差，存在轻微语义损失。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“tapping”译为“轻按”虽可接受，但未区分“tap”在触屏交互中的常见译法“点击”；第二句的并列结构“see the images and follow where to tap”在译文中被压缩为“看到图像并跟随轻按的位置”，逻辑衔接不够清晰，影响指令的可操作性。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文用户界面的指令风格，使用“您”体现礼貌，整体表达符合中文操作提示习惯，无文化隔阂。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配触屏操作指导的语境，但“跟随轻按的位置”表述不够自然，可能让读者困惑是“跟随位置”还是“跟随轻按动作”，专业交互提示的清晰度有待提升。\"}, \"overall_score\": 3.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 561,
+    "completion_tokens": 304,
+    "total_tokens": 865,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"核心指令“继续点击图像位置”基本传达，但“are you able to see the images and follow where to tap”被译为“能否看到图像并跟随轻按的位置”，其中“follow where to tap”的动宾关系处理模糊，且“keep tapping”与“轻按”的力度语义略有偏差，存在轻微语义损失。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“tapping”译为“轻按”虽可接受，但未区分“tap”在触屏交互中的常见译法“点击”；第二句的并列结构“see the images and follow where to tap”在译文中被压缩为“看到图像并跟随轻按的位置”，逻辑衔接不够清晰，影响指令的可操作性。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文用户界面的指令风格，使用“您”体现礼貌，整体表达符合中文操作提示习惯，无文化隔阂。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配触屏操作指导的语境，但“跟随轻按的位置”表述不够自然，可能让读者困惑是“跟随位置”还是“跟随轻按动作”，专业交互提示的清晰度有待提升。\"}, \"overall_score\": 3.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"核心指令“继续点击图像位置”基本传达，但“are you able to see the images and follow where to tap”被译为“能否看到图像并跟随轻按的位置”，其中“follow where to tap”的动宾关系处理模糊，且“keep tapping”与“轻按”的力度语义略有偏差，存在轻微语义损失。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“tapping”译为“轻按”虽可接受，但未区分“tap”在触屏交互中的常见译法“点击”；第二句的并列结构“see the images and follow where to tap”在译文中被压缩为“看到图像并跟随轻按的位置”，逻辑衔接不够清晰，影响指令的可操作性。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文用户界面的指令风格，使用“您”体现礼貌，整体表达符合中文操作提示习惯，无文化隔阂。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配触屏操作指导的语境，但“跟随轻按的位置”表述不够自然，可能让读者困惑是“跟随位置”还是“跟随轻按动作”，专业交互提示的清晰度有待提升。\"}, \"overall_score\": 3.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00140068,
+ "api_key_env_var": "LLM_API_KEY"
+}

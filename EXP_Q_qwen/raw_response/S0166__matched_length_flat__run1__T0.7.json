@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0166",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "530529003d6261a8f2585bbf891d720f64583f237e310c07ad872151f760035a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9796e57091c5722be4e50cd705f9939fbbb01542a597063fa7524212c20c1272",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:13.974+00:00",
+  "response_received_utc": "2026-11-27T22:01:24.822+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:13.974+00:00",
+  "latency_seconds": 10.849,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:13.974+00:00",
+    "received_utc": "2026-11-27T22:01:24.822+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.849,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'pull his shit on someone' 是俚语，意为‘对某人故弄玄虚/耍花招’，而非字面‘把他的狗屎（某人）’；‘James Randi’被错误地附着在‘狗屎’之后，造成语义完全错乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的讽刺性话语功能和施事-受事关系：原句是批评性元评论（让盖勒在兰迪面前故技重施），译文却将宾语误植为荒谬的名词修饰，导致指涉链断裂，指令意图完全丢失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘pull his shit’作为英语贬义俚语，需映射为符合中文网络/批判语境的等效表达（如‘故弄玄虚’‘耍把戏’），但直译‘狗屎’既粗俗失当又脱离原语境的理性驳斥基调，且将Randi错误物化，彻底破坏文化可接受性与专业语域适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文出自超自然现象打假语境（Geller为伪心灵术士，Randi为著名科学怀疑论者），译文丧失全部背景锚点——‘try and pull his shit’本应体现对重复欺诈行为的蔑视，却降格为无厘头脏话，完全脱离科学论战语境。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816874,
+   "id": "chatcmpl-be4cba66-b853-9bc2-a494-457671989e00",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 379,
+    "prompt_tokens": 684,
+    "total_tokens": 1063
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'pull his shit on someone' 是俚语，意为‘对某人故弄玄虚/耍花招’，而非字面‘把他的狗屎（某人）’；‘James Randi’被错误地附着在‘狗屎’之后，造成语义完全错乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的讽刺性话语功能和施事-受事关系：原句是批评性元评论（让盖勒在兰迪面前故技重施），译文却将宾语误植为荒谬的名词修饰，导致指涉链断裂，指令意图完全丢失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘pull his shit’作为英语贬义俚语，需映射为符合中文网络/批判语境的等效表达（如‘故弄玄虚’‘耍把戏’），但直译‘狗屎’既粗俗失当又脱离原语境的理性驳斥基调，且将Randi错误物化，彻底破坏文化可接受性与专业语域适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文出自超自然现象打假语境（Geller为伪心灵术士，Randi为著名科学怀疑论者），译文丧失全部背景锚点——‘try and pull his shit’本应体现对重复欺诈行为的蔑视，却降格为无厘头脏话，完全脱离科学论战语境。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'pull his shit on someone' 是俚语，意为‘对某人故弄玄虚/耍花招’，而非字面‘把他的狗屎（某人）’；‘James Randi’被错误地附着在‘狗屎’之后，造成语义完全错乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的讽刺性话语功能和施事-受事关系：原句是批评性元评论（让盖勒在兰迪面前故技重施），译文却将宾语误植为荒谬的名词修饰，导致指涉链断裂，指令意图完全丢失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘pull his shit’作为英语贬义俚语，需映射为符合中文网络/批判语境的等效表达（如‘故弄玄虚’‘耍把戏’），但直译‘狗屎’既粗俗失当又脱离原语境的理性驳斥基调，且将Randi错误物化，彻底破坏文化可接受性与专业语域适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文出自超自然现象打假语境（Geller为伪心灵术士，Randi为著名科学怀疑论者），译文丧失全部背景锚点——‘try and pull his shit’本应体现对重复欺诈行为的蔑视，却降格为无厘头脏话，完全脱离科学论战语境。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013052,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1495",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bdf27bb77c1edee757d5512241317a54380a4f1a629e1ef8d49e2384080874a3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e874a7c018b055763a6ebd742af74c14b4826a8ef0b1489fc9e3340b06691222",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:45.414+00:00",
+  "response_received_utc": "2026-11-27T21:58:55.377+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:45.414+00:00",
+  "latency_seconds": 9.963,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:45.414+00:00",
+    "received_utc": "2026-11-27T21:58:55.377+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.963,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义，但将‘战术在于’译为‘The key of the tactics is’存在概念偏差：‘tactics’是可数名词，此处泛指‘战术’概念，应为不可数用法或更准确的抽象表达（如‘tactical thinking’），且‘key of’搭配生硬，标准说法应为‘essence of’或‘nature of’；引号内英文语法错误（缺少主语和助动词，应为‘doing things right’或‘to do things right’）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未准确响应源文中隐含的对比逻辑（后文常接‘strategy is doing the right things’），此处孤立翻译削弱了与常见管理学二分框架（strategy vs. tactics）的关联性，提示意图路由不完整\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘do the things right’作为管理学经典表述（源自Drucker等），虽语法不规范但属领域内约定俗成的引语式表达，英语读者能识别其文化负载；但‘the tactics’冠词使用不当，易引发母语者对特指某套战术的误解，文化适配度略降\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在专业语境（如管理、军事、项目执行）中基本可被理解，但缺乏对‘战术’作为过程性能力而非静态实体的体现，且未呼应中文原句简洁有力的格言体风格，语境锚定稍显松散\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816726,
+   "id": "chatcmpl-04365105-d5c4-9028-a0d5-367d1ebc7cd7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 390,
+    "prompt_tokens": 675,
+    "total_tokens": 1065
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义，但将‘战术在于’译为‘The key of the tactics is’存在概念偏差：‘tactics’是可数名词，此处泛指‘战术’概念，应为不可数用法或更准确的抽象表达（如‘tactical thinking’），且‘key of’搭配生硬，标准说法应为‘essence of’或‘nature of’；引号内英文语法错误（缺少主语和助动词，应为‘doing things right’或‘to do things right’）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未准确响应源文中隐含的对比逻辑（后文常接‘strategy is doing the right things’），此处孤立翻译削弱了与常见管理学二分框架（strategy vs. tactics）的关联性，提示意图路由不完整\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘do the things right’作为管理学经典表述（源自Drucker等），虽语法不规范但属领域内约定俗成的引语式表达，英语读者能识别其文化负载；但‘the tactics’冠词使用不当，易引发母语者对特指某套战术的误解，文化适配度略降\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在专业语境（如管理、军事、项目执行）中基本可被理解，但缺乏对‘战术’作为过程性能力而非静态实体的体现，且未呼应中文原句简洁有力的格言体风格，语境锚定稍显松散\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义，但将‘战术在于’译为‘The key of the tactics is’存在概念偏差：‘tactics’是可数名词，此处泛指‘战术’概念，应为不可数用法或更准确的抽象表达（如‘tactical thinking’），且‘key of’搭配生硬，标准说法应为‘essence of’或‘nature of’；引号内英文语法错误（缺少主语和助动词，应为‘doing things right’或‘to do things right’）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未准确响应源文中隐含的对比逻辑（后文常接‘strategy is doing the right things’），此处孤立翻译削弱了与常见管理学二分框架（strategy vs. tactics）的关联性，提示意图路由不完整\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘do the things right’作为管理学经典表述（源自Drucker等），虽语法不规范但属领域内约定俗成的引语式表达，英语读者能识别其文化负载；但‘the tactics’冠词使用不当，易引发母语者对特指某套战术的误解，文化适配度略降\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在专业语境（如管理、军事、项目执行）中基本可被理解，但缺乏对‘战术’作为过程性能力而非静态实体的体现，且未呼应中文原句简洁有力的格言体风格，语境锚定稍显松散\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00132,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

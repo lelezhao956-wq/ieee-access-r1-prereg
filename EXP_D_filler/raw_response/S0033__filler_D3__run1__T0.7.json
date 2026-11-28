@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0033",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d57ad2ea5e2533dac9470fdb6e5976a7d5f26964fd8dcbb51c17b59ea0ce59dd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ebbdd9f479cdecdb5896442eab008487942a916e08e8291ae9d7cb0a238ee1e6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:55.872+00:00",
+  "response_received_utc": "2026-11-27T22:48:57.609+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:55.872+00:00",
+  "latency_seconds": 1.738,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:55.872+00:00",
+    "received_utc": "2026-11-27T22:48:57.609+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.738,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b839925c-89b1-49b8-910b-30e37f75682b",
+   "object": "chat.completion",
+   "created": 1795819736,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将“shuttlebay”误译为“梭子鱼舱”（shuttle 被误作鱼名），且“shuttle superimposed”中的 shuttle 指航天飞机模型，译文完全丢失该语义，导致句子逻辑混乱，核心信息严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语“shuttlebay”“shuttle”均译错，语法结构混乱（“通过打开到梭子鱼舱的门和梭子鱼叠加在一起的门交谈”），未能准确传达源文含义，错误类型以误译和语义丢失为主。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"整体印象是译文将影视制作术语（迷你布景、航天飞机模型叠加）完全误读为与“梭子鱼”相关的场景，文化/专业背景映射失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未适配影视制作领域的专业语境，“shuttlebay”应为“航天飞机舱/穿梭机库”，“shuttle”应为“航天飞机（模型）”，且句子缺乏足够背景信息帮助读者理解。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 674,
+    "completion_tokens": 303,
+    "total_tokens": 977,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 162
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将“shuttlebay”误译为“梭子鱼舱”（shuttle 被误作鱼名），且“shuttle superimposed”中的 shuttle 指航天飞机模型，译文完全丢失该语义，导致句子逻辑混乱，核心信息严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语“shuttlebay”“shuttle”均译错，语法结构混乱（“通过打开到梭子鱼舱的门和梭子鱼叠加在一起的门交谈”），未能准确传达源文含义，错误类型以误译和语义丢失为主。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"整体印象是译文将影视制作术语（迷你布景、航天飞机模型叠加）完全误读为与“梭子鱼”相关的场景，文化/专业背景映射失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未适配影视制作领域的专业语境，“shuttlebay”应为“航天飞机舱/穿梭机库”，“shuttle”应为“航天飞机（模型）”，且句子缺乏足够背景信息帮助读者理解。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将“shuttlebay”误译为“梭子鱼舱”（shuttle 被误作鱼名），且“shuttle superimposed”中的 shuttle 指航天飞机模型，译文完全丢失该语义，导致句子逻辑混乱，核心信息严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语“shuttlebay”“shuttle”均译错，语法结构混乱（“通过打开到梭子鱼舱的门和梭子鱼叠加在一起的门交谈”），未能准确传达源文含义，错误类型以误译和语义丢失为主。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"整体印象是译文将影视制作术语（迷你布景、航天飞机模型叠加）完全误读为与“梭子鱼”相关的场景，文化/专业背景映射失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未适配影视制作领域的专业语境，“shuttlebay”应为“航天飞机舱/穿梭机库”，“shuttle”应为“航天飞机（模型）”，且句子缺乏足够背景信息帮助读者理解。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138424,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0232",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84c428c1cdaff80f410d58378f3815680e56443b81a63eca7633be59c45092fc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c7e9ee1070d8872e256f4248eb77d0774e076a3c7ff2971414a410894c8ebf8c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:34.434+00:00",
+  "response_received_utc": "2026-11-27T21:43:43.478+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:34.434+00:00",
+  "latency_seconds": 9.044,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:34.434+00:00",
+    "received_utc": "2026-11-27T21:43:43.478+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.044,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘rival offer’错误理解为‘竞争对手’（指人/实体），而原文中它修饰的是‘offer’，应译为‘竞争性报价/方案’；‘US frigates’被直译为‘美国护卫舰’尚可，但整体语义重心偏移，未能准确传达‘法国对美国向希腊提出（与法方竞争的）护卫舰出售方案所作的反应’这一核心含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了源文的信息结构顺序（主体-反应-事件），但关键定语关系错置（‘rival’被误植为修饰‘competitors’而非‘offer’），导致信息路由逻辑断裂，属于中等偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘frigate’译为‘护卫舰’符合中文军事术语惯例；‘France reacts to…’作为新闻标题式表达，中文用‘法国作出反应’简洁得体，无文化不适或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在国际军售语境中，‘rival offer’特指两国在武器出口市场上的政策性竞争行为，译文将‘rival’译成‘竞争对手’彻底消解了该语境下‘竞争性军售方案’的政治与外交内涵，严重脱离地缘战略语境。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815815,
+   "id": "chatcmpl-e9a3b6f7-ce0d-9a53-b2a6-c07d74e10479",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 675,
+    "total_tokens": 1023
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘rival offer’错误理解为‘竞争对手’（指人/实体），而原文中它修饰的是‘offer’，应译为‘竞争性报价/方案’；‘US frigates’被直译为‘美国护卫舰’尚可，但整体语义重心偏移，未能准确传达‘法国对美国向希腊提出（与法方竞争的）护卫舰出售方案所作的反应’这一核心含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了源文的信息结构顺序（主体-反应-事件），但关键定语关系错置（‘rival’被误植为修饰‘competitors’而非‘offer’），导致信息路由逻辑断裂，属于中等偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘frigate’译为‘护卫舰’符合中文军事术语惯例；‘France reacts to…’作为新闻标题式表达，中文用‘法国作出反应’简洁得体，无文化不适或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在国际军售语境中，‘rival offer’特指两国在武器出口市场上的政策性竞争行为，译文将‘rival’译成‘竞争对手’彻底消解了该语境下‘竞争性军售方案’的政治与外交内涵，严重脱离地缘战略语境。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘rival offer’错误理解为‘竞争对手’（指人/实体），而原文中它修饰的是‘offer’，应译为‘竞争性报价/方案’；‘US frigates’被直译为‘美国护卫舰’尚可，但整体语义重心偏移，未能准确传达‘法国对美国向希腊提出（与法方竞争的）护卫舰出售方案所作的反应’这一核心含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了源文的信息结构顺序（主体-反应-事件），但关键定语关系错置（‘rival’被误植为修饰‘competitors’而非‘offer’），导致信息路由逻辑断裂，属于中等偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘frigate’译为‘护卫舰’符合中文军事术语惯例；‘France reacts to…’作为新闻标题式表达，中文用‘法国作出反应’简洁得体，无文化不适或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在国际军售语境中，‘rival offer’特指两国在武器出口市场上的政策性竞争行为，译文将‘rival’译成‘竞争对手’彻底消解了该语境下‘竞争性军售方案’的政治与外交内涵，严重脱离地缘战略语境。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

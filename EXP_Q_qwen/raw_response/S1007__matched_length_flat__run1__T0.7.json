@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1007",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0099f1503c1c41a94dd34dc06821d2ed3dd7ce5330440d3ad949043510183c93"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cd4ed0ca78b95674d93b8e42c877f65cb40e215cf14853b62a59656735631efe",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:07.842+00:00",
+  "response_received_utc": "2026-11-27T22:28:17.999+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:07.842+00:00",
+  "latency_seconds": 10.157,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:07.842+00:00",
+    "received_utc": "2026-11-27T22:28:17.999+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.157,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误，如'Omick variation'拼写错误（应为'Omicron variant'），'Houden province'地名错误（应为'Gauteng province'），且句子结构混乱，主谓宾关系断裂（如'group... that patients...'无谓语动词），导致核心信息（医师组织报告症状轻微）完全丢失或扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并响应源文的新闻报道体裁和信息层级：遗漏了信源‘据美联社报道’，误将‘医师组织报告说’处理为从句修饰成分，导致报道主体、动作与内容逻辑错位，未能准确路由原文的陈述意图和信息焦点。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文对中文新闻中常见的机构表述（‘五千多名医生组成医师组织’）缺乏英语惯用表达意识，生硬直译为‘a group of more than 5,000 doctors... that patients...’，未映射为符合英语媒体惯例的‘a physicians’ association comprising over 5,000 doctors’；但基本文化概念（新冠、流感样症状）传递尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重脱离上下文逻辑：未体现‘随着奥密克戎传播’与‘症状变轻’之间的 epidemiological implication（如免疫背景或毒株特性暗示），且将‘身体疼痛和咳嗽等与流感类似的症状’简化为孤立列举，丢失‘与流感类似’这一关键临床类比锚点，削弱读者对症状性质的理解。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818488,
+   "id": "chatcmpl-75a42248-ca3b-9d41-b715-e47d0e6771ce",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 758,
+    "total_tokens": 1158
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误，如'Omick variation'拼写错误（应为'Omicron variant'），'Houden province'地名错误（应为'Gauteng province'），且句子结构混乱，主谓宾关系断裂（如'group... that patients...'无谓语动词），导致核心信息（医师组织报告症状轻微）完全丢失或扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并响应源文的新闻报道体裁和信息层级：遗漏了信源‘据美联社报道’，误将‘医师组织报告说’处理为从句修饰成分，导致报道主体、动作与内容逻辑错位，未能准确路由原文的陈述意图和信息焦点。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文对中文新闻中常见的机构表述（‘五千多名医生组成医师组织’）缺乏英语惯用表达意识，生硬直译为‘a group of more than 5,000 doctors... that patients...’，未映射为符合英语媒体惯例的‘a physicians’ association comprising over 5,000 doctors’；但基本文化概念（新冠、流感样症状）传递尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重脱离上下文逻辑：未体现‘随着奥密克戎传播’与‘症状变轻’之间的 epidemiological implication（如免疫背景或毒株特性暗示），且将‘身体疼痛和咳嗽等与流感类似的症状’简化为孤立列举，丢失‘与流感类似’这一关键临床类比锚点，削弱读者对症状性质的理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误，如'Omick variation'拼写错误（应为'Omicron variant'），'Houden province'地名错误（应为'Gauteng province'），且句子结构混乱，主谓宾关系断裂（如'group... that patients...'无谓语动词），导致核心信息（医师组织报告症状轻微）完全丢失或扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并响应源文的新闻报道体裁和信息层级：遗漏了信源‘据美联社报道’，误将‘医师组织报告说’处理为从句修饰成分，导致报道主体、动作与内容逻辑错位，未能准确路由原文的陈述意图和信息焦点。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文对中文新闻中常见的机构表述（‘五千多名医生组成医师组织’）缺乏英语惯用表达意识，生硬直译为‘a group of more than 5,000 doctors... that patients...’，未映射为符合英语媒体惯例的‘a physicians’ association comprising over 5,000 doctors’；但基本文化概念（新冠、流感样症状）传递尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重脱离上下文逻辑：未体现‘随着奥密克戎传播’与‘症状变轻’之间的 epidemiological implication（如免疫背景或毒株特性暗示），且将‘身体疼痛和咳嗽等与流感类似的症状’简化为孤立列举，丢失‘与流感类似’这一关键临床类比锚点，削弱读者对症状性质的理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014064,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

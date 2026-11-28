@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1604",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a671a696296097f788dbbad5c7f198bada56fb71572e0cdc4f2566962b096f8b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f66e3acd30e4eb29f3a5d2cd9734bfc99e33d76ead93ed94fdda4d50190183eb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:49.615+00:00",
+  "response_received_utc": "2026-11-27T22:05:52.348+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:49.615+00:00",
+  "latency_seconds": 2.732,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:49.615+00:00",
+    "received_utc": "2026-11-27T22:05:52.348+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.732,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b97d3b2d-dd16-468f-ac59-a87ce947c7c9",
+   "object": "chat.completion",
+   "created": 1795817149,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但关键术语译法不准确，如'口岸城市'译为'port cities'不完整，'所在市'结构混乱，'具体范围'译为'specific ranges'用词不当。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语处理存在多处问题：'口岸城市'未体现'口岸'含义，'所在县（市、区、旗）'等行政单位译法生硬，'具体范围'译法不准确；语法结构混乱，如'of opened land routes...'修饰关系不清；整体准确性受术语和结构影响。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"对中国行政区划术语（如'旗'、'盟'、'直辖市'）的翻译基本保留了原概念，但'直辖市'重复译为'municipalities directly under the central government'且与'municipalities'混用，跨文化适应不足，未考虑目标读者对行政层级的理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配疫情防控的政策语境，但专业术语和行政表述不够规范，如'具体范围由各省...确定'的翻译结构松散，未提供足够的背景信息帮助目标读者理解中国行政体系细节。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 317,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但关键术语译法不准确，如'口岸城市'译为'port cities'不完整，'所在市'结构混乱，'具体范围'译为'specific ranges'用词不当。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语处理存在多处问题：'口岸城市'未体现'口岸'含义，'所在县（市、区、旗）'等行政单位译法生硬，'具体范围'译法不准确；语法结构混乱，如'of opened land routes...'修饰关系不清；整体准确性受术语和结构影响。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"对中国行政区划术语（如'旗'、'盟'、'直辖市'）的翻译基本保留了原概念，但'直辖市'重复译为'municipalities directly under the central government'且与'municipalities'混用，跨文化适应不足，未考虑目标读者对行政层级的理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配疫情防控的政策语境，但专业术语和行政表述不够规范，如'具体范围由各省...确定'的翻译结构松散，未提供足够的背景信息帮助目标读者理解中国行政体系细节。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但关键术语译法不准确，如'口岸城市'译为'port cities'不完整，'所在市'结构混乱，'具体范围'译为'specific ranges'用词不当。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语处理存在多处问题：'口岸城市'未体现'口岸'含义，'所在县（市、区、旗）'等行政单位译法生硬，'具体范围'译法不准确；语法结构混乱，如'of opened land routes...'修饰关系不清；整体准确性受术语和结构影响。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"对中国行政区划术语（如'旗'、'盟'、'直辖市'）的翻译基本保留了原概念，但'直辖市'重复译为'municipalities directly under the central government'且与'municipalities'混用，跨文化适应不足，未考虑目标读者对行政层级的理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配疫情防控的政策语境，但专业术语和行政表述不够规范，如'具体范围由各省...确定'的翻译结构松散，未提供足够的背景信息帮助目标读者理解中国行政体系细节。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142824,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0643",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5e90f20b80974d54a5a7b735ccee2d6ee387ea2f778172b81c2417c159ab100b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ca3b1b1e318ec061d5c333cbb32e7f2a2188a22ef2e59d3faf32afee76ed18f9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:13:21.539+00:00",
+  "response_received_utc": "2026-11-27T23:13:23.293+00:00",
+  "first_request_sent_utc": "2026-11-27T23:13:21.539+00:00",
+  "latency_seconds": 1.754,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:13:21.539+00:00",
+    "received_utc": "2026-11-27T23:13:23.293+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.754,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c424e148-8948-455d-a0e8-a11ce0c805f0",
+   "object": "chat.completion",
+   "created": 1795821201,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'credit'在餐饮语境中应译为'信用/赊账'，但'赊账'在中文中通常指赊欠货款，与源文'credit'（可能指信用卡或信用）有偏差，导致语义误解；其余部分准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"'credit'译法不恰当，造成语义偏差；译文结构清晰，但准确性因术语误译而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'credit'译为'赊账'反映了中文餐饮语境中常见的表达，但可能偏离源文意图，跨文化适应存在一定偏差。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 185,
+    "total_tokens": 742,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 301
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'credit'在餐饮语境中应译为'信用/赊账'，但'赊账'在中文中通常指赊欠货款，与源文'credit'（可能指信用卡或信用）有偏差，导致语义误解；其余部分准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"'credit'译法不恰当，造成语义偏差；译文结构清晰，但准确性因术语误译而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'credit'译为'赊账'反映了中文餐饮语境中常见的表达，但可能偏离源文意图，跨文化适应存在一定偏差。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'credit'在餐饮语境中应译为'信用/赊账'，但'赊账'在中文中通常指赊欠货款，与源文'credit'（可能指信用卡或信用）有偏差，导致语义误解；其余部分准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"'credit'译法不恰当，造成语义偏差；译文结构清晰，但准确性因术语误译而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'credit'译为'赊账'反映了中文餐饮语境中常见的表达，但可能偏离源文意图，跨文化适应存在一定偏差。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00104612,
+ "api_key_env_var": "LLM_API_KEY"
+}

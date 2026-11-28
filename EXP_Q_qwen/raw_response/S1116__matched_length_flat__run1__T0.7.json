@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1116",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d6929e312fd7bd4266be52c63e588ce40e92084ebdb4e55e90c59899b636d479"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f4736af76314c285c5181bae4323833e26f5de3e0c3d7100157601c52f6c9b9c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:03.921+00:00",
+  "response_received_utc": "2026-11-27T22:27:13.995+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:03.921+00:00",
+  "latency_seconds": 10.074,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:03.921+00:00",
+    "received_utc": "2026-11-27T22:27:13.995+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.073,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息，但存在一处严重语义断裂：'港内船舶“一次靠泊、多项服务”'被误译为不完整的'berthing and multiple services'，缺少主谓结构和引号处理，且未体现‘港内’限定和政策性表达的完整性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循源文逻辑顺序，但末句主语指代混乱（'will make the crews...'主语缺失，实际应承接前文service areas；且'更高效、更便捷'被生硬直译为'more efficient and more convenient in life'，未适配英语中'work/life'搭配习惯，导致语义路由偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文恰当处理了中国特色治理概念如'政务服务'（government affairs services）、'绿色综合服务区'（green comprehensive service areas），未强行直译或归化失当，但'水上绿色综合服务区'的'水上'译为'water-based'略显字面，'floating'或'riverine'可能更契合长江航运语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定长江航运特有的制度语境——'一次靠泊、多项服务'是交通部推广的岸基服务改革标志性表述，需体现其政策术语属性，而当前译法完全丢失该语境标记，且'常年航行在长江的船员'简化为'the crews sailing in the Yangtze River'，弱化了'常年'所隐含的职业稳定性与服务刚需。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818424,
+   "id": "chatcmpl-721c04e4-d007-92e0-8876-45931d3e1724",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 802,
+    "total_tokens": 1201
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息，但存在一处严重语义断裂：'港内船舶“一次靠泊、多项服务”'被误译为不完整的'berthing and multiple services'，缺少主谓结构和引号处理，且未体现‘港内’限定和政策性表达的完整性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循源文逻辑顺序，但末句主语指代混乱（'will make the crews...'主语缺失，实际应承接前文service areas；且'更高效、更便捷'被生硬直译为'more efficient and more convenient in life'，未适配英语中'work/life'搭配习惯，导致语义路由偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文恰当处理了中国特色治理概念如'政务服务'（government affairs services）、'绿色综合服务区'（green comprehensive service areas），未强行直译或归化失当，但'水上绿色综合服务区'的'水上'译为'water-based'略显字面，'floating'或'riverine'可能更契合长江航运语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定长江航运特有的制度语境——'一次靠泊、多项服务'是交通部推广的岸基服务改革标志性表述，需体现其政策术语属性，而当前译法完全丢失该语境标记，且'常年航行在长江的船员'简化为'the crews sailing in the Yangtze River'，弱化了'常年'所隐含的职业稳定性与服务刚需。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息，但存在一处严重语义断裂：'港内船舶“一次靠泊、多项服务”'被误译为不完整的'berthing and multiple services'，缺少主谓结构和引号处理，且未体现‘港内’限定和政策性表达的完整性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循源文逻辑顺序，但末句主语指代混乱（'will make the crews...'主语缺失，实际应承接前文service areas；且'更高效、更便捷'被生硬直译为'more efficient and more convenient in life'，未适配英语中'work/life'搭配习惯，导致语义路由偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文恰当处理了中国特色治理概念如'政务服务'（government affairs services）、'绿色综合服务区'（green comprehensive service areas），未强行直译或归化失当，但'水上绿色综合服务区'的'水上'译为'water-based'略显字面，'floating'或'riverine'可能更契合长江航运语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定长江航运特有的制度语境——'一次靠泊、多项服务'是交通部推广的岸基服务改革标志性表述，需体现其政策术语属性，而当前译法完全丢失该语境标记，且'常年航行在长江的船员'简化为'the crews sailing in the Yangtze River'，弱化了'常年'所隐含的职业稳定性与服务刚需。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014396,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

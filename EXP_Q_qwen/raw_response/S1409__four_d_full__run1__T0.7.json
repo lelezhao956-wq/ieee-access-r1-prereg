@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1409",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "64eb26105005e55c029632687dd5aa647eb6a181aa40d0ef7c678a47432c7a60"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0c508e0abb65882ee04d81f4f636fb180ca4f27490b2ea8ffd515198b15ace31",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:13.980+00:00",
+  "response_received_utc": "2026-11-27T21:40:24.284+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:13.980+00:00",
+  "latency_seconds": 10.305,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:13.980+00:00",
+    "received_utc": "2026-11-27T21:40:24.284+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.305,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘孕育’被直译为‘bred’属严重误译，该词在天文学语境中完全不适用，且‘so far’位置不当导致时态/范围歧义；‘第二个不是由彗星孕育的’被错误处理为‘the second known... that is not bred by comets so far’，丢失‘目前已知’的限定主语（即该事实属于人类认知现状），并错误添加冗余副词‘so far’造成语法累赘和逻辑混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘双子座流星雨’译为‘Geminid meteor shower’正确，但‘孕育’未按科学惯例译为‘originated from’或‘produced by’；语法结构混乱（‘that is not bred by comets so far’违反英语定语从句修饰逻辑），准确性与结构一致性均严重失当。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘孕育’是中文科技术语中的拟人化隐喻，英语天文文献惯用中性表达如‘originated from’‘associated with’或‘produced by’；‘bred’强行保留拟人色彩却违背英语科技语体规范，未做文化适配，反而引发非母语者对彗星生物学功能的荒谬联想。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配天文学专业语境：‘bred’在NASA、IAU等权威文献中零使用记录；正确表述应为‘the second known meteor shower not originating from a comet’；缺乏领域内惯用被动结构与术语精度，不符合学术英语表达规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815614,
+   "id": "chatcmpl-927e4f7f-5a2c-9550-bd15-c67a0e10ede5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 406,
+    "prompt_tokens": 719,
+    "total_tokens": 1125
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘孕育’被直译为‘bred’属严重误译，该词在天文学语境中完全不适用，且‘so far’位置不当导致时态/范围歧义；‘第二个不是由彗星孕育的’被错误处理为‘the second known... that is not bred by comets so far’，丢失‘目前已知’的限定主语（即该事实属于人类认知现状），并错误添加冗余副词‘so far’造成语法累赘和逻辑混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘双子座流星雨’译为‘Geminid meteor shower’正确，但‘孕育’未按科学惯例译为‘originated from’或‘produced by’；语法结构混乱（‘that is not bred by comets so far’违反英语定语从句修饰逻辑），准确性与结构一致性均严重失当。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘孕育’是中文科技术语中的拟人化隐喻，英语天文文献惯用中性表达如‘originated from’‘associated with’或‘produced by’；‘bred’强行保留拟人色彩却违背英语科技语体规范，未做文化适配，反而引发非母语者对彗星生物学功能的荒谬联想。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配天文学专业语境：‘bred’在NASA、IAU等权威文献中零使用记录；正确表述应为‘the second known meteor shower not originating from a comet’；缺乏领域内惯用被动结构与术语精度，不符合学术英语表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘孕育’被直译为‘bred’属严重误译，该词在天文学语境中完全不适用，且‘so far’位置不当导致时态/范围歧义；‘第二个不是由彗星孕育的’被错误处理为‘the second known... that is not bred by comets so far’，丢失‘目前已知’的限定主语（即该事实属于人类认知现状），并错误添加冗余副词‘so far’造成语法累赘和逻辑混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘双子座流星雨’译为‘Geminid meteor shower’正确，但‘孕育’未按科学惯例译为‘originated from’或‘produced by’；语法结构混乱（‘that is not bred by comets so far’违反英语定语从句修饰逻辑），准确性与结构一致性均严重失当。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘孕育’是中文科技术语中的拟人化隐喻，英语天文文献惯用中性表达如‘originated from’‘associated with’或‘produced by’；‘bred’强行保留拟人色彩却违背英语科技语体规范，未做文化适配，反而引发非母语者对彗星生物学功能的荒谬联想。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配天文学专业语境：‘bred’在NASA、IAU等权威文献中零使用记录；正确表述应为‘the second known meteor shower not originating from a comet’；缺乏领域内惯用被动结构与术语精度，不符合学术英语表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

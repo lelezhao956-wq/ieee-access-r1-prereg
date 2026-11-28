@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1109",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "274c02038b0089f8523d5c4141ce0e68def8491e363dd9d7ba2616e7e72c39ae"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "80668fa0138f35751c9ab1f7de208a346429bb3c19e09b869649a4d76ec0a34c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:02.081+00:00",
+  "response_received_utc": "2026-11-27T22:19:03.771+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:02.081+00:00",
+  "latency_seconds": 1.69,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:02.081+00:00",
+    "received_utc": "2026-11-27T22:19:03.771+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.689,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bda6c445-4189-46de-8a4c-f7e7e9d7ab44",
+   "object": "chat.completion",
+   "created": 1795817942,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语如'省委常委'误译为'a member of the Standing Committee'（应为'Standing Committee member'），'省委宣传部部长'误译为'the Ministry of Publicity Department'（应为'head of the Publicity Department'），导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文基本传达了事件、人物、地点和目的，但存在术语误译、语法错误（如'gave a lecture in'后缺介词'at'）和结构松散问题，影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化专有项如'马栏山视频文创园'直译为'Malan Mountain video cultural and creative park'，虽可理解但不够地道；'全媒体记者'译为'full-media journalist'略显生硬，但整体未造成严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'省委常委'、'宣传部部长'），且未提供足够背景信息帮助目标读者理解中国政治语境，不符合专业新闻翻译的语境要求。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 719,
+    "completion_tokens": 281,
+    "total_tokens": 1000,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 719
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语如'省委常委'误译为'a member of the Standing Committee'（应为'Standing Committee member'），'省委宣传部部长'误译为'the Ministry of Publicity Department'（应为'head of the Publicity Department'），导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文基本传达了事件、人物、地点和目的，但存在术语误译、语法错误（如'gave a lecture in'后缺介词'at'）和结构松散问题，影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化专有项如'马栏山视频文创园'直译为'Malan Mountain video cultural and creative park'，虽可理解但不够地道；'全媒体记者'译为'full-media journalist'略显生硬，但整体未造成严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'省委常委'、'宣传部部长'），且未提供足够背景信息帮助目标读者理解中国政治语境，不符合专业新闻翻译的语境要求。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语如'省委常委'误译为'a member of the Standing Committee'（应为'Standing Committee member'），'省委宣传部部长'误译为'the Ministry of Publicity Department'（应为'head of the Publicity Department'），导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文基本传达了事件、人物、地点和目的，但存在术语误译、语法错误（如'gave a lecture in'后缺介词'at'）和结构松散问题，影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化专有项如'马栏山视频文创园'直译为'Malan Mountain video cultural and creative park'，虽可理解但不够地道；'全媒体记者'译为'full-media journalist'略显生硬，但整体未造成严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'省委常委'、'宣传部部长'），且未提供足够背景信息帮助目标读者理解中国政治语境，不符合专业新闻翻译的语境要求。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001843,
+ "api_key_env_var": "LLM_API_KEY"
+}

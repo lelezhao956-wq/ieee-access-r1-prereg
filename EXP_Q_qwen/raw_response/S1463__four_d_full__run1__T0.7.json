@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1463",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c48ae743a343b0d9f0eec79e77eb46f981a64dcacce45f6d9abbc6c8275b1bce"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b6acff637be886a43f25f98cda9834a5b86f2f15f16adc9e1e0dd464bfd18367",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:04.216+00:00",
+  "response_received_utc": "2026-11-27T21:52:15.292+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:04.216+00:00",
+  "latency_seconds": 11.077,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:04.216+00:00",
+    "received_utc": "2026-11-27T21:52:15.292+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.077,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译（'CPE'无定义且错误对应'中价协'）、语义遗漏（未译出'课题研究'的学术性与主体性，'每项每年认定'被弱化为'qualified for'，丢失政策性认定意味），且'class hours'不准确（应为'continuing education hours'或'PD hours'）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'中价协'未译全称及缩写（应为China Valuation Association, CVA），结构松散导致逻辑主次模糊（'participating in...'并列四项但源文强调'参加...每项...'的量化认定关系），语法上'each of which'指代不清（易误解为仅前三项或含全部四项），未体现'认定'这一行政确认动作\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理'中价协'这一中国行业自律组织的文化专有性，直接音译缩写'CPE'造成目标读者完全无法识别；'教材编写'译为'compilation of teaching materials'虽字面可通，但在英语专业语境中'curriculum development'或'textbook authorship'更符合继续教育学分认定惯例，缺乏对英美继续教育体系中'credit hour'制度的文化适配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配专业继续教育政策文本语境：'认定'应译为'credited'或'officially recognized'以体现行政效力；'学时'在CPD/CEU语境下必须译为'continuing education hours'（CEHs）而非模糊的'class hours'；整体风格偏字面，未遵循国际工程/评估领域专业资格认证文件的惯用术语与句式规范\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816325,
+   "id": "chatcmpl-78eb7a90-8bb5-9b53-b2f1-e4dbbcde9581",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 441,
+    "prompt_tokens": 742,
+    "total_tokens": 1183
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译（'CPE'无定义且错误对应'中价协'）、语义遗漏（未译出'课题研究'的学术性与主体性，'每项每年认定'被弱化为'qualified for'，丢失政策性认定意味），且'class hours'不准确（应为'continuing education hours'或'PD hours'）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'中价协'未译全称及缩写（应为China Valuation Association, CVA），结构松散导致逻辑主次模糊（'participating in...'并列四项但源文强调'参加...每项...'的量化认定关系），语法上'each of which'指代不清（易误解为仅前三项或含全部四项），未体现'认定'这一行政确认动作\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理'中价协'这一中国行业自律组织的文化专有性，直接音译缩写'CPE'造成目标读者完全无法识别；'教材编写'译为'compilation of teaching materials'虽字面可通，但在英语专业语境中'curriculum development'或'textbook authorship'更符合继续教育学分认定惯例，缺乏对英美继续教育体系中'credit hour'制度的文化适配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配专业继续教育政策文本语境：'认定'应译为'credited'或'officially recognized'以体现行政效力；'学时'在CPD/CEU语境下必须译为'continuing education hours'（CEHs）而非模糊的'class hours'；整体风格偏字面，未遵循国际工程/评估领域专业资格认证文件的惯用术语与句式规范\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译（'CPE'无定义且错误对应'中价协'）、语义遗漏（未译出'课题研究'的学术性与主体性，'每项每年认定'被弱化为'qualified for'，丢失政策性认定意味），且'class hours'不准确（应为'continuing education hours'或'PD hours'）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'中价协'未译全称及缩写（应为China Valuation Association, CVA），结构松散导致逻辑主次模糊（'participating in...'并列四项但源文强调'参加...每项...'的量化认定关系），语法上'each of which'指代不清（易误解为仅前三项或含全部四项），未体现'认定'这一行政确认动作\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理'中价协'这一中国行业自律组织的文化专有性，直接音译缩写'CPE'造成目标读者完全无法识别；'教材编写'译为'compilation of teaching materials'虽字面可通，但在英语专业语境中'curriculum development'或'textbook authorship'更符合继续教育学分认定惯例，缺乏对英美继续教育体系中'credit hour'制度的文化适配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配专业继续教育政策文本语境：'认定'应译为'credited'或'officially recognized'以体现行政效力；'学时'在CPD/CEU语境下必须译为'continuing education hours'（CEHs）而非模糊的'class hours'；整体风格偏字面，未遵循国际工程/评估领域专业资格认证文件的惯用术语与句式规范\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014756,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1107",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f2e95b0a9362100d9f23e61bbc73ed4a6f26a3e0c0df844365a759874cf6befb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ba6e5a617b89daf7f0005a849d478fd040a0d921a1657c3eb8e9e9b94fe93d82",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:58.389+00:00",
+  "response_received_utc": "2026-11-27T22:27:59.986+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:58.389+00:00",
+  "latency_seconds": 1.597,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:58.389+00:00",
+    "received_utc": "2026-11-27T22:27:59.986+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.597,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8b158de7-bb47-42d9-beff-6ea928aaeb63",
+   "object": "chat.completion",
+   "created": 1795818478,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了源文大意，但存在关键信息丢失和误译，如“羊行屮”误译为“Yang Xing”，“骨髓”直译导致不自然，且“凄美、动人的爱恨绝唱”的文学韵味未能准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当，如作者名误译、书名翻译不统一、文化负载词“爱恨绝唱”翻译生硬，整体准确性和文学性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专有项如“灯下黑”“中国异闻录”等翻译未能体现文化内涵，目标读者难以理解其民俗背景，且译文语言风格不符合英语书籍推介的惯用表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配书籍推介的语境，缺乏对文化背景的补充说明，且语言表达不够地道，影响目标读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 275,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 386
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了源文大意，但存在关键信息丢失和误译，如“羊行屮”误译为“Yang Xing”，“骨髓”直译导致不自然，且“凄美、动人的爱恨绝唱”的文学韵味未能准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当，如作者名误译、书名翻译不统一、文化负载词“爱恨绝唱”翻译生硬，整体准确性和文学性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专有项如“灯下黑”“中国异闻录”等翻译未能体现文化内涵，目标读者难以理解其民俗背景，且译文语言风格不符合英语书籍推介的惯用表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配书籍推介的语境，缺乏对文化背景的补充说明，且语言表达不够地道，影响目标读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了源文大意，但存在关键信息丢失和误译，如“羊行屮”误译为“Yang Xing”，“骨髓”直译导致不自然，且“凄美、动人的爱恨绝唱”的文学韵味未能准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当，如作者名误译、书名翻译不统一、文化负载词“爱恨绝唱”翻译生硬，整体准确性和文学性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专有项如“灯下黑”“中国异闻录”等翻译未能体现文化内涵，目标读者难以理解其民俗背景，且译文语言风格不符合英语书籍推介的惯用表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配书籍推介的语境，缺乏对文化背景的补充说明，且语言表达不够地道，影响目标读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149112,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1225",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "52353d9be2e7cbdabcb65cecf86abdf9cae5e35f2888adbce3c7456c36ca360d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "50f8d1960012fb4d0872fc114fdef875d843b87ce4c5a909cac5e6adb5337014",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:14.632+00:00",
+  "response_received_utc": "2026-11-27T22:00:15.990+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:14.632+00:00",
+  "latency_seconds": 1.358,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:14.632+00:00",
+    "received_utc": "2026-11-27T22:00:15.990+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.358,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "32a3bcd9-881c-4ed3-9a4a-481d9b927934",
+   "object": "chat.completion",
+   "created": 1795816814,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏和误译，如'做好没人去拿'误译为'no one will get it when I do it well'，'冤枉我变自取'误译为'wrong, I will take it myself'，隐含意义完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#PRS_ORG#'被拆分为'#PRS_ORG #'，译法不当；语法结构造成歧义，如'I have #PRS_ORG # to testify'结构混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未能适配目标文化语言风格，表达生硬不自然，且未提供足够背景信息帮助理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配任务背景，专业术语处理不一致，整体缺乏连贯性，无法满足目标语言语境要求。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 240,
+    "total_tokens": 824,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏和误译，如'做好没人去拿'误译为'no one will get it when I do it well'，'冤枉我变自取'误译为'wrong, I will take it myself'，隐含意义完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#PRS_ORG#'被拆分为'#PRS_ORG #'，译法不当；语法结构造成歧义，如'I have #PRS_ORG # to testify'结构混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未能适配目标文化语言风格，表达生硬不自然，且未提供足够背景信息帮助理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配任务背景，专业术语处理不一致，整体缺乏连贯性，无法满足目标语言语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏和误译，如'做好没人去拿'误译为'no one will get it when I do it well'，'冤枉我变自取'误译为'wrong, I will take it myself'，隐含意义完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#PRS_ORG#'被拆分为'#PRS_ORG #'，译法不当；语法结构造成歧义，如'I have #PRS_ORG # to testify'结构混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未能适配目标文化语言风格，表达生硬不自然，且未提供足够背景信息帮助理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配任务背景，专业术语处理不一致，整体缺乏连贯性，无法满足目标语言语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116768,
+ "api_key_env_var": "LLM_API_KEY"
+}

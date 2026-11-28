@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0283",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d4e690a867bb144477ed4a4f1138b1b689154d23baf5682b510b4c0df61878a6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "361303f68f1666578048eed3533bab24628a1cae6e9c4712a02020ba5adf0c90",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:32.532+00:00",
+  "response_received_utc": "2026-11-27T22:10:43.159+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:32.532+00:00",
+  "latency_seconds": 10.627,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:32.532+00:00",
+    "received_utc": "2026-11-27T22:10:43.159+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.627,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'you're through to #NAME#'错误译为'您已经完成了#名称#'，完全曲解原意（应为‘您已接通至#NAME#’），且‘completed’无对应依据，属严重语义误译与遗漏；#NAME#作为占位符未作文化适配处理，但核心动词短语‘through to’被彻底误读。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘through to’被错误归因为完成态动词，未识别其电话场景中‘接通至某人/部门’的固定语义；语法上将系表结构‘you're through’强行译作完成时态动词‘完成了’，导致准确性崩溃；段落结构虽保留三句对应，但第二、三句逻辑断裂，整体一致性失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文客服场景中‘您已接通至XXX’是标准表达，但译文使用‘完成了’暴露对英语电话用语文化惯例（如‘connected to’, ‘through to’）缺乏映射意识；#NAME#直译为‘#名称#’符合中文本地化占位符惯例，但未加注说明或替换为更自然的‘XX客服代表’，文化调适不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该文本明显为电话语音应答脚本（IVR/呼叫中心场景），要求高度口语化、即时性与角色明确性；译文‘您已经完成了#名称#’不仅语义荒谬，更违背客服话术的基本功能——清晰告知用户当前通话对象，未满足专业语境对准确性和可操作性的刚性要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817433,
+   "id": "chatcmpl-92a21f40-04bb-9219-9d83-2bd6a57422ac",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 420,
+    "prompt_tokens": 715,
+    "total_tokens": 1135
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'you're through to #NAME#'错误译为'您已经完成了#名称#'，完全曲解原意（应为‘您已接通至#NAME#’），且‘completed’无对应依据，属严重语义误译与遗漏；#NAME#作为占位符未作文化适配处理，但核心动词短语‘through to’被彻底误读。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘through to’被错误归因为完成态动词，未识别其电话场景中‘接通至某人/部门’的固定语义；语法上将系表结构‘you're through’强行译作完成时态动词‘完成了’，导致准确性崩溃；段落结构虽保留三句对应，但第二、三句逻辑断裂，整体一致性失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文客服场景中‘您已接通至XXX’是标准表达，但译文使用‘完成了’暴露对英语电话用语文化惯例（如‘connected to’, ‘through to’）缺乏映射意识；#NAME#直译为‘#名称#’符合中文本地化占位符惯例，但未加注说明或替换为更自然的‘XX客服代表’，文化调适不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该文本明显为电话语音应答脚本（IVR/呼叫中心场景），要求高度口语化、即时性与角色明确性；译文‘您已经完成了#名称#’不仅语义荒谬，更违背客服话术的基本功能——清晰告知用户当前通话对象，未满足专业语境对准确性和可操作性的刚性要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'you're through to #NAME#'错误译为'您已经完成了#名称#'，完全曲解原意（应为‘您已接通至#NAME#’），且‘completed’无对应依据，属严重语义误译与遗漏；#NAME#作为占位符未作文化适配处理，但核心动词短语‘through to’被彻底误读。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘through to’被错误归因为完成态动词，未识别其电话场景中‘接通至某人/部门’的固定语义；语法上将系表结构‘you're through’强行译作完成时态动词‘完成了’，导致准确性崩溃；段落结构虽保留三句对应，但第二、三句逻辑断裂，整体一致性失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文客服场景中‘您已接通至XXX’是标准表达，但译文使用‘完成了’暴露对英语电话用语文化惯例（如‘connected to’, ‘through to’）缺乏映射意识；#NAME#直译为‘#名称#’符合中文本地化占位符惯例，但未加注说明或替换为更自然的‘XX客服代表’，文化调适不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该文本明显为电话语音应答脚本（IVR/呼叫中心场景），要求高度口语化、即时性与角色明确性；译文‘您已经完成了#名称#’不仅语义荒谬，更违背客服话术的基本功能——清晰告知用户当前通话对象，未满足专业语境对准确性和可操作性的刚性要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001412,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

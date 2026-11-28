@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1481",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d980176e6b32d65a6d5bf9c49754f656fe482388319411ae68162a050d5826b5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "296fe771b9aacc0d3054a5291934d1e265d80ebe00e750164a8df073a12f7e43",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:14:22.533+00:00",
+  "response_received_utc": "2026-11-27T23:14:43.745+00:00",
+  "first_request_sent_utc": "2026-11-27T23:14:22.533+00:00",
+  "latency_seconds": 21.211,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:14:22.533+00:00",
+    "received_utc": "2026-11-27T23:14:43.745+00:00",
+    "http_status": 200,
+    "latency_seconds": 21.211,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏与误译：'政务委员'误译为'political affairs commissioner'（正确应为'Executive Yuan Minister without Portfolio'或'Administrative Yuan Commissioner'，且唐凤实际职衔为'Digital Minister'，但源文用'政务委员'需准确对应）；'目前流亡英国的'被模糊处理为'who is currently in exile in the UK'，虽字面可通，但'流亡'在政治语境中具强烈法律与道义意涵，译文未体现其非自愿性及政治迫害背景；'香港民主人权活动人士'译为'Hong Kong Democratic Human Rights activist'语法错误（缺少冠词、大小写混乱、复合修饰不规范），且将'民主人权'直译为'Democratic Human Rights'构成严重误译（应为'democracy and human rights activist'或'pro-democracy and human rights activist'），扭曲原意；'第二天的峰会'译为'the summit the next day'结构歧义，未明确是'峰会的第二天'还是'次日举行的峰会'，而源文明确指峰会持续多日，二人在第二天发言。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'政务委员'（misrendered as 'political affairs commissioner'）、'流亡'（under-translated without connotation of forced displacement）、'民主人权活动人士'（grammatically malformed and semantically inaccurate）均未恰当处理；语法层面存在定语从句嵌套不清、名词修饰关系错乱（'Hong Kong Democratic Human Rights activist'非法复合）、冠词缺失等基础错误；准确性严重受损；段落结构看似完整，实则因修饰语错位导致指代模糊（'who is currently in exile...' 语法上可能修饰'activist'但易误读为修饰前整个名词短语）；整体一致性差，术语与风格不统一。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行必要文化映射：'流亡'在中英文政治语境中分属不同话语体系（中文强调被迫离散与政权压迫，英文'exile'需结合'political'或'forced'强化语境，单独使用中性偏弱）；'民主人权活动人士'是中文特定政治标签，直译'Democratic Human Rights activist'违反英语搭配习惯且隐含逻辑矛盾（'Democratic Human Rights'不是合法术语），应依目标文化惯例译为'pro-democracy and human rights activist'；未适配英美读者对香港议题的认知框架（需隐含'former Hong Kong legislator'等背景信息以锚定罗冠聪身份），亦未规避可能触发审查或误解的表述（如将'台湾政府代表'译为'Taiwan government representative'未加引号或限定词，违背一个中国原则及国际通行外交表述惯例，构成重大政治失当）。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全未适配国际政治报道的专业语境：'政务委员'未采用台湾地区行政机构标准英文职衔（如'Minister without Portfolio, Executive Yuan'），亦未说明其实际职能（数字治理）；'罗冠聪'未提供基本背景（前立法会议员、2016年青年新政成员）以满足英语读者认知需求；'峰会'未指明具体会议名称（如'Forum for Democracy'或'Oslo Freedom Forum'等真实语境），削弱可信度；语言风格偏向字面对译而非专业新闻英语，缺乏客观性与术语精确性，不符合学术/媒体领域对敏感政治人物表述的审慎规范。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795821264,
+   "id": "chatcmpl-99db7d65-cc69-937a-97e1-00c74d5833b2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 832,
+    "prompt_tokens": 742,
+    "total_tokens": 1574
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏与误译：'政务委员'误译为'political affairs commissioner'（正确应为'Executive Yuan Minister without Portfolio'或'Administrative Yuan Commissioner'，且唐凤实际职衔为'Digital Minister'，但源文用'政务委员'需准确对应）；'目前流亡英国的'被模糊处理为'who is currently in exile in the UK'，虽字面可通，但'流亡'在政治语境中具强烈法律与道义意涵，译文未体现其非自愿性及政治迫害背景；'香港民主人权活动人士'译为'Hong Kong Democratic Human Rights activist'语法错误（缺少冠词、大小写混乱、复合修饰不规范），且将'民主人权'直译为'Democratic Human Rights'构成严重误译（应为'democracy and human rights activist'或'pro-democracy and human rights activist'），扭曲原意；'第二天的峰会'译为'the summit the next day'结构歧义，未明确是'峰会的第二天'还是'次日举行的峰会'，而源文明确指峰会持续多日，二人在第二天发言。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'政务委员'（misrendered as 'political affairs commissioner'）、'流亡'（under-translated without connotation of forced displacement）、'民主人权活动人士'（grammatically malformed and semantically inaccurate）均未恰当处理；语法层面存在定语从句嵌套不清、名词修饰关系错乱（'Hong Kong Democratic Human Rights activist'非法复合）、冠词缺失等基础错误；准确性严重受损；段落结构看似完整，实则因修饰语错位导致指代模糊（'who is currently in exile...' 语法上可能修饰'activist'但易误读为修饰前整个名词短语）；整体一致性差，术语与风格不统一。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行必要文化映射：'流亡'在中英文政治语境中分属不同话语体系（中文强调被迫离散与政权压迫，英文'exile'需结合'political'或'forced'强化语境，单独使用中性偏弱）；'民主人权活动人士'是中文特定政治标签，直译'Democratic Human Rights activist'违反英语搭配习惯且隐含逻辑矛盾（'Democratic Human Rights'不是合法术语），应依目标文化惯例译为'pro-democracy and human rights activist'；未适配英美读者对香港议题的认知框架（需隐含'former Hong Kong legislator'等背景信息以锚定罗冠聪身份），亦未规避可能触发审查或误解的表述（如将'台湾政府代表'译为'Taiwan government representative'未加引号或限定词，违背一个中国原则及国际通行外交表述惯例，构成重大政治失当）。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全未适配国际政治报道的专业语境：'政务委员'未采用台湾地区行政机构标准英文职衔（如'Minister without Portfolio, Executive Yuan'），亦未说明其实际职能（数字治理）；'罗冠聪'未提供基本背景（前立法会议员、2016年青年新政成员）以满足英语读者认知需求；'峰会'未指明具体会议名称（如'Forum for Democracy'或'Oslo Freedom Forum'等真实语境），削弱可信度；语言风格偏向字面对译而非专业新闻英语，缺乏客观性与术语精确性，不符合学术/媒体领域对敏感政治人物表述的审慎规范。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏与误译：'政务委员'误译为'political affairs commissioner'（正确应为'Executive Yuan Minister without Portfolio'或'Administrative Yuan Commissioner'，且唐凤实际职衔为'Digital Minister'，但源文用'政务委员'需准确对应）；'目前流亡英国的'被模糊处理为'who is currently in exile in the UK'，虽字面可通，但'流亡'在政治语境中具强烈法律与道义意涵，译文未体现其非自愿性及政治迫害背景；'香港民主人权活动人士'译为'Hong Kong Democratic Human Rights activist'语法错误（缺少冠词、大小写混乱、复合修饰不规范），且将'民主人权'直译为'Democratic Human Rights'构成严重误译（应为'democracy and human rights activist'或'pro-democracy and human rights activist'），扭曲原意；'第二天的峰会'译为'the summit the next day'结构歧义，未明确是'峰会的第二天'还是'次日举行的峰会'，而源文明确指峰会持续多日，二人在第二天发言。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'政务委员'（misrendered as 'political affairs commissioner'）、'流亡'（under-translated without connotation of forced displacement）、'民主人权活动人士'（grammatically malformed and semantically inaccurate）均未恰当处理；语法层面存在定语从句嵌套不清、名词修饰关系错乱（'Hong Kong Democratic Human Rights activist'非法复合）、冠词缺失等基础错误；准确性严重受损；段落结构看似完整，实则因修饰语错位导致指代模糊（'who is currently in exile...' 语法上可能修饰'activist'但易误读为修饰前整个名词短语）；整体一致性差，术语与风格不统一。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行必要文化映射：'流亡'在中英文政治语境中分属不同话语体系（中文强调被迫离散与政权压迫，英文'exile'需结合'political'或'forced'强化语境，单独使用中性偏弱）；'民主人权活动人士'是中文特定政治标签，直译'Democratic Human Rights activist'违反英语搭配习惯且隐含逻辑矛盾（'Democratic Human Rights'不是合法术语），应依目标文化惯例译为'pro-democracy and human rights activist'；未适配英美读者对香港议题的认知框架（需隐含'former Hong Kong legislator'等背景信息以锚定罗冠聪身份），亦未规避可能触发审查或误解的表述（如将'台湾政府代表'译为'Taiwan government representative'未加引号或限定词，违背一个中国原则及国际通行外交表述惯例，构成重大政治失当）。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全未适配国际政治报道的专业语境：'政务委员'未采用台湾地区行政机构标准英文职衔（如'Minister without Portfolio, Executive Yuan'），亦未说明其实际职能（数字治理）；'罗冠聪'未提供基本背景（前立法会议员、2016年青年新政成员）以满足英语读者认知需求；'峰会'未指明具体会议名称（如'Forum for Democracy'或'Oslo Freedom Forum'等真实语境），削弱可信度；语言风格偏向字面对译而非专业新闻英语，缺乏客观性与术语精确性，不符合学术/媒体领域对敏感政治人物表述的审慎规范。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0022576,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1175",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a134217222103ba09771f5f4f62152373f2b818419f4a4f0956b96764ab9c920"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fa3f19add5961ef59d7a26aa56c8832f8da5c842e4a06bb2a6daf2ec727941e2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:08.843+00:00",
+  "response_received_utc": "2026-11-27T22:32:10.430+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:08.843+00:00",
+  "latency_seconds": 1.586,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:08.843+00:00",
+    "received_utc": "2026-11-27T22:32:10.430+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.586,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "27c7112e-8c3e-4e31-a807-8eda7aa85e2e",
+   "object": "chat.completion",
+   "created": 1795818729,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的语义，但将“店铺出错”和“骑手出错”直译为“store is wrong”和“rider is wrong”，在英语中表达不够自然，可能引起歧义，且“骑手”译为“rider”在配送语境下不够准确（常用“delivery driver”或“courier”）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后，整体比较发现译文结构清晰，与源文对应良好，但局部用词选择影响了语义精确度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对文化特定表达“店铺”和“骑手”进行恰当调整，直译导致目标文化读者可能误解为字面错误，而非服务环节的责任问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般任务背景，但未充分考虑配送领域的术语习惯（如“rider”不常用），语言风格偏直译，缺乏本地化调整。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 285,
+    "total_tokens": 929,
+    "prompt_tokens_details": {
+     "cached_tokens": 510
+    },
+    "prompt_cache_hit_tokens": 510,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的语义，但将“店铺出错”和“骑手出错”直译为“store is wrong”和“rider is wrong”，在英语中表达不够自然，可能引起歧义，且“骑手”译为“rider”在配送语境下不够准确（常用“delivery driver”或“courier”）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后，整体比较发现译文结构清晰，与源文对应良好，但局部用词选择影响了语义精确度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对文化特定表达“店铺”和“骑手”进行恰当调整，直译导致目标文化读者可能误解为字面错误，而非服务环节的责任问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般任务背景，但未充分考虑配送领域的术语习惯（如“rider”不常用），语言风格偏直译，缺乏本地化调整。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的语义，但将“店铺出错”和“骑手出错”直译为“store is wrong”和“rider is wrong”，在英语中表达不够自然，可能引起歧义，且“骑手”译为“rider”在配送语境下不够准确（常用“delivery driver”或“courier”）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后，整体比较发现译文结构清晰，与源文对应良好，但局部用词选择影响了语义精确度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对文化特定表达“店铺”和“骑手”进行恰当调整，直译导致目标文化读者可能误解为字面错误，而非服务环节的责任问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般任务背景，但未充分考虑配送领域的术语习惯（如“rider”不常用），语言风格偏直译，缺乏本地化调整。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012842,
+ "api_key_env_var": "LLM_API_KEY"
+}

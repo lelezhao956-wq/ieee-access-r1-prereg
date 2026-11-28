@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1119",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "773712c9a6c7877d99477ee8e35804b6e3e62eccd9ee46172adccd754afd86d4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f98e3c2b5d2329ee807cf7ed12db97bc6c91ff4455e7389cd33c8d73eeb74bea",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:02.900+00:00",
+  "response_received_utc": "2026-11-27T21:53:11.503+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:02.900+00:00",
+  "latency_seconds": 8.602,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:02.900+00:00",
+    "received_utc": "2026-11-27T21:53:11.503+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.602,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文质疑广告费来源的核心语义，但将‘几千万甚至是几个亿’（人民币）直译为‘tens of millions or even hundreds of billions of dollars’造成数量级严重失真（百亿美元远超常规企业年广告支出），导致语义归因错误\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构对应源文逻辑链（厂家多→广告费高→费用来源成疑），疑问句式保留，信息焦点（‘何来？’→‘what does this cost?’）虽略显不完整但意图可辨，整体提示路径基本清晰\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文语境中‘几千万/几个亿’隐含的人民币单位和本土商业常识，直接套用美元并夸张放大至‘hundreds of billions’，违背目标语读者对跨国企业广告预算的合理认知，文化适配严重缺失\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文保留了口语化质疑语气和反问修辞，但‘what does this cost?’语法不通且语义断裂（应为‘where does this cost come from?’或‘how is this cost justified?’），削弱了原句的逻辑质询力度和语境锚定效果\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816383,
+   "id": "chatcmpl-5b3dc8cf-76cb-93c9-9619-427d87c8c804",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 697,
+    "total_tokens": 1022
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文质疑广告费来源的核心语义，但将‘几千万甚至是几个亿’（人民币）直译为‘tens of millions or even hundreds of billions of dollars’造成数量级严重失真（百亿美元远超常规企业年广告支出），导致语义归因错误\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构对应源文逻辑链（厂家多→广告费高→费用来源成疑），疑问句式保留，信息焦点（‘何来？’→‘what does this cost?’）虽略显不完整但意图可辨，整体提示路径基本清晰\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文语境中‘几千万/几个亿’隐含的人民币单位和本土商业常识，直接套用美元并夸张放大至‘hundreds of billions’，违背目标语读者对跨国企业广告预算的合理认知，文化适配严重缺失\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文保留了口语化质疑语气和反问修辞，但‘what does this cost?’语法不通且语义断裂（应为‘where does this cost come from?’或‘how is this cost justified?’），削弱了原句的逻辑质询力度和语境锚定效果\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文质疑广告费来源的核心语义，但将‘几千万甚至是几个亿’（人民币）直译为‘tens of millions or even hundreds of billions of dollars’造成数量级严重失真（百亿美元远超常规企业年广告支出），导致语义归因错误\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构对应源文逻辑链（厂家多→广告费高→费用来源成疑），疑问句式保留，信息焦点（‘何来？’→‘what does this cost?’）虽略显不完整但意图可辨，整体提示路径基本清晰\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文语境中‘几千万/几个亿’隐含的人民币单位和本土商业常识，直接套用美元并夸张放大至‘hundreds of billions’，违背目标语读者对跨国企业广告预算的合理认知，文化适配严重缺失\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文保留了口语化质疑语气和反问修辞，但‘what does this cost?’语法不通且语义断裂（应为‘where does this cost come from?’或‘how is this cost justified?’），削弱了原句的逻辑质询力度和语境锚定效果\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012076,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0116",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d584de76c5240d6314f737a4a00c9d4d65fa8a65d30992766516bde22009d83d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bf3fe1b663382173f95d09898c5b51780c163b40af21725aaa78f745cfe350ec",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:59.289+00:00",
+  "response_received_utc": "2026-11-27T21:47:08.547+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:59.289+00:00",
+  "latency_seconds": 9.258,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:59.289+00:00",
+    "received_utc": "2026-11-27T21:47:08.547+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.258,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部核心语义：主体（they）、动作（were released）、目的（to support protesters）、事件背景（protesters on trial for toppling a slave trader statue）、时间地点条件（during a Black Lives Matter march），无增删、曲解或逻辑错位。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与功能指向，主谓宾关系清晰对应，因果与目的关系（‘为了支持……而受审的……’）完整保留，未引入无关提示或偏离原句焦点。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Black Lives Matter’规范译为‘黑人的命也是命’符合国内主流媒体惯用译法，但‘slave trader statue’译为‘奴隶贩子雕像’略显直白，未能充分映射该符号在英美社会运动中的历史重量与争议性；若加注‘（如爱德华·科尔斯顿雕像）’可提升文化锚定深度。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文将法律语境（‘on trial’→‘受审’）、社会运动语境（‘Black Lives Matter march’→‘黑人的命也是命游行’）及暴力象征行为（‘toppling a statue’→‘推倒……雕像’）均置于中文读者可理解的现实语境中，无语境脱节或过度归化。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816020,
+   "id": "chatcmpl-dda09610-3fd8-91e8-bab7-1747141ed0d7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 699,
+    "total_tokens": 1060
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部核心语义：主体（they）、动作（were released）、目的（to support protesters）、事件背景（protesters on trial for toppling a slave trader statue）、时间地点条件（during a Black Lives Matter march），无增删、曲解或逻辑错位。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与功能指向，主谓宾关系清晰对应，因果与目的关系（‘为了支持……而受审的……’）完整保留，未引入无关提示或偏离原句焦点。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Black Lives Matter’规范译为‘黑人的命也是命’符合国内主流媒体惯用译法，但‘slave trader statue’译为‘奴隶贩子雕像’略显直白，未能充分映射该符号在英美社会运动中的历史重量与争议性；若加注‘（如爱德华·科尔斯顿雕像）’可提升文化锚定深度。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文将法律语境（‘on trial’→‘受审’）、社会运动语境（‘Black Lives Matter march’→‘黑人的命也是命游行’）及暴力象征行为（‘toppling a statue’→‘推倒……雕像’）均置于中文读者可理解的现实语境中，无语境脱节或过度归化。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部核心语义：主体（they）、动作（were released）、目的（to support protesters）、事件背景（protesters on trial for toppling a slave trader statue）、时间地点条件（during a Black Lives Matter march），无增删、曲解或逻辑错位。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与功能指向，主谓宾关系清晰对应，因果与目的关系（‘为了支持……而受审的……’）完整保留，未引入无关提示或偏离原句焦点。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Black Lives Matter’规范译为‘黑人的命也是命’符合国内主流媒体惯用译法，但‘slave trader statue’译为‘奴隶贩子雕像’略显直白，未能充分映射该符号在英美社会运动中的历史重量与争议性；若加注‘（如爱德华·科尔斯顿雕像）’可提升文化锚定深度。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文将法律语境（‘on trial’→‘受审’）、社会运动语境（‘Black Lives Matter march’→‘黑人的命也是命游行’）及暴力象征行为（‘toppling a statue’→‘推倒……雕像’）均置于中文读者可理解的现实语境中，无语境脱节或过度归化。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012812,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

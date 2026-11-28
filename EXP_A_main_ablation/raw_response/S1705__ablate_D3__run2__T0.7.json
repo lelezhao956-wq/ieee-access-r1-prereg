@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1705",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "503d65f13cc13c33a5d82ef347cbc644e1a37f40b2c98ad34fbb4afce0ff79dc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ebf1b1eda86ee2a337758f9839e91f8626bca8bf363a8dce85b92aed9c1116c8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:46:44.663+00:00",
+  "response_received_utc": "2026-11-27T22:46:46.202+00:00",
+  "first_request_sent_utc": "2026-11-27T22:46:44.663+00:00",
+  "latency_seconds": 1.539,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:46:44.663+00:00",
+    "received_utc": "2026-11-27T22:46:46.202+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.539,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "70edb83d-f2fb-4e7e-b56d-0892d8fa3d78",
+   "object": "chat.completion",
+   "created": 1795819604,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了请求豁免并后续收费的意图，但'先豁免'译为'waive it first'略显生硬，且'到你们调查完再收取'的时序关系用'and then'连接不够精确，存在轻微语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'豁免'译为'waive'基本恰当，但'月费'用'monthly fee'可接受；整体准确性尚可，但'先...再...'结构在英语中更自然表达为'waive...until after...'，当前译文有改进空间。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配商务沟通场景，'Is this OK?'符合口语化请求风格，未涉及复杂文化要素，本地化程度较好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文满足一般商务语境要求，术语使用可理解，但'waive it first'稍显直译，在专业语境中可更精炼。\"},\n  \"overall_score\": 3.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 266,
+    "total_tokens": 824,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 430
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了请求豁免并后续收费的意图，但'先豁免'译为'waive it first'略显生硬，且'到你们调查完再收取'的时序关系用'and then'连接不够精确，存在轻微语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'豁免'译为'waive'基本恰当，但'月费'用'monthly fee'可接受；整体准确性尚可，但'先...再...'结构在英语中更自然表达为'waive...until after...'，当前译文有改进空间。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配商务沟通场景，'Is this OK?'符合口语化请求风格，未涉及复杂文化要素，本地化程度较好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文满足一般商务语境要求，术语使用可理解，但'waive it first'稍显直译，在专业语境中可更精炼。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了请求豁免并后续收费的意图，但'先豁免'译为'waive it first'略显生硬，且'到你们调查完再收取'的时序关系用'and then'连接不够精确，存在轻微语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'豁免'译为'waive'基本恰当，但'月费'用'monthly fee'可接受；整体准确性尚可，但'先...再...'结构在英语中更自然表达为'waive...until after...'，当前译文有改进空间。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配商务沟通场景，'Is this OK?'符合口语化请求风格，未涉及复杂文化要素，本地化程度较好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文满足一般商务语境要求，术语使用可理解，但'waive it first'稍显直译，在专业语境中可更精炼。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149656,
+ "api_key_env_var": "LLM_API_KEY"
+}

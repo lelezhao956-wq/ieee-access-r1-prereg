@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1796",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "13400306ae6a3374d88a1c5d4441bf64f8db63179d04e0c57cd36314cd1a8bd7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "704e4fdd566a02f7ea3a48b5be480cdca8b68142545bdad3efe7932d0bf0ed92",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:53.023+00:00",
+  "response_received_utc": "2026-11-27T22:03:04.164+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:53.023+00:00",
+  "latency_seconds": 11.141,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:53.023+00:00",
+    "received_utc": "2026-11-27T22:03:04.164+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.141,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心因果关系（周期临近→莫名腹泻→月经将在两天内来临），但将‘大概到了周期’简化为‘it's about the cycle’略显模糊，未准确体现‘生理周期即将开始’的时间临界感；‘莫名其妙拉肚子’译为‘diarrhea for no reason’语义到位，但‘基本上两天内会来月经’中‘basically’弱化了原文‘基本上’所隐含的常见经验性规律性，稍欠精准。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的信息结构和逻辑顺序：条件（周期临近）、症状（莫名腹泻）、结果（月经两天内到来），无添加、无删减、无逻辑倒置，指令理解与执行准确完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘拉肚子’译为‘diarrhea’虽医学准确，但在日常英语语境中更自然的表达是‘have the runs’或‘get diarrhea’；更重要的是，中文原句隐含女性健康经验谈的口语化、私密化语境，而英文译文过于直白中性，缺乏对应的文化语用温度（如省略了可能的委婉或社群共享表达习惯），文化适配度中等。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能被合理置于女性生理健康咨询或生活经验分享的语境中，时间线索（two days）、因果链（if...you will...）清晰，但缺少对‘大概’‘基本上’这类模糊量词背后经验性判断语气的语境化传递，致使专业建议感略强、同伴经验感略弱。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816974,
+   "id": "chatcmpl-5e568794-6b64-9879-bf8a-0c572a4f8ec7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 413,
+    "prompt_tokens": 689,
+    "total_tokens": 1102
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心因果关系（周期临近→莫名腹泻→月经将在两天内来临），但将‘大概到了周期’简化为‘it's about the cycle’略显模糊，未准确体现‘生理周期即将开始’的时间临界感；‘莫名其妙拉肚子’译为‘diarrhea for no reason’语义到位，但‘基本上两天内会来月经’中‘basically’弱化了原文‘基本上’所隐含的常见经验性规律性，稍欠精准。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的信息结构和逻辑顺序：条件（周期临近）、症状（莫名腹泻）、结果（月经两天内到来），无添加、无删减、无逻辑倒置，指令理解与执行准确完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘拉肚子’译为‘diarrhea’虽医学准确，但在日常英语语境中更自然的表达是‘have the runs’或‘get diarrhea’；更重要的是，中文原句隐含女性健康经验谈的口语化、私密化语境，而英文译文过于直白中性，缺乏对应的文化语用温度（如省略了可能的委婉或社群共享表达习惯），文化适配度中等。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能被合理置于女性生理健康咨询或生活经验分享的语境中，时间线索（two days）、因果链（if...you will...）清晰，但缺少对‘大概’‘基本上’这类模糊量词背后经验性判断语气的语境化传递，致使专业建议感略强、同伴经验感略弱。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心因果关系（周期临近→莫名腹泻→月经将在两天内来临），但将‘大概到了周期’简化为‘it's about the cycle’略显模糊，未准确体现‘生理周期即将开始’的时间临界感；‘莫名其妙拉肚子’译为‘diarrhea for no reason’语义到位，但‘基本上两天内会来月经’中‘basically’弱化了原文‘基本上’所隐含的常见经验性规律性，稍欠精准。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的信息结构和逻辑顺序：条件（周期临近）、症状（莫名腹泻）、结果（月经两天内到来），无添加、无删减、无逻辑倒置，指令理解与执行准确完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘拉肚子’译为‘diarrhea’虽医学准确，但在日常英语语境中更自然的表达是‘have the runs’或‘get diarrhea’；更重要的是，中文原句隐含女性健康经验谈的口语化、私密化语境，而英文译文过于直白中性，缺乏对应的文化语用温度（如省略了可能的委婉或社群共享表达习惯），文化适配度中等。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能被合理置于女性生理健康咨询或生活经验分享的语境中，时间线索（two days）、因果链（if...you will...）清晰，但缺少对‘大概’‘基本上’这类模糊量词背后经验性判断语气的语境化传递，致使专业建议感略强、同伴经验感略弱。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013772,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

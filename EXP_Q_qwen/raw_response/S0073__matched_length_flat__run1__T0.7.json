@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0073",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a1e1b172cbfddcaa8e03d9b79fd12f193dc1c1ebb8f951345ab6deaed20148be"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f9593c6c771977fcc57f37f7cbc76a72781b89a94d08e74d242e0def598d424b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:50.815+00:00",
+  "response_received_utc": "2026-11-27T21:49:57.782+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:50.815+00:00",
+  "latency_seconds": 6.967,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:50.815+00:00",
+    "received_utc": "2026-11-27T21:49:57.782+00:00",
+    "http_status": 200,
+    "latency_seconds": 6.967,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了操作意图，但'Font Face'直译为'字体面'严重失当，正确术语应为'字体'或'字体类型'，导致核心概念语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"指令结构清晰对应，'Tap the dropdown menu beside...'→'点击...旁边的下拉菜单'，动作、对象、方位关系准确传递，仅术语错误影响局部理解。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文用户对'下拉菜单''可用字体列表'等UI术语完全熟悉，无文化隔阂或本地化适配问题，符合中文技术文档惯例。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在软件界面操作语境中，'Font Face'是标准UI控件标签，必须译为通用术语'字体'（如Windows/macOS设置中的'字体'），'字体面'完全脱离用户认知语境，破坏操作可寻性。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816191,
+   "id": "chatcmpl-859a43bd-cd93-9a45-a7d7-3693ba96b49b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 693,
+    "total_tokens": 949
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了操作意图，但'Font Face'直译为'字体面'严重失当，正确术语应为'字体'或'字体类型'，导致核心概念语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"指令结构清晰对应，'Tap the dropdown menu beside...'→'点击...旁边的下拉菜单'，动作、对象、方位关系准确传递，仅术语错误影响局部理解。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文用户对'下拉菜单''可用字体列表'等UI术语完全熟悉，无文化隔阂或本地化适配问题，符合中文技术文档惯例。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在软件界面操作语境中，'Font Face'是标准UI控件标签，必须译为通用术语'字体'（如Windows/macOS设置中的'字体'），'字体面'完全脱离用户认知语境，破坏操作可寻性。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了操作意图，但'Font Face'直译为'字体面'严重失当，正确术语应为'字体'或'字体类型'，导致核心概念语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"指令结构清晰对应，'Tap the dropdown menu beside...'→'点击...旁边的下拉菜单'，动作、对象、方位关系准确传递，仅术语错误影响局部理解。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文用户对'下拉菜单''可用字体列表'等UI术语完全熟悉，无文化隔阂或本地化适配问题，符合中文技术文档惯例。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在软件界面操作语境中，'Font Face'是标准UI控件标签，必须译为通用术语'字体'（如Windows/macOS设置中的'字体'），'字体面'完全脱离用户认知语境，破坏操作可寻性。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010664,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

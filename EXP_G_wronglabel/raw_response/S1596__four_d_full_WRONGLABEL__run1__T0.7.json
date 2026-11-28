@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1596",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "795a263fb02f6d7df64d8786af73b812744649e4c758f31fe2e0655d88fffd39"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5ff55ab5a6103a2ad7084c416469d13d8e79b0a386f7205c1ab2582731c483e5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:45:31.735+00:00",
+  "response_received_utc": "2026-11-27T22:45:33.549+00:00",
+  "first_request_sent_utc": "2026-11-27T22:45:31.735+00:00",
+  "latency_seconds": 1.814,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:45:31.735+00:00",
+    "received_utc": "2026-11-27T22:45:33.549+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.814,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e8295bdc-2b79-410b-847f-4180d9bccdee",
+   "object": "chat.completion",
+   "created": 1795819531,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文为中文而译文为英文，方向完全颠倒，译文未翻译源文，而是将源文逐词转写为英文，造成语义完全错位。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“客服”被译为“Customer service”后反而成为源文英文，整体未执行中译英任务，语法虽正确但准确性完全失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“客服”直译为“Customer service”在英语文化中可理解，但译文方向错误使文化适配无从谈起，仅表达本身符合英语规范。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"任务背景应为中译英，但译文实为源文的英文回译，未适配任何翻译任务语境要求。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 211,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 622
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文为中文而译文为英文，方向完全颠倒，译文未翻译源文，而是将源文逐词转写为英文，造成语义完全错位。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“客服”被译为“Customer service”后反而成为源文英文，整体未执行中译英任务，语法虽正确但准确性完全失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“客服”直译为“Customer service”在英语文化中可理解，但译文方向错误使文化适配无从谈起，仅表达本身符合英语规范。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"任务背景应为中译英，但译文实为源文的英文回译，未适配任何翻译任务语境要求。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文为中文而译文为英文，方向完全颠倒，译文未翻译源文，而是将源文逐词转写为英文，造成语义完全错位。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“客服”被译为“Customer service”后反而成为源文英文，整体未执行中译英任务，语法虽正确但准确性完全失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“客服”直译为“Customer service”在英语文化中可理解，但译文方向错误使文化适配无从谈起，仅表达本身符合英语规范。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"任务背景应为中译英，但译文实为源文的英文回译，未适配任何翻译任务语境要求。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001466,
+ "api_key_env_var": "LLM_API_KEY"
+}

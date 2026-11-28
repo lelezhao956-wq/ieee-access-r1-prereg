@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0063",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cdd39cc06abce5a7f3951ce0d2d942ab00fd348e77cda8daf3233728047cc38e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "21bd3010458552f9c66c74e7fe1c49f02c510877915ed91c358fd1f385427e72",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:22.433+00:00",
+  "response_received_utc": "2026-11-27T21:47:25.413+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:22.433+00:00",
+  "latency_seconds": 2.98,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:22.433+00:00",
+    "received_utc": "2026-11-27T21:47:25.413+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.98,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2517f91f-8dd9-4499-a5f6-dcf86a7833a2",
+   "object": "chat.completion",
+   "created": 1795816042,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：将“place the items on hold for you”（为你保留商品）译为“为你放置物品”，丢失“保留/暂存”含义；“place these on hold initially for three months”译为“先将这些物品放置三个月”，完全丢失“保留三个月”的语义，且“initially”未译出。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“on hold”译法错误，未识别为保留/暂存义；整体传达严重失真，错误类型为误译和语义丢失并存，段落逻辑因误译而断裂。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文表达本身通顺，但“放置物品”在中文商务语境中不自然，未适配预订/保留类业务场景的本地表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配订单/预约业务背景，“on hold”作为领域术语被误译，导致读者无法理解保留商品三个月的业务含义。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 588,
+    "completion_tokens": 254,
+    "total_tokens": 842,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：将“place the items on hold for you”（为你保留商品）译为“为你放置物品”，丢失“保留/暂存”含义；“place these on hold initially for three months”译为“先将这些物品放置三个月”，完全丢失“保留三个月”的语义，且“initially”未译出。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“on hold”译法错误，未识别为保留/暂存义；整体传达严重失真，错误类型为误译和语义丢失并存，段落逻辑因误译而断裂。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文表达本身通顺，但“放置物品”在中文商务语境中不自然，未适配预订/保留类业务场景的本地表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配订单/预约业务背景，“on hold”作为领域术语被误译，导致读者无法理解保留商品三个月的业务含义。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：将“place the items on hold for you”（为你保留商品）译为“为你放置物品”，丢失“保留/暂存”含义；“place these on hold initially for three months”译为“先将这些物品放置三个月”，完全丢失“保留三个月”的语义，且“initially”未译出。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“on hold”译法错误，未识别为保留/暂存义；整体传达严重失真，错误类型为误译和语义丢失并存，段落逻辑因误译而断裂。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文表达本身通顺，但“放置物品”在中文商务语境中不自然，未适配预订/保留类业务场景的本地表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配订单/预约业务背景，“on hold”作为领域术语被误译，导致读者无法理解保留商品三个月的业务含义。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00122768,
+ "api_key_env_var": "LLM_API_KEY"
+}

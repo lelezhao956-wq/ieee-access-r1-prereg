@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1732",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b5b762c7abd4e3f42b7cccd07ac8048d257cb7cd94657c9797efb8cdbb750df4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cd6a7f4390c37daad7749428c2d81d4b58d50a8bb3a531c706d4f5157f8342db",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:35.119+00:00",
+  "response_received_utc": "2026-11-27T22:27:37.011+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:35.119+00:00",
+  "latency_seconds": 1.892,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:35.119+00:00",
+    "received_utc": "2026-11-27T22:27:37.011+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.892,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ce7f9bb7-2074-48f6-8a24-3fbd71eb887e",
+   "object": "chat.completion",
+   "created": 1795818455,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文的无主语句子直译为被动结构，丢失了原文“（我们/你）可以考虑”的施事和情态建议语气，语义归属不清，且未体现“可以”的许可/建议含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“可以考虑”被拆译为“can be considered”，虽词汇对应但句法结构造成施事缺失，译文作为独立句子语义不完整，未能准确传达原文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"原文为中性口语化建议表达，无显著文化习语；译文直译未做文化调整，但被动语态在目标文化中显得生硬且不自然，跨文化表达规范性不足。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 522,
+    "completion_tokens": 195,
+    "total_tokens": 717,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 394
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文的无主语句子直译为被动结构，丢失了原文“（我们/你）可以考虑”的施事和情态建议语气，语义归属不清，且未体现“可以”的许可/建议含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“可以考虑”被拆译为“can be considered”，虽词汇对应但句法结构造成施事缺失，译文作为独立句子语义不完整，未能准确传达原文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"原文为中性口语化建议表达，无显著文化习语；译文直译未做文化调整，但被动语态在目标文化中显得生硬且不自然，跨文化表达规范性不足。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文的无主语句子直译为被动结构，丢失了原文“（我们/你）可以考虑”的施事和情态建议语气，语义归属不清，且未体现“可以”的许可/建议含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“可以考虑”被拆译为“can be considered”，虽词汇对应但句法结构造成施事缺失，译文作为独立句子语义不完整，未能准确传达原文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"原文为中性口语化建议表达，无显著文化习语；译文直译未做文化调整，但被动语态在目标文化中显得生硬且不自然，跨文化表达规范性不足。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00117656,
+ "api_key_env_var": "LLM_API_KEY"
+}

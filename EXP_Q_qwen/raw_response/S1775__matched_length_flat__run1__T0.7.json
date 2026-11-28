@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1775",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "393e0451ef6e829e4e9a77c3d0de886d7a0978c60aca555dbce8421907e99f2d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "52e7ba31af2a99d0ecf6eb8001d0112043af00f51cbc82ee36561aeee5b56732",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:09.377+00:00",
+  "response_received_utc": "2026-11-27T22:31:19.068+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:09.377+00:00",
+  "latency_seconds": 9.691,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:09.377+00:00",
+    "received_utc": "2026-11-27T22:31:19.068+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.691,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语法错误和语义扭曲，如‘so sure’缺少主语、‘United States empire’是生硬且错误的政治化直译、‘deep decades’完全不符合英语表达习惯，核心逻辑关系（因果、时间、能力判断）严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并处理源文中隐含的讽刺/反语语气（‘美帝’为中文网络戏谑用语，非字面政治称谓；‘必定能…打败台积电’含明显夸张与主观断言），导致信息类型（事实陈述 vs. 反讽评论）误判，提示意图严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘美帝’被直译为‘United States empire’，彻底丢失中文语境中特有的网络调侃、反讽修辞色彩，反而制造出真实政治贬义，造成严重文化误读与冒犯风险；‘老牌科技巨头’译为‘old technology giant’弱化了‘资深、权威、积淀深厚’的褒义内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离半导体产业现实语境——台积电当前在先进制程上显著领先英特尔，源文‘必定能迅速崛起打败台积电’本为带修辞色彩的主观断言或反讽，但译文以直白肯定句式呈现（‘will be able to quickly rise…to defeat’），错误锚定为客观预测，违背技术领域基本共识与话语惯例。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818670,
+   "id": "chatcmpl-e2b331ed-3aef-9758-be5e-437f54be523b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 740,
+    "total_tokens": 1121
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语法错误和语义扭曲，如‘so sure’缺少主语、‘United States empire’是生硬且错误的政治化直译、‘deep decades’完全不符合英语表达习惯，核心逻辑关系（因果、时间、能力判断）严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并处理源文中隐含的讽刺/反语语气（‘美帝’为中文网络戏谑用语，非字面政治称谓；‘必定能…打败台积电’含明显夸张与主观断言），导致信息类型（事实陈述 vs. 反讽评论）误判，提示意图严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘美帝’被直译为‘United States empire’，彻底丢失中文语境中特有的网络调侃、反讽修辞色彩，反而制造出真实政治贬义，造成严重文化误读与冒犯风险；‘老牌科技巨头’译为‘old technology giant’弱化了‘资深、权威、积淀深厚’的褒义内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离半导体产业现实语境——台积电当前在先进制程上显著领先英特尔，源文‘必定能迅速崛起打败台积电’本为带修辞色彩的主观断言或反讽，但译文以直白肯定句式呈现（‘will be able to quickly rise…to defeat’），错误锚定为客观预测，违背技术领域基本共识与话语惯例。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语法错误和语义扭曲，如‘so sure’缺少主语、‘United States empire’是生硬且错误的政治化直译、‘deep decades’完全不符合英语表达习惯，核心逻辑关系（因果、时间、能力判断）严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并处理源文中隐含的讽刺/反语语气（‘美帝’为中文网络戏谑用语，非字面政治称谓；‘必定能…打败台积电’含明显夸张与主观断言），导致信息类型（事实陈述 vs. 反讽评论）误判，提示意图严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘美帝’被直译为‘United States empire’，彻底丢失中文语境中特有的网络调侃、反讽修辞色彩，反而制造出真实政治贬义，造成严重文化误读与冒犯风险；‘老牌科技巨头’译为‘old technology giant’弱化了‘资深、权威、积淀深厚’的褒义内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离半导体产业现实语境——台积电当前在先进制程上显著领先英特尔，源文‘必定能迅速崛起打败台积电’本为带修辞色彩的主观断言或反讽，但译文以直白肯定句式呈现（‘will be able to quickly rise…to defeat’），错误锚定为客观预测，违背技术领域基本共识与话语惯例。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001354,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0001",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c6f512c35a74b868b6a90d54099416eb2b48a6401c641f9dd985b1847c41eb05"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "948ae47f2ef16fb4bd999baf3deb8a5554c63a7cf138b7d5a8ab3fe12bd7edf9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:03.717+00:00",
+  "response_received_utc": "2026-11-27T22:16:14.057+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:03.717+00:00",
+  "latency_seconds": 10.34,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:03.717+00:00",
+    "received_utc": "2026-11-27T22:16:14.057+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.34,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重曲解源文语义：'hooker Dan Frost'被错译为‘妓女丹·弗罗斯特’（hooker在橄榄球中指钩球前锋，非贬义职业称谓）；'sin-binned'误作‘被击倒’（实为‘暂时罚出场2分钟’）；'on the ropes'直译为‘被绳索缠住’，完全丢失拳击/橄榄球中‘处于劣势、濒临崩溃’的习语含义；'engineering tries'荒谬译为‘进行工程设计尝试’，实为‘组织并达阵得分’。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循基本翻译指令意图，未识别体育新闻语境，未触发专业术语处理机制，错误激活无关词典（如将hooker映射为性工作者而非橄榄球位置），表明提示路由完全失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底忽略英式橄榄球文化背景：未将‘sin-bin’对应中文体育报道惯用的‘黄牌罚停’或‘暂时罚下’，未处理‘debutant’的专业表述‘首次代表队出场球员’，反而引入严重文化冒犯性误译（hooker→妓女），违背跨文化传达基本原则。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离橄榄球比赛上下文：未能识别‘half-time’‘13 men’（因罚下一人后场上仅剩13人）‘tries’（达阵）等关键情境要素，生成与体育竞技逻辑相悖的荒诞描述，丧失所有语境锚定能力。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817764,
+   "id": "chatcmpl-77c49a2a-da34-936f-adc7-b7d85a377b6d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 753,
+    "total_tokens": 1160
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重曲解源文语义：'hooker Dan Frost'被错译为‘妓女丹·弗罗斯特’（hooker在橄榄球中指钩球前锋，非贬义职业称谓）；'sin-binned'误作‘被击倒’（实为‘暂时罚出场2分钟’）；'on the ropes'直译为‘被绳索缠住’，完全丢失拳击/橄榄球中‘处于劣势、濒临崩溃’的习语含义；'engineering tries'荒谬译为‘进行工程设计尝试’，实为‘组织并达阵得分’。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循基本翻译指令意图，未识别体育新闻语境，未触发专业术语处理机制，错误激活无关词典（如将hooker映射为性工作者而非橄榄球位置），表明提示路由完全失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底忽略英式橄榄球文化背景：未将‘sin-bin’对应中文体育报道惯用的‘黄牌罚停’或‘暂时罚下’，未处理‘debutant’的专业表述‘首次代表队出场球员’，反而引入严重文化冒犯性误译（hooker→妓女），违背跨文化传达基本原则。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离橄榄球比赛上下文：未能识别‘half-time’‘13 men’（因罚下一人后场上仅剩13人）‘tries’（达阵）等关键情境要素，生成与体育竞技逻辑相悖的荒诞描述，丧失所有语境锚定能力。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重曲解源文语义：'hooker Dan Frost'被错译为‘妓女丹·弗罗斯特’（hooker在橄榄球中指钩球前锋，非贬义职业称谓）；'sin-binned'误作‘被击倒’（实为‘暂时罚出场2分钟’）；'on the ropes'直译为‘被绳索缠住’，完全丢失拳击/橄榄球中‘处于劣势、濒临崩溃’的习语含义；'engineering tries'荒谬译为‘进行工程设计尝试’，实为‘组织并达阵得分’。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循基本翻译指令意图，未识别体育新闻语境，未触发专业术语处理机制，错误激活无关词典（如将hooker映射为性工作者而非橄榄球位置），表明提示路由完全失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底忽略英式橄榄球文化背景：未将‘sin-bin’对应中文体育报道惯用的‘黄牌罚停’或‘暂时罚下’，未处理‘debutant’的专业表述‘首次代表队出场球员’，反而引入严重文化冒犯性误译（hooker→妓女），违背跨文化传达基本原则。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离橄榄球比赛上下文：未能识别‘half-time’‘13 men’（因罚下一人后场上仅剩13人）‘tries’（达阵）等关键情境要素，生成与体育竞技逻辑相悖的荒诞描述，丧失所有语境锚定能力。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014164,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

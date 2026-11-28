@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S1815",
+ "condition": "four_d_full",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bb1523052de0b400fb82c8e89f2856aeb4ad6ab92a33153e5f95969c5e2686e1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3f5331eebaca27f461ef47e93974469495c30298202d6e6847a42a469106ed4a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:16.682+00:00",
+  "response_received_utc": "2026-11-27T21:24:26.747+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:16.682+00:00",
+  "latency_seconds": 10.065,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:16.682+00:00",
+    "received_utc": "2026-11-27T21:24:26.747+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.065,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏（如‘人中’被误译为‘sting in the person’，完全失义）、误译（‘breathing is no longer’应为‘has stopped breathing’）、语法错误导致语义歧义（主谓不一致、动词缺失），且未传达‘掐人中无效’这一核心医疗判断的因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘心脏骤停’译为‘cardiac arrest’正确，但‘人中’直译失败；译文未准确传达源文含义，错误类型密集（误译+语法崩溃+语义丢失）；段落结构混乱，因果关系消失；语法错误（如‘breathing is no longer’）优先暴露，准确性全面崩塌，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘人中’是中医特有穴位，需文化适配译为‘renzhong point (GV26)’或解释性译法，而‘sting in the person’属无依据乱译，完全无视目标文化对中医概念的认知空白，未作任何跨文化解释或替代，违反医学传播规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全不匹配急救医学语境：缺乏专业术语准确性（如‘no pulse’未体现）、违背英语医学表达惯例（被动/完成态缺失）、风格粗陋，无法满足公众健康科普的清晰性、权威性与可操作性要求。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814658,
+   "id": "chatcmpl-530003f8-790b-910d-a774-55a0d0e9fc15",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 375,
+    "prompt_tokens": 727,
+    "total_tokens": 1102
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏（如‘人中’被误译为‘sting in the person’，完全失义）、误译（‘breathing is no longer’应为‘has stopped breathing’）、语法错误导致语义歧义（主谓不一致、动词缺失），且未传达‘掐人中无效’这一核心医疗判断的因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘心脏骤停’译为‘cardiac arrest’正确，但‘人中’直译失败；译文未准确传达源文含义，错误类型密集（误译+语法崩溃+语义丢失）；段落结构混乱，因果关系消失；语法错误（如‘breathing is no longer’）优先暴露，准确性全面崩塌，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘人中’是中医特有穴位，需文化适配译为‘renzhong point (GV26)’或解释性译法，而‘sting in the person’属无依据乱译，完全无视目标文化对中医概念的认知空白，未作任何跨文化解释或替代，违反医学传播规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全不匹配急救医学语境：缺乏专业术语准确性（如‘no pulse’未体现）、违背英语医学表达惯例（被动/完成态缺失）、风格粗陋，无法满足公众健康科普的清晰性、权威性与可操作性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏（如‘人中’被误译为‘sting in the person’，完全失义）、误译（‘breathing is no longer’应为‘has stopped breathing’）、语法错误导致语义歧义（主谓不一致、动词缺失），且未传达‘掐人中无效’这一核心医疗判断的因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘心脏骤停’译为‘cardiac arrest’正确，但‘人中’直译失败；译文未准确传达源文含义，错误类型密集（误译+语法崩溃+语义丢失）；段落结构混乱，因果关系消失；语法错误（如‘breathing is no longer’）优先暴露，准确性全面崩塌，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘人中’是中医特有穴位，需文化适配译为‘renzhong point (GV26)’或解释性译法，而‘sting in the person’属无依据乱译，完全无视目标文化对中医概念的认知空白，未作任何跨文化解释或替代，违反医学传播规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全不匹配急救医学语境：缺乏专业术语准确性（如‘no pulse’未体现）、违背英语医学表达惯例（被动/完成态缺失）、风格粗陋，无法满足公众健康科普的清晰性、权威性与可操作性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013316,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

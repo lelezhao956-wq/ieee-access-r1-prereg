@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0637",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3edf40814270d5542b6e245dc1c189996eb169dd4dac749ce71e96d8fb4f7915"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "47ccea8379cef94de877b1781d7eb0a5a7abd9e91aedd7a6133d822ea44032b2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:41:13.496+00:00",
+  "response_received_utc": "2026-11-27T22:41:15.763+00:00",
+  "first_request_sent_utc": "2026-11-27T22:41:13.496+00:00",
+  "latency_seconds": 2.268,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:41:13.496+00:00",
+    "received_utc": "2026-11-27T22:41:15.763+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.267,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "20338b80-6c81-471f-9226-e8f837306a0c",
+   "object": "chat.completion",
+   "created": 1795819273,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“order was taken”误译为“接受命令”，丢失了“被记录/被接单”的被动含义，且“as he goes”译为“在前进时”虽可接受但略欠精确，整体语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“order”和“taken”处理不当，“order”未根据上下文选择“点单/命令”的合适义项，“taken”的被动语态在译文中变为主动“接受”，语法结构造成语义反转。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及显著文化专有项，但“骑手”与“命令”的搭配在中文语境中略显生硬，未能自然映射源文可能的服务场景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对“order”在餐饮/服务语境中“点单”义的领域适配，专业术语处理不当，且未提供必要背景以消除歧义。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 265,
+    "total_tokens": 810,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 161
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“order was taken”误译为“接受命令”，丢失了“被记录/被接单”的被动含义，且“as he goes”译为“在前进时”虽可接受但略欠精确，整体语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“order”和“taken”处理不当，“order”未根据上下文选择“点单/命令”的合适义项，“taken”的被动语态在译文中变为主动“接受”，语法结构造成语义反转。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及显著文化专有项，但“骑手”与“命令”的搭配在中文语境中略显生硬，未能自然映射源文可能的服务场景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对“order”在餐饮/服务语境中“点单”义的领域适配，专业术语处理不当，且未提供必要背景以消除歧义。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“order was taken”误译为“接受命令”，丢失了“被记录/被接单”的被动含义，且“as he goes”译为“在前进时”虽可接受但略欠精确，整体语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“order”和“taken”处理不当，“order”未根据上下文选择“点单/命令”的合适义项，“taken”的被动语态在译文中变为主动“接受”，语法结构造成语义反转。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及显著文化专有项，但“骑手”与“命令”的搭配在中文语境中略显生硬，未能自然映射源文可能的服务场景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对“order”在餐饮/服务语境中“点单”义的领域适配，专业术语处理不当，且未提供必要背景以消除歧义。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00122868,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1139",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8f4447c2da4a9a5d9445e7caf744fc232f3ac5ba6100c4548aaf8eff21db1b08"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "26703b97a36c9f9caf354095f6dfefadd47c555de6d7ddc9b53ccb1851f5128a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:44.312+00:00",
+  "response_received_utc": "2026-11-27T22:21:53.375+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:44.312+00:00",
+  "latency_seconds": 9.062,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:44.312+00:00",
+    "received_utc": "2026-11-27T22:21:53.375+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.062,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'时间分秒不差'被误译为'the time is not inappropriate'（逻辑错误且语义相反），'水军'直译为'naval forces'完全丧失原意（应为'paid online commentators'或'cyber troops'），'必定是统一批...'的因果推断语气被弱化且扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的讽刺性网络舆论分析语境，将隐喻性指控（水军操控）处理为字面军事行动（naval forces, offensive），导致核心论点路由错误，未能传递原文的批判意图与逻辑链条。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘水军’作为中国互联网特有的亚文化概念，译为'naval forces'构成严重文化误译，既无对应英文习语支撑，又引发军事化歧义；'热度波峰/波谷'的传播学术语被直译而未采用'engagement peak/trough'等目标文化适配表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络舆情分析的真实语境，将讽刺性、经验性推断（基于时间巧合指控水军协同）转化为荒诞的军事行动描述，完全丧失原文在社交媒体操纵讨论中的具体指涉和可信度锚点。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818105,
+   "id": "chatcmpl-132889d8-59f4-963c-9361-cd5a95c3b71c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 349,
+    "prompt_tokens": 736,
+    "total_tokens": 1085
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'时间分秒不差'被误译为'the time is not inappropriate'（逻辑错误且语义相反），'水军'直译为'naval forces'完全丧失原意（应为'paid online commentators'或'cyber troops'），'必定是统一批...'的因果推断语气被弱化且扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的讽刺性网络舆论分析语境，将隐喻性指控（水军操控）处理为字面军事行动（naval forces, offensive），导致核心论点路由错误，未能传递原文的批判意图与逻辑链条。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘水军’作为中国互联网特有的亚文化概念，译为'naval forces'构成严重文化误译，既无对应英文习语支撑，又引发军事化歧义；'热度波峰/波谷'的传播学术语被直译而未采用'engagement peak/trough'等目标文化适配表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络舆情分析的真实语境，将讽刺性、经验性推断（基于时间巧合指控水军协同）转化为荒诞的军事行动描述，完全丧失原文在社交媒体操纵讨论中的具体指涉和可信度锚点。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'时间分秒不差'被误译为'the time is not inappropriate'（逻辑错误且语义相反），'水军'直译为'naval forces'完全丧失原意（应为'paid online commentators'或'cyber troops'），'必定是统一批...'的因果推断语气被弱化且扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的讽刺性网络舆论分析语境，将隐喻性指控（水军操控）处理为字面军事行动（naval forces, offensive），导致核心论点路由错误，未能传递原文的批判意图与逻辑链条。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘水军’作为中国互联网特有的亚文化概念，译为'naval forces'构成严重文化误译，既无对应英文习语支撑，又引发军事化歧义；'热度波峰/波谷'的传播学术语被直译而未采用'engagement peak/trough'等目标文化适配表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络舆情分析的真实语境，将讽刺性、经验性推断（基于时间巧合指控水军协同）转化为荒诞的军事行动描述，完全丧失原文在社交媒体操纵讨论中的具体指涉和可信度锚点。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012868,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1473",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1916e5622bf2b9dd0eea06f37e6b37bbe9aa0e840bbfe1de5c6bf6893de8cc67"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "98f9d0e1e86c1e491f8628bfc57bafab4d4d7891163e1e77a8ce420ae2f7c305",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:49.033+00:00",
+  "response_received_utc": "2026-11-27T22:11:50.953+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:49.033+00:00",
+  "latency_seconds": 1.919,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:49.033+00:00",
+    "received_utc": "2026-11-27T22:11:50.953+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.919,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2cb8d471-7928-471f-a019-308764dfe7eb",
+   "object": "chat.completion",
+   "created": 1795817509,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义偏差：'It was not friendly' 中的 'It' 指代不明，源文'不友好'是形容词作评价；'in proportional to' 应为 'proportional to'；'degree of friendliness' 和 'more friendly' 的搭配略显生硬，但整体语义未严重丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“入门拍”译为 'entry-level rackets' 基本恰当，但“工业垃圾”直译 'industrial garbage' 生硬；译文语法结构存在错误（'in proportional to'），且 'It was not friendly' 造成指代歧义，影响语义准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能很好地适应目标文化语境，'industrial garbage' 直译可能让英语读者感到困惑，源文中对“入门拍”的贬义评价在译文中显得生硬，缺乏本地化表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业领域（乒乓球拍）的语境适配不足，'friendly' 的反复使用和 'industrial garbage' 的直译可能让目标读者难以理解其专业含义，且未提供足够背景信息。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 708,
+    "completion_tokens": 344,
+    "total_tokens": 1052,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义偏差：'It was not friendly' 中的 'It' 指代不明，源文'不友好'是形容词作评价；'in proportional to' 应为 'proportional to'；'degree of friendliness' 和 'more friendly' 的搭配略显生硬，但整体语义未严重丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“入门拍”译为 'entry-level rackets' 基本恰当，但“工业垃圾”直译 'industrial garbage' 生硬；译文语法结构存在错误（'in proportional to'），且 'It was not friendly' 造成指代歧义，影响语义准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能很好地适应目标文化语境，'industrial garbage' 直译可能让英语读者感到困惑，源文中对“入门拍”的贬义评价在译文中显得生硬，缺乏本地化表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业领域（乒乓球拍）的语境适配不足，'friendly' 的反复使用和 'industrial garbage' 的直译可能让目标读者难以理解其专业含义，且未提供足够背景信息。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义偏差：'It was not friendly' 中的 'It' 指代不明，源文'不友好'是形容词作评价；'in proportional to' 应为 'proportional to'；'degree of friendliness' 和 'more friendly' 的搭配略显生硬，但整体语义未严重丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“入门拍”译为 'entry-level rackets' 基本恰当，但“工业垃圾”直译 'industrial garbage' 生硬；译文语法结构存在错误（'in proportional to'），且 'It was not friendly' 造成指代歧义，影响语义准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能很好地适应目标文化语境，'industrial garbage' 直译可能让英语读者感到困惑，源文中对“入门拍”的贬义评价在译文中显得生硬，缺乏本地化表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业领域（乒乓球拍）的语境适配不足，'friendly' 的反复使用和 'industrial garbage' 的直译可能让目标读者难以理解其专业含义，且未提供足够背景信息。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00158224,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1663",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b523cde434ea7fbf6e8dcc05f5e84cab751b4148b6b4dfe6ecbbd3b1a393b5db"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "21a85b2aa5d4f08912cb576528eb1fd7279d08ef1dea262e18b4fec06fd3517f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:18.108+00:00",
+  "response_received_utc": "2026-11-27T22:40:19.942+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:18.108+00:00",
+  "latency_seconds": 1.834,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:18.108+00:00",
+    "received_utc": "2026-11-27T22:40:19.942+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.834,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ae7a18bd-d0ce-42a7-816b-61f471a05109",
+   "object": "chat.completion",
+   "created": 1795819218,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达源文大意，但'感觉不是大，是重'的对比逻辑被弱化为'not big, but heavy'，'很有感觉'译为'sounds nice'丢失了情感强度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'卡顿'译'stuttering'、'游戏本'译'game laptops'恰当，但'运行稳定'用'works stable'语法有误，且源文逗号分隔的流水句在译文中结构松散。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'游戏本'译为'game laptops'符合目标文化认知，'爱了'译为'I love'虽弱化但可接受，无显著文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配消费电子产品评测语境，但'风扇散热的声音爱了，很有感觉'的生动口语感在译文中被扁平化为'sounds nice'，语境一致性受损。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 255,
+    "total_tokens": 904,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 137
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达源文大意，但'感觉不是大，是重'的对比逻辑被弱化为'not big, but heavy'，'很有感觉'译为'sounds nice'丢失了情感强度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'卡顿'译'stuttering'、'游戏本'译'game laptops'恰当，但'运行稳定'用'works stable'语法有误，且源文逗号分隔的流水句在译文中结构松散。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'游戏本'译为'game laptops'符合目标文化认知，'爱了'译为'I love'虽弱化但可接受，无显著文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配消费电子产品评测语境，但'风扇散热的声音爱了，很有感觉'的生动口语感在译文中被扁平化为'sounds nice'，语境一致性受损。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达源文大意，但'感觉不是大，是重'的对比逻辑被弱化为'not big, but heavy'，'很有感觉'译为'sounds nice'丢失了情感强度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'卡顿'译'stuttering'、'游戏本'译'game laptops'恰当，但'运行稳定'用'works stable'语法有误，且源文逗号分隔的流水句在译文中结构松散。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'游戏本'译为'game laptops'符合目标文化认知，'爱了'译为'I love'虽弱化但可接受，无显著文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配消费电子产品评测语境，但'风扇散热的声音爱了，很有感觉'的生动口语感在译文中被扁平化为'sounds nice'，语境一致性受损。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116724,
+ "api_key_env_var": "LLM_API_KEY"
+}

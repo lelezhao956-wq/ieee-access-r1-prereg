@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1083",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "94ff567fd27d0d01c30786c3b20fe9ab330e8cf5aafd76064472dc01c24a8690"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0d47c3bbad787e94f86df0ff64a4bc59f9d9247a2d5a467244518dd8f11a0e6b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:20.042+00:00",
+  "response_received_utc": "2026-11-27T21:47:31.566+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:20.042+00:00",
+  "latency_seconds": 11.524,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:20.042+00:00",
+    "received_utc": "2026-11-27T21:47:31.566+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.524,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'send it'误译‘送不到’（应为deliver/fail to deliver，非一般性‘send’）；‘why not tell it sooner?’语法错误（tell后不接宾语it，应为‘why didn’t you say so earlier?’），且丢失‘你送不到’中隐含的责任归因与轻微责备语气；‘讲’译为‘tell’未体现口语化、情绪化语境下的‘say’或‘mention’更贴切。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送不到’被错误处理为‘can't send it’（能力缺失 vs. 实际未完成），‘早点讲’被直译为‘tell it sooner’（语法错误+语义脱节）；整体未传达源文的因果责备逻辑（因你未能送达，故质疑为何不早说明），结构松散，缺乏口语急促感与语用连贯性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文原句是典型汉语口语中带有轻微埋怨的问责表达，依赖语境和语调；英语对应应采用自然习语如‘Why didn’t you say something sooner?’或‘You can’t deliver it? Why not tell me earlier?’，但当前译文既无文化适配（如省略‘me’导致对象模糊），也未遵循英语责备类话语的间接性惯例，显得生硬且不地道。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配日常交际语境：缺乏人称宾语（‘me’）、动词搭配失当（tell it）、时态混乱（why not tell → 应为past tense），完全不符合英语母语者在物流/服务失败场景下的自然反应表达，也未体现任何领域（如快递、售后）的术语惯例。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816041,
+   "id": "chatcmpl-ad2d34d7-50bb-9c19-9cb9-3f6696e406eb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 456,
+    "prompt_tokens": 698,
+    "total_tokens": 1154
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'send it'误译‘送不到’（应为deliver/fail to deliver，非一般性‘send’）；‘why not tell it sooner?’语法错误（tell后不接宾语it，应为‘why didn’t you say so earlier?’），且丢失‘你送不到’中隐含的责任归因与轻微责备语气；‘讲’译为‘tell’未体现口语化、情绪化语境下的‘say’或‘mention’更贴切。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送不到’被错误处理为‘can't send it’（能力缺失 vs. 实际未完成），‘早点讲’被直译为‘tell it sooner’（语法错误+语义脱节）；整体未传达源文的因果责备逻辑（因你未能送达，故质疑为何不早说明），结构松散，缺乏口语急促感与语用连贯性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文原句是典型汉语口语中带有轻微埋怨的问责表达，依赖语境和语调；英语对应应采用自然习语如‘Why didn’t you say something sooner?’或‘You can’t deliver it? Why not tell me earlier?’，但当前译文既无文化适配（如省略‘me’导致对象模糊），也未遵循英语责备类话语的间接性惯例，显得生硬且不地道。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配日常交际语境：缺乏人称宾语（‘me’）、动词搭配失当（tell it）、时态混乱（why not tell → 应为past tense），完全不符合英语母语者在物流/服务失败场景下的自然反应表达，也未体现任何领域（如快递、售后）的术语惯例。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'send it'误译‘送不到’（应为deliver/fail to deliver，非一般性‘send’）；‘why not tell it sooner?’语法错误（tell后不接宾语it，应为‘why didn’t you say so earlier?’），且丢失‘你送不到’中隐含的责任归因与轻微责备语气；‘讲’译为‘tell’未体现口语化、情绪化语境下的‘say’或‘mention’更贴切。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送不到’被错误处理为‘can't send it’（能力缺失 vs. 实际未完成），‘早点讲’被直译为‘tell it sooner’（语法错误+语义脱节）；整体未传达源文的因果责备逻辑（因你未能送达，故质疑为何不早说明），结构松散，缺乏口语急促感与语用连贯性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文原句是典型汉语口语中带有轻微埋怨的问责表达，依赖语境和语调；英语对应应采用自然习语如‘Why didn’t you say something sooner?’或‘You can’t deliver it? Why not tell me earlier?’，但当前译文既无文化适配（如省略‘me’导致对象模糊），也未遵循英语责备类话语的间接性惯例，显得生硬且不地道。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配日常交际语境：缺乏人称宾语（‘me’）、动词搭配失当（tell it）、时态混乱（why not tell → 应为past tense），完全不符合英语母语者在物流/服务失败场景下的自然反应表达，也未体现任何领域（如快递、售后）的术语惯例。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

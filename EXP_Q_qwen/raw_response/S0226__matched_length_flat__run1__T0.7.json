@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0226",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ea91078cf0e9a3ab215dd14feb023f55b26c5fbaa9a607204ce3952a560495ce"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9b3977c6ecbee71b27aebb25cc749f4e5d2c3aa100a9e2372262f80bddbfe622",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:57.894+00:00",
+  "response_received_utc": "2026-11-27T22:03:07.993+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:57.894+00:00",
+  "latency_seconds": 10.098,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:57.894+00:00",
+    "received_utc": "2026-11-27T22:03:07.993+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.098,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：源文意为该剃须产品本身优质，且常被用于（配合）比普通剃须刀更优的护肤流程；译文却错误表述为‘用于更好的护肤品’，将‘using for better skin care products’误译为产品用途对象，实则应为‘常被纳入比普通剃须刀更优的护肤方案中’或类似表达，逻辑主谓宾关系完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的比较结构和功能定位——‘often using for better skin care products than the average shaver’本意是强调该剃须产品在整体护肤体系中的优越性（即它常被搭配/应用于比普通剃须刀更高级的护肤方案），而非它‘被用在护肤品里’；译文路由失败，将比较基准（average shaver）错误归为护肤品的修饰语，导致指代混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽存在语法错误，但‘剃须产品’‘护肤品’‘皮肤护理’等概念在中英文消费语境中具有高度对应性，术语使用符合中文美容个护领域常规表达习惯，无文化禁忌或不当本地化问题。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品营销文本的典型语境：源文是广告式陈述，强调产品优势与系统性护肤价值；译文因语法错误和逻辑颠倒，削弱了说服力与专业感，无法支撑真实商业场景下的用户理解和信任建立。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816978,
+   "id": "chatcmpl-69c23ac9-6eee-9a0b-b737-6a48826b97d6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 393,
+    "prompt_tokens": 692,
+    "total_tokens": 1085
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：源文意为该剃须产品本身优质，且常被用于（配合）比普通剃须刀更优的护肤流程；译文却错误表述为‘用于更好的护肤品’，将‘using for better skin care products’误译为产品用途对象，实则应为‘常被纳入比普通剃须刀更优的护肤方案中’或类似表达，逻辑主谓宾关系完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的比较结构和功能定位——‘often using for better skin care products than the average shaver’本意是强调该剃须产品在整体护肤体系中的优越性（即它常被搭配/应用于比普通剃须刀更高级的护肤方案），而非它‘被用在护肤品里’；译文路由失败，将比较基准（average shaver）错误归为护肤品的修饰语，导致指代混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽存在语法错误，但‘剃须产品’‘护肤品’‘皮肤护理’等概念在中英文消费语境中具有高度对应性，术语使用符合中文美容个护领域常规表达习惯，无文化禁忌或不当本地化问题。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品营销文本的典型语境：源文是广告式陈述，强调产品优势与系统性护肤价值；译文因语法错误和逻辑颠倒，削弱了说服力与专业感，无法支撑真实商业场景下的用户理解和信任建立。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：源文意为该剃须产品本身优质，且常被用于（配合）比普通剃须刀更优的护肤流程；译文却错误表述为‘用于更好的护肤品’，将‘using for better skin care products’误译为产品用途对象，实则应为‘常被纳入比普通剃须刀更优的护肤方案中’或类似表达，逻辑主谓宾关系完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的比较结构和功能定位——‘often using for better skin care products than the average shaver’本意是强调该剃须产品在整体护肤体系中的优越性（即它常被搭配/应用于比普通剃须刀更高级的护肤方案），而非它‘被用在护肤品里’；译文路由失败，将比较基准（average shaver）错误归为护肤品的修饰语，导致指代混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽存在语法错误，但‘剃须产品’‘护肤品’‘皮肤护理’等概念在中英文消费语境中具有高度对应性，术语使用符合中文美容个护领域常规表达习惯，无文化禁忌或不当本地化问题。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品营销文本的典型语境：源文是广告式陈述，强调产品优势与系统性护肤价值；译文因语法错误和逻辑颠倒，削弱了说服力与专业感，无法支撑真实商业场景下的用户理解和信任建立。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013396,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1084",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8d1454910f572b88496bce9da1b52f299786b4b87adbf14fe83513e987f7fb45"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cd437c4f79706de788a77c6ac924c5e441f05cc1b15a7d5ba5bbed2c84606541",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:10.521+00:00",
+  "response_received_utc": "2026-11-27T22:11:20.719+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:10.521+00:00",
+  "latency_seconds": 10.198,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:10.521+00:00",
+    "received_utc": "2026-11-27T22:11:20.719+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.198,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'玉子烧'错误译为'Yuzi roast'（字面误译且混淆了日语'tamagoyaki'与汉语'玉子'发音），'馒头'译为'steamed bread'虽可接受但弱化了文化专指性，且'yuan'未译为'Chinese yuan'或'RMB'导致货币单位模糊；核心语义（未送达+退款）虽保留，但关键实体严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循源文信息结构和逻辑顺序（食物未到→机构退款→金额），但'Yuzi roast'等错误表明对源文关键词的识别与映射存在明显偏差，提示路由未能准确激活对应的专业知识或术语库。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'玉子烧'作为日本料理术语应保留音译加注（e.g., 'tamagoyaki'）或采用国际通用译法，'馒头'在英语中宜译为'mantou'以区别于西方'steamed bun/bread'，而直译为'steamed bread'造成文化内涵流失；'yuan'未本地化处理，缺乏目标语读者的文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能体现电商/物流场景下的投诉语境（未送达、退款），但'PRS_ORG'和'#NUMBER#'占位符未作说明或统一格式（如空格错误'# PRS_ORG #'），且货币单位缺失上下文锚定，削弱了实际业务沟通的可操作性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817471,
+   "id": "chatcmpl-f0268ccd-a7e5-9f99-b9a4-a36906c4af7b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 702,
+    "total_tokens": 1101
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'玉子烧'错误译为'Yuzi roast'（字面误译且混淆了日语'tamagoyaki'与汉语'玉子'发音），'馒头'译为'steamed bread'虽可接受但弱化了文化专指性，且'yuan'未译为'Chinese yuan'或'RMB'导致货币单位模糊；核心语义（未送达+退款）虽保留，但关键实体严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循源文信息结构和逻辑顺序（食物未到→机构退款→金额），但'Yuzi roast'等错误表明对源文关键词的识别与映射存在明显偏差，提示路由未能准确激活对应的专业知识或术语库。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'玉子烧'作为日本料理术语应保留音译加注（e.g., 'tamagoyaki'）或采用国际通用译法，'馒头'在英语中宜译为'mantou'以区别于西方'steamed bun/bread'，而直译为'steamed bread'造成文化内涵流失；'yuan'未本地化处理，缺乏目标语读者的文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能体现电商/物流场景下的投诉语境（未送达、退款），但'PRS_ORG'和'#NUMBER#'占位符未作说明或统一格式（如空格错误'# PRS_ORG #'），且货币单位缺失上下文锚定，削弱了实际业务沟通的可操作性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'玉子烧'错误译为'Yuzi roast'（字面误译且混淆了日语'tamagoyaki'与汉语'玉子'发音），'馒头'译为'steamed bread'虽可接受但弱化了文化专指性，且'yuan'未译为'Chinese yuan'或'RMB'导致货币单位模糊；核心语义（未送达+退款）虽保留，但关键实体严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循源文信息结构和逻辑顺序（食物未到→机构退款→金额），但'Yuzi roast'等错误表明对源文关键词的识别与映射存在明显偏差，提示路由未能准确激活对应的专业知识或术语库。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'玉子烧'作为日本料理术语应保留音译加注（e.g., 'tamagoyaki'）或采用国际通用译法，'馒头'在英语中宜译为'mantou'以区别于西方'steamed bun/bread'，而直译为'steamed bread'造成文化内涵流失；'yuan'未本地化处理，缺乏目标语读者的文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能体现电商/物流场景下的投诉语境（未送达、退款），但'PRS_ORG'和'#NUMBER#'占位符未作说明或统一格式（如空格错误'# PRS_ORG #'），且货币单位缺失上下文锚定，削弱了实际业务沟通的可操作性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013596,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

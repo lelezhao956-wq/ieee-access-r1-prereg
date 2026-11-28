@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1527",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "066126af4dc184efd471fda5fe7f5f2d84277f9cc18fa28cdbd6ad903c9b2a88"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5ec91112eb46a43d97065ac3937c952001b3febdd867b3fe893e99cf387f0296",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:08.473+00:00",
+  "response_received_utc": "2026-11-27T22:05:19.931+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:08.473+00:00",
+  "latency_seconds": 11.459,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:08.473+00:00",
+    "received_utc": "2026-11-27T22:05:19.931+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.459,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘我的食品’所隐含的责任主体和语境（如家庭自制、小作坊或个体经营者），且‘safety and health issues’过于宽泛，未准确对应中文‘安全卫生问题’这一固定搭配（food safety and hygiene issues）；‘will be’引入了未来时态和推测性，而原文是陈述现实隐患，语气更确定、更紧迫。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘安全卫生问题’被误译为‘safety and health issues’（混淆hygiene与health，且未体现food-specific collocation）；语法上主谓逻辑松散（‘issues in my food’不符合英语惯用表达，应为‘in my food supply/production’或‘with my food’）；准确性不足，整体结构未能清晰传递原文的警示性语义重心。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文虽未使用文化习语，但‘safety and health issues’在英语中属可理解的通用表达；目标文化对食品安全议题高度敏感，更倾向使用‘food safety’和‘hygiene’并列（如 FDA/WHO 术语），当前译法虽不专业但无文化冒犯，属中性适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全未适配食品安全领域的专业语境——缺乏术语规范性（应译为‘food safety and hygiene problems’）、责任指向模糊（‘my food’在监管语境中需明确为‘the food I handle/produce/sell’），且不符合英文食品安全通报、自查报告等专业文本的惯用表述风格。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817109,
+   "id": "chatcmpl-5d2abfe6-32f6-94bb-bb30-41cd39293e37",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 404,
+    "prompt_tokens": 696,
+    "total_tokens": 1100
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘我的食品’所隐含的责任主体和语境（如家庭自制、小作坊或个体经营者），且‘safety and health issues’过于宽泛，未准确对应中文‘安全卫生问题’这一固定搭配（food safety and hygiene issues）；‘will be’引入了未来时态和推测性，而原文是陈述现实隐患，语气更确定、更紧迫。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘安全卫生问题’被误译为‘safety and health issues’（混淆hygiene与health，且未体现food-specific collocation）；语法上主谓逻辑松散（‘issues in my food’不符合英语惯用表达，应为‘in my food supply/production’或‘with my food’）；准确性不足，整体结构未能清晰传递原文的警示性语义重心。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文虽未使用文化习语，但‘safety and health issues’在英语中属可理解的通用表达；目标文化对食品安全议题高度敏感，更倾向使用‘food safety’和‘hygiene’并列（如 FDA/WHO 术语），当前译法虽不专业但无文化冒犯，属中性适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全未适配食品安全领域的专业语境——缺乏术语规范性（应译为‘food safety and hygiene problems’）、责任指向模糊（‘my food’在监管语境中需明确为‘the food I handle/produce/sell’），且不符合英文食品安全通报、自查报告等专业文本的惯用表述风格。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘我的食品’所隐含的责任主体和语境（如家庭自制、小作坊或个体经营者），且‘safety and health issues’过于宽泛，未准确对应中文‘安全卫生问题’这一固定搭配（food safety and hygiene issues）；‘will be’引入了未来时态和推测性，而原文是陈述现实隐患，语气更确定、更紧迫。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘安全卫生问题’被误译为‘safety and health issues’（混淆hygiene与health，且未体现food-specific collocation）；语法上主谓逻辑松散（‘issues in my food’不符合英语惯用表达，应为‘in my food supply/production’或‘with my food’）；准确性不足，整体结构未能清晰传递原文的警示性语义重心。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文虽未使用文化习语，但‘safety and health issues’在英语中属可理解的通用表达；目标文化对食品安全议题高度敏感，更倾向使用‘food safety’和‘hygiene’并列（如 FDA/WHO 术语），当前译法虽不专业但无文化冒犯，属中性适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全未适配食品安全领域的专业语境——缺乏术语规范性（应译为‘food safety and hygiene problems’）、责任指向模糊（‘my food’在监管语境中需明确为‘the food I handle/produce/sell’），且不符合英文食品安全通报、自查报告等专业文本的惯用表述风格。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013648,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

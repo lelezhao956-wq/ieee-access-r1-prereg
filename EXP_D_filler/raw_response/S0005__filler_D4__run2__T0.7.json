@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0005",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "07d3e21b353de332771059fdb64eddf9c56fa6c32828c9e0481ef80f2d62cd58"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d71ad0d5000959e88a296d8921e7f482752edc4bb9391be15c0c6a99791358bf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:32.052+00:00",
+  "response_received_utc": "2026-11-27T22:17:33.518+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:32.052+00:00",
+  "latency_seconds": 1.466,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:32.052+00:00",
+    "received_utc": "2026-11-27T22:17:33.518+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.466,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c8627eae-995b-4305-83fb-0737d3b03906",
+   "object": "chat.completion",
+   "created": 1795817852,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了核心意思，但存在多处误译：'reduced'译为'减少了'不准确（应指降价），'article'译为'文章'完全错误（应指商品），且'it is likely this will not be the price'的推测语气被弱化为'这很可能不会是'，语义有偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'price'（价格）、'reduced'（降价）、'article'（商品）处理不当，'article'误译为'文章'属严重错误，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语冲突，但'winter sale'译为'冬季销售'略显生硬，未采用'冬季促销'等更符合中文商业表达习惯的说法，跨文化适应一般。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文虽能看出大意，但'文章的价格'等误译破坏了整体连贯性，且句子结构生硬，未能准确传达源文的推测语气和商业语境。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 703,
+    "completion_tokens": 276,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了核心意思，但存在多处误译：'reduced'译为'减少了'不准确（应指降价），'article'译为'文章'完全错误（应指商品），且'it is likely this will not be the price'的推测语气被弱化为'这很可能不会是'，语义有偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'price'（价格）、'reduced'（降价）、'article'（商品）处理不当，'article'误译为'文章'属严重错误，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语冲突，但'winter sale'译为'冬季销售'略显生硬，未采用'冬季促销'等更符合中文商业表达习惯的说法，跨文化适应一般。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文虽能看出大意，但'文章的价格'等误译破坏了整体连贯性，且句子结构生硬，未能准确传达源文的推测语气和商业语境。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了核心意思，但存在多处误译：'reduced'译为'减少了'不准确（应指降价），'article'译为'文章'完全错误（应指商品），且'it is likely this will not be the price'的推测语气被弱化为'这很可能不会是'，语义有偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'price'（价格）、'reduced'（降价）、'article'（商品）处理不当，'article'误译为'文章'属严重错误，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语冲突，但'winter sale'译为'冬季销售'略显生硬，未采用'冬季促销'等更符合中文商业表达习惯的说法，跨文化适应一般。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文虽能看出大意，但'文章的价格'等误译破坏了整体连贯性，且句子结构生硬，未能准确传达源文的推测语气和商业语境。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130524,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1302",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b20c831bed37766d1940401622e0a0fb32421b633ea285d3f7ae9259f1a9faf7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "767d01b3a39d23752777121e094e913db86e324e4305aa8190e622892b68f921",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:30.699+00:00",
+  "response_received_utc": "2026-11-27T21:54:41.842+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:30.699+00:00",
+  "latency_seconds": 11.143,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:30.699+00:00",
+    "received_utc": "2026-11-27T21:54:41.842+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.143,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心信息（笔记、习题、详解、考试用途等），但存在关键语义错位：'after-school exercises'误译‘课后习题’为字面直译，实际在考研语境中应为'end-of-chapter exercises'或'practice problems'；'examination of entrance examination questions'结构混乱且重复，未能准确对应‘入学考试试题’这一名词性成分；年份位置错误（'in 2022'修饰的是整本书而非仅笔记），导致时间归属不明确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循中文书名常见的逻辑层级和功能导向表达习惯，将多个并列功能项（笔记、习题详解、考纲辅导、复习资料、试题）机械堆砌为斜杠分隔的碎片化短语，缺乏主次与语法整合，未能体现源文作为统一出版物标题的 cohesive structure，严重削弱可读性与专业性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语学术出版惯例：中文考研教材标题强调功能罗列与权威背书，而英文同类产品通常采用简洁主标题+副标题结构（如'Modern TV Journalism: Study Guide and Practice Questions for Graduate Entrance Exams'），译文未转化‘硕士研究生考试大纲辅导教材’等中国特色教育制度术语，直接字面翻译造成文化不可通约。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文识别出文本属于教辅类出版物并尝试传递其备考用途，但未能锚定具体使用场景（如中国高校考研复习场景），导致术语选择失当（如未用'national graduate entrance examination'明确指代中国统考），且斜杠分隔方式违背英文书目标题排版规范，削弱专业可信度。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816471,
+   "id": "chatcmpl-e8366650-b4dc-96a9-8b17-151eb13c647e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 444,
+    "prompt_tokens": 730,
+    "total_tokens": 1174
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心信息（笔记、习题、详解、考试用途等），但存在关键语义错位：'after-school exercises'误译‘课后习题’为字面直译，实际在考研语境中应为'end-of-chapter exercises'或'practice problems'；'examination of entrance examination questions'结构混乱且重复，未能准确对应‘入学考试试题’这一名词性成分；年份位置错误（'in 2022'修饰的是整本书而非仅笔记），导致时间归属不明确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循中文书名常见的逻辑层级和功能导向表达习惯，将多个并列功能项（笔记、习题详解、考纲辅导、复习资料、试题）机械堆砌为斜杠分隔的碎片化短语，缺乏主次与语法整合，未能体现源文作为统一出版物标题的 cohesive structure，严重削弱可读性与专业性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语学术出版惯例：中文考研教材标题强调功能罗列与权威背书，而英文同类产品通常采用简洁主标题+副标题结构（如'Modern TV Journalism: Study Guide and Practice Questions for Graduate Entrance Exams'），译文未转化‘硕士研究生考试大纲辅导教材’等中国特色教育制度术语，直接字面翻译造成文化不可通约。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文识别出文本属于教辅类出版物并尝试传递其备考用途，但未能锚定具体使用场景（如中国高校考研复习场景），导致术语选择失当（如未用'national graduate entrance examination'明确指代中国统考），且斜杠分隔方式违背英文书目标题排版规范，削弱专业可信度。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心信息（笔记、习题、详解、考试用途等），但存在关键语义错位：'after-school exercises'误译‘课后习题’为字面直译，实际在考研语境中应为'end-of-chapter exercises'或'practice problems'；'examination of entrance examination questions'结构混乱且重复，未能准确对应‘入学考试试题’这一名词性成分；年份位置错误（'in 2022'修饰的是整本书而非仅笔记），导致时间归属不明确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循中文书名常见的逻辑层级和功能导向表达习惯，将多个并列功能项（笔记、习题详解、考纲辅导、复习资料、试题）机械堆砌为斜杠分隔的碎片化短语，缺乏主次与语法整合，未能体现源文作为统一出版物标题的 cohesive structure，严重削弱可读性与专业性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语学术出版惯例：中文考研教材标题强调功能罗列与权威背书，而英文同类产品通常采用简洁主标题+副标题结构（如'Modern TV Journalism: Study Guide and Practice Questions for Graduate Entrance Exams'），译文未转化‘硕士研究生考试大纲辅导教材’等中国特色教育制度术语，直接字面翻译造成文化不可通约。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文识别出文本属于教辅类出版物并尝试传递其备考用途，但未能锚定具体使用场景（如中国高校考研复习场景），导致术语选择失当（如未用'national graduate entrance examination'明确指代中国统考），且斜杠分隔方式违背英文书目标题排版规范，削弱专业可信度。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001472,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

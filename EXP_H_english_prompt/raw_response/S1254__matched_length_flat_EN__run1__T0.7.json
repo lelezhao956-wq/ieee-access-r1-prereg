@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1254",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "02bbbef5e56767a57519da84c62d558d0513a58486cf69595ef2f0c45da759fe"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bd196bea20d20dc9cb772a6a074bd66bd5c29dc9b92979de04eb8437f2267020",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:54:00.740+00:00",
+  "response_received_utc": "2026-11-27T22:54:02.000+00:00",
+  "first_request_sent_utc": "2026-11-27T22:54:00.740+00:00",
+  "latency_seconds": 1.26,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:54:00.740+00:00",
+    "received_utc": "2026-11-27T22:54:02.000+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.26,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ab5e4d1d-059a-4e2b-8c31-5fca7ea40bc9",
+   "object": "chat.completion",
+   "created": 1795820040,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"The translation conveys the general meaning but mistranslates '开出了**' (issued an invoice/receipt) as 'open **', and '店家服务也不错' is rendered awkwardly as 'The shopkeeper also served well'.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The instruction-like source is translated literally without adapting to natural English phrasing for service quality and issuing documents.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The cultural reference to '**' (fapiao/invoice) is obscured by '**' and 'open', losing the intended meaning for English readers.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation lacks natural cohesion and misrepresents the action of issuing an invoice, though it partially captures the context of BIOS update and service.\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 736,
+    "completion_tokens": 218,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 736
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"The translation conveys the general meaning but mistranslates '开出了**' (issued an invoice/receipt) as 'open **', and '店家服务也不错' is rendered awkwardly as 'The shopkeeper also served well'.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The instruction-like source is translated literally without adapting to natural English phrasing for service quality and issuing documents.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The cultural reference to '**' (fapiao/invoice) is obscured by '**' and 'open', losing the intended meaning for English readers.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation lacks natural cohesion and misrepresents the action of issuing an invoice, though it partially captures the context of BIOS update and service.\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"The translation conveys the general meaning but mistranslates '开出了**' (issued an invoice/receipt) as 'open **', and '店家服务也不错' is rendered awkwardly as 'The shopkeeper also served well'.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The instruction-like source is translated literally without adapting to natural English phrasing for service quality and issuing documents.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The cultural reference to '**' (fapiao/invoice) is obscured by '**' and 'open', losing the intended meaning for English readers.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation lacks natural cohesion and misrepresents the action of issuing an invoice, though it partially captures the context of BIOS update and service.\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001608,
+ "api_key_env_var": "LLM_API_KEY"
+}

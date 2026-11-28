@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1513",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2384c13ca93ac2a9afde05532946a5c5ba6c2ebf9d6a27694a341d5c481d1f75"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bf1e6389b9f3d5532ed4562e080116f5c13bda9023d0baa387e2a65f778d2c46",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:11.584+00:00",
+  "response_received_utc": "2026-11-27T21:40:20.487+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:11.584+00:00",
+  "latency_seconds": 8.903,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:11.584+00:00",
+    "received_utc": "2026-11-27T21:40:20.487+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.903,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：修图需约半个月，说话人正期待最终效果；'edit all the photos'虽略增'all'，但符合中文'修好的片'隐含的批量处理语境，'look forward to seeing them'自然对应'坐等效果'的轻松期待语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体忠实于源文信息流和语气节奏，但'edit'比'修好'更侧重过程而非结果（源文强调'修好的片'即已完成状态），且未完全复现'坐等'中略带调侃、被动等待的口语质感，稍弱于理想提示路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"将中文网络口语'坐等效果~'成功转化为英语自然表达'look forward to seeing them~'，保留波浪线语气和积极期待感，无文化错位或冗余解释，符合目标语读者对轻量级社交分享语境的认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧扣摄影/修图这一具体语境，'edit the photos'明确指向图像后期处理，'half a month'与'大约半个月'时间表述一致，'look forward to seeing them'合理锚定在成果交付后的观看期待，上下文逻辑连贯无歧义。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815612,
+   "id": "chatcmpl-828ce73e-f37f-9998-b3a5-e7e0a1021d79",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 344,
+    "prompt_tokens": 680,
+    "total_tokens": 1024
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：修图需约半个月，说话人正期待最终效果；'edit all the photos'虽略增'all'，但符合中文'修好的片'隐含的批量处理语境，'look forward to seeing them'自然对应'坐等效果'的轻松期待语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体忠实于源文信息流和语气节奏，但'edit'比'修好'更侧重过程而非结果（源文强调'修好的片'即已完成状态），且未完全复现'坐等'中略带调侃、被动等待的口语质感，稍弱于理想提示路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"将中文网络口语'坐等效果~'成功转化为英语自然表达'look forward to seeing them~'，保留波浪线语气和积极期待感，无文化错位或冗余解释，符合目标语读者对轻量级社交分享语境的认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧扣摄影/修图这一具体语境，'edit the photos'明确指向图像后期处理，'half a month'与'大约半个月'时间表述一致，'look forward to seeing them'合理锚定在成果交付后的观看期待，上下文逻辑连贯无歧义。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：修图需约半个月，说话人正期待最终效果；'edit all the photos'虽略增'all'，但符合中文'修好的片'隐含的批量处理语境，'look forward to seeing them'自然对应'坐等效果'的轻松期待语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体忠实于源文信息流和语气节奏，但'edit'比'修好'更侧重过程而非结果（源文强调'修好的片'即已完成状态），且未完全复现'坐等'中略带调侃、被动等待的口语质感，稍弱于理想提示路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"将中文网络口语'坐等效果~'成功转化为英语自然表达'look forward to seeing them~'，保留波浪线语气和积极期待感，无文化错位或冗余解释，符合目标语读者对轻量级社交分享语境的认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧扣摄影/修图这一具体语境，'edit the photos'明确指向图像后期处理，'half a month'与'大约半个月'时间表述一致，'look forward to seeing them'合理锚定在成果交付后的观看期待，上下文逻辑连贯无歧义。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001232,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

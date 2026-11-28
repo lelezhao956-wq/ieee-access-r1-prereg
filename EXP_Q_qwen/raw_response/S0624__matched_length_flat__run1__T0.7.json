@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0624",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f045aec3a9a2968758603ce0ed12dcc4c8e22d42acaede0bf43eb6ae42758b38"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "db42aa5c88c9c956789b22628006aa62dd5d63c7eb01ad83779aefe71e381236",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:49.053+00:00",
+  "response_received_utc": "2026-11-27T21:42:00.923+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:49.053+00:00",
+  "latency_seconds": 11.869,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:49.053+00:00",
+    "received_utc": "2026-11-27T21:42:00.923+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.869,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'socket set'误译为‘插座设置’（应为‘套筒扳手组’或‘套筒工具组’），'500 dollar'直译未处理货币单位习惯（中文宜说‘500美元的’或‘价值500美元的’），'took a shopping cart'译为‘拿着一个购物车’不自然（应为‘推着一辆购物车’），且‘臭名昭著的一个’生硬拗口，未体现源文略带讽刺的叙事语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并传递原文的叙事角色指代逻辑：'the infamous one'与'the other one'是语境中明确区分的两个个体，译文用‘一个……另一个’虽形式对应，但‘臭名昭著的一个’缺乏上下文支撑（源文‘infamous’暗示前文已有铺垫），且未通过代词、称谓或补充信息实现指代连贯，导致人物关系模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本保留了超市盗窃/可疑行为的跨文化可理解场景，但‘socket set’作为美国家居五金常见商品，译为‘插座设置’完全错失文化实体所指（插座是electrical outlet，socket在此为机械套筒），暴露出专业领域文化认知缺位；货币表达方式也未适配中文消费语境惯用表述。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文隐含的监控叙事语境（如‘browsing’实为佯装购物、‘left and went back to his vehicle’暗示逃离意图），将动作平铺直叙，未体现行为背后的可疑性与紧张感；‘large 500 dollar socket set’的物象未被置于零售环境合理框架下理解（超市通常不售高价专业工具），语境合理性崩塌。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815710,
+   "id": "chatcmpl-772c12e0-d43e-96f5-9b25-14819d2e2367",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 473,
+    "prompt_tokens": 722,
+    "total_tokens": 1195
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'socket set'误译为‘插座设置’（应为‘套筒扳手组’或‘套筒工具组’），'500 dollar'直译未处理货币单位习惯（中文宜说‘500美元的’或‘价值500美元的’），'took a shopping cart'译为‘拿着一个购物车’不自然（应为‘推着一辆购物车’），且‘臭名昭著的一个’生硬拗口，未体现源文略带讽刺的叙事语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并传递原文的叙事角色指代逻辑：'the infamous one'与'the other one'是语境中明确区分的两个个体，译文用‘一个……另一个’虽形式对应，但‘臭名昭著的一个’缺乏上下文支撑（源文‘infamous’暗示前文已有铺垫），且未通过代词、称谓或补充信息实现指代连贯，导致人物关系模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本保留了超市盗窃/可疑行为的跨文化可理解场景，但‘socket set’作为美国家居五金常见商品，译为‘插座设置’完全错失文化实体所指（插座是electrical outlet，socket在此为机械套筒），暴露出专业领域文化认知缺位；货币表达方式也未适配中文消费语境惯用表述。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文隐含的监控叙事语境（如‘browsing’实为佯装购物、‘left and went back to his vehicle’暗示逃离意图），将动作平铺直叙，未体现行为背后的可疑性与紧张感；‘large 500 dollar socket set’的物象未被置于零售环境合理框架下理解（超市通常不售高价专业工具），语境合理性崩塌。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'socket set'误译为‘插座设置’（应为‘套筒扳手组’或‘套筒工具组’），'500 dollar'直译未处理货币单位习惯（中文宜说‘500美元的’或‘价值500美元的’），'took a shopping cart'译为‘拿着一个购物车’不自然（应为‘推着一辆购物车’），且‘臭名昭著的一个’生硬拗口，未体现源文略带讽刺的叙事语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并传递原文的叙事角色指代逻辑：'the infamous one'与'the other one'是语境中明确区分的两个个体，译文用‘一个……另一个’虽形式对应，但‘臭名昭著的一个’缺乏上下文支撑（源文‘infamous’暗示前文已有铺垫），且未通过代词、称谓或补充信息实现指代连贯，导致人物关系模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本保留了超市盗窃/可疑行为的跨文化可理解场景，但‘socket set’作为美国家居五金常见商品，译为‘插座设置’完全错失文化实体所指（插座是electrical outlet，socket在此为机械套筒），暴露出专业领域文化认知缺位；货币表达方式也未适配中文消费语境惯用表述。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文隐含的监控叙事语境（如‘browsing’实为佯装购物、‘left and went back to his vehicle’暗示逃离意图），将动作平铺直叙，未体现行为背后的可疑性与紧张感；‘large 500 dollar socket set’的物象未被置于零售环境合理框架下理解（超市通常不售高价专业工具），语境合理性崩塌。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

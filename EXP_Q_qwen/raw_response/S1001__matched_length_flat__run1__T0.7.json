@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1001",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "73e7946b933f094a29a6d91ec7f8ab5837a1d25a17e9de70bbe1fed479501518"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "26e5572e65a7be44817ca159a237f874ab08cea5ad8fce81dfbe859eae3761a6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:38.974+00:00",
+  "response_received_utc": "2026-11-27T21:38:51.020+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:38.974+00:00",
+  "latency_seconds": 12.046,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:38.974+00:00",
+    "received_utc": "2026-11-27T21:38:51.020+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.046,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'Solid Peak'误译'孤峰状'（应为[Single Peak]或[Isolated Peak]），'Jawtooth'系生造词且拼写错误（应为[Sawtooth]），'Cliff'未体现'断崖状'的骤降意象，'瞰 collectively'是明显OCR或输入错误（应为'collectively'），且'has finished its “function”'将功能化隐喻直译为完成态，丢失原文中热搜被工具化、任务驱动的讽刺语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了原文三段式平行结构和术语标签格式（方括号+英文名），但第二项[Jawtooth]的错误命名及第三项中'瞰'字乱码破坏了术语一致性与可识别性，削弱了原文作为网络传播策略分类模型的提示清晰度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"原文'冲榜热搜''盘踞榜单''新战场'等表述富含中国社交媒体生态特有的军事化/竞技化隐喻和平台治理语境，译文用'battlefields'虽有文化对应，但'search list'替代'hot search list'弱化平台特异性，'artificially heating its list'等表述未能传达'热搜'作为微博/抖音等平台专有机制的文化负载，且缺失'功能'一词在中文语境中对算法工具理性的批判性暗示。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络舆情分析的专业语境：未将'热搜'明确译为'hot search list'（行业标准译法），'加热'作为动词隐喻（heat up a topic）被错误处理为名词性短语（'heating its list'），'集体撤离'译为'collectively'缺失动作主体（网民/运营团队）和主动撤离意图，导致策略执行主体与行为逻辑失焦。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815519,
+   "id": "chatcmpl-960a8ac7-808c-9136-988c-f36ea06e9fc0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 483,
+    "prompt_tokens": 782,
+    "total_tokens": 1265
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'Solid Peak'误译'孤峰状'（应为[Single Peak]或[Isolated Peak]），'Jawtooth'系生造词且拼写错误（应为[Sawtooth]），'Cliff'未体现'断崖状'的骤降意象，'瞰 collectively'是明显OCR或输入错误（应为'collectively'），且'has finished its “function”'将功能化隐喻直译为完成态，丢失原文中热搜被工具化、任务驱动的讽刺语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了原文三段式平行结构和术语标签格式（方括号+英文名），但第二项[Jawtooth]的错误命名及第三项中'瞰'字乱码破坏了术语一致性与可识别性，削弱了原文作为网络传播策略分类模型的提示清晰度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"原文'冲榜热搜''盘踞榜单''新战场'等表述富含中国社交媒体生态特有的军事化/竞技化隐喻和平台治理语境，译文用'battlefields'虽有文化对应，但'search list'替代'hot search list'弱化平台特异性，'artificially heating its list'等表述未能传达'热搜'作为微博/抖音等平台专有机制的文化负载，且缺失'功能'一词在中文语境中对算法工具理性的批判性暗示。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络舆情分析的专业语境：未将'热搜'明确译为'hot search list'（行业标准译法），'加热'作为动词隐喻（heat up a topic）被错误处理为名词性短语（'heating its list'），'集体撤离'译为'collectively'缺失动作主体（网民/运营团队）和主动撤离意图，导致策略执行主体与行为逻辑失焦。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'Solid Peak'误译'孤峰状'（应为[Single Peak]或[Isolated Peak]），'Jawtooth'系生造词且拼写错误（应为[Sawtooth]），'Cliff'未体现'断崖状'的骤降意象，'瞰 collectively'是明显OCR或输入错误（应为'collectively'），且'has finished its “function”'将功能化隐喻直译为完成态，丢失原文中热搜被工具化、任务驱动的讽刺语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了原文三段式平行结构和术语标签格式（方括号+英文名），但第二项[Jawtooth]的错误命名及第三项中'瞰'字乱码破坏了术语一致性与可识别性，削弱了原文作为网络传播策略分类模型的提示清晰度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"原文'冲榜热搜''盘踞榜单''新战场'等表述富含中国社交媒体生态特有的军事化/竞技化隐喻和平台治理语境，译文用'battlefields'虽有文化对应，但'search list'替代'hot search list'弱化平台特异性，'artificially heating its list'等表述未能传达'热搜'作为微博/抖音等平台专有机制的文化负载，且缺失'功能'一词在中文语境中对算法工具理性的批判性暗示。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络舆情分析的专业语境：未将'热搜'明确译为'hot search list'（行业标准译法），'加热'作为动词隐喻（heat up a topic）被错误处理为名词性短语（'heating its list'），'集体撤离'译为'collectively'缺失动作主体（网民/运营团队）和主动撤离意图，导致策略执行主体与行为逻辑失焦。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015916,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

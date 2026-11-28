@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1366",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "64a850ba2e6c2a1c7650e3f16517a78118dbcae495009ca70ee6f92a51b9a734"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b9661a19b8e6fbc76ee4e161a9af072d88b8dfcb7c78d76a1644c76fc447c303",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:55.046+00:00",
+  "response_received_utc": "2026-11-27T22:05:58.079+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:55.046+00:00",
+  "latency_seconds": 3.033,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:55.046+00:00",
+    "received_utc": "2026-11-27T22:05:58.079+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.033,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ced32537-599f-4feb-9957-c36843623c2d",
+   "object": "chat.completion",
+   "created": 1795817155,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思，但'此品为古着'译为'It is a a vintage'存在冠词重复和语义模糊，'古着'作为物品类别未准确体现，且'百度词条'的搜索建议被简化为'search the entry'，略有信息损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'古着'和'vintage'的译法基本对应，但'a a'重复是明显语法错误；准确性上'第一次购买古着者'译为'if you've never bought any vintage'可接受，但'此品'的指代不够清晰；整体结构清楚但表达不够地道。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了'百度'这一中国文化特定平台，未做本地化调整，对目标文化读者可能造成理解障碍；'vintage'作为英语借词回译尚可，但未解释'古着'的文化内涵，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了二手服饰领域的术语'vintage'，但'search the entry'的表达在英语语境中不够自然，且未提供足够背景帮助读者理解'古着'概念，整体语言风格偏向直译，不够本地化。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 328,
+    "total_tokens": 906,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 578
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思，但'此品为古着'译为'It is a a vintage'存在冠词重复和语义模糊，'古着'作为物品类别未准确体现，且'百度词条'的搜索建议被简化为'search the entry'，略有信息损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'古着'和'vintage'的译法基本对应，但'a a'重复是明显语法错误；准确性上'第一次购买古着者'译为'if you've never bought any vintage'可接受，但'此品'的指代不够清晰；整体结构清楚但表达不够地道。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了'百度'这一中国文化特定平台，未做本地化调整，对目标文化读者可能造成理解障碍；'vintage'作为英语借词回译尚可，但未解释'古着'的文化内涵，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了二手服饰领域的术语'vintage'，但'search the entry'的表达在英语语境中不够自然，且未提供足够背景帮助读者理解'古着'概念，整体语言风格偏向直译，不够本地化。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思，但'此品为古着'译为'It is a a vintage'存在冠词重复和语义模糊，'古着'作为物品类别未准确体现，且'百度词条'的搜索建议被简化为'search the entry'，略有信息损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'古着'和'vintage'的译法基本对应，但'a a'重复是明显语法错误；准确性上'第一次购买古着者'译为'if you've never bought any vintage'可接受，但'此品'的指代不够清晰；整体结构清楚但表达不够地道。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了'百度'这一中国文化特定平台，未做本地化调整，对目标文化读者可能造成理解障碍；'vintage'作为英语借词回译尚可，但未解释'古着'的文化内涵，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了二手服饰领域的术语'vintage'，但'search the entry'的表达在英语语境中不够自然，且未提供足够背景帮助读者理解'古着'概念，整体语言风格偏向直译，不够本地化。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00189,
+ "api_key_env_var": "LLM_API_KEY"
+}

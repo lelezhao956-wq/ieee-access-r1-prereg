@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0155",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "31e2c3b3356580204543f298837d566f33b10235462f524246012e3962d62221"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5c8271f25cefa91fedb19bcd1ff730f00c68202148343834f8d7ee8c2d2b0867",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:10.402+00:00",
+  "response_received_utc": "2026-11-27T22:40:11.848+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:10.402+00:00",
+  "latency_seconds": 1.446,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:10.402+00:00",
+    "received_utc": "2026-11-27T22:40:11.848+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.446,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "53495446-8a20-451a-976c-87e22ee3b2f4",
+   "object": "chat.completion",
+   "created": 1795819210,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：rental意为租赁合同/租车，不是“租金”；后置修饰结构导致时间关系颠倒（应为“还车几天后需要重新喷漆”，非“交还租金几天后”）；漏译charged for的被动责任含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rental”译法不当，“damage I'd be charged for”的收费索赔含义未准确传达，语法结构造成时间逻辑歧义，段落整体意思部分扭曲。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车损坏索赔场景无需特殊文化改编，但“rental”在中文租车语境中应明确为“租车/租赁合同”，译文未做恰当调整。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 202,
+    "total_tokens": 808,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 350
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：rental意为租赁合同/租车，不是“租金”；后置修饰结构导致时间关系颠倒（应为“还车几天后需要重新喷漆”，非“交还租金几天后”）；漏译charged for的被动责任含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rental”译法不当，“damage I'd be charged for”的收费索赔含义未准确传达，语法结构造成时间逻辑歧义，段落整体意思部分扭曲。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车损坏索赔场景无需特殊文化改编，但“rental”在中文租车语境中应明确为“租车/租赁合同”，译文未做恰当调整。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：rental意为租赁合同/租车，不是“租金”；后置修饰结构导致时间关系颠倒（应为“还车几天后需要重新喷漆”，非“交还租金几天后”）；漏译charged for的被动责任含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rental”译法不当，“damage I'd be charged for”的收费索赔含义未准确传达，语法结构造成时间逻辑歧义，段落整体意思部分扭曲。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车损坏索赔场景无需特殊文化改编，但“rental”在中文租车语境中应明确为“租车/租赁合同”，译文未做恰当调整。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116312,
+ "api_key_env_var": "LLM_API_KEY"
+}

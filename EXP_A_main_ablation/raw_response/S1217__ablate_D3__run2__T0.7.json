@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1217",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b0249ab722546d4bc6c1d1f7682ac2b4e88779449919d69f8137ceb3e2902b23"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ad5de52f398e05bb4d72286d69e51520217fef5d0a852b57997cf27d30e0c656",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:39.186+00:00",
+  "response_received_utc": "2026-11-27T22:29:40.680+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:39.186+00:00",
+  "latency_seconds": 1.494,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:39.186+00:00",
+    "received_utc": "2026-11-27T22:29:40.680+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.494,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f10b0fae-eb54-4607-8a67-98f1c0a99202",
+   "object": "chat.completion",
+   "created": 1795818579,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了'数据表面'的准确含义，误译为'in the relevant data surface'，且'足浴盆并没有专门行业标准'被误译为'footbaths are not specifically industry standards'，存在严重误译和语义丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'足浴盆'译为'footbaths'不够准确，'销售火爆'译为'sales boom'尚可，但整体语法结构如'In the relevant data surface'造成歧义，反馈显示误译和语义丢失较多。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化的语言风格，'data surface'不符合英语表达习惯，且未提供足够背景信息帮助理解'保健类家电'等概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足专业领域语境要求，术语翻译不准确，如'footbaths'可能引起误解，整体表达生硬，缺乏学术或专业领域的严谨性。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 593,
+    "completion_tokens": 264,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 465
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了'数据表面'的准确含义，误译为'in the relevant data surface'，且'足浴盆并没有专门行业标准'被误译为'footbaths are not specifically industry standards'，存在严重误译和语义丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'足浴盆'译为'footbaths'不够准确，'销售火爆'译为'sales boom'尚可，但整体语法结构如'In the relevant data surface'造成歧义，反馈显示误译和语义丢失较多。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化的语言风格，'data surface'不符合英语表达习惯，且未提供足够背景信息帮助理解'保健类家电'等概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足专业领域语境要求，术语翻译不准确，如'footbaths'可能引起误解，整体表达生硬，缺乏学术或专业领域的严谨性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了'数据表面'的准确含义，误译为'in the relevant data surface'，且'足浴盆并没有专门行业标准'被误译为'footbaths are not specifically industry standards'，存在严重误译和语义丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'足浴盆'译为'footbaths'不够准确，'销售火爆'译为'sales boom'尚可，但整体语法结构如'In the relevant data surface'造成歧义，反馈显示误译和语义丢失较多。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化的语言风格，'data surface'不符合英语表达习惯，且未提供足够背景信息帮助理解'保健类家电'等概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足专业领域语境要求，术语翻译不准确，如'footbaths'可能引起误解，整体表达生硬，缺乏学术或专业领域的严谨性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00152356,
+ "api_key_env_var": "LLM_API_KEY"
+}

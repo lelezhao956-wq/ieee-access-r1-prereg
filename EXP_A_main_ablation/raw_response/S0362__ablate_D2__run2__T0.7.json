@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0362",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "99399cf53faa228fae5a3abf384e6dcfc88331d8305a6230641e5c66f9324e2c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e6b84d68ae090ff8f36b28b88c4e7008f367883bc3708d671eb7cd0b3dd25013",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:13.384+00:00",
+  "response_received_utc": "2026-11-27T22:52:14.489+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:13.384+00:00",
+  "latency_seconds": 1.105,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:13.384+00:00",
+    "received_utc": "2026-11-27T22:52:14.489+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.105,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1cc975f6-da87-4b36-8a0c-a099565d5ef6",
+   "object": "chat.completion",
+   "created": 1795819933,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整传达了源文的语义，包括'WTF'的强烈语气和'have to do with race'的疑问核心，无遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"未启用该维度，但译文直接对应源文，无需特殊路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"保留英文缩写'WTF'在中文网络语境中常见，但未本地化处理，可能对部分读者稍有隔阂。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配非正式口语语境，语气和风格与源文一致，无专业术语问题。\"},\n  \"overall_score\": 4.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 186,
+    "total_tokens": 719,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 533
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整传达了源文的语义，包括'WTF'的强烈语气和'have to do with race'的疑问核心，无遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"未启用该维度，但译文直接对应源文，无需特殊路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"保留英文缩写'WTF'在中文网络语境中常见，但未本地化处理，可能对部分读者稍有隔阂。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配非正式口语语境，语气和风格与源文一致，无专业术语问题。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整传达了源文的语义，包括'WTF'的强烈语气和'have to do with race'的疑问核心，无遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"未启用该维度，但译文直接对应源文，无需特殊路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"保留英文缩写'WTF'在中文网络语境中常见，但未本地化处理，可能对部分读者稍有隔阂。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配非正式口语语境，语气和风格与源文一致，无专业术语问题。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001277,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0623",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "83594fc5c9f10996d398a54b6582df6b49dd681082c166cfbc1a4722cac9ea27"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a2aab72c5c3d4f1f58c54e614d387f7c49e4db28d12a14c2730cc63c1b99b162",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:50.029+00:00",
+  "response_received_utc": "2026-11-27T21:48:52.592+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:50.029+00:00",
+  "latency_seconds": 2.564,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:50.029+00:00",
+    "received_utc": "2026-11-27T21:48:52.592+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.563,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9df19758-2cd7-4159-8462-1e0a57da8b7e",
+   "object": "chat.completion",
+   "created": 1795816130,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：\\\"fire up\\\"误译为\\\"点燃\\\"（应为启动/供电），\\\"beam pictures around the world\\\"误译为\\\"发射图片\\\"（应为向世界各地传输画面），\\\"the ground\\\"误译为\\\"地面\\\"（此处指体育场内的电力供应），且\\\"only major stadium\\\"的限定关系表达不够准确，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如\\\"fire up\\\"、\\\"beam\\\"、\\\"the ground\\\"的译法不当，导致准确性受损；语法结构基本通顺但语义传达有误，整体一致性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"\\\"The Age\\\"和\\\"The Sydney Morning Herald\\\"译为《时代》和《悉尼先驱晨报》基本可接受，但《时代》可能引起与《时代周刊》的混淆，文化背景知识调整有限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"整体通读后，译文虽保留原文结构，但多处关键语义错误影响信息准确传递，如\\\"点燃\\\"和\\\"发射图片\\\"等表达不符合上下文。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 710,
+    "completion_tokens": 287,
+    "total_tokens": 997,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 454
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：\\\"fire up\\\"误译为\\\"点燃\\\"（应为启动/供电），\\\"beam pictures around the world\\\"误译为\\\"发射图片\\\"（应为向世界各地传输画面），\\\"the ground\\\"误译为\\\"地面\\\"（此处指体育场内的电力供应），且\\\"only major stadium\\\"的限定关系表达不够准确，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如\\\"fire up\\\"、\\\"beam\\\"、\\\"the ground\\\"的译法不当，导致准确性受损；语法结构基本通顺但语义传达有误，整体一致性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"\\\"The Age\\\"和\\\"The Sydney Morning Herald\\\"译为《时代》和《悉尼先驱晨报》基本可接受，但《时代》可能引起与《时代周刊》的混淆，文化背景知识调整有限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"整体通读后，译文虽保留原文结构，但多处关键语义错误影响信息准确传递，如\\\"点燃\\\"和\\\"发射图片\\\"等表达不符合上下文。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：\\\"fire up\\\"误译为\\\"点燃\\\"（应为启动/供电），\\\"beam pictures around the world\\\"误译为\\\"发射图片\\\"（应为向世界各地传输画面），\\\"the ground\\\"误译为\\\"地面\\\"（此处指体育场内的电力供应），且\\\"only major stadium\\\"的限定关系表达不够准确，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如\\\"fire up\\\"、\\\"beam\\\"、\\\"the ground\\\"的译法不当，导致准确性受损；语法结构基本通顺但语义传达有误，整体一致性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"\\\"The Age\\\"和\\\"The Sydney Morning Herald\\\"译为《时代》和《悉尼先驱晨报》基本可接受，但《时代》可能引起与《时代周刊》的混淆，文化背景知识调整有限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"整体通读后，译文虽保留原文结构，但多处关键语义错误影响信息准确传递，如\\\"点燃\\\"和\\\"发射图片\\\"等表达不符合上下文。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00160712,
+ "api_key_env_var": "LLM_API_KEY"
+}

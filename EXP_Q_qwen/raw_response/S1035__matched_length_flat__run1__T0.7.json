@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1035",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a3bffd570be4d1dbe7ed63685bff1d6996b89d5523b189eaee79e8e60a7e73d7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "740200613b4ff221c8cd2f4a7c4d143d2dc84cedd427b185fb97905fa25871bf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:41.219+00:00",
+  "response_received_utc": "2026-11-27T22:08:50.370+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:41.219+00:00",
+  "latency_seconds": 9.15,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:41.219+00:00",
+    "received_utc": "2026-11-27T22:08:50.370+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.15,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文强调‘不接受以‘与想像中不一样’或‘款式风格不合’为退换货或差评理由’，而译文错误地将‘style is different from what we imagined’和‘style is unreasonable’表述为主语，且逻辑混乱（如‘the style is unreasonable as the reason’语法荒谬），未能准确归因责任主体（顾客主观感受 vs. 店铺政策）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的否定性政策声明这一核心提示类型，误将复合否定条件（‘不接受…作为理由’）拆解为两个独立、语法错误的主谓结构，导致指令意图完全失焦\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留了‘return’‘bad reviews’等电商通用概念，但‘what we imagined’直译暴露中式思维（应为‘customer’s expectations’），且未适配英语电商语境中惯用的委婉免责表达（如‘due to personal preference’），文化适配度不足\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台客服文本的典型语境：源文是面向消费者的明确政策告知，需正式、简洁、无歧义；译文却呈现为主观、冗余、语法崩溃的陈述，无法在真实购物页面中被消费者可信理解\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817322,
+   "id": "chatcmpl-8bbec9d8-e3c3-9b04-bafd-21090c52163f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 701,
+    "total_tokens": 1053
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文强调‘不接受以‘与想像中不一样’或‘款式风格不合’为退换货或差评理由’，而译文错误地将‘style is different from what we imagined’和‘style is unreasonable’表述为主语，且逻辑混乱（如‘the style is unreasonable as the reason’语法荒谬），未能准确归因责任主体（顾客主观感受 vs. 店铺政策）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的否定性政策声明这一核心提示类型，误将复合否定条件（‘不接受…作为理由’）拆解为两个独立、语法错误的主谓结构，导致指令意图完全失焦\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留了‘return’‘bad reviews’等电商通用概念，但‘what we imagined’直译暴露中式思维（应为‘customer’s expectations’），且未适配英语电商语境中惯用的委婉免责表达（如‘due to personal preference’），文化适配度不足\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台客服文本的典型语境：源文是面向消费者的明确政策告知，需正式、简洁、无歧义；译文却呈现为主观、冗余、语法崩溃的陈述，无法在真实购物页面中被消费者可信理解\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文强调‘不接受以‘与想像中不一样’或‘款式风格不合’为退换货或差评理由’，而译文错误地将‘style is different from what we imagined’和‘style is unreasonable’表述为主语，且逻辑混乱（如‘the style is unreasonable as the reason’语法荒谬），未能准确归因责任主体（顾客主观感受 vs. 店铺政策）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的否定性政策声明这一核心提示类型，误将复合否定条件（‘不接受…作为理由’）拆解为两个独立、语法错误的主谓结构，导致指令意图完全失焦\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留了‘return’‘bad reviews’等电商通用概念，但‘what we imagined’直译暴露中式思维（应为‘customer’s expectations’），且未适配英语电商语境中惯用的委婉免责表达（如‘due to personal preference’），文化适配度不足\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台客服文本的典型语境：源文是面向消费者的明确政策告知，需正式、简洁、无歧义；译文却呈现为主观、冗余、语法崩溃的陈述，无法在真实购物页面中被消费者可信理解\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012648,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

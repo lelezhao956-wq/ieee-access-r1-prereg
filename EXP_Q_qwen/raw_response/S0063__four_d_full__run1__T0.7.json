@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0063",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dd1774fc2be8b50304bc469fe6256f952418a1839b008d10d9ee6d17e70a020a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c0e25dc2fb30a6112e2101703fe82676c7f39e18a4b11137550a54fca2bedf88",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:28.457+00:00",
+  "response_received_utc": "2026-11-27T21:46:38.718+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:28.457+00:00",
+  "latency_seconds": 10.261,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:28.457+00:00",
+    "received_utc": "2026-11-27T21:46:38.718+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.261,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘place the items on hold’误译为‘放置物品’，完全丢失‘暂存/预留’的商务含义）和误译（‘place the order’译作‘下订单’正确，但‘we would then we can place...’结构混乱导致逻辑错误；‘initially for three months’错译为‘先将这些物品放置三个月’，未体现‘初始暂存期为三个月’的时间限定与可续期隐含义）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘on hold’未译为行业通用语‘暂存/预留’而直译为‘放置’；语法层面主谓冗余（‘we would then we can’）未被修正；段落结构未能还原源文的因果递进逻辑（下单→暂存→期限说明），整体信息流断裂\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘on hold’在客户服务语境中隐含的承诺性与信任机制（即商家主动承担库存责任），中文译文缺乏对应的文化适配表达（如‘为您保留’‘锁定库存’等具契约感的措辞），但基本规避了文化禁忌，未引入目标文化不兼容元素\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/客户服务专业语境，‘place the items on hold’应译为‘为您预留商品’或‘锁定库存’，而非字面‘放置’；语言风格生硬，不符合中文客服话术的礼貌性、明确性与主动性要求（如缺少‘请您’‘我们将’等主体提示和时间承诺表述）\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815989,
+   "id": "chatcmpl-7b036ad9-d180-9dca-a8d5-2d2a9ff6b0f6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 746,
+    "total_tokens": 1149
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘place the items on hold’误译为‘放置物品’，完全丢失‘暂存/预留’的商务含义）和误译（‘place the order’译作‘下订单’正确，但‘we would then we can place...’结构混乱导致逻辑错误；‘initially for three months’错译为‘先将这些物品放置三个月’，未体现‘初始暂存期为三个月’的时间限定与可续期隐含义）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘on hold’未译为行业通用语‘暂存/预留’而直译为‘放置’；语法层面主谓冗余（‘we would then we can’）未被修正；段落结构未能还原源文的因果递进逻辑（下单→暂存→期限说明），整体信息流断裂\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘on hold’在客户服务语境中隐含的承诺性与信任机制（即商家主动承担库存责任），中文译文缺乏对应的文化适配表达（如‘为您保留’‘锁定库存’等具契约感的措辞），但基本规避了文化禁忌，未引入目标文化不兼容元素\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/客户服务专业语境，‘place the items on hold’应译为‘为您预留商品’或‘锁定库存’，而非字面‘放置’；语言风格生硬，不符合中文客服话术的礼貌性、明确性与主动性要求（如缺少‘请您’‘我们将’等主体提示和时间承诺表述）\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘place the items on hold’误译为‘放置物品’，完全丢失‘暂存/预留’的商务含义）和误译（‘place the order’译作‘下订单’正确，但‘we would then we can place...’结构混乱导致逻辑错误；‘initially for three months’错译为‘先将这些物品放置三个月’，未体现‘初始暂存期为三个月’的时间限定与可续期隐含义）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘on hold’未译为行业通用语‘暂存/预留’而直译为‘放置’；语法层面主谓冗余（‘we would then we can’）未被修正；段落结构未能还原源文的因果递进逻辑（下单→暂存→期限说明），整体信息流断裂\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘on hold’在客户服务语境中隐含的承诺性与信任机制（即商家主动承担库存责任），中文译文缺乏对应的文化适配表达（如‘为您保留’‘锁定库存’等具契约感的措辞），但基本规避了文化禁忌，未引入目标文化不兼容元素\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/客户服务专业语境，‘place the items on hold’应译为‘为您预留商品’或‘锁定库存’，而非字面‘放置’；语言风格生硬，不符合中文客服话术的礼貌性、明确性与主动性要求（如缺少‘请您’‘我们将’等主体提示和时间承诺表述）\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014028,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

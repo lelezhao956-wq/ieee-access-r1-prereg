@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1663",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1bbb145642794de825640d7e9d6284fe223f63c9d26eb969a8b6e353af228b1d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1e1b28103c61201942f6a3c44923889131d1babffc17d059169443283fd9ee7f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:05.413+00:00",
+  "response_received_utc": "2026-11-27T21:36:23.852+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:05.413+00:00",
+  "latency_seconds": 18.439,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:05.413+00:00",
+    "received_utc": "2026-11-27T21:36:23.852+00:00",
+    "http_status": 200,
+    "latency_seconds": 18.438,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'比15.6寸大了一点点而已'误译为'slightly bigger than 15.6 inch'（未说明是屏幕尺寸，且'inch'前缺冠词/单位规范）；'运行起来确实很稳定，也感觉不到卡顿'被简化为'works stable with no stuttering'（'stable'应为副词stably，语法错误且弱化了'确实'的强调语气）；'风扇散热的声音爱了，很有感觉'意译失当，'love the sound'过度直译，丢失中文网络语'爱了'所承载的拟人化、情感化、戏谑式喜爱；'不会像游戏本一样一直转'中'游戏本'译为'game laptops'虽可理解，但未体现该中文术语在PC圈的特指性（gaming laptop是标准术语），且'won't work all the time'语义模糊（未传达'持续高转速'这一关键对比）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'游戏本'（应译为gaming laptop）、'卡顿'（stuttering勉强可接受，但lag/judder更常见）、'15.6寸'（应为15.6-inch screen）处理不准确；句间逻辑连接松散，源文五个分句含因果、让步、对比等隐含关系，译文用分号堆砌，缺乏衔接词，导致语义断层；语法错误（e.g., 'works stable'）和结构混乱（如'it is not that big although you cannot hold it with one hand'将因果倒置，源文'一只手抓不住其实并不大'强调主观感知与客观尺寸的反差，译文却呈现为让步关系）影响准确性；段落未按中文原意的节奏分层（如'风扇声'两句实为递进+类比，译文平行列举）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'爱了'作为中文Z世代高频网络感叹词，承载强烈主观认同与轻幽默感，直译'I love the sound'彻底剥离其语用语境与文化模因属性，未采用英语中功能对等的表达（如'I'm obsessed with the fan noise'或'The fan hum? Chef's kiss'）；'游戏本'是中文特有品类标签，直接译成'game laptops'未加解释，目标读者可能不解其与普通笔记本的性能/散热/设计差异；整体未适配英语科技评测语境中惯用的克制、具象、参数化表达风格（如用'doesn't ramp up continuously like gaming laptops'替代'won't work all the time'）\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配消费电子评测专业语境：'15.6 inch'未明确为screen size，易歧义；'风扇散热的声音'译为'sound of the fans'缺失'cooling'核心功能指向；'很有感觉'属中文模糊修辞，未转化为英语技术评价常用表述（如'reassuringly quiet'/'a pleasant, low-frequency hum'）；语言风格偏口语但不够地道，缺乏目标文化中同类产品评论的典型修辞范式（如对比基准、用户场景暗示、可靠性信号词）\"},\n  \"overall_score\": 2.7\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815366,
+   "id": "chatcmpl-211b9a51-a48f-9b08-9a88-4d52057057c0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 775,
+    "prompt_tokens": 801,
+    "total_tokens": 1576
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'比15.6寸大了一点点而已'误译为'slightly bigger than 15.6 inch'（未说明是屏幕尺寸，且'inch'前缺冠词/单位规范）；'运行起来确实很稳定，也感觉不到卡顿'被简化为'works stable with no stuttering'（'stable'应为副词stably，语法错误且弱化了'确实'的强调语气）；'风扇散热的声音爱了，很有感觉'意译失当，'love the sound'过度直译，丢失中文网络语'爱了'所承载的拟人化、情感化、戏谑式喜爱；'不会像游戏本一样一直转'中'游戏本'译为'game laptops'虽可理解，但未体现该中文术语在PC圈的特指性（gaming laptop是标准术语），且'won't work all the time'语义模糊（未传达'持续高转速'这一关键对比）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'游戏本'（应译为gaming laptop）、'卡顿'（stuttering勉强可接受，但lag/judder更常见）、'15.6寸'（应为15.6-inch screen）处理不准确；句间逻辑连接松散，源文五个分句含因果、让步、对比等隐含关系，译文用分号堆砌，缺乏衔接词，导致语义断层；语法错误（e.g., 'works stable'）和结构混乱（如'it is not that big although you cannot hold it with one hand'将因果倒置，源文'一只手抓不住其实并不大'强调主观感知与客观尺寸的反差，译文却呈现为让步关系）影响准确性；段落未按中文原意的节奏分层（如'风扇声'两句实为递进+类比，译文平行列举）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'爱了'作为中文Z世代高频网络感叹词，承载强烈主观认同与轻幽默感，直译'I love the sound'彻底剥离其语用语境与文化模因属性，未采用英语中功能对等的表达（如'I'm obsessed with the fan noise'或'The fan hum? Chef's kiss'）；'游戏本'是中文特有品类标签，直接译成'game laptops'未加解释，目标读者可能不解其与普通笔记本的性能/散热/设计差异；整体未适配英语科技评测语境中惯用的克制、具象、参数化表达风格（如用'doesn't ramp up continuously like gaming laptops'替代'won't work all the time'）\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配消费电子评测专业语境：'15.6 inch'未明确为screen size，易歧义；'风扇散热的声音'译为'sound of the fans'缺失'cooling'核心功能指向；'很有感觉'属中文模糊修辞，未转化为英语技术评价常用表述（如'reassuringly quiet'/'a pleasant, low-frequency hum'）；语言风格偏口语但不够地道，缺乏目标文化中同类产品评论的典型修辞范式（如对比基准、用户场景暗示、可靠性信号词）\"},\n  \"overall_score\": 2.7\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'比15.6寸大了一点点而已'误译为'slightly bigger than 15.6 inch'（未说明是屏幕尺寸，且'inch'前缺冠词/单位规范）；'运行起来确实很稳定，也感觉不到卡顿'被简化为'works stable with no stuttering'（'stable'应为副词stably，语法错误且弱化了'确实'的强调语气）；'风扇散热的声音爱了，很有感觉'意译失当，'love the sound'过度直译，丢失中文网络语'爱了'所承载的拟人化、情感化、戏谑式喜爱；'不会像游戏本一样一直转'中'游戏本'译为'game laptops'虽可理解，但未体现该中文术语在PC圈的特指性（gaming laptop是标准术语），且'won't work all the time'语义模糊（未传达'持续高转速'这一关键对比）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'游戏本'（应译为gaming laptop）、'卡顿'（stuttering勉强可接受，但lag/judder更常见）、'15.6寸'（应为15.6-inch screen）处理不准确；句间逻辑连接松散，源文五个分句含因果、让步、对比等隐含关系，译文用分号堆砌，缺乏衔接词，导致语义断层；语法错误（e.g., 'works stable'）和结构混乱（如'it is not that big although you cannot hold it with one hand'将因果倒置，源文'一只手抓不住其实并不大'强调主观感知与客观尺寸的反差，译文却呈现为让步关系）影响准确性；段落未按中文原意的节奏分层（如'风扇声'两句实为递进+类比，译文平行列举）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'爱了'作为中文Z世代高频网络感叹词，承载强烈主观认同与轻幽默感，直译'I love the sound'彻底剥离其语用语境与文化模因属性，未采用英语中功能对等的表达（如'I'm obsessed with the fan noise'或'The fan hum? Chef's kiss'）；'游戏本'是中文特有品类标签，直接译成'game laptops'未加解释，目标读者可能不解其与普通笔记本的性能/散热/设计差异；整体未适配英语科技评测语境中惯用的克制、具象、参数化表达风格（如用'doesn't ramp up continuously like gaming laptops'替代'won't work all the time'）\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配消费电子评测专业语境：'15.6 inch'未明确为screen size，易歧义；'风扇散热的声音'译为'sound of the fans'缺失'cooling'核心功能指向；'很有感觉'属中文模糊修辞，未转化为英语技术评价常用表述（如'reassuringly quiet'/'a pleasant, low-frequency hum'）；语言风格偏口语但不够地道，缺乏目标文化中同类产品评论的典型修辞范式（如对比基准、用户场景暗示、可靠性信号词）\"},\n  \"overall_score\": 2.7\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.7,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0021908,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

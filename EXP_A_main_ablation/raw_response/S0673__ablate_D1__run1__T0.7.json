@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0673",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b58366306eb42547a6625387805c9fe62f3b4b8d1ef7814ec27ce0861f14eb7a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "45202ee9bcd917d58bf974ad6994d0ef3000652b19ab404a8b1e066f0907fb55",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:41.687+00:00",
+  "response_received_utc": "2026-11-27T22:08:43.810+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:41.687+00:00",
+  "latency_seconds": 2.122,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:41.687+00:00",
+    "received_utc": "2026-11-27T22:08:43.810+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.122,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "38aa95d6-cb18-47f7-b055-c0ddef306903",
+   "object": "chat.completion",
+   "created": 1795817321,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'When is the package with us?'（包裹何时到达我们这里）完全误译为'包裹什么时候带上？'，核心语义'到达/收到'丢失，且添加了源文没有的'带上'含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别关键术语'with us'应译为'到我们这里/收到'，错误译为'带上'，且未按步骤评估准确性和错误类型。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文'带上'不符合目标文化中询问包裹到达的表达习惯，中文常用'到'或'收到'，但未涉及严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配物流或日常询问包裹到达的语境，'带上'暗示随身携带，与源文询问到达时间完全不符。\"},\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 233,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'When is the package with us?'（包裹何时到达我们这里）完全误译为'包裹什么时候带上？'，核心语义'到达/收到'丢失，且添加了源文没有的'带上'含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别关键术语'with us'应译为'到我们这里/收到'，错误译为'带上'，且未按步骤评估准确性和错误类型。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文'带上'不符合目标文化中询问包裹到达的表达习惯，中文常用'到'或'收到'，但未涉及严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配物流或日常询问包裹到达的语境，'带上'暗示随身携带，与源文询问到达时间完全不符。\"},\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'When is the package with us?'（包裹何时到达我们这里）完全误译为'包裹什么时候带上？'，核心语义'到达/收到'丢失，且添加了源文没有的'带上'含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别关键术语'with us'应译为'到我们这里/收到'，错误译为'带上'，且未按步骤评估准确性和错误类型。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文'带上'不符合目标文化中询问包裹到达的表达习惯，中文常用'到'或'收到'，但未涉及严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配物流或日常询问包裹到达的语境，'带上'暗示随身携带，与源文询问到达时间完全不符。\"},\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00109368,
+ "api_key_env_var": "LLM_API_KEY"
+}

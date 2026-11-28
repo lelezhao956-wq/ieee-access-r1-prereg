@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0248",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "23878475cdba446a1f291cddbd5f647c2f7bf7eb58c3e15480c47ce443c1512c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a79b4b47ca2b8063ad7a0aec7dbe9a14f7474e8422b62d142ec290ea2fe2440b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:15.895+00:00",
+  "response_received_utc": "2026-11-27T21:32:22.694+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:15.895+00:00",
+  "latency_seconds": 6.8,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:15.895+00:00",
+    "received_utc": "2026-11-27T21:32:22.694+00:00",
+    "http_status": 200,
+    "latency_seconds": 6.8,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'power'直译为'权力'，严重曲解原意（此处指电力供应），导致核心语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文中'tills'（收银台）与'power'（电力）的常规技术搭配关系，错误激活了'power'的政治语义路径而非物理能源语义路径。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'tills'在中文中对应'收银台'正确，但'power'的文化默认映射未适配中文技术语境（应译'电力'或'供电'而非抽象词'权力'），存在跨文化概念错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离故障排查、零售设备运维等典型上下文，将本应描述供电异常的技术场景误植为社会权力分配问题，语境锚定完全失效。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815136,
+   "id": "chatcmpl-993659d0-5fcc-9821-98fa-4143d476eee4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 680,
+    "total_tokens": 929
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'power'直译为'权力'，严重曲解原意（此处指电力供应），导致核心语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文中'tills'（收银台）与'power'（电力）的常规技术搭配关系，错误激活了'power'的政治语义路径而非物理能源语义路径。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'tills'在中文中对应'收银台'正确，但'power'的文化默认映射未适配中文技术语境（应译'电力'或'供电'而非抽象词'权力'），存在跨文化概念错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离故障排查、零售设备运维等典型上下文，将本应描述供电异常的技术场景误植为社会权力分配问题，语境锚定完全失效。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'power'直译为'权力'，严重曲解原意（此处指电力供应），导致核心语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文中'tills'（收银台）与'power'（电力）的常规技术搭配关系，错误激活了'power'的政治语义路径而非物理能源语义路径。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'tills'在中文中对应'收银台'正确，但'power'的文化默认映射未适配中文技术语境（应译'电力'或'供电'而非抽象词'权力'），存在跨文化概念错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离故障排查、零售设备运维等典型上下文，将本应描述供电异常的技术场景误植为社会权力分配问题，语境锚定完全失效。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001042,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0182",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "19857b1401bdcd921a787ae4b92643c6ba5181336671f403061b69523a9f167d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e449dad977641e3cfdf3d358efeb28374b5833228f5561b491e1b9f8674d5c19",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:35.235+00:00",
+  "response_received_utc": "2026-11-27T21:30:43.076+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:35.235+00:00",
+  "latency_seconds": 7.842,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:35.235+00:00",
+    "received_utc": "2026-11-27T21:30:43.076+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.842,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'measure'在此语境中指‘一项措施/举措’而非‘测量值’；‘pack’指配套文件包（如政策包、产品套件），非物理包装；整句语义完全扭曲，且无隐含意义传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘measure’和‘pack’均译错；语法结构虽通顺但导致严重语义偏差；未按步骤进行术语标定与上下文验证，准确性与一致性双重失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但‘包装中包含’采用字面直译，未适配中文行政/技术文档中惯用的‘该措施已纳入XX方案/套件’等规范表达，文化适配性不足但无明显冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离专业语境（如政策文件、软件部署包、合规文档等常见‘measure in the pack’场景），未体现‘措施’的制度性、可执行性特征，也未使用目标领域标准术语。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815036,
+   "id": "chatcmpl-63d64cf5-2ad6-909a-8260-8b91f7b732db",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 287,
+    "prompt_tokens": 691,
+    "total_tokens": 978
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'measure'在此语境中指‘一项措施/举措’而非‘测量值’；‘pack’指配套文件包（如政策包、产品套件），非物理包装；整句语义完全扭曲，且无隐含意义传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘measure’和‘pack’均译错；语法结构虽通顺但导致严重语义偏差；未按步骤进行术语标定与上下文验证，准确性与一致性双重失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但‘包装中包含’采用字面直译，未适配中文行政/技术文档中惯用的‘该措施已纳入XX方案/套件’等规范表达，文化适配性不足但无明显冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离专业语境（如政策文件、软件部署包、合规文档等常见‘measure in the pack’场景），未体现‘措施’的制度性、可执行性特征，也未使用目标领域标准术语。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'measure'在此语境中指‘一项措施/举措’而非‘测量值’；‘pack’指配套文件包（如政策包、产品套件），非物理包装；整句语义完全扭曲，且无隐含意义传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘measure’和‘pack’均译错；语法结构虽通顺但导致严重语义偏差；未按步骤进行术语标定与上下文验证，准确性与一致性双重失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但‘包装中包含’采用字面直译，未适配中文行政/技术文档中惯用的‘该措施已纳入XX方案/套件’等规范表达，文化适配性不足但无明显冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离专业语境（如政策文件、软件部署包、合规文档等常见‘measure in the pack’场景），未体现‘措施’的制度性、可执行性特征，也未使用目标领域标准术语。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011268,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

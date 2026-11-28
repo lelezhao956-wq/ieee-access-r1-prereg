@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0296",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e5d3112475089e94197a6a687141a18bc27dc7115d35c82335738ed434554676"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "398a2bbabf2f7011da64d3b926b3f2338eb26320cb64b3c7b1581ff3d59e6880",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:44.562+00:00",
+  "response_received_utc": "2026-11-27T21:56:54.531+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:44.562+00:00",
+  "latency_seconds": 9.969,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:44.562+00:00",
+    "received_utc": "2026-11-27T21:56:54.531+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.969,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（'resolve your query'译为'解决您的问题'弱化了'query'作为客户服务术语的精确性），误译（'can be found on this chat'直译为'可以找到评分按钮在这个聊天中'，语序错误且不符合中文表达习惯），且'if you wouldn't mind...'隐含的礼貌委婉语气未充分传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'query'（应译为'咨询'或'疑问'而非笼统的'问题'）、'rating button'（译为'评分按钮'正确但位置表述失当）处理欠妥；语法层面存在典型中式英语语序（'可以找到...在这个聊天中'），准确性受句法错误拖累，段落结构虽保留源文逻辑顺序但衔接生硬。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文客服场景中'感谢您抽出时间'符合本地化礼貌规范，'非常感激'适度传递恳请语气；虽未显性使用'烦请''劳驾'等更地道敬语，但整体语域（正式而亲切）适配中国用户服务语境，无文化冲突或不当移植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配专业客服文本惯例——'resolve your query'宜译为'解答您的疑问'以契合中文客服话术标准；'this chat'应译为'本对话框'或'当前对话窗口'而非模糊的'这个聊天'，缺乏对数字界面交互语境的准确锚定。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816605,
+   "id": "chatcmpl-1ce0fb7e-7412-988a-b09a-c65694c33756",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 772,
+    "total_tokens": 1160
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（'resolve your query'译为'解决您的问题'弱化了'query'作为客户服务术语的精确性），误译（'can be found on this chat'直译为'可以找到评分按钮在这个聊天中'，语序错误且不符合中文表达习惯），且'if you wouldn't mind...'隐含的礼貌委婉语气未充分传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'query'（应译为'咨询'或'疑问'而非笼统的'问题'）、'rating button'（译为'评分按钮'正确但位置表述失当）处理欠妥；语法层面存在典型中式英语语序（'可以找到...在这个聊天中'），准确性受句法错误拖累，段落结构虽保留源文逻辑顺序但衔接生硬。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文客服场景中'感谢您抽出时间'符合本地化礼貌规范，'非常感激'适度传递恳请语气；虽未显性使用'烦请''劳驾'等更地道敬语，但整体语域（正式而亲切）适配中国用户服务语境，无文化冲突或不当移植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配专业客服文本惯例——'resolve your query'宜译为'解答您的疑问'以契合中文客服话术标准；'this chat'应译为'本对话框'或'当前对话窗口'而非模糊的'这个聊天'，缺乏对数字界面交互语境的准确锚定。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（'resolve your query'译为'解决您的问题'弱化了'query'作为客户服务术语的精确性），误译（'can be found on this chat'直译为'可以找到评分按钮在这个聊天中'，语序错误且不符合中文表达习惯），且'if you wouldn't mind...'隐含的礼貌委婉语气未充分传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'query'（应译为'咨询'或'疑问'而非笼统的'问题'）、'rating button'（译为'评分按钮'正确但位置表述失当）处理欠妥；语法层面存在典型中式英语语序（'可以找到...在这个聊天中'），准确性受句法错误拖累，段落结构虽保留源文逻辑顺序但衔接生硬。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文客服场景中'感谢您抽出时间'符合本地化礼貌规范，'非常感激'适度传递恳请语气；虽未显性使用'烦请''劳驾'等更地道敬语，但整体语域（正式而亲切）适配中国用户服务语境，无文化冲突或不当移植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配专业客服文本惯例——'resolve your query'宜译为'解答您的疑问'以契合中文客服话术标准；'this chat'应译为'本对话框'或'当前对话窗口'而非模糊的'这个聊天'，缺乏对数字界面交互语境的准确锚定。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013936,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

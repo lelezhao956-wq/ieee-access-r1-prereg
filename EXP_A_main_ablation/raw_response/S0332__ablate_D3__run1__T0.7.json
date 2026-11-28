@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0332",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c1fb3eb41fa157634413d8bc40c21c7401d8cf41dcb3526006398f8d5be98307"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9675956402e6cb6f7cb307cec55b30ac34ce7267a4ffaf2915c92a895d8ecff6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:00.777+00:00",
+  "response_received_utc": "2026-11-27T21:48:02.309+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:00.777+00:00",
+  "latency_seconds": 1.532,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:00.777+00:00",
+    "received_utc": "2026-11-27T21:48:02.309+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.532,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "af0b9488-c6ae-47e4-bb64-063ec6a2b64e",
+   "object": "chat.completion",
+   "created": 1795816080,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文信息，但源文中的'please now'语气在译文中处理为'请现在'稍显生硬，且'sign in back'译为'重新登录'正确，但'from your ereader'译为'从你的阅读器上'可能产生歧义（是从阅读器上操作还是从阅读器端登录），略有语义模糊。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'ereader'译为'阅读器'恰当，整体含义传达准确，但'please now'的语序和语气处理可优化，段落结构清晰，语法正确，准确性较高。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文适配目标语言文化，无文化障碍，'阅读器'为通用译法，符合中文表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配技术指导语境，术语使用恰当，但'从你的阅读器上重新登录'在中文中稍显别扭，更自然表达可为'在你的阅读器上重新登录'，背景信息足够。\"},\n  \"overall_score\": 4.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 280,
+    "total_tokens": 836,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 556
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文信息，但源文中的'please now'语气在译文中处理为'请现在'稍显生硬，且'sign in back'译为'重新登录'正确，但'from your ereader'译为'从你的阅读器上'可能产生歧义（是从阅读器上操作还是从阅读器端登录），略有语义模糊。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'ereader'译为'阅读器'恰当，整体含义传达准确，但'please now'的语序和语气处理可优化，段落结构清晰，语法正确，准确性较高。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文适配目标语言文化，无文化障碍，'阅读器'为通用译法，符合中文表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配技术指导语境，术语使用恰当，但'从你的阅读器上重新登录'在中文中稍显别扭，更自然表达可为'在你的阅读器上重新登录'，背景信息足够。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文信息，但源文中的'please now'语气在译文中处理为'请现在'稍显生硬，且'sign in back'译为'重新登录'正确，但'from your ereader'译为'从你的阅读器上'可能产生歧义（是从阅读器上操作还是从阅读器端登录），略有语义模糊。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'ereader'译为'阅读器'恰当，整体含义传达准确，但'please now'的语序和语气处理可优化，段落结构清晰，语法正确，准确性较高。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文适配目标语言文化，无文化障碍，'阅读器'为通用译法，符合中文表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配技术指导语境，术语使用恰当，但'从你的阅读器上重新登录'在中文中稍显别扭，更自然表达可为'在你的阅读器上重新登录'，背景信息足够。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001676,
+ "api_key_env_var": "LLM_API_KEY"
+}

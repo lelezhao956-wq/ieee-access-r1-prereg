@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0682",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "03d65d6fdce68d2e7abe86ed809cb50f5d4345088c12f5366892060a6944efc3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5e656447822818a8fdd9c3687b68bcdf2e466fe91b8b78a30a15bdedca8c35fc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:24.806+00:00",
+  "response_received_utc": "2026-11-27T22:28:33.361+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:24.806+00:00",
+  "latency_seconds": 8.555,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:24.806+00:00",
+    "received_utc": "2026-11-27T22:28:33.361+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.555,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文 'With that out of the way' 是固定表达，意为‘这件事/障碍已解决/暂告一段落’，表轻松释然；译文‘有了这个出路’完全曲解语义，将‘out of the way’误译为‘出路’，丢失原意及语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是口语化、带颜文字的轻快收尾句，功能是过渡/舒缓语气；译文‘有了这个出路>.<...’语义错位且逻辑断裂（‘出路’与颜文字无关联），未能正确识别并传递原文的语用功能和话语角色。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"颜文字 >.< 在中英文网络文化中均有类似‘无奈又可爱’的语用功能，得以保留；但‘out of the way’缺乏对应中文惯用表达（如‘搞定啦’‘先放一边’），直译式误译削弱了文化可及性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显是前文某事项处理完毕后的语气收束，需锚定上下文中的‘已完成动作’；译文‘有了这个出路’引入全新概念（出路），彻底脱离原始语境，造成理解断层。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818505,
+   "id": "chatcmpl-c409db4d-6f2c-94eb-b112-bde1e3698da0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 328,
+    "prompt_tokens": 664,
+    "total_tokens": 992
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文 'With that out of the way' 是固定表达，意为‘这件事/障碍已解决/暂告一段落’，表轻松释然；译文‘有了这个出路’完全曲解语义，将‘out of the way’误译为‘出路’，丢失原意及语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是口语化、带颜文字的轻快收尾句，功能是过渡/舒缓语气；译文‘有了这个出路>.<...’语义错位且逻辑断裂（‘出路’与颜文字无关联），未能正确识别并传递原文的语用功能和话语角色。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"颜文字 >.< 在中英文网络文化中均有类似‘无奈又可爱’的语用功能，得以保留；但‘out of the way’缺乏对应中文惯用表达（如‘搞定啦’‘先放一边’），直译式误译削弱了文化可及性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显是前文某事项处理完毕后的语气收束，需锚定上下文中的‘已完成动作’；译文‘有了这个出路’引入全新概念（出路），彻底脱离原始语境，造成理解断层。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文 'With that out of the way' 是固定表达，意为‘这件事/障碍已解决/暂告一段落’，表轻松释然；译文‘有了这个出路’完全曲解语义，将‘out of the way’误译为‘出路’，丢失原意及语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是口语化、带颜文字的轻快收尾句，功能是过渡/舒缓语气；译文‘有了这个出路>.<...’语义错位且逻辑断裂（‘出路’与颜文字无关联），未能正确识别并传递原文的语用功能和话语角色。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"颜文字 >.< 在中英文网络文化中均有类似‘无奈又可爱’的语用功能，得以保留；但‘out of the way’缺乏对应中文惯用表达（如‘搞定啦’‘先放一边’），直译式误译削弱了文化可及性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显是前文某事项处理完毕后的语气收束，需锚定上下文中的‘已完成动作’；译文‘有了这个出路’引入全新概念（出路），彻底脱离原始语境，造成理解断层。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

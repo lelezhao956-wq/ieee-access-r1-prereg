@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1361",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8a3f219364b67537e76d8c6a2c160cfbe9987ebe0917d477f523bbda8084b42b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9c05c0a548ec596e389047f560c2432f839a81b0e1c286c0b55ae7d488312647",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:16.858+00:00",
+  "response_received_utc": "2026-11-27T21:48:25.647+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:16.858+00:00",
+  "latency_seconds": 8.789,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:16.858+00:00",
+    "received_utc": "2026-11-27T21:48:25.647+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.789,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：用户在输入code时意外跳转到确认订单界面；但'become a confirmed order'略显生硬，'confirmed order'是名词短语，未体现‘变成’这一动态过程的自然性，更地道应为'change to the order confirmation screen'或'switch to confirming the order'。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文精准对应源文的疑问句结构和时态（现在进行时+一般现在时），句式简洁、逻辑主干清晰，有效保留了用户困惑语气与交互场景中的即时性提示功能。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在电商/应用交互场景中对'code输入→订单确认'的异常流程表述习惯一致，'entering code'和'confirmed order'均为目标语言用户广泛理解的技术用语，无文化错位或本地化缺失。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未明确指明动作发生的上下文（如APP界面、支付流程、优惠码输入框等），'it'指代模糊，源文中'为什么变成'隐含UI状态突变，而译文未通过冠词、限定词或补充信息锚定具体界面元素，影响故障定位的实用性。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816097,
+   "id": "chatcmpl-38020a4b-fe62-92f2-a719-f5c3b2fab795",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 672,
+    "total_tokens": 1004
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：用户在输入code时意外跳转到确认订单界面；但'become a confirmed order'略显生硬，'confirmed order'是名词短语，未体现‘变成’这一动态过程的自然性，更地道应为'change to the order confirmation screen'或'switch to confirming the order'。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文精准对应源文的疑问句结构和时态（现在进行时+一般现在时），句式简洁、逻辑主干清晰，有效保留了用户困惑语气与交互场景中的即时性提示功能。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在电商/应用交互场景中对'code输入→订单确认'的异常流程表述习惯一致，'entering code'和'confirmed order'均为目标语言用户广泛理解的技术用语，无文化错位或本地化缺失。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未明确指明动作发生的上下文（如APP界面、支付流程、优惠码输入框等），'it'指代模糊，源文中'为什么变成'隐含UI状态突变，而译文未通过冠词、限定词或补充信息锚定具体界面元素，影响故障定位的实用性。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：用户在输入code时意外跳转到确认订单界面；但'become a confirmed order'略显生硬，'confirmed order'是名词短语，未体现‘变成’这一动态过程的自然性，更地道应为'change to the order confirmation screen'或'switch to confirming the order'。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文精准对应源文的疑问句结构和时态（现在进行时+一般现在时），句式简洁、逻辑主干清晰，有效保留了用户困惑语气与交互场景中的即时性提示功能。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在电商/应用交互场景中对'code输入→订单确认'的异常流程表述习惯一致，'entering code'和'confirmed order'均为目标语言用户广泛理解的技术用语，无文化错位或本地化缺失。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未明确指明动作发生的上下文（如APP界面、支付流程、优惠码输入框等），'it'指代模糊，源文中'为什么变成'隐含UI状态突变，而译文未通过冠词、限定词或补充信息锚定具体界面元素，影响故障定位的实用性。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012016,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

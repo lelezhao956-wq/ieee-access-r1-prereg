@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1628",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e0f97b086ebf532239bb2762f4010631ecc492e244a0132204172f6bf6c188de"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5684a7575a0390fbfbf253dccb0bb10202e2be1830413acad84a266e40447f56",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:07.628+00:00",
+  "response_received_utc": "2026-11-27T22:29:09.859+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:07.628+00:00",
+  "latency_seconds": 2.232,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:07.628+00:00",
+    "received_utc": "2026-11-27T22:29:09.859+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.232,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8e96f812-4b03-4130-b3ee-b33c78f6d309",
+   "object": "chat.completion",
+   "created": 1795818547,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'香型浓香型'误译为'fragrant and fragrant type'，丢失'浓香'专业含义；'容量500'未说明单位；'包装其它'译为'other packaging'尚可但生硬；'阴凉、干燥通风处'结构松散；隐含的'产品参数'和'评价好评率'语境未充分传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'浓香型'（应译'strong aroma'）、'等级1'、'容量500'处理不当；语法结构逐字直译导致'fragrant and fragrant type'等歧义；信息基本对应但准确性差，段落结构机械复制源文顺序。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'浓香型'是白酒香型专有概念，译文未做文化适配或解释；'内蒙古'直译可接受但未加自治区说明；整体表达不符合英语产品描述规范，跨文化适应不足。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 278,
+    "total_tokens": 928,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 138
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'香型浓香型'误译为'fragrant and fragrant type'，丢失'浓香'专业含义；'容量500'未说明单位；'包装其它'译为'other packaging'尚可但生硬；'阴凉、干燥通风处'结构松散；隐含的'产品参数'和'评价好评率'语境未充分传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'浓香型'（应译'strong aroma'）、'等级1'、'容量500'处理不当；语法结构逐字直译导致'fragrant and fragrant type'等歧义；信息基本对应但准确性差，段落结构机械复制源文顺序。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'浓香型'是白酒香型专有概念，译文未做文化适配或解释；'内蒙古'直译可接受但未加自治区说明；整体表达不符合英语产品描述规范，跨文化适应不足。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'香型浓香型'误译为'fragrant and fragrant type'，丢失'浓香'专业含义；'容量500'未说明单位；'包装其它'译为'other packaging'尚可但生硬；'阴凉、干燥通风处'结构松散；隐含的'产品参数'和'评价好评率'语境未充分传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'浓香型'（应译'strong aroma'）、'等级1'、'容量500'处理不当；语法结构逐字直译导致'fragrant and fragrant type'等歧义；信息基本对应但准确性差，段落结构机械复制源文顺序。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'浓香型'是白酒香型专有概念，译文未做文化适配或解释；'内蒙古'直译可接受但未加自治区说明；整体表达不符合英语产品描述规范，跨文化适应不足。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00126024,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1006",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4eeb9ac866bbf8a6460a6d0a7c1242e11bad9f46e3b3251294dc0110a9943285"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e9c73b540fc4aa2b08a62358bdcc21a6912f18d624cb95b7cfca12c734054dc9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:45.349+00:00",
+  "response_received_utc": "2026-11-27T23:01:47.791+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:45.349+00:00",
+  "latency_seconds": 2.442,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:45.349+00:00",
+    "received_utc": "2026-11-27T23:01:47.791+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.442,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a6ec4c6e-37ca-450e-a0fd-bcec388f05ed",
+   "object": "chat.completion",
+   "created": 1795820505,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文存在多处严重误译和语义丢失，如'支雲餐厅'误译为'dining table'和'small cloud restaurant'，'同事'误译为'colleagues'，且完全丢失了'小雲'作为人名的信息。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语译法不当，如餐厅名、人名均误译，且语法错误造成语义混乱，如'we have strictly controlled the dishes with the kitchen'表达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未考虑文化背景，'支雲餐厅小雲'是自称，译文误译为'小云餐厅'，导致文化身份丢失，且'再此相遇'误译为'meeting you again'，未传达期待再会的礼貌含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"整体通读后，译文多处严重错误导致原文的歉意和感谢之情未能准确传达，且出现不存在的'colleagues'，整体印象极差。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 287,
+    "total_tokens": 1025,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文存在多处严重误译和语义丢失，如'支雲餐厅'误译为'dining table'和'small cloud restaurant'，'同事'误译为'colleagues'，且完全丢失了'小雲'作为人名的信息。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语译法不当，如餐厅名、人名均误译，且语法错误造成语义混乱，如'we have strictly controlled the dishes with the kitchen'表达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未考虑文化背景，'支雲餐厅小雲'是自称，译文误译为'小云餐厅'，导致文化身份丢失，且'再此相遇'误译为'meeting you again'，未传达期待再会的礼貌含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"整体通读后，译文多处严重错误导致原文的歉意和感谢之情未能准确传达，且出现不存在的'colleagues'，整体印象极差。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文存在多处严重误译和语义丢失，如'支雲餐厅'误译为'dining table'和'small cloud restaurant'，'同事'误译为'colleagues'，且完全丢失了'小雲'作为人名的信息。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语译法不当，如餐厅名、人名均误译，且语法错误造成语义混乱，如'we have strictly controlled the dishes with the kitchen'表达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未考虑文化背景，'支雲餐厅小雲'是自称，译文误译为'小云餐厅'，导致文化身份丢失，且'再此相遇'误译为'meeting you again'，未传达期待再会的礼貌含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"整体通读后，译文多处严重错误导致原文的歉意和感谢之情未能准确传达，且出现不存在的'colleagues'，整体印象极差。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138424,
+ "api_key_env_var": "LLM_API_KEY"
+}

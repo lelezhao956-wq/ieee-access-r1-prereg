@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0061",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b76a968335d3a06ae3c66e15d36e3a08f3e79a93d64fb01429951a34c3029f96"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "15e953acf4aa279807271a9e5b97062cccfee0a1922a663b75454c95b4d0b630",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:57.709+00:00",
+  "response_received_utc": "2026-11-27T22:16:58.730+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:57.709+00:00",
+  "latency_seconds": 1.021,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:57.709+00:00",
+    "received_utc": "2026-11-27T22:16:58.730+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.021,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cab593c1-bc9f-4e3e-aa59-1b59658790a1",
+   "object": "chat.completion",
+   "created": 1795817817,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的'rider'（骑手/配送员）被误译为'乘客'，且'once he sis near'中的拼写错误（应为'is'）被忽略，导致语义完全错误，信息丢失严重。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'rider'应译为'骑手'或'配送员'，而非'乘客'；整体意思传达错误，将'给骑手打电话'变成了'给乘客打电话'。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"在配送服务语境中，'rider'指骑手，译文误用'乘客'，不符合目标文化中对外卖配送人员的称呼习惯。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 186,
+    "total_tokens": 746,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的'rider'（骑手/配送员）被误译为'乘客'，且'once he sis near'中的拼写错误（应为'is'）被忽略，导致语义完全错误，信息丢失严重。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'rider'应译为'骑手'或'配送员'，而非'乘客'；整体意思传达错误，将'给骑手打电话'变成了'给乘客打电话'。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"在配送服务语境中，'rider'指骑手，译文误用'乘客'，不符合目标文化中对外卖配送人员的称呼习惯。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的'rider'（骑手/配送员）被误译为'乘客'，且'once he sis near'中的拼写错误（应为'is'）被忽略，导致语义完全错误，信息丢失严重。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'rider'应译为'骑手'或'配送员'，而非'乘客'；整体意思传达错误，将'给骑手打电话'变成了'给乘客打电话'。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"在配送服务语境中，'rider'指骑手，译文误用'乘客'，不符合目标文化中对外卖配送人员的称呼习惯。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00092768,
+ "api_key_env_var": "LLM_API_KEY"
+}

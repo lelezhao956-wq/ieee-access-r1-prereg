@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0337",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "96fb2833d51a2903b80872ebb7e4245a986cdd9973205a3ee00e8bdd627ba0d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9475148146d00e4a492984b47079b215f2e74b1f062e08d53ba5e336a27e4688",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:09.461+00:00",
+  "response_received_utc": "2026-11-27T21:30:11.615+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:09.461+00:00",
+  "latency_seconds": 2.154,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:09.461+00:00",
+    "received_utc": "2026-11-27T21:30:11.615+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.154,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bd2f3f41-030d-4768-b16a-f24429458105",
+   "object": "chat.completion",
+   "created": 1795815009,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达源文意思，但遗漏了“Major”的强调含义，且“welcomed”译为“欢迎”在支付场景中不够准确，存在语义偏移。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未按指令要求输出语义归因、文化映射等分项分析，仅给出直接译文，未完成评估任务的结构化要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"“欢迎”用于支付方式说明符合中文商业表达习惯，文化适应较好，但未体现“Major”的层级含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"未适配支付领域的专业表达，“welcomed”在商业场景中通常译为“支持”或“接受”，而非“欢迎”。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 230,
+    "total_tokens": 766,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 536
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达源文意思，但遗漏了“Major”的强调含义，且“welcomed”译为“欢迎”在支付场景中不够准确，存在语义偏移。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未按指令要求输出语义归因、文化映射等分项分析，仅给出直接译文，未完成评估任务的结构化要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"“欢迎”用于支付方式说明符合中文商业表达习惯，文化适应较好，但未体现“Major”的层级含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"未适配支付领域的专业表达，“welcomed”在商业场景中通常译为“支持”或“接受”，而非“欢迎”。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达源文意思，但遗漏了“Major”的强调含义，且“welcomed”译为“欢迎”在支付场景中不够准确，存在语义偏移。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未按指令要求输出语义归因、文化映射等分项分析，仅给出直接译文，未完成评估任务的结构化要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"“欢迎”用于支付方式说明符合中文商业表达习惯，文化适应较好，但未体现“Major”的层级含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"未适配支付领域的专业表达，“welcomed”在商业场景中通常译为“支持”或“接受”，而非“欢迎”。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001456,
+ "api_key_env_var": "LLM_API_KEY"
+}

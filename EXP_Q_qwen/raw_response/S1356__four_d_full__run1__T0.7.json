@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1356",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "61ebe217f870d91edf89055c205b2f4ed4c6b107495f8d9615d889a1f6c0a252"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d392935fe39236df199fb8308e732cd24585520eb23975940af70cbaedf0b603",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:45.671+00:00",
+  "response_received_utc": "2026-11-27T21:57:54.531+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:45.671+00:00",
+  "latency_seconds": 8.86,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:45.671+00:00",
+    "received_utc": "2026-11-27T21:57:54.531+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.86,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘送餐专员’被误译为‘food service officer’，语义严重偏离；‘officer’暗示官方/行政职位，而源文指代外卖平台派单的配送员（delivery rider/courier），存在关键术语误译和隐含职业身份错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送餐专员’译法不当；语法结构正确但准确性崩塌；未识别‘送餐’特指即时外卖场景，导致整体含义失真；段落结构虽简洁但无法传达真实语境意图。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘food service officer’带有政府或机构职衔色彩（如医院/军校食堂管理员），与中文‘送餐专员’所映射的互联网平台零工经济语境（如Meituan/Delivery Hero骑手）完全错配，未做目标文化适配，引发职业身份认知冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离外卖O2O行业通用术语体系，未采用目标文化中广泛接受的‘delivery driver/rider/courier’等专业称谓，也不符合英语母语市场外卖App（如DoorDash、Uber Eats）的实际用语习惯，领域适配度极低。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816666,
+   "id": "chatcmpl-ec800f99-9ef8-9798-8f24-f28c751a038d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 326,
+    "prompt_tokens": 695,
+    "total_tokens": 1021
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘送餐专员’被误译为‘food service officer’，语义严重偏离；‘officer’暗示官方/行政职位，而源文指代外卖平台派单的配送员（delivery rider/courier），存在关键术语误译和隐含职业身份错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送餐专员’译法不当；语法结构正确但准确性崩塌；未识别‘送餐’特指即时外卖场景，导致整体含义失真；段落结构虽简洁但无法传达真实语境意图。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘food service officer’带有政府或机构职衔色彩（如医院/军校食堂管理员），与中文‘送餐专员’所映射的互联网平台零工经济语境（如Meituan/Delivery Hero骑手）完全错配，未做目标文化适配，引发职业身份认知冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离外卖O2O行业通用术语体系，未采用目标文化中广泛接受的‘delivery driver/rider/courier’等专业称谓，也不符合英语母语市场外卖App（如DoorDash、Uber Eats）的实际用语习惯，领域适配度极低。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘送餐专员’被误译为‘food service officer’，语义严重偏离；‘officer’暗示官方/行政职位，而源文指代外卖平台派单的配送员（delivery rider/courier），存在关键术语误译和隐含职业身份错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送餐专员’译法不当；语法结构正确但准确性崩塌；未识别‘送餐’特指即时外卖场景，导致整体含义失真；段落结构虽简洁但无法传达真实语境意图。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘food service officer’带有政府或机构职衔色彩（如医院/军校食堂管理员），与中文‘送餐专员’所映射的互联网平台零工经济语境（如Meituan/Delivery Hero骑手）完全错配，未做目标文化适配，引发职业身份认知冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离外卖O2O行业通用术语体系，未采用目标文化中广泛接受的‘delivery driver/rider/courier’等专业称谓，也不符合英语母语市场外卖App（如DoorDash、Uber Eats）的实际用语习惯，领域适配度极低。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001208,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

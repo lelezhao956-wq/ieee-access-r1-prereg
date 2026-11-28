@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1315",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "418e63351071bfd1628213446f119d7388eac45bdc93289be23d1627caaa0fad"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fa81500ab7a7d9d777ba3c3a767af1cd55611bddf54f806f751719ee6a226f86",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:24.376+00:00",
+  "response_received_utc": "2026-11-27T21:48:34.077+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:24.376+00:00",
+  "latency_seconds": 9.701,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:24.376+00:00",
+    "received_utc": "2026-11-27T21:48:34.077+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.701,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义（主动提出敲门送货），但‘I said I want to’存在时态与情态冗余，源文中‘要’表意图或即将动作，更自然的英语表达应为‘I said I’d knock on the door to deliver’或‘I said I’d deliver by knocking on the door’，当前译文略显生硬且逻辑衔接稍弱。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文这一简短指令性话语的功能目的——表明说话人主动申明送货方式，未添加无关信息，也未遗漏关键要素（敲门、送货、第一人称主观意愿），符合提示意图的忠实映射。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘敲门送货’在中英文服务场景中均属常规操作，无文化专有概念或隐含习俗冲突；英语‘knock on the door for delivery’虽略显直译，但完全可理解且符合目标语日常表达习惯，未引发文化误读或不适。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文隐含了‘送货员/我’作为执行主体及‘客户家门’为受事对象，语境要素基本成立；但未明确‘delivery’的宾语（如package）或场景（如外卖、快递），相较源文‘敲门送货’在中文口语中常依附于具体服务语境，英语版本稍欠情境丰满度。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816105,
+   "id": "chatcmpl-37eaa652-4617-9617-b067-9c571dc55454",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 667,
+    "total_tokens": 1041
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义（主动提出敲门送货），但‘I said I want to’存在时态与情态冗余，源文中‘要’表意图或即将动作，更自然的英语表达应为‘I said I’d knock on the door to deliver’或‘I said I’d deliver by knocking on the door’，当前译文略显生硬且逻辑衔接稍弱。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文这一简短指令性话语的功能目的——表明说话人主动申明送货方式，未添加无关信息，也未遗漏关键要素（敲门、送货、第一人称主观意愿），符合提示意图的忠实映射。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘敲门送货’在中英文服务场景中均属常规操作，无文化专有概念或隐含习俗冲突；英语‘knock on the door for delivery’虽略显直译，但完全可理解且符合目标语日常表达习惯，未引发文化误读或不适。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文隐含了‘送货员/我’作为执行主体及‘客户家门’为受事对象，语境要素基本成立；但未明确‘delivery’的宾语（如package）或场景（如外卖、快递），相较源文‘敲门送货’在中文口语中常依附于具体服务语境，英语版本稍欠情境丰满度。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义（主动提出敲门送货），但‘I said I want to’存在时态与情态冗余，源文中‘要’表意图或即将动作，更自然的英语表达应为‘I said I’d knock on the door to deliver’或‘I said I’d deliver by knocking on the door’，当前译文略显生硬且逻辑衔接稍弱。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文这一简短指令性话语的功能目的——表明说话人主动申明送货方式，未添加无关信息，也未遗漏关键要素（敲门、送货、第一人称主观意愿），符合提示意图的忠实映射。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘敲门送货’在中英文服务场景中均属常规操作，无文化专有概念或隐含习俗冲突；英语‘knock on the door for delivery’虽略显直译，但完全可理解且符合目标语日常表达习惯，未引发文化误读或不适。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文隐含了‘送货员/我’作为执行主体及‘客户家门’为受事对象，语境要素基本成立；但未明确‘delivery’的宾语（如package）或场景（如外卖、快递），相较源文‘敲门送货’在中文口语中常依附于具体服务语境，英语版本稍欠情境丰满度。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012816,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

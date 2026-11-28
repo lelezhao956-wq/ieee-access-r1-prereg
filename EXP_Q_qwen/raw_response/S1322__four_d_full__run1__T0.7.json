@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1322",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4c1f627ac84bd9541b1ce175529d55cb937938c9db65f0982694a115c5b09786"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "aea706418ebefdf452a2fcc6490eb3845c6dd0b0a1f1f0dc88b1d8c2ed199033",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:10.436+00:00",
+  "response_received_utc": "2026-11-27T22:09:19.672+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:10.436+00:00",
+  "latency_seconds": 9.236,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:10.436+00:00",
+    "received_utc": "2026-11-27T22:09:19.672+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.236,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的不确定性语义（‘不知道是……还是……’），准确对应‘whether the store or the rider made a mistake’，无信息遗漏、误译或歧义；‘店铺’译为‘store’、‘骑手’译为‘rider’在本地化外卖语境中恰当且无一词多义误判。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘店铺’→‘store’、‘骑手’→‘rider’处理精准；含义传达忠实；无误译或语义丢失；句式结构（whether…or…）清晰复现源文并列归因逻辑；语法正确、准确性高、整体一致性强。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’是英语外卖平台（如DoorDash、Uber Eats）对配送员的标准称谓，文化映射合理；但中文‘骑手’隐含电动车/摩托车即时配送的本土劳动图景，英文‘rider’未显性承载该文化意象，属轻微文化信息稀释，未达完全等效。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文高度适配O2O外卖场景，术语符合目标文化行业惯例；语言风格自然、简洁、口语化，匹配用户投诉/反馈类真实语境；无需额外背景即可理解，且满足日常服务沟通的专业清晰度要求。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817351,
+   "id": "chatcmpl-64f61ebc-b5c2-9a8b-8b96-a6eabf947639",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 707,
+    "total_tokens": 1063
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的不确定性语义（‘不知道是……还是……’），准确对应‘whether the store or the rider made a mistake’，无信息遗漏、误译或歧义；‘店铺’译为‘store’、‘骑手’译为‘rider’在本地化外卖语境中恰当且无一词多义误判。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘店铺’→‘store’、‘骑手’→‘rider’处理精准；含义传达忠实；无误译或语义丢失；句式结构（whether…or…）清晰复现源文并列归因逻辑；语法正确、准确性高、整体一致性强。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’是英语外卖平台（如DoorDash、Uber Eats）对配送员的标准称谓，文化映射合理；但中文‘骑手’隐含电动车/摩托车即时配送的本土劳动图景，英文‘rider’未显性承载该文化意象，属轻微文化信息稀释，未达完全等效。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文高度适配O2O外卖场景，术语符合目标文化行业惯例；语言风格自然、简洁、口语化，匹配用户投诉/反馈类真实语境；无需额外背景即可理解，且满足日常服务沟通的专业清晰度要求。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的不确定性语义（‘不知道是……还是……’），准确对应‘whether the store or the rider made a mistake’，无信息遗漏、误译或歧义；‘店铺’译为‘store’、‘骑手’译为‘rider’在本地化外卖语境中恰当且无一词多义误判。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘店铺’→‘store’、‘骑手’→‘rider’处理精准；含义传达忠实；无误译或语义丢失；句式结构（whether…or…）清晰复现源文并列归因逻辑；语法正确、准确性高、整体一致性强。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’是英语外卖平台（如DoorDash、Uber Eats）对配送员的标准称谓，文化映射合理；但中文‘骑手’隐含电动车/摩托车即时配送的本土劳动图景，英文‘rider’未显性承载该文化意象，属轻微文化信息稀释，未达完全等效。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文高度适配O2O外卖场景，术语符合目标文化行业惯例；语言风格自然、简洁、口语化，匹配用户投诉/反馈类真实语境；无需额外背景即可理解，且满足日常服务沟通的专业清晰度要求。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012776,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

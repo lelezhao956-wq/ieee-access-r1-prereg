@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1317",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7918e6ae9a26c2aa2f91383e6284de8fdbf2a1056a1e51bcc9d53f1ca8e82c1c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b9c9f9372badec4d15a02594389dd6652d44b89c7ade5ca2cfe434a9b7978d40",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:44.927+00:00",
+  "response_received_utc": "2026-11-27T21:49:54.593+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:44.927+00:00",
+  "latency_seconds": 9.666,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:44.927+00:00",
+    "received_utc": "2026-11-27T21:49:54.593+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.666,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'旺旺签名'指淘宝/阿里系平台内买家通过旺旺（Alibaba's instant messaging tool）确认收货的电子签名行为，并非‘Wangwang's signature’（某人叫Wangwang的签名），且‘合作快递’应理解为‘合作的快递公司’，而非‘cooperative express delivery’这一生硬直译；核心责任主体和操作机制完全错位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的序号结构和祈使语气，但未能准确传递原文作为物流条款的指令性功能；'is subject to'虽具法律感，却错误将责任归属指向虚构人物Wangwang，导致指令对象和执行依据失焦。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败：'旺旺'是阿里巴巴旗下特定IM工具的专有品牌名，需音译+必要说明（e.g., 'Aliwangwang' or 'Taobao's Wangwang chat platform'），而译文将其人格化为所有格‘Wangwang's’，造成严重文化误读，海外读者无法识别其真实指涉。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离电商物流语境：原文是卖家对买家的明确履约条款，强调以旺旺确认收货为交付完成标志；译文未体现该动作的平台属性、法律效力及在交易闭环中的关键锚点作用，导致语境漂移。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816185,
+   "id": "chatcmpl-84d50c3d-0b19-9750-94b7-0b8b8414af86",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 674,
+    "total_tokens": 1048
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'旺旺签名'指淘宝/阿里系平台内买家通过旺旺（Alibaba's instant messaging tool）确认收货的电子签名行为，并非‘Wangwang's signature’（某人叫Wangwang的签名），且‘合作快递’应理解为‘合作的快递公司’，而非‘cooperative express delivery’这一生硬直译；核心责任主体和操作机制完全错位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的序号结构和祈使语气，但未能准确传递原文作为物流条款的指令性功能；'is subject to'虽具法律感，却错误将责任归属指向虚构人物Wangwang，导致指令对象和执行依据失焦。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败：'旺旺'是阿里巴巴旗下特定IM工具的专有品牌名，需音译+必要说明（e.g., 'Aliwangwang' or 'Taobao's Wangwang chat platform'），而译文将其人格化为所有格‘Wangwang's’，造成严重文化误读，海外读者无法识别其真实指涉。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离电商物流语境：原文是卖家对买家的明确履约条款，强调以旺旺确认收货为交付完成标志；译文未体现该动作的平台属性、法律效力及在交易闭环中的关键锚点作用，导致语境漂移。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'旺旺签名'指淘宝/阿里系平台内买家通过旺旺（Alibaba's instant messaging tool）确认收货的电子签名行为，并非‘Wangwang's signature’（某人叫Wangwang的签名），且‘合作快递’应理解为‘合作的快递公司’，而非‘cooperative express delivery’这一生硬直译；核心责任主体和操作机制完全错位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的序号结构和祈使语气，但未能准确传递原文作为物流条款的指令性功能；'is subject to'虽具法律感，却错误将责任归属指向虚构人物Wangwang，导致指令对象和执行依据失焦。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败：'旺旺'是阿里巴巴旗下特定IM工具的专有品牌名，需音译+必要说明（e.g., 'Aliwangwang' or 'Taobao's Wangwang chat platform'），而译文将其人格化为所有格‘Wangwang's’，造成严重文化误读，海外读者无法识别其真实指涉。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离电商物流语境：原文是卖家对买家的明确履约条款，强调以旺旺确认收货为交付完成标志；译文未体现该动作的平台属性、法律效力及在交易闭环中的关键锚点作用，导致语境漂移。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

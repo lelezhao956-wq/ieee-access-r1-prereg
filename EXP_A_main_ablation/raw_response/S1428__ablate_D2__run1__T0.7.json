@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1428",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0c8a69ff7b63c036cbbebce083969f5bf0ed9f67c5b2bfc028741e7d4b405ce9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "351c81fbaf84861f7f3aa88727f5e4d7f73b5e18820c2f619f2ff3797d1b7a6f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:18.269+00:00",
+  "response_received_utc": "2026-11-27T21:54:21.069+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:18.269+00:00",
+  "latency_seconds": 2.8,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:18.269+00:00",
+    "received_utc": "2026-11-27T21:54:21.069+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.8,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f6eaed3b-4e1b-4c8b-bdb0-b933f3a56921",
+   "object": "chat.completion",
+   "created": 1795816458,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文“小编为大家简单介绍下”是编辑者向读者做介绍的主动行为，译文“A simple introduction to everyone”变成了“给每个人的简单介绍”，丢失了“小编（编辑者）为（读者）做介绍”的施事与受事关系，且“to everyone”语义指向错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按用户要求的维度名称输出，使用了“prompt_routing”替代“文化映射”前的结构占位，但整体JSON结构基本可解析。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“小编”是中文网络媒体特有的编辑自称，译文完全丢失这一文化身份，且“everyone”不符合英语媒体对读者说话的习惯表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文不符合英语媒体导语的语境规范，缺乏“Here is a brief introduction from the editor”之类自然表达，读者无法理解这是编辑在向读者介绍内容。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 255,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 143
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文“小编为大家简单介绍下”是编辑者向读者做介绍的主动行为，译文“A simple introduction to everyone”变成了“给每个人的简单介绍”，丢失了“小编（编辑者）为（读者）做介绍”的施事与受事关系，且“to everyone”语义指向错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按用户要求的维度名称输出，使用了“prompt_routing”替代“文化映射”前的结构占位，但整体JSON结构基本可解析。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“小编”是中文网络媒体特有的编辑自称，译文完全丢失这一文化身份，且“everyone”不符合英语媒体对读者说话的习惯表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文不符合英语媒体导语的语境规范，缺乏“Here is a brief introduction from the editor”之类自然表达，读者无法理解这是编辑在向读者介绍内容。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文“小编为大家简单介绍下”是编辑者向读者做介绍的主动行为，译文“A simple introduction to everyone”变成了“给每个人的简单介绍”，丢失了“小编（编辑者）为（读者）做介绍”的施事与受事关系，且“to everyone”语义指向错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按用户要求的维度名称输出，使用了“prompt_routing”替代“文化映射”前的结构占位，但整体JSON结构基本可解析。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“小编”是中文网络媒体特有的编辑自称，译文完全丢失这一文化身份，且“everyone”不符合英语媒体对读者说话的习惯表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文不符合英语媒体导语的语境规范，缺乏“Here is a brief introduction from the editor”之类自然表达，读者无法理解这是编辑在向读者介绍内容。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00117068,
+ "api_key_env_var": "LLM_API_KEY"
+}

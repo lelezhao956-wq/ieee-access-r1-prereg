@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1095",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c2cc34b6335234dabca51bd028be58cc7572b1b6ad13451a9a456ed210c6ffd5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dee9eb4e98a117acf4f4006de0b1fddea6dd7c08c80c9069d014ba0247d0ec02",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:08.657+00:00",
+  "response_received_utc": "2026-11-27T22:32:17.439+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:08.657+00:00",
+  "latency_seconds": 8.782,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:08.657+00:00",
+    "received_utc": "2026-11-27T22:32:17.439+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.782,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'满额立减'被误译为'Full payment will be deducted'（全额扣款），实为‘订单满指定金额即享即时减免’；'下单速发'未体现‘快速发货’含义；'可开发票'被窄化为仅限正版书，而原文中三者是并列促销属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为电商商品标题的提示性功能，错误将促销短语处理为因果句式（'will be deducted upon purchase order'），丢失了关键词前置、信息密度高、号召行动等标题典型路由特征。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本传递了发票和正版概念，但‘满额立减’这一中国电商特有营销术语缺乏对应文化适配表达（如‘Free shipping on orders over $X’或‘Instant discount at checkout’更贴切），直译导致目标用户认知困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离电商平台商品标题的真实语境——应简洁、醒目、关键词前置、符合搜索习惯；译文却采用冗长被动句式，违背英文电商标题惯例（如应为‘Original Books | Instant Discount on Orders Over $XX | Fast Shipping | Tax Invoice Available’）。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818729,
+   "id": "chatcmpl-fbd44314-4c71-90c4-b582-b094f4456772",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 682,
+    "total_tokens": 1019
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'满额立减'被误译为'Full payment will be deducted'（全额扣款），实为‘订单满指定金额即享即时减免’；'下单速发'未体现‘快速发货’含义；'可开发票'被窄化为仅限正版书，而原文中三者是并列促销属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为电商商品标题的提示性功能，错误将促销短语处理为因果句式（'will be deducted upon purchase order'），丢失了关键词前置、信息密度高、号召行动等标题典型路由特征。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本传递了发票和正版概念，但‘满额立减’这一中国电商特有营销术语缺乏对应文化适配表达（如‘Free shipping on orders over $X’或‘Instant discount at checkout’更贴切），直译导致目标用户认知困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离电商平台商品标题的真实语境——应简洁、醒目、关键词前置、符合搜索习惯；译文却采用冗长被动句式，违背英文电商标题惯例（如应为‘Original Books | Instant Discount on Orders Over $XX | Fast Shipping | Tax Invoice Available’）。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'满额立减'被误译为'Full payment will be deducted'（全额扣款），实为‘订单满指定金额即享即时减免’；'下单速发'未体现‘快速发货’含义；'可开发票'被窄化为仅限正版书，而原文中三者是并列促销属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为电商商品标题的提示性功能，错误将促销短语处理为因果句式（'will be deducted upon purchase order'），丢失了关键词前置、信息密度高、号召行动等标题典型路由特征。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本传递了发票和正版概念，但‘满额立减’这一中国电商特有营销术语缺乏对应文化适配表达（如‘Free shipping on orders over $X’或‘Instant discount at checkout’更贴切），直译导致目标用户认知困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离电商平台商品标题的真实语境——应简洁、醒目、关键词前置、符合搜索习惯；译文却采用冗长被动句式，违背英文电商标题惯例（如应为‘Original Books | Instant Discount on Orders Over $XX | Fast Shipping | Tax Invoice Available’）。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012196,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

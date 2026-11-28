@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1511",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "90617a067f464f500c22e553521fbe17411cadf6a300849bf01a6d681540b46e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f265d625d0223e7d489e393441575bf5f6480d50b0909a2ae16dffdd9e8683d7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:29.375+00:00",
+  "response_received_utc": "2026-11-27T21:55:40.575+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:29.375+00:00",
+  "latency_seconds": 11.2,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:29.375+00:00",
+    "received_utc": "2026-11-27T21:55:40.575+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.2,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'漏送餐品'被错译为'missed some food in the delivery'（语义模糊且弱化责任），'虾饺'误译为'shrimp dumping'（完全错误，应为'shrimp dumpling'或'shrimp har gow'）；感叹疑问语气和投诉情绪未准确传递；'就一个...给我吃！？'的夸张不满与讽刺隐含意义完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'虾饺'译为'dumping'属低级词汇错误；'漏送'未译出'omitted/did not include'的责任指向性；语法上'now I only have one...'时序错乱（源文'这次'指本次订单，非时间上的'now'）；段落结构虽简洁但掩盖了原文的强烈问责语气和对比逻辑（'昨天漏送，这次只给一个'）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'虾饺'作为广式点心有固定英文名'shrimp har gow'或'shrimp dumpling'，直译'dumping'造成文化不可识别；中文网络投诉语境中'就一个...给我吃！？'含戏谑、愤怒与荒诞感，英语需用'Just ONE?! Is that a joke?!'等适配英美消费者投诉语用规范的形式，当前译文毫无文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖服务投诉场景的专业语境——'漏送'应译为'failed to include'或'omitted from the order'以匹配平台客服术语；'PRS_ORG'作为占位符保留合理，但整体语言风格过于口语化且错误频出，不符合商业服务沟通所需的清晰性与责任归属表达。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816530,
+   "id": "chatcmpl-2a964eea-84a4-9652-9ada-eec2f2d91d5b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 721,
+    "total_tokens": 1166
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'漏送餐品'被错译为'missed some food in the delivery'（语义模糊且弱化责任），'虾饺'误译为'shrimp dumping'（完全错误，应为'shrimp dumpling'或'shrimp har gow'）；感叹疑问语气和投诉情绪未准确传递；'就一个...给我吃！？'的夸张不满与讽刺隐含意义完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'虾饺'译为'dumping'属低级词汇错误；'漏送'未译出'omitted/did not include'的责任指向性；语法上'now I only have one...'时序错乱（源文'这次'指本次订单，非时间上的'now'）；段落结构虽简洁但掩盖了原文的强烈问责语气和对比逻辑（'昨天漏送，这次只给一个'）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'虾饺'作为广式点心有固定英文名'shrimp har gow'或'shrimp dumpling'，直译'dumping'造成文化不可识别；中文网络投诉语境中'就一个...给我吃！？'含戏谑、愤怒与荒诞感，英语需用'Just ONE?! Is that a joke?!'等适配英美消费者投诉语用规范的形式，当前译文毫无文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖服务投诉场景的专业语境——'漏送'应译为'failed to include'或'omitted from the order'以匹配平台客服术语；'PRS_ORG'作为占位符保留合理，但整体语言风格过于口语化且错误频出，不符合商业服务沟通所需的清晰性与责任归属表达。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'漏送餐品'被错译为'missed some food in the delivery'（语义模糊且弱化责任），'虾饺'误译为'shrimp dumping'（完全错误，应为'shrimp dumpling'或'shrimp har gow'）；感叹疑问语气和投诉情绪未准确传递；'就一个...给我吃！？'的夸张不满与讽刺隐含意义完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'虾饺'译为'dumping'属低级词汇错误；'漏送'未译出'omitted/did not include'的责任指向性；语法上'now I only have one...'时序错乱（源文'这次'指本次订单，非时间上的'now'）；段落结构虽简洁但掩盖了原文的强烈问责语气和对比逻辑（'昨天漏送，这次只给一个'）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'虾饺'作为广式点心有固定英文名'shrimp har gow'或'shrimp dumpling'，直译'dumping'造成文化不可识别；中文网络投诉语境中'就一个...给我吃！？'含戏谑、愤怒与荒诞感，英语需用'Just ONE?! Is that a joke?!'等适配英美消费者投诉语用规范的形式，当前译文毫无文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖服务投诉场景的专业语境——'漏送'应译为'failed to include'或'omitted from the order'以匹配平台客服术语；'PRS_ORG'作为占位符保留合理，但整体语言风格过于口语化且错误频出，不符合商业服务沟通所需的清晰性与责任归属表达。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014668,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

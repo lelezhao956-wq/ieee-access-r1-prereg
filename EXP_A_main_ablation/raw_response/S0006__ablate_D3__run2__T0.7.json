@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0006",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ccf3dc03aca9cf197608b9778150d210360a5769cb47ff493cd9148dcf219a4e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "47508f36d8be7af5c20b0c8e96a8b0a71015d268be632b4323dfb66519ae194a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:34.221+00:00",
+  "response_received_utc": "2026-11-27T22:25:36.387+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:34.221+00:00",
+  "latency_seconds": 2.167,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:34.221+00:00",
+    "received_utc": "2026-11-27T22:25:36.387+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.167,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fe4c6fc8-efb3-4dfe-b636-7dfde2b18b4b",
+   "object": "chat.completion",
+   "created": 1795818334,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'hooker'译为'妓女'（应为橄榄球勾球队员），'sin-binned'译为'被定罪'（应为暂时罚出场），'on the ropes'译为'被勒索'（应为处于劣势），'engineering tries'译为'进行了工程尝试'（应为策划达阵），大量语义丢失和错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未正确识别关键术语，整体传达完全错误，所有错误类型（误译、语义丢失）均出现，段落结构混乱，无法传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全不适应橄榄球专业语境，文化背景缺失，术语翻译错误导致读者无法理解，未提供任何背景信息。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配体育报道的专业领域要求，术语错误、风格不符，前后不一致，完全无法满足目标语言的专业语境。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 249,
+    "total_tokens": 853,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 476
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'hooker'译为'妓女'（应为橄榄球勾球队员），'sin-binned'译为'被定罪'（应为暂时罚出场），'on the ropes'译为'被勒索'（应为处于劣势），'engineering tries'译为'进行了工程尝试'（应为策划达阵），大量语义丢失和错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未正确识别关键术语，整体传达完全错误，所有错误类型（误译、语义丢失）均出现，段落结构混乱，无法传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全不适应橄榄球专业语境，文化背景缺失，术语翻译错误导致读者无法理解，未提供任何背景信息。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配体育报道的专业领域要求，术语错误、风格不符，前后不一致，完全无法满足目标语言的专业语境。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'hooker'译为'妓女'（应为橄榄球勾球队员），'sin-binned'译为'被定罪'（应为暂时罚出场），'on the ropes'译为'被勒索'（应为处于劣势），'engineering tries'译为'进行了工程尝试'（应为策划达阵），大量语义丢失和错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未正确识别关键术语，整体传达完全错误，所有错误类型（误译、语义丢失）均出现，段落结构混乱，无法传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全不适应橄榄球专业语境，文化背景缺失，术语翻译错误导致读者无法理解，未提供任何背景信息。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配体育报道的专业领域要求，术语错误、风格不符，前后不一致，完全无法满足目标语言的专业语境。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00147456,
+ "api_key_env_var": "LLM_API_KEY"
+}

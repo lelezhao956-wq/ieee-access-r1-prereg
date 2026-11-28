@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1712",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1100b63411a09fc0ecf856e55f3a8319bc8f32f56a74e6454aa7d3c4871d7c6b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a4851134d778c4bd7dbe8d6db470b83e24e2c86b55f178307b271bb49a4ee172",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:18.869+00:00",
+  "response_received_utc": "2026-11-27T21:39:26.410+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:18.869+00:00",
+  "latency_seconds": 7.541,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:18.869+00:00",
+    "received_utc": "2026-11-27T21:39:26.410+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.541,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘抄手’错误理解为‘copies’（复制品），完全偏离源文语义；‘抄手’是四川方言中对馄饨的称呼，与数量6构成饮食文化语境下的疑问，而非文本/文件复制场景。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文形式上完成了疑问句转换，但关键词误译导致信息传递路径断裂；若按字面‘抄’→‘copy’机械映射，属典型提示路由偏差，未能激活正确词汇知识库。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底丢失‘抄手’作为中国地方小吃的文化指涉，未采用任何跨文化适配策略（如注释、意译或通用词dumpling），使目标读者无法识别所指食物及潜在饮食语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文隐含日常餐饮场景（如点餐、家庭烹饪），而译文‘6 copies’指向办公/数字场景，语境锚点完全错位，丧失所有可推断的现实参照。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815559,
+   "id": "chatcmpl-075ff782-3ea0-9c8d-9117-b4e17bbd0113",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 664,
+    "total_tokens": 946
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘抄手’错误理解为‘copies’（复制品），完全偏离源文语义；‘抄手’是四川方言中对馄饨的称呼，与数量6构成饮食文化语境下的疑问，而非文本/文件复制场景。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文形式上完成了疑问句转换，但关键词误译导致信息传递路径断裂；若按字面‘抄’→‘copy’机械映射，属典型提示路由偏差，未能激活正确词汇知识库。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底丢失‘抄手’作为中国地方小吃的文化指涉，未采用任何跨文化适配策略（如注释、意译或通用词dumpling），使目标读者无法识别所指食物及潜在饮食语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文隐含日常餐饮场景（如点餐、家庭烹饪），而译文‘6 copies’指向办公/数字场景，语境锚点完全错位，丧失所有可推断的现实参照。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘抄手’错误理解为‘copies’（复制品），完全偏离源文语义；‘抄手’是四川方言中对馄饨的称呼，与数量6构成饮食文化语境下的疑问，而非文本/文件复制场景。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文形式上完成了疑问句转换，但关键词误译导致信息传递路径断裂；若按字面‘抄’→‘copy’机械映射，属典型提示路由偏差，未能激活正确词汇知识库。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底丢失‘抄手’作为中国地方小吃的文化指涉，未采用任何跨文化适配策略（如注释、意译或通用词dumpling），使目标读者无法识别所指食物及潜在饮食语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文隐含日常餐饮场景（如点餐、家庭烹饪），而译文‘6 copies’指向办公/数字场景，语境锚点完全错位，丧失所有可推断的现实参照。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010952,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

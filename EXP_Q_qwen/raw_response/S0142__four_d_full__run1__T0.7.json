@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0142",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0aa95b4a0ce50ba29a9bbe7260097bf85d1ab7b1cd44d61b3ee23fb1cde2ceca"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fff792006d1238f8ab7417058b6e0f80b75b8de6c25bfb7a49acf4cb3fa153af",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:54.014+00:00",
+  "response_received_utc": "2026-11-27T22:19:04.135+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:54.014+00:00",
+  "latency_seconds": 10.121,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:54.014+00:00",
+    "received_utc": "2026-11-27T22:19:04.135+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.121,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'he try to deliver this order until 12:52' 被错译为‘试图交付到12:52’，实为‘尝试投递该订单，持续至12:52（即最终放弃）’，‘until’在此表动作持续终点而非时间截止目标；且‘your location’宜译为‘您指定的送达地址’而非字面‘你的位置’，存在语义模糊与信息丢失\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘rider’‘deliver’处理基本正确，但未识别‘until’的完成性语义和‘try to deliver…until’所隐含的失败结果；语法分析停留在表层，未校正中文‘试图…直到…’产生的歧义（暗示成功延续至该时刻），准确性评估不到位\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未使用中文外卖场景惯用表达（如‘配送员’‘已超时未妥投’‘联系不上收件人’等），但直译未引入文化冲突性错误，仅缺失本地化服务语境下的自然表达习惯，属适配不足而非文化误译\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖物流专业语境：‘came to your location’应结合LBS与订单履约逻辑译为‘抵达您预留的收货地址’，‘try to deliver until 12:52’需体现平台规则中的‘超时自动取消’或‘配送失败’含义，当前译文缺乏行业术语意识与任务导向清晰度\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817935,
+   "id": "chatcmpl-bed890e3-c1a7-96ec-92ea-c76eb54b0f68",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 741,
+    "total_tokens": 1140
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'he try to deliver this order until 12:52' 被错译为‘试图交付到12:52’，实为‘尝试投递该订单，持续至12:52（即最终放弃）’，‘until’在此表动作持续终点而非时间截止目标；且‘your location’宜译为‘您指定的送达地址’而非字面‘你的位置’，存在语义模糊与信息丢失\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘rider’‘deliver’处理基本正确，但未识别‘until’的完成性语义和‘try to deliver…until’所隐含的失败结果；语法分析停留在表层，未校正中文‘试图…直到…’产生的歧义（暗示成功延续至该时刻），准确性评估不到位\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未使用中文外卖场景惯用表达（如‘配送员’‘已超时未妥投’‘联系不上收件人’等），但直译未引入文化冲突性错误，仅缺失本地化服务语境下的自然表达习惯，属适配不足而非文化误译\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖物流专业语境：‘came to your location’应结合LBS与订单履约逻辑译为‘抵达您预留的收货地址’，‘try to deliver until 12:52’需体现平台规则中的‘超时自动取消’或‘配送失败’含义，当前译文缺乏行业术语意识与任务导向清晰度\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'he try to deliver this order until 12:52' 被错译为‘试图交付到12:52’，实为‘尝试投递该订单，持续至12:52（即最终放弃）’，‘until’在此表动作持续终点而非时间截止目标；且‘your location’宜译为‘您指定的送达地址’而非字面‘你的位置’，存在语义模糊与信息丢失\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘rider’‘deliver’处理基本正确，但未识别‘until’的完成性语义和‘try to deliver…until’所隐含的失败结果；语法分析停留在表层，未校正中文‘试图…直到…’产生的歧义（暗示成功延续至该时刻），准确性评估不到位\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未使用中文外卖场景惯用表达（如‘配送员’‘已超时未妥投’‘联系不上收件人’等），但直译未引入文化冲突性错误，仅缺失本地化服务语境下的自然表达习惯，属适配不足而非文化误译\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖物流专业语境：‘came to your location’应结合LBS与订单履约逻辑译为‘抵达您预留的收货地址’，‘try to deliver until 12:52’需体现平台规则中的‘超时自动取消’或‘配送失败’含义，当前译文缺乏行业术语意识与任务导向清晰度\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013908,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0641",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1c488e3a8bc5dff0ca3526d256248bfbf4c1502fe359dfd4f7c08f4913c4606c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "45cf52648cf86bca0bd8978dfa784a0ec4c41ddaa1905b18f9757e41b61bcb54",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:10.749+00:00",
+  "response_received_utc": "2026-11-27T21:58:12.452+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:10.749+00:00",
+  "latency_seconds": 1.702,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:10.749+00:00",
+    "received_utc": "2026-11-27T21:58:12.452+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.702,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "866035c0-ae87-4759-bc38-4ca4cfb9da0e",
+   "object": "chat.completion",
+   "created": 1795816690,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文将“rider”译为“乘客”存在语义偏差，rider通常指骑手或摩托车/自行车骑行者，乘客对应passenger；且“what happened to the rider as well as to your order”处理为“乘客以及您的订单发生了什么”稍显生硬但基本达意，整体有轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"提示路由维度未明确要求，但按整体评估逻辑，译文在术语处理上未识别“rider”在配送语境中的专业含义，路由判断存在偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文未涉及明显文化习语，表达符合中文规范，但“rider”译为“乘客”未考虑配送场景下中文习惯称“骑手”，文化映射略有不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般通知语境，但“rider”在配送/外卖领域应译为“骑手”而非“乘客”，专业术语处理不够准确，语境一致性稍弱。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 292,
+    "total_tokens": 842,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文将“rider”译为“乘客”存在语义偏差，rider通常指骑手或摩托车/自行车骑行者，乘客对应passenger；且“what happened to the rider as well as to your order”处理为“乘客以及您的订单发生了什么”稍显生硬但基本达意，整体有轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"提示路由维度未明确要求，但按整体评估逻辑，译文在术语处理上未识别“rider”在配送语境中的专业含义，路由判断存在偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文未涉及明显文化习语，表达符合中文规范，但“rider”译为“乘客”未考虑配送场景下中文习惯称“骑手”，文化映射略有不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般通知语境，但“rider”在配送/外卖领域应译为“骑手”而非“乘客”，专业术语处理不够准确，语境一致性稍弱。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文将“rider”译为“乘客”存在语义偏差，rider通常指骑手或摩托车/自行车骑行者，乘客对应passenger；且“what happened to the rider as well as to your order”处理为“乘客以及您的订单发生了什么”稍显生硬但基本达意，整体有轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"提示路由维度未明确要求，但按整体评估逻辑，译文在术语处理上未识别“rider”在配送语境中的专业含义，路由判断存在偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文未涉及明显文化习语，表达符合中文规范，但“rider”译为“乘客”未考虑配送场景下中文习惯称“骑手”，文化映射略有不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般通知语境，但“rider”在配送/外卖领域应译为“骑手”而非“乘客”，专业术语处理不够准确，语境一致性稍弱。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134168,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0654",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6cc8364fe15bba2d995c6cc9f01a0067040e25848b185e890fd81ad5b54da1c8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9b42745d0c26a1323b4d9cc2b56f6aba130f2055a2440038047d09b269ab6f36",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:27.531+00:00",
+  "response_received_utc": "2026-11-27T22:08:29.246+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:27.531+00:00",
+  "latency_seconds": 1.716,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:27.531+00:00",
+    "received_utc": "2026-11-27T22:08:29.246+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.716,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f2f70f5a-49c9-46b6-b715-2e28353d8698",
+   "object": "chat.completion",
+   "created": 1795817307,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'as they leave'错误地修饰为'进入'的条件，导致'离开时不要让任何人进入'逻辑颠倒，且'关注他们'指代不明，语义严重偏离源文。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'pay attention to people as they leave'被误译为'离开时...关注他们'，时间状语归属错误，且'kids' hands'的强调丢失，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及特殊文化习语，但'孩子的手'在中文中略显生硬，可调整为'孩子的手（别让他们乱拿东西）'以符合目标文化表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配安全提示的语境，'不要让任何人进入'与'离开时'矛盾，且缺乏对'kids' hands'的隐含背景（防孩子拿东西）的说明，专业性不足。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 260,
+    "total_tokens": 819,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 559
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'as they leave'错误地修饰为'进入'的条件，导致'离开时不要让任何人进入'逻辑颠倒，且'关注他们'指代不明，语义严重偏离源文。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'pay attention to people as they leave'被误译为'离开时...关注他们'，时间状语归属错误，且'kids' hands'的强调丢失，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及特殊文化习语，但'孩子的手'在中文中略显生硬，可调整为'孩子的手（别让他们乱拿东西）'以符合目标文化表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配安全提示的语境，'不要让任何人进入'与'离开时'矛盾，且缺乏对'kids' hands'的隐含背景（防孩子拿东西）的说明，专业性不足。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'as they leave'错误地修饰为'进入'的条件，导致'离开时不要让任何人进入'逻辑颠倒，且'关注他们'指代不明，语义严重偏离源文。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'pay attention to people as they leave'被误译为'离开时...关注他们'，时间状语归属错误，且'kids' hands'的强调丢失，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及特殊文化习语，但'孩子的手'在中文中略显生硬，可调整为'孩子的手（别让他们乱拿东西）'以符合目标文化表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配安全提示的语境，'不要让任何人进入'与'离开时'矛盾，且缺乏对'kids' hands'的隐含背景（防孩子拿东西）的说明，专业性不足。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001599,
+ "api_key_env_var": "LLM_API_KEY"
+}

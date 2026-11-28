@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1225",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "32131eabde53c997d0b0b2036b58678339500c600e21362dd10638ea7de87258"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dd6e8255d399267c9a9e38dac38fdd90b367824e9a2ae78a05aa403223616d17",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:15.074+00:00",
+  "response_received_utc": "2026-11-27T22:00:16.257+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:15.074+00:00",
+  "latency_seconds": 1.183,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:15.074+00:00",
+    "received_utc": "2026-11-27T22:00:16.257+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.183,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4d1b89fc-076b-4ee3-b34e-6e9af9d39374",
+   "object": "chat.completion",
+   "created": 1795816815,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重丢失源文信息，关键短语“做好没人去拿”和“冤枉我变自取”被误译，导致语义完全偏离。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语#PRS_ORG#译法不一致（空格问题），译文结构混乱，未能准确传达源文含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未识别或处理任何文化习语，表达不符合目标文化规范，造成理解障碍。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 163,
+    "total_tokens": 743,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重丢失源文信息，关键短语“做好没人去拿”和“冤枉我变自取”被误译，导致语义完全偏离。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语#PRS_ORG#译法不一致（空格问题），译文结构混乱，未能准确传达源文含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未识别或处理任何文化习语，表达不符合目标文化规范，造成理解障碍。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重丢失源文信息，关键短语“做好没人去拿”和“冤枉我变自取”被误译，导致语义完全偏离。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语#PRS_ORG#译法不一致（空格问题），译文结构混乱，未能准确传达源文含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未识别或处理任何文化习语，表达不符合目标文化规范，造成理解障碍。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00085568,
+ "api_key_env_var": "LLM_API_KEY"
+}

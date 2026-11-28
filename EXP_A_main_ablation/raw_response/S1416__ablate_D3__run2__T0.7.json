@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1416",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "20ac8738312d236a509615213efdd62236c8a7edaa3bcfa22af07c1a654fa59a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ac59972b207d9d8ba4f6cc9d12b65d0fff53d63847e3c22489667fad40d8417c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:13:48.457+00:00",
+  "response_received_utc": "2026-11-27T23:13:50.096+00:00",
+  "first_request_sent_utc": "2026-11-27T23:13:48.457+00:00",
+  "latency_seconds": 1.639,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:13:48.457+00:00",
+    "received_utc": "2026-11-27T23:13:50.096+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.639,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c5bc2b99-12f0-4600-b4d2-b563b4613b13",
+   "object": "chat.completion",
+   "created": 1795821228,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将主语'餐厅'误译为'I'，导致语义归属错误，且'不知道'为添加信息，源文无此意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'餐厅'译法错误，整体传达含义偏差大，误译类型为语义角色错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化背景无特殊要求，但译文语言风格基本适配，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确适配源文语境，主语错误使读者误解为说话者不知原因，而非餐厅行为。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 184,
+    "total_tokens": 726,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将主语'餐厅'误译为'I'，导致语义归属错误，且'不知道'为添加信息，源文无此意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'餐厅'译法错误，整体传达含义偏差大，误译类型为语义角色错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化背景无特殊要求，但译文语言风格基本适配，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确适配源文语境，主语错误使读者误解为说话者不知原因，而非餐厅行为。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将主语'餐厅'误译为'I'，导致语义归属错误，且'不知道'为添加信息，源文无此意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'餐厅'译法错误，整体传达含义偏差大，误译类型为语义角色错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化背景无特殊要求，但译文语言风格基本适配，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确适配源文语境，主语错误使读者误解为说话者不知原因，而非餐厅行为。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00090168,
+ "api_key_env_var": "LLM_API_KEY"
+}

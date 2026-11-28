@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0051",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6b0fedfc04a01a47cdcdd8ffb55827bbc92b261bcc9b8368f5d01fbf64c34f9e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c451816c9a30a24a7159c48d2f707bc09556f44525da70714abf2cf9d92ae730",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:06.259+00:00",
+  "response_received_utc": "2026-11-27T21:48:20.115+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:06.259+00:00",
+  "latency_seconds": 13.855,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:06.259+00:00",
+    "received_utc": "2026-11-27T21:48:20.115+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.855,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏（如‘morbidly obese’译为‘病态肥胖’未达临床术语标准；‘deter’重复误译为‘阻止/打扰’，逻辑矛盾；‘put...right at the forefront’直译为‘放在最重要的位置’严重失真，应为‘主动坦诚说明’；末句‘approximately no one’被错译为‘几乎没有人打扰/阻止过’，完全颠倒原意（实为‘几乎无人因此却步’），且动词‘has bothered/deterred’被错误拆解并混淆语态与主谓关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘morbidly obese’‘at the very least’‘right at the forefront’‘approximately no one’均未准确锚定上下文语义；语法层面主谓不一致（‘I have lost... now have’对应中文‘已经减掉...现在皮肤过多’结构松散）、连词逻辑断裂（‘but despite the fact that... it has bothered...’译成因果倒置的流水句）；整体段落未能还原源文自嘲、反讽与意外感的递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘morbidly obese’采用医学术语‘病态肥胖’符合中文医疗语境，但未加简要说明可能影响大众理解；‘I don’t want it to be a secret’译为‘我不希望它成为一个秘密’直白可行，但丧失了英语中坦诚自我披露的文化姿态；未将‘deter’在约会/社交语境中的隐含义（因外貌顾虑而退缩）本地化为更自然的中文表达（如‘打退堂鼓’‘望而却步’），导致文化适配度中等。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"文本属个人叙事型健康话题，需兼顾医学准确性与口语真实感，但译文既未满足临床术语规范（如‘morbid obesity’标准译法应为‘病理性肥胖’或加注），也未体现第一人称叙述的鲜活语气；‘excess skin’译为‘多余的皮肤’生硬，应为‘松弛赘皮’或‘减重后多余皮肤’以契合中文健康传播语境；整体缺乏对目标读者（中国减肥社群/医患沟通场景）的认知预设。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816087,
+   "id": "chatcmpl-0521f711-1363-9df4-8b3a-10bb93bc3993",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 567,
+    "prompt_tokens": 807,
+    "total_tokens": 1374
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏（如‘morbidly obese’译为‘病态肥胖’未达临床术语标准；‘deter’重复误译为‘阻止/打扰’，逻辑矛盾；‘put...right at the forefront’直译为‘放在最重要的位置’严重失真，应为‘主动坦诚说明’；末句‘approximately no one’被错译为‘几乎没有人打扰/阻止过’，完全颠倒原意（实为‘几乎无人因此却步’），且动词‘has bothered/deterred’被错误拆解并混淆语态与主谓关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘morbidly obese’‘at the very least’‘right at the forefront’‘approximately no one’均未准确锚定上下文语义；语法层面主谓不一致（‘I have lost... now have’对应中文‘已经减掉...现在皮肤过多’结构松散）、连词逻辑断裂（‘but despite the fact that... it has bothered...’译成因果倒置的流水句）；整体段落未能还原源文自嘲、反讽与意外感的递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘morbidly obese’采用医学术语‘病态肥胖’符合中文医疗语境，但未加简要说明可能影响大众理解；‘I don’t want it to be a secret’译为‘我不希望它成为一个秘密’直白可行，但丧失了英语中坦诚自我披露的文化姿态；未将‘deter’在约会/社交语境中的隐含义（因外貌顾虑而退缩）本地化为更自然的中文表达（如‘打退堂鼓’‘望而却步’），导致文化适配度中等。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"文本属个人叙事型健康话题，需兼顾医学准确性与口语真实感，但译文既未满足临床术语规范（如‘morbid obesity’标准译法应为‘病理性肥胖’或加注），也未体现第一人称叙述的鲜活语气；‘excess skin’译为‘多余的皮肤’生硬，应为‘松弛赘皮’或‘减重后多余皮肤’以契合中文健康传播语境；整体缺乏对目标读者（中国减肥社群/医患沟通场景）的认知预设。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏（如‘morbidly obese’译为‘病态肥胖’未达临床术语标准；‘deter’重复误译为‘阻止/打扰’，逻辑矛盾；‘put...right at the forefront’直译为‘放在最重要的位置’严重失真，应为‘主动坦诚说明’；末句‘approximately no one’被错译为‘几乎没有人打扰/阻止过’，完全颠倒原意（实为‘几乎无人因此却步’），且动词‘has bothered/deterred’被错误拆解并混淆语态与主谓关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘morbidly obese’‘at the very least’‘right at the forefront’‘approximately no one’均未准确锚定上下文语义；语法层面主谓不一致（‘I have lost... now have’对应中文‘已经减掉...现在皮肤过多’结构松散）、连词逻辑断裂（‘but despite the fact that... it has bothered...’译成因果倒置的流水句）；整体段落未能还原源文自嘲、反讽与意外感的递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘morbidly obese’采用医学术语‘病态肥胖’符合中文医疗语境，但未加简要说明可能影响大众理解；‘I don’t want it to be a secret’译为‘我不希望它成为一个秘密’直白可行，但丧失了英语中坦诚自我披露的文化姿态；未将‘deter’在约会/社交语境中的隐含义（因外貌顾虑而退缩）本地化为更自然的中文表达（如‘打退堂鼓’‘望而却步’），导致文化适配度中等。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"文本属个人叙事型健康话题，需兼顾医学准确性与口语真实感，但译文既未满足临床术语规范（如‘morbid obesity’标准译法应为‘病理性肥胖’或加注），也未体现第一人称叙述的鲜活语气；‘excess skin’译为‘多余的皮肤’生硬，应为‘松弛赘皮’或‘减重后多余皮肤’以契合中文健康传播语境；整体缺乏对目标读者（中国减肥社群/医患沟通场景）的认知预设。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017796,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

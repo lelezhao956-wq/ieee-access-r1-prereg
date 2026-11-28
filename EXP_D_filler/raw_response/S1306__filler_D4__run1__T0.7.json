@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1306",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "60a54cc1d7923af0e98ebb8207793b36efa2e21590a36ec7fa44a3e69924c5d1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bd628c74cdafac5dbfd647917aeb8eb868079969792314719c2f252ad194dba8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:23.857+00:00",
+  "response_received_utc": "2026-11-27T22:44:25.606+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:23.857+00:00",
+  "latency_seconds": 1.749,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:23.857+00:00",
+    "received_utc": "2026-11-27T22:44:25.606+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.749,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "00ded152-7aa1-4174-aa0b-2d780b8c48d1",
+   "object": "chat.completion",
+   "created": 1795819464,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了想早点叫餐的意图，但存在语义错误：'haven't eaten it until 7 o'clock' 意为'直到7点才吃'，与源文'到现在7点还没吃上'相悖，且'叫餐'译为'order food'尚可，但整体时态和否定结构造成语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'叫餐'译为'order food'基本恰当，但'可以早点吃'译为'so I can eat it early'结构正确，然而'haven't eaten it until 7 o'clock'造成误译，语法时态错误导致准确性受损，段落结构清楚但语义传达有偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特定文化习语，'叫餐'译为'order food'在目标文化中可理解，但未体现中文'叫餐'可能指外卖或电话订餐的细微差异，整体跨文化适应尚可，无重大冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文在整体上传达了'想早点叫餐但等到7点还没吃上'的抱怨语气，但关键时间逻辑错误（'haven't eaten until 7'意为7点才吃）与源文'到现在还没吃'矛盾，影响整体一致性。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 343,
+    "total_tokens": 1006,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 151
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了想早点叫餐的意图，但存在语义错误：'haven't eaten it until 7 o'clock' 意为'直到7点才吃'，与源文'到现在7点还没吃上'相悖，且'叫餐'译为'order food'尚可，但整体时态和否定结构造成语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'叫餐'译为'order food'基本恰当，但'可以早点吃'译为'so I can eat it early'结构正确，然而'haven't eaten it until 7 o'clock'造成误译，语法时态错误导致准确性受损，段落结构清楚但语义传达有偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特定文化习语，'叫餐'译为'order food'在目标文化中可理解，但未体现中文'叫餐'可能指外卖或电话订餐的细微差异，整体跨文化适应尚可，无重大冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文在整体上传达了'想早点叫餐但等到7点还没吃上'的抱怨语气，但关键时间逻辑错误（'haven't eaten until 7'意为7点才吃）与源文'到现在还没吃'矛盾，影响整体一致性。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了想早点叫餐的意图，但存在语义错误：'haven't eaten it until 7 o'clock' 意为'直到7点才吃'，与源文'到现在7点还没吃上'相悖，且'叫餐'译为'order food'尚可，但整体时态和否定结构造成语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'叫餐'译为'order food'基本恰当，但'可以早点吃'译为'so I can eat it early'结构正确，然而'haven't eaten it until 7 o'clock'造成误译，语法时态错误导致准确性受损，段落结构清楚但语义传达有偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特定文化习语，'叫餐'译为'order food'在目标文化中可理解，但未体现中文'叫餐'可能指外卖或电话订餐的细微差异，整体跨文化适应尚可，无重大冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文在整体上传达了'想早点叫餐但等到7点还没吃上'的抱怨语气，但关键时间逻辑错误（'haven't eaten until 7'意为7点才吃）与源文'到现在还没吃'矛盾，影响整体一致性。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00153324,
+ "api_key_env_var": "LLM_API_KEY"
+}

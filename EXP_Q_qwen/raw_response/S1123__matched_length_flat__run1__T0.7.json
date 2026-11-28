@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1123",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91db281bc306f1a2027fadf3da8fce676c6859a4ed7007839484a5d861ff28cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "88a03aebb3e3616d78e3f1b25ebd7073ce68d7fc46b2f3ad32c6be39f802baa4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:32.549+00:00",
+  "response_received_utc": "2026-11-27T22:27:42.195+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:32.549+00:00",
+  "latency_seconds": 9.646,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:32.549+00:00",
+    "received_utc": "2026-11-27T22:27:42.195+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.646,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在语义偏差：'sorghum ecology'是生造词，应为'ecologically grown sorghum'或'sorghum from ecological farming'；'fermentation in the cellar'未准确体现'入窖发酵'这一传统白酒工艺特指动作；'aging'笼统，未能对应'出酒陈化'的特定阶段。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑链（原料→酿造→发酵→陈化→效果），句式连贯，主谓宾关系基本合理，仅'brewed with sorghum ecology'等局部搭配不当影响了指令执行精度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"严重弱化白酒文化专有性：'入窖发酵'是固态发酵核心工艺，需体现'pit fermentation'或'fermented in earthen pits'；'陈化'在白酒语境中强调'maturation in ceramic jars or cellars'，而非通用'aging'；'生态酿造'被误译为模糊的'ecology'，丢失中国绿色酿酒理念的文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文置于产品推荐语境下基本可理解，但术语失准（如'liquor'不如'baijiu'专业，'more aromatic'过度简化'更香浓'所含醇厚、绵长等感官维度），削弱了对目标消费者（尤其国际白酒爱好者）的专业说服力。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818453,
+   "id": "chatcmpl-2ecf0e43-78ed-9000-8ff8-be46af5ec106",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 711,
+    "total_tokens": 1089
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在语义偏差：'sorghum ecology'是生造词，应为'ecologically grown sorghum'或'sorghum from ecological farming'；'fermentation in the cellar'未准确体现'入窖发酵'这一传统白酒工艺特指动作；'aging'笼统，未能对应'出酒陈化'的特定阶段。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑链（原料→酿造→发酵→陈化→效果），句式连贯，主谓宾关系基本合理，仅'brewed with sorghum ecology'等局部搭配不当影响了指令执行精度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"严重弱化白酒文化专有性：'入窖发酵'是固态发酵核心工艺，需体现'pit fermentation'或'fermented in earthen pits'；'陈化'在白酒语境中强调'maturation in ceramic jars or cellars'，而非通用'aging'；'生态酿造'被误译为模糊的'ecology'，丢失中国绿色酿酒理念的文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文置于产品推荐语境下基本可理解，但术语失准（如'liquor'不如'baijiu'专业，'more aromatic'过度简化'更香浓'所含醇厚、绵长等感官维度），削弱了对目标消费者（尤其国际白酒爱好者）的专业说服力。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在语义偏差：'sorghum ecology'是生造词，应为'ecologically grown sorghum'或'sorghum from ecological farming'；'fermentation in the cellar'未准确体现'入窖发酵'这一传统白酒工艺特指动作；'aging'笼统，未能对应'出酒陈化'的特定阶段。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑链（原料→酿造→发酵→陈化→效果），句式连贯，主谓宾关系基本合理，仅'brewed with sorghum ecology'等局部搭配不当影响了指令执行精度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"严重弱化白酒文化专有性：'入窖发酵'是固态发酵核心工艺，需体现'pit fermentation'或'fermented in earthen pits'；'陈化'在白酒语境中强调'maturation in ceramic jars or cellars'，而非通用'aging'；'生态酿造'被误译为模糊的'ecology'，丢失中国绿色酿酒理念的文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文置于产品推荐语境下基本可理解，但术语失准（如'liquor'不如'baijiu'专业，'more aromatic'过度简化'更香浓'所含醇厚、绵长等感官维度），削弱了对目标消费者（尤其国际白酒爱好者）的专业说服力。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013248,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

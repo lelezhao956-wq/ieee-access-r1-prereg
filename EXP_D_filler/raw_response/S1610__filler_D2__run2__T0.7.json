@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1610",
+ "condition": "filler_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "96d6b33fa4bba662658a93eda01f5bf29ca37286e1c33ce6a71b2ab70a0f8ff3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b2bc1ca553ff2f7be9b203a16f9c3a888bb4e9c33c3b0b3bef5103a6a21277b5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:28.153+00:00",
+  "response_received_utc": "2026-11-27T22:15:31.103+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:28.153+00:00",
+  "latency_seconds": 2.95,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:28.153+00:00",
+    "received_utc": "2026-11-27T22:15:31.103+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.95,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "25028497-7f44-4c44-8832-4cb4abdb4d90",
+   "object": "chat.completion",
+   "created": 1795817728,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应，但存在明显语义问题：将“国泰民安”音译为“Guotai and Min'an”造成目标读者无法理解，且“greet the victory of the 20th National Congress”误译了“以优异成绩迎接...胜利召开”的隐含意义（应为以优异成绩迎接大会召开，而非迎接胜利）。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体通读后能识别出译文覆盖了源文大部分要点，但局部存在信息丢失和误译，如“国泰民安”处理不当、结尾语义偏差，影响整体准确性。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对“国泰民安”采用拼音直译，未做任何文化适应或解释，目标文化读者无法理解；其他政治习语如“六稳”“六保”虽保留引号但缺乏背景说明，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配政治文献的正式语体，专业术语基本对应，但“国泰民安”的拼音处理破坏语境一致性，且结尾“迎接胜利”不符合目标语言在政治文本中的表达规范。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 295,
+    "total_tokens": 1214,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 151
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应，但存在明显语义问题：将“国泰民安”音译为“Guotai and Min'an”造成目标读者无法理解，且“greet the victory of the 20th National Congress”误译了“以优异成绩迎接...胜利召开”的隐含意义（应为以优异成绩迎接大会召开，而非迎接胜利）。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体通读后能识别出译文覆盖了源文大部分要点，但局部存在信息丢失和误译，如“国泰民安”处理不当、结尾语义偏差，影响整体准确性。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对“国泰民安”采用拼音直译，未做任何文化适应或解释，目标文化读者无法理解；其他政治习语如“六稳”“六保”虽保留引号但缺乏背景说明，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配政治文献的正式语体，专业术语基本对应，但“国泰民安”的拼音处理破坏语境一致性，且结尾“迎接胜利”不符合目标语言在政治文本中的表达规范。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应，但存在明显语义问题：将“国泰民安”音译为“Guotai and Min'an”造成目标读者无法理解，且“greet the victory of the 20th National Congress”误译了“以优异成绩迎接...胜利召开”的隐含意义（应为以优异成绩迎接大会召开，而非迎接胜利）。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体通读后能识别出译文覆盖了源文大部分要点，但局部存在信息丢失和误译，如“国泰民安”处理不当、结尾语义偏差，影响整体准确性。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对“国泰民安”采用拼音直译，未做任何文化适应或解释，目标文化读者无法理解；其他政治习语如“六稳”“六保”虽保留引号但缺乏背景说明，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配政治文献的正式语体，专业术语基本对应，但“国泰民安”的拼音处理破坏语境一致性，且结尾“迎接胜利”不符合目标语言在政治文本中的表达规范。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134636,
+ "api_key_env_var": "LLM_API_KEY"
+}

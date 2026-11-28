@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0661",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a60a0900ba4b3088cbc6fb3b823ef6c1817830275efbaabadd8ce6471c5ec018"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a7e422f1b5342ceca2c8f6e10e88bd89bf9a6bdff42a027b388bb293eb5488de",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:46.292+00:00",
+  "response_received_utc": "2026-11-27T22:20:55.772+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:46.292+00:00",
+  "latency_seconds": 9.48,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:46.292+00:00",
+    "received_utc": "2026-11-27T22:20:55.772+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.479,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：'As it turns out'译为'事实证明'自然贴切；'generally hated by insurance'译为'通常被保险公司所厌恶'虽略带拟人化但符合英语被动语态的常规中译处理，且'insurance'在此语境中合理指代'保险公司'（而非抽象险种），'pretty expensive'译为'相当昂贵'精准对应程度副词与形容词的语义强度。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，未添加、删减或调换成分，主谓宾关系清晰对应，因果逻辑（'because...'）完整保留，无任何误导性重组或解释性增补。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘被...所厌恶’在中文中稍显书面化与文学化，日常医疗/保险语境下更惯用‘不受欢迎’‘不愿承保’或‘抵制’等表述；但该译法未造成文化误解或冒犯，属可接受的风格选择，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定在医疗/保险专业语境中，'procedure'译为'程序'虽偏技术中性，但在上下文中明确指代某项临床或理赔操作，与‘保险公司’‘昂贵’形成合理语义场，无需额外语境即可理解其行业指向。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818047,
+   "id": "chatcmpl-d5dd8391-0a07-93c1-974f-f09f80a87185",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 370,
+    "prompt_tokens": 681,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：'As it turns out'译为'事实证明'自然贴切；'generally hated by insurance'译为'通常被保险公司所厌恶'虽略带拟人化但符合英语被动语态的常规中译处理，且'insurance'在此语境中合理指代'保险公司'（而非抽象险种），'pretty expensive'译为'相当昂贵'精准对应程度副词与形容词的语义强度。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，未添加、删减或调换成分，主谓宾关系清晰对应，因果逻辑（'because...'）完整保留，无任何误导性重组或解释性增补。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘被...所厌恶’在中文中稍显书面化与文学化，日常医疗/保险语境下更惯用‘不受欢迎’‘不愿承保’或‘抵制’等表述；但该译法未造成文化误解或冒犯，属可接受的风格选择，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定在医疗/保险专业语境中，'procedure'译为'程序'虽偏技术中性，但在上下文中明确指代某项临床或理赔操作，与‘保险公司’‘昂贵’形成合理语义场，无需额外语境即可理解其行业指向。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：'As it turns out'译为'事实证明'自然贴切；'generally hated by insurance'译为'通常被保险公司所厌恶'虽略带拟人化但符合英语被动语态的常规中译处理，且'insurance'在此语境中合理指代'保险公司'（而非抽象险种），'pretty expensive'译为'相当昂贵'精准对应程度副词与形容词的语义强度。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，未添加、删减或调换成分，主谓宾关系清晰对应，因果逻辑（'because...'）完整保留，无任何误导性重组或解释性增补。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘被...所厌恶’在中文中稍显书面化与文学化，日常医疗/保险语境下更惯用‘不受欢迎’‘不愿承保’或‘抵制’等表述；但该译法未造成文化误解或冒犯，属可接受的风格选择，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定在医疗/保险专业语境中，'procedure'译为'程序'虽偏技术中性，但在上下文中明确指代某项临床或理赔操作，与‘保险公司’‘昂贵’形成合理语义场，无需额外语境即可理解其行业指向。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012848,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

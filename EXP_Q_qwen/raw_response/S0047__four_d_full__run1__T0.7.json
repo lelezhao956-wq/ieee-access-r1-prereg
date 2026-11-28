@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0047",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9f77c94a3de7a8c2a4bf9d17037bb30a91266409ed6ebc7aad328a32c72f9205"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6991de8e761db60e8c2b680d59c198228ce45355c50d11cd8b69d8cc11bd8db0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:50.220+00:00",
+  "response_received_utc": "2026-11-27T21:39:00.638+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:50.220+00:00",
+  "latency_seconds": 10.418,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:50.220+00:00",
+    "received_utc": "2026-11-27T21:39:00.638+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.418,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在术语误译（'boards'译为'板块'而非更准确的'长板/滑板'，'sector 9s'直译为'9号板块'丧失品牌与品类指涉；'I'm not hating'文化负载表达被字面直译为'我并不讨厌'，弱化了源文轻松调侃、积极认同的语用含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语未加注或适配（如Sector 9、Loaded Tan Tien为知名长板品牌，应保留原文+简要说明或采用通用译名；语法结构虽通顺，但‘我两者都有’略显生硬，未能还原口语中自然停顿与语气节奏。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理亚文化语境：'I'm not hating'是美式街头/滑板文化中典型反讽式肯定表达，等效于‘超爱’‘毫无槽点’，直译为‘不讨厌’严重负向偏移；品牌名未做本地化认知锚定（如未提示‘Sector 9’是高端长板品牌），目标读者难以识别其市场定位与价值暗示。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全忽视滑板运动专业语境——'boards'在该领域专指‘长板（longboard）’，非泛义‘板块’；缺少对‘mass market’在滑板圈层中隐含‘入门级/高性价比’而非贬义‘低端’的语境阐释；整体风格未匹配中文滑板社群惯用的鲜活、带梗、略带戏谑的表达规范。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815531,
+   "id": "chatcmpl-3ebec767-f72b-9cbf-a754-9884436761c4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 731,
+    "total_tokens": 1143
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在术语误译（'boards'译为'板块'而非更准确的'长板/滑板'，'sector 9s'直译为'9号板块'丧失品牌与品类指涉；'I'm not hating'文化负载表达被字面直译为'我并不讨厌'，弱化了源文轻松调侃、积极认同的语用含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语未加注或适配（如Sector 9、Loaded Tan Tien为知名长板品牌，应保留原文+简要说明或采用通用译名；语法结构虽通顺，但‘我两者都有’略显生硬，未能还原口语中自然停顿与语气节奏。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理亚文化语境：'I'm not hating'是美式街头/滑板文化中典型反讽式肯定表达，等效于‘超爱’‘毫无槽点’，直译为‘不讨厌’严重负向偏移；品牌名未做本地化认知锚定（如未提示‘Sector 9’是高端长板品牌），目标读者难以识别其市场定位与价值暗示。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全忽视滑板运动专业语境——'boards'在该领域专指‘长板（longboard）’，非泛义‘板块’；缺少对‘mass market’在滑板圈层中隐含‘入门级/高性价比’而非贬义‘低端’的语境阐释；整体风格未匹配中文滑板社群惯用的鲜活、带梗、略带戏谑的表达规范。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在术语误译（'boards'译为'板块'而非更准确的'长板/滑板'，'sector 9s'直译为'9号板块'丧失品牌与品类指涉；'I'm not hating'文化负载表达被字面直译为'我并不讨厌'，弱化了源文轻松调侃、积极认同的语用含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语未加注或适配（如Sector 9、Loaded Tan Tien为知名长板品牌，应保留原文+简要说明或采用通用译名；语法结构虽通顺，但‘我两者都有’略显生硬，未能还原口语中自然停顿与语气节奏。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理亚文化语境：'I'm not hating'是美式街头/滑板文化中典型反讽式肯定表达，等效于‘超爱’‘毫无槽点’，直译为‘不讨厌’严重负向偏移；品牌名未做本地化认知锚定（如未提示‘Sector 9’是高端长板品牌），目标读者难以识别其市场定位与价值暗示。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全忽视滑板运动专业语境——'boards'在该领域专指‘长板（longboard）’，非泛义‘板块’；缺少对‘mass market’在滑板圈层中隐含‘入门级/高性价比’而非贬义‘低端’的语境阐释；整体风格未匹配中文滑板社群惯用的鲜活、带梗、略带戏谑的表达规范。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014088,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

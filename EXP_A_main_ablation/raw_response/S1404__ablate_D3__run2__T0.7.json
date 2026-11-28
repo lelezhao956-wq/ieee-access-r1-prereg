@@ -1,0 +1,104 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1404",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "772c34c1d5701815e26f2b5fc8c7944102cbe4500e979ea9107729fe0c669697"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2ff7536dd3c9deeb0f3b20790d33de70c579cab3543b79c038815e9c9d841840",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:22.443+00:00",
+  "response_received_utc": "2026-11-27T22:03:25.881+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:22.443+00:00",
+  "latency_seconds": 3.438,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:22.443+00:00",
+    "received_utc": "2026-11-27T22:03:25.881+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.438,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "96cb2a28-0e95-4e1b-90bd-9ddccc3b899f",
+   "object": "chat.completion",
+   "created": 1795817002,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'检查井混凝土模块生产加工设备'与'郑州井壁砖模块设备'两个并列成分错误拼接，丢失了源文'……设备郑州……设备'的并列/所属关系，且'井壁砖模块设备'译为'shaft lining brick module equipment'虽可理解，但整体语义结构混乱，'的特点及优势'仅对应末尾'Characteristics and Advantages'，造成信息归属不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'检查井'译为'inspection well'尚可，'井壁砖'译为'shaft lining brick'基本对应，但译文未区分两个设备名称的并列关系，语法上形成长串名词堆叠，语义传达不准确，段落结构未能清楚呈现源文的并列标题结构。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专业术语基本采用直译，未涉及明显文化障碍，但'郑州'作为地名保留、'井壁砖'等建筑术语的译法在目标专业语境中可接受，本地化风格适配一般。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配工业设备标题背景，但名词堆叠和并列关系缺失导致专业读者难以准确理解两个设备名称的界限，未满足专业领域标题应清晰区分并列成分的语境要求。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 322,
+    "total_tokens": 882,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 560
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'检查井混凝土模块生产加工设备'与'郑州井壁砖模块设备'两个并列成分错误拼接，丢失了源文'……设备郑州……设备'的并列/所属关系，且'井壁砖模块设备'译为'shaft lining brick module equipment'虽可理解，但整体语义结构混乱，'的特点及优势'仅对应末尾'Characteristics and Advantages'，造成信息归属不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'检查井'译为'inspection well'尚可，'井壁砖'译为'shaft lining brick'基本对应，但译文未区分两个设备名称的并列关系，语法上形成长串名词堆叠，语义传达不准确，段落结构未能清楚呈现源文的并列标题结构。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专业术语基本采用直译，未涉及明显文化障碍，但'郑州'作为地名保留、'井壁砖'等建筑术语的译法在目标专业语境中可接受，本地化风格适配一般。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配工业设备标题背景，但名词堆叠和并列关系缺失导致专业读者难以准确理解两个设备名称的界限，未满足专业领域标题应清晰区分并列成分的语境要求。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'检查井混凝土模块生产加工设备'与'郑州井壁砖模块设备'两个并列成分错误拼接，丢失了源文'……设备郑州……设备'的并列/所属关系，且'井壁砖模块设备'译为'shaft lining brick module equipment'虽可理解，但整体语义结构混乱，'的特点及优势'仅对应末尾'Characteristics and Advantages'，造成信息归属不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'检查井'译为'inspection well'尚可，'井壁砖'译为'shaft lining brick'基本对应，但译文未区分两个设备名称的并列关系，语法上形成长串名词堆叠，语义传达不准确，段落结构未能清楚呈现源文的并列标题结构。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专业术语基本采用直译，未涉及明显文化障碍，但'郑州'作为地名保留、'井壁砖'等建筑术语的译法在目标专业语境中可接受，本地化风格适配一般。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配工业设备标题背景，但名词堆叠和并列关系缺失导致专业读者难以准确理解两个设备名称的界限，未满足专业领域标题应清晰区分并列成分的语境要求。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001848,
+ "api_key_env_var": "LLM_API_KEY"
+}

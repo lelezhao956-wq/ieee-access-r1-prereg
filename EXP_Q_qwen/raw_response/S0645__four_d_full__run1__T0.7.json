@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0645",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5c51df954126c348e81da79cf6652e92e795fb2d1c2616fb6130b0d9834968f5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d04a93663b93b6350e0dcfd7a59094631b21a836e82e8a174dc14419bb51dc54",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:22.563+00:00",
+  "response_received_utc": "2026-11-27T21:49:32.116+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:22.563+00:00",
+  "latency_seconds": 9.553,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:22.563+00:00",
+    "received_utc": "2026-11-27T21:49:32.116+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.553,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"‘release this chat’被直译为‘发布此聊天’，严重误译；在客服/质检语境中，‘release’实指‘结束会话’或‘终止当前对话流程’（如转交质检、归档、关闭会话），而非信息意义上的‘发布’；‘for quality purposes’译为‘为了质量的目的’生硬冗余，应简化为‘为保障服务质量’或‘出于质检需要’\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘release’未结合上下文识别为行业惯用语（意为‘结束/移交会话’），导致核心动作误译；语法结构虽通顺，但准确性受损；段落逻辑清晰但语义锚点偏移，未体现‘时限性预警’的委婉劝导语气\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文客服场景中‘将不得不……’符合礼貌性施压表达规范，保留了源文的温和强制语气；虽‘发布’属错误映射，但整体句式（条件句+后果）契合中文用户对系统提示的预期认知，无文化抵触\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配客服/智能对话系统的专业语境：‘release this chat’是典型工单/会话生命周期术语，标准中译应为‘结束本次会话’‘关闭当前对话’或‘移交质检’；译文缺乏领域常识支撑，易引发用户误解（以为要公开聊天记录）\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816163,
+   "id": "chatcmpl-d599e1c2-e6e2-99de-888d-f2ad80620c02",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 719,
+    "total_tokens": 1091
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"‘release this chat’被直译为‘发布此聊天’，严重误译；在客服/质检语境中，‘release’实指‘结束会话’或‘终止当前对话流程’（如转交质检、归档、关闭会话），而非信息意义上的‘发布’；‘for quality purposes’译为‘为了质量的目的’生硬冗余，应简化为‘为保障服务质量’或‘出于质检需要’\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘release’未结合上下文识别为行业惯用语（意为‘结束/移交会话’），导致核心动作误译；语法结构虽通顺，但准确性受损；段落逻辑清晰但语义锚点偏移，未体现‘时限性预警’的委婉劝导语气\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文客服场景中‘将不得不……’符合礼貌性施压表达规范，保留了源文的温和强制语气；虽‘发布’属错误映射，但整体句式（条件句+后果）契合中文用户对系统提示的预期认知，无文化抵触\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配客服/智能对话系统的专业语境：‘release this chat’是典型工单/会话生命周期术语，标准中译应为‘结束本次会话’‘关闭当前对话’或‘移交质检’；译文缺乏领域常识支撑，易引发用户误解（以为要公开聊天记录）\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"‘release this chat’被直译为‘发布此聊天’，严重误译；在客服/质检语境中，‘release’实指‘结束会话’或‘终止当前对话流程’（如转交质检、归档、关闭会话），而非信息意义上的‘发布’；‘for quality purposes’译为‘为了质量的目的’生硬冗余，应简化为‘为保障服务质量’或‘出于质检需要’\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘release’未结合上下文识别为行业惯用语（意为‘结束/移交会话’），导致核心动作误译；语法结构虽通顺，但准确性受损；段落逻辑清晰但语义锚点偏移，未体现‘时限性预警’的委婉劝导语气\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文客服场景中‘将不得不……’符合礼貌性施压表达规范，保留了源文的温和强制语气；虽‘发布’属错误映射，但整体句式（条件句+后果）契合中文用户对系统提示的预期认知，无文化抵触\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配客服/智能对话系统的专业语境：‘release this chat’是典型工单/会话生命周期术语，标准中译应为‘结束本次会话’‘关闭当前对话’或‘移交质检’；译文缺乏领域常识支撑，易引发用户误解（以为要公开聊天记录）\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013192,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

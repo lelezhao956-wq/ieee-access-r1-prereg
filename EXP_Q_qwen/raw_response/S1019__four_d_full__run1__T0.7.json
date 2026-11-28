@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1019",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f240128dc5d0ede286c5293daf80ff1891492030c72152adf67e48e151fc36c0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "661953fbd957662437a1973d3a271b04e48bc590b5314b8e75b21a2f414d6ea1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:17.697+00:00",
+  "response_received_utc": "2026-11-27T22:13:28.894+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:17.697+00:00",
+  "latency_seconds": 11.197,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:17.697+00:00",
+    "received_utc": "2026-11-27T22:13:28.894+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.197,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重误译（如'flat sex'应为'neutral nature'，'shengjin'未译为'stimulating fluid production'或'promoting salivation'，'beauty, rejuvenating the skin'将两个中文动宾结构错误处理为名词并列），语义遗漏（如'和血'被简化为'blood'而丢失'harmonizing blood'的中医内涵），且'lung fever cough'等表述违背西医病理命名习惯，造成歧义\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语翻译未按中医英语规范处理（如'归...经'译为'attribution to...meridians'不专业，应为'enters the...meridians'），句式结构混乱（分号滥用、主谓不一致、大小写随意），逻辑层次未对应源文的'功效—主治—适用人群'三段式结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对'阴虚火旺''参茸'等文化限定概念做目标语文化适配（如未解释'ginseng and deer antler'的温热属性及与白木耳的寒凉互补关系），直译'beauty, rejuvenating the skin'暴露文化本位主义，未采用西方草药学常用框架（如'adaptogenic', 'moistening', 'yin-tonifying'）进行功能映射\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不符中医药国际传播的专业语境要求：未使用WHO-ICD或ICH-GCP认可的术语体系，'strengthening sperm'等表述违反医学英语伦理规范（应为'enhancing essence/jing'或'augmenting reproductive vitality'），缺乏必要注释以支撑非中文读者理解'益胃''和血'等功能动词的机制内涵\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817598,
+   "id": "chatcmpl-228d5e2f-f5f1-9337-b357-1a364e360c71",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 931,
+    "total_tokens": 1376
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重误译（如'flat sex'应为'neutral nature'，'shengjin'未译为'stimulating fluid production'或'promoting salivation'，'beauty, rejuvenating the skin'将两个中文动宾结构错误处理为名词并列），语义遗漏（如'和血'被简化为'blood'而丢失'harmonizing blood'的中医内涵），且'lung fever cough'等表述违背西医病理命名习惯，造成歧义\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语翻译未按中医英语规范处理（如'归...经'译为'attribution to...meridians'不专业，应为'enters the...meridians'），句式结构混乱（分号滥用、主谓不一致、大小写随意），逻辑层次未对应源文的'功效—主治—适用人群'三段式结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对'阴虚火旺''参茸'等文化限定概念做目标语文化适配（如未解释'ginseng and deer antler'的温热属性及与白木耳的寒凉互补关系），直译'beauty, rejuvenating the skin'暴露文化本位主义，未采用西方草药学常用框架（如'adaptogenic', 'moistening', 'yin-tonifying'）进行功能映射\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不符中医药国际传播的专业语境要求：未使用WHO-ICD或ICH-GCP认可的术语体系，'strengthening sperm'等表述违反医学英语伦理规范（应为'enhancing essence/jing'或'augmenting reproductive vitality'），缺乏必要注释以支撑非中文读者理解'益胃''和血'等功能动词的机制内涵\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重误译（如'flat sex'应为'neutral nature'，'shengjin'未译为'stimulating fluid production'或'promoting salivation'，'beauty, rejuvenating the skin'将两个中文动宾结构错误处理为名词并列），语义遗漏（如'和血'被简化为'blood'而丢失'harmonizing blood'的中医内涵），且'lung fever cough'等表述违背西医病理命名习惯，造成歧义\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语翻译未按中医英语规范处理（如'归...经'译为'attribution to...meridians'不专业，应为'enters the...meridians'），句式结构混乱（分号滥用、主谓不一致、大小写随意），逻辑层次未对应源文的'功效—主治—适用人群'三段式结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对'阴虚火旺''参茸'等文化限定概念做目标语文化适配（如未解释'ginseng and deer antler'的温热属性及与白木耳的寒凉互补关系），直译'beauty, rejuvenating the skin'暴露文化本位主义，未采用西方草药学常用框架（如'adaptogenic', 'moistening', 'yin-tonifying'）进行功能映射\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不符中医药国际传播的专业语境要求：未使用WHO-ICD或ICH-GCP认可的术语体系，'strengthening sperm'等表述违反医学英语伦理规范（应为'enhancing essence/jing'或'augmenting reproductive vitality'），缺乏必要注释以支撑非中文读者理解'益胃''和血'等功能动词的机制内涵\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016348,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

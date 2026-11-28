@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1444",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "52e53df2ba68bf67c566d494fe0885fce4d78e723d60bee5563a3ea27985b4cf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f3badce213da92a18febba7c43f4cdb0298af5a5eb41ef20466ab149ea6ac49f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:46.521+00:00",
+  "response_received_utc": "2026-11-27T22:34:47.937+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:46.521+00:00",
+  "latency_seconds": 1.416,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:46.521+00:00",
+    "received_utc": "2026-11-27T22:34:47.937+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.416,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c9a5276d-6213-4a0f-a19e-70efb6845165",
+   "object": "chat.completion",
+   "created": 1795818886,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐词对应，但未处理中文无标点长句导致的语义断裂，'检查井'直译为Inspection well不符合工程术语惯例，且'井壁砖模块设备'结构歧义未消解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文按源文顺序直译，未按目标语专业文本习惯调整语序或添加标点，但整体信息流向尚可理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文工程领域特有表述（如'检查井''井壁砖模块'）进行目标文化下的术语适配，直译导致目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'检查井'应为manhole），且未提供任何背景信息帮助目标读者理解设备用途，不符合工程技术文本的语境要求。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 238,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 553
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐词对应，但未处理中文无标点长句导致的语义断裂，'检查井'直译为Inspection well不符合工程术语惯例，且'井壁砖模块设备'结构歧义未消解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文按源文顺序直译，未按目标语专业文本习惯调整语序或添加标点，但整体信息流向尚可理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文工程领域特有表述（如'检查井''井壁砖模块'）进行目标文化下的术语适配，直译导致目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'检查井'应为manhole），且未提供任何背景信息帮助目标读者理解设备用途，不符合工程技术文本的语境要求。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐词对应，但未处理中文无标点长句导致的语义断裂，'检查井'直译为Inspection well不符合工程术语惯例，且'井壁砖模块设备'结构歧义未消解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文按源文顺序直译，未按目标语专业文本习惯调整语序或添加标点，但整体信息流向尚可理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文工程领域特有表述（如'检查井''井壁砖模块'）进行目标文化下的术语适配，直译导致目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'检查井'应为manhole），且未提供任何背景信息帮助目标读者理解设备用途，不符合工程技术文本的语境要求。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001505,
+ "api_key_env_var": "LLM_API_KEY"
+}

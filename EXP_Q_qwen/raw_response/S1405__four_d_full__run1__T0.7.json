@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1405",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8e50745691a9781839b44a7599d7c5cac47266a66df374b2803258cde6e0533d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "86c29fef9368d15e3d0f38764d67882e69e7e41d100a29c1cb10cde56b9dce26",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:55.745+00:00",
+  "response_received_utc": "2026-11-27T22:02:10.497+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:55.745+00:00",
+  "latency_seconds": 14.752,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:55.745+00:00",
+    "received_utc": "2026-11-27T22:02:10.497+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.752,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'缺芯'被直译为'lack of core'，完全丢失'chip shortage'的技术语义；'车企停产'误译为'suspension of production of car companies'（语法错误且语义模糊），应为'automakers halting production'；'手机涨价'译为'price increase of mobile phones'生硬且不符合英语惯用表达；'深受其害'过度强化为'suffered greatly'，偏离原文中性客观语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'缺芯'未作技术语境校准，误译暴露术语处理失败；句式结构机械对应中文流水句，未按英语逻辑重组（如将并列因果关系简化为冗长and连接）；语法层面存在定语误置（'suspension of production of car companies'歧义为公司自身停产而非产线停工）、名词化过度（'price increase of mobile phones'）等问题；整体一致性差，从词汇到句法均未体现专业科技报道语域要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'缺芯'是中文科技媒体高频缩略语，需转化为英语读者熟知的'chip shortage'或'semiconductor shortage'，而'lack of core'构成文化误读（暗示'缺乏核心/灵魂'等抽象概念），未适配英语技术传播语境；'车企'译为'car companies'虽可懂但不专业（应为'automakers'或'OEMs'），未考虑目标文化中汽车产业术语惯例；全句缺乏对全球芯片危机背景（如台积电产能、地缘政治）的隐含共识锚定，导致文化信息断层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配半导体行业专业语境——'缺芯'必须译为'chip shortage'以匹配IEEE、Reuters等权威信源表述；语言风格偏向字面翻译而非英语科技新闻惯用的简洁主动语态（如应改为'Automakers have halted production and smartphone prices have surged...'）；未通过术语统一（如全篇使用chips而非cores）、逻辑显化（添加'global semiconductor shortage'作为主语）等方式保障领域内语义连贯；完全缺失对目标读者（国际产业读者）所需背景认知的关照。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816916,
+   "id": "chatcmpl-b7dc753d-a9eb-9b77-b409-8f450683a998",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 551,
+    "prompt_tokens": 754,
+    "total_tokens": 1305
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'缺芯'被直译为'lack of core'，完全丢失'chip shortage'的技术语义；'车企停产'误译为'suspension of production of car companies'（语法错误且语义模糊），应为'automakers halting production'；'手机涨价'译为'price increase of mobile phones'生硬且不符合英语惯用表达；'深受其害'过度强化为'suffered greatly'，偏离原文中性客观语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'缺芯'未作技术语境校准，误译暴露术语处理失败；句式结构机械对应中文流水句，未按英语逻辑重组（如将并列因果关系简化为冗长and连接）；语法层面存在定语误置（'suspension of production of car companies'歧义为公司自身停产而非产线停工）、名词化过度（'price increase of mobile phones'）等问题；整体一致性差，从词汇到句法均未体现专业科技报道语域要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'缺芯'是中文科技媒体高频缩略语，需转化为英语读者熟知的'chip shortage'或'semiconductor shortage'，而'lack of core'构成文化误读（暗示'缺乏核心/灵魂'等抽象概念），未适配英语技术传播语境；'车企'译为'car companies'虽可懂但不专业（应为'automakers'或'OEMs'），未考虑目标文化中汽车产业术语惯例；全句缺乏对全球芯片危机背景（如台积电产能、地缘政治）的隐含共识锚定，导致文化信息断层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配半导体行业专业语境——'缺芯'必须译为'chip shortage'以匹配IEEE、Reuters等权威信源表述；语言风格偏向字面翻译而非英语科技新闻惯用的简洁主动语态（如应改为'Automakers have halted production and smartphone prices have surged...'）；未通过术语统一（如全篇使用chips而非cores）、逻辑显化（添加'global semiconductor shortage'作为主语）等方式保障领域内语义连贯；完全缺失对目标读者（国际产业读者）所需背景认知的关照。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'缺芯'被直译为'lack of core'，完全丢失'chip shortage'的技术语义；'车企停产'误译为'suspension of production of car companies'（语法错误且语义模糊），应为'automakers halting production'；'手机涨价'译为'price increase of mobile phones'生硬且不符合英语惯用表达；'深受其害'过度强化为'suffered greatly'，偏离原文中性客观语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'缺芯'未作技术语境校准，误译暴露术语处理失败；句式结构机械对应中文流水句，未按英语逻辑重组（如将并列因果关系简化为冗长and连接）；语法层面存在定语误置（'suspension of production of car companies'歧义为公司自身停产而非产线停工）、名词化过度（'price increase of mobile phones'）等问题；整体一致性差，从词汇到句法均未体现专业科技报道语域要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'缺芯'是中文科技媒体高频缩略语，需转化为英语读者熟知的'chip shortage'或'semiconductor shortage'，而'lack of core'构成文化误读（暗示'缺乏核心/灵魂'等抽象概念），未适配英语技术传播语境；'车企'译为'car companies'虽可懂但不专业（应为'automakers'或'OEMs'），未考虑目标文化中汽车产业术语惯例；全句缺乏对全球芯片危机背景（如台积电产能、地缘政治）的隐含共识锚定，导致文化信息断层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配半导体行业专业语境——'缺芯'必须译为'chip shortage'以匹配IEEE、Reuters等权威信源表述；语言风格偏向字面翻译而非英语科技新闻惯用的简洁主动语态（如应改为'Automakers have halted production and smartphone prices have surged...'）；未通过术语统一（如全篇使用chips而非cores）、逻辑显化（添加'global semiconductor shortage'作为主语）等方式保障领域内语义连贯；完全缺失对目标读者（国际产业读者）所需背景认知的关照。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017052,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

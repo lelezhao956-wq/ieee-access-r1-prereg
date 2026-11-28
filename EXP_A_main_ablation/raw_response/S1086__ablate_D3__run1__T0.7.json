@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1086",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "77e1c2d9e05099119e5c511e2606fa3b4a6f9aac36c361ba881ef9ab0c8160d0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b043ead32db9b35533157f6d71d86fb32d8005df4567f466361c807bd912a0e3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:53:00.940+00:00",
+  "response_received_utc": "2026-11-27T22:53:03.451+00:00",
+  "first_request_sent_utc": "2026-11-27T22:53:00.940+00:00",
+  "latency_seconds": 2.512,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:53:00.940+00:00",
+    "received_utc": "2026-11-27T22:53:03.451+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.512,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a6d91cc7-696d-40ba-afd1-6fab72ddfd5b",
+   "object": "chat.completion",
+   "created": 1795819981,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处误译和表达不清，如“音体美学科”译为“music, sports and beauty”不准确，“校园文化能力”译为“campus culture”丢失“能力”含义，“一专多能”译为“multi-talented”不够精确，且“so that they master”结构导致句子不完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“音体美”处理不当，“一专多能”未准确体现“一专”与“多能”的层次，语法结构存在碎片化问题（如“Through training, so that...”），影响语义清晰度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对“音体美”等中国教育语境下的缩略术语进行适当解释或转换，目标读者可能难以理解其具体所指，文化背景信息提供不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配教育政策文本的正式风格不足，部分表达生硬（如“campus culture and self-development capabilities”并列不当），专业性和连贯性有待提升。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 669,
+    "completion_tokens": 310,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 413
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处误译和表达不清，如“音体美学科”译为“music, sports and beauty”不准确，“校园文化能力”译为“campus culture”丢失“能力”含义，“一专多能”译为“multi-talented”不够精确，且“so that they master”结构导致句子不完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“音体美”处理不当，“一专多能”未准确体现“一专”与“多能”的层次，语法结构存在碎片化问题（如“Through training, so that...”），影响语义清晰度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对“音体美”等中国教育语境下的缩略术语进行适当解释或转换，目标读者可能难以理解其具体所指，文化背景信息提供不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配教育政策文本的正式风格不足，部分表达生硬（如“campus culture and self-development capabilities”并列不当），专业性和连贯性有待提升。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处误译和表达不清，如“音体美学科”译为“music, sports and beauty”不准确，“校园文化能力”译为“campus culture”丢失“能力”含义，“一专多能”译为“multi-talented”不够精确，且“so that they master”结构导致句子不完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“音体美”处理不当，“一专多能”未准确体现“一专”与“多能”的层次，语法结构存在碎片化问题（如“Through training, so that...”），影响语义清晰度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对“音体美”等中国教育语境下的缩略术语进行适当解释或转换，目标读者可能难以理解其具体所指，文化背景信息提供不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配教育政策文本的正式风格不足，部分表达生硬（如“campus culture and self-development capabilities”并列不当），专业性和连贯性有待提升。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00165812,
+ "api_key_env_var": "LLM_API_KEY"
+}

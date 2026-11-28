@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1185",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4f50816b61714f92e7f93b5d7b90d540d4c8a532a2dd1da5fcd4684a24404e12"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ea6f5d6ceb6f4f5288f44314a188e82accf6f6a86503ba8d482f8f623628e45b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:02.602+00:00",
+  "response_received_utc": "2026-11-27T22:52:04.845+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:02.602+00:00",
+  "latency_seconds": 2.243,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:02.602+00:00",
+    "received_utc": "2026-11-27T22:52:04.845+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.243,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b850f085-a2c6-4528-8bfe-bfd835541ed9",
+   "object": "chat.completion",
+   "created": 1795819922,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应但存在多处语义错误：'not sell at a price' 误译了'卖不上价钱'（应为 sell cheap），'is not fragrant?' 直译了'不香吗？'导致反问语气和隐含意义完全丢失，'500、600就很好了'的货币单位未明确，整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按目标语言规范组织，'spend a similar price'搭配不当，'new rackets 500, 600 is very good'语法混乱（主谓不一致、缺少货币单位），'is not fragrant?'造成严重歧义，不符合英语表达习惯。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'不香吗？'是中文网络流行语，直译为'is not fragrant?'在目标文化中完全无法理解，未做任何文化适应；'千元拍'的货币文化背景也未说明，跨文化传达失败。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语口语建议类文本的语言风格，专业术语（球拍品牌、价格）处理生硬，缺少必要的背景信息（如人民币单位），前后表达不一致，难以帮助目标读者理解源文细节。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 647,
+    "completion_tokens": 310,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 135
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应但存在多处语义错误：'not sell at a price' 误译了'卖不上价钱'（应为 sell cheap），'is not fragrant?' 直译了'不香吗？'导致反问语气和隐含意义完全丢失，'500、600就很好了'的货币单位未明确，整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按目标语言规范组织，'spend a similar price'搭配不当，'new rackets 500, 600 is very good'语法混乱（主谓不一致、缺少货币单位），'is not fragrant?'造成严重歧义，不符合英语表达习惯。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'不香吗？'是中文网络流行语，直译为'is not fragrant?'在目标文化中完全无法理解，未做任何文化适应；'千元拍'的货币文化背景也未说明，跨文化传达失败。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语口语建议类文本的语言风格，专业术语（球拍品牌、价格）处理生硬，缺少必要的背景信息（如人民币单位），前后表达不一致，难以帮助目标读者理解源文细节。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应但存在多处语义错误：'not sell at a price' 误译了'卖不上价钱'（应为 sell cheap），'is not fragrant?' 直译了'不香吗？'导致反问语气和隐含意义完全丢失，'500、600就很好了'的货币单位未明确，整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按目标语言规范组织，'spend a similar price'搭配不当，'new rackets 500, 600 is very good'语法混乱（主谓不一致、缺少货币单位），'is not fragrant?'造成严重歧义，不符合英语表达习惯。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'不香吗？'是中文网络流行语，直译为'is not fragrant?'在目标文化中完全无法理解，未做任何文化适应；'千元拍'的货币文化背景也未说明，跨文化传达失败。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语口语建议类文本的语言风格，专业术语（球拍品牌、价格）处理生硬，缺少必要的背景信息（如人民币单位），前后表达不一致，难以帮助目标读者理解源文细节。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138524,
+ "api_key_env_var": "LLM_API_KEY"
+}

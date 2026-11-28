@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0603",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "354dabc347f16a7a3b46faeda78e1132d04da026a74076572fcf62e448b8007f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c34ac4e3f4b398457c661c6edeb92d1367ef79790560e069a2a78e0ea63e51a0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:53.771+00:00",
+  "response_received_utc": "2026-11-27T22:16:01.879+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:53.771+00:00",
+  "latency_seconds": 8.108,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:53.771+00:00",
+    "received_utc": "2026-11-27T22:16:01.879+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.108,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全偏离源文语义，源文是轻松调侃的语气标记（‘With that out of the way >.<...’），表示某事已解决/略过，而译文凭空添加人物（小护士）、情绪（气呼呼）和动作（快步离开），无任何对应依据。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未响应源文的语用功能——即作为话轮过渡、轻微自嘲或缓解气氛的元话语标记，反而虚构完整叙事场景，彻底错置提示意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"源文中的颜文字‘>。<’是日式网络表达中常见的无奈/害羞/松一口气的微妙情态符号，译文不仅未保留该文化负载特征，还替换成中式具象化行为描写，造成文化意象彻底错配。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"源文孤立短句明显为对话或叙述流中的语气缓冲成分，需依附上下文保持轻量性和功能性；译文却将其扩写为有主语、谓语、状语的完整事件句，严重脱离原文语境重量与功能定位。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817754,
+   "id": "chatcmpl-be6be540-7ca4-92b9-8984-7dba4b26fd06",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 670,
+    "total_tokens": 976
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全偏离源文语义，源文是轻松调侃的语气标记（‘With that out of the way >.<...’），表示某事已解决/略过，而译文凭空添加人物（小护士）、情绪（气呼呼）和动作（快步离开），无任何对应依据。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未响应源文的语用功能——即作为话轮过渡、轻微自嘲或缓解气氛的元话语标记，反而虚构完整叙事场景，彻底错置提示意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"源文中的颜文字‘>。<’是日式网络表达中常见的无奈/害羞/松一口气的微妙情态符号，译文不仅未保留该文化负载特征，还替换成中式具象化行为描写，造成文化意象彻底错配。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"源文孤立短句明显为对话或叙述流中的语气缓冲成分，需依附上下文保持轻量性和功能性；译文却将其扩写为有主语、谓语、状语的完整事件句，严重脱离原文语境重量与功能定位。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全偏离源文语义，源文是轻松调侃的语气标记（‘With that out of the way >.<...’），表示某事已解决/略过，而译文凭空添加人物（小护士）、情绪（气呼呼）和动作（快步离开），无任何对应依据。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未响应源文的语用功能——即作为话轮过渡、轻微自嘲或缓解气氛的元话语标记，反而虚构完整叙事场景，彻底错置提示意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"源文中的颜文字‘>。<’是日式网络表达中常见的无奈/害羞/松一口气的微妙情态符号，译文不仅未保留该文化负载特征，还替换成中式具象化行为描写，造成文化意象彻底错配。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"源文孤立短句明显为对话或叙述流中的语气缓冲成分，需依附上下文保持轻量性和功能性；译文却将其扩写为有主语、谓语、状语的完整事件句，严重脱离原文语境重量与功能定位。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001148,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

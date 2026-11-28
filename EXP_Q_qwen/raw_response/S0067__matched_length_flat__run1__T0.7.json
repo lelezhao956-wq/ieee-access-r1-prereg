@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0067",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e1259dd5d840c8d5947fb58777936df850d45dd96dfc2eafc7a53e9a4897a07e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "14c6a7e6625f7dca0848cac57e6ff344f54c592143228cc0bf05a94b1ec0a3ba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:21.397+00:00",
+  "response_received_utc": "2026-11-27T21:45:28.681+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:21.397+00:00",
+  "latency_seconds": 7.283,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:21.397+00:00",
+    "received_utc": "2026-11-27T21:45:28.681+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.283,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘pieces’译为‘作品’存在语义偏差（此处应指‘零部件’或‘货品’，尤在物流/供应链语境中），导致核心指涉模糊。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点（现状判断+后续动作），句式结构合理，无遗漏、无冗余，逻辑脉络清晰对应。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达自然符合职场沟通习惯，‘目前看来’‘我会检查看看’等措辞得体、中性、专业，无文化不适或直译痕迹。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未结合潜在上下文（如制造业/仓储场景）对‘pieces’进行适配性翻译，‘期待更多’生硬直译‘expecting more’，应译为‘何时到货’或‘下批货预计何时抵达’更贴合实际业务语境。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815922,
+   "id": "chatcmpl-ca31b27d-dff5-9ddf-8ee7-147aecb70974",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 687,
+    "total_tokens": 955
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘pieces’译为‘作品’存在语义偏差（此处应指‘零部件’或‘货品’，尤在物流/供应链语境中），导致核心指涉模糊。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点（现状判断+后续动作），句式结构合理，无遗漏、无冗余，逻辑脉络清晰对应。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达自然符合职场沟通习惯，‘目前看来’‘我会检查看看’等措辞得体、中性、专业，无文化不适或直译痕迹。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未结合潜在上下文（如制造业/仓储场景）对‘pieces’进行适配性翻译，‘期待更多’生硬直译‘expecting more’，应译为‘何时到货’或‘下批货预计何时抵达’更贴合实际业务语境。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘pieces’译为‘作品’存在语义偏差（此处应指‘零部件’或‘货品’，尤在物流/供应链语境中），导致核心指涉模糊。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点（现状判断+后续动作），句式结构合理，无遗漏、无冗余，逻辑脉络清晰对应。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达自然符合职场沟通习惯，‘目前看来’‘我会检查看看’等措辞得体、中性、专业，无文化不适或直译痕迹。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未结合潜在上下文（如制造业/仓储场景）对‘pieces’进行适配性翻译，‘期待更多’生硬直译‘expecting more’，应译为‘何时到货’或‘下批货预计何时抵达’更贴合实际业务语境。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010856,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

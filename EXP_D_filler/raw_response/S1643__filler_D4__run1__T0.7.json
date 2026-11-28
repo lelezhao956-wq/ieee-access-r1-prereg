@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1643",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c112942b3c3542c0b1859f14717042b0b5636e9bb6dc35635acb018da3f10599"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7bda44cd86594a802d3f95d8ded661d3d0ea36e19e165b0c241e197a29b5f699",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:04.903+00:00",
+  "response_received_utc": "2026-11-27T22:12:06.467+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:04.903+00:00",
+  "latency_seconds": 1.564,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:04.903+00:00",
+    "received_utc": "2026-11-27T22:12:06.467+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.564,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e2b3db28-e1c2-4ff3-a0ae-de25c45f9576",
+   "object": "chat.completion",
+   "created": 1795817525,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“餐单#NUMBER#”误译为“The menu #NUMBER#”，导致核心语义错误（餐单被误解为菜单），且“由最初预计18:40送达”的被动关系被误译为“has been changed”，丢失了“送达时间被更改”而非“餐单被更改”的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“餐单”译法不当，整体含义传达有重大偏差，语法基本正确但语义错误类型未有效规避，分段反馈显示准确性严重不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文直译了“餐单”和“改过一次”的表达，未涉及特殊文化习语，但“餐单”作为餐饮行业术语在目标文化中应理解为“订单”而非“菜单”，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文将“餐单”误译为“menu”，且被动语态转换造成语义偏差，整体印象与源文信息不符。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 279,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“餐单#NUMBER#”误译为“The menu #NUMBER#”，导致核心语义错误（餐单被误解为菜单），且“由最初预计18:40送达”的被动关系被误译为“has been changed”，丢失了“送达时间被更改”而非“餐单被更改”的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“餐单”译法不当，整体含义传达有重大偏差，语法基本正确但语义错误类型未有效规避，分段反馈显示准确性严重不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文直译了“餐单”和“改过一次”的表达，未涉及特殊文化习语，但“餐单”作为餐饮行业术语在目标文化中应理解为“订单”而非“菜单”，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文将“餐单”误译为“menu”，且被动语态转换造成语义偏差，整体印象与源文信息不符。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“餐单#NUMBER#”误译为“The menu #NUMBER#”，导致核心语义错误（餐单被误解为菜单），且“由最初预计18:40送达”的被动关系被误译为“has been changed”，丢失了“送达时间被更改”而非“餐单被更改”的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“餐单”译法不当，整体含义传达有重大偏差，语法基本正确但语义错误类型未有效规避，分段反馈显示准确性严重不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文直译了“餐单”和“改过一次”的表达，未涉及特殊文化习语，但“餐单”作为餐饮行业术语在目标文化中应理解为“订单”而非“菜单”，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文将“餐单”误译为“menu”，且被动语态转换造成语义偏差，整体印象与源文信息不符。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00129224,
+ "api_key_env_var": "LLM_API_KEY"
+}

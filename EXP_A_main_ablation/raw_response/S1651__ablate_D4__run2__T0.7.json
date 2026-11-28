@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1651",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f5bb698a1ea51b22d30b1b851f76559836393a05f628145df2c8c4c6bb7f008c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "810d66afd90c494fe30d8ec884d24c55f74ae1b73aefb8136d2e3cbf8294215b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:37.458+00:00",
+  "response_received_utc": "2026-11-27T22:44:39.763+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:37.458+00:00",
+  "latency_seconds": 2.305,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:37.458+00:00",
+    "received_utc": "2026-11-27T22:44:39.763+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.305,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "00961993-db07-4c9f-89a3-b29c072caf01",
+   "object": "chat.completion",
+   "created": 1795819477,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但存在细微的语义偏差：源文“以史为鉴、开创未来、实现中华民族伟大复兴的行动指南”中的“以史为鉴”和“开创未来”是并列关系，译文将其处理为“take history as a guide for action to create a future”，将“以史为鉴”变为方式状语，略显不妥；此外，“行动指南”的翻译“guide for action”不如“guide to action”准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如“党的十九届六中全会”、“历史决议”等翻译基本恰当，但“百年奋斗”译为“hundred-year struggle”稍显生硬，可考虑“century-long struggle”；整体结构清晰，但句子稍长，可读性有待提高。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"文化特定表达如“初心使命”译为“original mission”基本达意，但“以史为鉴”的翻译未能完全体现其文化内涵；整体上译文考虑了目标文化背景，未出现文化冲突。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 711,
+    "completion_tokens": 285,
+    "total_tokens": 996,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 327
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但存在细微的语义偏差：源文“以史为鉴、开创未来、实现中华民族伟大复兴的行动指南”中的“以史为鉴”和“开创未来”是并列关系，译文将其处理为“take history as a guide for action to create a future”，将“以史为鉴”变为方式状语，略显不妥；此外，“行动指南”的翻译“guide for action”不如“guide to action”准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如“党的十九届六中全会”、“历史决议”等翻译基本恰当，但“百年奋斗”译为“hundred-year struggle”稍显生硬，可考虑“century-long struggle”；整体结构清晰，但句子稍长，可读性有待提高。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"文化特定表达如“初心使命”译为“original mission”基本达意，但“以史为鉴”的翻译未能完全体现其文化内涵；整体上译文考虑了目标文化背景，未出现文化冲突。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但存在细微的语义偏差：源文“以史为鉴、开创未来、实现中华民族伟大复兴的行动指南”中的“以史为鉴”和“开创未来”是并列关系，译文将其处理为“take history as a guide for action to create a future”，将“以史为鉴”变为方式状语，略显不妥；此外，“行动指南”的翻译“guide for action”不如“guide to action”准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如“党的十九届六中全会”、“历史决议”等翻译基本恰当，但“百年奋斗”译为“hundred-year struggle”稍显生硬，可考虑“century-long struggle”；整体结构清晰，但句子稍长，可读性有待提高。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"文化特定表达如“初心使命”译为“original mission”基本达意，但“以史为鉴”的翻译未能完全体现其文化内涵；整体上译文考虑了目标文化背景，未出现文化冲突。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00147468,
+ "api_key_env_var": "LLM_API_KEY"
+}

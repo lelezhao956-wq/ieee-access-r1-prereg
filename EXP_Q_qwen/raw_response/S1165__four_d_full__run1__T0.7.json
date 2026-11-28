@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1165",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e06d72c95a9bb88ba963d50c703c9daf35912c4c70307574a7bcb7ad40c524de"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e4bdb28b0f4c8b188cd3437b18ab23b1f920242597586ff53499bc782d915b82",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:27.880+00:00",
+  "response_received_utc": "2026-11-27T21:39:39.828+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:27.880+00:00",
+  "latency_seconds": 11.949,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:27.880+00:00",
+    "received_utc": "2026-11-27T21:39:39.828+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.948,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义冗余（重复翻译'test questions'两次）、用词错误（'knowledge point'应为'core knowledge content'或'key concepts'，且'basically unchanged'弱化了'基本不变'所隐含的稳定性与系统性），未传达'题型单一'与'试题重复'之间的逻辑并列关系，且'which does not mean that...'结构造成歧义，疑似将两个分句误处理为同位语从句。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'知识点'直译为'knowledge point'不符合英语教育学术惯例（应译为'key concepts'或'core content'）；'题型单一'误译为'questions are single'（正确应为'test formats are monotonous/limited'）；'试题重复'译为'test questions are repeated'字面正确但语境失当（实际指‘考题雷同/高度相似’，非字面重复出现）；语法结构松散、逻辑连接失效，段落结构未能清晰映射源文递进否定关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无直接文化习语，但'考试题型'与'试题重复'是中式教育语境下特有焦虑表述，译文未做目标文化适配（如英美教育中更强调'assessment variety'和'item reuse policy'等规范概念），导致专业语感缺失；虽未产生文化冒犯，但缺乏对目标读者（如国际教育评估者）的认知锚点调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配教育测评专业语境：'knowledge point'不是ETS、OECD或Cambridge Assessment等机构使用的术语；'single'完全无法对应'题型单一'（应为'narrow range of question types'或'limited assessment formats'）；整句缺乏学术文本所需的精确性、客观性与术语一致性，不符合国际教育报告的语言规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815568,
+   "id": "chatcmpl-c92ec304-3163-9b0e-9988-352e9cbe5998",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 479,
+    "prompt_tokens": 716,
+    "total_tokens": 1195
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义冗余（重复翻译'test questions'两次）、用词错误（'knowledge point'应为'core knowledge content'或'key concepts'，且'basically unchanged'弱化了'基本不变'所隐含的稳定性与系统性），未传达'题型单一'与'试题重复'之间的逻辑并列关系，且'which does not mean that...'结构造成歧义，疑似将两个分句误处理为同位语从句。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'知识点'直译为'knowledge point'不符合英语教育学术惯例（应译为'key concepts'或'core content'）；'题型单一'误译为'questions are single'（正确应为'test formats are monotonous/limited'）；'试题重复'译为'test questions are repeated'字面正确但语境失当（实际指‘考题雷同/高度相似’，非字面重复出现）；语法结构松散、逻辑连接失效，段落结构未能清晰映射源文递进否定关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无直接文化习语，但'考试题型'与'试题重复'是中式教育语境下特有焦虑表述，译文未做目标文化适配（如英美教育中更强调'assessment variety'和'item reuse policy'等规范概念），导致专业语感缺失；虽未产生文化冒犯，但缺乏对目标读者（如国际教育评估者）的认知锚点调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配教育测评专业语境：'knowledge point'不是ETS、OECD或Cambridge Assessment等机构使用的术语；'single'完全无法对应'题型单一'（应为'narrow range of question types'或'limited assessment formats'）；整句缺乏学术文本所需的精确性、客观性与术语一致性，不符合国际教育报告的语言规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义冗余（重复翻译'test questions'两次）、用词错误（'knowledge point'应为'core knowledge content'或'key concepts'，且'basically unchanged'弱化了'基本不变'所隐含的稳定性与系统性），未传达'题型单一'与'试题重复'之间的逻辑并列关系，且'which does not mean that...'结构造成歧义，疑似将两个分句误处理为同位语从句。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'知识点'直译为'knowledge point'不符合英语教育学术惯例（应译为'key concepts'或'core content'）；'题型单一'误译为'questions are single'（正确应为'test formats are monotonous/limited'）；'试题重复'译为'test questions are repeated'字面正确但语境失当（实际指‘考题雷同/高度相似’，非字面重复出现）；语法结构松散、逻辑连接失效，段落结构未能清晰映射源文递进否定关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无直接文化习语，但'考试题型'与'试题重复'是中式教育语境下特有焦虑表述，译文未做目标文化适配（如英美教育中更强调'assessment variety'和'item reuse policy'等规范概念），导致专业语感缺失；虽未产生文化冒犯，但缺乏对目标读者（如国际教育评估者）的认知锚点调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配教育测评专业语境：'knowledge point'不是ETS、OECD或Cambridge Assessment等机构使用的术语；'single'完全无法对应'题型单一'（应为'narrow range of question types'或'limited assessment formats'）；整句缺乏学术文本所需的精确性、客观性与术语一致性，不符合国际教育报告的语言规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015308,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

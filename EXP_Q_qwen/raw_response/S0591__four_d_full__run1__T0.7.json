@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0591",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0cafa7337a883d661dd9f75078cf4e143ba82c04d5399587c567e7f7c361b92a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "803f51d7582ade24e7eceb6d0d5b936cc415df637c6641714fc06b4c30fef077",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:45.400+00:00",
+  "response_received_utc": "2026-11-27T21:37:55.628+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:45.400+00:00",
+  "latency_seconds": 10.229,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:45.400+00:00",
+    "received_utc": "2026-11-27T21:37:55.628+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.229,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘在线激活开始订阅’语序错误、主谓关系颠倒，将源文的‘Subscription begins upon...’（订阅在...时开始）误译为动作主体‘在线激活’主动‘开始订阅’，造成逻辑主语错置和语义反转；‘upon’的时间依附关系完全丢失，未传达‘激活是订阅启动的触发条件’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Subscription’译为‘订阅’正确，但‘begins upon online activation’被错误重构为动宾短语‘在线激活开始订阅’，违反英语原句的主系表+时间状语结构；语法层面主谓倒置，准确性严重受损，段落结构虽简短却因语法失当导致含义扭曲，各阶段评估均显示基础错误。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文技术文档中常用‘订阅自[某操作]起生效’或‘完成[某操作]后，订阅即刻开启’等表达，本译文虽不地道但未引入文化习语或冲突性表达；未违背中文用户对服务条款的常规理解，仅属语言质量缺陷而非文化适配失败。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配SaaS/数字服务领域，但未遵循该领域中文本地化惯例（如‘订阅于在线激活时生效’或‘订阅将在您完成在线激活后立即开始’），缺乏专业文本应有的精确性与时态严谨性，风格偏口语化且逻辑模糊，未能满足用户协议类文本对法律确定性的要求。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815466,
+   "id": "chatcmpl-dd14c4f6-ebc6-9b9a-b655-8556b8b50d40",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 687,
+    "total_tokens": 1084
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘在线激活开始订阅’语序错误、主谓关系颠倒，将源文的‘Subscription begins upon...’（订阅在...时开始）误译为动作主体‘在线激活’主动‘开始订阅’，造成逻辑主语错置和语义反转；‘upon’的时间依附关系完全丢失，未传达‘激活是订阅启动的触发条件’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Subscription’译为‘订阅’正确，但‘begins upon online activation’被错误重构为动宾短语‘在线激活开始订阅’，违反英语原句的主系表+时间状语结构；语法层面主谓倒置，准确性严重受损，段落结构虽简短却因语法失当导致含义扭曲，各阶段评估均显示基础错误。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文技术文档中常用‘订阅自[某操作]起生效’或‘完成[某操作]后，订阅即刻开启’等表达，本译文虽不地道但未引入文化习语或冲突性表达；未违背中文用户对服务条款的常规理解，仅属语言质量缺陷而非文化适配失败。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配SaaS/数字服务领域，但未遵循该领域中文本地化惯例（如‘订阅于在线激活时生效’或‘订阅将在您完成在线激活后立即开始’），缺乏专业文本应有的精确性与时态严谨性，风格偏口语化且逻辑模糊，未能满足用户协议类文本对法律确定性的要求。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘在线激活开始订阅’语序错误、主谓关系颠倒，将源文的‘Subscription begins upon...’（订阅在...时开始）误译为动作主体‘在线激活’主动‘开始订阅’，造成逻辑主语错置和语义反转；‘upon’的时间依附关系完全丢失，未传达‘激活是订阅启动的触发条件’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Subscription’译为‘订阅’正确，但‘begins upon online activation’被错误重构为动宾短语‘在线激活开始订阅’，违反英语原句的主系表+时间状语结构；语法层面主谓倒置，准确性严重受损，段落结构虽简短却因语法失当导致含义扭曲，各阶段评估均显示基础错误。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文技术文档中常用‘订阅自[某操作]起生效’或‘完成[某操作]后，订阅即刻开启’等表达，本译文虽不地道但未引入文化习语或冲突性表达；未违背中文用户对服务条款的常规理解，仅属语言质量缺陷而非文化适配失败。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配SaaS/数字服务领域，但未遵循该领域中文本地化惯例（如‘订阅于在线激活时生效’或‘订阅将在您完成在线激活后立即开始’），缺乏专业文本应有的精确性与时态严谨性，风格偏口语化且逻辑模糊，未能满足用户协议类文本对法律确定性的要求。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013436,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

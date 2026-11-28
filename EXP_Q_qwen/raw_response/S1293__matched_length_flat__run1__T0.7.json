@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1293",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c74b82809bdd17fbadae3df120a73726b6e60d65474e41e7f5072fa83d6a5797"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cad5fbcc80ffcc080d42ef3c564b051f52a6849ab2002c0b445f09a9bbdc01b8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:51.377+00:00",
+  "response_received_utc": "2026-11-27T21:47:00.028+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:51.377+00:00",
+  "latency_seconds": 8.651,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:51.377+00:00",
+    "received_utc": "2026-11-27T21:47:00.028+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.651,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'一名近期曾前往南非后返回的人员'误译为'who had recently returned to South Africa'（最近返回南非），实际应为'who had recently returned from South Africa'（从南非返回），导致关键地理流向语义反转，属实质性错误。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构清晰，准确区分两名感染者来源与时间线，逻辑主干（谁、何时、何地、如何感染）完整传达，仅一处关键介词错误影响局部归因，但未破坏整体信息路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"人名'凯莱什·贾古特帕尔'按英语习惯音译为'Kales Jagutpar'（符合常见法语/克里奥尔语姓名英译惯例），国名'South Africa'和'Mauritius'使用国际通用正式名称，无文化失当或本地化偏差。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未明确'核酸检测'在该语境中特指COVID-19检测，且将'返回毛里求斯'错译为'返回南非'，削弱了疫情传播链的地域锚定（毛里求斯作为输入国/本地传播发生地）这一关键语境要素。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816012,
+   "id": "chatcmpl-b9aa4e6b-0f16-94fd-99db-10a309be3cf3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 787,
+    "total_tokens": 1116
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'一名近期曾前往南非后返回的人员'误译为'who had recently returned to South Africa'（最近返回南非），实际应为'who had recently returned from South Africa'（从南非返回），导致关键地理流向语义反转，属实质性错误。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构清晰，准确区分两名感染者来源与时间线，逻辑主干（谁、何时、何地、如何感染）完整传达，仅一处关键介词错误影响局部归因，但未破坏整体信息路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"人名'凯莱什·贾古特帕尔'按英语习惯音译为'Kales Jagutpar'（符合常见法语/克里奥尔语姓名英译惯例），国名'South Africa'和'Mauritius'使用国际通用正式名称，无文化失当或本地化偏差。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未明确'核酸检测'在该语境中特指COVID-19检测，且将'返回毛里求斯'错译为'返回南非'，削弱了疫情传播链的地域锚定（毛里求斯作为输入国/本地传播发生地）这一关键语境要素。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'一名近期曾前往南非后返回的人员'误译为'who had recently returned to South Africa'（最近返回南非），实际应为'who had recently returned from South Africa'（从南非返回），导致关键地理流向语义反转，属实质性错误。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构清晰，准确区分两名感染者来源与时间线，逻辑主干（谁、何时、何地、如何感染）完整传达，仅一处关键介词错误影响局部归因，但未破坏整体信息路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"人名'凯莱什·贾古特帕尔'按英语习惯音译为'Kales Jagutpar'（符合常见法语/克里奥尔语姓名英译惯例），国名'South Africa'和'Mauritius'使用国际通用正式名称，无文化失当或本地化偏差。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未明确'核酸检测'在该语境中特指COVID-19检测，且将'返回毛里求斯'错译为'返回南非'，削弱了疫情传播链的地域锚定（毛里求斯作为输入国/本地传播发生地）这一关键语境要素。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012876,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

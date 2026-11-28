@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1595",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c4f655c6311e0dee8d2fa7a1e2fa19c87a480d0d95ec4713d8daf639380214b6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1731168f8a4c992f70e406333fcfda91130b5425625be21e6b42292a22b38939",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:28:05.860+00:00",
+  "response_received_utc": "2026-11-27T21:28:15.686+00:00",
+  "first_request_sent_utc": "2026-11-27T21:28:05.860+00:00",
+  "latency_seconds": 9.825,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:28:05.860+00:00",
+    "received_utc": "2026-11-27T21:28:15.686+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.825,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘找不到了’隐含语境中‘订单/取货点/收件人位置’等具体对象，而‘it’指代模糊，存在轻微语义泛化；未明确‘骑手’是外卖配送员（rider）这一行业特定身份，但英语中rider在O2O语境下可接受\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘骑手’译为rider恰当（LBS本地服务语境通用），‘找不到了’译为couldn’t find it语法正确、简洁自然；无误译或结构歧义；段落虽仅一句，但信息主谓宾完整，逻辑清晰\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英美英语中非传统词汇，但在Uber Eats/DoorDash等平台已本土化为外卖配送员专称，属成功文化适配；但中文‘您的骑手’含服务关系与轻微责权暗示，英语译文未通过‘your delivery person’或‘your courier’强化责任归属，文化语气略有弱化\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完全适配O2O即时配送场景，符合英语用户对平台通知类文本的简洁、客观、第三人称表达规范；无学术或专业术语失当，风格与目标文化（北美/东南亚英语市场）的App推送语境高度一致\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814887,
+   "id": "chatcmpl-d737665d-a4d9-9d56-b655-6386434eabbf",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 693,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘找不到了’隐含语境中‘订单/取货点/收件人位置’等具体对象，而‘it’指代模糊，存在轻微语义泛化；未明确‘骑手’是外卖配送员（rider）这一行业特定身份，但英语中rider在O2O语境下可接受\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘骑手’译为rider恰当（LBS本地服务语境通用），‘找不到了’译为couldn’t find it语法正确、简洁自然；无误译或结构歧义；段落虽仅一句，但信息主谓宾完整，逻辑清晰\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英美英语中非传统词汇，但在Uber Eats/DoorDash等平台已本土化为外卖配送员专称，属成功文化适配；但中文‘您的骑手’含服务关系与轻微责权暗示，英语译文未通过‘your delivery person’或‘your courier’强化责任归属，文化语气略有弱化\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完全适配O2O即时配送场景，符合英语用户对平台通知类文本的简洁、客观、第三人称表达规范；无学术或专业术语失当，风格与目标文化（北美/东南亚英语市场）的App推送语境高度一致\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘找不到了’隐含语境中‘订单/取货点/收件人位置’等具体对象，而‘it’指代模糊，存在轻微语义泛化；未明确‘骑手’是外卖配送员（rider）这一行业特定身份，但英语中rider在O2O语境下可接受\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘骑手’译为rider恰当（LBS本地服务语境通用），‘找不到了’译为couldn’t find it语法正确、简洁自然；无误译或结构歧义；段落虽仅一句，但信息主谓宾完整，逻辑清晰\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英美英语中非传统词汇，但在Uber Eats/DoorDash等平台已本土化为外卖配送员专称，属成功文化适配；但中文‘您的骑手’含服务关系与轻微责权暗示，英语译文未通过‘your delivery person’或‘your courier’强化责任归属，文化语气略有弱化\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完全适配O2O即时配送场景，符合英语用户对平台通知类文本的简洁、客观、第三人称表达规范；无学术或专业术语失当，风格与目标文化（北美/东南亚英语市场）的App推送语境高度一致\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0388",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5659646019e06e257c2f6d9e6c7e65461dfc8b54e48f14ca771f80fcab34e30c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5dba5f86bec4c8b24fd2034e347db73618e675d5d307b94a8afcf55dc908fc51",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:57.173+00:00",
+  "response_received_utc": "2026-11-27T21:42:06.865+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:57.173+00:00",
+  "latency_seconds": 9.692,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:57.173+00:00",
+    "received_utc": "2026-11-27T21:42:06.865+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.692,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：'keep tapping where the images are showing' 译为'继续轻按图像显示的位置'，'are you able to see the images and follow where to tap?' 译为'您是否能够看到图像并跟随轻按的位置？'，无增译、漏译或曲解，时态、情态和疑问语气均得到恰当处理。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完全保留了源文作为交互式操作提示（instruction + verification question）的功能结构：前半句是明确指令，后半句是以礼貌疑问形式进行用户状态确认，逻辑分层清晰，符合人机交互场景中引导性提示的标准路由模式。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达自然符合目标用户认知习惯，'轻按'准确对应触屏场景下的tap动作（区别于'点击'或'触摸'），'您'体现得体礼貌，'跟随……位置'虽直译但在此语境中可接受且无文化歧义，未引入中式表达或西方思维残留。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文基本锚定在移动端UI交互语境，但'跟随轻按的位置'略显生硬——更地道的表达应为'知道该点哪里'或'看清需点击的位置'，因'跟随位置'易被理解为动态追踪移动目标，而原文意指'识别并定位静止图像上的点击区域'，存在轻微语境失准。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815718,
+   "id": "chatcmpl-10d69929-c7c2-9270-81f2-5a4cac3776e8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 380,
+    "prompt_tokens": 690,
+    "total_tokens": 1070
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：'keep tapping where the images are showing' 译为'继续轻按图像显示的位置'，'are you able to see the images and follow where to tap?' 译为'您是否能够看到图像并跟随轻按的位置？'，无增译、漏译或曲解，时态、情态和疑问语气均得到恰当处理。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完全保留了源文作为交互式操作提示（instruction + verification question）的功能结构：前半句是明确指令，后半句是以礼貌疑问形式进行用户状态确认，逻辑分层清晰，符合人机交互场景中引导性提示的标准路由模式。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达自然符合目标用户认知习惯，'轻按'准确对应触屏场景下的tap动作（区别于'点击'或'触摸'），'您'体现得体礼貌，'跟随……位置'虽直译但在此语境中可接受且无文化歧义，未引入中式表达或西方思维残留。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文基本锚定在移动端UI交互语境，但'跟随轻按的位置'略显生硬——更地道的表达应为'知道该点哪里'或'看清需点击的位置'，因'跟随位置'易被理解为动态追踪移动目标，而原文意指'识别并定位静止图像上的点击区域'，存在轻微语境失准。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：'keep tapping where the images are showing' 译为'继续轻按图像显示的位置'，'are you able to see the images and follow where to tap?' 译为'您是否能够看到图像并跟随轻按的位置？'，无增译、漏译或曲解，时态、情态和疑问语气均得到恰当处理。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完全保留了源文作为交互式操作提示（instruction + verification question）的功能结构：前半句是明确指令，后半句是以礼貌疑问形式进行用户状态确认，逻辑分层清晰，符合人机交互场景中引导性提示的标准路由模式。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达自然符合目标用户认知习惯，'轻按'准确对应触屏场景下的tap动作（区别于'点击'或'触摸'），'您'体现得体礼貌，'跟随……位置'虽直译但在此语境中可接受且无文化歧义，未引入中式表达或西方思维残留。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文基本锚定在移动端UI交互语境，但'跟随轻按的位置'略显生硬——更地道的表达应为'知道该点哪里'或'看清需点击的位置'，因'跟随位置'易被理解为动态追踪移动目标，而原文意指'识别并定位静止图像上的点击区域'，存在轻微语境失准。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001312,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

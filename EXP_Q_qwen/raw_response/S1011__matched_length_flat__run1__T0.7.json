@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1011",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5967ccb3d8807df99655c610bf43b51f6d5d84ed2dea2a6c269708be85410020"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6fb43be25c265280b1b733992930397a85b048bb2464451d25d1e4c5b3a90311",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:39.545+00:00",
+  "response_received_utc": "2026-11-27T22:34:51.268+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:39.545+00:00",
+  "latency_seconds": 11.723,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:39.545+00:00",
+    "received_utc": "2026-11-27T22:34:51.268+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.723,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误和语法混乱，如'flat'误译'性平'（应为'neutral in nature'），'to the spleen, stomach'结构错误，'has the spleen and stomach'完全曲解'归脾、胃经'（应译为'enters the Spleen and Stomach meridians'），'Qi and blood insomnia'生硬拼凑，未传达'气血不足导致失眠'的因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的功能性说明意图，将中医专业表述降级为字面堆砌，遗漏关键逻辑连接（如'有……作用'被简化为无谓动词'has'），且未识别并处理源文中的条件句式（'如果……可以……'）的恰当英语表达（如'individuals with... may benefit from...'）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中医核心概念（如'归经'、'补脾和胃'、'益气生津'）进行跨文化适配，直接直译导致目标读者无法理解其理论内涵；'tranquilize the mind'虽为常见译法但脱离'养血安神'的气血-神志关联语境，且未采用TMC（Traditional Medicine Chinese）领域公认术语（如'nourish Heart-Blood to calm the Spirit'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离中医药文本的语用语境——既未体现说明性/建议性口吻（如缺乏'may help', 'traditionally used to'等模态标记），也未区分客观属性（味甘性平）与功效主张（补脾和胃），更未对标英语健康信息文本的读者预期（如缺少剂量、适用人群限定、禁忌提示等常规语境要素）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818880,
+   "id": "chatcmpl-c3ac02bb-0b82-9a28-88ef-4f4d96c04961",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 454,
+    "prompt_tokens": 746,
+    "total_tokens": 1200
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误和语法混乱，如'flat'误译'性平'（应为'neutral in nature'），'to the spleen, stomach'结构错误，'has the spleen and stomach'完全曲解'归脾、胃经'（应译为'enters the Spleen and Stomach meridians'），'Qi and blood insomnia'生硬拼凑，未传达'气血不足导致失眠'的因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的功能性说明意图，将中医专业表述降级为字面堆砌，遗漏关键逻辑连接（如'有……作用'被简化为无谓动词'has'），且未识别并处理源文中的条件句式（'如果……可以……'）的恰当英语表达（如'individuals with... may benefit from...'）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中医核心概念（如'归经'、'补脾和胃'、'益气生津'）进行跨文化适配，直接直译导致目标读者无法理解其理论内涵；'tranquilize the mind'虽为常见译法但脱离'养血安神'的气血-神志关联语境，且未采用TMC（Traditional Medicine Chinese）领域公认术语（如'nourish Heart-Blood to calm the Spirit'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离中医药文本的语用语境——既未体现说明性/建议性口吻（如缺乏'may help', 'traditionally used to'等模态标记），也未区分客观属性（味甘性平）与功效主张（补脾和胃），更未对标英语健康信息文本的读者预期（如缺少剂量、适用人群限定、禁忌提示等常规语境要素）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误和语法混乱，如'flat'误译'性平'（应为'neutral in nature'），'to the spleen, stomach'结构错误，'has the spleen and stomach'完全曲解'归脾、胃经'（应译为'enters the Spleen and Stomach meridians'），'Qi and blood insomnia'生硬拼凑，未传达'气血不足导致失眠'的因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的功能性说明意图，将中医专业表述降级为字面堆砌，遗漏关键逻辑连接（如'有……作用'被简化为无谓动词'has'），且未识别并处理源文中的条件句式（'如果……可以……'）的恰当英语表达（如'individuals with... may benefit from...'）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中医核心概念（如'归经'、'补脾和胃'、'益气生津'）进行跨文化适配，直接直译导致目标读者无法理解其理论内涵；'tranquilize the mind'虽为常见译法但脱离'养血安神'的气血-神志关联语境，且未采用TMC（Traditional Medicine Chinese）领域公认术语（如'nourish Heart-Blood to calm the Spirit'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离中医药文本的语用语境——既未体现说明性/建议性口吻（如缺乏'may help', 'traditionally used to'等模态标记），也未区分客观属性（味甘性平）与功效主张（补脾和胃），更未对标英语健康信息文本的读者预期（如缺少剂量、适用人群限定、禁忌提示等常规语境要素）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015048,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

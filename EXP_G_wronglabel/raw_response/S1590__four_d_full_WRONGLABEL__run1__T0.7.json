@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1590",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3530f1321a79186be3b1ee5798659370c13006423789dc7f112a0f84e464f9d0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74388c2eea1047a3f2e062caf1dcd58e27438a729a65633e87742b8160b42710",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:39.663+00:00",
+  "response_received_utc": "2026-11-27T22:31:40.756+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:39.663+00:00",
+  "latency_seconds": 1.094,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:39.663+00:00",
+    "received_utc": "2026-11-27T22:31:40.756+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.094,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e5f77cd4-4271-4730-8db6-28821725d4da",
+   "object": "chat.completion",
+   "created": 1795818699,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文为中文，译文却译为英文，方向完全颠倒，且未按任务要求译成中文，语义完全错位。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“虾饺订单”被误拆为“shrimp dumpling in the order”，丢失“订单”核心含义，属严重误译。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"虾饺为中餐点心文化词，译文仅作字面处理，未体现源文化语境，但英文表达尚可理解。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文语言与目标语言要求不符，无法适配任何中文语境任务。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 186,
+    "total_tokens": 814,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 628
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文为中文，译文却译为英文，方向完全颠倒，且未按任务要求译成中文，语义完全错位。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“虾饺订单”被误拆为“shrimp dumpling in the order”，丢失“订单”核心含义，属严重误译。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"虾饺为中餐点心文化词，译文仅作字面处理，未体现源文化语境，但英文表达尚可理解。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文语言与目标语言要求不符，无法适配任何中文语境任务。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文为中文，译文却译为英文，方向完全颠倒，且未按任务要求译成中文，语义完全错位。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“虾饺订单”被误拆为“shrimp dumpling in the order”，丢失“订单”核心含义，属严重误译。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"虾饺为中餐点心文化词，译文仅作字面处理，未体现源文化语境，但英文表达尚可理解。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文语言与目标语言要求不符，无法适配任何中文语境任务。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001372,
+ "api_key_env_var": "LLM_API_KEY"
+}

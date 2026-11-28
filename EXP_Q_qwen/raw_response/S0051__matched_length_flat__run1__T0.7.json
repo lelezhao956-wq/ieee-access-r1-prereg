@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0051",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ae1e18448dcdd66f64d9ee7cf1eadc7680e927e9265ecdbf26b475e502869751"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "43f1dccb057475062007c560d77cce5ad3ac3d6cda44433d3ddbeb6c838b3e49",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:06.312+00:00",
+  "response_received_utc": "2026-11-27T21:48:16.856+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:06.312+00:00",
+  "latency_seconds": 10.544,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:06.312+00:00",
+    "received_utc": "2026-11-27T21:48:16.856+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.544,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但存在关键误译：'deterred approximately no one'被错误译为‘几乎没有人打扰/阻止过’，逻辑主语错置（应是‘这件事并未阻止任何人’而非‘没人打扰它’），且‘放在了最重要的位置’过度直译‘at the forefront’，未能准确表达‘主动坦诚披露’的语义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文信息结构和表达顺序，保留了因果逻辑（‘尽管…但…’）、括号解释及语气副词（‘at the very least’→‘至少’，‘approximately’→‘几乎’），仅在局部措辞选择上略有偏差，未发生信息跳转或重组失当。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘morbidly obese’译为‘病态肥胖’符合中文医学语境；‘excess skin’译为‘多余的皮肤’虽略显直白但可接受；‘I don’t want it to be a secret’译为‘我不希望它成为一个秘密’自然贴合中文表达习惯，未引入不当文化预设或缺失敏感内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重弱化了原文的自我叙事语境与微妙语气——源文是第一人称坦率自述，带有反讽与轻微困惑（‘but despite… it has bothered/deterred approximately no one’），而译文‘它在我的经验中几乎没有人打扰/阻止过’语义混乱、主客颠倒，丧失了原作者对他人反应出乎意料的微妙态度，语境锚点完全偏移。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816087,
+   "id": "chatcmpl-dd5e0e3d-8055-9df6-ae5f-b061343ae337",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 416,
+    "prompt_tokens": 780,
+    "total_tokens": 1196
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但存在关键误译：'deterred approximately no one'被错误译为‘几乎没有人打扰/阻止过’，逻辑主语错置（应是‘这件事并未阻止任何人’而非‘没人打扰它’），且‘放在了最重要的位置’过度直译‘at the forefront’，未能准确表达‘主动坦诚披露’的语义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文信息结构和表达顺序，保留了因果逻辑（‘尽管…但…’）、括号解释及语气副词（‘at the very least’→‘至少’，‘approximately’→‘几乎’），仅在局部措辞选择上略有偏差，未发生信息跳转或重组失当。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘morbidly obese’译为‘病态肥胖’符合中文医学语境；‘excess skin’译为‘多余的皮肤’虽略显直白但可接受；‘I don’t want it to be a secret’译为‘我不希望它成为一个秘密’自然贴合中文表达习惯，未引入不当文化预设或缺失敏感内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重弱化了原文的自我叙事语境与微妙语气——源文是第一人称坦率自述，带有反讽与轻微困惑（‘but despite… it has bothered/deterred approximately no one’），而译文‘它在我的经验中几乎没有人打扰/阻止过’语义混乱、主客颠倒，丧失了原作者对他人反应出乎意料的微妙态度，语境锚点完全偏移。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但存在关键误译：'deterred approximately no one'被错误译为‘几乎没有人打扰/阻止过’，逻辑主语错置（应是‘这件事并未阻止任何人’而非‘没人打扰它’），且‘放在了最重要的位置’过度直译‘at the forefront’，未能准确表达‘主动坦诚披露’的语义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文信息结构和表达顺序，保留了因果逻辑（‘尽管…但…’）、括号解释及语气副词（‘at the very least’→‘至少’，‘approximately’→‘几乎’），仅在局部措辞选择上略有偏差，未发生信息跳转或重组失当。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘morbidly obese’译为‘病态肥胖’符合中文医学语境；‘excess skin’译为‘多余的皮肤’虽略显直白但可接受；‘I don’t want it to be a secret’译为‘我不希望它成为一个秘密’自然贴合中文表达习惯，未引入不当文化预设或缺失敏感内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重弱化了原文的自我叙事语境与微妙语气——源文是第一人称坦率自述，带有反讽与轻微困惑（‘but despite… it has bothered/deterred approximately no one’），而译文‘它在我的经验中几乎没有人打扰/阻止过’语义混乱、主客颠倒，丧失了原作者对他人反应出乎意料的微妙态度，语境锚点完全偏移。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001456,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

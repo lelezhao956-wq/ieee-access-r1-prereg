@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1078",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "74ee561897099f87ae467e318b47d984729ab255d6d8a2f702468326f4589c22"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c0e90ba98bbf3638e347c46045116e2e73e37785d33735fd2ae1c861e293ad37",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:08.992+00:00",
+  "response_received_utc": "2026-11-27T21:34:19.479+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:08.992+00:00",
+  "latency_seconds": 10.487,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:08.992+00:00",
+    "received_utc": "2026-11-27T21:34:19.479+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.487,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意图，但存在多处语义偏差：如'音体美'误译为'sound and physical art/physical and aesthetic'，未准确对应'音乐、体育、美术'；'一专多能'直译生硬；'校园文化能力'译为'campus cultural ability'不符合英语惯用表达；动词结构（如'can grasp'）弱化了源文中政策性、目标导向的强制性语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息顺序与逻辑结构，覆盖全部要点（培训目标、能力维度、队伍建设、问题缓解），未增删主干内容，仅在术语转化和句式整合上存在局部优化空间。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键教育概念缺乏文化适配：'音体美'作为中国基础教育特有学科分类，应译为'music, physical education, and visual arts'（国际通行表述），而非字面拼凑；'一专多能'宜译为'versatile specialists'或'teachers with both specialized expertise and broad competencies'以契合目标语教育政策话语；'缓解教师缺乏的问题'译为'relieve the problem'语义不当，应为'address the shortage'。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能充分锚定中国乡村教育政策语境——原文隐含的'师资补充机制'和'五育并举'背景未被激活，导致'自我发展能力''校园文化能力'等术语译法脱离实际教育管理场景，缺少对'教师专业发展''校园文化建设'等标准政策术语的对应。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815249,
+   "id": "chatcmpl-317b66f7-f909-980f-9e06-f97f4605515f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 414,
+    "prompt_tokens": 800,
+    "total_tokens": 1214
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意图，但存在多处语义偏差：如'音体美'误译为'sound and physical art/physical and aesthetic'，未准确对应'音乐、体育、美术'；'一专多能'直译生硬；'校园文化能力'译为'campus cultural ability'不符合英语惯用表达；动词结构（如'can grasp'）弱化了源文中政策性、目标导向的强制性语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息顺序与逻辑结构，覆盖全部要点（培训目标、能力维度、队伍建设、问题缓解），未增删主干内容，仅在术语转化和句式整合上存在局部优化空间。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键教育概念缺乏文化适配：'音体美'作为中国基础教育特有学科分类，应译为'music, physical education, and visual arts'（国际通行表述），而非字面拼凑；'一专多能'宜译为'versatile specialists'或'teachers with both specialized expertise and broad competencies'以契合目标语教育政策话语；'缓解教师缺乏的问题'译为'relieve the problem'语义不当，应为'address the shortage'。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能充分锚定中国乡村教育政策语境——原文隐含的'师资补充机制'和'五育并举'背景未被激活，导致'自我发展能力''校园文化能力'等术语译法脱离实际教育管理场景，缺少对'教师专业发展''校园文化建设'等标准政策术语的对应。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意图，但存在多处语义偏差：如'音体美'误译为'sound and physical art/physical and aesthetic'，未准确对应'音乐、体育、美术'；'一专多能'直译生硬；'校园文化能力'译为'campus cultural ability'不符合英语惯用表达；动词结构（如'can grasp'）弱化了源文中政策性、目标导向的强制性语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息顺序与逻辑结构，覆盖全部要点（培训目标、能力维度、队伍建设、问题缓解），未增删主干内容，仅在术语转化和句式整合上存在局部优化空间。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键教育概念缺乏文化适配：'音体美'作为中国基础教育特有学科分类，应译为'music, physical education, and visual arts'（国际通行表述），而非字面拼凑；'一专多能'宜译为'versatile specialists'或'teachers with both specialized expertise and broad competencies'以契合目标语教育政策话语；'缓解教师缺乏的问题'译为'relieve the problem'语义不当，应为'address the shortage'。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能充分锚定中国乡村教育政策语境——原文隐含的'师资补充机制'和'五育并举'背景未被激活，导致'自我发展能力''校园文化能力'等术语译法脱离实际教育管理场景，缺少对'教师专业发展''校园文化建设'等标准政策术语的对应。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

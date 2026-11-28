@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1351",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "02750b815389025a82a683eb7fd754964e4ab7a47f4db37aecf12129eaa1518c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "33d4a06b2a74b45f7eb7adc39fadff211c7e9bde89fd62e966b0f417d2aa1b05",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:00.442+00:00",
+  "response_received_utc": "2026-11-27T21:53:10.174+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:00.442+00:00",
+  "latency_seconds": 9.733,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:00.442+00:00",
+    "received_utc": "2026-11-27T21:53:10.174+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.733,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文是质问‘面对高利贷为何不报警’，且指出电影中警察主动询问当事人是否遇到难处；译文却错误表述为‘usury loans didn’t call the police’（高利贷没报警），主语错置、逻辑颠倒，动词时态与语态混乱，完全丧失原句的责问语气和叙事视角。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的疑问句式和对话语境，将反问‘为啥不报警’处理为陈述性错误主语结构，且未体现‘电影里警察还特地问了’这一关键叙事动作，信息焦点偏移，未能路由到正确的句法与语用类型。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘高利贷’译为‘usury loans’基本可接受，但未体现中文语境下该词隐含的非法性、压迫性及社会批判色彩；‘难处’译为‘difficulties’过于宽泛，未能映射中文里常指经济窘迫、求助无门等具体文化语用内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电影叙事语境——源文明确指向电影情节中警察对受害者的关切式提问，而译文将‘警察’泛化为模糊主语，且未锚定‘面对高利贷’这一受害者立场，导致角色关系、权力动态和共情意图全部失真。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816381,
+   "id": "chatcmpl-c0bfcbf5-944f-90ff-b0d1-5086e979b1bc",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 379,
+    "prompt_tokens": 697,
+    "total_tokens": 1076
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文是质问‘面对高利贷为何不报警’，且指出电影中警察主动询问当事人是否遇到难处；译文却错误表述为‘usury loans didn’t call the police’（高利贷没报警），主语错置、逻辑颠倒，动词时态与语态混乱，完全丧失原句的责问语气和叙事视角。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的疑问句式和对话语境，将反问‘为啥不报警’处理为陈述性错误主语结构，且未体现‘电影里警察还特地问了’这一关键叙事动作，信息焦点偏移，未能路由到正确的句法与语用类型。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘高利贷’译为‘usury loans’基本可接受，但未体现中文语境下该词隐含的非法性、压迫性及社会批判色彩；‘难处’译为‘difficulties’过于宽泛，未能映射中文里常指经济窘迫、求助无门等具体文化语用内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电影叙事语境——源文明确指向电影情节中警察对受害者的关切式提问，而译文将‘警察’泛化为模糊主语，且未锚定‘面对高利贷’这一受害者立场，导致角色关系、权力动态和共情意图全部失真。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文是质问‘面对高利贷为何不报警’，且指出电影中警察主动询问当事人是否遇到难处；译文却错误表述为‘usury loans didn’t call the police’（高利贷没报警），主语错置、逻辑颠倒，动词时态与语态混乱，完全丧失原句的责问语气和叙事视角。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的疑问句式和对话语境，将反问‘为啥不报警’处理为陈述性错误主语结构，且未体现‘电影里警察还特地问了’这一关键叙事动作，信息焦点偏移，未能路由到正确的句法与语用类型。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘高利贷’译为‘usury loans’基本可接受，但未体现中文语境下该词隐含的非法性、压迫性及社会批判色彩；‘难处’译为‘difficulties’过于宽泛，未能映射中文里常指经济窘迫、求助无门等具体文化语用内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电影叙事语境——源文明确指向电影情节中警察对受害者的关切式提问，而译文将‘警察’泛化为模糊主语，且未锚定‘面对高利贷’这一受害者立场，导致角色关系、权力动态和共情意图全部失真。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013156,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

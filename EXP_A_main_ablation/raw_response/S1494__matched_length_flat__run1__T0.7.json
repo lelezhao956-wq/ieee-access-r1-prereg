@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1494",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "493176bb9d93e812029577e0b8277e4a4d1c40442a511284289edbb0f12c19e2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "84aa04beb4d665f1adf11dfe4be2a5cf18fc867fa6db7d8ea851e20b238c9f26",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:04:32.770+00:00",
+  "response_received_utc": "2026-11-27T23:04:34.194+00:00",
+  "first_request_sent_utc": "2026-11-27T23:04:32.770+00:00",
+  "latency_seconds": 1.424,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:04:32.770+00:00",
+    "received_utc": "2026-11-27T23:04:34.194+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.424,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "eb10880e-891a-41b0-96ed-5f43f265d184",
+   "object": "chat.completion",
+   "created": 1795820673,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将骑手找不到路/位置的意思误译为'物品不会被找到'，主语和语义角色发生偏移。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"把骑手找不到的指示性信息错误传递为对物体的被动判断，未正确路由到'骑手找不到地点'这一核心信息。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"骑手（配送员）这一文化概念基本可对应理解，无明显文化错配。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离了配送场景中'骑手找不到位置'的语境，将'找不到'锚定为物品不被找到，语境锚定错误。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 185,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将骑手找不到路/位置的意思误译为'物品不会被找到'，主语和语义角色发生偏移。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"把骑手找不到的指示性信息错误传递为对物体的被动判断，未正确路由到'骑手找不到地点'这一核心信息。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"骑手（配送员）这一文化概念基本可对应理解，无明显文化错配。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离了配送场景中'骑手找不到位置'的语境，将'找不到'锚定为物品不被找到，语境锚定错误。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将骑手找不到路/位置的意思误译为'物品不会被找到'，主语和语义角色发生偏移。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"把骑手找不到的指示性信息错误传递为对物体的被动判断，未正确路由到'骑手找不到地点'这一核心信息。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"骑手（配送员）这一文化概念基本可对应理解，无明显文化错配。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离了配送场景中'骑手找不到位置'的语境，将'找不到'锚定为物品不被找到，语境锚定错误。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00099368,
+ "api_key_env_var": "LLM_API_KEY"
+}

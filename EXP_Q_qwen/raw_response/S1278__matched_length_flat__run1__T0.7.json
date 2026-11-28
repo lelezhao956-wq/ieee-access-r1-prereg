@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1278",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "61168c96eedf49b43933d1e7c3d541755766f2d9cb5fa0c1d79687cc56037be6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "62159bfa27153e7a0ff7432078dccba97bf0f766139aa8b6d9dbef9f04d74484",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:59.059+00:00",
+  "response_received_utc": "2026-11-27T22:05:08.471+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:59.059+00:00",
+  "latency_seconds": 9.413,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:59.059+00:00",
+    "received_utc": "2026-11-27T22:05:08.471+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.413,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思（照片效果尚可、偏好图中这套衣服），但存在多处语义失真：'shot two clothes' 不符合英语表达习惯（应为 'two outfits' 或 'two sets of clothing'），'overall is good' 缺主语且结构生硬，'rather like the picture this set' 语序混乱、指代不清（'this set' 未明确对应‘图片这一套’的语境关系）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文的元标记 '[效果]' 和 '[photo effect]' 的功能一致性，且将口语化评价（'还不错''比较喜欢'）直译为不自然的英文结构，未体现原文作为用户评论/社交平台短评的提示类型特征\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文网络用语‘～’表轻松语气被保留为波浪号，有一定文化适配性；但‘拍了两身衣服’隐含的‘穿搭展示’文化场景未被显化（英语需强调 'outfit photos' 或 'styled looks'），导致文化负载信息弱化\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定原句典型的电商/社交平台用户评论语境，缺少对隐含语境要素（如对比评价对象、主观偏好强度、视觉优先的认知习惯）的再现，导致语气平淡、重点模糊\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817100,
+   "id": "chatcmpl-8eba01fd-3e6c-9aa3-8f51-a472db0f8064",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 691,
+    "total_tokens": 1054
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思（照片效果尚可、偏好图中这套衣服），但存在多处语义失真：'shot two clothes' 不符合英语表达习惯（应为 'two outfits' 或 'two sets of clothing'），'overall is good' 缺主语且结构生硬，'rather like the picture this set' 语序混乱、指代不清（'this set' 未明确对应‘图片这一套’的语境关系）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文的元标记 '[效果]' 和 '[photo effect]' 的功能一致性，且将口语化评价（'还不错''比较喜欢'）直译为不自然的英文结构，未体现原文作为用户评论/社交平台短评的提示类型特征\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文网络用语‘～’表轻松语气被保留为波浪号，有一定文化适配性；但‘拍了两身衣服’隐含的‘穿搭展示’文化场景未被显化（英语需强调 'outfit photos' 或 'styled looks'），导致文化负载信息弱化\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定原句典型的电商/社交平台用户评论语境，缺少对隐含语境要素（如对比评价对象、主观偏好强度、视觉优先的认知习惯）的再现，导致语气平淡、重点模糊\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思（照片效果尚可、偏好图中这套衣服），但存在多处语义失真：'shot two clothes' 不符合英语表达习惯（应为 'two outfits' 或 'two sets of clothing'），'overall is good' 缺主语且结构生硬，'rather like the picture this set' 语序混乱、指代不清（'this set' 未明确对应‘图片这一套’的语境关系）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文的元标记 '[效果]' 和 '[photo effect]' 的功能一致性，且将口语化评价（'还不错''比较喜欢'）直译为不自然的英文结构，未体现原文作为用户评论/社交平台短评的提示类型特征\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文网络用语‘～’表轻松语气被保留为波浪号，有一定文化适配性；但‘拍了两身衣服’隐含的‘穿搭展示’文化场景未被显化（英语需强调 'outfit photos' 或 'styled looks'），导致文化负载信息弱化\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定原句典型的电商/社交平台用户评论语境，缺少对隐含语境要素（如对比评价对象、主观偏好强度、视觉优先的认知习惯）的再现，导致语气平淡、重点模糊\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012788,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

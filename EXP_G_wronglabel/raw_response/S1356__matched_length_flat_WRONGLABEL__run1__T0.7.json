@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1356",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "38b95917d69473f650828507c332a4ec20be39be2d7b9dc68dc6182f5ed531d0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "324a881acf31a75e5856b7f0abbd73314436171013f274de7ddb5dcd55cdd39f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:33.191+00:00",
+  "response_received_utc": "2026-11-27T22:14:35.680+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:33.191+00:00",
+  "latency_seconds": 2.489,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:33.191+00:00",
+    "received_utc": "2026-11-27T22:14:35.680+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.489,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a2044d5d-f343-4148-86bd-206f8b48453d",
+   "object": "chat.completion",
+   "created": 1795817673,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文是中文问句“那我怎样才能联系到送餐专员”，译文是英文问句“How can I contact the food service officer?”，核心语义“联系送餐人员”基本对应，但“送餐专员”译为“food service officer”偏正式、可能指餐饮服务官员而非送餐员，且“那”的承接语气未体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文准确对应了源文的询问意图（如何联系），但“food service officer”可能引导至错误的服务角色，影响后续沟通对象的定位。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将“送餐专员”译为“food service officer”在英语服务场景中可理解，但“officer”带有职务色彩，不如“delivery specialist”或“food delivery staff”自然贴切。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离了源文可能存在的对话承接语境（“那”），且“food service officer”在常见送餐语境中不够精准，整体语境锚定一般。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 279,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 630
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文是中文问句“那我怎样才能联系到送餐专员”，译文是英文问句“How can I contact the food service officer?”，核心语义“联系送餐人员”基本对应，但“送餐专员”译为“food service officer”偏正式、可能指餐饮服务官员而非送餐员，且“那”的承接语气未体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文准确对应了源文的询问意图（如何联系），但“food service officer”可能引导至错误的服务角色，影响后续沟通对象的定位。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将“送餐专员”译为“food service officer”在英语服务场景中可理解，但“officer”带有职务色彩，不如“delivery specialist”或“food delivery staff”自然贴切。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离了源文可能存在的对话承接语境（“那”），且“food service officer”在常见送餐语境中不够精准，整体语境锚定一般。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文是中文问句“那我怎样才能联系到送餐专员”，译文是英文问句“How can I contact the food service officer?”，核心语义“联系送餐人员”基本对应，但“送餐专员”译为“food service officer”偏正式、可能指餐饮服务官员而非送餐员，且“那”的承接语气未体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文准确对应了源文的询问意图（如何联系），但“food service officer”可能引导至错误的服务角色，影响后续沟通对象的定位。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将“送餐专员”译为“food service officer”在英语服务场景中可理解，但“officer”带有职务色彩，不如“delivery specialist”或“food delivery staff”自然贴切。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离了源文可能存在的对话承接语境（“那”），且“food service officer”在常见送餐语境中不够精准，整体语境锚定一般。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001746,
+ "api_key_env_var": "LLM_API_KEY"
+}

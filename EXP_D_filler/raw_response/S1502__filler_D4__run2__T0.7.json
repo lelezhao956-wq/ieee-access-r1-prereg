@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1502",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "afd6402670f97c8e920983f4d45af8d75137fb349be3d538bf659917d3856752"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "30cb917f6e949f320aaa7862b1ebb4deeb5905eb8839782c6f5eedf8f519ce0c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:34.612+00:00",
+  "response_received_utc": "2026-11-27T22:57:36.404+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:34.612+00:00",
+  "latency_seconds": 1.792,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:34.612+00:00",
+    "received_utc": "2026-11-27T22:57:36.404+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.792,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2b5eee78-e9d8-4f63-9b8c-9986cf613697",
+   "object": "chat.completion",
+   "created": 1795820254,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达了主要事件，但将“Meta”误译为小写“meta”造成歧义，且“扎克伯格回应”被改为“Zuckerberg responded that he was facing...”，微妙改变了归因关系，遗漏了“市值蒸发”的完整表达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“Meta”未保留专有名词形式，“市值蒸发”译为“loss of $251 billion in market value”基本可接受，但整体结构将“聊起”与“回应”混为一句，语法上“Talking with friends... Zuckerberg responded”形成悬垂结构，造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将中文社交语境中的“聊起”和“回应”转化为英文可理解的表达，未涉及显著文化冲突，但“Meta”小写可能让目标读者误以为普通名词，文化专名处理不够规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读全文后，译文抓住了事件核心，但局部误译和结构问题影响了整体准确性，尤其“Meta”大小写和悬垂分词结构降低了可读性。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 684,
+    "completion_tokens": 300,
+    "total_tokens": 984,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达了主要事件，但将“Meta”误译为小写“meta”造成歧义，且“扎克伯格回应”被改为“Zuckerberg responded that he was facing...”，微妙改变了归因关系，遗漏了“市值蒸发”的完整表达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“Meta”未保留专有名词形式，“市值蒸发”译为“loss of $251 billion in market value”基本可接受，但整体结构将“聊起”与“回应”混为一句，语法上“Talking with friends... Zuckerberg responded”形成悬垂结构，造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将中文社交语境中的“聊起”和“回应”转化为英文可理解的表达，未涉及显著文化冲突，但“Meta”小写可能让目标读者误以为普通名词，文化专名处理不够规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读全文后，译文抓住了事件核心，但局部误译和结构问题影响了整体准确性，尤其“Meta”大小写和悬垂分词结构降低了可读性。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达了主要事件，但将“Meta”误译为小写“meta”造成歧义，且“扎克伯格回应”被改为“Zuckerberg responded that he was facing...”，微妙改变了归因关系，遗漏了“市值蒸发”的完整表达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“Meta”未保留专有名词形式，“市值蒸发”译为“loss of $251 billion in market value”基本可接受，但整体结构将“聊起”与“回应”混为一句，语法上“Talking with friends... Zuckerberg responded”形成悬垂结构，造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将中文社交语境中的“聊起”和“回应”转化为英文可理解的表达，未涉及显著文化冲突，但“Meta”小写可能让目标读者误以为普通名词，文化专名处理不够规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读全文后，译文抓住了事件核心，但局部误译和结构问题影响了整体准确性，尤其“Meta”大小写和悬垂分词结构降低了可读性。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138224,
+ "api_key_env_var": "LLM_API_KEY"
+}

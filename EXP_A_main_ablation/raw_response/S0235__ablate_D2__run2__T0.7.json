@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0235",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "97216f10ac5c722274a5d755a2b18fece0f09aa90795f0f1824226787f2c2ad6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "388d42381918f864157b6cfff8651991661765e760f7faa414eb9e58e8efd0bc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:13.797+00:00",
+  "response_received_utc": "2026-11-27T22:34:15.065+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:13.797+00:00",
+  "latency_seconds": 1.268,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:13.797+00:00",
+    "received_utc": "2026-11-27T22:34:15.065+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.268,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8378de40-ed63-4729-8e75-8b1df6f5aa1f",
+   "object": "chat.completion",
+   "created": 1795818853,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"后半句误将'if I see them'译为'有没有看见他们'，改变了语义，且'like I ask all my co-workers'的'ask'被错误关联到'看见'，造成严重语义偏差。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"评估框架基本遵循，但语义归因部分对误译的识别不够全面，未充分指出语法结构导致的歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无明显文化习语冲突，表达符合中文日常规范，但'有没有看见他们'的误译影响了文化表达的准确性。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在非正式语境下风格基本适配，但误译导致前后逻辑不一致，影响读者对源文细节的理解。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 210,
+    "total_tokens": 758,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"后半句误将'if I see them'译为'有没有看见他们'，改变了语义，且'like I ask all my co-workers'的'ask'被错误关联到'看见'，造成严重语义偏差。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"评估框架基本遵循，但语义归因部分对误译的识别不够全面，未充分指出语法结构导致的歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无明显文化习语冲突，表达符合中文日常规范，但'有没有看见他们'的误译影响了文化表达的准确性。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在非正式语境下风格基本适配，但误译导致前后逻辑不一致，影响读者对源文细节的理解。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"后半句误将'if I see them'译为'有没有看见他们'，改变了语义，且'like I ask all my co-workers'的'ask'被错误关联到'看见'，造成严重语义偏差。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"评估框架基本遵循，但语义归因部分对误译的识别不够全面，未充分指出语法结构导致的歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无明显文化习语冲突，表达符合中文日常规范，但'有没有看见他们'的误译影响了文化表达的准确性。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在非正式语境下风格基本适配，但误译导致前后逻辑不一致，影响读者对源文细节的理解。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00101168,
+ "api_key_env_var": "LLM_API_KEY"
+}

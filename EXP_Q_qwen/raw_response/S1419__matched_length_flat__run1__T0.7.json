@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1419",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9871e00771a8a8c657eab5a067c439ff81a8d29d6fd9d98dd2e199d7f772099a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ba4075b230d604229830612bbea76eb8581231f7d46b5d7c4bda1facaf7b6c58",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:41.446+00:00",
+  "response_received_utc": "2026-11-27T21:38:50.218+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:41.446+00:00",
+  "latency_seconds": 8.772,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:41.446+00:00",
+    "received_utc": "2026-11-27T21:38:50.218+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.772,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘为什么还是执行中’的核心语义，‘Why is it still currently being implemented’完整保留了疑问语气、持续进行状态（still + currently being implemented）及动作未完成的语义，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本适配常见技术/项目管理语境下的用户查询意图，但‘currently being implemented’略显冗余正式；更自然的口语化表达如‘still in progress’或‘still running’可能更贴合原句简洁急切的提问风格。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达任务/流程状态时均习惯用进行时态强调动态未完成性，‘still being implemented’符合英语母语者对系统状态查询的惯用表达，无文化错位或语用不适。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在孤立短句层面语境合理，但‘implemented’隐含‘被实施/部署’的他动意味，而中文‘执行中’在IT场景下常指程序运行（running）、任务执行（executing）或流程推进（in progress），‘implemented’可能轻微偏向项目落地层面，与高频技术语境中的‘execution’存在细微语义偏移。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815522,
+   "id": "chatcmpl-7421d0f9-5cc6-9183-9b3d-c7529dc3565e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 662,
+    "total_tokens": 998
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘为什么还是执行中’的核心语义，‘Why is it still currently being implemented’完整保留了疑问语气、持续进行状态（still + currently being implemented）及动作未完成的语义，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本适配常见技术/项目管理语境下的用户查询意图，但‘currently being implemented’略显冗余正式；更自然的口语化表达如‘still in progress’或‘still running’可能更贴合原句简洁急切的提问风格。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达任务/流程状态时均习惯用进行时态强调动态未完成性，‘still being implemented’符合英语母语者对系统状态查询的惯用表达，无文化错位或语用不适。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在孤立短句层面语境合理，但‘implemented’隐含‘被实施/部署’的他动意味，而中文‘执行中’在IT场景下常指程序运行（running）、任务执行（executing）或流程推进（in progress），‘implemented’可能轻微偏向项目落地层面，与高频技术语境中的‘execution’存在细微语义偏移。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘为什么还是执行中’的核心语义，‘Why is it still currently being implemented’完整保留了疑问语气、持续进行状态（still + currently being implemented）及动作未完成的语义，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本适配常见技术/项目管理语境下的用户查询意图，但‘currently being implemented’略显冗余正式；更自然的口语化表达如‘still in progress’或‘still running’可能更贴合原句简洁急切的提问风格。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达任务/流程状态时均习惯用进行时态强调动态未完成性，‘still being implemented’符合英语母语者对系统状态查询的惯用表达，无文化错位或语用不适。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在孤立短句层面语境合理，但‘implemented’隐含‘被实施/部署’的他动意味，而中文‘执行中’在IT场景下常指程序运行（running）、任务执行（executing）或流程推进（in progress），‘implemented’可能轻微偏向项目落地层面，与高频技术语境中的‘execution’存在细微语义偏移。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012016,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

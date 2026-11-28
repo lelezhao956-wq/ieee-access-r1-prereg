@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1013",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91d338c4008644c1d81911e62be6d44ac7e4d041299367b30c7ab9939ee8a2a2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "67449d92a8cb1b66dfbca0a2698457e870246292ace34c1998dea59bba294ef3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:39.541+00:00",
+  "response_received_utc": "2026-11-27T22:22:41.283+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:39.541+00:00",
+  "latency_seconds": 1.743,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:39.541+00:00",
+    "received_utc": "2026-11-27T22:22:41.283+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.742,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5ace6421-dc52-4ff9-aa27-5af852d624bd",
+   "object": "chat.completion",
+   "created": 1795818159,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了作品标题中的“异闻录”和“泰国异闻录”等具体书名，且“they”指代不明，误译了“悬疑怪才”为“suspense geeks”，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“异闻录”未译，书名不完整，误译“悬疑怪才”，语义丢失严重，结构上未能清晰传达源文信息。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“异闻录”的文化内涵未体现，“一本正经地胡说八道”译为“serious nonsense”虽可理解但风格略失，整体文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够背景信息，书名翻译不完整，专业领域（出版、悬疑）术语处理不当，难以满足目标语境要求。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 264,
+    "total_tokens": 891,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 243
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了作品标题中的“异闻录”和“泰国异闻录”等具体书名，且“they”指代不明，误译了“悬疑怪才”为“suspense geeks”，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“异闻录”未译，书名不完整，误译“悬疑怪才”，语义丢失严重，结构上未能清晰传达源文信息。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“异闻录”的文化内涵未体现，“一本正经地胡说八道”译为“serious nonsense”虽可理解但风格略失，整体文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够背景信息，书名翻译不完整，专业领域（出版、悬疑）术语处理不当，难以满足目标语境要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了作品标题中的“异闻录”和“泰国异闻录”等具体书名，且“they”指代不明，误译了“悬疑怪才”为“suspense geeks”，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“异闻录”未译，书名不完整，误译“悬疑怪才”，语义丢失严重，结构上未能清晰传达源文信息。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“异闻录”的文化内涵未体现，“一本正经地胡说八道”译为“serious nonsense”虽可理解但风格略失，整体文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够背景信息，书名翻译不完整，专业领域（出版、悬疑）术语处理不当，难以满足目标语境要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130668,
+ "api_key_env_var": "LLM_API_KEY"
+}

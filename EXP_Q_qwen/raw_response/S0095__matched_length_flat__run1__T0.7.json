@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0095",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9a37924deca8c861ab90686e1771a83ac70ea920a81a3fdfdbeae2de49f83e0b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e2ac3378d6fc6b87c73885f735aa345c3fe7e91d03091746414642e68fca73b3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:05.373+00:00",
+  "response_received_utc": "2026-11-27T21:51:16.038+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:05.373+00:00",
+  "latency_seconds": 10.665,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:05.373+00:00",
+    "received_utc": "2026-11-27T21:51:16.038+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.665,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'Automatically power off after' 被误译为'自动关机后'（应为'自动关机前'），且'list beside'被错译为'旁边的列表'（实为'其右侧的下拉列表/选项列表'），'time before your #PRS_ORG# eReader shuts down' 被生硬直译为'关闭之前的时间'，未传达'延迟关机时长设置'的核心功能含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令性交互逻辑完全错位：源文是清晰的操作路径（点击→选择→完成设定），译文却将动作对象混淆（'自动关机后旁边的列表'语法不通），动词'点击'与宾语搭配失当，缺乏对用户操作意图的有效引导，不符合技术文档指令句的Prompt Routing规范。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留#PRS_ORG#占位符符合本地化惯例，但'关机'一词在中文电子阅读器语境中通常说'待机'或'休眠'而非'关机'，且'列表'未按中文UI习惯译为'下拉菜单'或'选项列表'，存在术语文化适配不足，但未引发严重文化抵触。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离设备设置界面语境：源文明确指向系统设置中'自动关机倒计时'功能项，译文却呈现为模糊、不合逻辑的物理空间描述（'旁边'），未体现下拉控件、时间选项枚举等关键界面要素，导致用户无法在真实界面中定位对应操作目标。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816266,
+   "id": "chatcmpl-62f24613-7265-9045-aac9-72749989c007",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 420,
+    "prompt_tokens": 704,
+    "total_tokens": 1124
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'Automatically power off after' 被误译为'自动关机后'（应为'自动关机前'），且'list beside'被错译为'旁边的列表'（实为'其右侧的下拉列表/选项列表'），'time before your #PRS_ORG# eReader shuts down' 被生硬直译为'关闭之前的时间'，未传达'延迟关机时长设置'的核心功能含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令性交互逻辑完全错位：源文是清晰的操作路径（点击→选择→完成设定），译文却将动作对象混淆（'自动关机后旁边的列表'语法不通），动词'点击'与宾语搭配失当，缺乏对用户操作意图的有效引导，不符合技术文档指令句的Prompt Routing规范。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留#PRS_ORG#占位符符合本地化惯例，但'关机'一词在中文电子阅读器语境中通常说'待机'或'休眠'而非'关机'，且'列表'未按中文UI习惯译为'下拉菜单'或'选项列表'，存在术语文化适配不足，但未引发严重文化抵触。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离设备设置界面语境：源文明确指向系统设置中'自动关机倒计时'功能项，译文却呈现为模糊、不合逻辑的物理空间描述（'旁边'），未体现下拉控件、时间选项枚举等关键界面要素，导致用户无法在真实界面中定位对应操作目标。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'Automatically power off after' 被误译为'自动关机后'（应为'自动关机前'），且'list beside'被错译为'旁边的列表'（实为'其右侧的下拉列表/选项列表'），'time before your #PRS_ORG# eReader shuts down' 被生硬直译为'关闭之前的时间'，未传达'延迟关机时长设置'的核心功能含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令性交互逻辑完全错位：源文是清晰的操作路径（点击→选择→完成设定），译文却将动作对象混淆（'自动关机后旁边的列表'语法不通），动词'点击'与宾语搭配失当，缺乏对用户操作意图的有效引导，不符合技术文档指令句的Prompt Routing规范。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留#PRS_ORG#占位符符合本地化惯例，但'关机'一词在中文电子阅读器语境中通常说'待机'或'休眠'而非'关机'，且'列表'未按中文UI习惯译为'下拉菜单'或'选项列表'，存在术语文化适配不足，但未引发严重文化抵触。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离设备设置界面语境：源文明确指向系统设置中'自动关机倒计时'功能项，译文却呈现为模糊、不合逻辑的物理空间描述（'旁边'），未体现下拉控件、时间选项枚举等关键界面要素，导致用户无法在真实界面中定位对应操作目标。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014032,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

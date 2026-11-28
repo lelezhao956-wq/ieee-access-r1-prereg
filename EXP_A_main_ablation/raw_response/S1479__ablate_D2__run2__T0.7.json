@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1479",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0c2d304a5031a10b998d86a3ad23e9bfe7a854e875515eee6e5aed3d8c714322"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "de17b6ac7fd6bc96766d735a2b014bb58f001f736c68f595e05d5349780aa75d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:35.866+00:00",
+  "response_received_utc": "2026-11-27T21:38:37.270+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:35.866+00:00",
+  "latency_seconds": 1.405,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:35.866+00:00",
+    "received_utc": "2026-11-27T21:38:37.270+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.404,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f981e3b9-e310-40b5-a4b3-675f866c6320",
+   "object": "chat.completion",
+   "created": 1795815516,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'送错了'误译为'by mistake'，暗示送错是故意的错误行为而非送错货，且'got 2 things delivered by mistake'语义模糊，未清晰传达'两样东西送错了'的信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但根据要求省略评分。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本符合目标文化表达习惯，但'package'可能被误解为包裹而非套餐，文化映射不够精准。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般餐饮或服务场景，但'package'一词在目标语境中可能产生歧义，背景信息不足。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 202,
+    "total_tokens": 743,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'送错了'误译为'by mistake'，暗示送错是故意的错误行为而非送错货，且'got 2 things delivered by mistake'语义模糊，未清晰传达'两样东西送错了'的信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但根据要求省略评分。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本符合目标文化表达习惯，但'package'可能被误解为包裹而非套餐，文化映射不够精准。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般餐饮或服务场景，但'package'一词在目标语境中可能产生歧义，背景信息不足。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'送错了'误译为'by mistake'，暗示送错是故意的错误行为而非送错货，且'got 2 things delivered by mistake'语义模糊，未清晰传达'两样东西送错了'的信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但根据要求省略评分。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本符合目标文化表达习惯，但'package'可能被误解为包裹而非套餐，文化映射不够精准。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般餐饮或服务场景，但'package'一词在目标语境中可能产生歧义，背景信息不足。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00097268,
+ "api_key_env_var": "LLM_API_KEY"
+}

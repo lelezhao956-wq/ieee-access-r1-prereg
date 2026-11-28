@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1404",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d146eeba00e0deae4de66a7a0b0ddd8e63a75cec26f63cee5c76fdec366167b7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4a0be51bb2ec11abd1066b08c59e4fff0a0b67e21a84579f837c88811e3ea67f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:45.426+00:00",
+  "response_received_utc": "2026-11-27T21:46:57.260+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:45.426+00:00",
+  "latency_seconds": 11.834,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:45.426+00:00",
+    "received_utc": "2026-11-27T21:46:57.260+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.834,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘郑州’被误译为专有设备名的一部分而非产地修饰语）、结构错乱（将‘检查井混凝土模块生产加工设备’与‘郑州井壁砖模块设备’并列混同），且‘shaft lining brick module equipment’属错误术语组合，源文实际指同一类设备在郑州生产的版本，而非两种设备；‘特点及优势’被机械前置，破坏逻辑主谓关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘检查井’译为‘Inspection Well’正确，但‘井壁砖模块’误译为‘Shaft Lining Brick Module’（应为‘well shaft wall brick module’或更准确的行业术语‘precast concrete well riser module’）；语法上名词堆砌无主干动词，导致句法崩溃；整体未区分标题层级与说明性内容，结构完全失序。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未做任何跨文化适配：中文标题习惯用‘地点+产品+特性’结构（如‘郑州产…设备的特点’），而英文需重构为符合技术文档惯例的‘Features and Advantages of Zhengzhou-Manufactured Concrete Inspection Well Module Production Equipment’；‘井壁砖’是特定中国市政施工术语，直译‘shaft lining brick’在英语工程语境中不存在对应概念，暴露文化-专业认知断层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离市政工程设备领域规范：未采用ASTM/EN标准术语（如‘precast concrete utility access module’），未体现‘生产加工设备’作为专用机械系统的属性（应含‘machinery’, ‘production line’, ‘fabrication system’等要素），也未适配英文技术文档标题简洁、信息前置、逻辑主次分明的风格。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816006,
+   "id": "chatcmpl-e9d5e3c8-8c34-98e1-852c-6d7d5ee9952c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 452,
+    "prompt_tokens": 716,
+    "total_tokens": 1168
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘郑州’被误译为专有设备名的一部分而非产地修饰语）、结构错乱（将‘检查井混凝土模块生产加工设备’与‘郑州井壁砖模块设备’并列混同），且‘shaft lining brick module equipment’属错误术语组合，源文实际指同一类设备在郑州生产的版本，而非两种设备；‘特点及优势’被机械前置，破坏逻辑主谓关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘检查井’译为‘Inspection Well’正确，但‘井壁砖模块’误译为‘Shaft Lining Brick Module’（应为‘well shaft wall brick module’或更准确的行业术语‘precast concrete well riser module’）；语法上名词堆砌无主干动词，导致句法崩溃；整体未区分标题层级与说明性内容，结构完全失序。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未做任何跨文化适配：中文标题习惯用‘地点+产品+特性’结构（如‘郑州产…设备的特点’），而英文需重构为符合技术文档惯例的‘Features and Advantages of Zhengzhou-Manufactured Concrete Inspection Well Module Production Equipment’；‘井壁砖’是特定中国市政施工术语，直译‘shaft lining brick’在英语工程语境中不存在对应概念，暴露文化-专业认知断层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离市政工程设备领域规范：未采用ASTM/EN标准术语（如‘precast concrete utility access module’），未体现‘生产加工设备’作为专用机械系统的属性（应含‘machinery’, ‘production line’, ‘fabrication system’等要素），也未适配英文技术文档标题简洁、信息前置、逻辑主次分明的风格。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘郑州’被误译为专有设备名的一部分而非产地修饰语）、结构错乱（将‘检查井混凝土模块生产加工设备’与‘郑州井壁砖模块设备’并列混同），且‘shaft lining brick module equipment’属错误术语组合，源文实际指同一类设备在郑州生产的版本，而非两种设备；‘特点及优势’被机械前置，破坏逻辑主谓关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘检查井’译为‘Inspection Well’正确，但‘井壁砖模块’误译为‘Shaft Lining Brick Module’（应为‘well shaft wall brick module’或更准确的行业术语‘precast concrete well riser module’）；语法上名词堆砌无主干动词，导致句法崩溃；整体未区分标题层级与说明性内容，结构完全失序。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未做任何跨文化适配：中文标题习惯用‘地点+产品+特性’结构（如‘郑州产…设备的特点’），而英文需重构为符合技术文档惯例的‘Features and Advantages of Zhengzhou-Manufactured Concrete Inspection Well Module Production Equipment’；‘井壁砖’是特定中国市政施工术语，直译‘shaft lining brick’在英语工程语境中不存在对应概念，暴露文化-专业认知断层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离市政工程设备领域规范：未采用ASTM/EN标准术语（如‘precast concrete utility access module’），未体现‘生产加工设备’作为专用机械系统的属性（应含‘machinery’, ‘production line’, ‘fabrication system’等要素），也未适配英文技术文档标题简洁、信息前置、逻辑主次分明的风格。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014768,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

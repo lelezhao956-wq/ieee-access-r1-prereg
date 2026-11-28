@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0287",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2fb1f5dd55608f0a0d23571118eeb110fa0aee63b0a55fc4ebcc119ce53fee59"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "80eb48c4ff334e80b82ed1d7d80947084a80141dcd82a7365cbcc952e9ef89a3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:50.878+00:00",
+  "response_received_utc": "2026-11-27T22:04:59.551+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:50.878+00:00",
+  "latency_seconds": 8.674,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:50.878+00:00",
+    "received_utc": "2026-11-27T22:04:59.551+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.674,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键语义：'didn't cover the bottom of the car' 被错误简化为‘关于车底的’，完全丢失否定意义（未覆盖/未拍到）和动作关系，且‘which’定语从句逻辑断裂，导致误解为视频照片的主题是车底，而非拍摄范围不全。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓宾结构失衡（‘我也有……但这些关于车底的’缺乏谓语动词，成分残缺）；准确性上将否定性状语误作名词性主题；整体一致性崩溃，未能分阶段处理源文信息流。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无明显文化习语或跨文化冲突，‘车底’在中英文技术语境中语义对等，译文虽错误但未引入文化不适配表达；目标语规范未被违背，仅属语言能力缺陷而非文化误判。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显不适配技术/取证语境——源文暗示影像资料存在拍摄盲区（如事故勘查、车辆检测），需精确传达‘未覆盖底部’这一关键缺陷，而译文模糊化甚至反转语义，无法满足专业场景的准确性和可操作性要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817091,
+   "id": "chatcmpl-d522cc24-51ce-9bb1-b4c8-11ceca389578",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 705,
+    "total_tokens": 1035
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键语义：'didn't cover the bottom of the car' 被错误简化为‘关于车底的’，完全丢失否定意义（未覆盖/未拍到）和动作关系，且‘which’定语从句逻辑断裂，导致误解为视频照片的主题是车底，而非拍摄范围不全。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓宾结构失衡（‘我也有……但这些关于车底的’缺乏谓语动词，成分残缺）；准确性上将否定性状语误作名词性主题；整体一致性崩溃，未能分阶段处理源文信息流。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无明显文化习语或跨文化冲突，‘车底’在中英文技术语境中语义对等，译文虽错误但未引入文化不适配表达；目标语规范未被违背，仅属语言能力缺陷而非文化误判。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显不适配技术/取证语境——源文暗示影像资料存在拍摄盲区（如事故勘查、车辆检测），需精确传达‘未覆盖底部’这一关键缺陷，而译文模糊化甚至反转语义，无法满足专业场景的准确性和可操作性要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键语义：'didn't cover the bottom of the car' 被错误简化为‘关于车底的’，完全丢失否定意义（未覆盖/未拍到）和动作关系，且‘which’定语从句逻辑断裂，导致误解为视频照片的主题是车底，而非拍摄范围不全。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓宾结构失衡（‘我也有……但这些关于车底的’缺乏谓语动词，成分残缺）；准确性上将否定性状语误作名词性主题；整体一致性崩溃，未能分阶段处理源文信息流。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无明显文化习语或跨文化冲突，‘车底’在中英文技术语境中语义对等，译文虽错误但未引入文化不适配表达；目标语规范未被违背，仅属语言能力缺陷而非文化误判。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显不适配技术/取证语境——源文暗示影像资料存在拍摄盲区（如事故勘查、车辆检测），需精确传达‘未覆盖底部’这一关键缺陷，而译文模糊化甚至反转语义，无法满足专业场景的准确性和可操作性要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001224,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

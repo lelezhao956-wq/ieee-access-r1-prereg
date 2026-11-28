@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1637",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fde6b315e23c2c459aea290fe64c76a63467a7b510e689cea4d08d4b9c33f9b6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8880e61013629c1651557c04656010b5667d3067c1efc48f8d2b9cfb93d0631c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:42.239+00:00",
+  "response_received_utc": "2026-11-27T21:32:52.876+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:42.239+00:00",
+  "latency_seconds": 10.638,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:42.239+00:00",
+    "received_utc": "2026-11-27T21:32:52.876+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.638,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错译和结构混乱，如将括号内动词‘安装、清洗、维修’错误处理为孤立名词短语，‘专业美缝’直译为无意义的‘professional beauty sewing’，且服务对象与动词逻辑关系断裂，导致核心业务信息严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本覆盖了源文中所有服务条目，但未正确识别并路由动词性功能（如‘承接…’应译为‘offer/install/clean/repair…’等主动服务动词），导致句式僵化、语法残缺（如缺少谓语动词、乱加逗号分隔），功能性表达不清晰。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"多项术语缺乏本地化适配：‘壁挂炉热水器’被拆解为两个独立设备（wall-hung boilers, water heaters），实则常合称‘combi boiler’；‘美缝’是中文家装特有工艺，应译为‘grout sealing’或‘tile joint beautification’，而非字面荒谬的‘beauty sewing’；‘灶头’译为‘stoves’虽可接受，但更精准应为‘cooktops’或‘hobs’以区分整体灶具。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离服务广告语境：源文是面向居民的简明家政服务招揽文案，需突出专业性、可信度与可及性，但译文堆砌名词、缺失主谓结构、用词生硬（如‘glass cleaning’未体现‘擦玻璃’的上门服务属性），无法在英语市场实现同等交际功能。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815163,
+   "id": "chatcmpl-f533930a-c4c3-90f8-bdbd-c2ef82179520",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 421,
+    "prompt_tokens": 745,
+    "total_tokens": 1166
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错译和结构混乱，如将括号内动词‘安装、清洗、维修’错误处理为孤立名词短语，‘专业美缝’直译为无意义的‘professional beauty sewing’，且服务对象与动词逻辑关系断裂，导致核心业务信息严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本覆盖了源文中所有服务条目，但未正确识别并路由动词性功能（如‘承接…’应译为‘offer/install/clean/repair…’等主动服务动词），导致句式僵化、语法残缺（如缺少谓语动词、乱加逗号分隔），功能性表达不清晰。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"多项术语缺乏本地化适配：‘壁挂炉热水器’被拆解为两个独立设备（wall-hung boilers, water heaters），实则常合称‘combi boiler’；‘美缝’是中文家装特有工艺，应译为‘grout sealing’或‘tile joint beautification’，而非字面荒谬的‘beauty sewing’；‘灶头’译为‘stoves’虽可接受，但更精准应为‘cooktops’或‘hobs’以区分整体灶具。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离服务广告语境：源文是面向居民的简明家政服务招揽文案，需突出专业性、可信度与可及性，但译文堆砌名词、缺失主谓结构、用词生硬（如‘glass cleaning’未体现‘擦玻璃’的上门服务属性），无法在英语市场实现同等交际功能。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错译和结构混乱，如将括号内动词‘安装、清洗、维修’错误处理为孤立名词短语，‘专业美缝’直译为无意义的‘professional beauty sewing’，且服务对象与动词逻辑关系断裂，导致核心业务信息严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本覆盖了源文中所有服务条目，但未正确识别并路由动词性功能（如‘承接…’应译为‘offer/install/clean/repair…’等主动服务动词），导致句式僵化、语法残缺（如缺少谓语动词、乱加逗号分隔），功能性表达不清晰。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"多项术语缺乏本地化适配：‘壁挂炉热水器’被拆解为两个独立设备（wall-hung boilers, water heaters），实则常合称‘combi boiler’；‘美缝’是中文家装特有工艺，应译为‘grout sealing’或‘tile joint beautification’，而非字面荒谬的‘beauty sewing’；‘灶头’译为‘stoves’虽可接受，但更精准应为‘cooktops’或‘hobs’以区分整体灶具。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离服务广告语境：源文是面向居民的简明家政服务招揽文案，需突出专业性、可信度与可及性，但译文堆砌名词、缺失主谓结构、用词生硬（如‘glass cleaning’未体现‘擦玻璃’的上门服务属性），无法在英语市场实现同等交际功能。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001438,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

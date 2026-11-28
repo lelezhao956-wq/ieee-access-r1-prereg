@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0751",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fd9314a63f1c3cfcf3094577b6d221f979cacd259237d09256f1cafe243d8d3f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cb96fc183f05f6f1c58901d1f232097df329ebf80a41721f2db4ca2c20a44512",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:56.169+00:00",
+  "response_received_utc": "2026-11-27T21:49:58.887+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:56.169+00:00",
+  "latency_seconds": 2.718,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:56.169+00:00",
+    "received_utc": "2026-11-27T21:49:58.887+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.718,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "de7dd0e2-320c-4254-9c21-b56c1cecdd0f",
+   "object": "chat.completion",
+   "created": 1795816196,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'for his part in fighting the revolution'（因参与对抗革命的战斗）误译为'因参与推翻其父亲穆阿迈尔·卡扎菲的革命'，方向完全颠倒，赛义夫是镇压革命的一方而非参与推翻其父的革命，属严重语义误译。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'fighting the revolution'处理错误，把'对抗革命'误读为'参与革命'，且'convicted in absentia'译为'缺席宣判'不够规范（应为'缺席判处/缺席定罪'），核心准确性存在重大缺陷。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"人名'赛义夫·卡扎菲''穆阿迈尔·卡扎菲'音译基本规范，利比亚革命背景可辨识，但因误译导致历史事实颠倒，文化语境传达失真。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为新闻/法律语境译文，'战争罪''缺席'等术语尚可，但核心事实关系（镇压革命而非参与推翻其父）被颠倒，专业语境下不可接受。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 285,
+    "total_tokens": 880,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 467
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'for his part in fighting the revolution'（因参与对抗革命的战斗）误译为'因参与推翻其父亲穆阿迈尔·卡扎菲的革命'，方向完全颠倒，赛义夫是镇压革命的一方而非参与推翻其父的革命，属严重语义误译。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'fighting the revolution'处理错误，把'对抗革命'误读为'参与革命'，且'convicted in absentia'译为'缺席宣判'不够规范（应为'缺席判处/缺席定罪'），核心准确性存在重大缺陷。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"人名'赛义夫·卡扎菲''穆阿迈尔·卡扎菲'音译基本规范，利比亚革命背景可辨识，但因误译导致历史事实颠倒，文化语境传达失真。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为新闻/法律语境译文，'战争罪''缺席'等术语尚可，但核心事实关系（镇压革命而非参与推翻其父）被颠倒，专业语境下不可接受。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'for his part in fighting the revolution'（因参与对抗革命的战斗）误译为'因参与推翻其父亲穆阿迈尔·卡扎菲的革命'，方向完全颠倒，赛义夫是镇压革命的一方而非参与推翻其父的革命，属严重语义误译。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'fighting the revolution'处理错误，把'对抗革命'误读为'参与革命'，且'convicted in absentia'译为'缺席宣判'不够规范（应为'缺席判处/缺席定罪'），核心准确性存在重大缺陷。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"人名'赛义夫·卡扎菲''穆阿迈尔·卡扎菲'音译基本规范，利比亚革命背景可辨识，但因误译导致历史事实颠倒，文化语境传达失真。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为新闻/法律语境译文，'战争罪''缺席'等术语尚可，但核心事实关系（镇压革命而非参与推翻其父）被颠倒，专业语境下不可接受。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00160956,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1077",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "86fdd5f6b6a1180c5f8ce6ea0626aede857e36fc576677b51b9006c664b16074"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b1f247ba3655720384c755c13cf71d5e9daa3b69867a10085687915d7264a517",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:31.742+00:00",
+  "response_received_utc": "2026-11-27T22:35:43.378+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:31.742+00:00",
+  "latency_seconds": 11.637,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:31.742+00:00",
+    "received_utc": "2026-11-27T22:35:43.378+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.637,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'the owner finally settled the house' 将‘买方陆先生’错误译为‘房主’，且‘settled the house’语义完全错误；‘临门一脚’被完全遗漏；‘定金交了，房款也准备好了’被简化为模糊的‘having the payment ready’，丢失关键动作主体（陆先生）和法律/交易语义层次。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘定金’（deposit）、‘房款’（house purchase payment）、‘临门一脚’（crucial final step）均未准确处理；主语混淆（owner vs. buyer）导致全句逻辑颠倒；段落结构未能反映源文‘期待—突变—情绪反应’的因果链；语法层面主谓错配、时态混乱（‘finally settled’与上下文时间线矛盾）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘临门一脚’作为体育隐喻表关键收尾环节，未作文化适配（如‘the final hurdle’或‘the last step before signing’），直接省略；中文房产交易中‘定金’具法律约束力，而英文‘deposit’在英美法系易与‘earnest money’混淆，但译文未加说明或选择更精准术语；整体未考虑目标读者对中式购房纠纷流程的认知盲区。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配房地产交易专业语境：‘定金’应区别于‘订金’，需体现其担保性质；‘签合同’是法定要式行为，不可泛化为‘agree to sign’；情绪表达‘无奈又愤怒’被弱化为‘helpless and angry’，缺失中文里‘无奈’所承载的制度性无力感；无任何背景补足以支撑非中文读者理解卖方单方毁约的异常性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818932,
+   "id": "chatcmpl-3ccfd2ec-1ec6-9222-94ce-6e18fc4935e0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 466,
+    "prompt_tokens": 757,
+    "total_tokens": 1223
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'the owner finally settled the house' 将‘买方陆先生’错误译为‘房主’，且‘settled the house’语义完全错误；‘临门一脚’被完全遗漏；‘定金交了，房款也准备好了’被简化为模糊的‘having the payment ready’，丢失关键动作主体（陆先生）和法律/交易语义层次。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘定金’（deposit）、‘房款’（house purchase payment）、‘临门一脚’（crucial final step）均未准确处理；主语混淆（owner vs. buyer）导致全句逻辑颠倒；段落结构未能反映源文‘期待—突变—情绪反应’的因果链；语法层面主谓错配、时态混乱（‘finally settled’与上下文时间线矛盾）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘临门一脚’作为体育隐喻表关键收尾环节，未作文化适配（如‘the final hurdle’或‘the last step before signing’），直接省略；中文房产交易中‘定金’具法律约束力，而英文‘deposit’在英美法系易与‘earnest money’混淆，但译文未加说明或选择更精准术语；整体未考虑目标读者对中式购房纠纷流程的认知盲区。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配房地产交易专业语境：‘定金’应区别于‘订金’，需体现其担保性质；‘签合同’是法定要式行为，不可泛化为‘agree to sign’；情绪表达‘无奈又愤怒’被弱化为‘helpless and angry’，缺失中文里‘无奈’所承载的制度性无力感；无任何背景补足以支撑非中文读者理解卖方单方毁约的异常性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'the owner finally settled the house' 将‘买方陆先生’错误译为‘房主’，且‘settled the house’语义完全错误；‘临门一脚’被完全遗漏；‘定金交了，房款也准备好了’被简化为模糊的‘having the payment ready’，丢失关键动作主体（陆先生）和法律/交易语义层次。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘定金’（deposit）、‘房款’（house purchase payment）、‘临门一脚’（crucial final step）均未准确处理；主语混淆（owner vs. buyer）导致全句逻辑颠倒；段落结构未能反映源文‘期待—突变—情绪反应’的因果链；语法层面主谓错配、时态混乱（‘finally settled’与上下文时间线矛盾）。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘临门一脚’作为体育隐喻表关键收尾环节，未作文化适配（如‘the final hurdle’或‘the last step before signing’），直接省略；中文房产交易中‘定金’具法律约束力，而英文‘deposit’在英美法系易与‘earnest money’混淆，但译文未加说明或选择更精准术语；整体未考虑目标读者对中式购房纠纷流程的认知盲区。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配房地产交易专业语境：‘定金’应区别于‘订金’，需体现其担保性质；‘签合同’是法定要式行为，不可泛化为‘agree to sign’；情绪表达‘无奈又愤怒’被弱化为‘helpless and angry’，缺失中文里‘无奈’所承载的制度性无力感；无任何背景补足以支撑非中文读者理解卖方单方毁约的异常性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015376,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

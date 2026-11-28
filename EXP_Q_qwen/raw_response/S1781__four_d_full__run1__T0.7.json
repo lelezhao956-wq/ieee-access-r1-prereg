@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1781",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "69d139672ad2087ceb728558baf163a41533a45388999f1170e2c0f7bbd4ba1c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4307d08196381cc95d78d588473ab7cb63596063ec31fd76620253e251ca7fe6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:13.794+00:00",
+  "response_received_utc": "2026-11-27T22:00:23.687+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:13.794+00:00",
+  "latency_seconds": 9.893,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:13.794+00:00",
+    "received_utc": "2026-11-27T22:00:23.687+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.893,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完全忠实于源文语义，无信息遗漏、误译或歧义；'你的骑手'直译为'your rider'在英语中语法正确且语境可接受，'went'准确对应'去了哪里'的完成性位移含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'骑手'译为'rider'恰当（通用义项，无领域冲突）；语法结构（特殊疑问句+助动词did+过去式go）完全匹配中文疑问语气与时态；无错误类型，段落虽为单句但结构清晰，传达准确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'rider'在英语中无显著文化习语负担，但需注意中文'骑手'在当代语境常特指外卖/快递配送员，而英语'your rider'可能被优先理解为马术/自行车/摩托车骑手，存在一定语用偏差；译文未做显化调整，属中性直译，基本符合目标文化表达规范但略欠语境适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文未体现潜在任务背景（如外卖平台场景），若源文出自O2O应用，则'your rider'易引发歧义，理想译法可为'where is your delivery rider?'或'where did your delivery person go?'；风格中性，满足日常交流要求，但专业/本地化语境下信息密度不足。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816814,
+   "id": "chatcmpl-561693fa-96be-918c-bb93-78b4b4b12359",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 688,
+    "total_tokens": 1056
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完全忠实于源文语义，无信息遗漏、误译或歧义；'你的骑手'直译为'your rider'在英语中语法正确且语境可接受，'went'准确对应'去了哪里'的完成性位移含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'骑手'译为'rider'恰当（通用义项，无领域冲突）；语法结构（特殊疑问句+助动词did+过去式go）完全匹配中文疑问语气与时态；无错误类型，段落虽为单句但结构清晰，传达准确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'rider'在英语中无显著文化习语负担，但需注意中文'骑手'在当代语境常特指外卖/快递配送员，而英语'your rider'可能被优先理解为马术/自行车/摩托车骑手，存在一定语用偏差；译文未做显化调整，属中性直译，基本符合目标文化表达规范但略欠语境适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文未体现潜在任务背景（如外卖平台场景），若源文出自O2O应用，则'your rider'易引发歧义，理想译法可为'where is your delivery rider?'或'where did your delivery person go?'；风格中性，满足日常交流要求，但专业/本地化语境下信息密度不足。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完全忠实于源文语义，无信息遗漏、误译或歧义；'你的骑手'直译为'your rider'在英语中语法正确且语境可接受，'went'准确对应'去了哪里'的完成性位移含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'骑手'译为'rider'恰当（通用义项，无领域冲突）；语法结构（特殊疑问句+助动词did+过去式go）完全匹配中文疑问语气与时态；无错误类型，段落虽为单句但结构清晰，传达准确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'rider'在英语中无显著文化习语负担，但需注意中文'骑手'在当代语境常特指外卖/快递配送员，而英语'your rider'可能被优先理解为马术/自行车/摩托车骑手，存在一定语用偏差；译文未做显化调整，属中性直译，基本符合目标文化表达规范但略欠语境适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文未体现潜在任务背景（如外卖平台场景），若源文出自O2O应用，则'your rider'易引发歧义，理想译法可为'where is your delivery rider?'或'where did your delivery person go?'；风格中性，满足日常交流要求，但专业/本地化语境下信息密度不足。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012864,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

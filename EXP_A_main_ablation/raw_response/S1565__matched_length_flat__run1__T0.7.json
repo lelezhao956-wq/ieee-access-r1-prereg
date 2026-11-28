@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1565",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4ea5423bcd52d01441b8dd62986e1ddee606fcaa088f625de59603aaa7b1fc92"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dc4f6589f4906207149e3a97b10b6bb1e82b183754c85f5f8b16b3bf6b67ea46",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:26:28.320+00:00",
+  "response_received_utc": "2026-11-27T22:26:30.994+00:00",
+  "first_request_sent_utc": "2026-11-27T22:26:28.320+00:00",
+  "latency_seconds": 2.674,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:26:28.320+00:00",
+    "received_utc": "2026-11-27T22:26:30.994+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.674,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cea95da0-e7cb-42b8-8ed8-f5d6d0af80ee",
+   "object": "chat.completion",
+   "created": 1795818388,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的语义信息，但个别处如'健康告知'译为'health notification'不够准确，且最后'被拒赔的风险'与'理赔隐患'的并列关系在译文中处理为'risk of being rejected'，稍显简化，但整体语义保留较好。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文遵循了源文的论述逻辑，从业务员专业度的重要性到客户自投保的误区，再到健康告知和职业方面的主观意识导致理赔隐患，逻辑链条清晰，但个别连接词如'which will lead to'的因果关系稍强于源文。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文中的'健康告知'和'职业'是保险行业的特定概念，译文用'health notification and occupation'基本对应，但'健康告知'更地道的译法应为'health disclosure'，文化概念传递尚可但不够精准。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体语境与源文一致，围绕保险专业度展开，但'互联网产品客户'译为'Internet product customers'略显生硬，上下文衔接自然度稍欠，但不影响整体理解。\"},\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 780,
+    "completion_tokens": 303,
+    "total_tokens": 1083,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 780
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的语义信息，但个别处如'健康告知'译为'health notification'不够准确，且最后'被拒赔的风险'与'理赔隐患'的并列关系在译文中处理为'risk of being rejected'，稍显简化，但整体语义保留较好。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文遵循了源文的论述逻辑，从业务员专业度的重要性到客户自投保的误区，再到健康告知和职业方面的主观意识导致理赔隐患，逻辑链条清晰，但个别连接词如'which will lead to'的因果关系稍强于源文。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文中的'健康告知'和'职业'是保险行业的特定概念，译文用'health notification and occupation'基本对应，但'健康告知'更地道的译法应为'health disclosure'，文化概念传递尚可但不够精准。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体语境与源文一致，围绕保险专业度展开，但'互联网产品客户'译为'Internet product customers'略显生硬，上下文衔接自然度稍欠，但不影响整体理解。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的语义信息，但个别处如'健康告知'译为'health notification'不够准确，且最后'被拒赔的风险'与'理赔隐患'的并列关系在译文中处理为'risk of being rejected'，稍显简化，但整体语义保留较好。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文遵循了源文的论述逻辑，从业务员专业度的重要性到客户自投保的误区，再到健康告知和职业方面的主观意识导致理赔隐患，逻辑链条清晰，但个别连接词如'which will lead to'的因果关系稍强于源文。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文中的'健康告知'和'职业'是保险行业的特定概念，译文用'health notification and occupation'基本对应，但'健康告知'更地道的译法应为'health disclosure'，文化概念传递尚可但不够精准。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体语境与源文一致，围绕保险专业度展开，但'互联网产品客户'译为'Internet product customers'略显生硬，上下文衔接自然度稍欠，但不影响整体理解。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001992,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1662",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5925f637b14772311b50a7c81b0095f71c177f9285c54d0e786b55bdbdc0c151"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6a087aa46994e37a5ba40b58a3d9174c82e9a71ff047c0eae7ad29fab871cc15",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:03.618+00:00",
+  "response_received_utc": "2026-11-27T22:44:04.997+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:03.618+00:00",
+  "latency_seconds": 1.379,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:03.618+00:00",
+    "received_utc": "2026-11-27T22:44:04.997+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.379,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c9af67c8-92fd-4089-8a24-b06bc5c7d797",
+   "object": "chat.completion",
+   "created": 1795819443,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将询问“是同一位骑手送吗”误译为“Did the same rider give it to me?!”，丢失了“送”的配送含义，且“give it to me”暗示交接动作而非配送，感叹号也改变了疑问语气，语义严重偏离。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“骑手”译为“rider”尚可，但“送”被误译为“give it to me”，疑问结构被感叹号扭曲，整体准确性和语法语气均不达标。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“rider”在目标文化中可指骑手/配送员，但“give it to me”不符合外卖配送语境下的自然表达，未做恰当文化适配。\"}, \"overall_score\": 1.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 201,
+    "total_tokens": 734,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 405
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将询问“是同一位骑手送吗”误译为“Did the same rider give it to me?!”，丢失了“送”的配送含义，且“give it to me”暗示交接动作而非配送，感叹号也改变了疑问语气，语义严重偏离。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“骑手”译为“rider”尚可，但“送”被误译为“give it to me”，疑问结构被感叹号扭曲，整体准确性和语法语气均不达标。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“rider”在目标文化中可指骑手/配送员，但“give it to me”不符合外卖配送语境下的自然表达，未做恰当文化适配。\"}, \"overall_score\": 1.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将询问“是同一位骑手送吗”误译为“Did the same rider give it to me?!”，丢失了“送”的配送含义，且“give it to me”暗示交接动作而非配送，感叹号也改变了疑问语气，语义严重偏离。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“骑手”译为“rider”尚可，但“送”被误译为“give it to me”，疑问结构被感叹号扭曲，整体准确性和语法语气均不达标。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“rider”在目标文化中可指骑手/配送员，但“give it to me”不符合外卖配送语境下的自然表达，未做恰当文化适配。\"}, \"overall_score\": 1.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00121156,
+ "api_key_env_var": "LLM_API_KEY"
+}

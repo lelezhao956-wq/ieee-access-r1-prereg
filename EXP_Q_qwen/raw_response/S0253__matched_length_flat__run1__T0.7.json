@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0253",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e7debe97f165b06444d49057e09176d23293ad979e210e2bca47a343965e972"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ec3489cc642f79517930035bd6417bbff4a20054c8d8b25b3d06efd21fe96173",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:12.805+00:00",
+  "response_received_utc": "2026-11-27T22:32:21.374+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:12.805+00:00",
+  "latency_seconds": 8.57,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:12.805+00:00",
+    "received_utc": "2026-11-27T22:32:21.374+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.57,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘我有一个确认的预订去了’语义严重失真，源文‘I had a confirmed reservation went’本身语法有误（疑似缺少连词或标点），但合理推断应为‘I had a confirmed reservation, but [something] went...’或类似结构，而译文将‘went’直译为‘去了’，导致逻辑断裂、主谓不搭配，完全未能传达潜在意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的异常句法结构（动词‘went’无主语承接），错误地将碎片化表达当作完整陈述句处理，缺乏对输入提示中语法矛盾的诊断与合理重构能力。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘确认的预订’是中文中对‘confirmed reservation’的标准、自然表达，文化负载低且术语准确；问题不在文化转换，而在句法层面，故文化映射本身无明显失误。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离任何可能的语境（如酒店入住、航班改期等常见场景），未尝试通过常识或上下文线索补全缺失成分（如‘but the plan went wrong’或‘and then I went’），导致输出无法嵌入真实交际情境。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818733,
+   "id": "chatcmpl-21081688-91ff-92ff-aaba-8a8b9e4bdaf6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 663,
+    "total_tokens": 990
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘我有一个确认的预订去了’语义严重失真，源文‘I had a confirmed reservation went’本身语法有误（疑似缺少连词或标点），但合理推断应为‘I had a confirmed reservation, but [something] went...’或类似结构，而译文将‘went’直译为‘去了’，导致逻辑断裂、主谓不搭配，完全未能传达潜在意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的异常句法结构（动词‘went’无主语承接），错误地将碎片化表达当作完整陈述句处理，缺乏对输入提示中语法矛盾的诊断与合理重构能力。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘确认的预订’是中文中对‘confirmed reservation’的标准、自然表达，文化负载低且术语准确；问题不在文化转换，而在句法层面，故文化映射本身无明显失误。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离任何可能的语境（如酒店入住、航班改期等常见场景），未尝试通过常识或上下文线索补全缺失成分（如‘but the plan went wrong’或‘and then I went’），导致输出无法嵌入真实交际情境。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘我有一个确认的预订去了’语义严重失真，源文‘I had a confirmed reservation went’本身语法有误（疑似缺少连词或标点），但合理推断应为‘I had a confirmed reservation, but [something] went...’或类似结构，而译文将‘went’直译为‘去了’，导致逻辑断裂、主谓不搭配，完全未能传达潜在意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的异常句法结构（动词‘went’无主语承接），错误地将碎片化表达当作完整陈述句处理，缺乏对输入提示中语法矛盾的诊断与合理重构能力。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘确认的预订’是中文中对‘confirmed reservation’的标准、自然表达，文化负载低且术语准确；问题不在文化转换，而在句法层面，故文化映射本身无明显失误。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离任何可能的语境（如酒店入住、航班改期等常见场景），未尝试通过常识或上下文线索补全缺失成分（如‘but the plan went wrong’或‘and then I went’），导致输出无法嵌入真实交际情境。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011844,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

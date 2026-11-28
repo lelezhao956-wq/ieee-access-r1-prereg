@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1602",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "422b3e2582a68b495ac1ece0e7a8e82ac3c46849ecf9982307591ef410627985"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d4cf0542a82a2ab71a92e4c9a082b712a67379cce99948004114d65095a9790c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:06.983+00:00",
+  "response_received_utc": "2026-11-27T22:52:08.462+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:06.983+00:00",
+  "latency_seconds": 1.478,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:06.983+00:00",
+    "received_utc": "2026-11-27T22:52:08.462+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.478,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e6c697b0-3f7f-4730-a150-5ccbfce3dd43",
+   "object": "chat.completion",
+   "created": 1795819927,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将多位教授的姓名错误翻译（如刘遵义误为Liu Shoui，陈凯先误为Chen Keqiang，中村修二误为Zhuang Liu等），且将源文中的六位教授加一位女士共七人错误合并为七人但姓名错乱，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未忠实传达源文信息，姓名和人物对应关系错乱，导致信息传递错误，不符合提示路由的基本要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将中文姓名音译或错误对应，未能准确映射源文中的中国文化人物（如中村修二为日本人名误译，李兰娟等姓名错误），文化信息传递失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文语境，人物姓名和荣誉学位对应关系混乱，无法在上下文中正确锚定所指人物。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 251,
+    "total_tokens": 1021,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 770
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将多位教授的姓名错误翻译（如刘遵义误为Liu Shoui，陈凯先误为Chen Keqiang，中村修二误为Zhuang Liu等），且将源文中的六位教授加一位女士共七人错误合并为七人但姓名错乱，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未忠实传达源文信息，姓名和人物对应关系错乱，导致信息传递错误，不符合提示路由的基本要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将中文姓名音译或错误对应，未能准确映射源文中的中国文化人物（如中村修二为日本人名误译，李兰娟等姓名错误），文化信息传递失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文语境，人物姓名和荣誉学位对应关系混乱，无法在上下文中正确锚定所指人物。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将多位教授的姓名错误翻译（如刘遵义误为Liu Shoui，陈凯先误为Chen Keqiang，中村修二误为Zhuang Liu等），且将源文中的六位教授加一位女士共七人错误合并为七人但姓名错乱，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未忠实传达源文信息，姓名和人物对应关系错乱，导致信息传递错误，不符合提示路由的基本要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将中文姓名音译或错误对应，未能准确映射源文中的中国文化人物（如中村修二为日本人名误译，李兰娟等姓名错误），文化信息传递失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文语境，人物姓名和荣誉学位对应关系混乱，无法在上下文中正确锚定所指人物。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001774,
+ "api_key_env_var": "LLM_API_KEY"
+}

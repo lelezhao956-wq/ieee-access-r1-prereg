@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0159",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "211e9ed3a0acc4b3d5aeaa15d14b084446cf8dafc8abd6d783180efea02652f7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fd547be17c279050a0d4b1a09ec9875411f2754d8e1ae659bc32628e122ce086",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:04.029+00:00",
+  "response_received_utc": "2026-11-27T21:37:13.546+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:04.029+00:00",
+  "latency_seconds": 9.517,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:04.029+00:00",
+    "received_utc": "2026-11-27T21:37:13.546+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.517,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'try to deliver until 12:52'被误译为‘送到12:52’，实为‘尝试派送直至12:52’，暗示失败或超时；‘your location’宜译为‘您指定的送达地址’而非模糊的‘你的位置’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’‘deliver this order’处理不当；语法层面将时间状语误作宾语（‘送到12:52’），导致准确性崩塌；段落结构虽保留两句对应，但逻辑关系（尝试-未果-超时）完全丢失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显性文化习语，但‘rider’在中文外卖语境固定译为‘骑手’合理；问题在于未适配中国本地化表达规范——应使用‘配送’而非‘送’，且‘12:39’等时间格式符合中文习惯，但缺乏平台术语一致性（如‘订单’应为‘该订单’或‘本单’以呼应系统语境）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台专业语境：‘came to your location’应译为‘抵达您填写的收货地址’以明确配送节点；‘try to deliver until 12:52’须体现SLA超时机制，译文却呈现为完成态，违背行业术语规范\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815425,
+   "id": "chatcmpl-cfd27f0b-dd5b-979d-ad72-7b18672047c7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 371,
+    "prompt_tokens": 739,
+    "total_tokens": 1110
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'try to deliver until 12:52'被误译为‘送到12:52’，实为‘尝试派送直至12:52’，暗示失败或超时；‘your location’宜译为‘您指定的送达地址’而非模糊的‘你的位置’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’‘deliver this order’处理不当；语法层面将时间状语误作宾语（‘送到12:52’），导致准确性崩塌；段落结构虽保留两句对应，但逻辑关系（尝试-未果-超时）完全丢失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显性文化习语，但‘rider’在中文外卖语境固定译为‘骑手’合理；问题在于未适配中国本地化表达规范——应使用‘配送’而非‘送’，且‘12:39’等时间格式符合中文习惯，但缺乏平台术语一致性（如‘订单’应为‘该订单’或‘本单’以呼应系统语境）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台专业语境：‘came to your location’应译为‘抵达您填写的收货地址’以明确配送节点；‘try to deliver until 12:52’须体现SLA超时机制，译文却呈现为完成态，违背行业术语规范\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'try to deliver until 12:52'被误译为‘送到12:52’，实为‘尝试派送直至12:52’，暗示失败或超时；‘your location’宜译为‘您指定的送达地址’而非模糊的‘你的位置’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’‘deliver this order’处理不当；语法层面将时间状语误作宾语（‘送到12:52’），导致准确性崩塌；段落结构虽保留两句对应，但逻辑关系（尝试-未果-超时）完全丢失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显性文化习语，但‘rider’在中文外卖语境固定译为‘骑手’合理；问题在于未适配中国本地化表达规范——应使用‘配送’而非‘送’，且‘12:39’等时间格式符合中文习惯，但缺乏平台术语一致性（如‘订单’应为‘该订单’或‘本单’以呼应系统语境）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台专业语境：‘came to your location’应译为‘抵达您填写的收货地址’以明确配送节点；‘try to deliver until 12:52’须体现SLA超时机制，译文却呈现为完成态，违背行业术语规范\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013332,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

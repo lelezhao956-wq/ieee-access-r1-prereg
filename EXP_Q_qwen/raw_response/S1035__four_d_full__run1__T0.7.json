@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1035",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caa20d2f512bed6726768f7f2567cb030b92a782dd003be3908de32ca0791b00"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d0fac350b780486b8bb77bcf1aef5c840fb1defc7e26cdda62e8f4c9aa327cb0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:39.292+00:00",
+  "response_received_utc": "2026-11-27T22:08:51.022+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:39.292+00:00",
+  "latency_seconds": 11.729,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:39.292+00:00",
+    "received_utc": "2026-11-27T22:08:51.022+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.729,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘与想像中的不一样’被误译为‘what we imagined’，主语错置；‘款式风格不合为理’被生硬直译为‘the style is unreasonable’，完全曲解‘不合为理’指‘不构成合理退换理由’的逻辑关系）；‘中差评’误译为‘bad reviews’而丢失‘中评+差评’的分级含义；语法结构混乱导致因果倒置和指代不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘与想像中的不一样’应译为‘differs from the customer’s expectation’而非‘what we imagined’（主语错误）；‘款式风格不合为理’实为‘failure to match expected style does not constitute a valid reason’，译文未识别其否定性政策声明功能；段落结构未体现源文的禁止性条款语气，且语法错误（如并列主语/谓语不一致、冗余连接词）破坏逻辑清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未适配英语电商语境中标准退货政策表述惯例（如‘not accepted as grounds for return’优于‘does not accept that... as the reason’）；‘中差评’是中文平台特有评分维度，需本地化为‘neutral or negative reviews’而非笼统‘bad reviews’；但‘unreasonable’虽不准确，尚属可理解范畴，未引发严重文化冒犯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服文本的专业语境，缺乏政策声明应有的正式性、简洁性与法律严谨性（如缺少‘under any circumstances’或‘is not considered valid’等限定）；未遵循英文消费者告知文本惯用的主动语态+条件从句结构（如‘Returns are not accepted when...’），导致权威性与可读性双降。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817320,
+   "id": "chatcmpl-fd69472b-2c3a-9d47-b809-8394ca2abbb6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 470,
+    "prompt_tokens": 728,
+    "total_tokens": 1198
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘与想像中的不一样’被误译为‘what we imagined’，主语错置；‘款式风格不合为理’被生硬直译为‘the style is unreasonable’，完全曲解‘不合为理’指‘不构成合理退换理由’的逻辑关系）；‘中差评’误译为‘bad reviews’而丢失‘中评+差评’的分级含义；语法结构混乱导致因果倒置和指代不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘与想像中的不一样’应译为‘differs from the customer’s expectation’而非‘what we imagined’（主语错误）；‘款式风格不合为理’实为‘failure to match expected style does not constitute a valid reason’，译文未识别其否定性政策声明功能；段落结构未体现源文的禁止性条款语气，且语法错误（如并列主语/谓语不一致、冗余连接词）破坏逻辑清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未适配英语电商语境中标准退货政策表述惯例（如‘not accepted as grounds for return’优于‘does not accept that... as the reason’）；‘中差评’是中文平台特有评分维度，需本地化为‘neutral or negative reviews’而非笼统‘bad reviews’；但‘unreasonable’虽不准确，尚属可理解范畴，未引发严重文化冒犯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服文本的专业语境，缺乏政策声明应有的正式性、简洁性与法律严谨性（如缺少‘under any circumstances’或‘is not considered valid’等限定）；未遵循英文消费者告知文本惯用的主动语态+条件从句结构（如‘Returns are not accepted when...’），导致权威性与可读性双降。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘与想像中的不一样’被误译为‘what we imagined’，主语错置；‘款式风格不合为理’被生硬直译为‘the style is unreasonable’，完全曲解‘不合为理’指‘不构成合理退换理由’的逻辑关系）；‘中差评’误译为‘bad reviews’而丢失‘中评+差评’的分级含义；语法结构混乱导致因果倒置和指代不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘与想像中的不一样’应译为‘differs from the customer’s expectation’而非‘what we imagined’（主语错误）；‘款式风格不合为理’实为‘failure to match expected style does not constitute a valid reason’，译文未识别其否定性政策声明功能；段落结构未体现源文的禁止性条款语气，且语法错误（如并列主语/谓语不一致、冗余连接词）破坏逻辑清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未适配英语电商语境中标准退货政策表述惯例（如‘not accepted as grounds for return’优于‘does not accept that... as the reason’）；‘中差评’是中文平台特有评分维度，需本地化为‘neutral or negative reviews’而非笼统‘bad reviews’；但‘unreasonable’虽不准确，尚属可理解范畴，未引发严重文化冒犯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服文本的专业语境，缺乏政策声明应有的正式性、简洁性与法律严谨性（如缺少‘under any circumstances’或‘is not considered valid’等限定）；未遵循英文消费者告知文本惯用的主动语态+条件从句结构（如‘Returns are not accepted when...’），导致权威性与可读性双降。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015224,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

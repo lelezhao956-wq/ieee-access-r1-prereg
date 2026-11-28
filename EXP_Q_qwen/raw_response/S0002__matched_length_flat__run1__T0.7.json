@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0002",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cbe8c064b9e1ecb88b8b7e4a8b8533113fb47d4a81b07203667ec4797c85f652"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ff8488c7faca677c310d44a7a8c68292f1895ea1513a276bb853ea49c63cba54",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:56.007+00:00",
+  "response_received_utc": "2026-11-27T21:31:06.713+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:56.007+00:00",
+  "latency_seconds": 10.706,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:56.007+00:00",
+    "received_utc": "2026-11-27T21:31:06.713+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.706,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文事件（Worf和Data发射穿梭机，视角在舱内），但将'shuttlebay'误译为生造词'梭子鱼舱'，'shuttle'误译为'航天飞机'（应为'穿梭机'或' shuttle 飞船'），语义失准影响核心概念理解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑顺序一致，主谓宾清晰，因果/视角关系（'but the shuttle launch was seen from inside the shuttle'）准确转为转折句式，信息焦点未偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'The Best of Both Worlds, Part II' 是《星际迷航：下一代》经典剧集标题，标准中译应为《最佳归宿（下）》或沿用广泛接受的《双面奇侠（下）》，而译文直译为《两个世界最好的一面，第二部分》冗长僵硬；'shuttlebay'译作'梭子鱼舱'属严重文化失察——'shuttlebay'是科幻通用术语'穿梭机停机舱'，'梭子鱼'（barracuda）完全无依据，暴露对Star Trek术语体系及中文科幻惯例的无知。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定《星际迷航》特定语境：'shuttle'在此非国家航天工程语境下的'航天飞机'（如美国STS），而是星舰标配小型可分离飞行器，应译'穿梭机'；'main shuttlebay'是企业号标志性设定，需体现其功能性与空间感，当前译法丧失技术语境可信度。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815057,
+   "id": "chatcmpl-d35b1f4a-36fb-9c4c-9cca-3fc90b4b8904",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 423,
+    "prompt_tokens": 726,
+    "total_tokens": 1149
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文事件（Worf和Data发射穿梭机，视角在舱内），但将'shuttlebay'误译为生造词'梭子鱼舱'，'shuttle'误译为'航天飞机'（应为'穿梭机'或' shuttle 飞船'），语义失准影响核心概念理解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑顺序一致，主谓宾清晰，因果/视角关系（'but the shuttle launch was seen from inside the shuttle'）准确转为转折句式，信息焦点未偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'The Best of Both Worlds, Part II' 是《星际迷航：下一代》经典剧集标题，标准中译应为《最佳归宿（下）》或沿用广泛接受的《双面奇侠（下）》，而译文直译为《两个世界最好的一面，第二部分》冗长僵硬；'shuttlebay'译作'梭子鱼舱'属严重文化失察——'shuttlebay'是科幻通用术语'穿梭机停机舱'，'梭子鱼'（barracuda）完全无依据，暴露对Star Trek术语体系及中文科幻惯例的无知。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定《星际迷航》特定语境：'shuttle'在此非国家航天工程语境下的'航天飞机'（如美国STS），而是星舰标配小型可分离飞行器，应译'穿梭机'；'main shuttlebay'是企业号标志性设定，需体现其功能性与空间感，当前译法丧失技术语境可信度。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文事件（Worf和Data发射穿梭机，视角在舱内），但将'shuttlebay'误译为生造词'梭子鱼舱'，'shuttle'误译为'航天飞机'（应为'穿梭机'或' shuttle 飞船'），语义失准影响核心概念理解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑顺序一致，主谓宾清晰，因果/视角关系（'but the shuttle launch was seen from inside the shuttle'）准确转为转折句式，信息焦点未偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'The Best of Both Worlds, Part II' 是《星际迷航：下一代》经典剧集标题，标准中译应为《最佳归宿（下）》或沿用广泛接受的《双面奇侠（下）》，而译文直译为《两个世界最好的一面，第二部分》冗长僵硬；'shuttlebay'译作'梭子鱼舱'属严重文化失察——'shuttlebay'是科幻通用术语'穿梭机停机舱'，'梭子鱼'（barracuda）完全无依据，暴露对Star Trek术语体系及中文科幻惯例的无知。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定《星际迷航》特定语境：'shuttle'在此非国家航天工程语境下的'航天飞机'（如美国STS），而是星舰标配小型可分离飞行器，应译'穿梭机'；'main shuttlebay'是企业号标志性设定，需体现其功能性与空间感，当前译法丧失技术语境可信度。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014268,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

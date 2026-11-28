@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1408",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "164b533f31c0305062a6e8cc92a8c22acc4da928a5a7e7a9c001705b82407b4c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e94ff9302c2911b817ed3429d500cee052930864bf326ba03c0d0434d8e340ed",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:18.470+00:00",
+  "response_received_utc": "2026-11-27T22:22:37.220+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:18.470+00:00",
+  "latency_seconds": 18.75,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:18.470+00:00",
+    "received_utc": "2026-11-27T22:22:37.220+00:00",
+    "http_status": 200,
+    "latency_seconds": 18.75,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘很无语’被直译为‘very speechless’，完全失却中文网络语境中无奈、荒诞、吐槽的语气）；误译频发（‘跟有那大病一样’译成‘Like the serious illness’生硬且歧义；‘安全通道’误作‘safe passage’而非标准术语‘fire exit’或‘emergency exit’；‘出不去’译成‘can't get out’未体现被动受困感）；隐含意义（讽刺设施故障与管理混乱）几乎未传达；多义词‘无语’未按语境选择恰当对应词（如‘absurd’, ‘unbelievable’, ‘ridiculous’）；语法结构松散导致逻辑断裂（如两个‘also very speechless’并列造成指代混乱）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘很无语’（应译为‘absurdly unreliable’或‘maddeningly dysfunctional’）、‘负二到负一’（正确为‘B2 to B1’或‘-2 to -1 floor’）、‘安全通道’（标准译法为‘emergency exit staircase’）均处理不当；含义传达严重失真，尤其情绪强度与因果关系（电梯不响应→被迫走应急通道→被家具店关门堵死）被弱化为零散、无关联的句子；错误类型集中于误译（7处以上）和语义丢失（3处核心信息：故障的反复性、空间错位感、被困的荒谬性）；段落结构照搬中文流水句，缺乏英语因果/转折连接，逻辑链断裂；语法错误（主谓不一致、冠词缺失、非惯用搭配）先于准确性暴露问题，整体一致性为零\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘很无语’作为典型中文网络情绪表达，直译‘very speechless’在英语中无对应语用功能，属文化空缺未补偿；未考虑英语母语者对公共设施故障的归因习惯（倾向归责于‘malfunction’, ‘poor maintenance’而非拟人化‘illness’），却将‘大病’字面译出，制造文化障碍；‘家具店关门导致安全通道无法使用’这一在中国老式商住楼中常见的管理漏洞，在英语文化中需补充说明（如‘the emergency exit was illegally blocked by a tenant’）以避免误解为设计缺陷；译文完全未适配目标文化对公共安全表述的严谨性规范（如必须明确‘emergency exit’而非模糊‘safe passage’）；文化冲突处（中式吐槽 vs 英式克制）未做任何风格调适，导致语用失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配建筑/物业管理专业语境（‘安全通道’须译为‘emergency exit staircase’并符合NFPA/OSHA术语）；语言风格严重偏离英语本地化投诉文本惯例（应使用被动语态、客观动词如‘fails to respond’, ‘is inaccessible’而非主观感叹）；对‘负二到负一’等地下楼层编号未采用国际通用格式（B2/B1）；未提供必要背景（如该建筑为老旧综合楼）以支撑‘家具店占用消防通道’的合理性；完全不满足英语城市服务反馈类文本所需的清晰性、责任指向性和可操作性要求\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818139,
+   "id": "chatcmpl-209cf783-9c4a-98cc-a08c-857bf5160a23",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 791,
+    "prompt_tokens": 806,
+    "total_tokens": 1597
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘很无语’被直译为‘very speechless’，完全失却中文网络语境中无奈、荒诞、吐槽的语气）；误译频发（‘跟有那大病一样’译成‘Like the serious illness’生硬且歧义；‘安全通道’误作‘safe passage’而非标准术语‘fire exit’或‘emergency exit’；‘出不去’译成‘can't get out’未体现被动受困感）；隐含意义（讽刺设施故障与管理混乱）几乎未传达；多义词‘无语’未按语境选择恰当对应词（如‘absurd’, ‘unbelievable’, ‘ridiculous’）；语法结构松散导致逻辑断裂（如两个‘also very speechless’并列造成指代混乱）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘很无语’（应译为‘absurdly unreliable’或‘maddeningly dysfunctional’）、‘负二到负一’（正确为‘B2 to B1’或‘-2 to -1 floor’）、‘安全通道’（标准译法为‘emergency exit staircase’）均处理不当；含义传达严重失真，尤其情绪强度与因果关系（电梯不响应→被迫走应急通道→被家具店关门堵死）被弱化为零散、无关联的句子；错误类型集中于误译（7处以上）和语义丢失（3处核心信息：故障的反复性、空间错位感、被困的荒谬性）；段落结构照搬中文流水句，缺乏英语因果/转折连接，逻辑链断裂；语法错误（主谓不一致、冠词缺失、非惯用搭配）先于准确性暴露问题，整体一致性为零\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘很无语’作为典型中文网络情绪表达，直译‘very speechless’在英语中无对应语用功能，属文化空缺未补偿；未考虑英语母语者对公共设施故障的归因习惯（倾向归责于‘malfunction’, ‘poor maintenance’而非拟人化‘illness’），却将‘大病’字面译出，制造文化障碍；‘家具店关门导致安全通道无法使用’这一在中国老式商住楼中常见的管理漏洞，在英语文化中需补充说明（如‘the emergency exit was illegally blocked by a tenant’）以避免误解为设计缺陷；译文完全未适配目标文化对公共安全表述的严谨性规范（如必须明确‘emergency exit’而非模糊‘safe passage’）；文化冲突处（中式吐槽 vs 英式克制）未做任何风格调适，导致语用失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配建筑/物业管理专业语境（‘安全通道’须译为‘emergency exit staircase’并符合NFPA/OSHA术语）；语言风格严重偏离英语本地化投诉文本惯例（应使用被动语态、客观动词如‘fails to respond’, ‘is inaccessible’而非主观感叹）；对‘负二到负一’等地下楼层编号未采用国际通用格式（B2/B1）；未提供必要背景（如该建筑为老旧综合楼）以支撑‘家具店占用消防通道’的合理性；完全不满足英语城市服务反馈类文本所需的清晰性、责任指向性和可操作性要求\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘很无语’被直译为‘very speechless’，完全失却中文网络语境中无奈、荒诞、吐槽的语气）；误译频发（‘跟有那大病一样’译成‘Like the serious illness’生硬且歧义；‘安全通道’误作‘safe passage’而非标准术语‘fire exit’或‘emergency exit’；‘出不去’译成‘can't get out’未体现被动受困感）；隐含意义（讽刺设施故障与管理混乱）几乎未传达；多义词‘无语’未按语境选择恰当对应词（如‘absurd’, ‘unbelievable’, ‘ridiculous’）；语法结构松散导致逻辑断裂（如两个‘also very speechless’并列造成指代混乱）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘很无语’（应译为‘absurdly unreliable’或‘maddeningly dysfunctional’）、‘负二到负一’（正确为‘B2 to B1’或‘-2 to -1 floor’）、‘安全通道’（标准译法为‘emergency exit staircase’）均处理不当；含义传达严重失真，尤其情绪强度与因果关系（电梯不响应→被迫走应急通道→被家具店关门堵死）被弱化为零散、无关联的句子；错误类型集中于误译（7处以上）和语义丢失（3处核心信息：故障的反复性、空间错位感、被困的荒谬性）；段落结构照搬中文流水句，缺乏英语因果/转折连接，逻辑链断裂；语法错误（主谓不一致、冠词缺失、非惯用搭配）先于准确性暴露问题，整体一致性为零\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘很无语’作为典型中文网络情绪表达，直译‘very speechless’在英语中无对应语用功能，属文化空缺未补偿；未考虑英语母语者对公共设施故障的归因习惯（倾向归责于‘malfunction’, ‘poor maintenance’而非拟人化‘illness’），却将‘大病’字面译出，制造文化障碍；‘家具店关门导致安全通道无法使用’这一在中国老式商住楼中常见的管理漏洞，在英语文化中需补充说明（如‘the emergency exit was illegally blocked by a tenant’）以避免误解为设计缺陷；译文完全未适配目标文化对公共安全表述的严谨性规范（如必须明确‘emergency exit’而非模糊‘safe passage’）；文化冲突处（中式吐槽 vs 英式克制）未做任何风格调适，导致语用失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配建筑/物业管理专业语境（‘安全通道’须译为‘emergency exit staircase’并符合NFPA/OSHA术语）；语言风格严重偏离英语本地化投诉文本惯例（应使用被动语态、客观动词如‘fails to respond’, ‘is inaccessible’而非主观感叹）；对‘负二到负一’等地下楼层编号未采用国际通用格式（B2/B1）；未提供必要背景（如该建筑为老旧综合楼）以支撑‘家具店占用消防通道’的合理性；完全不满足英语城市服务反馈类文本所需的清晰性、责任指向性和可操作性要求\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0022268,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1378",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1fc84882f9ea77d41be76b2be4caee14cd1d92649d14d8bb0d7675cd2538f5a7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e8afe2997e1749ef17e089089c47273b7aac0965661f19695868f3f0b76ce688",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:59:32.872+00:00",
+  "response_received_utc": "2026-11-27T22:59:35.247+00:00",
+  "first_request_sent_utc": "2026-11-27T22:59:32.872+00:00",
+  "latency_seconds": 2.375,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:59:32.872+00:00",
+    "received_utc": "2026-11-27T22:59:35.247+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.375,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "91ba7c5e-f490-4c45-8a25-c1799920937b",
+   "object": "chat.completion",
+   "created": 1795820373,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了发现情况的时间和地点，但存在多处语义错误：'We are about 10:00' 误译了'我们...巡逻到'的进行时态，'the situation found' 结构混乱，'has been a lot of onlookers' 错误表达了'围观群众已经不少了'的完成状态，整体语义准确性较差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'巡逻'译为'patrol'基本正确，但'发现的情况'译为'the situation found'语法和语义均不准确，'围观群众'译为'crowd has been a lot of onlookers'结构错误，整体传达源文含义的能力较弱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显的文化习语，'围观群众'译为'onlookers'基本可接受，但整体表达不符合目标文化的语法规范，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"通读全文后，译文语法错误较多，时态和结构混乱，未能清晰传达源文意思，整体印象较差。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 307,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 675
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了发现情况的时间和地点，但存在多处语义错误：'We are about 10:00' 误译了'我们...巡逻到'的进行时态，'the situation found' 结构混乱，'has been a lot of onlookers' 错误表达了'围观群众已经不少了'的完成状态，整体语义准确性较差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'巡逻'译为'patrol'基本正确，但'发现的情况'译为'the situation found'语法和语义均不准确，'围观群众'译为'crowd has been a lot of onlookers'结构错误，整体传达源文含义的能力较弱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显的文化习语，'围观群众'译为'onlookers'基本可接受，但整体表达不符合目标文化的语法规范，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"通读全文后，译文语法错误较多，时态和结构混乱，未能清晰传达源文意思，整体印象较差。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了发现情况的时间和地点，但存在多处语义错误：'We are about 10:00' 误译了'我们...巡逻到'的进行时态，'the situation found' 结构混乱，'has been a lot of onlookers' 错误表达了'围观群众已经不少了'的完成状态，整体语义准确性较差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'巡逻'译为'patrol'基本正确，但'发现的情况'译为'the situation found'语法和语义均不准确，'围观群众'译为'crowd has been a lot of onlookers'结构错误，整体传达源文含义的能力较弱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显的文化习语，'围观群众'译为'onlookers'基本可接受，但整体表达不符合目标文化的语法规范，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"通读全文后，译文语法错误较多，时态和结构混乱，未能清晰传达源文意思，整体印象较差。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001903,
+ "api_key_env_var": "LLM_API_KEY"
+}

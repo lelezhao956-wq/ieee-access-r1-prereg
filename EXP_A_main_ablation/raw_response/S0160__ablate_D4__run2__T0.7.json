@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0160",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c02c8f9fd2c426015370880c6ec6c2672ab5c48b2831abfb03ff5252b6e595bb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f3d7db98948777f0d6b797d73dd7ab71f6809d435839fef9635e9df0ffc3f31b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:49.907+00:00",
+  "response_received_utc": "2026-11-27T21:40:51.413+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:49.907+00:00",
+  "latency_seconds": 1.505,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:49.907+00:00",
+    "received_utc": "2026-11-27T21:40:51.413+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.505,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e30afaee-1b00-4366-a80c-fe9c81d5cde0",
+   "object": "chat.completion",
+   "created": 1795815650,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'完全转动设备'误解为机械旋转，遗漏了'关闭设备'的核心含义，且'每隔30秒'与'持续30秒'的时长表达错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'turn off'误译为'转动'，'per 30 seconds'误译为'每隔30秒'，整体含义传达严重偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"操作指令类文本无特殊文化习语，但译文未遵循中文技术文档的简洁表达习惯，'让手指按住'略显生硬。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 171,
+    "total_tokens": 720,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'完全转动设备'误解为机械旋转，遗漏了'关闭设备'的核心含义，且'每隔30秒'与'持续30秒'的时长表达错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'turn off'误译为'转动'，'per 30 seconds'误译为'每隔30秒'，整体含义传达严重偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"操作指令类文本无特殊文化习语，但译文未遵循中文技术文档的简洁表达习惯，'让手指按住'略显生硬。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'完全转动设备'误解为机械旋转，遗漏了'关闭设备'的核心含义，且'每隔30秒'与'持续30秒'的时长表达错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'turn off'误译为'转动'，'per 30 seconds'误译为'每隔30秒'，整体含义传达严重偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"操作指令类文本无特殊文化习语，但译文未遵循中文技术文档的简洁表达习惯，'让手指按住'略显生硬。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00085668,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1366",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84f026be07807426ddefced126ad788e361ceb7e87ce29dc597f504b602e8d2e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7477769b6675a34f9966ab887e1c7676860904d3690e6e9cb21b11cc61a54887",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:55.958+00:00",
+  "response_received_utc": "2026-11-27T22:29:04.980+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:55.958+00:00",
+  "latency_seconds": 9.022,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:55.958+00:00",
+    "received_utc": "2026-11-27T22:29:04.980+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.022,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心信息（商品为古着，新手应搜索相关词条），但存在冗余冠词“a a vintage”和语法瑕疵（“if you've never bought any vintage”中vintage作为不可数名词使用不当，应为vintage items/clothes）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确响应了源文的指令性语义（引导首次购买者主动检索），但英文表达稍显生硬，未完全适配英语电商语境中更自然的提示方式（如‘First-time vintage shoppers: learn more by searching “vintage” on Baidu’）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将‘古着’直译为‘vintage’虽属常规处理，但未体现中文‘古着’在东亚二手时尚语境中的特定文化内涵（如日本古着文化的权威性、品控体系等）；且保留‘Baidu’对非中文母语用户缺乏必要说明，可能造成认知断层\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定源文隐含的电商平台销售语境——中文原文面向国内消费者，Baidu是合理选择；但英文译文未加解释（如‘China’s leading search engine’）或提供替代方案（如Google），削弱了对国际潜在用户的可操作性与可信度\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818536,
+   "id": "chatcmpl-0bef16d0-0276-9391-8cc7-ad2e23cf50f1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 699,
+    "total_tokens": 1045
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心信息（商品为古着，新手应搜索相关词条），但存在冗余冠词“a a vintage”和语法瑕疵（“if you've never bought any vintage”中vintage作为不可数名词使用不当，应为vintage items/clothes）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确响应了源文的指令性语义（引导首次购买者主动检索），但英文表达稍显生硬，未完全适配英语电商语境中更自然的提示方式（如‘First-time vintage shoppers: learn more by searching “vintage” on Baidu’）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将‘古着’直译为‘vintage’虽属常规处理，但未体现中文‘古着’在东亚二手时尚语境中的特定文化内涵（如日本古着文化的权威性、品控体系等）；且保留‘Baidu’对非中文母语用户缺乏必要说明，可能造成认知断层\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定源文隐含的电商平台销售语境——中文原文面向国内消费者，Baidu是合理选择；但英文译文未加解释（如‘China’s leading search engine’）或提供替代方案（如Google），削弱了对国际潜在用户的可操作性与可信度\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心信息（商品为古着，新手应搜索相关词条），但存在冗余冠词“a a vintage”和语法瑕疵（“if you've never bought any vintage”中vintage作为不可数名词使用不当，应为vintage items/clothes）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确响应了源文的指令性语义（引导首次购买者主动检索），但英文表达稍显生硬，未完全适配英语电商语境中更自然的提示方式（如‘First-time vintage shoppers: learn more by searching “vintage” on Baidu’）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将‘古着’直译为‘vintage’虽属常规处理，但未体现中文‘古着’在东亚二手时尚语境中的特定文化内涵（如日本古着文化的权威性、品控体系等）；且保留‘Baidu’对非中文母语用户缺乏必要说明，可能造成认知断层\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定源文隐含的电商平台销售语境——中文原文面向国内消费者，Baidu是合理选择；但英文译文未加解释（如‘China’s leading search engine’）或提供替代方案（如Google），削弱了对国际潜在用户的可操作性与可信度\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012512,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

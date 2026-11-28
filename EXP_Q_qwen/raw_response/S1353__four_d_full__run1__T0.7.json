@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1353",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "89a542f394edd3df4d9e8e1416d291a4877147b5eac5987cbd84c22952b273e2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "12e9fa1272318ac42830e9d3e48989b02b76eafda474a4446d539db5c5cb55ff",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:25.431+00:00",
+  "response_received_utc": "2026-11-27T22:18:35.547+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:25.431+00:00",
+  "latency_seconds": 10.116,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:25.431+00:00",
+    "received_utc": "2026-11-27T22:18:35.547+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.116,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘先简单的说下’被僵化直译为‘First, briefly say’，动词‘say’宾语搭配不当且缺乏主语；‘我很难理解的一些情节’误译为‘some of the plots that I have difficulty understanding’，未体现‘难以理解’的主观性与程度，且‘plots’在上下文中更宜译为‘plot points’或‘aspects of the story’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘先简单的说下’未被正确解析为话语标记+委婉启始功能，译文语法结构错误（祈使句‘say’无主语、不合英语自然表达），准确性严重不足，段落结构虽简短但未传达源文的谦逊/试探语气，整体一致性缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘先…说下’是典型汉语会话中的缓和语用策略（softener），英语需转化为‘Let me start by briefly outlining…’或‘I’d like to begin with a few points that I find confusing’以匹配英语学术/评论语境的礼貌规范，当前译法未进行文化适配，但未引入目标文化禁忌或冒犯性表达\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配常见文本场景（如影评、读书笔记或课堂讨论），缺乏领域适配性；‘plots’一词在批评语境中易被理解为‘叙事主线’而非‘具体令人费解的情节细节’，未满足专业评论所需的精确性与语境敏感度\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817906,
+   "id": "chatcmpl-893460b4-f807-923d-bf1f-33f321d85d2e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 700,
+    "total_tokens": 1099
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘先简单的说下’被僵化直译为‘First, briefly say’，动词‘say’宾语搭配不当且缺乏主语；‘我很难理解的一些情节’误译为‘some of the plots that I have difficulty understanding’，未体现‘难以理解’的主观性与程度，且‘plots’在上下文中更宜译为‘plot points’或‘aspects of the story’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘先简单的说下’未被正确解析为话语标记+委婉启始功能，译文语法结构错误（祈使句‘say’无主语、不合英语自然表达），准确性严重不足，段落结构虽简短但未传达源文的谦逊/试探语气，整体一致性缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘先…说下’是典型汉语会话中的缓和语用策略（softener），英语需转化为‘Let me start by briefly outlining…’或‘I’d like to begin with a few points that I find confusing’以匹配英语学术/评论语境的礼貌规范，当前译法未进行文化适配，但未引入目标文化禁忌或冒犯性表达\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配常见文本场景（如影评、读书笔记或课堂讨论），缺乏领域适配性；‘plots’一词在批评语境中易被理解为‘叙事主线’而非‘具体令人费解的情节细节’，未满足专业评论所需的精确性与语境敏感度\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘先简单的说下’被僵化直译为‘First, briefly say’，动词‘say’宾语搭配不当且缺乏主语；‘我很难理解的一些情节’误译为‘some of the plots that I have difficulty understanding’，未体现‘难以理解’的主观性与程度，且‘plots’在上下文中更宜译为‘plot points’或‘aspects of the story’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘先简单的说下’未被正确解析为话语标记+委婉启始功能，译文语法结构错误（祈使句‘say’无主语、不合英语自然表达），准确性严重不足，段落结构虽简短但未传达源文的谦逊/试探语气，整体一致性缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘先…说下’是典型汉语会话中的缓和语用策略（softener），英语需转化为‘Let me start by briefly outlining…’或‘I’d like to begin with a few points that I find confusing’以匹配英语学术/评论语境的礼貌规范，当前译法未进行文化适配，但未引入目标文化禁忌或冒犯性表达\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配常见文本场景（如影评、读书笔记或课堂讨论），缺乏领域适配性；‘plots’一词在批评语境中易被理解为‘叙事主线’而非‘具体令人费解的情节细节’，未满足专业评论所需的精确性与语境敏感度\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001358,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

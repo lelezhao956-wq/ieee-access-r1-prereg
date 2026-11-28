@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1370",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "da6cb25037ec4cdf965033a5860b2bcad050721a6743f95ea193926fc7859977"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4b74a4d564756733970c62aaee9bf58bdf3698200fc2e583cd46ae01d011a714",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:56.672+00:00",
+  "response_received_utc": "2026-11-27T22:06:07.011+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:56.672+00:00",
+  "latency_seconds": 10.339,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:56.672+00:00",
+    "received_utc": "2026-11-27T22:06:07.011+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.339,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'climb out of the car'错误直译‘爬出’，实际应为‘费力地进出狭小车舱’；‘get stuck in half’语法错误且语义荒谬，未准确传达‘身体卡在车门处、半进半出’的窘迫状态；括号内解释完全失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘上下车的姿势’被简化为‘getting on and off the car’，丢失‘姿势/动作要领’这一核心语义；括号内因果解释逻辑断裂、动词时态混乱（will not climb… and get stuck）、结构松散，段落层次模糊，语法基础薄弱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无直接文化习语，但将中文口语化自嘲式幽默（‘有点尴尬’+括号补充的窘态画面）译为生硬字面表达，未适配英语母语者对交通工具（如观光车、复古车厢、低底盘车辆）中进出困难的常见表述习惯（如‘squeeze in/out’, ‘duck to get in’, ‘get wedged’），跨文化语用适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配真实使用场景（如景区接驳车、老式巴士或无障碍设施不足的车辆），缺乏领域常识支撑；‘car’泛指不当，易误解为私家轿车，而源文更可能指向空间局促的特种车辆；语言风格既非日常自然英语，也不符合操作提示类文本的专业简明规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817157,
+   "id": "chatcmpl-a385bbe3-9cdc-9758-8409-dfc50eeb01c3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 401,
+    "prompt_tokens": 731,
+    "total_tokens": 1132
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'climb out of the car'错误直译‘爬出’，实际应为‘费力地进出狭小车舱’；‘get stuck in half’语法错误且语义荒谬，未准确传达‘身体卡在车门处、半进半出’的窘迫状态；括号内解释完全失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘上下车的姿势’被简化为‘getting on and off the car’，丢失‘姿势/动作要领’这一核心语义；括号内因果解释逻辑断裂、动词时态混乱（will not climb… and get stuck）、结构松散，段落层次模糊，语法基础薄弱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无直接文化习语，但将中文口语化自嘲式幽默（‘有点尴尬’+括号补充的窘态画面）译为生硬字面表达，未适配英语母语者对交通工具（如观光车、复古车厢、低底盘车辆）中进出困难的常见表述习惯（如‘squeeze in/out’, ‘duck to get in’, ‘get wedged’），跨文化语用适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配真实使用场景（如景区接驳车、老式巴士或无障碍设施不足的车辆），缺乏领域常识支撑；‘car’泛指不当，易误解为私家轿车，而源文更可能指向空间局促的特种车辆；语言风格既非日常自然英语，也不符合操作提示类文本的专业简明规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'climb out of the car'错误直译‘爬出’，实际应为‘费力地进出狭小车舱’；‘get stuck in half’语法错误且语义荒谬，未准确传达‘身体卡在车门处、半进半出’的窘迫状态；括号内解释完全失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘上下车的姿势’被简化为‘getting on and off the car’，丢失‘姿势/动作要领’这一核心语义；括号内因果解释逻辑断裂、动词时态混乱（will not climb… and get stuck）、结构松散，段落层次模糊，语法基础薄弱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无直接文化习语，但将中文口语化自嘲式幽默（‘有点尴尬’+括号补充的窘态画面）译为生硬字面表达，未适配英语母语者对交通工具（如观光车、复古车厢、低底盘车辆）中进出困难的常见表述习惯（如‘squeeze in/out’, ‘duck to get in’, ‘get wedged’），跨文化语用适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配真实使用场景（如景区接驳车、老式巴士或无障碍设施不足的车辆），缺乏领域常识支撑；‘car’泛指不当，易误解为私家轿车，而源文更可能指向空间局促的特种车辆；语言风格既非日常自然英语，也不符合操作提示类文本的专业简明规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013868,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

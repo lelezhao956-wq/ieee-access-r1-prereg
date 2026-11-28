@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0215",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "54574488d076ef04034ca7d33547ed4ff06879d560b402f2e088bad48bb31ee1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "48dd2101877537b45fe2b0209168b914bed94cd5dff3e4d16322d3a5e89b99a9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:47.629+00:00",
+  "response_received_utc": "2026-11-27T21:43:55.270+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:47.629+00:00",
+  "latency_seconds": 7.641,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:47.629+00:00",
+    "received_utc": "2026-11-27T21:43:55.270+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.641,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文‘后方场合’完全曲解源文‘rear occasion’，该短语本身在英语中并不存在；正确表达应为‘rare occasion’（罕见场合），属严重拼写误译导致语义彻底错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未识别源文核心意图——强调事件发生的稀有性，反而生成字面化、无意义的空间方位表述，未能将输入指令（翻译）与目标语义正确映射。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘后方场合’在中文中无对应惯用表达，既不符合汉语时间/频率描述习惯（如‘难得一见’‘鲜有发生’），也未适配任何文化语境，造成彻底的语用失效。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离所有合理上下文线索——无论日常、正式或技术语境，‘rear occasion’均不成立，而译者未借助常识或语境推断其应为‘rare’的笔误，导致锚定彻底失败。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815828,
+   "id": "chatcmpl-556eecdf-d8e5-996d-bf44-cb1880b9532a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 665,
+    "total_tokens": 949
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文‘后方场合’完全曲解源文‘rear occasion’，该短语本身在英语中并不存在；正确表达应为‘rare occasion’（罕见场合），属严重拼写误译导致语义彻底错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未识别源文核心意图——强调事件发生的稀有性，反而生成字面化、无意义的空间方位表述，未能将输入指令（翻译）与目标语义正确映射。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘后方场合’在中文中无对应惯用表达，既不符合汉语时间/频率描述习惯（如‘难得一见’‘鲜有发生’），也未适配任何文化语境，造成彻底的语用失效。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离所有合理上下文线索——无论日常、正式或技术语境，‘rear occasion’均不成立，而译者未借助常识或语境推断其应为‘rare’的笔误，导致锚定彻底失败。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文‘后方场合’完全曲解源文‘rear occasion’，该短语本身在英语中并不存在；正确表达应为‘rare occasion’（罕见场合），属严重拼写误译导致语义彻底错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未识别源文核心意图——强调事件发生的稀有性，反而生成字面化、无意义的空间方位表述，未能将输入指令（翻译）与目标语义正确映射。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘后方场合’在中文中无对应惯用表达，既不符合汉语时间/频率描述习惯（如‘难得一见’‘鲜有发生’），也未适配任何文化语境，造成彻底的语用失效。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离所有合理上下文线索——无论日常、正式或技术语境，‘rear occasion’均不成立，而译者未借助常识或语境推断其应为‘rare’的笔误，导致锚定彻底失败。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

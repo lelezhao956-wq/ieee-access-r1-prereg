@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0061",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d8bfd43954bef337b3ba9936f28f1708ce1567ea04714c70900eeb72f27bd836"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4b1b433c218b7d2b7e945c0f7a4e5104f0e36ed400014066dbf648f50ed7b1de",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:11.319+00:00",
+  "response_received_utc": "2026-11-27T22:28:19.788+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:11.319+00:00",
+  "latency_seconds": 8.469,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:11.319+00:00",
+    "received_utc": "2026-11-27T22:28:19.788+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.469,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘rider’错误译为‘乘客’，与源文语义完全相反；且‘sis’明显是‘is’的拼写错误，但译文未识别并修正，导致关键条件（骑手靠近地址）被误表为‘乘客靠近地址’，核心语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的功能指令结构（‘当……时，您可以使用……功能……’），动词逻辑链（call → using the function）得到形式对应，但因核心名词误译，导致指令对象错位，功能性传达打了折扣。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘呼叫乘客功能’虽用词错误，但‘呼叫+XX功能’的表述符合中文本地化App界面语言习惯（如‘呼叫司机’‘联系客服’），术语结构自然，无文化不适或生硬直译痕迹。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在打车/外卖类App真实语境中，‘rider’恒指服务提供方（骑手/司机），用户绝无权限也无理由‘呼叫乘客’；译文彻底颠倒服务关系，破坏场景可信度与用户操作预期，语境锚定完全失效。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818492,
+   "id": "chatcmpl-d477bca3-2b26-90f0-99e3-26031decfc14",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 693,
+    "total_tokens": 1018
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘rider’错误译为‘乘客’，与源文语义完全相反；且‘sis’明显是‘is’的拼写错误，但译文未识别并修正，导致关键条件（骑手靠近地址）被误表为‘乘客靠近地址’，核心语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的功能指令结构（‘当……时，您可以使用……功能……’），动词逻辑链（call → using the function）得到形式对应，但因核心名词误译，导致指令对象错位，功能性传达打了折扣。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘呼叫乘客功能’虽用词错误，但‘呼叫+XX功能’的表述符合中文本地化App界面语言习惯（如‘呼叫司机’‘联系客服’），术语结构自然，无文化不适或生硬直译痕迹。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在打车/外卖类App真实语境中，‘rider’恒指服务提供方（骑手/司机），用户绝无权限也无理由‘呼叫乘客’；译文彻底颠倒服务关系，破坏场景可信度与用户操作预期，语境锚定完全失效。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘rider’错误译为‘乘客’，与源文语义完全相反；且‘sis’明显是‘is’的拼写错误，但译文未识别并修正，导致关键条件（骑手靠近地址）被误表为‘乘客靠近地址’，核心语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的功能指令结构（‘当……时，您可以使用……功能……’），动词逻辑链（call → using the function）得到形式对应，但因核心名词误译，导致指令对象错位，功能性传达打了折扣。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘呼叫乘客功能’虽用词错误，但‘呼叫+XX功能’的表述符合中文本地化App界面语言习惯（如‘呼叫司机’‘联系客服’），术语结构自然，无文化不适或生硬直译痕迹。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在打车/外卖类App真实语境中，‘rider’恒指服务提供方（骑手/司机），用户绝无权限也无理由‘呼叫乘客’；译文彻底颠倒服务关系，破坏场景可信度与用户操作预期，语境锚定完全失效。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012044,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

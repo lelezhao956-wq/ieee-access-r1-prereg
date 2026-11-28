@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0069",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "38a185041648beda0f3a236541bca944ce0eb1ce3f774db41837ebd517087e7a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "77cad7a8849fac8d8e83485fc7e12c2b2c8160a0589a8f4f6a5374121908dda4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:06.016+00:00",
+  "response_received_utc": "2026-11-27T23:03:08.895+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:06.016+00:00",
+  "latency_seconds": 2.879,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:06.016+00:00",
+    "received_utc": "2026-11-27T23:03:08.895+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.879,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b77abc50-5f73-426e-b7ac-7481f283ad97",
+   "object": "chat.completion",
+   "created": 1795820586,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在多处语义问题：'rental'误译为'租房'（应为'租车'），'rear of the car'译为'汽车后部'尚可但'重新粉刷'对应'repainting'不够精确，'supposedly'的隐含不确定语气未充分体现，且'including scratches to the door'的修饰关系有歧义。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构对应源文，但'rental'一词的多义处理错误，导致语义指向偏差；语法结构上'据说在我归还租房几天后需要重新粉刷汽车后部'存在时间逻辑歧义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rental'在租车语境下应译为'租车'而非'租房'，译文未考虑英语中rental在汽车租赁场景的惯用表达，但整体句式符合中文表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配租车这一任务背景，'租房'与'归还租房'严重偏离租车领域语境，且'repainting the rear of the car'译为'重新粉刷汽车后部'在专业表达上不够自然。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 307,
+    "total_tokens": 915,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 224
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在多处语义问题：'rental'误译为'租房'（应为'租车'），'rear of the car'译为'汽车后部'尚可但'重新粉刷'对应'repainting'不够精确，'supposedly'的隐含不确定语气未充分体现，且'including scratches to the door'的修饰关系有歧义。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构对应源文，但'rental'一词的多义处理错误，导致语义指向偏差；语法结构上'据说在我归还租房几天后需要重新粉刷汽车后部'存在时间逻辑歧义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rental'在租车语境下应译为'租车'而非'租房'，译文未考虑英语中rental在汽车租赁场景的惯用表达，但整体句式符合中文表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配租车这一任务背景，'租房'与'归还租房'严重偏离租车领域语境，且'repainting the rear of the car'译为'重新粉刷汽车后部'在专业表达上不够自然。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在多处语义问题：'rental'误译为'租房'（应为'租车'），'rear of the car'译为'汽车后部'尚可但'重新粉刷'对应'repainting'不够精确，'supposedly'的隐含不确定语气未充分体现，且'including scratches to the door'的修饰关系有歧义。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构对应源文，但'rental'一词的多义处理错误，导致语义指向偏差；语法结构上'据说在我归还租房几天后需要重新粉刷汽车后部'存在时间逻辑歧义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rental'在租车语境下应译为'租车'而非'租房'，译文未考虑英语中rental在汽车租赁场景的惯用表达，但整体句式符合中文表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配租车这一任务背景，'租房'与'归还租房'严重偏离租车领域语境，且'repainting the rear of the car'译为'重新粉刷汽车后部'在专业表达上不够自然。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145968,
+ "api_key_env_var": "LLM_API_KEY"
+}

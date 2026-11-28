@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0235",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f8470081b7dfa6a52c45e2a1442e197991cf686495b86b7889140fa98e4fc319"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5d41314f9d339893590619b8d5c7a720f7a6f5196944462861335ef62077bcc2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:30.790+00:00",
+  "response_received_utc": "2026-11-27T22:24:40.307+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:30.790+00:00",
+  "latency_seconds": 9.516,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:30.790+00:00",
+    "received_utc": "2026-11-27T22:24:40.307+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.516,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将条件状语从句 'if I see them' 错误直译为‘有没有看见他们’，导致逻辑颠倒（原意是‘如果见到他们就问’，而非‘问他们是否看见’）；同时‘how she is’译为‘怎么样’虽可接受，但弱化了日常寒暄的语用功能，且‘all my co-workers’被错误泛化为‘所有的同事’，丢失了源文‘我所见到的那些同事’的限定性语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘if I see them’被严重误译，未识别其作为真实条件句的功能；语法层面主从句逻辑关系崩溃，准确性全面失守；段落结构表面完整但语义链条断裂，整体一致性为负向。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中‘我问她怎么样’符合职场寒暄习惯，但后半句生硬直译破坏了英语中‘routine check-in’的文化逻辑（即主动、情境触发的礼貌惯例），未采用中文惯用的‘碰到同事时都会问一句’等自然表达，跨文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本符合日常职场语境，但未体现英语原文中隐含的轻松、非正式、高频重复的人际互动风格；中文表达略显机械，缺乏对目标语读者语感预期的锚定。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818271,
+   "id": "chatcmpl-f7613c8d-58b1-9708-b7af-7b061677360f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 365,
+    "prompt_tokens": 709,
+    "total_tokens": 1074
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将条件状语从句 'if I see them' 错误直译为‘有没有看见他们’，导致逻辑颠倒（原意是‘如果见到他们就问’，而非‘问他们是否看见’）；同时‘how she is’译为‘怎么样’虽可接受，但弱化了日常寒暄的语用功能，且‘all my co-workers’被错误泛化为‘所有的同事’，丢失了源文‘我所见到的那些同事’的限定性语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘if I see them’被严重误译，未识别其作为真实条件句的功能；语法层面主从句逻辑关系崩溃，准确性全面失守；段落结构表面完整但语义链条断裂，整体一致性为负向。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中‘我问她怎么样’符合职场寒暄习惯，但后半句生硬直译破坏了英语中‘routine check-in’的文化逻辑（即主动、情境触发的礼貌惯例），未采用中文惯用的‘碰到同事时都会问一句’等自然表达，跨文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本符合日常职场语境，但未体现英语原文中隐含的轻松、非正式、高频重复的人际互动风格；中文表达略显机械，缺乏对目标语读者语感预期的锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将条件状语从句 'if I see them' 错误直译为‘有没有看见他们’，导致逻辑颠倒（原意是‘如果见到他们就问’，而非‘问他们是否看见’）；同时‘how she is’译为‘怎么样’虽可接受，但弱化了日常寒暄的语用功能，且‘all my co-workers’被错误泛化为‘所有的同事’，丢失了源文‘我所见到的那些同事’的限定性语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘if I see them’被严重误译，未识别其作为真实条件句的功能；语法层面主从句逻辑关系崩溃，准确性全面失守；段落结构表面完整但语义链条断裂，整体一致性为负向。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中‘我问她怎么样’符合职场寒暄习惯，但后半句生硬直译破坏了英语中‘routine check-in’的文化逻辑（即主动、情境触发的礼貌惯例），未采用中文惯用的‘碰到同事时都会问一句’等自然表达，跨文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本符合日常职场语境，但未体现英语原文中隐含的轻松、非正式、高频重复的人际互动风格；中文表达略显机械，缺乏对目标语读者语感预期的锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012972,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

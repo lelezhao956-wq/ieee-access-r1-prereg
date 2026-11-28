@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1066",
+ "condition": "filler_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e3d738c6dfeae0c1eee4f303fa7fc22d6c096cea9859e47ce8c142937712370e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f616b5af106ef80b7fe88c1a773898980473f368a8c19b39d4a9b61d2db4e1e1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:13.281+00:00",
+  "response_received_utc": "2026-11-27T21:40:16.394+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:13.281+00:00",
+  "latency_seconds": 3.114,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:13.281+00:00",
+    "received_utc": "2026-11-27T21:40:16.394+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.114,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f43cd094-2471-4dfa-948f-5d7055335b80",
+   "object": "chat.completion",
+   "created": 1795815613,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏（如“实行”“有望”“压缩”“最小”“最大成效”的精准度不足）和误译（“防控外溢防线”译为preventive line不够准确，“关口前移”译为strategic pass move forward生硬且歧义，“社会成本”译为reduce social cost而非最低成本），整体语义传达不完整且有偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体上能看出译文试图对应源文结构，但对照全文后发现多处细节丢失（如“有望”“最大成效”的强调程度），且部分短语处理粗糙，影响了整体印象。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本将中文政策表述转为英文，但“关口前移”直译为strategic pass move forward未考虑目标文化理解，缺乏对政策语境中“防线”“关口”等概念的适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在公共卫生政策领域的术语使用不够专业（如preventive line、epidemic overflow），且未充分体现“分区差异化管理”“两道防线”等政策背景，语境适配性不足。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 706,
+    "completion_tokens": 311,
+    "total_tokens": 1017,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 194
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏（如“实行”“有望”“压缩”“最小”“最大成效”的精准度不足）和误译（“防控外溢防线”译为preventive line不够准确，“关口前移”译为strategic pass move forward生硬且歧义，“社会成本”译为reduce social cost而非最低成本），整体语义传达不完整且有偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体上能看出译文试图对应源文结构，但对照全文后发现多处细节丢失（如“有望”“最大成效”的强调程度），且部分短语处理粗糙，影响了整体印象。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本将中文政策表述转为英文，但“关口前移”直译为strategic pass move forward未考虑目标文化理解，缺乏对政策语境中“防线”“关口”等概念的适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在公共卫生政策领域的术语使用不够专业（如preventive line、epidemic overflow），且未充分体现“分区差异化管理”“两道防线”等政策背景，语境适配性不足。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏（如“实行”“有望”“压缩”“最小”“最大成效”的精准度不足）和误译（“防控外溢防线”译为preventive line不够准确，“关口前移”译为strategic pass move forward生硬且歧义，“社会成本”译为reduce social cost而非最低成本），整体语义传达不完整且有偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体上能看出译文试图对应源文结构，但对照全文后发现多处细节丢失（如“有望”“最大成效”的强调程度），且部分短语处理粗糙，影响了整体印象。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本将中文政策表述转为英文，但“关口前移”直译为strategic pass move forward未考虑目标文化理解，缺乏对政策语境中“防线”“关口”等概念的适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在公共卫生政策领域的术语使用不够专业（如preventive line、epidemic overflow），且未充分体现“分区差异化管理”“两道防线”等政策背景，语境适配性不足。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144824,
+ "api_key_env_var": "LLM_API_KEY"
+}

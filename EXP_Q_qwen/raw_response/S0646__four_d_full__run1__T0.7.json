@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0646",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "16edf53e50f16cf5c1f069e3a0de65759a44fca909c43928c16745a39b4cd7ed"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "374a05ad105fde54477eb32495996f837abedf6d61782a1279624817b14a344f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:46.819+00:00",
+  "response_received_utc": "2026-11-27T21:29:56.100+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:46.819+00:00",
+  "latency_seconds": 9.28,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:46.819+00:00",
+    "received_utc": "2026-11-27T21:29:56.100+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.28,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'It wasn't' 机械直译为‘这不是’，严重偏离源文语义（应为‘我并没有得（病）’或‘它并未（发生/成立）’），且‘没有接触到很多病毒’未体现‘exposed to a lot of the virus’中被动感染语境，存在关键语义遗漏与误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'It wasn't' 被错误处理为指代不明的‘这不是’；语法层面主语缺失、系表结构错配；准确性严重不足；段落结构虽简短但因核心误译导致含义断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘virus’在中文健康语境中需区分‘病毒’（病原体）与‘感染/暴露’行为，直译‘接触病毒’易引发公共卫生误解（如暗示主动触碰），但未采用符合中文医患沟通习惯的‘没被大量病毒感染’等适配表达，文化映射生硬。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏医学语境适配——‘get exposed to the virus’是流行病学标准表述，应译为‘未大量暴露于该病毒’或‘未遭大量病毒感染’，而‘接触到很多病毒’违背专业表达规范，且未考虑中文读者对传染病传播机制的理解惯性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814987,
+   "id": "chatcmpl-d7a617c7-c4e6-9b1a-8b3c-b0be22e135a6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 716,
+    "total_tokens": 1067
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'It wasn't' 机械直译为‘这不是’，严重偏离源文语义（应为‘我并没有得（病）’或‘它并未（发生/成立）’），且‘没有接触到很多病毒’未体现‘exposed to a lot of the virus’中被动感染语境，存在关键语义遗漏与误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'It wasn't' 被错误处理为指代不明的‘这不是’；语法层面主语缺失、系表结构错配；准确性严重不足；段落结构虽简短但因核心误译导致含义断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘virus’在中文健康语境中需区分‘病毒’（病原体）与‘感染/暴露’行为，直译‘接触病毒’易引发公共卫生误解（如暗示主动触碰），但未采用符合中文医患沟通习惯的‘没被大量病毒感染’等适配表达，文化映射生硬。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏医学语境适配——‘get exposed to the virus’是流行病学标准表述，应译为‘未大量暴露于该病毒’或‘未遭大量病毒感染’，而‘接触到很多病毒’违背专业表达规范，且未考虑中文读者对传染病传播机制的理解惯性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'It wasn't' 机械直译为‘这不是’，严重偏离源文语义（应为‘我并没有得（病）’或‘它并未（发生/成立）’），且‘没有接触到很多病毒’未体现‘exposed to a lot of the virus’中被动感染语境，存在关键语义遗漏与误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'It wasn't' 被错误处理为指代不明的‘这不是’；语法层面主语缺失、系表结构错配；准确性严重不足；段落结构虽简短但因核心误译导致含义断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘virus’在中文健康语境中需区分‘病毒’（病原体）与‘感染/暴露’行为，直译‘接触病毒’易引发公共卫生误解（如暗示主动触碰），但未采用符合中文医患沟通习惯的‘没被大量病毒感染’等适配表达，文化映射生硬。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏医学语境适配——‘get exposed to the virus’是流行病学标准表述，应译为‘未大量暴露于该病毒’或‘未遭大量病毒感染’，而‘接触到很多病毒’违背专业表达规范，且未考虑中文读者对传染病传播机制的理解惯性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012748,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

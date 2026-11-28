@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0002",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c2ba97085752ec652727b5c3c487db813bceea22398318610603618a2cb716d8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d410e92f2c292ea390c7c8f887ee2c8bbfba9e1038d76dfd549c07486c1a7fca",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:27.558+00:00",
+  "response_received_utc": "2026-11-27T21:42:29.425+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:27.558+00:00",
+  "latency_seconds": 1.867,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:27.558+00:00",
+    "received_utc": "2026-11-27T21:42:29.425+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.867,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ae4ffef3-1400-4419-835c-bef6e921b0cd",
+   "object": "chat.completion",
+   "created": 1795815747,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心术语误译：将shuttlebay（穿梭机库）译为“梭子鱼舱”，将shuttle（穿梭机）译为“航天飞机”，且“从梭子鱼内部可以看到航天飞机的发射”与源文“从穿梭机内部看到发射”的视角关系表达混乱，语义严重失真。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语' shuttlebay'和'shuttle'的译法明显不当，'梭子鱼舱'属于荒谬误译；译名《两个世界最好的一面》也不符合《星际迷航》官方译名《两全其美》，准确性传达失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别《星际迷航》专有名词的文化背景，剧集标题译名错误，'shuttle'在科幻语境中应译为'穿梭机'而非'航天飞机'，目标文化中科幻迷的认知习惯未被考虑。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配《星际迷航》专业领域语境，术语翻译与官方译名体系脱节，'梭子鱼舱'等表达在科幻语境中完全不合理，缺乏必要的背景信息支撑。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 302,
+    "total_tokens": 906,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 604
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心术语误译：将shuttlebay（穿梭机库）译为“梭子鱼舱”，将shuttle（穿梭机）译为“航天飞机”，且“从梭子鱼内部可以看到航天飞机的发射”与源文“从穿梭机内部看到发射”的视角关系表达混乱，语义严重失真。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语' shuttlebay'和'shuttle'的译法明显不当，'梭子鱼舱'属于荒谬误译；译名《两个世界最好的一面》也不符合《星际迷航》官方译名《两全其美》，准确性传达失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别《星际迷航》专有名词的文化背景，剧集标题译名错误，'shuttle'在科幻语境中应译为'穿梭机'而非'航天飞机'，目标文化中科幻迷的认知习惯未被考虑。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配《星际迷航》专业领域语境，术语翻译与官方译名体系脱节，'梭子鱼舱'等表达在科幻语境中完全不合理，缺乏必要的背景信息支撑。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心术语误译：将shuttlebay（穿梭机库）译为“梭子鱼舱”，将shuttle（穿梭机）译为“航天飞机”，且“从梭子鱼内部可以看到航天飞机的发射”与源文“从穿梭机内部看到发射”的视角关系表达混乱，语义严重失真。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语' shuttlebay'和'shuttle'的译法明显不当，'梭子鱼舱'属于荒谬误译；译名《两个世界最好的一面》也不符合《星际迷航》官方译名《两全其美》，准确性传达失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别《星际迷航》专有名词的文化背景，剧集标题译名错误，'shuttle'在科幻语境中应译为'穿梭机'而非'航天飞机'，目标文化中科幻迷的认知习惯未被考虑。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配《星际迷航》专业领域语境，术语翻译与官方译名体系脱节，'梭子鱼舱'等表达在科幻语境中完全不合理，缺乏必要的背景信息支撑。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001812,
+ "api_key_env_var": "LLM_API_KEY"
+}

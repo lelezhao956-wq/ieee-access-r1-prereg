@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1081",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "66115ab04f6a713a25df35b9b7936a2310d550f4e9025c9d4932df29c9849fe1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e6af97813edf5739dcd16c0e0b8d338f47b5358dff3bd1ec233d7b415d97ae68",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:26.573+00:00",
+  "response_received_utc": "2026-11-27T22:30:29.546+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:26.573+00:00",
+  "latency_seconds": 2.973,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:26.573+00:00",
+    "received_utc": "2026-11-27T22:30:29.546+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.973,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f3dfa990-7e85-42ee-903f-5ae5d530226f",
+   "object": "chat.completion",
+   "created": 1795818626,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：'冲击金牌'误译为'Impact Gold Medals'（应为'compete for gold medals'），'背锅'直译为'carrying back pots'（应为'taking the blame'），'搬砖'直译为'moving bricks'（应为'doing hard manual labor'），'救火'译为'putting out fires'（应为'firefighting/fire-fighting'），且'奥运项目'误作'Olympic Events'（应为'Olympic sports/events'），信息传达严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本完成了翻译任务，但未对文化习语和隐喻进行必要转换，导致目标读者难以理解原文的幽默和比喻。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对中文职场文化习语（搬砖、背锅、救火）采用字面直译，未考虑目标文化背景，造成跨文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言的表达习惯，专业术语（如'奥运项目'）和职场俚语处理不当，缺乏必要的背景信息帮助读者理解。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 662,
+    "completion_tokens": 301,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：'冲击金牌'误译为'Impact Gold Medals'（应为'compete for gold medals'），'背锅'直译为'carrying back pots'（应为'taking the blame'），'搬砖'直译为'moving bricks'（应为'doing hard manual labor'），'救火'译为'putting out fires'（应为'firefighting/fire-fighting'），且'奥运项目'误作'Olympic Events'（应为'Olympic sports/events'），信息传达严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本完成了翻译任务，但未对文化习语和隐喻进行必要转换，导致目标读者难以理解原文的幽默和比喻。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对中文职场文化习语（搬砖、背锅、救火）采用字面直译，未考虑目标文化背景，造成跨文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言的表达习惯，专业术语（如'奥运项目'）和职场俚语处理不当，缺乏必要的背景信息帮助读者理解。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：'冲击金牌'误译为'Impact Gold Medals'（应为'compete for gold medals'），'背锅'直译为'carrying back pots'（应为'taking the blame'），'搬砖'直译为'moving bricks'（应为'doing hard manual labor'），'救火'译为'putting out fires'（应为'firefighting/fire-fighting'），且'奥运项目'误作'Olympic Events'（应为'Olympic sports/events'），信息传达严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本完成了翻译任务，但未对文化习语和隐喻进行必要转换，导致目标读者难以理解原文的幽默和比喻。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对中文职场文化习语（搬砖、背锅、救火）采用字面直译，未考虑目标文化背景，造成跨文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言的表达习惯，专业术语（如'奥运项目'）和职场俚语处理不当，缺乏必要的背景信息帮助读者理解。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00136424,
+ "api_key_env_var": "LLM_API_KEY"
+}

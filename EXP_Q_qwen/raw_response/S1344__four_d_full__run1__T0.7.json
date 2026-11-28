@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1344",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "305efc9c5373d108f470aca2fb7ddcbe9dfacad1ef58f5e89776de0b72290ecc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7519d6dedc7acb55d4024e52b06dfb96b115cc5f4e16c9ef61aabf14fee0a9df",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:23.827+00:00",
+  "response_received_utc": "2026-11-27T21:45:36.444+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:23.827+00:00",
+  "latency_seconds": 12.617,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:23.827+00:00",
+    "received_utc": "2026-11-27T21:45:36.444+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.617,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文主干语义，但存在多处语义弱化与不准确：'并没有做一定的介绍'直译为'no certain introduction'生硬且语义模糊；'学习这个东西'译为'learning this thing'未体现中文口语中‘这事儿/这件事’的指代惯用性，且‘this thing’在英语中易显轻蔑或模糊；‘和个人自身的情况有很大的关系’重复冗余（'your own situation'出现两次），且未体现中文原句中‘很大关系’的强调语气和自然程度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘你自身的情况’被机械重复译为'your own situation'（两次），未做指代优化或词汇轮换；‘学习这个东西’未根据英语习惯转述为‘learning it’或‘this subject/matter’；段落结构虽保留原句顺序，但缺乏英语口语应有的逻辑衔接（如缺少because引导的从句内因果显化）；语法层面无严重错误，但准确性受限于字面直译，整体一致性因冗余和重复而受损。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文避免使用中式英语习语，用词中性平实，符合英语母语者日常对话规范；虽未添加文化适配性解释，但未引入源语文化特有概念（如‘自身情况’无文化负载），故无需深度调适；‘Hello’作为开场符合英美非正式交流惯例，整体表达尊重、谦逊，与源文语用基调一致。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配通用口语语境，但未针对潜在专业场景（如教育咨询、语言学习辅导）进行风格微调；‘this thing’缺乏领域适配性（若为学术语境应译为‘this topic’或‘this skill’）；未通过冠词、限定词或上下文锚定来增强‘your situation’的具体性，导致目标读者可能感知信息模糊；整体未满足稍高阶沟通所需的语境清晰度与专业亲和力。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815924,
+   "id": "chatcmpl-82966f67-ecb3-9804-8657-7535f49cd87f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 513,
+    "prompt_tokens": 749,
+    "total_tokens": 1262
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文主干语义，但存在多处语义弱化与不准确：'并没有做一定的介绍'直译为'no certain introduction'生硬且语义模糊；'学习这个东西'译为'learning this thing'未体现中文口语中‘这事儿/这件事’的指代惯用性，且‘this thing’在英语中易显轻蔑或模糊；‘和个人自身的情况有很大的关系’重复冗余（'your own situation'出现两次），且未体现中文原句中‘很大关系’的强调语气和自然程度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘你自身的情况’被机械重复译为'your own situation'（两次），未做指代优化或词汇轮换；‘学习这个东西’未根据英语习惯转述为‘learning it’或‘this subject/matter’；段落结构虽保留原句顺序，但缺乏英语口语应有的逻辑衔接（如缺少because引导的从句内因果显化）；语法层面无严重错误，但准确性受限于字面直译，整体一致性因冗余和重复而受损。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文避免使用中式英语习语，用词中性平实，符合英语母语者日常对话规范；虽未添加文化适配性解释，但未引入源语文化特有概念（如‘自身情况’无文化负载），故无需深度调适；‘Hello’作为开场符合英美非正式交流惯例，整体表达尊重、谦逊，与源文语用基调一致。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配通用口语语境，但未针对潜在专业场景（如教育咨询、语言学习辅导）进行风格微调；‘this thing’缺乏领域适配性（若为学术语境应译为‘this topic’或‘this skill’）；未通过冠词、限定词或上下文锚定来增强‘your situation’的具体性，导致目标读者可能感知信息模糊；整体未满足稍高阶沟通所需的语境清晰度与专业亲和力。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文主干语义，但存在多处语义弱化与不准确：'并没有做一定的介绍'直译为'no certain introduction'生硬且语义模糊；'学习这个东西'译为'learning this thing'未体现中文口语中‘这事儿/这件事’的指代惯用性，且‘this thing’在英语中易显轻蔑或模糊；‘和个人自身的情况有很大的关系’重复冗余（'your own situation'出现两次），且未体现中文原句中‘很大关系’的强调语气和自然程度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘你自身的情况’被机械重复译为'your own situation'（两次），未做指代优化或词汇轮换；‘学习这个东西’未根据英语习惯转述为‘learning it’或‘this subject/matter’；段落结构虽保留原句顺序，但缺乏英语口语应有的逻辑衔接（如缺少because引导的从句内因果显化）；语法层面无严重错误，但准确性受限于字面直译，整体一致性因冗余和重复而受损。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文避免使用中式英语习语，用词中性平实，符合英语母语者日常对话规范；虽未添加文化适配性解释，但未引入源语文化特有概念（如‘自身情况’无文化负载），故无需深度调适；‘Hello’作为开场符合英美非正式交流惯例，整体表达尊重、谦逊，与源文语用基调一致。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配通用口语语境，但未针对潜在专业场景（如教育咨询、语言学习辅导）进行风格微调；‘this thing’缺乏领域适配性（若为学术语境应译为‘this topic’或‘this skill’）；未通过冠词、限定词或上下文锚定来增强‘your situation’的具体性，导致目标读者可能感知信息模糊；整体未满足稍高阶沟通所需的语境清晰度与专业亲和力。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016252,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

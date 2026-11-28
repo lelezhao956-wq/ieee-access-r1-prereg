@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1469",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7e1a855123ac7b95941c10a5c0945225e517f63dd6126b9889c0884d38223e5d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "facae5212a7f3360f776d0ee922e33ff0483b316cf1b78cc6c6ca1819d813e80",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:52.127+00:00",
+  "response_received_utc": "2026-11-27T21:37:55.455+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:52.127+00:00",
+  "latency_seconds": 3.328,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:52.127+00:00",
+    "received_utc": "2026-11-27T21:37:55.455+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.328,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9d526b2d-b2ef-426a-a36a-91abfec5889d",
+   "object": "chat.completion",
+   "created": 1795815472,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：'唐凤'误译为'Tang Feng'（应为Audrey Tang），'罗冠聪'误译为'Luo Guancong'（应为Nathan Law）；'流亡'误译为'was exiling'（应为exiled）；'政务委员'译为'minister without portfolio'基本正确但'台湾政府代表'的表述可能引发政治语义偏差；'民主人权活动人士'译为'engaged in activities about democracy and human rights'语义冗赘且弱化。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当：人名音译错误且未采用通用英文名，'流亡'误译为主动进行时'was exiling'，'活动人士'译为'engaged in activities'丢失'活动人士'的指称意义；语法上'was exiling'结构造成语义歧义（似为'正在流亡'而非'流亡的'）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'政务委员'译为'minister without portfolio'虽为常见对应但未考虑台湾政治体制语境；'流亡'的文化政治含义未恰当传达，'exiling'在目标文化中易被理解为主动驱逐他人而非被迫流亡；人名未使用国际通用英文名，造成目标文化读者认知障碍。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 336,
+    "total_tokens": 932,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 340
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：'唐凤'误译为'Tang Feng'（应为Audrey Tang），'罗冠聪'误译为'Luo Guancong'（应为Nathan Law）；'流亡'误译为'was exiling'（应为exiled）；'政务委员'译为'minister without portfolio'基本正确但'台湾政府代表'的表述可能引发政治语义偏差；'民主人权活动人士'译为'engaged in activities about democracy and human rights'语义冗赘且弱化。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当：人名音译错误且未采用通用英文名，'流亡'误译为主动进行时'was exiling'，'活动人士'译为'engaged in activities'丢失'活动人士'的指称意义；语法上'was exiling'结构造成语义歧义（似为'正在流亡'而非'流亡的'）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'政务委员'译为'minister without portfolio'虽为常见对应但未考虑台湾政治体制语境；'流亡'的文化政治含义未恰当传达，'exiling'在目标文化中易被理解为主动驱逐他人而非被迫流亡；人名未使用国际通用英文名，造成目标文化读者认知障碍。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：'唐凤'误译为'Tang Feng'（应为Audrey Tang），'罗冠聪'误译为'Luo Guancong'（应为Nathan Law）；'流亡'误译为'was exiling'（应为exiled）；'政务委员'译为'minister without portfolio'基本正确但'台湾政府代表'的表述可能引发政治语义偏差；'民主人权活动人士'译为'engaged in activities about democracy and human rights'语义冗赘且弱化。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当：人名音译错误且未采用通用英文名，'流亡'误译为主动进行时'was exiling'，'活动人士'译为'engaged in activities'丢失'活动人士'的指称意义；语法上'was exiling'结构造成语义歧义（似为'正在流亡'而非'流亡的'）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'政务委员'译为'minister without portfolio'虽为常见对应但未考虑台湾政治体制语境；'流亡'的文化政治含义未恰当传达，'exiling'在目标文化中易被理解为主动驱逐他人而非被迫流亡；人名未使用国际通用英文名，造成目标文化读者认知障碍。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168912,
+ "api_key_env_var": "LLM_API_KEY"
+}

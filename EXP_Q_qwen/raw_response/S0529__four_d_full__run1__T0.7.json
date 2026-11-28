@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0529",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "57a5790ddd50c944c2f10eb93f00d01090b62f023d568fb894414f0e58549b3f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "384cfa4c4081a40c075867460c4c85f2b94cef06f7af41b1cfb6fd609d7a9385",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:32.357+00:00",
+  "response_received_utc": "2026-11-27T22:11:42.033+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:32.357+00:00",
+  "latency_seconds": 9.675,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:32.357+00:00",
+    "received_utc": "2026-11-27T22:11:42.033+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.675,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的核心语义：主语‘I’、谓语‘know’、宾语‘plenty of people’及否定性情态隐含（‘wouldn’t’→‘不会’），无信息遗漏、误译或歧义；‘plenty of’自然对应‘很多’，‘wouldn’t’在上下文中合理简化为‘不会’，符合汉语惯用省略助动词的表达习惯。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘plenty of people’译为‘很多人’准确得体；‘wouldn’t’虽省略了虚拟语气形式，但在中文零形态语境中‘不会’已充分传达反事实/意愿性否定含义；语法正确、准确性高、结构清晰，三阶段评估均无问题。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘很多人不会’是地道汉语表达，符合目标文化对日常反事实陈述的简洁处理方式；无文化习语冲突，无需额外适配；译法尊重中英在情态表达上的类型学差异（英语显性虚拟标记 vs 汉语语境依赖式隐性表达），体现恰当的文化映射。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适用于通用语境（如对话、评论、非专业文本），语言风格自然中性，符合现代汉语口语与书面语交界处的常规表达规范；无领域特殊性要求，故无需补充背景信息，一致性与适配性俱佳。\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817493,
+   "id": "chatcmpl-472afdf7-3c9f-9774-81f3-ed985f42c09b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 689,
+    "total_tokens": 1066
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的核心语义：主语‘I’、谓语‘know’、宾语‘plenty of people’及否定性情态隐含（‘wouldn’t’→‘不会’），无信息遗漏、误译或歧义；‘plenty of’自然对应‘很多’，‘wouldn’t’在上下文中合理简化为‘不会’，符合汉语惯用省略助动词的表达习惯。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘plenty of people’译为‘很多人’准确得体；‘wouldn’t’虽省略了虚拟语气形式，但在中文零形态语境中‘不会’已充分传达反事实/意愿性否定含义；语法正确、准确性高、结构清晰，三阶段评估均无问题。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘很多人不会’是地道汉语表达，符合目标文化对日常反事实陈述的简洁处理方式；无文化习语冲突，无需额外适配；译法尊重中英在情态表达上的类型学差异（英语显性虚拟标记 vs 汉语语境依赖式隐性表达），体现恰当的文化映射。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适用于通用语境（如对话、评论、非专业文本），语言风格自然中性，符合现代汉语口语与书面语交界处的常规表达规范；无领域特殊性要求，故无需补充背景信息，一致性与适配性俱佳。\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的核心语义：主语‘I’、谓语‘know’、宾语‘plenty of people’及否定性情态隐含（‘wouldn’t’→‘不会’），无信息遗漏、误译或歧义；‘plenty of’自然对应‘很多’，‘wouldn’t’在上下文中合理简化为‘不会’，符合汉语惯用省略助动词的表达习惯。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘plenty of people’译为‘很多人’准确得体；‘wouldn’t’虽省略了虚拟语气形式，但在中文零形态语境中‘不会’已充分传达反事实/意愿性否定含义；语法正确、准确性高、结构清晰，三阶段评估均无问题。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘很多人不会’是地道汉语表达，符合目标文化对日常反事实陈述的简洁处理方式；无文化习语冲突，无需额外适配；译法尊重中英在情态表达上的类型学差异（英语显性虚拟标记 vs 汉语语境依赖式隐性表达），体现恰当的文化映射。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适用于通用语境（如对话、评论、非专业文本），语言风格自然中性，符合现代汉语口语与书面语交界处的常规表达规范；无领域特殊性要求，故无需补充背景信息，一致性与适配性俱佳。\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013052,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

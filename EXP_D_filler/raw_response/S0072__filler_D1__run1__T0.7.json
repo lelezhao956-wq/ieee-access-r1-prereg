@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0072",
+ "condition": "filler_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bb88ae94573a8f2b112d00bfd6b269c45fd56bf242c2aef4e6ee62cf594bdcd4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "833bddc5b7499b009437ac9b8afb579aea1541b89ef4eecaf2447f90f0c5cf62",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:33.979+00:00",
+  "response_received_utc": "2026-11-27T21:43:36.194+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:33.979+00:00",
+  "latency_seconds": 2.215,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:33.979+00:00",
+    "received_utc": "2026-11-27T21:43:36.194+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.215,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "11c36782-87ee-48b6-9f43-64a03b24582a",
+   "object": "chat.completion",
+   "created": 1795815814,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'华盛顿是我们最受支持的地方'误译为'华盛顿是我们最支持的地方'，主客体关系完全颠倒，且遗漏了'在你可能统计的所有方面'这一限定，语义严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'most support'（最受支持）被误译为'最支持'，属于主被动语义反转的误译；'all the things you might count'（所有可统计的方面）被完全省略，造成语义丢失，且译文末尾引号不匹配。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"华盛顿作为美国政治中心与得克萨斯的地域对比在译文中保留，但'count'在此语境下指统计/计算而非文化习语，译文未做任何文化背景适配，且语义反转导致跨文化理解偏差。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配源文的政治语境（比较不同地区支持度），主客体颠倒使专业/政治语境信息完全错误，且缺少'所有可统计方面'的背景限定，读者无法获得源文细节。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 668,
+    "completion_tokens": 280,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 156
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'华盛顿是我们最受支持的地方'误译为'华盛顿是我们最支持的地方'，主客体关系完全颠倒，且遗漏了'在你可能统计的所有方面'这一限定，语义严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'most support'（最受支持）被误译为'最支持'，属于主被动语义反转的误译；'all the things you might count'（所有可统计的方面）被完全省略，造成语义丢失，且译文末尾引号不匹配。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"华盛顿作为美国政治中心与得克萨斯的地域对比在译文中保留，但'count'在此语境下指统计/计算而非文化习语，译文未做任何文化背景适配，且语义反转导致跨文化理解偏差。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配源文的政治语境（比较不同地区支持度），主客体颠倒使专业/政治语境信息完全错误，且缺少'所有可统计方面'的背景限定，读者无法获得源文细节。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'华盛顿是我们最受支持的地方'误译为'华盛顿是我们最支持的地方'，主客体关系完全颠倒，且遗漏了'在你可能统计的所有方面'这一限定，语义严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'most support'（最受支持）被误译为'最支持'，属于主被动语义反转的误译；'all the things you might count'（所有可统计的方面）被完全省略，造成语义丢失，且译文末尾引号不匹配。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"华盛顿作为美国政治中心与得克萨斯的地域对比在译文中保留，但'count'在此语境下指统计/计算而非文化习语，译文未做任何文化背景适配，且语义反转导致跨文化理解偏差。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配源文的政治语境（比较不同地区支持度），主客体颠倒使专业/政治语境信息完全错误，且缺少'所有可统计方面'的背景限定，读者无法获得源文细节。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00128624,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0071",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "099a09ddf024d91d2217c29bd63be539788d9b5def7f7828b37e51392a920433"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3f795e155d644df22db5e92f344cbb9eac6208b9dc072e25777310d892231beb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:37.503+00:00",
+  "response_received_utc": "2026-11-27T22:03:47.484+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:37.503+00:00",
+  "latency_seconds": 9.981,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:37.503+00:00",
+    "received_utc": "2026-11-27T22:03:47.484+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.981,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了事件主干，但关键术语‘fused with’被误译为‘故障与...熔断’，实指两台发电机因故障而短路联锁失效，并非各自独立故障；‘go down’译为‘下降’属严重语义错译，应为‘停机/宕机’；‘total or partial loss’结构处理生硬，未体现‘广播画面和DRS功能’的同步性中断。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息顺序和逻辑链条（时间→原因→结果→时长），因果关系（‘导致…导致…’）清晰可辨，仅在技术动词层面出现偏差，未打乱原文提示的核心任务流。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"源文涉及板球赛事（Test match）、DRS（鹰眼即时回放系统）等专业语境，译文保留‘测试比赛’‘DRS’等专有名词并采用国内体育报道惯用表述（如‘广播画面’），无文化不适或归化过度问题，符合中文体育技术报道规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能准确锚定‘generator fused with backup generator’这一电力工程典型故障模式（即主备机因短路相互影响而连锁宕机），‘熔断’一词错误暗示保险丝动作，脱离真实电力系统语境；‘同时下降’完全丢失‘系统级联失效’的技术语境。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817018,
+   "id": "chatcmpl-f335bdd4-dec4-9ccb-8c54-8855802ffe5b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 736,
+    "total_tokens": 1113
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了事件主干，但关键术语‘fused with’被误译为‘故障与...熔断’，实指两台发电机因故障而短路联锁失效，并非各自独立故障；‘go down’译为‘下降’属严重语义错译，应为‘停机/宕机’；‘total or partial loss’结构处理生硬，未体现‘广播画面和DRS功能’的同步性中断。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息顺序和逻辑链条（时间→原因→结果→时长），因果关系（‘导致…导致…’）清晰可辨，仅在技术动词层面出现偏差，未打乱原文提示的核心任务流。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"源文涉及板球赛事（Test match）、DRS（鹰眼即时回放系统）等专业语境，译文保留‘测试比赛’‘DRS’等专有名词并采用国内体育报道惯用表述（如‘广播画面’），无文化不适或归化过度问题，符合中文体育技术报道规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能准确锚定‘generator fused with backup generator’这一电力工程典型故障模式（即主备机因短路相互影响而连锁宕机），‘熔断’一词错误暗示保险丝动作，脱离真实电力系统语境；‘同时下降’完全丢失‘系统级联失效’的技术语境。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了事件主干，但关键术语‘fused with’被误译为‘故障与...熔断’，实指两台发电机因故障而短路联锁失效，并非各自独立故障；‘go down’译为‘下降’属严重语义错译，应为‘停机/宕机’；‘total or partial loss’结构处理生硬，未体现‘广播画面和DRS功能’的同步性中断。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息顺序和逻辑链条（时间→原因→结果→时长），因果关系（‘导致…导致…’）清晰可辨，仅在技术动词层面出现偏差，未打乱原文提示的核心任务流。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"源文涉及板球赛事（Test match）、DRS（鹰眼即时回放系统）等专业语境，译文保留‘测试比赛’‘DRS’等专有名词并采用国内体育报道惯用表述（如‘广播画面’），无文化不适或归化过度问题，符合中文体育技术报道规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能准确锚定‘generator fused with backup generator’这一电力工程典型故障模式（即主备机因短路相互影响而连锁宕机），‘熔断’一词错误暗示保险丝动作，脱离真实电力系统语境；‘同时下降’完全丢失‘系统级联失效’的技术语境。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013428,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1680",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6f724e8817cb8985940d7e4518946312d4e8b5ed2c48eecbb52ee6733b09c9a7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a0010d1459375c5ddd45a1bc18aa15394a2c1619fff90595b59b65b3710a05e0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:16.545+00:00",
+  "response_received_utc": "2026-11-27T22:08:25.120+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:16.545+00:00",
+  "latency_seconds": 8.575,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:16.545+00:00",
+    "received_utc": "2026-11-27T22:08:25.120+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.575,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：源文主语是‘警方’执行‘鉴定’动作，而译文错误将‘警方’变为被动接受‘identification’的对象，且‘not under control’完全误译‘不属管制范畴’（应为‘not classified as controlled items’或‘not subject to regulation’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并映射源文的逻辑主谓结构和动作主体，将‘警方经治安部门鉴定’错误处理为警方被鉴定，导致核心事件角色颠倒，属于典型的主谓宾关系路由失败\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘治安部门’直译为‘public security department’基本可接受（对应中国语境），但‘管制范畴’作为中国法律术语，译为‘under control’缺乏专业性，未能映射到目标语中等效的法规概念（如‘controlled items’或‘regulated weapons’），文化专有项处理不到位\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离执法语境：源文明确是警方依职权开展的专业鉴定行为，而译文‘After the police were identified…’暗示警方身份存疑需被确认，完全背离公安执法文书的严肃性与常规流程\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817297,
+   "id": "chatcmpl-43350b5d-a7d4-90b2-9d0c-bad44fedc594",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 328,
+    "prompt_tokens": 685,
+    "total_tokens": 1013
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：源文主语是‘警方’执行‘鉴定’动作，而译文错误将‘警方’变为被动接受‘identification’的对象，且‘not under control’完全误译‘不属管制范畴’（应为‘not classified as controlled items’或‘not subject to regulation’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并映射源文的逻辑主谓结构和动作主体，将‘警方经治安部门鉴定’错误处理为警方被鉴定，导致核心事件角色颠倒，属于典型的主谓宾关系路由失败\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘治安部门’直译为‘public security department’基本可接受（对应中国语境），但‘管制范畴’作为中国法律术语，译为‘under control’缺乏专业性，未能映射到目标语中等效的法规概念（如‘controlled items’或‘regulated weapons’），文化专有项处理不到位\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离执法语境：源文明确是警方依职权开展的专业鉴定行为，而译文‘After the police were identified…’暗示警方身份存疑需被确认，完全背离公安执法文书的严肃性与常规流程\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：源文主语是‘警方’执行‘鉴定’动作，而译文错误将‘警方’变为被动接受‘identification’的对象，且‘not under control’完全误译‘不属管制范畴’（应为‘not classified as controlled items’或‘not subject to regulation’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并映射源文的逻辑主谓结构和动作主体，将‘警方经治安部门鉴定’错误处理为警方被鉴定，导致核心事件角色颠倒，属于典型的主谓宾关系路由失败\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘治安部门’直译为‘public security department’基本可接受（对应中国语境），但‘管制范畴’作为中国法律术语，译为‘under control’缺乏专业性，未能映射到目标语中等效的法规概念（如‘controlled items’或‘regulated weapons’），文化专有项处理不到位\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离执法语境：源文明确是警方依职权开展的专业鉴定行为，而译文‘After the police were identified…’暗示警方身份存疑需被确认，完全背离公安执法文书的严肃性与常规流程\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001204,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

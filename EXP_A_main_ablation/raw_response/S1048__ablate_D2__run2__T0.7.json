@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1048",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "26101075633acb89b82e78431f736f64f95e7c4f0ab7c89abdf4d5d08420c9b7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "16cbfe92f4fc9cdc55222aa3879a357fc63ba7c820c11d821174c8f97714dc92",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:50:43.699+00:00",
+  "response_received_utc": "2026-11-27T22:50:45.384+00:00",
+  "first_request_sent_utc": "2026-11-27T22:50:43.699+00:00",
+  "latency_seconds": 1.685,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:50:43.699+00:00",
+    "received_utc": "2026-11-27T22:50:45.384+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.685,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f365c621-10c0-4616-bad7-0514ac1a8e53",
+   "object": "chat.completion",
+   "created": 1795819843,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义重复（'extremely arduous and arduous'）和表达冗余（'novel coronavirus pneumonia'重复），且'百年未有之大变局'译为'unprecedented changes in the world in the past century'略显生硬，但整体语义无重大遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未明显体现对提示词路由的处理，但整体翻译任务完成度尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将'百年未有之大变局'直译，未做文化调整，但该表达在目标文化中尚可理解；'新冠肺炎疫情'译为'novel coronavirus pneumonia'符合专业表达，但未考虑目标文化中更常用的'COVID-19'，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政治文本的正式风格，但术语使用不够一致（如'novel coronavirus pneumonia'与'COVID-19'的取舍），且重复用词影响专业性，背景信息提供不足。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 300,
+    "total_tokens": 912,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 612
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义重复（'extremely arduous and arduous'）和表达冗余（'novel coronavirus pneumonia'重复），且'百年未有之大变局'译为'unprecedented changes in the world in the past century'略显生硬，但整体语义无重大遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未明显体现对提示词路由的处理，但整体翻译任务完成度尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将'百年未有之大变局'直译，未做文化调整，但该表达在目标文化中尚可理解；'新冠肺炎疫情'译为'novel coronavirus pneumonia'符合专业表达，但未考虑目标文化中更常用的'COVID-19'，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政治文本的正式风格，但术语使用不够一致（如'novel coronavirus pneumonia'与'COVID-19'的取舍），且重复用词影响专业性，背景信息提供不足。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义重复（'extremely arduous and arduous'）和表达冗余（'novel coronavirus pneumonia'重复），且'百年未有之大变局'译为'unprecedented changes in the world in the past century'略显生硬，但整体语义无重大遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未明显体现对提示词路由的处理，但整体翻译任务完成度尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将'百年未有之大变局'直译，未做文化调整，但该表达在目标文化中尚可理解；'新冠肺炎疫情'译为'novel coronavirus pneumonia'符合专业表达，但未考虑目标文化中更常用的'COVID-19'，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政治文本的正式风格，但术语使用不够一致（如'novel coronavirus pneumonia'与'COVID-19'的取舍），且重复用词影响专业性，背景信息提供不足。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001812,
+ "api_key_env_var": "LLM_API_KEY"
+}

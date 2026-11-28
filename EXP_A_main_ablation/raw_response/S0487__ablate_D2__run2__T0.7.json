@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0487",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8516ebdbeaecb7b6caf1173a01fc7874eafbee072615432166074a9ea88c23dd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f3a7217ba424197be1fe51b24df962ceb9dbd4fc90fff66abbd5699bccc23c59",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:55:39.806+00:00",
+  "response_received_utc": "2026-11-27T22:55:41.310+00:00",
+  "first_request_sent_utc": "2026-11-27T22:55:39.806+00:00",
+  "latency_seconds": 1.504,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:55:39.806+00:00",
+    "received_utc": "2026-11-27T22:55:41.310+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.504,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7f7b59aa-63b0-4b2d-8b21-8c3a40245fea",
+   "object": "chat.completion",
+   "created": 1795820139,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文中“在设备感染病毒之前必须完成安装和激活”这一时间先后关系，将“安装并激活”错误地置于“感染病毒之前”作为目的状语，导致逻辑关系颠倒和语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务类型识别为翻译质量评估，评估维度基本覆盖，但未明确处理“安装并激活”的施事主体（用户）在中文中的隐含表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及显著文化习语，但“诺顿订阅”作为品牌术语保留得当，整体表达符合中文技术文档习惯，但逻辑表述不够自然。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配技术领域背景，术语“诺顿订阅”和“激活”使用正确，但时间状语位置不当导致专业语境下的逻辑清晰度下降。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 240,
+    "total_tokens": 792,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文中“在设备感染病毒之前必须完成安装和激活”这一时间先后关系，将“安装并激活”错误地置于“感染病毒之前”作为目的状语，导致逻辑关系颠倒和语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务类型识别为翻译质量评估，评估维度基本覆盖，但未明确处理“安装并激活”的施事主体（用户）在中文中的隐含表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及显著文化习语，但“诺顿订阅”作为品牌术语保留得当，整体表达符合中文技术文档习惯，但逻辑表述不够自然。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配技术领域背景，术语“诺顿订阅”和“激活”使用正确，但时间状语位置不当导致专业语境下的逻辑清晰度下降。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文中“在设备感染病毒之前必须完成安装和激活”这一时间先后关系，将“安装并激活”错误地置于“感染病毒之前”作为目的状语，导致逻辑关系颠倒和语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务类型识别为翻译质量评估，评估维度基本覆盖，但未明确处理“安装并激活”的施事主体（用户）在中文中的隐含表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及显著文化习语，但“诺顿订阅”作为品牌术语保留得当，整体表达符合中文技术文档习惯，但逻辑表述不够自然。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配技术领域背景，术语“诺顿订阅”和“激活”使用正确，但时间状语位置不当导致专业语境下的逻辑清晰度下降。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00113568,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1671",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7246a035e1b2b2378ed7c182a5941a9569dc6e48df32ffdb42e1ac11f48aa83b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5ed727b8df10958da7bd496129fc895b489ba40e99e9d1932053d38d70173a20",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:47.324+00:00",
+  "response_received_utc": "2026-11-27T21:56:48.966+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:47.324+00:00",
+  "latency_seconds": 1.642,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:47.324+00:00",
+    "received_utc": "2026-11-27T21:56:48.966+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.642,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4f075caa-e12e-4e1e-8f7b-52efdff75d06",
+   "object": "chat.completion",
+   "created": 1795816607,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"基本准确传达源文，但“大爷”译为“uncle”略有偏差，“看下雪”译为“watch the snow”稍显生硬，且“剧情安排”的被动结构在英语中不够自然，但无重大语义遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“奶奶”“大爷”“小面包车”“东北”译法基本恰当，但“uncle”可能引起歧义，“northeast”未大写可能指方向而非地区，整体传达准确但语法结构造成轻微歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，将“大爷”译为“uncle”是常见文化映射，但可能丢失邻里长辈的细微含义，整体可理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配任务背景，无需专业术语，对“东北”未提供额外背景但可接受，整体满足目标语言语境要求。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 581,
+    "completion_tokens": 276,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 453
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"基本准确传达源文，但“大爷”译为“uncle”略有偏差，“看下雪”译为“watch the snow”稍显生硬，且“剧情安排”的被动结构在英语中不够自然，但无重大语义遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“奶奶”“大爷”“小面包车”“东北”译法基本恰当，但“uncle”可能引起歧义，“northeast”未大写可能指方向而非地区，整体传达准确但语法结构造成轻微歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，将“大爷”译为“uncle”是常见文化映射，但可能丢失邻里长辈的细微含义，整体可理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配任务背景，无需专业术语，对“东北”未提供额外背景但可接受，整体满足目标语言语境要求。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"基本准确传达源文，但“大爷”译为“uncle”略有偏差，“看下雪”译为“watch the snow”稍显生硬，且“剧情安排”的被动结构在英语中不够自然，但无重大语义遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“奶奶”“大爷”“小面包车”“东北”译法基本恰当，但“uncle”可能引起歧义，“northeast”未大写可能指方向而非地区，整体传达准确但语法结构造成轻微歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，将“大爷”译为“uncle”是常见文化映射，但可能丢失邻里长辈的细微含义，整体可理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配任务背景，无需专业术语，对“东北”未提供额外背景但可接受，整体满足目标语言语境要求。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00155956,
+ "api_key_env_var": "LLM_API_KEY"
+}

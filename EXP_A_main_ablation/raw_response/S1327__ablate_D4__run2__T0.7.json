@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1327",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3402649ef5c00854564404e88c8e2306cb1c5f657cbc74e5b9934b65f0988f8f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "68ae2e2811ed4daf72e20cf93af26da8328f76cbbd4af351392e3825056e18b1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:08.192+00:00",
+  "response_received_utc": "2026-11-27T22:11:09.770+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:08.192+00:00",
+  "latency_seconds": 1.579,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:08.192+00:00",
+    "received_utc": "2026-11-27T22:11:09.770+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.579,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "788ace46-1ce3-492a-99b5-ceaaa670ed77",
+   "object": "chat.completion",
+   "created": 1795817468,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'报生纸'误译为'newborn paper'，应为'birth certificate'；'初生婴儿'误译为'newborn babies'，应为'newborn babies'或'newborns'；'特制防伪纸'译为'special anti-counterfeiting paper'基本准确；但'newborn paper'造成严重语义错误，且'newborn babies'中的'newborn'修饰'babies'冗余且不准确，整体语义传达有重大偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'报生纸'译法不当，应为'birth certificate'；译文存在误译（'newborn paper'）和语义冗余（'newborn babies'），但段落结构基本清晰，整体准确性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将'报生纸'直译为'newborn paper'，未考虑目标文化中'birth certificate'的对应表达，文化适应不足；但'National Registry'和'anti-counterfeiting paper'的译法基本可理解，跨文化适应部分可接受。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 282,
+    "total_tokens": 892,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'报生纸'误译为'newborn paper'，应为'birth certificate'；'初生婴儿'误译为'newborn babies'，应为'newborn babies'或'newborns'；'特制防伪纸'译为'special anti-counterfeiting paper'基本准确；但'newborn paper'造成严重语义错误，且'newborn babies'中的'newborn'修饰'babies'冗余且不准确，整体语义传达有重大偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'报生纸'译法不当，应为'birth certificate'；译文存在误译（'newborn paper'）和语义冗余（'newborn babies'），但段落结构基本清晰，整体准确性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将'报生纸'直译为'newborn paper'，未考虑目标文化中'birth certificate'的对应表达，文化适应不足；但'National Registry'和'anti-counterfeiting paper'的译法基本可理解，跨文化适应部分可接受。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'报生纸'误译为'newborn paper'，应为'birth certificate'；'初生婴儿'误译为'newborn babies'，应为'newborn babies'或'newborns'；'特制防伪纸'译为'special anti-counterfeiting paper'基本准确；但'newborn paper'造成严重语义错误，且'newborn babies'中的'newborn'修饰'babies'冗余且不准确，整体语义传达有重大偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'报生纸'译法不当，应为'birth certificate'；译文存在误译（'newborn paper'）和语义冗余（'newborn babies'），但段落结构基本清晰，整体准确性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将'报生纸'直译为'newborn paper'，未考虑目标文化中'birth certificate'的对应表达，文化适应不足；但'National Registry'和'anti-counterfeiting paper'的译法基本可理解，跨文化适应部分可接受。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00136168,
+ "api_key_env_var": "LLM_API_KEY"
+}

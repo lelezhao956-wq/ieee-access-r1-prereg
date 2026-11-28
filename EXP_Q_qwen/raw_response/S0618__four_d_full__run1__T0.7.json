@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0618",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "99fbdd4e8323e50c82c896995035b1e19993ba8653cfc194806e07f05dbb1254"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ed7f28ec0939be6d56bcf31a0ec950a223bd4d429078e35ead6cf9dfafe499ee",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:22.472+00:00",
+  "response_received_utc": "2026-11-27T21:31:31.507+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:22.472+00:00",
+  "latency_seconds": 9.035,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:22.472+00:00",
+    "received_utc": "2026-11-27T21:31:31.507+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.035,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'Deluxe'未译出）、误译（'secure your device'直译为'安全您的设备'，动宾搭配错误；'quickly and easily'错序直译为'快速和轻松'，缺乏副词修饰逻辑），且语法结构导致语义不可解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'Norton Security Deluxe'译为'诺顿安全豪华'属严重误译（'Deluxe'应译为'至尊版'或'豪华版'，需体现产品等级）；全句语法结构混乱，未按中文动词中心语序重组，段落结构完全无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行任何文化适配：'Deluxe'在中文安全软件市场有固定译法（如'至尊版'），直译'豪华'引发歧义（易联想奢侈品而非软件版本）；'安全您的设备'违反中文科技文本表达规范，缺乏本地化技术话语意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配软件本地化专业语境：'secure'在信息安全领域必须译为'保护'而非'安全（动词）'；'quickly and easily'应处理为'一键防护'或'简易防护'等符合中文用户认知的营销话术，而非字面直译。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815083,
+   "id": "chatcmpl-cc41abc2-2d1c-9ceb-a6cb-6d6890e908b5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 349,
+    "prompt_tokens": 704,
+    "total_tokens": 1053
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'Deluxe'未译出）、误译（'secure your device'直译为'安全您的设备'，动宾搭配错误；'quickly and easily'错序直译为'快速和轻松'，缺乏副词修饰逻辑），且语法结构导致语义不可解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'Norton Security Deluxe'译为'诺顿安全豪华'属严重误译（'Deluxe'应译为'至尊版'或'豪华版'，需体现产品等级）；全句语法结构混乱，未按中文动词中心语序重组，段落结构完全无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行任何文化适配：'Deluxe'在中文安全软件市场有固定译法（如'至尊版'），直译'豪华'引发歧义（易联想奢侈品而非软件版本）；'安全您的设备'违反中文科技文本表达规范，缺乏本地化技术话语意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配软件本地化专业语境：'secure'在信息安全领域必须译为'保护'而非'安全（动词）'；'quickly and easily'应处理为'一键防护'或'简易防护'等符合中文用户认知的营销话术，而非字面直译。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'Deluxe'未译出）、误译（'secure your device'直译为'安全您的设备'，动宾搭配错误；'quickly and easily'错序直译为'快速和轻松'，缺乏副词修饰逻辑），且语法结构导致语义不可解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'Norton Security Deluxe'译为'诺顿安全豪华'属严重误译（'Deluxe'应译为'至尊版'或'豪华版'，需体现产品等级）；全句语法结构混乱，未按中文动词中心语序重组，段落结构完全无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行任何文化适配：'Deluxe'在中文安全软件市场有固定译法（如'至尊版'），直译'豪华'引发歧义（易联想奢侈品而非软件版本）；'安全您的设备'违反中文科技文本表达规范，缺乏本地化技术话语意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配软件本地化专业语境：'secure'在信息安全领域必须译为'保护'而非'安全（动词）'；'quickly and easily'应处理为'一键防护'或'简易防护'等符合中文用户认知的营销话术，而非字面直译。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012612,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

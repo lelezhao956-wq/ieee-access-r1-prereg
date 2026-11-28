@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0338",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "98a4316c5d1216262977aacebf3d951491d4d8ede3109f8cec9ec9b8924c8d9b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ed0a2dfdfb0d0045baf7bb7b2deb0267e726e79b6b0a4c2dcd7024f7d3a2eb8c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:38.985+00:00",
+  "response_received_utc": "2026-11-27T21:48:41.224+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:38.985+00:00",
+  "latency_seconds": 2.24,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:38.985+00:00",
+    "received_utc": "2026-11-27T21:48:41.224+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.24,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c56d7adc-66ae-4703-bd2e-bab581e121d6",
+   "object": "chat.completion",
+   "created": 1795816119,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'然后我就不能去垃圾桶了'误译为'我就不能去垃圾桶'，丢失了'then'的因果/时序逻辑，且'去垃圾桶'可能被误解为'去垃圾桶里面'，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'park'译为'停'可接受，'trailer'译为'拖车'基本恰当，但'get to the dumpster'译为'去垃圾桶'不够准确，未体现'到达/接近'的含义，且未传达因果逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'拖车'和'垃圾桶'在目标文化中有对应概念，无需特殊文化调整，但译文表达不够自然，可能影响目标读者对场景的理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但'去垃圾桶'在中文中可能产生歧义，且缺乏'就'字隐含的因果关联，背景信息传达不足。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 647,
+    "completion_tokens": 263,
+    "total_tokens": 910,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 135
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'然后我就不能去垃圾桶了'误译为'我就不能去垃圾桶'，丢失了'then'的因果/时序逻辑，且'去垃圾桶'可能被误解为'去垃圾桶里面'，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'park'译为'停'可接受，'trailer'译为'拖车'基本恰当，但'get to the dumpster'译为'去垃圾桶'不够准确，未体现'到达/接近'的含义，且未传达因果逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'拖车'和'垃圾桶'在目标文化中有对应概念，无需特殊文化调整，但译文表达不够自然，可能影响目标读者对场景的理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但'去垃圾桶'在中文中可能产生歧义，且缺乏'就'字隐含的因果关联，背景信息传达不足。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'然后我就不能去垃圾桶了'误译为'我就不能去垃圾桶'，丢失了'then'的因果/时序逻辑，且'去垃圾桶'可能被误解为'去垃圾桶里面'，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'park'译为'停'可接受，'trailer'译为'拖车'基本恰当，但'get to the dumpster'译为'去垃圾桶'不够准确，未体现'到达/接近'的含义，且未传达因果逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'拖车'和'垃圾桶'在目标文化中有对应概念，无需特殊文化调整，但译文表达不够自然，可能影响目标读者对场景的理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但'去垃圾桶'在中文中可能产生歧义，且缺乏'就'字隐含的因果关联，背景信息传达不足。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00119724,
+ "api_key_env_var": "LLM_API_KEY"
+}

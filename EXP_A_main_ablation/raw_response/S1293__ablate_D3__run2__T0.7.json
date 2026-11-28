@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1293",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "deab63d951c0109f29c5b375197dee783b2436608502c37c1d2e59b5e0219adc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6cb483b83a50e079e5d85b374453fd3c17baafed761888031f8666b4ce9caba5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:04:02.717+00:00",
+  "response_received_utc": "2026-11-27T23:04:05.330+00:00",
+  "first_request_sent_utc": "2026-11-27T23:04:02.717+00:00",
+  "latency_seconds": 2.613,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:04:02.717+00:00",
+    "received_utc": "2026-11-27T23:04:05.330+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.613,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ef9a6f51-7d04-4b2c-9dbe-edf9f116f98a",
+   "object": "chat.completion",
+   "created": 1795820642,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“毛卫生部长”误译为“Mao's health minister”（毛的卫生部长），且将“前往南非后返回”误译为“returned to South Africa”（返回南非），造成关键语义错误和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“毛”应指毛里求斯而非“Mao”，译法不当；语法结构虽通顺但造成“returned to South Africa”的语义歧义，整体准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"将“毛”误解为姓氏“Mao”，未识别其作为毛里求斯简称的文化背景，导致目标读者无法正确理解国家指代，且“核酸”译为“nucleic acid”缺乏检测的语境信息。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配公共卫生新闻的语境要求，关键信息（如“毛”指毛里求斯、返回地点）传达错误，可能误导读者，专业性和准确性不足。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 289,
+    "total_tokens": 935,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“毛卫生部长”误译为“Mao's health minister”（毛的卫生部长），且将“前往南非后返回”误译为“returned to South Africa”（返回南非），造成关键语义错误和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“毛”应指毛里求斯而非“Mao”，译法不当；语法结构虽通顺但造成“returned to South Africa”的语义歧义，整体准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"将“毛”误解为姓氏“Mao”，未识别其作为毛里求斯简称的文化背景，导致目标读者无法正确理解国家指代，且“核酸”译为“nucleic acid”缺乏检测的语境信息。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配公共卫生新闻的语境要求，关键信息（如“毛”指毛里求斯、返回地点）传达错误，可能误导读者，专业性和准确性不足。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“毛卫生部长”误译为“Mao's health minister”（毛的卫生部长），且将“前往南非后返回”误译为“returned to South Africa”（返回南非），造成关键语义错误和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“毛”应指毛里求斯而非“Mao”，译法不当；语法结构虽通顺但造成“returned to South Africa”的语义歧义，整体准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"将“毛”误解为姓氏“Mao”，未识别其作为毛里求斯简称的文化背景，导致目标读者无法正确理解国家指代，且“核酸”译为“nucleic acid”缺乏检测的语境信息。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配公共卫生新闻的语境要求，关键信息（如“毛”指毛里求斯、返回地点）传达错误，可能误导读者，专业性和准确性不足。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130024,
+ "api_key_env_var": "LLM_API_KEY"
+}

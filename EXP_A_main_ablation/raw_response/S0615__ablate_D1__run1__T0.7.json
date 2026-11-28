@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0615",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5c14e3d63a627ad00f1cbc30e85a40a6c7e5184e8b05cb19e04918b9ca70709c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d05e88b3a155807e956bc9a038cec12abfd98e35a308b90321eb38106de2aa11",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:11.258+00:00",
+  "response_received_utc": "2026-11-27T22:20:12.455+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:11.258+00:00",
+  "latency_seconds": 1.197,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:11.258+00:00",
+    "received_utc": "2026-11-27T22:20:12.455+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.197,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bd55c4f7-6146-4bd6-a40b-f1c7f4db7848",
+   "object": "chat.completion",
+   "created": 1795818011,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'credit'误译为'信贷'，'courtesy'译为'礼貌'不自然，导致核心含义'信用额度'丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文准确度低，误译严重，语义传达不完整，结构生硬。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'作为对你第一个订单的礼貌'不符合中文表达习惯，'信贷'在商业语境中易误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语'credit'和'branch'翻译不当，未适配商业订单处理语境。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 181,
+    "total_tokens": 768,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 587
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'credit'误译为'信贷'，'courtesy'译为'礼貌'不自然，导致核心含义'信用额度'丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文准确度低，误译严重，语义传达不完整，结构生硬。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'作为对你第一个订单的礼貌'不符合中文表达习惯，'信贷'在商业语境中易误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语'credit'和'branch'翻译不当，未适配商业订单处理语境。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'credit'误译为'信贷'，'courtesy'译为'礼貌'不自然，导致核心含义'信用额度'丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文准确度低，误译严重，语义传达不完整，结构生硬。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'作为对你第一个订单的礼貌'不符合中文表达习惯，'信贷'在商业语境中易误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语'credit'和'branch'翻译不当，未适配商业订单处理语境。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001311,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0225",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ede3538a7249940253ff308a110f4cbbde4f53cd3ddd15c0505e06a21bbc963c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "98bf719839eb511a8dd29d5c37a02cbbc0431d306952f0f5126a08d497f60326",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:52.676+00:00",
+  "response_received_utc": "2026-11-27T22:21:00.461+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:52.676+00:00",
+  "latency_seconds": 7.785,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:52.676+00:00",
+    "received_utc": "2026-11-27T22:21:00.461+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.785,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译了源文的逻辑悖论句式‘the way that I didn't leave in the way’，但未识别其修辞本质（自相矛盾/反讽），导致中文语义混乱且不可解，严重偏离原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文机械对应源文表层结构，未对‘berating me for leaving... in the way that I didn't leave...’这一明显不合逻辑的表达进行合理化处理或提示性重构，缺乏对指令意图（传达讽刺性责备）的响应。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽原文含英语口语中常见的荒诞夸张修辞（用矛盾表述强化指责情绪），译文虽生硬但未引入中文文化禁忌或误植，未造成文化冒犯或不可理解的异质概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能锚定对话情境（如争吵中的情绪化、非理性指责），将本应体现人物情绪失控或话语荒诞性的片段译成字面不通的病句，脱离上下文合理理解框架。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818053,
+   "id": "chatcmpl-bc43ee95-d3b3-9ea2-bbc5-c4397acf0644",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 700,
+    "total_tokens": 993
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译了源文的逻辑悖论句式‘the way that I didn't leave in the way’，但未识别其修辞本质（自相矛盾/反讽），导致中文语义混乱且不可解，严重偏离原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文机械对应源文表层结构，未对‘berating me for leaving... in the way that I didn't leave...’这一明显不合逻辑的表达进行合理化处理或提示性重构，缺乏对指令意图（传达讽刺性责备）的响应。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽原文含英语口语中常见的荒诞夸张修辞（用矛盾表述强化指责情绪），译文虽生硬但未引入中文文化禁忌或误植，未造成文化冒犯或不可理解的异质概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能锚定对话情境（如争吵中的情绪化、非理性指责），将本应体现人物情绪失控或话语荒诞性的片段译成字面不通的病句，脱离上下文合理理解框架。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译了源文的逻辑悖论句式‘the way that I didn't leave in the way’，但未识别其修辞本质（自相矛盾/反讽），导致中文语义混乱且不可解，严重偏离原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文机械对应源文表层结构，未对‘berating me for leaving... in the way that I didn't leave...’这一明显不合逻辑的表达进行合理化处理或提示性重构，缺乏对指令意图（传达讽刺性责备）的响应。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽原文含英语口语中常见的荒诞夸张修辞（用矛盾表述强化指责情绪），译文虽生硬但未引入中文文化禁忌或误植，未造成文化冒犯或不可理解的异质概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能锚定对话情境（如争吵中的情绪化、非理性指责），将本应体现人物情绪失控或话语荒诞性的片段译成字面不通的病句，脱离上下文合理理解框架。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001146,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1793",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "53ba730813483d73f6b9d23f9b912ca80eb541d309d13cb30afb525a0cd9e2ce"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "87391d7e06af863fc6aa468acd3e50d0bfb301581e3c1e732eeda13a3005670a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:58.183+00:00",
+  "response_received_utc": "2026-11-27T22:24:07.335+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:58.183+00:00",
+  "latency_seconds": 9.151,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:58.183+00:00",
+    "received_utc": "2026-11-27T22:24:07.335+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.151,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文因果逻辑（疫情→中国厂家受影响→交付延迟），但‘influenced by the epidemic’略显宽泛，不如‘impacted by the pandemic’或‘disrupted by the pandemic’精准对应‘受疫情影响’的负面干扰含义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和主次关系，将‘其中一个原因’作为主干，后接完整因果链，未添加、删减或错序关键成分，仅在动词搭配（‘are influenced’）和名词具体性（‘the security paper’缺少‘specialized/anti-counterfeiting’修饰）上存在轻微弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用中性、国际通用的术语（security paper, epidemic, delivery）和正式语域，无文化负载词误译或不当归因，‘our country’自然对应中文语境下隐含的说话方所属国，符合跨文化公务/行政文本惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定在供应链与公共卫生危机交叉的现实语境中，‘delay in delivery to our country’合理体现‘运抵我国’的单向物流动作，但未明示‘特制防伪纸’的专业属性（如‘custom anti-counterfeiting security paper’），可能弱化行业语境特异性。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818239,
+   "id": "chatcmpl-398083f8-78a1-9b6c-a0be-d2dd751a8e06",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 701,
+    "total_tokens": 1057
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文因果逻辑（疫情→中国厂家受影响→交付延迟），但‘influenced by the epidemic’略显宽泛，不如‘impacted by the pandemic’或‘disrupted by the pandemic’精准对应‘受疫情影响’的负面干扰含义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和主次关系，将‘其中一个原因’作为主干，后接完整因果链，未添加、删减或错序关键成分，仅在动词搭配（‘are influenced’）和名词具体性（‘the security paper’缺少‘specialized/anti-counterfeiting’修饰）上存在轻微弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用中性、国际通用的术语（security paper, epidemic, delivery）和正式语域，无文化负载词误译或不当归因，‘our country’自然对应中文语境下隐含的说话方所属国，符合跨文化公务/行政文本惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定在供应链与公共卫生危机交叉的现实语境中，‘delay in delivery to our country’合理体现‘运抵我国’的单向物流动作，但未明示‘特制防伪纸’的专业属性（如‘custom anti-counterfeiting security paper’），可能弱化行业语境特异性。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文因果逻辑（疫情→中国厂家受影响→交付延迟），但‘influenced by the epidemic’略显宽泛，不如‘impacted by the pandemic’或‘disrupted by the pandemic’精准对应‘受疫情影响’的负面干扰含义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和主次关系，将‘其中一个原因’作为主干，后接完整因果链，未添加、删减或错序关键成分，仅在动词搭配（‘are influenced’）和名词具体性（‘the security paper’缺少‘specialized/anti-counterfeiting’修饰）上存在轻微弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用中性、国际通用的术语（security paper, epidemic, delivery）和正式语域，无文化负载词误译或不当归因，‘our country’自然对应中文语境下隐含的说话方所属国，符合跨文化公务/行政文本惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定在供应链与公共卫生危机交叉的现实语境中，‘delay in delivery to our country’合理体现‘运抵我国’的单向物流动作，但未明示‘特制防伪纸’的专业属性（如‘custom anti-counterfeiting security paper’），可能弱化行业语境特异性。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012728,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

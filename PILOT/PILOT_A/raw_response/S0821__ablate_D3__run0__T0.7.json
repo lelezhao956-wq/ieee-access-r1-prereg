@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_A",
+ "provider": "deepseek",
+ "item_id": "S0821",
+ "condition": "ablate_D3",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f2375a80df3437d559cda239957f1596389445f6716bafff9742808478b02a9f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5393e11d885def16aca273cc607712b4d3f9f587476964362f4bae881cfabaee",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:25:14.629+00:00",
+  "response_received_utc": "2026-11-27T21:25:16.000+00:00",
+  "first_request_sent_utc": "2026-11-27T21:25:14.629+00:00",
+  "latency_seconds": 1.371,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:25:14.629+00:00",
+    "received_utc": "2026-11-27T21:25:16.000+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.371,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "22cc7fde-fff6-406e-a0c1-5e3042191319",
+   "object": "chat.completion",
+   "created": 1795814714,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'holding'误译为'捧着'，'conform'误译为'按照'，导致语义丢失和错误传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'holding'和'conform'翻译不当，整体准确性差，语法结构造成歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本适配客服语境，但'捧着'不符合中文表达习惯，'礼品卡'前缺少'电子'限定。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配客服场景，但术语不专业，'按照发送的电子邮件进行确认'表达生硬且可能引起误解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 196,
+    "total_tokens": 764,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 440
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'holding'误译为'捧着'，'conform'误译为'按照'，导致语义丢失和错误传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'holding'和'conform'翻译不当，整体准确性差，语法结构造成歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本适配客服语境，但'捧着'不符合中文表达习惯，'礼品卡'前缺少'电子'限定。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配客服场景，但术语不专业，'按照发送的电子邮件进行确认'表达生硬且可能引起误解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'holding'误译为'捧着'，'conform'误译为'按照'，导致语义丢失和错误传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'holding'和'conform'翻译不当，整体准确性差，语法结构造成歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本适配客服语境，但'捧着'不符合中文表达习惯，'礼品卡'前缺少'电子'限定。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配客服场景，但术语不专业，'按照发送的电子邮件进行确认'表达生硬且可能引起误解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00122656,
+ "api_key_env_var": "LLM_API_KEY"
+}

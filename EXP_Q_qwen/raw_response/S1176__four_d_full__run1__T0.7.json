@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1176",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6d7dfe4f6aa3e52fc8700580aecb2242d7abb3c848603e3b19a3f1d969d86401"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4a90934914f8592fefd6a60bc5aa2e5ea3c18682d69aafd08c6d8575e21cc767",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:31.500+00:00",
+  "response_received_utc": "2026-11-27T22:35:42.660+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:31.500+00:00",
+  "latency_seconds": 11.161,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:31.500+00:00",
+    "received_utc": "2026-11-27T22:35:42.660+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.161,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'癌症早期检查时'误译为'when the early examination of cancer'（应为'during early cancer screening/diagnosis'），'不能及时看清所有肿瘤组织'直译僵硬且未准确传达'fail to detect all tumor lesions promptly'的临床含义，'之后癌细胞还会扩散'中'还会'隐含因果必然性被弱化为简单将来时'will spread afterwards'，丢失原文警示语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'癌症早期检查'译为'early examination of cancer'不专业（应为'early cancer detection/screening'），'肿瘤组织'译作'tumor tissue'虽字面正确但临床语境下更常指'lesions'或'foci'；语法结构松散（如嵌套从句缺失连接词、主谓不一致'if the doctor can not see...'缺乏倒装/条件句规范形式），段落逻辑衔接生硬，未体现源文因果递进关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语，但将中文医疗警示语自然转为目标语言医学英语常见表达范式（如用'if not detected early, tumors may metastasize'更符合英美医患沟通惯例），未强行直译文化负载词，整体符合英语医学传播的客观、克制风格。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配临床医学专业语境：'examination'泛化失准（应为'screening'或'diagnostic imaging'），'tumor tissue'未区分良恶性及影像学可检出性，缺乏对'及时'所蕴含的时间敏感性（如'within critical diagnostic window'）的专业诠释，不符合学术医学英语对精确性与因果严谨性的要求。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818932,
+   "id": "chatcmpl-f37040b9-a80d-9e6d-b4b7-f47aa2c7a077",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 443,
+    "prompt_tokens": 741,
+    "total_tokens": 1184
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'癌症早期检查时'误译为'when the early examination of cancer'（应为'during early cancer screening/diagnosis'），'不能及时看清所有肿瘤组织'直译僵硬且未准确传达'fail to detect all tumor lesions promptly'的临床含义，'之后癌细胞还会扩散'中'还会'隐含因果必然性被弱化为简单将来时'will spread afterwards'，丢失原文警示语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'癌症早期检查'译为'early examination of cancer'不专业（应为'early cancer detection/screening'），'肿瘤组织'译作'tumor tissue'虽字面正确但临床语境下更常指'lesions'或'foci'；语法结构松散（如嵌套从句缺失连接词、主谓不一致'if the doctor can not see...'缺乏倒装/条件句规范形式），段落逻辑衔接生硬，未体现源文因果递进关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语，但将中文医疗警示语自然转为目标语言医学英语常见表达范式（如用'if not detected early, tumors may metastasize'更符合英美医患沟通惯例），未强行直译文化负载词，整体符合英语医学传播的客观、克制风格。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配临床医学专业语境：'examination'泛化失准（应为'screening'或'diagnostic imaging'），'tumor tissue'未区分良恶性及影像学可检出性，缺乏对'及时'所蕴含的时间敏感性（如'within critical diagnostic window'）的专业诠释，不符合学术医学英语对精确性与因果严谨性的要求。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'癌症早期检查时'误译为'when the early examination of cancer'（应为'during early cancer screening/diagnosis'），'不能及时看清所有肿瘤组织'直译僵硬且未准确传达'fail to detect all tumor lesions promptly'的临床含义，'之后癌细胞还会扩散'中'还会'隐含因果必然性被弱化为简单将来时'will spread afterwards'，丢失原文警示语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'癌症早期检查'译为'early examination of cancer'不专业（应为'early cancer detection/screening'），'肿瘤组织'译作'tumor tissue'虽字面正确但临床语境下更常指'lesions'或'foci'；语法结构松散（如嵌套从句缺失连接词、主谓不一致'if the doctor can not see...'缺乏倒装/条件句规范形式），段落逻辑衔接生硬，未体现源文因果递进关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语，但将中文医疗警示语自然转为目标语言医学英语常见表达范式（如用'if not detected early, tumors may metastasize'更符合英美医患沟通惯例），未强行直译文化负载词，整体符合英语医学传播的客观、克制风格。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配临床医学专业语境：'examination'泛化失准（应为'screening'或'diagnostic imaging'），'tumor tissue'未区分良恶性及影像学可检出性，缺乏对'及时'所蕴含的时间敏感性（如'within critical diagnostic window'）的专业诠释，不符合学术医学英语对精确性与因果严谨性的要求。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014788,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

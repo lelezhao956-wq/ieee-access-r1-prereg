@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1173",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b0a5ef59296259aea2ad8afc1ffea5a18b41c9b1ed0385c563d255c2ff06c868"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9e34916871789ab160c13492609a695a85dd6d106a0b348da4a701c7c190a28a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:32.938+00:00",
+  "response_received_utc": "2026-11-27T22:02:35.091+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:32.938+00:00",
+  "latency_seconds": 2.153,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:32.938+00:00",
+    "received_utc": "2026-11-27T22:02:35.091+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.153,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bad78cc6-f136-4d46-9af3-d4228c451081",
+   "object": "chat.completion",
+   "created": 1795816953,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'make up for'误译为'弥补'而非'脑补/想象'，'side dishes'错误地将'配菜'与'甜味'并列，且遗漏'主要调的'中'调的'含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'脑补'和'底味'处理不当，'甜+各种香料配菜'的并列关系被误译为'甜味+香料配菜'，导致语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'脑补'是网络文化用语，译文'you can make up for'完全丢失了'想象'的隐含意义，且'配菜'直译未考虑烹饪语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配烹饪评论的语境，'bottom taste'生硬，'side dishes'与'甜味'并列不合逻辑，整体表达不自然。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 255,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'make up for'误译为'弥补'而非'脑补/想象'，'side dishes'错误地将'配菜'与'甜味'并列，且遗漏'主要调的'中'调的'含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'脑补'和'底味'处理不当，'甜+各种香料配菜'的并列关系被误译为'甜味+香料配菜'，导致语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'脑补'是网络文化用语，译文'you can make up for'完全丢失了'想象'的隐含意义，且'配菜'直译未考虑烹饪语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配烹饪评论的语境，'bottom taste'生硬，'side dishes'与'甜味'并列不合逻辑，整体表达不自然。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'make up for'误译为'弥补'而非'脑补/想象'，'side dishes'错误地将'配菜'与'甜味'并列，且遗漏'主要调的'中'调的'含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'脑补'和'底味'处理不当，'甜+各种香料配菜'的并列关系被误译为'甜味+香料配菜'，导致语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'脑补'是网络文化用语，译文'you can make up for'完全丢失了'想象'的隐含意义，且'配菜'直译未考虑烹饪语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配烹饪评论的语境，'bottom taste'生硬，'side dishes'与'甜味'并列不合逻辑，整体表达不自然。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00122768,
+ "api_key_env_var": "LLM_API_KEY"
+}

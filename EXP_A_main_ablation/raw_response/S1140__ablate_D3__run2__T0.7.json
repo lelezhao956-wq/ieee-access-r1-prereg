@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1140",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9e606a26e291c16548ad409abcdf471528c8394eaa5a7021e43cef56c25fb593"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "86a11994badc708185b66a8e0680d1b876721dc1ff04a38b525c984744063c69",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:26:19.792+00:00",
+  "response_received_utc": "2026-11-27T22:26:21.833+00:00",
+  "first_request_sent_utc": "2026-11-27T22:26:19.792+00:00",
+  "latency_seconds": 2.041,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:26:19.792+00:00",
+    "received_utc": "2026-11-27T22:26:21.833+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.041,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5f2a1b9f-a376-4008-850d-0adf3facf3d3",
+   "object": "chat.completion",
+   "created": 1795818379,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重语义错误：将名字中的生僻字\\\"屮\\\"误作\\\"kun\\\"，且完全丢失\\\"羊行草上，适得其所\\\"的会意命名逻辑；\\\"适得其所\\\"被曲解为\\\"suitable for his place\\\"，\\\"人称\\\"误译为被动\\\"is called\\\"，信息大量流失。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语处理失当：\\\"屮\\\"的读音与字义均未正确体现，\\\"羊行屮\\\"的构词理据未解释，\\\"羊叔\\\"译作字面\\\"Yang Shu\\\"而未传达昵称含义，且\\\"Yang Xingkun\\\"与\\\"Yang Shu\\\"指代关系混乱。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理生肖纪年（羊年羊月）、汉字拆解命名文化与\\\"叔\\\"的敬称内涵，目标读者无法理解源文的文化趣味与命名逻辑。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文缺乏必要的音译注释或背景说明，句式\\\"He is called Yang Xingkun and is called 'Yang Shu'\\\"自相矛盾，未满足人物介绍类文本对可读性与文化信息传递的基本要求。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 305,
+    "total_tokens": 914,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 609
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重语义错误：将名字中的生僻字\\\"屮\\\"误作\\\"kun\\\"，且完全丢失\\\"羊行草上，适得其所\\\"的会意命名逻辑；\\\"适得其所\\\"被曲解为\\\"suitable for his place\\\"，\\\"人称\\\"误译为被动\\\"is called\\\"，信息大量流失。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语处理失当：\\\"屮\\\"的读音与字义均未正确体现，\\\"羊行屮\\\"的构词理据未解释，\\\"羊叔\\\"译作字面\\\"Yang Shu\\\"而未传达昵称含义，且\\\"Yang Xingkun\\\"与\\\"Yang Shu\\\"指代关系混乱。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理生肖纪年（羊年羊月）、汉字拆解命名文化与\\\"叔\\\"的敬称内涵，目标读者无法理解源文的文化趣味与命名逻辑。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文缺乏必要的音译注释或背景说明，句式\\\"He is called Yang Xingkun and is called 'Yang Shu'\\\"自相矛盾，未满足人物介绍类文本对可读性与文化信息传递的基本要求。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重语义错误：将名字中的生僻字\\\"屮\\\"误作\\\"kun\\\"，且完全丢失\\\"羊行草上，适得其所\\\"的会意命名逻辑；\\\"适得其所\\\"被曲解为\\\"suitable for his place\\\"，\\\"人称\\\"误译为被动\\\"is called\\\"，信息大量流失。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语处理失当：\\\"屮\\\"的读音与字义均未正确体现，\\\"羊行屮\\\"的构词理据未解释，\\\"羊叔\\\"译作字面\\\"Yang Shu\\\"而未传达昵称含义，且\\\"Yang Xingkun\\\"与\\\"Yang Shu\\\"指代关系混乱。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理生肖纪年（羊年羊月）、汉字拆解命名文化与\\\"叔\\\"的敬称内涵，目标读者无法理解源文的文化趣味与命名逻辑。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文缺乏必要的音译注释或背景说明，句式\\\"He is called Yang Xingkun and is called 'Yang Shu'\\\"自相矛盾，未满足人物介绍类文本对可读性与文化信息传递的基本要求。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001829,
+ "api_key_env_var": "LLM_API_KEY"
+}

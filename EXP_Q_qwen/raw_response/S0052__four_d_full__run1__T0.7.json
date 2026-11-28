@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0052",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "064f326f7c77adf4a491326fe9f93de9ab927630c20371c790a51c18eac8aa81"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e0288b0de3da282c46b2bdaca7305dd7333dd4ac8c3a2c4d6287eb1903985b96",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:40.803+00:00",
+  "response_received_utc": "2026-11-27T22:23:51.339+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:40.803+00:00",
+  "latency_seconds": 10.536,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:40.803+00:00",
+    "received_utc": "2026-11-27T22:23:51.339+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.536,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义遗漏（如‘on rewatch’未译）、误译（‘ticked off’错译为‘勾选’，实为‘生气/恼火’；‘Sky and Jr.’应为角色名‘Skyler和Junior’，却音译加误写为‘天空和Jr.’’）、一词多义处理失败（‘productive’在语境中含反讽义，译作‘富有成效’未体现讽刺），且语法混乱导致语义完全不可解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译（‘ticked off’→‘勾选’，‘rewatch’未处理，‘Sky and Jr.’未规范译名），语法结构支离破碎（中英文词序强行拼接，无主谓宾逻辑），段落结构完全无法传达源文的反讽语气与叙事语境。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘Skyler’和‘Junior’为《绝命毒师》核心角色名（需意译+注释或通用译名‘斯凯勒’‘小沃尔特’），‘ticked off’作为美式口语习语被直译为中文网络用语‘勾选’，造成文化意义彻底错位，且未适配中文观众对剧集语境的认知基础。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离影视剧评论语境，未使用中文影视解说常用表达（如‘重看时’‘居然’‘气不打一处来’等），专业术语（角色名、剧集惯例）零处理，语言风格既非学术亦非大众传播，毫无目标文化适配性。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818221,
+   "id": "chatcmpl-6c82f884-8230-97e2-a23b-55e17d382757",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 418,
+    "prompt_tokens": 755,
+    "total_tokens": 1173
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义遗漏（如‘on rewatch’未译）、误译（‘ticked off’错译为‘勾选’，实为‘生气/恼火’；‘Sky and Jr.’应为角色名‘Skyler和Junior’，却音译加误写为‘天空和Jr.’’）、一词多义处理失败（‘productive’在语境中含反讽义，译作‘富有成效’未体现讽刺），且语法混乱导致语义完全不可解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译（‘ticked off’→‘勾选’，‘rewatch’未处理，‘Sky and Jr.’未规范译名），语法结构支离破碎（中英文词序强行拼接，无主谓宾逻辑），段落结构完全无法传达源文的反讽语气与叙事语境。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘Skyler’和‘Junior’为《绝命毒师》核心角色名（需意译+注释或通用译名‘斯凯勒’‘小沃尔特’），‘ticked off’作为美式口语习语被直译为中文网络用语‘勾选’，造成文化意义彻底错位，且未适配中文观众对剧集语境的认知基础。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离影视剧评论语境，未使用中文影视解说常用表达（如‘重看时’‘居然’‘气不打一处来’等），专业术语（角色名、剧集惯例）零处理，语言风格既非学术亦非大众传播，毫无目标文化适配性。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义遗漏（如‘on rewatch’未译）、误译（‘ticked off’错译为‘勾选’，实为‘生气/恼火’；‘Sky and Jr.’应为角色名‘Skyler和Junior’，却音译加误写为‘天空和Jr.’’）、一词多义处理失败（‘productive’在语境中含反讽义，译作‘富有成效’未体现讽刺），且语法混乱导致语义完全不可解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译（‘ticked off’→‘勾选’，‘rewatch’未处理，‘Sky and Jr.’未规范译名），语法结构支离破碎（中英文词序强行拼接，无主谓宾逻辑），段落结构完全无法传达源文的反讽语气与叙事语境。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘Skyler’和‘Junior’为《绝命毒师》核心角色名（需意译+注释或通用译名‘斯凯勒’‘小沃尔特’），‘ticked off’作为美式口语习语被直译为中文网络用语‘勾选’，造成文化意义彻底错位，且未适配中文观众对剧集语境的认知基础。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离影视剧评论语境，未使用中文影视解说常用表达（如‘重看时’‘居然’‘气不打一处来’等），专业术语（角色名、剧集惯例）零处理，语言风格既非学术亦非大众传播，毫无目标文化适配性。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

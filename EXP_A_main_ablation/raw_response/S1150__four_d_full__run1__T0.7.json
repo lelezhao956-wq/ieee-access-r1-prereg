@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1150",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ba5ddce72c9bf8a933df1a50e3d3afa199967acfed9f30082aa437504d61d389"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1ee45187cf43a70eae1e8cb33f7c2b54f5e6a4aa1c8157039443bf7ab7f62312",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:41.261+00:00",
+  "response_received_utc": "2026-11-27T22:31:43.652+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:41.261+00:00",
+  "latency_seconds": 2.391,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:41.261+00:00",
+    "received_utc": "2026-11-27T22:31:43.652+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.391,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d68d0352-ed70-42f4-9ad1-47676ab69a35",
+   "object": "chat.completion",
+   "created": 1795818701,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'慎买'误译为'Buy carefully without...'，导致逻辑颠倒；'没有一丁点儿抗风险能力的慎买'被错误合并，丢失了'如果缺乏抗风险能力则需谨慎购买'的条件关系，语义严重扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'抗风险能力'译为'ability to resist risks'尚可，但'慎买'误译，且整体结构割裂，未能准确传达'没有抗风险能力的人要慎买'的警示含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'网购有风险，购物需谨慎'的译法基本符合目标文化表达，但前半句的误译造成文化警示意味丢失，跨文化适应不完整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配原文口语化警示语境，语法结构造成歧义，且缺乏必要的背景衔接，读者难以理解'抗风险能力'与'慎买'的逻辑关联。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 284,
+    "total_tokens": 935,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 139
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'慎买'误译为'Buy carefully without...'，导致逻辑颠倒；'没有一丁点儿抗风险能力的慎买'被错误合并，丢失了'如果缺乏抗风险能力则需谨慎购买'的条件关系，语义严重扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'抗风险能力'译为'ability to resist risks'尚可，但'慎买'误译，且整体结构割裂，未能准确传达'没有抗风险能力的人要慎买'的警示含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'网购有风险，购物需谨慎'的译法基本符合目标文化表达，但前半句的误译造成文化警示意味丢失，跨文化适应不完整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配原文口语化警示语境，语法结构造成歧义，且缺乏必要的背景衔接，读者难以理解'抗风险能力'与'慎买'的逻辑关联。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'慎买'误译为'Buy carefully without...'，导致逻辑颠倒；'没有一丁点儿抗风险能力的慎买'被错误合并，丢失了'如果缺乏抗风险能力则需谨慎购买'的条件关系，语义严重扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'抗风险能力'译为'ability to resist risks'尚可，但'慎买'误译，且整体结构割裂，未能准确传达'没有抗风险能力的人要慎买'的警示含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'网购有风险，购物需谨慎'的译法基本符合目标文化表达，但前半句的误译造成文化警示意味丢失，跨文化适应不完整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配原文口语化警示语境，语法结构造成歧义，且缺乏必要的背景衔接，读者难以理解'抗风险能力'与'慎买'的逻辑关联。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00128524,
+ "api_key_env_var": "LLM_API_KEY"
+}

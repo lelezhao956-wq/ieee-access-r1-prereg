@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1203",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "db0ead6e871b2872dc55b9f3155acfcae15ccaa2eac77cc7b88af5e8d4cbd5b8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "90de667228197a0a721c9dac26306313874168d861a921969e4c3776c018507e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:00.902+00:00",
+  "response_received_utc": "2026-11-27T21:56:15.782+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:00.902+00:00",
+  "latency_seconds": 14.88,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:00.902+00:00",
+    "received_utc": "2026-11-27T21:56:15.782+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.88,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'new crown patients' 是生硬直译，应为 'COVID-19 patients'；'physical Flu-like symptoms such as pain and cough' 结构混乱、重复冗余（'physical' 与 'Flu-like' 搭配不当），且将‘身体疼痛’误译为 'physical pain'（未体现原文中‘身体疼痛’作为流感样症状的通俗表达，宜译为 'body aches'）；'physician group of more than 5,000 doctors' 语序生硬，未体现‘由五千多名医生组成的医师组织’的所属关系；遗漏‘豪登省’的标准英文名 'Gauteng Province' 中的 'Province' 易致地理层级模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘奥密克戎变种’（Omicron variant）和‘豪登省’（Gauteng）译法基本正确，但语法结构松散导致主谓逻辑断裂（如 'a physician group... reported that the new crown patients... have...' 主语与谓语间插入成分过长，削弱可读性）；准确性严重不足（核心名词、症状描述、组织性质均失真）；段落结构虽保留原文顺序，但因误译导致信息流断裂；语法错误（冠词缺失、大小写混乱如 'Flu-like'）、准确性缺陷（如‘新皇冠病人’）和整体一致性（如前后术语不统一）三者叠加，使传达失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未采用国际通用的 'COVID-19' 而用 ‘new crown’，暴露对英语新闻语境中疾病命名规范的忽视；'Flu-like symptoms' 表达本身恰当，但与 'physical' 错误叠加，破坏目标文化中对症状描述的惯用搭配（如标准表述为 'flu-like symptoms including body aches and cough'）；未考虑英语读者对南非行政区划的认知习惯（Gauteng 需明确为省级单位），缺乏必要文化适配调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配公共卫生/医学报道的专业语境：'new crown patients' 违反WHO及主流媒体术语规范；'physical pain' 不符合临床症状描述惯例（应为 'myalgia' 或通俗 'body aches'）；句式冗长、逻辑粘连，不符合英语新闻简洁权威风格；未提供任何背景锚定（如未说明豪登省是疫情热点地区），削弱语境可信度。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816561,
+   "id": "chatcmpl-6e60e4cf-9774-91eb-b71a-c4a2f5cbbefa",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 611,
+    "prompt_tokens": 793,
+    "total_tokens": 1404
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'new crown patients' 是生硬直译，应为 'COVID-19 patients'；'physical Flu-like symptoms such as pain and cough' 结构混乱、重复冗余（'physical' 与 'Flu-like' 搭配不当），且将‘身体疼痛’误译为 'physical pain'（未体现原文中‘身体疼痛’作为流感样症状的通俗表达，宜译为 'body aches'）；'physician group of more than 5,000 doctors' 语序生硬，未体现‘由五千多名医生组成的医师组织’的所属关系；遗漏‘豪登省’的标准英文名 'Gauteng Province' 中的 'Province' 易致地理层级模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘奥密克戎变种’（Omicron variant）和‘豪登省’（Gauteng）译法基本正确，但语法结构松散导致主谓逻辑断裂（如 'a physician group... reported that the new crown patients... have...' 主语与谓语间插入成分过长，削弱可读性）；准确性严重不足（核心名词、症状描述、组织性质均失真）；段落结构虽保留原文顺序，但因误译导致信息流断裂；语法错误（冠词缺失、大小写混乱如 'Flu-like'）、准确性缺陷（如‘新皇冠病人’）和整体一致性（如前后术语不统一）三者叠加，使传达失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未采用国际通用的 'COVID-19' 而用 ‘new crown’，暴露对英语新闻语境中疾病命名规范的忽视；'Flu-like symptoms' 表达本身恰当，但与 'physical' 错误叠加，破坏目标文化中对症状描述的惯用搭配（如标准表述为 'flu-like symptoms including body aches and cough'）；未考虑英语读者对南非行政区划的认知习惯（Gauteng 需明确为省级单位），缺乏必要文化适配调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配公共卫生/医学报道的专业语境：'new crown patients' 违反WHO及主流媒体术语规范；'physical pain' 不符合临床症状描述惯例（应为 'myalgia' 或通俗 'body aches'）；句式冗长、逻辑粘连，不符合英语新闻简洁权威风格；未提供任何背景锚定（如未说明豪登省是疫情热点地区），削弱语境可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'new crown patients' 是生硬直译，应为 'COVID-19 patients'；'physical Flu-like symptoms such as pain and cough' 结构混乱、重复冗余（'physical' 与 'Flu-like' 搭配不当），且将‘身体疼痛’误译为 'physical pain'（未体现原文中‘身体疼痛’作为流感样症状的通俗表达，宜译为 'body aches'）；'physician group of more than 5,000 doctors' 语序生硬，未体现‘由五千多名医生组成的医师组织’的所属关系；遗漏‘豪登省’的标准英文名 'Gauteng Province' 中的 'Province' 易致地理层级模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘奥密克戎变种’（Omicron variant）和‘豪登省’（Gauteng）译法基本正确，但语法结构松散导致主谓逻辑断裂（如 'a physician group... reported that the new crown patients... have...' 主语与谓语间插入成分过长，削弱可读性）；准确性严重不足（核心名词、症状描述、组织性质均失真）；段落结构虽保留原文顺序，但因误译导致信息流断裂；语法错误（冠词缺失、大小写混乱如 'Flu-like'）、准确性缺陷（如‘新皇冠病人’）和整体一致性（如前后术语不统一）三者叠加，使传达失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未采用国际通用的 'COVID-19' 而用 ‘new crown’，暴露对英语新闻语境中疾病命名规范的忽视；'Flu-like symptoms' 表达本身恰当，但与 'physical' 错误叠加，破坏目标文化中对症状描述的惯用搭配（如标准表述为 'flu-like symptoms including body aches and cough'）；未考虑英语读者对南非行政区划的认知习惯（Gauteng 需明确为省级单位），缺乏必要文化适配调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配公共卫生/医学报道的专业语境：'new crown patients' 违反WHO及主流媒体术语规范；'physical pain' 不符合临床症状描述惯例（应为 'myalgia' 或通俗 'body aches'）；句式冗长、逻辑粘连，不符合英语新闻简洁权威风格；未提供任何背景锚定（如未说明豪登省是疫情热点地区），削弱语境可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018564,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0294",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6d68c171a4d908dc2de504e77dd4bb60a33c19c480f0c29caa903d7188422df1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "944230ccb245e81870fde7171e6fbe0c999de6cd20eef09b348e3e0dd64babe8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:06.866+00:00",
+  "response_received_utc": "2026-11-27T21:42:15.908+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:06.866+00:00",
+  "latency_seconds": 9.042,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:06.866+00:00",
+    "received_utc": "2026-11-27T21:42:15.908+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.042,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文所有语义要素：'easiest way'→'最简单的方法'，'return the item for a refund via Ebay returns'→'通过Ebay退货退款'（虽重复'退货'，但核心动作和渠道无误），'purchase the size or colour required back from us'→'从我们这里购买所需的尺寸或颜色'，逻辑因果和指令意图完全一致。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的指令性提示（提供解决方案），但'via Ebay returns'被简化为'通过Ebay退货'，未显式体现'Ebay returns'作为平台标准化流程名称的专有属性，稍弱于理想提示路由精度。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达符合目标市场电商语境习惯，'Ebay'保留原名无需意译，'退货退款'是中文消费者熟知的复合动作表述，'尺寸或颜色'自然对应商品属性，无文化错位或冗余适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定在电商售后客服场景中，语气礼貌、步骤清晰、主语（'我们'）与源文'from us'一致，动词'购买…回来'隐含'重新下单'的合理上下文推断，整体语境连贯且专业。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815727,
+   "id": "chatcmpl-a7d5e124-ff74-9d29-a5e7-819e9a56525e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 350,
+    "prompt_tokens": 701,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文所有语义要素：'easiest way'→'最简单的方法'，'return the item for a refund via Ebay returns'→'通过Ebay退货退款'（虽重复'退货'，但核心动作和渠道无误），'purchase the size or colour required back from us'→'从我们这里购买所需的尺寸或颜色'，逻辑因果和指令意图完全一致。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的指令性提示（提供解决方案），但'via Ebay returns'被简化为'通过Ebay退货'，未显式体现'Ebay returns'作为平台标准化流程名称的专有属性，稍弱于理想提示路由精度。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达符合目标市场电商语境习惯，'Ebay'保留原名无需意译，'退货退款'是中文消费者熟知的复合动作表述，'尺寸或颜色'自然对应商品属性，无文化错位或冗余适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定在电商售后客服场景中，语气礼貌、步骤清晰、主语（'我们'）与源文'from us'一致，动词'购买…回来'隐含'重新下单'的合理上下文推断，整体语境连贯且专业。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文所有语义要素：'easiest way'→'最简单的方法'，'return the item for a refund via Ebay returns'→'通过Ebay退货退款'（虽重复'退货'，但核心动作和渠道无误），'purchase the size or colour required back from us'→'从我们这里购买所需的尺寸或颜色'，逻辑因果和指令意图完全一致。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的指令性提示（提供解决方案），但'via Ebay returns'被简化为'通过Ebay退货'，未显式体现'Ebay returns'作为平台标准化流程名称的专有属性，稍弱于理想提示路由精度。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文表达符合目标市场电商语境习惯，'Ebay'保留原名无需意译，'退货退款'是中文消费者熟知的复合动作表述，'尺寸或颜色'自然对应商品属性，无文化错位或冗余适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定在电商售后客服场景中，语气礼貌、步骤清晰、主语（'我们'）与源文'from us'一致，动词'购买…回来'隐含'重新下单'的合理上下文推断，整体语境连贯且专业。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012608,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

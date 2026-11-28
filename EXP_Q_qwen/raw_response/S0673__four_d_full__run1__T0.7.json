@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0673",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "34f9cff016bf46fba0adf18ffa19f08255a9e67803ed7559300fdf7963cc1fa0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c2bb0e5a0b607498d8bf1599345bf2811ba595e61bf49bea948da73de216baa8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:20.539+00:00",
+  "response_received_utc": "2026-11-27T22:09:30.054+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:20.539+00:00",
+  "latency_seconds": 9.515,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:20.539+00:00",
+    "received_utc": "2026-11-27T22:09:30.054+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.515,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘包裹什么时候带上？’严重误译：源文‘When is the package with us?’意为‘包裹何时到达我们这里/已由我们接收？’，‘with us’表状态（在我们处），而非动作‘带上’；‘带上’暗示主动携带动作，完全曲解语义，且遗漏‘us’所指的接收方主体及完成态含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘with us’被错误译为‘带上’（应为‘到我们这里’‘已送达我们处’或‘在我们手上’）；语法上将系表结构误作动宾结构，准确性崩溃；段落虽仅一句，但结构失真导致核心语义锚点彻底偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘带上’是中文口语中表‘随身携带’的常见表达，但此处强行套用造成文化错配；目标文化中询问物流进度惯用‘包裹到了吗？’‘什么时候能收到？’等，译文未适配中文用户真实查询语境，缺乏本地化语用意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在物流/电商语境下，‘with us’明确指包裹已抵达收件方所在地或已被签收，属行业通用状态表述；译文‘带上’既不符合专业术语规范，也不匹配中文消费者查询习惯，完全脱离任务背景。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817361,
+   "id": "chatcmpl-2f729eab-f53f-963a-9227-83fa286e9799",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 687,
+    "total_tokens": 1049
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘包裹什么时候带上？’严重误译：源文‘When is the package with us?’意为‘包裹何时到达我们这里/已由我们接收？’，‘with us’表状态（在我们处），而非动作‘带上’；‘带上’暗示主动携带动作，完全曲解语义，且遗漏‘us’所指的接收方主体及完成态含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘with us’被错误译为‘带上’（应为‘到我们这里’‘已送达我们处’或‘在我们手上’）；语法上将系表结构误作动宾结构，准确性崩溃；段落虽仅一句，但结构失真导致核心语义锚点彻底偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘带上’是中文口语中表‘随身携带’的常见表达，但此处强行套用造成文化错配；目标文化中询问物流进度惯用‘包裹到了吗？’‘什么时候能收到？’等，译文未适配中文用户真实查询语境，缺乏本地化语用意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在物流/电商语境下，‘with us’明确指包裹已抵达收件方所在地或已被签收，属行业通用状态表述；译文‘带上’既不符合专业术语规范，也不匹配中文消费者查询习惯，完全脱离任务背景。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘包裹什么时候带上？’严重误译：源文‘When is the package with us?’意为‘包裹何时到达我们这里/已由我们接收？’，‘with us’表状态（在我们处），而非动作‘带上’；‘带上’暗示主动携带动作，完全曲解语义，且遗漏‘us’所指的接收方主体及完成态含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘with us’被错误译为‘带上’（应为‘到我们这里’‘已送达我们处’或‘在我们手上’）；语法上将系表结构误作动宾结构，准确性崩溃；段落虽仅一句，但结构失真导致核心语义锚点彻底偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘带上’是中文口语中表‘随身携带’的常见表达，但此处强行套用造成文化错配；目标文化中询问物流进度惯用‘包裹到了吗？’‘什么时候能收到？’等，译文未适配中文用户真实查询语境，缺乏本地化语用意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在物流/电商语境下，‘with us’明确指包裹已抵达收件方所在地或已被签收，属行业通用状态表述；译文‘带上’既不符合专业术语规范，也不匹配中文消费者查询习惯，完全脱离任务背景。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012736,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

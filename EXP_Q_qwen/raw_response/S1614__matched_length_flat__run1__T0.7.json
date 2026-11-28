@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1614",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ed7c55a8b9c6eeddf2341a0fd520064933156ec4e0a494e96505b6855cdd746a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dfa452318652f116bcc5e3fa1183aa6805242933035b289b59939d157d58e867",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:28.846+00:00",
+  "response_received_utc": "2026-11-27T22:11:40.486+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:28.846+00:00",
+  "latency_seconds": 11.64,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:28.846+00:00",
+    "received_utc": "2026-11-27T22:11:40.486+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.64,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误：'Macao University'应为'University of Macau'；'Australian honorary doctorate'完全误译，源文明确为澳门大学授予的荣誉博士学位；人名翻译错误（如'Zhimo Qing'对应中村修二、'Zhili Lan'对应朱丽兰）；'Liu Liu'应为'Lawrence J. Lau'（刘遵义）；日期'11th'未指明月份，信息不完整；'excellence achievements'语法错误且语义冗余。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循基本翻译指令：未识别专有名词规范（如'University of Macau'而非'Macao University'），未处理文化专有项（'荣誉博士学位'被错译为'Australian honorary doctorate'），未保持源文逻辑结构（颁奖主体、对象、目的三者关系混乱），属严重路由偏差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化映射彻底失效：将澳门大学（中国特别行政区高校）错误关联为澳大利亚机构（'Australian'），抹除‘一国两制’下澳门高等教育主权归属；人名音译无视国际通行拼写（如Liu Zhengyi→Liu Liu, Nakamura Shuji→Zhimo Qing），破坏人物身份可识别性；典礼名称未体现中文语境下的正式称谓惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"语境锚定严重脱节：未体现澳门作为中国领土不可分割一部分的政治语境；将本地区最高学府的荣誉授予仪式降格为模糊地理指向的‘Australian’事件；遗漏‘今（11）日’隐含的本地新闻时效性与官方发布语境；受奖者身份（院士、诺奖得主、抗疫专家等）的专业分量在译文中被均质化、失真化。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817489,
+   "id": "chatcmpl-c2c3360a-90e0-9cc3-acc2-27ebb805c841",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 463,
+    "prompt_tokens": 804,
+    "total_tokens": 1267
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误：'Macao University'应为'University of Macau'；'Australian honorary doctorate'完全误译，源文明确为澳门大学授予的荣誉博士学位；人名翻译错误（如'Zhimo Qing'对应中村修二、'Zhili Lan'对应朱丽兰）；'Liu Liu'应为'Lawrence J. Lau'（刘遵义）；日期'11th'未指明月份，信息不完整；'excellence achievements'语法错误且语义冗余。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循基本翻译指令：未识别专有名词规范（如'University of Macau'而非'Macao University'），未处理文化专有项（'荣誉博士学位'被错译为'Australian honorary doctorate'），未保持源文逻辑结构（颁奖主体、对象、目的三者关系混乱），属严重路由偏差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化映射彻底失效：将澳门大学（中国特别行政区高校）错误关联为澳大利亚机构（'Australian'），抹除‘一国两制’下澳门高等教育主权归属；人名音译无视国际通行拼写（如Liu Zhengyi→Liu Liu, Nakamura Shuji→Zhimo Qing），破坏人物身份可识别性；典礼名称未体现中文语境下的正式称谓惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"语境锚定严重脱节：未体现澳门作为中国领土不可分割一部分的政治语境；将本地区最高学府的荣誉授予仪式降格为模糊地理指向的‘Australian’事件；遗漏‘今（11）日’隐含的本地新闻时效性与官方发布语境；受奖者身份（院士、诺奖得主、抗疫专家等）的专业分量在译文中被均质化、失真化。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误：'Macao University'应为'University of Macau'；'Australian honorary doctorate'完全误译，源文明确为澳门大学授予的荣誉博士学位；人名翻译错误（如'Zhimo Qing'对应中村修二、'Zhili Lan'对应朱丽兰）；'Liu Liu'应为'Lawrence J. Lau'（刘遵义）；日期'11th'未指明月份，信息不完整；'excellence achievements'语法错误且语义冗余。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循基本翻译指令：未识别专有名词规范（如'University of Macau'而非'Macao University'），未处理文化专有项（'荣誉博士学位'被错译为'Australian honorary doctorate'），未保持源文逻辑结构（颁奖主体、对象、目的三者关系混乱），属严重路由偏差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化映射彻底失效：将澳门大学（中国特别行政区高校）错误关联为澳大利亚机构（'Australian'），抹除‘一国两制’下澳门高等教育主权归属；人名音译无视国际通行拼写（如Liu Zhengyi→Liu Liu, Nakamura Shuji→Zhimo Qing），破坏人物身份可识别性；典礼名称未体现中文语境下的正式称谓惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"语境锚定严重脱节：未体现澳门作为中国领土不可分割一部分的政治语境；将本地区最高学府的荣誉授予仪式降格为模糊地理指向的‘Australian’事件；遗漏‘今（11）日’隐含的本地新闻时效性与官方发布语境；受奖者身份（院士、诺奖得主、抗疫专家等）的专业分量在译文中被均质化、失真化。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015692,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

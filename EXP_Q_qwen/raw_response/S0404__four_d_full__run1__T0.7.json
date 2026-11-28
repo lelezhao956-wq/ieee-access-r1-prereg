@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0404",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "95e3ad556c6cd4b7bd481a5745baefdfd85ba5aae1b3f98cd97959553d5fac5d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a5151667cc3cd61822a1ac9d66bbb62583eafb63fcb306b7c1a0c76eaed9cec8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:34.009+00:00",
+  "response_received_utc": "2026-11-27T22:09:44.229+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:34.009+00:00",
+  "latency_seconds": 10.219,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:34.009+00:00",
+    "received_utc": "2026-11-27T22:09:44.229+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.219,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整传达源文所有语义成分，'Just sign in'→'只要登录'（恰当口语化处理），'wait till the sync is completed'→'等到同步完成'（时间逻辑准确），'the books will be load on the #PRS_ORG# automatically'中'load'虽为动词原形误用（应为'loaded'），但中文'加载'正确对应被动语态含义，且'#PRS_ORG#'作为占位符保留未译，符合技术文档惯例，无信息遗漏或误译\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'account'→'账户'、'sync'→'同步'、'books'→'书'、'#PRS_ORG#'→保留原格式均恰当；译文准确传达指令性含义与自动触发逻辑；无语法错误、语义丢失或结构混乱；段落为单句流水式指令，与源文简洁操作指引风格一致\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用中文技术用户熟悉的指令式口语体（'只要……就……'结构），符合国内数字产品帮助文本惯例；'同步''加载'等术语已本土化通用，无需额外文化适配；无习语或文化冲突点，直译策略合理且自然\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完美适配软件用户界面/帮助文档场景：术语准确（'同步'为IT领域标准译法）、语气得体（第二人称+祈使倾向）、格式规范（保留占位符#PRS_ORG#）、无冗余解释，完全满足中文技术本地化专业要求\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817375,
+   "id": "chatcmpl-89e8f603-3818-902f-9ec3-b95024f76adb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 401,
+    "prompt_tokens": 728,
+    "total_tokens": 1129
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整传达源文所有语义成分，'Just sign in'→'只要登录'（恰当口语化处理），'wait till the sync is completed'→'等到同步完成'（时间逻辑准确），'the books will be load on the #PRS_ORG# automatically'中'load'虽为动词原形误用（应为'loaded'），但中文'加载'正确对应被动语态含义，且'#PRS_ORG#'作为占位符保留未译，符合技术文档惯例，无信息遗漏或误译\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'account'→'账户'、'sync'→'同步'、'books'→'书'、'#PRS_ORG#'→保留原格式均恰当；译文准确传达指令性含义与自动触发逻辑；无语法错误、语义丢失或结构混乱；段落为单句流水式指令，与源文简洁操作指引风格一致\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用中文技术用户熟悉的指令式口语体（'只要……就……'结构），符合国内数字产品帮助文本惯例；'同步''加载'等术语已本土化通用，无需额外文化适配；无习语或文化冲突点，直译策略合理且自然\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完美适配软件用户界面/帮助文档场景：术语准确（'同步'为IT领域标准译法）、语气得体（第二人称+祈使倾向）、格式规范（保留占位符#PRS_ORG#）、无冗余解释，完全满足中文技术本地化专业要求\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整传达源文所有语义成分，'Just sign in'→'只要登录'（恰当口语化处理），'wait till the sync is completed'→'等到同步完成'（时间逻辑准确），'the books will be load on the #PRS_ORG# automatically'中'load'虽为动词原形误用（应为'loaded'），但中文'加载'正确对应被动语态含义，且'#PRS_ORG#'作为占位符保留未译，符合技术文档惯例，无信息遗漏或误译\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'account'→'账户'、'sync'→'同步'、'books'→'书'、'#PRS_ORG#'→保留原格式均恰当；译文准确传达指令性含义与自动触发逻辑；无语法错误、语义丢失或结构混乱；段落为单句流水式指令，与源文简洁操作指引风格一致\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用中文技术用户熟悉的指令式口语体（'只要……就……'结构），符合国内数字产品帮助文本惯例；'同步''加载'等术语已本土化通用，无需额外文化适配；无习语或文化冲突点，直译策略合理且自然\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完美适配软件用户界面/帮助文档场景：术语准确（'同步'为IT领域标准译法）、语气得体（第二人称+祈使倾向）、格式规范（保留占位符#PRS_ORG#）、无冗余解释，完全满足中文技术本地化专业要求\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013844,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

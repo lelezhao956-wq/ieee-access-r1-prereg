@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1011",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "06c910df3974aabc943e20eedc107a1cec2c1bbbbf7970ea4a26ede2541eab3c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "311e3fba050305beef44f30a9b0faeba03de8e07d45c31090d0726e2be3a7215",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:17.002+00:00",
+  "response_received_utc": "2026-11-27T22:47:18.296+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:17.002+00:00",
+  "latency_seconds": 1.294,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:17.002+00:00",
+    "received_utc": "2026-11-27T22:47:18.296+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.294,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8f3c3b90-de23-4da1-95dc-580acecf3f98",
+   "object": "chat.completion",
+   "created": 1795819637,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'归脾，胃经'误译为'to the spleen, stomach'丢失'经'，'补脾和胃'误译为'has the spleen and stomach'，'气血不足失眠者'结构混乱造成歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行语义归因、文化映射和语境锚定的结构化评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中医术语如'性平'、'归经'、'益气生津'等翻译不当，未考虑目标文化对中医知识的理解，直译导致文化信息丢失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中医专业语境，术语翻译不准确，缺乏必要的背景信息帮助目标读者理解。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 226,
+    "total_tokens": 834,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 224
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'归脾，胃经'误译为'to the spleen, stomach'丢失'经'，'补脾和胃'误译为'has the spleen and stomach'，'气血不足失眠者'结构混乱造成歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行语义归因、文化映射和语境锚定的结构化评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中医术语如'性平'、'归经'、'益气生津'等翻译不当，未考虑目标文化对中医知识的理解，直译导致文化信息丢失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中医专业语境，术语翻译不准确，缺乏必要的背景信息帮助目标读者理解。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'归脾，胃经'误译为'to the spleen, stomach'丢失'经'，'补脾和胃'误译为'has the spleen and stomach'，'气血不足失眠者'结构混乱造成歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行语义归因、文化映射和语境锚定的结构化评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中医术语如'性平'、'归经'、'益气生津'等翻译不当，未考虑目标文化对中医知识的理解，直译导致文化信息丢失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中医专业语境，术语翻译不准确，缺乏必要的背景信息帮助目标读者理解。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00113568,
+ "api_key_env_var": "LLM_API_KEY"
+}

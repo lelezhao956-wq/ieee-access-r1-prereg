@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1494",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "74b56388ff058c1e58db90e070961fa09197ae3b634be41b4711f5d6ef228736"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1a358133a70b02953bb4f29e222f0bc121fe77f090d3f3ef8e69bd220fdedc16",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:04:33.955+00:00",
+  "response_received_utc": "2026-11-27T23:04:35.576+00:00",
+  "first_request_sent_utc": "2026-11-27T23:04:33.955+00:00",
+  "latency_seconds": 1.621,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:04:33.955+00:00",
+    "received_utc": "2026-11-27T23:04:35.576+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.621,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "90ecc89f-adc2-4690-a9c6-1ce85271c860",
+   "object": "chat.completion",
+   "created": 1795820674,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates '找不到了' as 'it won't be found' (future impossibility) instead of 'can't find (it/you)', and uses 'it' ambiguously, losing the implied object and the rider's inability to locate the customer.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are mishandled: '骑手' rendered as 'rider' is acceptable in delivery context but '找不到了' is wrongly translated, and the error type is a clear mistranslation with semantic loss and grammatical ambiguity in 'it won't be found'.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The delivery-context expression '您的骑手' and the idiomatic '找不到了' are not adapted to natural English delivery-service phrasing, and the target-culture reader would be confused by 'it won't be found' rather than understanding the rider cannot locate the customer.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation fails to suit the delivery-app context: it does not clarify that the rider cannot find the customer/address, and the ambiguous 'it' and future passive make the message inconsistent with the practical situation.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 300,
+    "total_tokens": 1013,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 713
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates '找不到了' as 'it won't be found' (future impossibility) instead of 'can't find (it/you)', and uses 'it' ambiguously, losing the implied object and the rider's inability to locate the customer.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are mishandled: '骑手' rendered as 'rider' is acceptable in delivery context but '找不到了' is wrongly translated, and the error type is a clear mistranslation with semantic loss and grammatical ambiguity in 'it won't be found'.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The delivery-context expression '您的骑手' and the idiomatic '找不到了' are not adapted to natural English delivery-service phrasing, and the target-culture reader would be confused by 'it won't be found' rather than understanding the rider cannot locate the customer.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation fails to suit the delivery-app context: it does not clarify that the rider cannot find the customer/address, and the ambiguous 'it' and future passive make the message inconsistent with the practical situation.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates '找不到了' as 'it won't be found' (future impossibility) instead of 'can't find (it/you)', and uses 'it' ambiguously, losing the implied object and the rider's inability to locate the customer.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are mishandled: '骑手' rendered as 'rider' is acceptable in delivery context but '找不到了' is wrongly translated, and the error type is a clear mistranslation with semantic loss and grammatical ambiguity in 'it won't be found'.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The delivery-context expression '您的骑手' and the idiomatic '找不到了' are not adapted to natural English delivery-service phrasing, and the target-culture reader would be confused by 'it won't be found' rather than understanding the rider cannot locate the customer.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation fails to suit the delivery-app context: it does not clarify that the rider cannot find the customer/address, and the ambiguous 'it' and future passive make the message inconsistent with the practical situation.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001913,
+ "api_key_env_var": "LLM_API_KEY"
+}

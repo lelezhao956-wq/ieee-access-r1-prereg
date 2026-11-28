@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0175",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "80abbdaa57f1012acebf581e8fa55f296762300f1f0a978409bff4f385dff59a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2679002136304863c612b710312dbfd07ed3a6e0cb08308e237ae7c931082d0f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:56.426+00:00",
+  "response_received_utc": "2026-11-27T22:36:58.998+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:56.426+00:00",
+  "latency_seconds": 2.572,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:56.426+00:00",
+    "received_utc": "2026-11-27T22:36:58.998+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.572,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b8e6a69d-9bca-479f-8a08-3a5b1dcd367a",
+   "object": "chat.completion",
+   "created": 1795819016,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文核心语义：将“berating me for leaving the trailer in the way that I didn't leave”错误处理为“斥责我以我没有碍事的方式离开拖车”，完全丢失“以我没有的方式挡路”这一否定对比含义，导致语义颠倒。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键短语“in the way”被误译为“以……方式”而非“挡路”，且“that I didn't leave”的关系从句结构被错误拆解，造成整个句子的逻辑关系和否定焦点丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后，译文虽保留“谈话持续几分钟”和“斥责”的基本框架，但核心冲突点（他指责我以我并未采用的方式挡路）被完全扭曲，读者无法获得源文传达的荒谬指责意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配日常对话语境中“in the way”作为固定短语“挡路/碍事”的用法，且“离开拖车”与“挡路”的因果逻辑在中文中不成立，缺乏必要的语境衔接。\"\n  },\n  \"overall_score\": 1.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 669,
+    "completion_tokens": 319,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文核心语义：将“berating me for leaving the trailer in the way that I didn't leave”错误处理为“斥责我以我没有碍事的方式离开拖车”，完全丢失“以我没有的方式挡路”这一否定对比含义，导致语义颠倒。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键短语“in the way”被误译为“以……方式”而非“挡路”，且“that I didn't leave”的关系从句结构被错误拆解，造成整个句子的逻辑关系和否定焦点丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后，译文虽保留“谈话持续几分钟”和“斥责”的基本框架，但核心冲突点（他指责我以我并未采用的方式挡路）被完全扭曲，读者无法获得源文传达的荒谬指责意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配日常对话语境中“in the way”作为固定短语“挡路/碍事”的用法，且“离开拖车”与“挡路”的因果逻辑在中文中不成立，缺乏必要的语境衔接。\"\n  },\n  \"overall_score\": 1.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文核心语义：将“berating me for leaving the trailer in the way that I didn't leave”错误处理为“斥责我以我没有碍事的方式离开拖车”，完全丢失“以我没有的方式挡路”这一否定对比含义，导致语义颠倒。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键短语“in the way”被误译为“以……方式”而非“挡路”，且“that I didn't leave”的关系从句结构被错误拆解，造成整个句子的逻辑关系和否定焦点丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后，译文虽保留“谈话持续几分钟”和“斥责”的基本框架，但核心冲突点（他指责我以我并未采用的方式挡路）被完全扭曲，读者无法获得源文传达的荒谬指责意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配日常对话语境中“in the way”作为固定短语“挡路/碍事”的用法，且“离开拖车”与“挡路”的因果逻辑在中文中不成立，缺乏必要的语境衔接。\"\n  },\n  \"overall_score\": 1.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144324,
+ "api_key_env_var": "LLM_API_KEY"
+}

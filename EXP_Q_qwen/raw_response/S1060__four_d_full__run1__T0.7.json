@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1060",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9fe7602136613081d2b5b39aa4ac4da2d2edb41999019fe1f6899e51b518151"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f3d96d78c6a41e97c647663ec8a5b49cb0485ab5e91375fd472dc3dd5f4f8008",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:22.036+00:00",
+  "response_received_utc": "2026-11-27T22:32:32.066+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:22.036+00:00",
+  "latency_seconds": 10.031,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:22.036+00:00",
+    "received_utc": "2026-11-27T22:32:32.066+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.031,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘大众点评’品牌名误译为‘public review’，‘高铁居然之家’直译为‘high iron actually home’完全失实，漏译‘装修公司’的行业属性及平台功能定位）和多处误译（‘居然之家’是专有商业品牌名，不可字面翻译；‘就上大众点评’被僵硬处理为‘on the public review’，语法错误且丧失号召力）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译（‘大众点评’→‘public review’，‘居然之家’→‘actually home’，‘高铁’→‘high iron’），语法结构混乱（主谓宾错位、冠词缺失、动名词误用），段落未传达原文服务平台属性与行动号召逻辑\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘居然之家’为中国知名家居连锁品牌，须音译+必要注释；‘大众点评’是注册商标，应保留官方英文名‘Dazhong Dianping’而非字面翻译；目标文化中无‘high iron’对应概念，造成严重文化不可解性，且未适配英语本地化平台命名惯例（如Yelp/Google Business）\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离O2O本地生活服务平台语境，未体现‘商户信息查询+服务商匹配’的核心功能；英语目标用户无法理解该文本属于商业黄页类应用导流文案，语言风格既非专业也非本地化，违背数字平台文案简洁、可信、可操作的基本规范\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818743,
+   "id": "chatcmpl-4bcd119a-8011-9e49-925b-b69c74874508",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 395,
+    "prompt_tokens": 746,
+    "total_tokens": 1141
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘大众点评’品牌名误译为‘public review’，‘高铁居然之家’直译为‘high iron actually home’完全失实，漏译‘装修公司’的行业属性及平台功能定位）和多处误译（‘居然之家’是专有商业品牌名，不可字面翻译；‘就上大众点评’被僵硬处理为‘on the public review’，语法错误且丧失号召力）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译（‘大众点评’→‘public review’，‘居然之家’→‘actually home’，‘高铁’→‘high iron’），语法结构混乱（主谓宾错位、冠词缺失、动名词误用），段落未传达原文服务平台属性与行动号召逻辑\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘居然之家’为中国知名家居连锁品牌，须音译+必要注释；‘大众点评’是注册商标，应保留官方英文名‘Dazhong Dianping’而非字面翻译；目标文化中无‘high iron’对应概念，造成严重文化不可解性，且未适配英语本地化平台命名惯例（如Yelp/Google Business）\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离O2O本地生活服务平台语境，未体现‘商户信息查询+服务商匹配’的核心功能；英语目标用户无法理解该文本属于商业黄页类应用导流文案，语言风格既非专业也非本地化，违背数字平台文案简洁、可信、可操作的基本规范\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘大众点评’品牌名误译为‘public review’，‘高铁居然之家’直译为‘high iron actually home’完全失实，漏译‘装修公司’的行业属性及平台功能定位）和多处误译（‘居然之家’是专有商业品牌名，不可字面翻译；‘就上大众点评’被僵硬处理为‘on the public review’，语法错误且丧失号召力）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译（‘大众点评’→‘public review’，‘居然之家’→‘actually home’，‘高铁’→‘high iron’），语法结构混乱（主谓宾错位、冠词缺失、动名词误用），段落未传达原文服务平台属性与行动号召逻辑\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘居然之家’为中国知名家居连锁品牌，须音译+必要注释；‘大众点评’是注册商标，应保留官方英文名‘Dazhong Dianping’而非字面翻译；目标文化中无‘high iron’对应概念，造成严重文化不可解性，且未适配英语本地化平台命名惯例（如Yelp/Google Business）\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离O2O本地生活服务平台语境，未体现‘商户信息查询+服务商匹配’的核心功能；英语目标用户无法理解该文本属于商业黄页类应用导流文案，语言风格既非专业也非本地化，违背数字平台文案简洁、可信、可操作的基本规范\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013868,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

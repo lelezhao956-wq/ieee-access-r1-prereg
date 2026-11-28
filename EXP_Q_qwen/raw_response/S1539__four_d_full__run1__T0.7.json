@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1539",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "787fdbc5dde2f3f78345fac603ac69602f656c9dcc10148818aa46a089582050"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e54a89fb5b4785156d139b1f7835060fc8b231606e5c761c1ad203eaeed333b7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:25.961+00:00",
+  "response_received_utc": "2026-11-27T21:44:34.947+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:25.961+00:00",
+  "latency_seconds": 8.986,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:25.961+00:00",
+    "received_utc": "2026-11-27T21:44:34.947+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.986,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达源文语义，但‘寻救’直译为‘rescue’丢失了中文里‘寻找+救助’的复合动作内涵；‘一律死刑’误译为‘if death penalty shall be applied’弱化了‘mandatory/universal imposition’的强制性语义，且语法结构导致逻辑主语不清（似指‘criminals’而非‘the law’）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语如‘轻重缓急’‘暂搁下来’‘等不得’译法准确（orders of priority, shelved for now, cannot be delayed）；段落结构清晰对应源文递进逻辑；语法正确，准确性与一致性均达专业水准\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘拐卖儿童是否应当一律死刑’作为中国公共政策争议话题，译文保留原表述未做本地化解释，虽符合直译惯例，但未向英语读者提示该议题在中国法治语境中的特殊敏感性与讨论边界，文化适应性略显中性保守\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配社会公共议题语境，术语使用符合英语政策/公益领域规范（如‘abducted children’优于‘kidnapped’以契合国际反拐语境），但未补充必要背景（如中国‘打拐’专项行动背景），影响深层理解\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815866,
+   "id": "chatcmpl-bbbc00c9-d28b-9acd-a901-6336c0a00e34",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 344,
+    "prompt_tokens": 792,
+    "total_tokens": 1136
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达源文语义，但‘寻救’直译为‘rescue’丢失了中文里‘寻找+救助’的复合动作内涵；‘一律死刑’误译为‘if death penalty shall be applied’弱化了‘mandatory/universal imposition’的强制性语义，且语法结构导致逻辑主语不清（似指‘criminals’而非‘the law’）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语如‘轻重缓急’‘暂搁下来’‘等不得’译法准确（orders of priority, shelved for now, cannot be delayed）；段落结构清晰对应源文递进逻辑；语法正确，准确性与一致性均达专业水准\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘拐卖儿童是否应当一律死刑’作为中国公共政策争议话题，译文保留原表述未做本地化解释，虽符合直译惯例，但未向英语读者提示该议题在中国法治语境中的特殊敏感性与讨论边界，文化适应性略显中性保守\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配社会公共议题语境，术语使用符合英语政策/公益领域规范（如‘abducted children’优于‘kidnapped’以契合国际反拐语境），但未补充必要背景（如中国‘打拐’专项行动背景），影响深层理解\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达源文语义，但‘寻救’直译为‘rescue’丢失了中文里‘寻找+救助’的复合动作内涵；‘一律死刑’误译为‘if death penalty shall be applied’弱化了‘mandatory/universal imposition’的强制性语义，且语法结构导致逻辑主语不清（似指‘criminals’而非‘the law’）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语如‘轻重缓急’‘暂搁下来’‘等不得’译法准确（orders of priority, shelved for now, cannot be delayed）；段落结构清晰对应源文递进逻辑；语法正确，准确性与一致性均达专业水准\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘拐卖儿童是否应当一律死刑’作为中国公共政策争议话题，译文保留原表述未做本地化解释，虽符合直译惯例，但未向英语读者提示该议题在中国法治语境中的特殊敏感性与讨论边界，文化适应性略显中性保守\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配社会公共议题语境，术语使用符合英语政策/公益领域规范（如‘abducted children’优于‘kidnapped’以契合国际反拐语境），但未补充必要背景（如中国‘打拐’专项行动背景），影响深层理解\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013216,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1251",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b6f292cd0b2019699e8bb712c68042b60f072521aaa9a9c2417de1406bc06ff4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "983145ad3affd80db51e3405f68c268bde09c8d05fe2c36521fd99d7eb353071",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:33.539+00:00",
+  "response_received_utc": "2026-11-27T22:13:40.929+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:33.539+00:00",
+  "latency_seconds": 7.39,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:33.539+00:00",
+    "received_utc": "2026-11-27T22:13:40.929+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.39,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文指令性含义，但'call resend'存在歧义——'call'易被理解为'打电话'而非'触发/执行重发操作'，技术语境中更准确应为'resend'或'trigger resend'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未体现中文祈使句的隐含主语（你/系统）和语气强度，'then'缺乏上下文衔接，未明确是响应前序动作的条件步骤，提示逻辑链不完整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在指令性短语的技术表达习惯上高度一致，'resend'是跨文化通用术语，无文化负载词或需本地化处理的成分。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离原始交互场景（如UI按钮、API文档或错误提示），未体现'重送'在具体系统中的功能角色（如网络请求重发、消息重传），缺乏必要的语境锚点。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817614,
+   "id": "chatcmpl-11ab75d8-9274-978f-bef0-37229dee85c5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 658,
+    "total_tokens": 930
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文指令性含义，但'call resend'存在歧义——'call'易被理解为'打电话'而非'触发/执行重发操作'，技术语境中更准确应为'resend'或'trigger resend'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未体现中文祈使句的隐含主语（你/系统）和语气强度，'then'缺乏上下文衔接，未明确是响应前序动作的条件步骤，提示逻辑链不完整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在指令性短语的技术表达习惯上高度一致，'resend'是跨文化通用术语，无文化负载词或需本地化处理的成分。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离原始交互场景（如UI按钮、API文档或错误提示），未体现'重送'在具体系统中的功能角色（如网络请求重发、消息重传），缺乏必要的语境锚点。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文指令性含义，但'call resend'存在歧义——'call'易被理解为'打电话'而非'触发/执行重发操作'，技术语境中更准确应为'resend'或'trigger resend'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未体现中文祈使句的隐含主语（你/系统）和语气强度，'then'缺乏上下文衔接，未明确是响应前序动作的条件步骤，提示逻辑链不完整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在指令性短语的技术表达习惯上高度一致，'resend'是跨文化通用术语，无文化负载词或需本地化处理的成分。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离原始交互场景（如UI按钮、API文档或错误提示），未体现'重送'在具体系统中的功能角色（如网络请求重发、消息重传），缺乏必要的语境锚点。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

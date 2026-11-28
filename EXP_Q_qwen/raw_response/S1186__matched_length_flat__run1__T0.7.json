@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1186",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "877cfec3040a7da105e0f2ab6d13c33a37f1a84d9774dfb3f2ab282f8c18e06e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e69c20a72523a942999c270f1484ab3282f4e9c5d8b9b8b7ae3046bbabf5e015",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:02.365+00:00",
+  "response_received_utc": "2026-11-27T21:42:15.088+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:02.365+00:00",
+  "latency_seconds": 12.723,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:02.365+00:00",
+    "received_utc": "2026-11-27T21:42:15.088+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.723,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义失真：'suffocatingly beautiful'过度直译且带有负面歧义（原意为‘美得令人窒息’是修辞性赞叹，但英文中suffocatingly易引发生理不适联想）；'Edition 800'完全误译‘版800个拓展知识’，将数量修饰对象错置；标点混乱、大小写随意（如‘American texts’错误替代‘authoritative English texts’），且重复冗余（【Genuine Book】×2）未作合理处理。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息模块结构（书名、副标题、数据罗列、正版标识），但信息层级混乱：未区分主书名与副标题，未识别‘（书信卷）’为括号注释而非独立成分，数字单位（‘800个’‘1000篇’‘2000句’）的量词未对应英文习惯表达（应译为‘800 extended knowledge points’等），导致提示意图部分传达但逻辑松散。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"严重忽视中文出版语境下的营销话语惯例：‘正版书’重复强调是中文电商场景特有信任提示，直译为‘Genuine Book’缺乏英语市场等效表达（应为‘Authentic Edition’或‘Officially Licensed’）；‘权威美文’译作‘authoritative American texts’错误引入‘American’地域限定（原文‘美文’指‘优美的文章’，非‘美国文章’），造成文化指涉错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离图书商品语境：未识别该文本为图书封面/电商标题，因而未采用标题式简洁大写规范（如首字母大写+适度删减冗余符号）；括号嵌套、数字堆砌、重复标记等均未按英文图书标题惯例优化（如合并同类项、用冒号分层、省略重复【】），导致可读性与专业性严重缺失。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815723,
+   "id": "chatcmpl-76565f08-f2ed-9899-bf5a-27cfbae366d3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 513,
+    "prompt_tokens": 747,
+    "total_tokens": 1260
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义失真：'suffocatingly beautiful'过度直译且带有负面歧义（原意为‘美得令人窒息’是修辞性赞叹，但英文中suffocatingly易引发生理不适联想）；'Edition 800'完全误译‘版800个拓展知识’，将数量修饰对象错置；标点混乱、大小写随意（如‘American texts’错误替代‘authoritative English texts’），且重复冗余（【Genuine Book】×2）未作合理处理。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息模块结构（书名、副标题、数据罗列、正版标识），但信息层级混乱：未区分主书名与副标题，未识别‘（书信卷）’为括号注释而非独立成分，数字单位（‘800个’‘1000篇’‘2000句’）的量词未对应英文习惯表达（应译为‘800 extended knowledge points’等），导致提示意图部分传达但逻辑松散。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"严重忽视中文出版语境下的营销话语惯例：‘正版书’重复强调是中文电商场景特有信任提示，直译为‘Genuine Book’缺乏英语市场等效表达（应为‘Authentic Edition’或‘Officially Licensed’）；‘权威美文’译作‘authoritative American texts’错误引入‘American’地域限定（原文‘美文’指‘优美的文章’，非‘美国文章’），造成文化指涉错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离图书商品语境：未识别该文本为图书封面/电商标题，因而未采用标题式简洁大写规范（如首字母大写+适度删减冗余符号）；括号嵌套、数字堆砌、重复标记等均未按英文图书标题惯例优化（如合并同类项、用冒号分层、省略重复【】），导致可读性与专业性严重缺失。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义失真：'suffocatingly beautiful'过度直译且带有负面歧义（原意为‘美得令人窒息’是修辞性赞叹，但英文中suffocatingly易引发生理不适联想）；'Edition 800'完全误译‘版800个拓展知识’，将数量修饰对象错置；标点混乱、大小写随意（如‘American texts’错误替代‘authoritative English texts’），且重复冗余（【Genuine Book】×2）未作合理处理。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息模块结构（书名、副标题、数据罗列、正版标识），但信息层级混乱：未区分主书名与副标题，未识别‘（书信卷）’为括号注释而非独立成分，数字单位（‘800个’‘1000篇’‘2000句’）的量词未对应英文习惯表达（应译为‘800 extended knowledge points’等），导致提示意图部分传达但逻辑松散。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"严重忽视中文出版语境下的营销话语惯例：‘正版书’重复强调是中文电商场景特有信任提示，直译为‘Genuine Book’缺乏英语市场等效表达（应为‘Authentic Edition’或‘Officially Licensed’）；‘权威美文’译作‘authoritative American texts’错误引入‘American’地域限定（原文‘美文’指‘优美的文章’，非‘美国文章’），造成文化指涉错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离图书商品语境：未识别该文本为图书封面/电商标题，因而未采用标题式简洁大写规范（如首字母大写+适度删减冗余符号）；括号嵌套、数字堆砌、重复标记等均未按英文图书标题惯例优化（如合并同类项、用冒号分层、省略重复【】），导致可读性与专业性严重缺失。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

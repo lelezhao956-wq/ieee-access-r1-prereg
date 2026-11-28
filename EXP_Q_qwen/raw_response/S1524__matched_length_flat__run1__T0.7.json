@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1524",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "04fbdf65eec17fc3cb9ff42d37e863c11f3d5a85a2a7f351b709e1a41f1e5569"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c19d781f5fdce7aa58b99a87e7f6f4fae2fec799bb2bf0384ba4dccd860530cf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:41.502+00:00",
+  "response_received_utc": "2026-11-27T21:45:51.596+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:41.502+00:00",
+  "latency_seconds": 10.095,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:41.502+00:00",
+    "received_utc": "2026-11-27T21:45:51.596+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.095,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键语义偏差：将‘塞卫生部’误译为‘Ministry of Health of Cyprus’（塞浦路斯），而‘塞’在此语境中应指‘塞尔维亚’（Serbia），属国名误译；此外‘started vaccinating the Pfizer COVID-19 vaccine’搭配错误，应为‘administering’或‘giving’疫苗，而非‘vaccinating a vaccine’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本遵循源文信息流顺序（时间+主体+动作+对象+范围），逻辑链完整，虽有语法瑕疵但未打乱核心提示要素的传递路径\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将‘塞’错误映射为‘Cyprus’（塞浦路斯）而非正确国家‘Serbia’（塞尔维亚），造成严重地缘政治认知错位，违背中文简称在国际报道中的常规对应关系（如‘塞’在中文新闻中通常指塞尔维亚，尤其与‘辉瑞疫苗’‘5–11岁儿童接种’等语境高度吻合）\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能准确锚定真实世界语境——2021–2022年塞尔维亚确于12月启动5–11岁儿童辉瑞疫苗接种，而塞浦路斯同期政策不同；国名误译导致整个事件失去可信地理与政策语境支撑\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815942,
+   "id": "chatcmpl-161551a7-1f26-9529-a81b-3e7ae6989222",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 720,
+    "total_tokens": 1098
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键语义偏差：将‘塞卫生部’误译为‘Ministry of Health of Cyprus’（塞浦路斯），而‘塞’在此语境中应指‘塞尔维亚’（Serbia），属国名误译；此外‘started vaccinating the Pfizer COVID-19 vaccine’搭配错误，应为‘administering’或‘giving’疫苗，而非‘vaccinating a vaccine’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本遵循源文信息流顺序（时间+主体+动作+对象+范围），逻辑链完整，虽有语法瑕疵但未打乱核心提示要素的传递路径\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将‘塞’错误映射为‘Cyprus’（塞浦路斯）而非正确国家‘Serbia’（塞尔维亚），造成严重地缘政治认知错位，违背中文简称在国际报道中的常规对应关系（如‘塞’在中文新闻中通常指塞尔维亚，尤其与‘辉瑞疫苗’‘5–11岁儿童接种’等语境高度吻合）\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能准确锚定真实世界语境——2021–2022年塞尔维亚确于12月启动5–11岁儿童辉瑞疫苗接种，而塞浦路斯同期政策不同；国名误译导致整个事件失去可信地理与政策语境支撑\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键语义偏差：将‘塞卫生部’误译为‘Ministry of Health of Cyprus’（塞浦路斯），而‘塞’在此语境中应指‘塞尔维亚’（Serbia），属国名误译；此外‘started vaccinating the Pfizer COVID-19 vaccine’搭配错误，应为‘administering’或‘giving’疫苗，而非‘vaccinating a vaccine’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本遵循源文信息流顺序（时间+主体+动作+对象+范围），逻辑链完整，虽有语法瑕疵但未打乱核心提示要素的传递路径\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将‘塞’错误映射为‘Cyprus’（塞浦路斯）而非正确国家‘Serbia’（塞尔维亚），造成严重地缘政治认知错位，违背中文简称在国际报道中的常规对应关系（如‘塞’在中文新闻中通常指塞尔维亚，尤其与‘辉瑞疫苗’‘5–11岁儿童接种’等语境高度吻合）\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能准确锚定真实世界语境——2021–2022年塞尔维亚确于12月启动5–11岁儿童辉瑞疫苗接种，而塞浦路斯同期政策不同；国名误译导致整个事件失去可信地理与政策语境支撑\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001332,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

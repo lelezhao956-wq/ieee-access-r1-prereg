@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1143",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "907e07fe49a7a69bfe3e27c1cbbee0a87552bc5f204b602d71d135eefbc9c2d1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ae53e5936053bd8c3b9f8829ab5c31871a96ecb9fe1fb22ff3e21c6987601ceb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:59.665+00:00",
+  "response_received_utc": "2026-11-27T22:20:08.636+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:59.665+00:00",
+  "latency_seconds": 8.97,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:59.665+00:00",
+    "received_utc": "2026-11-27T22:20:08.636+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.97,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘几分钟’误译为‘几小时’），关键术语‘购买须知’被错误简化为模糊的‘the purchase’，完全丢失‘须知’（instructions/requirements）这一核心信息，且未传达隐含的劝导性语气和时效性提示。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面‘a few hours’违反基本量词逻辑；准确性层面关键成分全错；段落结构虽简洁但因内容失真而无法传达原意；分阶段评估均显示基础错误：语法不当、语义严重偏离、整体不一致。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化映射——‘购买须知’在英语电商语境中固定对应‘Purchase Instructions’或‘Important Information Before Purchase’，直译缺失导致目标用户无法识别该为法律/操作前置提示；未适配英美消费者对‘time warning’的敏感预期（‘minutes’暗示轻量快速，‘hours’引发困惑或不信任）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配电子商务任务背景：专业场景要求准确传递合规性提示，‘check the purchase’语义不清且不合行业惯例（应为‘review the purchase requirements’等）；语言风格过于简陋，违背目标文化中对交易安全提示的正式性与明确性规范。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818000,
+   "id": "chatcmpl-c21b749d-8ba1-9366-b7ec-66438e7a9651",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 695,
+    "total_tokens": 1041
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘几分钟’误译为‘几小时’），关键术语‘购买须知’被错误简化为模糊的‘the purchase’，完全丢失‘须知’（instructions/requirements）这一核心信息，且未传达隐含的劝导性语气和时效性提示。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面‘a few hours’违反基本量词逻辑；准确性层面关键成分全错；段落结构虽简洁但因内容失真而无法传达原意；分阶段评估均显示基础错误：语法不当、语义严重偏离、整体不一致。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化映射——‘购买须知’在英语电商语境中固定对应‘Purchase Instructions’或‘Important Information Before Purchase’，直译缺失导致目标用户无法识别该为法律/操作前置提示；未适配英美消费者对‘time warning’的敏感预期（‘minutes’暗示轻量快速，‘hours’引发困惑或不信任）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配电子商务任务背景：专业场景要求准确传递合规性提示，‘check the purchase’语义不清且不合行业惯例（应为‘review the purchase requirements’等）；语言风格过于简陋，违背目标文化中对交易安全提示的正式性与明确性规范。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘几分钟’误译为‘几小时’），关键术语‘购买须知’被错误简化为模糊的‘the purchase’，完全丢失‘须知’（instructions/requirements）这一核心信息，且未传达隐含的劝导性语气和时效性提示。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面‘a few hours’违反基本量词逻辑；准确性层面关键成分全错；段落结构虽简洁但因内容失真而无法传达原意；分阶段评估均显示基础错误：语法不当、语义严重偏离、整体不一致。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化映射——‘购买须知’在英语电商语境中固定对应‘Purchase Instructions’或‘Important Information Before Purchase’，直译缺失导致目标用户无法识别该为法律/操作前置提示；未适配英美消费者对‘time warning’的敏感预期（‘minutes’暗示轻量快速，‘hours’引发困惑或不信任）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配电子商务任务背景：专业场景要求准确传递合规性提示，‘check the purchase’语义不清且不合行业惯例（应为‘review the purchase requirements’等）；语言风格过于简陋，违背目标文化中对交易安全提示的正式性与明确性规范。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001248,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0253",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e026e7c04cc059ad14a61b7ad8650dff75c253a08f73ce9cc7de377f89eb4f98"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "afbe75827e81f1ed7f8be5d9bc9e079df18ebfd1578bb7e972015e51e819ddc2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:28.449+00:00",
+  "response_received_utc": "2026-11-27T22:25:29.628+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:28.449+00:00",
+  "latency_seconds": 1.179,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:28.449+00:00",
+    "received_utc": "2026-11-27T22:25:29.628+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.179,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "173d0783-53fd-4e7d-8184-e5ce7f1ac12f",
+   "object": "chat.completion",
+   "created": 1795818328,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文末尾的'went'误译为'去了'，造成语义混乱，且源文本身语义不完整，译文未能准确传达任何隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'confirmed reservation'译为'确认的预订'基本恰当，但'went'被错误处理为'去了'，整体传达严重失真，语法结构造成歧义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未适配目标语言表达习惯，'预订去了'不符合中文语义逻辑，且未提供必要背景信息帮助理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未满足任何专业或学术语境要求，语义混乱，无法适配任务背景或目标文化语言风格。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 215,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 533
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文末尾的'went'误译为'去了'，造成语义混乱，且源文本身语义不完整，译文未能准确传达任何隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'confirmed reservation'译为'确认的预订'基本恰当，但'went'被错误处理为'去了'，整体传达严重失真，语法结构造成歧义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未适配目标语言表达习惯，'预订去了'不符合中文语义逻辑，且未提供必要背景信息帮助理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未满足任何专业或学术语境要求，语义混乱，无法适配任务背景或目标文化语言风格。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文末尾的'went'误译为'去了'，造成语义混乱，且源文本身语义不完整，译文未能准确传达任何隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'confirmed reservation'译为'确认的预订'基本恰当，但'went'被错误处理为'去了'，整体传达严重失真，语法结构造成歧义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未适配目标语言表达习惯，'预订去了'不符合中文语义逻辑，且未提供必要背景信息帮助理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未满足任何专业或学术语境要求，语义混乱，无法适配任务背景或目标文化语言风格。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001393,
+ "api_key_env_var": "LLM_API_KEY"
+}

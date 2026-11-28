@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1565",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4ea5423bcd52d01441b8dd62986e1ddee606fcaa088f625de59603aaa7b1fc92"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dc4f6589f4906207149e3a97b10b6bb1e82b183754c85f5f8b16b3bf6b67ea46",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:29.326+00:00",
+  "response_received_utc": "2026-11-27T21:41:39.582+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:29.326+00:00",
+  "latency_seconds": 10.256,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:29.326+00:00",
+    "received_utc": "2026-11-27T21:41:39.582+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.256,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，包括保险行业专业性高、自助投保易致误解、健康告知与职业申报中主观判断引发理赔风险等要点；但'健康告知'直译为'health notification'不够专业（应为'health disclosure'或'medical declaration'），'添加主观意识'译作'add their own subjective awareness'生硬，宜译为'impose subjective judgments'，属局部语义失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文逻辑结构与信息层级：先点明视角（业务员专业度），再阐释原因（行业特性）、现象（自助投保误区）、具体风险领域（健康告知/职业）、机制（主观判断）、后果（理赔隐患/拒赔）；仅首句标点与语法衔接稍弱（冒号后未大写），属轻微形式偏离。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文成功适配英语保险语境：使用'claim settlement'（而非字面'claim'）准确对应'理赔'，'being rejected'自然表达'被拒赔'，'non-insurance practitioners'清晰区分保险从业者与普通客户，无中式思维残留或文化误读。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在专业语境中保持连贯性，术语如'insurance application'、'occupation'、'risk'使用恰当；但'hidden dangers in claim settlement'略显笼统，未能精准锚定中文'理赔隐患'特指的合同履行不确定性（如条款解释分歧、材料瑕疵等），语境颗粒度稍粗。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815690,
+   "id": "chatcmpl-fd62e76d-13db-93ab-8395-0951991ce322",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 818,
+    "total_tokens": 1221
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，包括保险行业专业性高、自助投保易致误解、健康告知与职业申报中主观判断引发理赔风险等要点；但'健康告知'直译为'health notification'不够专业（应为'health disclosure'或'medical declaration'），'添加主观意识'译作'add their own subjective awareness'生硬，宜译为'impose subjective judgments'，属局部语义失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文逻辑结构与信息层级：先点明视角（业务员专业度），再阐释原因（行业特性）、现象（自助投保误区）、具体风险领域（健康告知/职业）、机制（主观判断）、后果（理赔隐患/拒赔）；仅首句标点与语法衔接稍弱（冒号后未大写），属轻微形式偏离。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文成功适配英语保险语境：使用'claim settlement'（而非字面'claim'）准确对应'理赔'，'being rejected'自然表达'被拒赔'，'non-insurance practitioners'清晰区分保险从业者与普通客户，无中式思维残留或文化误读。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在专业语境中保持连贯性，术语如'insurance application'、'occupation'、'risk'使用恰当；但'hidden dangers in claim settlement'略显笼统，未能精准锚定中文'理赔隐患'特指的合同履行不确定性（如条款解释分歧、材料瑕疵等），语境颗粒度稍粗。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，包括保险行业专业性高、自助投保易致误解、健康告知与职业申报中主观判断引发理赔风险等要点；但'健康告知'直译为'health notification'不够专业（应为'health disclosure'或'medical declaration'），'添加主观意识'译作'add their own subjective awareness'生硬，宜译为'impose subjective judgments'，属局部语义失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文逻辑结构与信息层级：先点明视角（业务员专业度），再阐释原因（行业特性）、现象（自助投保误区）、具体风险领域（健康告知/职业）、机制（主观判断）、后果（理赔隐患/拒赔）；仅首句标点与语法衔接稍弱（冒号后未大写），属轻微形式偏离。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文成功适配英语保险语境：使用'claim settlement'（而非字面'claim'）准确对应'理赔'，'being rejected'自然表达'被拒赔'，'non-insurance practitioners'清晰区分保险从业者与普通客户，无中式思维残留或文化误读。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在专业语境中保持连贯性，术语如'insurance application'、'occupation'、'risk'使用恰当；但'hidden dangers in claim settlement'略显笼统，未能精准锚定中文'理赔隐患'特指的合同履行不确定性（如条款解释分歧、材料瑕疵等），语境颗粒度稍粗。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014604,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

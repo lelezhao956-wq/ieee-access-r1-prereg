@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0080",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "eacec110d32142c50dc17a3ac4db2285f4dd1e74b8b1198dcedc48737bfa11fe"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fa9b8d8ab6c6c0163d569d49481a9d7a5cfb16670cd04b0e3752e329b8088be3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:40.949+00:00",
+  "response_received_utc": "2026-11-27T22:27:53.109+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:40.949+00:00",
+  "latency_seconds": 12.16,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:40.949+00:00",
+    "received_utc": "2026-11-27T22:27:53.109+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.16,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义错误：'go viral'误译为‘病毒式传播’（动词误作名词短语）；'eye-watering'错译为‘令人垂涎的’（应为‘令人震惊的/瞠目的’）；‘20 billion’误为‘20十亿美元’（单位冗余且数字表达错误）；‘12th biggest crypto... by valuation’结构误译导致逻辑混乱，未体现‘按市值排名’这一关键限定。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘meme-crypto’未加引号或解释，‘eye-watering’和‘12th biggest... by valuation’等核心表述未按上下文正确解析与重构；语法结构松散，主谓宾关系断裂（如‘Shiba Inu是……病毒式传播’缺乏谓语动词），段落逻辑链未清晰复现源文因果与让步关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘meme-crypto’直译保留可接受，但未加注说明可能影响中文读者理解；‘eye-watering’文化意象错配（中文‘垂涎’指向欲望而非震惊），暴露对英语习语情感色彩的误判；整体未针对中文财经读者习惯调整表达，如‘市值’后缺少‘美元’明确单位，‘12th’未转为‘第12位’而保留英文序数词，违反中文规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配金融/加密货币专业语境：‘meme-crypto’应译为‘迷因币’并首次出现时加简要说明；‘market cap’标准译法为‘市值’正确，但‘$20 billion’必须译为‘200亿美元’（非‘20十亿’）；‘by valuation’作为专业限定语被完全忽略，导致排名依据失真；整体不符合中文财经报道的精确性、简洁性与术语一致性要求。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818461,
+   "id": "chatcmpl-2aa8cd0a-e043-95de-ab42-8f0d65bfa64b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 489,
+    "prompt_tokens": 786,
+    "total_tokens": 1275
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义错误：'go viral'误译为‘病毒式传播’（动词误作名词短语）；'eye-watering'错译为‘令人垂涎的’（应为‘令人震惊的/瞠目的’）；‘20 billion’误为‘20十亿美元’（单位冗余且数字表达错误）；‘12th biggest crypto... by valuation’结构误译导致逻辑混乱，未体现‘按市值排名’这一关键限定。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘meme-crypto’未加引号或解释，‘eye-watering’和‘12th biggest... by valuation’等核心表述未按上下文正确解析与重构；语法结构松散，主谓宾关系断裂（如‘Shiba Inu是……病毒式传播’缺乏谓语动词），段落逻辑链未清晰复现源文因果与让步关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘meme-crypto’直译保留可接受，但未加注说明可能影响中文读者理解；‘eye-watering’文化意象错配（中文‘垂涎’指向欲望而非震惊），暴露对英语习语情感色彩的误判；整体未针对中文财经读者习惯调整表达，如‘市值’后缺少‘美元’明确单位，‘12th’未转为‘第12位’而保留英文序数词，违反中文规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配金融/加密货币专业语境：‘meme-crypto’应译为‘迷因币’并首次出现时加简要说明；‘market cap’标准译法为‘市值’正确，但‘$20 billion’必须译为‘200亿美元’（非‘20十亿’）；‘by valuation’作为专业限定语被完全忽略，导致排名依据失真；整体不符合中文财经报道的精确性、简洁性与术语一致性要求。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义错误：'go viral'误译为‘病毒式传播’（动词误作名词短语）；'eye-watering'错译为‘令人垂涎的’（应为‘令人震惊的/瞠目的’）；‘20 billion’误为‘20十亿美元’（单位冗余且数字表达错误）；‘12th biggest crypto... by valuation’结构误译导致逻辑混乱，未体现‘按市值排名’这一关键限定。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘meme-crypto’未加引号或解释，‘eye-watering’和‘12th biggest... by valuation’等核心表述未按上下文正确解析与重构；语法结构松散，主谓宾关系断裂（如‘Shiba Inu是……病毒式传播’缺乏谓语动词），段落逻辑链未清晰复现源文因果与让步关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘meme-crypto’直译保留可接受，但未加注说明可能影响中文读者理解；‘eye-watering’文化意象错配（中文‘垂涎’指向欲望而非震惊），暴露对英语习语情感色彩的误判；整体未针对中文财经读者习惯调整表达，如‘市值’后缺少‘美元’明确单位，‘12th’未转为‘第12位’而保留英文序数词，违反中文规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配金融/加密货币专业语境：‘meme-crypto’应译为‘迷因币’并首次出现时加简要说明；‘market cap’标准译法为‘市值’正确，但‘$20 billion’必须译为‘200亿美元’（非‘20十亿’）；‘by valuation’作为专业限定语被完全忽略，导致排名依据失真；整体不符合中文财经报道的精确性、简洁性与术语一致性要求。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016068,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

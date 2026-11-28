@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0106",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f06f113b60c88f76c45739679887e315190c0a27df1927c4d23abc36b375bc9c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4d2adf2f00f892b8be74fb724ce2e855e50131eaa7da99a77de074265edc8923",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:21.181+00:00",
+  "response_received_utc": "2026-11-27T22:17:29.877+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:21.181+00:00",
+  "latency_seconds": 8.697,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:21.181+00:00",
+    "received_utc": "2026-11-27T22:17:29.877+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.697,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但'prepare for flying debris'误译为'准备飞行碎片'（应为'防范/应对飞散的碎屑'），存在动宾关系错位，弱化了警告的主动性与紧迫性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有地理范围（The Hebrides, western coast of the Highlands, parts of Argyll and Bute）和核心信息点（危险生命、损毁建筑），无遗漏、无冗余，信息结构与源文逻辑一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"地名翻译采用通用规范译名（赫布里底群岛、高地、阿盖尔和布特），符合中文气象/应急预警语境习惯；引号内英文术语“danger to life”译为“生命危险”准确且符合中国官方灾害预警用语惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将预警主体隐含为‘有关方面’（‘已被警告’），虽未明示主语（如‘气象部门’或‘当局’），但在中文灾害通报语境中属可接受省略；但‘准备飞行碎片’严重偏离语境常识，易引发歧义（仿佛要主动准备碎片而非防其伤害）。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817842,
+   "id": "chatcmpl-b3a4f19e-cdb1-94bd-8d87-d13fec09c226",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 334,
+    "prompt_tokens": 730,
+    "total_tokens": 1064
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但'prepare for flying debris'误译为'准备飞行碎片'（应为'防范/应对飞散的碎屑'），存在动宾关系错位，弱化了警告的主动性与紧迫性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有地理范围（The Hebrides, western coast of the Highlands, parts of Argyll and Bute）和核心信息点（危险生命、损毁建筑），无遗漏、无冗余，信息结构与源文逻辑一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"地名翻译采用通用规范译名（赫布里底群岛、高地、阿盖尔和布特），符合中文气象/应急预警语境习惯；引号内英文术语“danger to life”译为“生命危险”准确且符合中国官方灾害预警用语惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将预警主体隐含为‘有关方面’（‘已被警告’），虽未明示主语（如‘气象部门’或‘当局’），但在中文灾害通报语境中属可接受省略；但‘准备飞行碎片’严重偏离语境常识，易引发歧义（仿佛要主动准备碎片而非防其伤害）。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但'prepare for flying debris'误译为'准备飞行碎片'（应为'防范/应对飞散的碎屑'），存在动宾关系错位，弱化了警告的主动性与紧迫性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有地理范围（The Hebrides, western coast of the Highlands, parts of Argyll and Bute）和核心信息点（危险生命、损毁建筑），无遗漏、无冗余，信息结构与源文逻辑一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"地名翻译采用通用规范译名（赫布里底群岛、高地、阿盖尔和布特），符合中文气象/应急预警语境习惯；引号内英文术语“danger to life”译为“生命危险”准确且符合中国官方灾害预警用语惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将预警主体隐含为‘有关方面’（‘已被警告’），虽未明示主语（如‘气象部门’或‘当局’），但在中文灾害通报语境中属可接受省略；但‘准备飞行碎片’严重偏离语境常识，易引发歧义（仿佛要主动准备碎片而非防其伤害）。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001252,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

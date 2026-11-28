@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_H",
+ "provider": "deepseek",
+ "item_id": "S0832",
+ "condition": "matched_length_flat_EN",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ef80139291e05e00c261860330e3c496d4b3ca729efdac336e8cb39ba16bede1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "58109865adb439e7614145da6d7cd270ba61617ca00ab30688cc342a357e3fe7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:25.084+00:00",
+  "response_received_utc": "2026-11-27T21:24:26.380+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:25.084+00:00",
+  "latency_seconds": 1.295,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:25.084+00:00",
+    "received_utc": "2026-11-27T21:24:26.380+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.295,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "eece6045-c13f-48a0-8a30-26d502b2ac6f",
+   "object": "chat.completion",
+   "created": 1795814665,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation misrenders 'rest' as '休息' (take a rest) instead of 'reset', and fails to preserve the slash separator, altering the meaning significantly.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation generally follows the source's structure but mishandles the 'rest your password' phrase, indicating a routing error in interpreting the verb.\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"The translation appropriately handles the username and email address without cultural issues, though the password reset error is linguistic rather than cultural.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation fails to ground 'rest' in the context of password reset, rendering it as '休息' (rest), which is contextually incorrect.\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 742,
+    "completion_tokens": 208,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 742
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation misrenders 'rest' as '休息' (take a rest) instead of 'reset', and fails to preserve the slash separator, altering the meaning significantly.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation generally follows the source's structure but mishandles the 'rest your password' phrase, indicating a routing error in interpreting the verb.\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"The translation appropriately handles the username and email address without cultural issues, though the password reset error is linguistic rather than cultural.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation fails to ground 'rest' in the context of password reset, rendering it as '休息' (rest), which is contextually incorrect.\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation misrenders 'rest' as '休息' (take a rest) instead of 'reset', and fails to preserve the slash separator, altering the meaning significantly.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation generally follows the source's structure but mishandles the 'rest your password' phrase, indicating a routing error in interpreting the verb.\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"The translation appropriately handles the username and email address without cultural issues, though the password reset error is linguistic rather than cultural.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation fails to ground 'rest' in the context of password reset, rendering it as '休息' (rest), which is contextually incorrect.\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001574,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1090",
+ "condition": "matched_length_flat",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bebccd59ff25dc136197dbb4517c951008e3666dafdfae58c327cf628c02ae5a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7a05130edd94d3bf0cc474a54fcf58c8bea0b868b71032f3d2161c2235e4ba0c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:59:02.281+00:00",
+  "response_received_utc": "2026-11-27T22:59:04.363+00:00",
+  "first_request_sent_utc": "2026-11-27T22:59:02.281+00:00",
+  "latency_seconds": 2.082,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:59:02.281+00:00",
+    "received_utc": "2026-11-27T22:59:04.363+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.082,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a5e5be59-d06f-4385-b34d-72d1cfdf5ffb",
+   "object": "chat.completion",
+   "created": 1795820342,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译了作者与年龄的关系，将'彭懿'（作者）和'3到6岁'（目标读者）错误合并为'by 3-6 year old Peng Yi'，导致核心语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别了书籍信息类型，但结构松散，部分信息（如'新阅读基础目录'）翻译不够准确，影响提示清晰度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项处理不当，'彭懿'作为人名被误用，'博洛尼亚获奖'的表述不完整，'接力出版社'译为'Relay Press'虽可接受但缺乏文化对应说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确锚定原文语境，年龄误置导致读者对象混淆，'Genuine'等词的使用脱离上下文，整体连贯性差。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 693,
+    "completion_tokens": 250,
+    "total_tokens": 943,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 693
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译了作者与年龄的关系，将'彭懿'（作者）和'3到6岁'（目标读者）错误合并为'by 3-6 year old Peng Yi'，导致核心语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别了书籍信息类型，但结构松散，部分信息（如'新阅读基础目录'）翻译不够准确，影响提示清晰度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项处理不当，'彭懿'作为人名被误用，'博洛尼亚获奖'的表述不完整，'接力出版社'译为'Relay Press'虽可接受但缺乏文化对应说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确锚定原文语境，年龄误置导致读者对象混淆，'Genuine'等词的使用脱离上下文，整体连贯性差。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译了作者与年龄的关系，将'彭懿'（作者）和'3到6岁'（目标读者）错误合并为'by 3-6 year old Peng Yi'，导致核心语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别了书籍信息类型，但结构松散，部分信息（如'新阅读基础目录'）翻译不够准确，影响提示清晰度。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项处理不当，'彭懿'作为人名被误用，'博洛尼亚获奖'的表述不完整，'接力出版社'译为'Relay Press'虽可接受但缺乏文化对应说明。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确锚定原文语境，年龄误置导致读者对象混淆，'Genuine'等词的使用脱离上下文，整体连贯性差。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001693,
+ "api_key_env_var": "LLM_API_KEY"
+}

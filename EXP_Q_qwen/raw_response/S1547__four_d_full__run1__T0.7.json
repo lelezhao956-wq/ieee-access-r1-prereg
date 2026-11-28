@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1547",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "71bbae530fa144334288e2424b77dfcd2601e4b231d1fae6f03557198fb4dca2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "47fb3bbec084ea636754c084f9ed18b74fba8507511121a4712573d13640e8cb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:24.605+00:00",
+  "response_received_utc": "2026-11-27T22:05:37.794+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:24.605+00:00",
+  "latency_seconds": 13.189,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:24.605+00:00",
+    "received_utc": "2026-11-27T22:05:37.794+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.189,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'饭店'被错译为'hotel'（应为'restaurant'），'五金店'误译为'hardware store'但修饰语'hotel hardware stores'完全扭曲原意（应为'store selling hardware'，且与饭店并列而非修饰）；'味道一般般'直译为'taste of the hotel'语义错配，且'average taste'不自然；'周围是真不怎样'中'周围'指周边环境/街区，译为'The surrounding is...'语法错误（surrounding需加冠词或改为surroundings），且'not good'弱化了口语贬义强度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当：'饭店'→'hotel'（语义类别错误），'五金店'→'hardware stores'（未识别为独立商铺类型且错误添加'hotel'前置修饰），'味道一般般'→'taste of the hotel'（主谓关系错置）；语法结构混乱导致语义歧义（如'hotel hardware stores'令人误解为酒店专用五金店），段落逻辑断裂，未能传达‘周边配套匮乏且餐饮质量平庸’的核心信息。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文生活语境：'饭店'在大陆汉语中特指提供餐食的餐馆，绝非住宿用hotel；'五金店'是本土常见零售业态，译为'hardware store'虽字面可通，但嵌入'hotel'前缀造成文化不可解；'味道一般般'是典型中式口语评价，需译为'food is nothing special'或'pretty mediocre'等符合英语餐饮评价习惯的表达，而非字面直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配生活服务类文本的语境需求：缺乏对目标读者（如海外租客或游客）必要的本地化解释（如说明'五金店'即'do-it-yourself/home improvement store'），语言风格生硬不自然，不符合英语生活评论的惯用简洁、具象表达规范，也未体现源文口语化、略带抱怨的语用功能。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817125,
+   "id": "chatcmpl-a4fbcbde-e7b2-9acc-bdec-a878c493f479",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 526,
+    "prompt_tokens": 719,
+    "total_tokens": 1245
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'饭店'被错译为'hotel'（应为'restaurant'），'五金店'误译为'hardware store'但修饰语'hotel hardware stores'完全扭曲原意（应为'store selling hardware'，且与饭店并列而非修饰）；'味道一般般'直译为'taste of the hotel'语义错配，且'average taste'不自然；'周围是真不怎样'中'周围'指周边环境/街区，译为'The surrounding is...'语法错误（surrounding需加冠词或改为surroundings），且'not good'弱化了口语贬义强度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当：'饭店'→'hotel'（语义类别错误），'五金店'→'hardware stores'（未识别为独立商铺类型且错误添加'hotel'前置修饰），'味道一般般'→'taste of the hotel'（主谓关系错置）；语法结构混乱导致语义歧义（如'hotel hardware stores'令人误解为酒店专用五金店），段落逻辑断裂，未能传达‘周边配套匮乏且餐饮质量平庸’的核心信息。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文生活语境：'饭店'在大陆汉语中特指提供餐食的餐馆，绝非住宿用hotel；'五金店'是本土常见零售业态，译为'hardware store'虽字面可通，但嵌入'hotel'前缀造成文化不可解；'味道一般般'是典型中式口语评价，需译为'food is nothing special'或'pretty mediocre'等符合英语餐饮评价习惯的表达，而非字面直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配生活服务类文本的语境需求：缺乏对目标读者（如海外租客或游客）必要的本地化解释（如说明'五金店'即'do-it-yourself/home improvement store'），语言风格生硬不自然，不符合英语生活评论的惯用简洁、具象表达规范，也未体现源文口语化、略带抱怨的语用功能。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'饭店'被错译为'hotel'（应为'restaurant'），'五金店'误译为'hardware store'但修饰语'hotel hardware stores'完全扭曲原意（应为'store selling hardware'，且与饭店并列而非修饰）；'味道一般般'直译为'taste of the hotel'语义错配，且'average taste'不自然；'周围是真不怎样'中'周围'指周边环境/街区，译为'The surrounding is...'语法错误（surrounding需加冠词或改为surroundings），且'not good'弱化了口语贬义强度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当：'饭店'→'hotel'（语义类别错误），'五金店'→'hardware stores'（未识别为独立商铺类型且错误添加'hotel'前置修饰），'味道一般般'→'taste of the hotel'（主谓关系错置）；语法结构混乱导致语义歧义（如'hotel hardware stores'令人误解为酒店专用五金店），段落逻辑断裂，未能传达‘周边配套匮乏且餐饮质量平庸’的核心信息。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文生活语境：'饭店'在大陆汉语中特指提供餐食的餐馆，绝非住宿用hotel；'五金店'是本土常见零售业态，译为'hardware store'虽字面可通，但嵌入'hotel'前缀造成文化不可解；'味道一般般'是典型中式口语评价，需译为'food is nothing special'或'pretty mediocre'等符合英语餐饮评价习惯的表达，而非字面直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配生活服务类文本的语境需求：缺乏对目标读者（如海外租客或游客）必要的本地化解释（如说明'五金店'即'do-it-yourself/home improvement store'），语言风格生硬不自然，不符合英语生活评论的惯用简洁、具象表达规范，也未体现源文口语化、略带抱怨的语用功能。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016272,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

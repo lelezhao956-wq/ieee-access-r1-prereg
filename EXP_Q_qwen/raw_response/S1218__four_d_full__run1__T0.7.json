@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1218",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c967a3acca6e2cd4095b9cd316e98e861555f09e024b3bad694c65d6e71463d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "28380685412db85fa1745ca23d06bde691b8a93f3c01fe2f6571429b1ca8b796",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:02.558+00:00",
+  "response_received_utc": "2026-11-27T21:34:12.366+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:02.558+00:00",
+  "latency_seconds": 9.808,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:02.558+00:00",
+    "received_utc": "2026-11-27T21:34:12.366+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.808,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'骑手'被错误理解为执行动作的主体（'the rider just put it out'），而源文‘那个骑手就给放在门口’是被动结构，意为骑手本人被放置/留在门口，非主动放置某物；'it'指代不明且无对应源文成分；'then the man went away'将‘人’泛化为无关第三人，丢失‘同一人即骑手’的指代关系，语义完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘骑手’未识别为受事主语，误作施事；被动义‘给...放’完全丢失；段落结构看似连贯实则因果倒置、逻辑断裂；语法上误用主动态掩盖被动语义，准确性与一致性均为灾难级。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但中文口语中‘给放在门口’隐含临时弃置/无人照管的负面语用色彩，译文平淡中性，未映射该隐含态度；英语读者无法从中感知事件的异常性或权责模糊性，跨文化语用适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏上下文线索（如外卖、快递、冲突场景等）导致译文脱离可能的专业语境（如物流、安防），且未采用目标语惯用被动式（e.g., 'was left at the door'）或语境化重构，风格不匹配日常英语叙事规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815243,
+   "id": "chatcmpl-d8f0a680-00e5-9683-9399-27bcd2d8895c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 384,
+    "prompt_tokens": 707,
+    "total_tokens": 1091
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'骑手'被错误理解为执行动作的主体（'the rider just put it out'），而源文‘那个骑手就给放在门口’是被动结构，意为骑手本人被放置/留在门口，非主动放置某物；'it'指代不明且无对应源文成分；'then the man went away'将‘人’泛化为无关第三人，丢失‘同一人即骑手’的指代关系，语义完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘骑手’未识别为受事主语，误作施事；被动义‘给...放’完全丢失；段落结构看似连贯实则因果倒置、逻辑断裂；语法上误用主动态掩盖被动语义，准确性与一致性均为灾难级。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但中文口语中‘给放在门口’隐含临时弃置/无人照管的负面语用色彩，译文平淡中性，未映射该隐含态度；英语读者无法从中感知事件的异常性或权责模糊性，跨文化语用适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏上下文线索（如外卖、快递、冲突场景等）导致译文脱离可能的专业语境（如物流、安防），且未采用目标语惯用被动式（e.g., 'was left at the door'）或语境化重构，风格不匹配日常英语叙事规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'骑手'被错误理解为执行动作的主体（'the rider just put it out'），而源文‘那个骑手就给放在门口’是被动结构，意为骑手本人被放置/留在门口，非主动放置某物；'it'指代不明且无对应源文成分；'then the man went away'将‘人’泛化为无关第三人，丢失‘同一人即骑手’的指代关系，语义完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘骑手’未识别为受事主语，误作施事；被动义‘给...放’完全丢失；段落结构看似连贯实则因果倒置、逻辑断裂；语法上误用主动态掩盖被动语义，准确性与一致性均为灾难级。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但中文口语中‘给放在门口’隐含临时弃置/无人照管的负面语用色彩，译文平淡中性，未映射该隐含态度；英语读者无法从中感知事件的异常性或权责模糊性，跨文化语用适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏上下文线索（如外卖、快递、冲突场景等）导致译文脱离可能的专业语境（如物流、安防），且未采用目标语惯用被动式（e.g., 'was left at the door'）或语境化重构，风格不匹配日常英语叙事规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013336,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

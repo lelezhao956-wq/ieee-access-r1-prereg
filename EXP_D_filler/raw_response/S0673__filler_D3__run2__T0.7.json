@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0673",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "39027cb18fe302afc39696bbf0869d8ee939736e949342dcf4219df2166e3f83"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b1d1233d4a0490136b8c53a15ef5a94c3c167b8a6035ed1319553aa2477e81c6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:39.027+00:00",
+  "response_received_utc": "2026-11-27T22:08:41.080+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:39.027+00:00",
+  "latency_seconds": 2.053,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:39.027+00:00",
+    "received_utc": "2026-11-27T22:08:41.080+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.053,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "dfddbbf1-bfa7-4d7d-95b2-6fe5b50552d9",
+   "object": "chat.completion",
+   "created": 1795817319,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文询问包裹何时到达我们这里，译文理解为“什么时候带上”，完全丢失了‘with us’（在我们这里/由我们持有）的语义，且‘带上’添加了源文没有的动作含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语‘with us’被误译为‘带上’，导致核心语义错误；译文未传达源文询问包裹所在位置或到达时间的含义。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"整体比较后，译文偏离源文意思，将状态询问误解为动作询问，未能准确映射源文的日常询问语境。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配源文语境，‘with us’应理解为‘在我们这里’，而‘带上’改变了询问性质，造成读者理解偏差。\"},\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 629,
+    "completion_tokens": 222,
+    "total_tokens": 851,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 501
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文询问包裹何时到达我们这里，译文理解为“什么时候带上”，完全丢失了‘with us’（在我们这里/由我们持有）的语义，且‘带上’添加了源文没有的动作含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语‘with us’被误译为‘带上’，导致核心语义错误；译文未传达源文询问包裹所在位置或到达时间的含义。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"整体比较后，译文偏离源文意思，将状态询问误解为动作询问，未能准确映射源文的日常询问语境。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配源文语境，‘with us’应理解为‘在我们这里’，而‘带上’改变了询问性质，造成读者理解偏差。\"},\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文询问包裹何时到达我们这里，译文理解为“什么时候带上”，完全丢失了‘with us’（在我们这里/由我们持有）的语义，且‘带上’添加了源文没有的动作含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语‘with us’被误译为‘带上’，导致核心语义错误；译文未传达源文询问包裹所在位置或到达时间的含义。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"整体比较后，译文偏离源文意思，将状态询问误解为动作询问，未能准确映射源文的日常询问语境。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配源文语境，‘with us’应理解为‘在我们这里’，而‘带上’改变了询问性质，造成读者理解偏差。\"},\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00139156,
+ "api_key_env_var": "LLM_API_KEY"
+}

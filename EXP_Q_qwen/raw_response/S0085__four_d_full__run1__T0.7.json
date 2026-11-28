@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0085",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8894764b5912ced6445593e969c6d90713be939696b10728b35c4540c42ebca6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "98127b8addc37047a742d1eef1d35288f84ad164e8497c8f081d7afe2231e3e8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:01.029+00:00",
+  "response_received_utc": "2026-11-27T22:25:14.419+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:01.029+00:00",
+  "latency_seconds": 13.39,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:01.029+00:00",
+    "received_utc": "2026-11-27T22:25:14.419+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.39,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'I'd be charged for'被错译为'我要收取的其他一些损坏'（主客体颠倒，应为'我将被追责/收费的其他损坏'）；'repainting the rear of the car'误译为'重新粉刷车尾'（'rear'在此指车门所在位置的后部区域，结合上下文实为'车门所在侧的后翼子板或后门框区域'，且'car rear'常被误解为整车尾部，但原文明确关联'door scratches'，逻辑上应是门附近后部漆面，非独立'车尾'；此外'几天后需要重新粉刷'未体现'据说（supposedly）'的质疑语气，丧失原文的申诉潜台词。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓宾严重错位（'我...收到信...列出我还要收取的损坏'违背中文及事实逻辑）；准确性上关键动词'charged for'、'supposedly'、'repainting the rear'均误译；段落结构虽保留长句形式，但因核心动词误译导致因果与责任关系完全扭曲，整体一致性崩溃。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对租车纠纷中常见的‘推定损坏责任’（supposedly required）这一西方消费维权语境做显化处理，中文读者难以感知原文隐含的争议性与不公感；'repainting the rear'直译‘车尾’未适配中国读者对汽车结构的认知习惯（更常说‘后门周边漆面’或‘后侧围’），但未使用明显文化错位表达，故未降为更低分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配汽车租赁行业专业语境：'repainting the rear'实为售后定损术语，应译为‘对车门后部区域进行补漆’以符合中文汽修惯例；未体现源文作为消费者投诉文本的语用功能（质疑性、申诉性），语言风格偏中性陈述，削弱原文立场；缺乏必要背景锚定（如说明‘租车公司单方面认定’以帮助理解‘supposedly’）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818302,
+   "id": "chatcmpl-02d0b474-9cbe-953e-9404-4876d496e048",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 539,
+    "prompt_tokens": 765,
+    "total_tokens": 1304
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'I'd be charged for'被错译为'我要收取的其他一些损坏'（主客体颠倒，应为'我将被追责/收费的其他损坏'）；'repainting the rear of the car'误译为'重新粉刷车尾'（'rear'在此指车门所在位置的后部区域，结合上下文实为'车门所在侧的后翼子板或后门框区域'，且'car rear'常被误解为整车尾部，但原文明确关联'door scratches'，逻辑上应是门附近后部漆面，非独立'车尾'；此外'几天后需要重新粉刷'未体现'据说（supposedly）'的质疑语气，丧失原文的申诉潜台词。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓宾严重错位（'我...收到信...列出我还要收取的损坏'违背中文及事实逻辑）；准确性上关键动词'charged for'、'supposedly'、'repainting the rear'均误译；段落结构虽保留长句形式，但因核心动词误译导致因果与责任关系完全扭曲，整体一致性崩溃。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对租车纠纷中常见的‘推定损坏责任’（supposedly required）这一西方消费维权语境做显化处理，中文读者难以感知原文隐含的争议性与不公感；'repainting the rear'直译‘车尾’未适配中国读者对汽车结构的认知习惯（更常说‘后门周边漆面’或‘后侧围’），但未使用明显文化错位表达，故未降为更低分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配汽车租赁行业专业语境：'repainting the rear'实为售后定损术语，应译为‘对车门后部区域进行补漆’以符合中文汽修惯例；未体现源文作为消费者投诉文本的语用功能（质疑性、申诉性），语言风格偏中性陈述，削弱原文立场；缺乏必要背景锚定（如说明‘租车公司单方面认定’以帮助理解‘supposedly’）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'I'd be charged for'被错译为'我要收取的其他一些损坏'（主客体颠倒，应为'我将被追责/收费的其他损坏'）；'repainting the rear of the car'误译为'重新粉刷车尾'（'rear'在此指车门所在位置的后部区域，结合上下文实为'车门所在侧的后翼子板或后门框区域'，且'car rear'常被误解为整车尾部，但原文明确关联'door scratches'，逻辑上应是门附近后部漆面，非独立'车尾'；此外'几天后需要重新粉刷'未体现'据说（supposedly）'的质疑语气，丧失原文的申诉潜台词。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓宾严重错位（'我...收到信...列出我还要收取的损坏'违背中文及事实逻辑）；准确性上关键动词'charged for'、'supposedly'、'repainting the rear'均误译；段落结构虽保留长句形式，但因核心动词误译导致因果与责任关系完全扭曲，整体一致性崩溃。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对租车纠纷中常见的‘推定损坏责任’（supposedly required）这一西方消费维权语境做显化处理，中文读者难以感知原文隐含的争议性与不公感；'repainting the rear'直译‘车尾’未适配中国读者对汽车结构的认知习惯（更常说‘后门周边漆面’或‘后侧围’），但未使用明显文化错位表达，故未降为更低分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配汽车租赁行业专业语境：'repainting the rear'实为售后定损术语，应译为‘对车门后部区域进行补漆’以符合中文汽修惯例；未体现源文作为消费者投诉文本的语用功能（质疑性、申诉性），语言风格偏中性陈述，削弱原文立场；缺乏必要背景锚定（如说明‘租车公司单方面认定’以帮助理解‘supposedly’）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

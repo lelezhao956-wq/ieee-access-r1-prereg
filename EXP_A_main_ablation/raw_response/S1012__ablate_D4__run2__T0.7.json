@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1012",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "209ab6f8f4f5219064e7e749e1af392a703448d28f1060137e2df002b1d3fff0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74c993245d1fed767aa0616767f229e4793f21214f7c8b4f7ab87f0436a4ca9a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:16.226+00:00",
+  "response_received_utc": "2026-11-27T21:43:17.370+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:16.226+00:00",
+  "latency_seconds": 1.144,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:16.226+00:00",
+    "received_utc": "2026-11-27T21:43:17.370+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.144,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0a2f22d3-39b7-4353-a9b4-d2b78f1c2b8c",
+   "object": "chat.completion",
+   "created": 1795815796,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误（如'关口前移'误译为'threshold of advance'）和语法错误，导致核心信息传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，语法结构造成理解困难，整体准确性较低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本直译，未涉及文化习语，但表达不符合英语规范，跨文化适应性一般。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 617,
+    "completion_tokens": 153,
+    "total_tokens": 770,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 233
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误（如'关口前移'误译为'threshold of advance'）和语法错误，导致核心信息传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，语法结构造成理解困难，整体准确性较低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本直译，未涉及文化习语，但表达不符合英语规范，跨文化适应性一般。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误（如'关口前移'误译为'threshold of advance'）和语法错误，导致核心信息传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，语法结构造成理解困难，整体准确性较低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本直译，未涉及文化习语，但表达不符合英语规范，跨文化适应性一般。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00085268,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1082",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "19ee1a3d4170b225070dfcee696095f24c60c1db41be079f2e41a3787deae199"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "906cb7cfc293d8f826e2fc7707a7bf569fed1e8b291b39bc9f69c4f3828023ed",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:07.389+00:00",
+  "response_received_utc": "2026-11-27T21:34:09.156+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:07.389+00:00",
+  "latency_seconds": 1.767,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:07.389+00:00",
+    "received_utc": "2026-11-27T21:34:09.156+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.767,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a771f689-e66b-4725-88c4-4ac8517f0030",
+   "object": "chat.completion",
+   "created": 1795815247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键误译：将“同事感谢您”误译为“Colleagues thank you”，导致语义完全错误；且“再此相遇”应为“再次相遇”，源文有误但译文未修正；整体信息基本传递但关键成分失真。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“支雲餐厅”音译为Zhiyun Restaurant基本可接受，但“同事”误译造成语义断裂，语法结构上“Colleagues thank you”造成歧义，反馈按误译和语义丢失分类清晰但执行质量低。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"道歉信文体基本适配目标语言商务沟通风格，但“小雲”作为自称译为Xiaoyun略显生硬，缺乏本地化调整，整体文化适配尚可但不够自然。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配餐厅客服回复的任务背景，术语处理基本得当，但“Colleagues”误译破坏了专业语境一致性，背景信息足够但准确性不足。\"}, \"overall_score\": 2.4}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 653,
+    "completion_tokens": 267,
+    "total_tokens": 920,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 141
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键误译：将“同事感谢您”误译为“Colleagues thank you”，导致语义完全错误；且“再此相遇”应为“再次相遇”，源文有误但译文未修正；整体信息基本传递但关键成分失真。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“支雲餐厅”音译为Zhiyun Restaurant基本可接受，但“同事”误译造成语义断裂，语法结构上“Colleagues thank you”造成歧义，反馈按误译和语义丢失分类清晰但执行质量低。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"道歉信文体基本适配目标语言商务沟通风格，但“小雲”作为自称译为Xiaoyun略显生硬，缺乏本地化调整，整体文化适配尚可但不够自然。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配餐厅客服回复的任务背景，术语处理基本得当，但“Colleagues”误译破坏了专业语境一致性，背景信息足够但准确性不足。\"}, \"overall_score\": 2.4}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键误译：将“同事感谢您”误译为“Colleagues thank you”，导致语义完全错误；且“再此相遇”应为“再次相遇”，源文有误但译文未修正；整体信息基本传递但关键成分失真。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“支雲餐厅”音译为Zhiyun Restaurant基本可接受，但“同事”误译造成语义断裂，语法结构上“Colleagues thank you”造成歧义，反馈按误译和语义丢失分类清晰但执行质量低。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"道歉信文体基本适配目标语言商务沟通风格，但“小雲”作为自称译为Xiaoyun略显生硬，缺乏本地化调整，整体文化适配尚可但不够自然。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配餐厅客服回复的任务背景，术语处理基本得当，但“Colleagues”误译破坏了专业语境一致性，背景信息足够但准确性不足。\"}, \"overall_score\": 2.4}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00121924,
+ "api_key_env_var": "LLM_API_KEY"
+}

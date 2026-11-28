@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1529",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "45ed516fcdc1a10e2a8909e43a7c037cae83a18f69c8f13927e5808fa61b1e1a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bb12cef6f066ceb76582e9722670880c0fef39cbb6cfbb01b1a70499668f426c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:37.764+00:00",
+  "response_received_utc": "2026-11-27T21:55:39.547+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:37.764+00:00",
+  "latency_seconds": 1.783,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:37.764+00:00",
+    "received_utc": "2026-11-27T21:55:39.547+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.783,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d9f14d22-ea6e-488f-84e0-ff5960db2dd3",
+   "object": "chat.completion",
+   "created": 1795816537,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了字面意思，但'特意'（purposefully/deliberately）和'寻觅'（searched for）的语义强度被弱化为'looking for'，且'有灵魂有态度'的并列修饰结构在译文中变为'soul and attitude'，'态度'在英语中缺乏中文语境下的特定文化内涵，存在一定语义损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'特意寻觅'和'有灵魂有态度'的译法不够精确，'looking for'未能体现'特意'的目的性，'attitude'一词多义处理在上下文中偏向字面直译，未能充分传达中文里'有态度'所蕴含的独立、有个性的意味。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'有灵魂有态度'是中文里对场所或创作的高度评价性表达，译文'soul and attitude'虽保留了字面意象，但英语读者难以自然理解'attitude'在此语境下的褒义文化内涵，跨文化适应处理不够充分。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 269,
+    "total_tokens": 811,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 286
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了字面意思，但'特意'（purposefully/deliberately）和'寻觅'（searched for）的语义强度被弱化为'looking for'，且'有灵魂有态度'的并列修饰结构在译文中变为'soul and attitude'，'态度'在英语中缺乏中文语境下的特定文化内涵，存在一定语义损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'特意寻觅'和'有灵魂有态度'的译法不够精确，'looking for'未能体现'特意'的目的性，'attitude'一词多义处理在上下文中偏向字面直译，未能充分传达中文里'有态度'所蕴含的独立、有个性的意味。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'有灵魂有态度'是中文里对场所或创作的高度评价性表达，译文'soul and attitude'虽保留了字面意象，但英语读者难以自然理解'attitude'在此语境下的褒义文化内涵，跨文化适应处理不够充分。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了字面意思，但'特意'（purposefully/deliberately）和'寻觅'（searched for）的语义强度被弱化为'looking for'，且'有灵魂有态度'的并列修饰结构在译文中变为'soul and attitude'，'态度'在英语中缺乏中文语境下的特定文化内涵，存在一定语义损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'特意寻觅'和'有灵魂有态度'的译法不够精确，'looking for'未能体现'特意'的目的性，'attitude'一词多义处理在上下文中偏向字面直译，未能充分传达中文里'有态度'所蕴含的独立、有个性的意味。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'有灵魂有态度'是中文里对场所或创作的高度评价性表达，译文'soul and attitude'虽保留了字面意象，但英语读者难以自然理解'attitude'在此语境下的褒义文化内涵，跨文化适应处理不够充分。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00136712,
+ "api_key_env_var": "LLM_API_KEY"
+}

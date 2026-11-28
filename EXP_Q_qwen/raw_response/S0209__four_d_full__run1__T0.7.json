@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0209",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f9552e0ef1469c8281bbf44330deeb451182033d44f0fd05bc62c40f7830bc8e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bf6a71b9e243828eaf9533cdefec7dbf964c687a8c95e3d5d654ccf58262438c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:03.706+00:00",
+  "response_received_utc": "2026-11-27T22:00:13.792+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:03.706+00:00",
+  "latency_seconds": 10.086,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:03.706+00:00",
+    "received_utc": "2026-11-27T22:00:13.792+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.086,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'look'被直译为‘外观’但未体现‘视觉效果/风格’核心义），'in a glossy finish'误译为‘在光滑的完成’（语法错误且语义不通），完全丢失‘呈现为…效果’的动词性含义；‘photo lab’未作文化适配，应译为‘专业影楼’或‘冲印实验室’而非字面直译。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘look’（指视觉风格）被错误处理为名词‘外观’，‘glossy finish’译为‘光滑的完成’暴露语法结构崩溃；未进行分阶段纠错，段落结构无法传达原意，整体属于不可理解的失败翻译。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘photo lab look’为摄影行业常见营销术语，指专业影楼级的高饱和、高对比、精致修饰的成像风格；中文目标文化中需译为‘影楼级质感’或‘专业冲印效果’，而非字面移植，文化适配完全缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配广告/产品包装语境（如相纸、相框、打印服务等），‘glossy finish’作为印刷/影像专业术语应译为‘光面覆膜’或‘亮光表面处理’，而‘高质量’在该语境下宜强化为‘专业级’以匹配行业表达规范。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816804,
+   "id": "chatcmpl-a1a0eca0-fc36-9dfb-91d1-2fd4d845f588",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 695,
+    "total_tokens": 1072
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'look'被直译为‘外观’但未体现‘视觉效果/风格’核心义），'in a glossy finish'误译为‘在光滑的完成’（语法错误且语义不通），完全丢失‘呈现为…效果’的动词性含义；‘photo lab’未作文化适配，应译为‘专业影楼’或‘冲印实验室’而非字面直译。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘look’（指视觉风格）被错误处理为名词‘外观’，‘glossy finish’译为‘光滑的完成’暴露语法结构崩溃；未进行分阶段纠错，段落结构无法传达原意，整体属于不可理解的失败翻译。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘photo lab look’为摄影行业常见营销术语，指专业影楼级的高饱和、高对比、精致修饰的成像风格；中文目标文化中需译为‘影楼级质感’或‘专业冲印效果’，而非字面移植，文化适配完全缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配广告/产品包装语境（如相纸、相框、打印服务等），‘glossy finish’作为印刷/影像专业术语应译为‘光面覆膜’或‘亮光表面处理’，而‘高质量’在该语境下宜强化为‘专业级’以匹配行业表达规范。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'look'被直译为‘外观’但未体现‘视觉效果/风格’核心义），'in a glossy finish'误译为‘在光滑的完成’（语法错误且语义不通），完全丢失‘呈现为…效果’的动词性含义；‘photo lab’未作文化适配，应译为‘专业影楼’或‘冲印实验室’而非字面直译。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘look’（指视觉风格）被错误处理为名词‘外观’，‘glossy finish’译为‘光滑的完成’暴露语法结构崩溃；未进行分阶段纠错，段落结构无法传达原意，整体属于不可理解的失败翻译。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘photo lab look’为摄影行业常见营销术语，指专业影楼级的高饱和、高对比、精致修饰的成像风格；中文目标文化中需译为‘影楼级质感’或‘专业冲印效果’，而非字面移植，文化适配完全缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配广告/产品包装语境（如相纸、相框、打印服务等），‘glossy finish’作为印刷/影像专业术语应译为‘光面覆膜’或‘亮光表面处理’，而‘高质量’在该语境下宜强化为‘专业级’以匹配行业表达规范。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00131,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

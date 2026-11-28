@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1302",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f707ad8fd7aefaf99fb8534253f8b1ea9ca1f8e515482ff85d68aff15b47b9e0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d457bd7fa82d77bf2370a52e8c96da4ae824b4fd3f9ff95c85b2f474771e009",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:11:37.538+00:00",
+  "response_received_utc": "2026-11-27T23:11:39.417+00:00",
+  "first_request_sent_utc": "2026-11-27T23:11:37.538+00:00",
+  "latency_seconds": 1.879,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:11:37.538+00:00",
+    "received_utc": "2026-11-27T23:11:39.417+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.879,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8b8337c4-0dcf-4607-9f3c-abc986a3965d",
+   "object": "chat.completion",
+   "created": 1795821097,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如“硕士研究生考试大纲辅导教材复习资料入学考试试题考”中的“考”未译出）和误译（“考试大纲”译为“examination of entrance examination questions”不准确），且结构混乱导致歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“现代电视新闻学”译法可接受，但“考试大纲辅导教材复习资料”等术语翻译不准确或冗余，译文未能清晰传达源文含义，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未充分适配学术语境，术语翻译不符合目标语言专业表达习惯，如“硕士研究生考试大纲”应译为“postgraduate entrance examination syllabus”，而非字面直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足学术领域的语境要求，缺乏必要的背景信息帮助读者理解源文细节，且术语处理不一致，影响整体可读性。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 592,
+    "completion_tokens": 265,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 208
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如“硕士研究生考试大纲辅导教材复习资料入学考试试题考”中的“考”未译出）和误译（“考试大纲”译为“examination of entrance examination questions”不准确），且结构混乱导致歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“现代电视新闻学”译法可接受，但“考试大纲辅导教材复习资料”等术语翻译不准确或冗余，译文未能清晰传达源文含义，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未充分适配学术语境，术语翻译不符合目标语言专业表达习惯，如“硕士研究生考试大纲”应译为“postgraduate entrance examination syllabus”，而非字面直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足学术领域的语境要求，缺乏必要的背景信息帮助读者理解源文细节，且术语处理不一致，影响整体可读性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如“硕士研究生考试大纲辅导教材复习资料入学考试试题考”中的“考”未译出）和误译（“考试大纲”译为“examination of entrance examination questions”不准确），且结构混乱导致歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“现代电视新闻学”译法可接受，但“考试大纲辅导教材复习资料”等术语翻译不准确或冗余，译文未能清晰传达源文含义，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未充分适配学术语境，术语翻译不符合目标语言专业表达习惯，如“硕士研究生考试大纲”应译为“postgraduate entrance examination syllabus”，而非字面直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足学术领域的语境要求，缺乏必要的背景信息帮助读者理解源文细节，且术语处理不一致，影响整体可读性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127568,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1383",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "42be2927d5c2c56b34ca21ebc2c77f443380c613b41388fdd20ca42c24da01f9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9c9d52bbd8dda81ce637a7d962e6387d2b3bffca445c18e7a26518acf60251bf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:23.206+00:00",
+  "response_received_utc": "2026-11-27T21:45:25.680+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:23.206+00:00",
+  "latency_seconds": 2.474,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:23.206+00:00",
+    "received_utc": "2026-11-27T21:45:25.680+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.474,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f7623823-6d2c-45fd-b677-e85bf1e8c276",
+   "object": "chat.completion",
+   "created": 1795815923,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将中文源文译为英文，但'订餐热线'被译为'reservation line'（预订热线），丢失了'订餐'（food ordering）的具体含义，且'那边'（over there）译为'There is'不够准确，整体语义有偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订餐热线'译法不恰当，'reservation line'未体现订餐含义；译文基本传达'他们说什么都不知道'的意思，但'那边'的指代和'订餐'的具体性丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'订餐热线'是中文常见表达，译为'reservation line'虽可理解但未完全对应目标文化中'food ordering hotline'的常见说法，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配'订餐'这一具体服务场景，'reservation line'更常用于酒店或餐厅预订，与'订餐热线'的语境不完全一致，背景信息传达不足。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 635,
+    "completion_tokens": 278,
+    "total_tokens": 913,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 635
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将中文源文译为英文，但'订餐热线'被译为'reservation line'（预订热线），丢失了'订餐'（food ordering）的具体含义，且'那边'（over there）译为'There is'不够准确，整体语义有偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订餐热线'译法不恰当，'reservation line'未体现订餐含义；译文基本传达'他们说什么都不知道'的意思，但'那边'的指代和'订餐'的具体性丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'订餐热线'是中文常见表达，译为'reservation line'虽可理解但未完全对应目标文化中'food ordering hotline'的常见说法，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配'订餐'这一具体服务场景，'reservation line'更常用于酒店或餐厅预订，与'订餐热线'的语境不完全一致，背景信息传达不足。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将中文源文译为英文，但'订餐热线'被译为'reservation line'（预订热线），丢失了'订餐'（food ordering）的具体含义，且'那边'（over there）译为'There is'不够准确，整体语义有偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订餐热线'译法不恰当，'reservation line'未体现订餐含义；译文基本传达'他们说什么都不知道'的意思，但'那边'的指代和'订餐'的具体性丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'订餐热线'是中文常见表达，译为'reservation line'虽可理解但未完全对应目标文化中'food ordering hotline'的常见说法，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配'订餐'这一具体服务场景，'reservation line'更常用于酒店或餐厅预订，与'订餐热线'的语境不完全一致，背景信息传达不足。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001747,
+ "api_key_env_var": "LLM_API_KEY"
+}

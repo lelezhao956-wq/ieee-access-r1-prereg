@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1375",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "02555ef4c213d327d04aaab06f94b22dae5d3c912c6d3b4f339687b5774f0967"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "eb2d6dc4a89a39d0e4f086ae9923ad3be06196c6b118e06164b3dde95aaba12b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:06.693+00:00",
+  "response_received_utc": "2026-11-27T22:47:08.354+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:06.693+00:00",
+  "latency_seconds": 1.661,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:06.693+00:00",
+    "received_utc": "2026-11-27T22:47:08.354+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.661,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "014f7f4d-52fa-412b-8e71-391979eb398f",
+   "object": "chat.completion",
+   "created": 1795819626,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义丢失：源文'普通橄榄油'中的'普通'未译出，且'以调和味道与颜色'的目的关系被弱化为并列动作'to reconcile taste and color'，同时'其酸度在1.5%以下'用逗号连接造成逗号粘连，语义清晰度受损。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'精炼橄榄油''初榨橄榄油''酸度'译法正确，但'普通橄榄油'漏译'普通'，且句子结构用逗号连接独立分句导致语法歧义，整体准确性和结构清晰度有待提升。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配橄榄油专业领域的术语和表达习惯，目标文化读者能够理解，但'普通'的缺失可能影响对产品等级区分的认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文符合食品专业领域的语境要求，术语使用恰当，背景信息基本充足，但'普通'未译出使产品分类的细节不够完整。\"},\n  \"overall_score\": 3.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 286,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 476
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义丢失：源文'普通橄榄油'中的'普通'未译出，且'以调和味道与颜色'的目的关系被弱化为并列动作'to reconcile taste and color'，同时'其酸度在1.5%以下'用逗号连接造成逗号粘连，语义清晰度受损。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'精炼橄榄油''初榨橄榄油''酸度'译法正确，但'普通橄榄油'漏译'普通'，且句子结构用逗号连接独立分句导致语法歧义，整体准确性和结构清晰度有待提升。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配橄榄油专业领域的术语和表达习惯，目标文化读者能够理解，但'普通'的缺失可能影响对产品等级区分的认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文符合食品专业领域的语境要求，术语使用恰当，背景信息基本充足，但'普通'未译出使产品分类的细节不够完整。\"},\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义丢失：源文'普通橄榄油'中的'普通'未译出，且'以调和味道与颜色'的目的关系被弱化为并列动作'to reconcile taste and color'，同时'其酸度在1.5%以下'用逗号连接造成逗号粘连，语义清晰度受损。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'精炼橄榄油''初榨橄榄油''酸度'译法正确，但'普通橄榄油'漏译'普通'，且句子结构用逗号连接独立分句导致语法歧义，整体准确性和结构清晰度有待提升。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配橄榄油专业领域的术语和表达习惯，目标文化读者能够理解，但'普通'的缺失可能影响对产品等级区分的认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文符合食品专业领域的语境要求，术语使用恰当，背景信息基本充足，但'普通'未译出使产品分类的细节不够完整。\"},\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00162256,
+ "api_key_env_var": "LLM_API_KEY"
+}

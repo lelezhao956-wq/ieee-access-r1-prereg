@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0649",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "901c2f740f64324cd9d233bfdbc46ee989d141034101398b9f5355841c6327eb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d61f94f2dc35d2d4f1c3d3b94f8b50cf62abf714abe7276d9365d2649c78d4f7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:05:11.908+00:00",
+  "response_received_utc": "2026-11-27T23:05:14.221+00:00",
+  "first_request_sent_utc": "2026-11-27T23:05:11.908+00:00",
+  "latency_seconds": 2.313,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:05:11.908+00:00",
+    "received_utc": "2026-11-27T23:05:14.221+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.313,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "26c04118-1c38-47c7-84a4-08bee5bc7060",
+   "object": "chat.completion",
+   "created": 1795820712,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将\\\"bigger\\\"误译为\\\"长大的时候\\\"，实际应指\\\"更强大/更年长时\\\"，且\\\"listened\\\"（听从）和\\\"ignore it\\\"（不理会）的隐含对比丢失，语义严重偏离。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未识别出\\\"bigger\\\"在语境中意为\\\"更强大/更有能力\\\"，错误路由到\\\"长大\\\"的语义路径，导致整体理解错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未处理英语中\\\"bigger\\\"隐含的\\\"更强壮/更有能力\\\"文化语义，直译为\\\"长大\\\"不符合中文表达习惯，但无明显文化冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配原文口语化对比语境，\\\"那会毁了我\\\"和\\\"我会听\\\"之间缺乏逻辑衔接，整体语境锚定不足。\"\n  },\n  \"overall_score\": 1.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 263,
+    "total_tokens": 818,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将\\\"bigger\\\"误译为\\\"长大的时候\\\"，实际应指\\\"更强大/更年长时\\\"，且\\\"listened\\\"（听从）和\\\"ignore it\\\"（不理会）的隐含对比丢失，语义严重偏离。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未识别出\\\"bigger\\\"在语境中意为\\\"更强大/更有能力\\\"，错误路由到\\\"长大\\\"的语义路径，导致整体理解错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未处理英语中\\\"bigger\\\"隐含的\\\"更强壮/更有能力\\\"文化语义，直译为\\\"长大\\\"不符合中文表达习惯，但无明显文化冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配原文口语化对比语境，\\\"那会毁了我\\\"和\\\"我会听\\\"之间缺乏逻辑衔接，整体语境锚定不足。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将\\\"bigger\\\"误译为\\\"长大的时候\\\"，实际应指\\\"更强大/更年长时\\\"，且\\\"listened\\\"（听从）和\\\"ignore it\\\"（不理会）的隐含对比丢失，语义严重偏离。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未识别出\\\"bigger\\\"在语境中意为\\\"更强大/更有能力\\\"，错误路由到\\\"长大\\\"的语义路径，导致整体理解错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未处理英语中\\\"bigger\\\"隐含的\\\"更强壮/更有能力\\\"文化语义，直译为\\\"长大\\\"不符合中文表达习惯，但无明显文化冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配原文口语化对比语境，\\\"那会毁了我\\\"和\\\"我会听\\\"之间缺乏逻辑衔接，整体语境锚定不足。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00123068,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1342",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "98a53729a17418fdb0c4eee80911edfb58ab6f0f03ce5b879ceb6fa1f65f7432"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e458ebd404a0144837f6507a4ff6c0480815b8e9488d46783e5032bce16ff9b1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:20.295+00:00",
+  "response_received_utc": "2026-11-27T21:40:28.904+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:20.295+00:00",
+  "latency_seconds": 8.608,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:20.295+00:00",
+    "received_utc": "2026-11-27T21:40:28.904+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.608,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在关键语义错误：'I only introduce it in detail' 与源文‘只大概介绍也并不详细’意思完全相反，属反向误译；‘前面说的因为不了解你的情况’被简化为‘Because I don't know your situation’，丢失了因果逻辑和谦逊语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构与源文对应清晰，四句话基本对应原文四层信息流（总结观点→解释局限→开放提问→提供联络方式），功能路径完整，仅第二句逻辑衔接失准。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文特有的委婉谦逊表达（如‘大概介绍’‘并不详细’‘随时联系我进行交流沟通’）未转化为英语惯用的礼貌范式（如‘broadly speaking’‘not exhaustive’‘feel free to reach out’），导致语用风格生硬、人际温度降低。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实语境——这是一段面向咨询对象的、带有服务意识的半正式口语化回应，但译文使用中性直译（如‘These are some of my views’‘for communication’），缺乏咨询场景所需的共情暗示与互动邀请感。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815621,
+   "id": "chatcmpl-f6c97979-ad44-99bf-921b-23ae22a96f1b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 326,
+    "prompt_tokens": 726,
+    "total_tokens": 1052
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在关键语义错误：'I only introduce it in detail' 与源文‘只大概介绍也并不详细’意思完全相反，属反向误译；‘前面说的因为不了解你的情况’被简化为‘Because I don't know your situation’，丢失了因果逻辑和谦逊语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构与源文对应清晰，四句话基本对应原文四层信息流（总结观点→解释局限→开放提问→提供联络方式），功能路径完整，仅第二句逻辑衔接失准。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文特有的委婉谦逊表达（如‘大概介绍’‘并不详细’‘随时联系我进行交流沟通’）未转化为英语惯用的礼貌范式（如‘broadly speaking’‘not exhaustive’‘feel free to reach out’），导致语用风格生硬、人际温度降低。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实语境——这是一段面向咨询对象的、带有服务意识的半正式口语化回应，但译文使用中性直译（如‘These are some of my views’‘for communication’），缺乏咨询场景所需的共情暗示与互动邀请感。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在关键语义错误：'I only introduce it in detail' 与源文‘只大概介绍也并不详细’意思完全相反，属反向误译；‘前面说的因为不了解你的情况’被简化为‘Because I don't know your situation’，丢失了因果逻辑和谦逊语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构与源文对应清晰，四句话基本对应原文四层信息流（总结观点→解释局限→开放提问→提供联络方式），功能路径完整，仅第二句逻辑衔接失准。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文特有的委婉谦逊表达（如‘大概介绍’‘并不详细’‘随时联系我进行交流沟通’）未转化为英语惯用的礼貌范式（如‘broadly speaking’‘not exhaustive’‘feel free to reach out’），导致语用风格生硬、人际温度降低。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实语境——这是一段面向咨询对象的、带有服务意识的半正式口语化回应，但译文使用中性直译（如‘These are some of my views’‘for communication’），缺乏咨询场景所需的共情暗示与互动邀请感。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012328,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

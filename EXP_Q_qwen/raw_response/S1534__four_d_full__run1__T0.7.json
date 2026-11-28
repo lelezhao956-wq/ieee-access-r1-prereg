@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1534",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3b6150050edf90c78a17f2b26d531ac9cd4e8a6991b2ec0c72785bdf8ded7244"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a41c65947c45c4a2e8e30979f1cfa67f67cdb24bda251a222bf48b265ae4a911",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:27.939+00:00",
+  "response_received_utc": "2026-11-27T21:33:37.335+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:27.939+00:00",
+  "latency_seconds": 9.396,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:27.939+00:00",
+    "received_utc": "2026-11-27T21:33:37.335+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.396,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘你不退款’错误理解为‘你（无法）获得退款’，主语错置导致逻辑颠倒；源文主语是‘我’发出威胁，译文却变成‘你得不到退款’才触发报警，语义完全反转，属严重误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘你不退款’被误译为‘you don't get a refund’（被动/结果性表述），未识别其为对对方提出的直接责任要求；语法上主谓不一致导致威胁主体和条件关系错位，准确性与结构一致性均严重受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中‘I’ll call the police’是常见威胁表达，文化映射基本合理；但未适配中文威胁话语中‘以公权力施压促履约’的 pragmatics，译文弱化了‘退款’作为对方义务的强制性，未采用更自然的‘You must issue a refund, or I’ll call the police’等符合英语投诉语境的强势结构。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离消费者维权常见语境，未体现中文原句隐含的交易纠纷背景和权力不对称性；英语母语者更可能使用‘refund’作动词（e.g., ‘you won’t refund me’）或明确责任主体（‘you refuse to refund’），当前译法不符合客服/投诉场景的专业表达规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815208,
+   "id": "chatcmpl-1947350e-67ec-980c-b081-c21cd8ddfd36",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 366,
+    "prompt_tokens": 695,
+    "total_tokens": 1061
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘你不退款’错误理解为‘你（无法）获得退款’，主语错置导致逻辑颠倒；源文主语是‘我’发出威胁，译文却变成‘你得不到退款’才触发报警，语义完全反转，属严重误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘你不退款’被误译为‘you don't get a refund’（被动/结果性表述），未识别其为对对方提出的直接责任要求；语法上主谓不一致导致威胁主体和条件关系错位，准确性与结构一致性均严重受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中‘I’ll call the police’是常见威胁表达，文化映射基本合理；但未适配中文威胁话语中‘以公权力施压促履约’的 pragmatics，译文弱化了‘退款’作为对方义务的强制性，未采用更自然的‘You must issue a refund, or I’ll call the police’等符合英语投诉语境的强势结构。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离消费者维权常见语境，未体现中文原句隐含的交易纠纷背景和权力不对称性；英语母语者更可能使用‘refund’作动词（e.g., ‘you won’t refund me’）或明确责任主体（‘you refuse to refund’），当前译法不符合客服/投诉场景的专业表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘你不退款’错误理解为‘你（无法）获得退款’，主语错置导致逻辑颠倒；源文主语是‘我’发出威胁，译文却变成‘你得不到退款’才触发报警，语义完全反转，属严重误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘你不退款’被误译为‘you don't get a refund’（被动/结果性表述），未识别其为对对方提出的直接责任要求；语法上主谓不一致导致威胁主体和条件关系错位，准确性与结构一致性均严重受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中‘I’ll call the police’是常见威胁表达，文化映射基本合理；但未适配中文威胁话语中‘以公权力施压促履约’的 pragmatics，译文弱化了‘退款’作为对方义务的强制性，未采用更自然的‘You must issue a refund, or I’ll call the police’等符合英语投诉语境的强势结构。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离消费者维权常见语境，未体现中文原句隐含的交易纠纷背景和权力不对称性；英语母语者更可能使用‘refund’作动词（e.g., ‘you won’t refund me’）或明确责任主体（‘you refuse to refund’），当前译法不符合客服/投诉场景的专业表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001288,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

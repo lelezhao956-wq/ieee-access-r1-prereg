@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1042",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c190b1a6d46ed826c8e3f91f25f935f6a993535a7d96811015a4abea9bbfbd6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6d89428b31dd63381e66b29ac6574ca2f767f227a1a958a8ee42ef5d7870199c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:28.754+00:00",
+  "response_received_utc": "2026-11-27T21:29:38.473+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:28.754+00:00",
+  "latency_seconds": 9.719,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:28.754+00:00",
+    "received_utc": "2026-11-27T21:29:38.473+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.719,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"存在严重语义遗漏（如'顾家家居''美克美家'被误译为无意义的'home of the house'和'house of Mickey'）、大量误译（'recently want'无主语动词错误、'it is still in the link'完全曲解'纠结中'）、语法结构导致语义完全不可解，且未传达'价格略贵导致决策迟疑'这一核心隐含逻辑。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译且未识别品牌名专有名词属性；含义传达彻底失败；错误类型混杂且未分类反馈；段落结构松散破碎，因果与心理状态关系完全丢失；语法错误遍布，准确性归零，整体一致性为负。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'顾家家居'（KUKA）和'美克美家'（Markor Furnishings）是知名中国家居品牌，译文将其音意双失译为荒诞短语，暴露对目标文化中品牌认知与商业语境的彻底忽视，未作任何本地化适配或解释性处理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不匹配日常消费场景的语言风格与信息密度要求；未体现中文口语体‘最近’‘感觉还可以’‘还在纠结中’所承载的犹豫、比较、主观评估等语用功能；缺乏基本目标语自然话语标记（如连词、代词、时态），无法满足基础交际语境需求。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814969,
+   "id": "chatcmpl-ca8be90d-047c-98e3-b14c-99714fb86b98",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 768,
+    "total_tokens": 1146
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"存在严重语义遗漏（如'顾家家居''美克美家'被误译为无意义的'home of the house'和'house of Mickey'）、大量误译（'recently want'无主语动词错误、'it is still in the link'完全曲解'纠结中'）、语法结构导致语义完全不可解，且未传达'价格略贵导致决策迟疑'这一核心隐含逻辑。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译且未识别品牌名专有名词属性；含义传达彻底失败；错误类型混杂且未分类反馈；段落结构松散破碎，因果与心理状态关系完全丢失；语法错误遍布，准确性归零，整体一致性为负。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'顾家家居'（KUKA）和'美克美家'（Markor Furnishings）是知名中国家居品牌，译文将其音意双失译为荒诞短语，暴露对目标文化中品牌认知与商业语境的彻底忽视，未作任何本地化适配或解释性处理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不匹配日常消费场景的语言风格与信息密度要求；未体现中文口语体‘最近’‘感觉还可以’‘还在纠结中’所承载的犹豫、比较、主观评估等语用功能；缺乏基本目标语自然话语标记（如连词、代词、时态），无法满足基础交际语境需求。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"存在严重语义遗漏（如'顾家家居''美克美家'被误译为无意义的'home of the house'和'house of Mickey'）、大量误译（'recently want'无主语动词错误、'it is still in the link'完全曲解'纠结中'）、语法结构导致语义完全不可解，且未传达'价格略贵导致决策迟疑'这一核心隐含逻辑。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译且未识别品牌名专有名词属性；含义传达彻底失败；错误类型混杂且未分类反馈；段落结构松散破碎，因果与心理状态关系完全丢失；语法错误遍布，准确性归零，整体一致性为负。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'顾家家居'（KUKA）和'美克美家'（Markor Furnishings）是知名中国家居品牌，译文将其音意双失译为荒诞短语，暴露对目标文化中品牌认知与商业语境的彻底忽视，未作任何本地化适配或解释性处理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不匹配日常消费场景的语言风格与信息密度要求；未体现中文口语体‘最近’‘感觉还可以’‘还在纠结中’所承载的犹豫、比较、主观评估等语用功能；缺乏基本目标语自然话语标记（如连词、代词、时态），无法满足基础交际语境需求。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

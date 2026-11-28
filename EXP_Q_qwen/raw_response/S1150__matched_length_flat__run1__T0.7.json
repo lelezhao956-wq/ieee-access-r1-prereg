@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1150",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f9a713fcd45e0066ed90e5b411b924f3cf2132872e436443eef27c7c5a3bcc4a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "38287180a978ec948731045aa7996df177fde672afa3a61fd3d313093dfe07f8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:55.514+00:00",
+  "response_received_utc": "2026-11-27T22:25:05.634+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:55.514+00:00",
+  "latency_seconds": 10.121,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:55.514+00:00",
+    "received_utc": "2026-11-27T22:25:05.634+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.121,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文警告风险的核心意思，但‘Buy carefully without the slightest ability to resist risks’结构混乱、逻辑倒置（将‘慎买’错误归因为‘没有抗风险能力’而非条件状语），且‘shopping needs to be cautious’语法错误（应为‘shoppers need to be cautious’），语义准确性受损。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的双重警示结构：前句是条件性劝阻（针对特定人群），后句是普适性提醒；译文却将二者机械并列，且首句主谓宾关系错配，导致指令意图（‘慎买’作为行为建议）被弱化为荒谬的因果描述。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文警示语常用四字格（如‘购物需谨慎’）和口语化强调（‘一丁点儿’），译文虽用‘slightest’尝试对应‘一丁点儿’，但‘Buy carefully...’生硬直译丢失了中文劝诫语境中的委婉与经验性口吻，英语中更自然的表达应为‘Not recommended for those with no risk tolerance’等。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自电商消费提示场景（如商品详情页或支付弹窗），需符合目标用户（英语母语消费者）的认知习惯与平台话语规范；译文语法错误、语序异常、缺乏惯用警示句式（如‘Buyer beware’或‘Proceed with caution’），严重脱离实际使用语境。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818296,
+   "id": "chatcmpl-edfed9dd-98eb-95b7-ad3a-3546796e73a4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 396,
+    "prompt_tokens": 690,
+    "total_tokens": 1086
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文警告风险的核心意思，但‘Buy carefully without the slightest ability to resist risks’结构混乱、逻辑倒置（将‘慎买’错误归因为‘没有抗风险能力’而非条件状语），且‘shopping needs to be cautious’语法错误（应为‘shoppers need to be cautious’），语义准确性受损。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的双重警示结构：前句是条件性劝阻（针对特定人群），后句是普适性提醒；译文却将二者机械并列，且首句主谓宾关系错配，导致指令意图（‘慎买’作为行为建议）被弱化为荒谬的因果描述。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文警示语常用四字格（如‘购物需谨慎’）和口语化强调（‘一丁点儿’），译文虽用‘slightest’尝试对应‘一丁点儿’，但‘Buy carefully...’生硬直译丢失了中文劝诫语境中的委婉与经验性口吻，英语中更自然的表达应为‘Not recommended for those with no risk tolerance’等。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自电商消费提示场景（如商品详情页或支付弹窗），需符合目标用户（英语母语消费者）的认知习惯与平台话语规范；译文语法错误、语序异常、缺乏惯用警示句式（如‘Buyer beware’或‘Proceed with caution’），严重脱离实际使用语境。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文警告风险的核心意思，但‘Buy carefully without the slightest ability to resist risks’结构混乱、逻辑倒置（将‘慎买’错误归因为‘没有抗风险能力’而非条件状语），且‘shopping needs to be cautious’语法错误（应为‘shoppers need to be cautious’），语义准确性受损。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的双重警示结构：前句是条件性劝阻（针对特定人群），后句是普适性提醒；译文却将二者机械并列，且首句主谓宾关系错配，导致指令意图（‘慎买’作为行为建议）被弱化为荒谬的因果描述。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文警示语常用四字格（如‘购物需谨慎’）和口语化强调（‘一丁点儿’），译文虽用‘slightest’尝试对应‘一丁点儿’，但‘Buy carefully...’生硬直译丢失了中文劝诫语境中的委婉与经验性口吻，英语中更自然的表达应为‘Not recommended for those with no risk tolerance’等。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自电商消费提示场景（如商品详情页或支付弹窗），需符合目标用户（英语母语消费者）的认知习惯与平台话语规范；译文语法错误、语序异常、缺乏惯用警示句式（如‘Buyer beware’或‘Proceed with caution’），严重脱离实际使用语境。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001344,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

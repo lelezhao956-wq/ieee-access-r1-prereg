@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0124",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fe4a4fa882fcd4083dde3b18822eb072e46e35e54766dde1f39f52e0df824c8a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "57f5d2df2879e99b67545a68ede6d1b1c512894c1bf9a9e61ac569124b8db627",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:37.541+00:00",
+  "response_received_utc": "2026-11-27T22:57:39.395+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:37.541+00:00",
+  "latency_seconds": 1.854,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:37.541+00:00",
+    "received_utc": "2026-11-27T22:57:39.395+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.854,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "10bfcc0d-92fb-47a1-993f-e772dc894e1a",
+   "object": "chat.completion",
+   "created": 1795820257,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义丢失，如“rubbed me the wrong way”直译为“以错误的方式摩擦我”完全错误，“felt forced”的主语和逻辑关系错误，导致整体语义严重偏离源文。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键短语“rubbed me the wrong way”未译出“令人不快”的习语含义，“felt forced”误解为“感到被迫”，且句子结构混乱，未能准确传达源文含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"习语“rubbed me the wrong way”被直译，未映射为目标文化中可理解的表达，整体译文读起来生硬且不符合中文习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中文语言风格，句子结构欧化，逻辑关系不清，难以在目标语境中自然理解。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 259,
+    "total_tokens": 945,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 558
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义丢失，如“rubbed me the wrong way”直译为“以错误的方式摩擦我”完全错误，“felt forced”的主语和逻辑关系错误，导致整体语义严重偏离源文。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键短语“rubbed me the wrong way”未译出“令人不快”的习语含义，“felt forced”误解为“感到被迫”，且句子结构混乱，未能准确传达源文含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"习语“rubbed me the wrong way”被直译，未映射为目标文化中可理解的表达，整体译文读起来生硬且不符合中文习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中文语言风格，句子结构欧化，逻辑关系不清，难以在目标语境中自然理解。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义丢失，如“rubbed me the wrong way”直译为“以错误的方式摩擦我”完全错误，“felt forced”的主语和逻辑关系错误，导致整体语义严重偏离源文。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键短语“rubbed me the wrong way”未译出“令人不快”的习语含义，“felt forced”误解为“感到被迫”，且句子结构混乱，未能准确传达源文含义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"习语“rubbed me the wrong way”被直译，未映射为目标文化中可理解的表达，整体译文读起来生硬且不符合中文习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中文语言风格，句子结构欧化，逻辑关系不清，难以在目标语境中自然理解。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159656,
+ "api_key_env_var": "LLM_API_KEY"
+}

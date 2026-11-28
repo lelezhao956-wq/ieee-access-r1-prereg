@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1605",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d547df32c8c53004ae28ae7bb6d3fe8ee907c605953cf8a884e2c54232e1bf8a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "83f008f3b5db335352a8e3998afa2bc632f1d3d599cd9e6b4494bcc902a1e487",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:45:26.444+00:00",
+  "response_received_utc": "2026-11-27T22:45:28.202+00:00",
+  "first_request_sent_utc": "2026-11-27T22:45:26.444+00:00",
+  "latency_seconds": 1.757,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:45:26.444+00:00",
+    "received_utc": "2026-11-27T22:45:28.202+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.757,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c5a18186-ad52-4647-b314-04d13cc495a1",
+   "object": "chat.completion",
+   "created": 1795819526,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“my country”指代不清、“着力打通制约供需适配和要素流动的堵点”完全缺失、“喜获‘十八连丰’”处理不当等，严重影响源文信息的准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不准确（如“my country”应为“China”或“Our country”），句式结构混乱导致歧义，部分短语被生硬直译（如“Eighteen Lianfeng”），整体准确性和可读性较差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化特色表达如“十八连丰”未作解释性翻译，目标读者难以理解；“my country”不符合正式语境，整体文化适应性和可读性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配正式报告文体，术语翻译不统一（如“碳达峰碳中和”译法生硬），复杂语境要素处理不一致，缺乏必要的背景信息补充，专业性和语境适配性较差。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1006,
+    "completion_tokens": 293,
+    "total_tokens": 1299,
+    "prompt_tokens_details": {
+     "cached_tokens": 768
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“my country”指代不清、“着力打通制约供需适配和要素流动的堵点”完全缺失、“喜获‘十八连丰’”处理不当等，严重影响源文信息的准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不准确（如“my country”应为“China”或“Our country”），句式结构混乱导致歧义，部分短语被生硬直译（如“Eighteen Lianfeng”），整体准确性和可读性较差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化特色表达如“十八连丰”未作解释性翻译，目标读者难以理解；“my country”不符合正式语境，整体文化适应性和可读性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配正式报告文体，术语翻译不统一（如“碳达峰碳中和”译法生硬），复杂语境要素处理不一致，缺乏必要的背景信息补充，专业性和语境适配性较差。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“my country”指代不清、“着力打通制约供需适配和要素流动的堵点”完全缺失、“喜获‘十八连丰’”处理不当等，严重影响源文信息的准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不准确（如“my country”应为“China”或“Our country”），句式结构混乱导致歧义，部分短语被生硬直译（如“Eighteen Lianfeng”），整体准确性和可读性较差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化特色表达如“十八连丰”未作解释性翻译，目标读者难以理解；“my country”不符合正式语境，整体文化适应性和可读性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配正式报告文体，术语翻译不统一（如“碳达峰碳中和”译法生硬），复杂语境要素处理不一致，缺乏必要的背景信息补充，专业性和语境适配性较差。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142536,
+ "api_key_env_var": "LLM_API_KEY"
+}

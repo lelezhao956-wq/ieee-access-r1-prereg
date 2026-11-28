@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0631",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ff4c8cc88a8032a2e6d7d48ab0acd7f14bdf735f6478fb111ef02547f1f77d6b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6a37f7d69da49ca0fdae41931be89e6d3917f897eec39818ce256e9a3fc776ad",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:20.579+00:00",
+  "response_received_utc": "2026-11-27T21:34:22.394+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:20.579+00:00",
+  "latency_seconds": 1.815,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:20.579+00:00",
+    "received_utc": "2026-11-27T21:34:22.394+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.815,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5ab504db-8fb5-41ca-9fbd-e1565677ec54",
+   "object": "chat.completion",
+   "created": 1795815260,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但将'a recent purchased book'译为'最近购买的一本书'添加了'一本'，略微偏离原文泛指含义，且未明确体现'from #PRS_ORG#'的归属关系。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"整体任务类型识别正确，但'prompt_routing'维度未在评估标准中定义，此处以通用翻译任务适配性代替，译文基本符合直译要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合中文表达习惯，术语如'e阅读器'处理得当，未涉及明显文化冲突，但'电子邮件传输'略显正式，可更口语化。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配技术说明语境，术语'同步'、'下载'使用准确，但'电脑或电子邮件传输是不必要的'稍显生硬，可调整为'无需通过电脑或电子邮件传输'更自然。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 275,
+    "total_tokens": 897,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但将'a recent purchased book'译为'最近购买的一本书'添加了'一本'，略微偏离原文泛指含义，且未明确体现'from #PRS_ORG#'的归属关系。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"整体任务类型识别正确，但'prompt_routing'维度未在评估标准中定义，此处以通用翻译任务适配性代替，译文基本符合直译要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合中文表达习惯，术语如'e阅读器'处理得当，未涉及明显文化冲突，但'电子邮件传输'略显正式，可更口语化。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配技术说明语境，术语'同步'、'下载'使用准确，但'电脑或电子邮件传输是不必要的'稍显生硬，可调整为'无需通过电脑或电子邮件传输'更自然。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但将'a recent purchased book'译为'最近购买的一本书'添加了'一本'，略微偏离原文泛指含义，且未明确体现'from #PRS_ORG#'的归属关系。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"整体任务类型识别正确，但'prompt_routing'维度未在评估标准中定义，此处以通用翻译任务适配性代替，译文基本符合直译要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合中文表达习惯，术语如'e阅读器'处理得当，未涉及明显文化冲突，但'电子邮件传输'略显正式，可更口语化。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配技术说明语境，术语'同步'、'下载'使用准确，但'电脑或电子邮件传输是不必要的'稍显生硬，可调整为'无需通过电脑或电子邮件传输'更自然。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134568,
+ "api_key_env_var": "LLM_API_KEY"
+}

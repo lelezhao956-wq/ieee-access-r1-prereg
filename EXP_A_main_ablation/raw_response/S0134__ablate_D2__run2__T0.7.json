@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0134",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "79ff63448ddb591e5a774aaaa15de8d0f8051d5a91fd7614c7f8600f1ecdf715"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "56aca636e7ed184f516618b7771f10624bc0f24bde6e3442a9533c540e2c574b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:54.275+00:00",
+  "response_received_utc": "2026-11-27T22:08:55.714+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:54.275+00:00",
+  "latency_seconds": 1.439,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:54.275+00:00",
+    "received_utc": "2026-11-27T22:08:55.714+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.439,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5544d945-1a3d-486e-b6ae-dca10c5cb861",
+   "object": "chat.completion",
+   "created": 1795817334,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'agent'误译为'特工'（应为'代理人/中介'），且'was visible to me'译为'我看不到'丢失了被动观察的语义，但核心信息基本传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未显式处理提示路由相关要素，但无冲突。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'特工'一词在中文中通常指间谍或特工人员，与租车代理人的语境不符，文化映射不当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"在租车语境下，'agent'应译为'代理人'或'工作人员'，译文使用'特工'严重偏离专业语境。\"\n  },\n  \"overall_score\": 2.4\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 225,
+    "total_tokens": 773,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'agent'误译为'特工'（应为'代理人/中介'），且'was visible to me'译为'我看不到'丢失了被动观察的语义，但核心信息基本传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未显式处理提示路由相关要素，但无冲突。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'特工'一词在中文中通常指间谍或特工人员，与租车代理人的语境不符，文化映射不当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"在租车语境下，'agent'应译为'代理人'或'工作人员'，译文使用'特工'严重偏离专业语境。\"\n  },\n  \"overall_score\": 2.4\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'agent'误译为'特工'（应为'代理人/中介'），且'was visible to me'译为'我看不到'丢失了被动观察的语义，但核心信息基本传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未显式处理提示路由相关要素，但无冲突。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'特工'一词在中文中通常指间谍或特工人员，与租车代理人的语境不符，文化映射不当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"在租车语境下，'agent'应译为'代理人'或'工作人员'，译文使用'特工'严重偏离专业语境。\"\n  },\n  \"overall_score\": 2.4\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00107168,
+ "api_key_env_var": "LLM_API_KEY"
+}

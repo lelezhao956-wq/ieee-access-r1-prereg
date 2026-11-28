@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1001",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4146b7006b2c8157761a9c7ddba69c94b32f171bb05357320ee5fcfa159debaa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3eff4affdd9eaee527bba693e97f5a5647fe85ce135947d49f00c3f662674284",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:55.968+00:00",
+  "response_received_utc": "2026-11-27T22:47:57.806+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:55.968+00:00",
+  "latency_seconds": 1.837,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:55.968+00:00",
+    "received_utc": "2026-11-27T22:47:57.806+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.837,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "234a40f6-2dd8-4dad-97b1-7a849ddc3795",
+   "object": "chat.completion",
+   "created": 1795819676,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation misinterprets key terms: '冲榜热搜' rendered as 'improve the search' instead of ranking on trending searches, '盘踞热搜榜单' as 'takes the top spot' instead of occupying the list, and '集体撤离' as '瞰 collectively' (a garbled error) rather than collective withdrawal, significantly distorting meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation attempts to follow the source's parallel structure with bracketed labels, but the garbled '瞰' and inconsistent phrasing (e.g., 'Solid Peak' vs 'Jawtooth' vs 'Cliff' without 'means' for the last) disrupt the intended parallelism.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"Terms like '热搜' (trending searches) and '冲榜' (chart climbing) are not accurately conveyed, and 'heating its list' is an awkward literal translation that fails to capture the Chinese internet culture concept of artificially boosting topic heat.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation misses the context of trending topic manipulation: 'improve the search' is vague, 'takes the top spot' misrepresents '盘踞' (occupying persistently), and '瞰 collectively' is a nonsensical insertion that breaks coherence.\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 830,
+    "completion_tokens": 328,
+    "total_tokens": 1158,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 830
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation misinterprets key terms: '冲榜热搜' rendered as 'improve the search' instead of ranking on trending searches, '盘踞热搜榜单' as 'takes the top spot' instead of occupying the list, and '集体撤离' as '瞰 collectively' (a garbled error) rather than collective withdrawal, significantly distorting meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation attempts to follow the source's parallel structure with bracketed labels, but the garbled '瞰' and inconsistent phrasing (e.g., 'Solid Peak' vs 'Jawtooth' vs 'Cliff' without 'means' for the last) disrupt the intended parallelism.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"Terms like '热搜' (trending searches) and '冲榜' (chart climbing) are not accurately conveyed, and 'heating its list' is an awkward literal translation that fails to capture the Chinese internet culture concept of artificially boosting topic heat.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation misses the context of trending topic manipulation: 'improve the search' is vague, 'takes the top spot' misrepresents '盘踞' (occupying persistently), and '瞰 collectively' is a nonsensical insertion that breaks coherence.\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation misinterprets key terms: '冲榜热搜' rendered as 'improve the search' instead of ranking on trending searches, '盘踞热搜榜单' as 'takes the top spot' instead of occupying the list, and '集体撤离' as '瞰 collectively' (a garbled error) rather than collective withdrawal, significantly distorting meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation attempts to follow the source's parallel structure with bracketed labels, but the garbled '瞰' and inconsistent phrasing (e.g., 'Solid Peak' vs 'Jawtooth' vs 'Cliff' without 'means' for the last) disrupt the intended parallelism.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"Terms like '热搜' (trending searches) and '冲榜' (chart climbing) are not accurately conveyed, and 'heating its list' is an awkward literal translation that fails to capture the Chinese internet culture concept of artificially boosting topic heat.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation misses the context of trending topic manipulation: 'improve the search' is vague, 'takes the top spot' misrepresents '盘踞' (occupying persistently), and '瞰 collectively' is a nonsensical insertion that breaks coherence.\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002142,
+ "api_key_env_var": "LLM_API_KEY"
+}

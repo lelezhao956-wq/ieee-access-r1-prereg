@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1177",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4016df46125bb80405a882c4d467f10fe011fb009ce3bf72950d33849b1b5cae"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8f2fdf087ebccbac85e3d82974b4716b117a0351ee05fddf2e1fc58f2eea2fee",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:36.156+00:00",
+  "response_received_utc": "2026-11-27T22:40:38.463+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:36.156+00:00",
+  "latency_seconds": 2.307,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:36.156+00:00",
+    "received_utc": "2026-11-27T22:40:38.463+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.307,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f4bf91e2-fcdc-48fd-a7d7-0b9f699b9b3f",
+   "object": "chat.completion",
+   "created": 1795819236,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'接不到就不要接了'（指电话接不通就不要再打）误译为'Don't pick it up if you can't pick it up'，完全丢失'接不到'（无法接通）和'不要接了'（停止尝试接听/拨打）的语义，且'pick it up'一词多义处理错误，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"用户指定了语义归因、文化映射、语境锚定三个评估维度，但JSON输出中出现了未定义的'prompt_routing'字段，且缺少'contextual_grounding'字段，未遵循指令结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未识别源文口语化表达的文化语境，直译'pick it up'在目标文化中无法传达'接电话'的习语含义，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配日常对话语境，'接不到'与'接'的语境关联被割裂，且未提供任何背景信息帮助理解源文意图。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 289,
+    "total_tokens": 823,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 534
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'接不到就不要接了'（指电话接不通就不要再打）误译为'Don't pick it up if you can't pick it up'，完全丢失'接不到'（无法接通）和'不要接了'（停止尝试接听/拨打）的语义，且'pick it up'一词多义处理错误，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"用户指定了语义归因、文化映射、语境锚定三个评估维度，但JSON输出中出现了未定义的'prompt_routing'字段，且缺少'contextual_grounding'字段，未遵循指令结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未识别源文口语化表达的文化语境，直译'pick it up'在目标文化中无法传达'接电话'的习语含义，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配日常对话语境，'接不到'与'接'的语境关联被割裂，且未提供任何背景信息帮助理解源文意图。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'接不到就不要接了'（指电话接不通就不要再打）误译为'Don't pick it up if you can't pick it up'，完全丢失'接不到'（无法接通）和'不要接了'（停止尝试接听/拨打）的语义，且'pick it up'一词多义处理错误，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"用户指定了语义归因、文化映射、语境锚定三个评估维度，但JSON输出中出现了未定义的'prompt_routing'字段，且缺少'contextual_grounding'字段，未遵循指令结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未识别源文口语化表达的文化语境，直译'pick it up'在目标文化中无法传达'接电话'的习语含义，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配日常对话语境，'接不到'与'接'的语境关联被割裂，且未提供任何背景信息帮助理解源文意图。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169,
+ "api_key_env_var": "LLM_API_KEY"
+}

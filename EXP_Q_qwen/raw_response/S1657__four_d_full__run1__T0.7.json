@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1657",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d78af920d7ac7f083fb21f7fff1b5a66dea5ae5b1d1a4372b5f8e9f204866473"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e90fa9a61d68c77f0f1a1faf58ec433ac6c43e4c9f570ff72d5d4de02749c0ed",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:45.518+00:00",
+  "response_received_utc": "2026-11-27T22:05:55.990+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:45.518+00:00",
+  "latency_seconds": 10.472,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:45.518+00:00",
+    "received_utc": "2026-11-27T22:05:55.990+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.472,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘开始到结束为止的几天内’被误译为‘starting within a few days until the end of 24 hours’，时间逻辑混乱）、关键误译（‘卫生巾’译作‘toilet towel’属完全错误，‘卫生棉条’漏译且‘sanitary cotton pad’实指棉垫而非棉条）、语法结构导致歧义（主谓缺失、无主句‘can only be done...’不知主语），且未传达源文强调的失控性、持续性与被动应对的沉重语感。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面主干残缺、动词时态与语态混乱；准确性上关键术语全错、时间关系颠倒；整体一致性彻底失效，段落结构无法对应源文因果与递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘toilet towel’是文化灾难性误译，西方读者会联想到厕纸而非经期用品，暴露对目标文化卫生用品术语体系（pad/tampon/liner）的完全无知；未做任何跨文化适配，反而因错误词汇引发污名化联想，违背英语健康传播的准确、尊重规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不满足医疗健康文本的专业语境要求：术语失准、描述失实、缺乏临床严谨性（如‘24小时流血’被曲解为‘end of 24 hours’），且未适配英语患者教育材料应有的清晰、共情与去污名化语言风格。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817146,
+   "id": "chatcmpl-6405eb1a-061b-9bc8-bb85-6bfab0003707",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 395,
+    "prompt_tokens": 757,
+    "total_tokens": 1152
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘开始到结束为止的几天内’被误译为‘starting within a few days until the end of 24 hours’，时间逻辑混乱）、关键误译（‘卫生巾’译作‘toilet towel’属完全错误，‘卫生棉条’漏译且‘sanitary cotton pad’实指棉垫而非棉条）、语法结构导致歧义（主谓缺失、无主句‘can only be done...’不知主语），且未传达源文强调的失控性、持续性与被动应对的沉重语感。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面主干残缺、动词时态与语态混乱；准确性上关键术语全错、时间关系颠倒；整体一致性彻底失效，段落结构无法对应源文因果与递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘toilet towel’是文化灾难性误译，西方读者会联想到厕纸而非经期用品，暴露对目标文化卫生用品术语体系（pad/tampon/liner）的完全无知；未做任何跨文化适配，反而因错误词汇引发污名化联想，违背英语健康传播的准确、尊重规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不满足医疗健康文本的专业语境要求：术语失准、描述失实、缺乏临床严谨性（如‘24小时流血’被曲解为‘end of 24 hours’），且未适配英语患者教育材料应有的清晰、共情与去污名化语言风格。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘开始到结束为止的几天内’被误译为‘starting within a few days until the end of 24 hours’，时间逻辑混乱）、关键误译（‘卫生巾’译作‘toilet towel’属完全错误，‘卫生棉条’漏译且‘sanitary cotton pad’实指棉垫而非棉条）、语法结构导致歧义（主谓缺失、无主句‘can only be done...’不知主语），且未传达源文强调的失控性、持续性与被动应对的沉重语感。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面主干残缺、动词时态与语态混乱；准确性上关键术语全错、时间关系颠倒；整体一致性彻底失效，段落结构无法对应源文因果与递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘toilet towel’是文化灾难性误译，西方读者会联想到厕纸而非经期用品，暴露对目标文化卫生用品术语体系（pad/tampon/liner）的完全无知；未做任何跨文化适配，反而因错误词汇引发污名化联想，违背英语健康传播的准确、尊重规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不满足医疗健康文本的专业语境要求：术语失准、描述失实、缺乏临床严谨性（如‘24小时流血’被曲解为‘end of 24 hours’），且未适配英语患者教育材料应有的清晰、共情与去污名化语言风格。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013956,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

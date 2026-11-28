@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0159",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1b50324feab06b117b1426ccbf19793af37471e3adda0d1159f0d1e8597f06be"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "154dce08453a0a4dd8553d4e6632450945ca82487bbc5e7ab0f9ca0d7e04e99c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:04.029+00:00",
+  "response_received_utc": "2026-11-27T21:37:13.866+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:04.029+00:00",
+  "latency_seconds": 9.837,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:04.029+00:00",
+    "received_utc": "2026-11-27T21:37:13.866+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.837,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了时间点和动作，但‘he try to deliver this order until 12:52’误译为‘他试图把这个订单送到12:52’，混淆了‘尝试投递’与‘投递持续到12:52’；原文意为骑手在12:39到达、并持续尝试投递直至12:52（未明确是否成功），而译文暗示投递行为本身延续至该时刻，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰、主谓宾完整，符合中文表达习惯；虽有动词时态处理不当（‘try’未体现过去时），但整体句式转换合理，信息要素（时间、主体、动作）均被路由到对应位置，无关键信息遗漏或错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘rider’译为‘骑手’准确契合中国本地生活服务场景（如美团、饿了么），‘your location’译为‘你的位置’自然贴合移动端用户界面语境，无文化冗余或错位，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现原文隐含的运营/客服语境（如系统日志提示、问题排查场景），‘As I can see here’直译为‘正如我在这里看到的’略显生硬，实际应译为‘系统显示’或‘记录显示’更符合客服对话的客观性与专业性。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815425,
+   "id": "chatcmpl-075537ff-a0b7-9d97-bca7-23185e8902c0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 387,
+    "prompt_tokens": 712,
+    "total_tokens": 1099
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了时间点和动作，但‘he try to deliver this order until 12:52’误译为‘他试图把这个订单送到12:52’，混淆了‘尝试投递’与‘投递持续到12:52’；原文意为骑手在12:39到达、并持续尝试投递直至12:52（未明确是否成功），而译文暗示投递行为本身延续至该时刻，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰、主谓宾完整，符合中文表达习惯；虽有动词时态处理不当（‘try’未体现过去时），但整体句式转换合理，信息要素（时间、主体、动作）均被路由到对应位置，无关键信息遗漏或错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘rider’译为‘骑手’准确契合中国本地生活服务场景（如美团、饿了么），‘your location’译为‘你的位置’自然贴合移动端用户界面语境，无文化冗余或错位，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现原文隐含的运营/客服语境（如系统日志提示、问题排查场景），‘As I can see here’直译为‘正如我在这里看到的’略显生硬，实际应译为‘系统显示’或‘记录显示’更符合客服对话的客观性与专业性。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了时间点和动作，但‘he try to deliver this order until 12:52’误译为‘他试图把这个订单送到12:52’，混淆了‘尝试投递’与‘投递持续到12:52’；原文意为骑手在12:39到达、并持续尝试投递直至12:52（未明确是否成功），而译文暗示投递行为本身延续至该时刻，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰、主谓宾完整，符合中文表达习惯；虽有动词时态处理不当（‘try’未体现过去时），但整体句式转换合理，信息要素（时间、主体、动作）均被路由到对应位置，无关键信息遗漏或错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘rider’译为‘骑手’准确契合中国本地生活服务场景（如美团、饿了么），‘your location’译为‘你的位置’自然贴合移动端用户界面语境，无文化冗余或错位，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现原文隐含的运营/客服语境（如系统日志提示、问题排查场景），‘As I can see here’直译为‘正如我在这里看到的’略显生硬，实际应译为‘系统显示’或‘记录显示’更符合客服对话的客观性与专业性。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013436,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1662",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f473c0a61586b3e9d874e6481843fa85b0ca79d000aac9441b2adbd0e629fa4e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "425573b5ad438b3186d31749c486ab65b3dac9c8f12cde46f7c479ae3fd163a0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:03.618+00:00",
+  "response_received_utc": "2026-11-27T22:44:05.605+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:03.618+00:00",
+  "latency_seconds": 1.986,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:03.618+00:00",
+    "received_utc": "2026-11-27T22:44:05.605+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.986,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d5a5ae95-27b8-4ce4-9701-ac30d0b58818",
+   "object": "chat.completion",
+   "created": 1795819443,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将疑问句'Is it the same rider delivering to me?'误译为'Did the same rider give it to me?!'，添加了原文没有的感叹语气，且'give it to me'与'送'的语义不符。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文是询问配送骑手是否相同的疑问句，译文变成带感叹号的过去时反问，语用意图从询问变为惊讶质疑，路由完全偏离。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"配送场景在中英文化中无显著差异，但译文'give it to me'未体现'送'的配送含义，文化映射基本可接受但不够准确。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文添加了原文没有的感叹号和过去时，脱离了源文作为普通询问的语境，'give it to me'也未锚定'配送'这一语境。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 239,
+    "total_tokens": 869,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 630
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将疑问句'Is it the same rider delivering to me?'误译为'Did the same rider give it to me?!'，添加了原文没有的感叹语气，且'give it to me'与'送'的语义不符。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文是询问配送骑手是否相同的疑问句，译文变成带感叹号的过去时反问，语用意图从询问变为惊讶质疑，路由完全偏离。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"配送场景在中英文化中无显著差异，但译文'give it to me'未体现'送'的配送含义，文化映射基本可接受但不够准确。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文添加了原文没有的感叹号和过去时，脱离了源文作为普通询问的语境，'give it to me'也未锚定'配送'这一语境。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将疑问句'Is it the same rider delivering to me?'误译为'Did the same rider give it to me?!'，添加了原文没有的感叹语气，且'give it to me'与'送'的语义不符。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文是询问配送骑手是否相同的疑问句，译文变成带感叹号的过去时反问，语用意图从询问变为惊讶质疑，路由完全偏离。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"配送场景在中英文化中无显著差异，但译文'give it to me'未体现'送'的配送含义，文化映射基本可接受但不够准确。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文添加了原文没有的感叹号和过去时，脱离了源文作为普通询问的语境，'give it to me'也未锚定'配送'这一语境。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001586,
+ "api_key_env_var": "LLM_API_KEY"
+}

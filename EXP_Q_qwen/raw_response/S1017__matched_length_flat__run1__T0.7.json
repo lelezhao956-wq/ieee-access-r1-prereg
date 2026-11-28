@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1017",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3f7211aa36008b548c4baa488cf7168f3405c799449552d879a5920bcc243d34"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b1ebfaca53cf06289cfb980fa9a783d1d03477e63ea7c088086307adfad9da05",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:51.269+00:00",
+  "response_received_utc": "2026-11-27T21:30:02.112+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:51.269+00:00",
+  "latency_seconds": 10.843,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:51.269+00:00",
+    "received_utc": "2026-11-27T21:30:02.112+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.843,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义偏差与错误，如'clean in nature'误译'性平'，'in continuity with...channels'曲解'归...经'，'tonifying your qi'语法错误且不专业，'yin deficiency is not strong'完全颠倒'阴虚火旺'本意，功效与适应症表述混乱、逻辑断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的信息结构：将'作用'机械拆解为'function'而非中医语境下的'properties and therapeutic effects'，功效罗列冗长无层次，病症翻译缺失关键病理机制（如'肺燥干咳'译为'dryness in the lung'而非'dry-heat cough due to lung dryness'），未体现中医理法方药逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"核心中医概念严重失真：'归肺、胃、肾经'被译为毫无中医依据的'in continuity with...channels'；'阴虚火旺'错译为'yin deficiency is not strong'，且将'参茸等温热滋补'误解为'ginseng and other heat-boosting nourishing'，丧失寒热温凉药性维度与辨证施治文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中医临床语境：未采用国际通用中医英语术语标准（如WHO ICD-11或Bensky《Chinese Herbal Medicine Materia Medica》），'moistening lung'等短语缺乏动宾逻辑，'refreshing, beautifying the skin'等表述庸俗化中医功效，且未区分药性、功效、主治、适用人群等不同语境层级。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814992,
+   "id": "chatcmpl-fd19047a-cace-9fe9-abe3-e863b6165b41",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 428,
+    "prompt_tokens": 917,
+    "total_tokens": 1345
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义偏差与错误，如'clean in nature'误译'性平'，'in continuity with...channels'曲解'归...经'，'tonifying your qi'语法错误且不专业，'yin deficiency is not strong'完全颠倒'阴虚火旺'本意，功效与适应症表述混乱、逻辑断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的信息结构：将'作用'机械拆解为'function'而非中医语境下的'properties and therapeutic effects'，功效罗列冗长无层次，病症翻译缺失关键病理机制（如'肺燥干咳'译为'dryness in the lung'而非'dry-heat cough due to lung dryness'），未体现中医理法方药逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"核心中医概念严重失真：'归肺、胃、肾经'被译为毫无中医依据的'in continuity with...channels'；'阴虚火旺'错译为'yin deficiency is not strong'，且将'参茸等温热滋补'误解为'ginseng and other heat-boosting nourishing'，丧失寒热温凉药性维度与辨证施治文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中医临床语境：未采用国际通用中医英语术语标准（如WHO ICD-11或Bensky《Chinese Herbal Medicine Materia Medica》），'moistening lung'等短语缺乏动宾逻辑，'refreshing, beautifying the skin'等表述庸俗化中医功效，且未区分药性、功效、主治、适用人群等不同语境层级。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义偏差与错误，如'clean in nature'误译'性平'，'in continuity with...channels'曲解'归...经'，'tonifying your qi'语法错误且不专业，'yin deficiency is not strong'完全颠倒'阴虚火旺'本意，功效与适应症表述混乱、逻辑断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的信息结构：将'作用'机械拆解为'function'而非中医语境下的'properties and therapeutic effects'，功效罗列冗长无层次，病症翻译缺失关键病理机制（如'肺燥干咳'译为'dryness in the lung'而非'dry-heat cough due to lung dryness'），未体现中医理法方药逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"核心中医概念严重失真：'归肺、胃、肾经'被译为毫无中医依据的'in continuity with...channels'；'阴虚火旺'错译为'yin deficiency is not strong'，且将'参茸等温热滋补'误解为'ginseng and other heat-boosting nourishing'，丧失寒热温凉药性维度与辨证施治文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中医临床语境：未采用国际通用中医英语术语标准（如WHO ICD-11或Bensky《Chinese Herbal Medicine Materia Medica》），'moistening lung'等短语缺乏动宾逻辑，'refreshing, beautifying the skin'等表述庸俗化中医功效，且未区分药性、功效、主治、适用人群等不同语境层级。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015896,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1334",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "477aa62ef29f1ec4c1cf98f79f7a51db41153c4665d2ad2bfbc36ea1ef31365e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e906cd4d455c8d39f53c7c19f047594533d587bcbc216493aaced00183d6628a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:09.909+00:00",
+  "response_received_utc": "2026-11-27T21:46:11.845+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:09.909+00:00",
+  "latency_seconds": 1.936,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:09.909+00:00",
+    "received_utc": "2026-11-27T21:46:11.845+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.936,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5fa371b4-0277-428b-b558-9602eed08b86",
+   "object": "chat.completion",
+   "created": 1795815970,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处语义误译：'买笔记本觉得还行'被曲解为'It's really good to buy a notebook'，'屁股'误译为'ass'（应为底部/背面），'比想象中要好看'被译为'better than imagined'丢失了'好看'的具体含义，'整体都比期待值高出很多'译成'whole is much higher than the expected value'语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'笔记本'未明确为笔记本电脑，'屁股'直译为'ass'不恰当，'性价比很高'译为'cost-effective'尚可但整体结构松散，未按步骤有效组织评估。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'屁股'直译为'ass'在英语文化中显得粗俗且不准确，'女生也挺适合的'译为'girls are also very suitable'生硬且不符合英语表达习惯，未做跨文化适应调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配产品评测语境，'笔记本'未明确为笔记本电脑，'做设计'的领域背景未体现，译文语言风格不自然，缺乏帮助读者理解的背景信息。\"}, \"overall_score\": 1.8}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 738,
+    "completion_tokens": 297,
+    "total_tokens": 1035,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 482
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处语义误译：'买笔记本觉得还行'被曲解为'It's really good to buy a notebook'，'屁股'误译为'ass'（应为底部/背面），'比想象中要好看'被译为'better than imagined'丢失了'好看'的具体含义，'整体都比期待值高出很多'译成'whole is much higher than the expected value'语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'笔记本'未明确为笔记本电脑，'屁股'直译为'ass'不恰当，'性价比很高'译为'cost-effective'尚可但整体结构松散，未按步骤有效组织评估。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'屁股'直译为'ass'在英语文化中显得粗俗且不准确，'女生也挺适合的'译为'girls are also very suitable'生硬且不符合英语表达习惯，未做跨文化适应调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配产品评测语境，'笔记本'未明确为笔记本电脑，'做设计'的领域背景未体现，译文语言风格不自然，缺乏帮助读者理解的背景信息。\"}, \"overall_score\": 1.8}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处语义误译：'买笔记本觉得还行'被曲解为'It's really good to buy a notebook'，'屁股'误译为'ass'（应为底部/背面），'比想象中要好看'被译为'better than imagined'丢失了'好看'的具体含义，'整体都比期待值高出很多'译成'whole is much higher than the expected value'语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'笔记本'未明确为笔记本电脑，'屁股'直译为'ass'不恰当，'性价比很高'译为'cost-effective'尚可但整体结构松散，未按步骤有效组织评估。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'屁股'直译为'ass'在英语文化中显得粗俗且不准确，'女生也挺适合的'译为'girls are also very suitable'生硬且不符合英语表达习惯，未做跨文化适应调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配产品评测语境，'笔记本'未明确为笔记本电脑，'做设计'的领域背景未体现，译文语言风格不自然，缺乏帮助读者理解的背景信息。\"}, \"overall_score\": 1.8}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00167512,
+ "api_key_env_var": "LLM_API_KEY"
+}

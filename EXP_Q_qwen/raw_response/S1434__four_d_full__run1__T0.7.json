@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1434",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f735a59ff629b2af02d653e47e060a96163522924190b0240c8cfddb9bc883e8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "215abba0db281fb451ad5097bc50e24324f10ebcf438abb27191b57263005238",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:47.223+00:00",
+  "response_received_utc": "2026-11-27T21:40:01.966+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:47.223+00:00",
+  "latency_seconds": 14.744,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:47.223+00:00",
+    "received_utc": "2026-11-27T21:40:01.966+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.744,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'名称“文艺”'被直译为 'named \\\"literature and art\\\"'，完全曲解为字面命名，实则源文用引号表示反讽/修辞，指技术手段冠以‘文艺’之名（如‘文艺范儿’‘文艺风’），强调其表面高雅、实则空泛的修辞包装；'情怀满满'译为 'full of feelings' 过于笼统，丢失‘人文情怀’‘理想主义情调’的文化语义；'信息化运用得当'结构错乱，将名词化动词短语 '信息化'（informationization）误作主语，导致逻辑主谓断裂，且 'practically and effectively' 修饰对象不明，未能体现‘实用、有效’是结果而非方式。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失败：'文艺'未识别为文化负载词而需意译+注释（如 'aesthetic pretension' 或 'cultural veneer'）；'情怀满满'应译为 'replete with nostalgic or humanistic sentiment' 而非字面；语法层面主谓宾混乱（'the informationization is used...' 主语抽象化错误），句式强行并列导致逻辑断裂，段落结构完全无法复现源文‘不仅…而且…’的递进强调关系。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文彻底忽略中文语境中‘文艺’作为网络流行语的反讽语用功能（指刻意标榜小众、怀旧、非功利的审美姿态），以及‘情怀’在当代中国话语中特指对理想化价值的情感投射（如青春、故乡、匠心等），直译 'literature and art' 和 'feelings' 将文化符号降格为普通词汇，未做任何目标文化适配，违背英语读者对类似修辞的认知惯例（如英语中对应表达应为 'aesthetic posturing' 或 'nostalgia-washing'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配政策/传播类文本的专业语境（源文明显出自政府报告或媒体评论），缺乏对‘新技术手段’实际所指（如AI应用、数字化平台）的领域锚定；语言风格僵硬直译，不符合英文专业文本常用简洁有力的动名词结构（如 'new tech solutions boast aesthetic branding while delivering practical, effective outcomes'）；未提供任何语境线索帮助英语读者理解该批评性话语的修辞意图。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815588,
+   "id": "chatcmpl-a80e5dc2-f0ab-9a23-a5dc-9a440acfe9ae",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 608,
+    "prompt_tokens": 733,
+    "total_tokens": 1341
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'名称“文艺”'被直译为 'named \\\"literature and art\\\"'，完全曲解为字面命名，实则源文用引号表示反讽/修辞，指技术手段冠以‘文艺’之名（如‘文艺范儿’‘文艺风’），强调其表面高雅、实则空泛的修辞包装；'情怀满满'译为 'full of feelings' 过于笼统，丢失‘人文情怀’‘理想主义情调’的文化语义；'信息化运用得当'结构错乱，将名词化动词短语 '信息化'（informationization）误作主语，导致逻辑主谓断裂，且 'practically and effectively' 修饰对象不明，未能体现‘实用、有效’是结果而非方式。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失败：'文艺'未识别为文化负载词而需意译+注释（如 'aesthetic pretension' 或 'cultural veneer'）；'情怀满满'应译为 'replete with nostalgic or humanistic sentiment' 而非字面；语法层面主谓宾混乱（'the informationization is used...' 主语抽象化错误），句式强行并列导致逻辑断裂，段落结构完全无法复现源文‘不仅…而且…’的递进强调关系。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文彻底忽略中文语境中‘文艺’作为网络流行语的反讽语用功能（指刻意标榜小众、怀旧、非功利的审美姿态），以及‘情怀’在当代中国话语中特指对理想化价值的情感投射（如青春、故乡、匠心等），直译 'literature and art' 和 'feelings' 将文化符号降格为普通词汇，未做任何目标文化适配，违背英语读者对类似修辞的认知惯例（如英语中对应表达应为 'aesthetic posturing' 或 'nostalgia-washing'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配政策/传播类文本的专业语境（源文明显出自政府报告或媒体评论），缺乏对‘新技术手段’实际所指（如AI应用、数字化平台）的领域锚定；语言风格僵硬直译，不符合英文专业文本常用简洁有力的动名词结构（如 'new tech solutions boast aesthetic branding while delivering practical, effective outcomes'）；未提供任何语境线索帮助英语读者理解该批评性话语的修辞意图。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'名称“文艺”'被直译为 'named \\\"literature and art\\\"'，完全曲解为字面命名，实则源文用引号表示反讽/修辞，指技术手段冠以‘文艺’之名（如‘文艺范儿’‘文艺风’），强调其表面高雅、实则空泛的修辞包装；'情怀满满'译为 'full of feelings' 过于笼统，丢失‘人文情怀’‘理想主义情调’的文化语义；'信息化运用得当'结构错乱，将名词化动词短语 '信息化'（informationization）误作主语，导致逻辑主谓断裂，且 'practically and effectively' 修饰对象不明，未能体现‘实用、有效’是结果而非方式。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失败：'文艺'未识别为文化负载词而需意译+注释（如 'aesthetic pretension' 或 'cultural veneer'）；'情怀满满'应译为 'replete with nostalgic or humanistic sentiment' 而非字面；语法层面主谓宾混乱（'the informationization is used...' 主语抽象化错误），句式强行并列导致逻辑断裂，段落结构完全无法复现源文‘不仅…而且…’的递进强调关系。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文彻底忽略中文语境中‘文艺’作为网络流行语的反讽语用功能（指刻意标榜小众、怀旧、非功利的审美姿态），以及‘情怀’在当代中国话语中特指对理想化价值的情感投射（如青春、故乡、匠心等），直译 'literature and art' 和 'feelings' 将文化符号降格为普通词汇，未做任何目标文化适配，违背英语读者对类似修辞的认知惯例（如英语中对应表达应为 'aesthetic posturing' 或 'nostalgia-washing'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配政策/传播类文本的专业语境（源文明显出自政府报告或媒体评论），缺乏对‘新技术手段’实际所指（如AI应用、数字化平台）的领域锚定；语言风格僵硬直译，不符合英文专业文本常用简洁有力的动名词结构（如 'new tech solutions boast aesthetic branding while delivering practical, effective outcomes'）；未提供任何语境线索帮助英语读者理解该批评性话语的修辞意图。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018024,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

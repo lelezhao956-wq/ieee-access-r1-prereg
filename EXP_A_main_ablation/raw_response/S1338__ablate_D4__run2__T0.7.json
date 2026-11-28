@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1338",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e0893c75a7f3eaaa74d0a0bd89a8f9107f29cc03caf22e046a2161d88bf58b6e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "04f996de8a7a1d0c96db8b25fd417f2813865f686dd1478d0fe46262aa176c69",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:01.832+00:00",
+  "response_received_utc": "2026-11-27T21:37:03.004+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:01.832+00:00",
+  "latency_seconds": 1.172,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:01.832+00:00",
+    "received_utc": "2026-11-27T21:37:03.004+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.172,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "36ea2fa8-7d61-451b-912d-60e217b4054e",
+   "object": "chat.completion",
+   "created": 1795815421,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文意思，但遗漏了“最”这一强调成分，且“每次”的位置使得“同一张信用卡”的强调稍弱。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语“最奇怪的是”译为“What is strange is that”丢失了最高级含义，“每次付款”译为“paid every time”基本准确，但整体强调程度略有降低。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文没有涉及需要特殊文化调整的习语或表达，直译处理符合目标文化表达规范。\"},\n  \"overall_score\": 4.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 165,
+    "total_tokens": 709,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 544
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文意思，但遗漏了“最”这一强调成分，且“每次”的位置使得“同一张信用卡”的强调稍弱。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语“最奇怪的是”译为“What is strange is that”丢失了最高级含义，“每次付款”译为“paid every time”基本准确，但整体强调程度略有降低。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文没有涉及需要特殊文化调整的习语或表达，直译处理符合目标文化表达规范。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文意思，但遗漏了“最”这一强调成分，且“每次”的位置使得“同一张信用卡”的强调稍弱。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语“最奇怪的是”译为“What is strange is that”丢失了最高级含义，“每次付款”译为“paid every time”基本准确，但整体强调程度略有降低。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文没有涉及需要特殊文化调整的习语或表达，直译处理符合目标文化表达规范。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001204,
+ "api_key_env_var": "LLM_API_KEY"
+}

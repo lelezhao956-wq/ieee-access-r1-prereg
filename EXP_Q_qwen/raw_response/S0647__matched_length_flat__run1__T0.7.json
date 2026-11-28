@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0647",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8326f41dd3844614e26f22567763c6b191b97f1e8d0bb1ce918c02e4ce79c12b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "60c1b39231fc862aa4f0595c87a72e08066d84a36b16fbe24ff7989d3aab714b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:59.554+00:00",
+  "response_received_utc": "2026-11-27T22:05:08.498+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:59.554+00:00",
+  "latency_seconds": 8.944,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:59.554+00:00",
+    "received_utc": "2026-11-27T22:05:08.498+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.944,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，'a sturdy carded envelope in the box with the frame'被误译为‘在一个坚固的卡片信封在与框架的盒子里’，语序混乱、介词结构错乱，未正确传达‘图片装在一个坚固的卡式信封内，该信封与相框一同置于盒中’这一核心语义关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文的句法主干（Pictures come in...），错误将介词短语‘in the box with the frame’处理为并列修饰关系，导致逻辑主次颠倒，信息路由失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘carded envelope’（卡式信封，即带插槽/固定卡纸的硬质信封）虽未译为行业通用术语（如‘插卡式硬质信封’），但‘卡片信封’在中文包装语境中基本可理解，未引发文化误解或不适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品包装说明的实际语境，未体现‘图片、信封、相框、盒子’之间的物理容纳与空间层级关系（图片→信封→盒子；相框同置盒中），导致用户无法据此完成开箱或组装操作。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817100,
+   "id": "chatcmpl-b898f4dc-f976-91f5-95d6-5fdf3542ddac",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 341,
+    "prompt_tokens": 678,
+    "total_tokens": 1019
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，'a sturdy carded envelope in the box with the frame'被误译为‘在一个坚固的卡片信封在与框架的盒子里’，语序混乱、介词结构错乱，未正确传达‘图片装在一个坚固的卡式信封内，该信封与相框一同置于盒中’这一核心语义关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文的句法主干（Pictures come in...），错误将介词短语‘in the box with the frame’处理为并列修饰关系，导致逻辑主次颠倒，信息路由失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘carded envelope’（卡式信封，即带插槽/固定卡纸的硬质信封）虽未译为行业通用术语（如‘插卡式硬质信封’），但‘卡片信封’在中文包装语境中基本可理解，未引发文化误解或不适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品包装说明的实际语境，未体现‘图片、信封、相框、盒子’之间的物理容纳与空间层级关系（图片→信封→盒子；相框同置盒中），导致用户无法据此完成开箱或组装操作。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，'a sturdy carded envelope in the box with the frame'被误译为‘在一个坚固的卡片信封在与框架的盒子里’，语序混乱、介词结构错乱，未正确传达‘图片装在一个坚固的卡式信封内，该信封与相框一同置于盒中’这一核心语义关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文的句法主干（Pictures come in...），错误将介词短语‘in the box with the frame’处理为并列修饰关系，导致逻辑主次颠倒，信息路由失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘carded envelope’（卡式信封，即带插槽/固定卡纸的硬质信封）虽未译为行业通用术语（如‘插卡式硬质信封’），但‘卡片信封’在中文包装语境中基本可理解，未引发文化误解或不适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品包装说明的实际语境，未体现‘图片、信封、相框、盒子’之间的物理容纳与空间层级关系（图片→信封→盒子；相框同置盒中），导致用户无法据此完成开箱或组装操作。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012244,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1386",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0e85e79146923c3ab1840f27dead0619d3eca63ee206369a03c165f1d333713b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3f60ea6268f9c73bdf1f2c4c51d99b567c66f9c92d50e0cc27a3feac7d1a769c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:21.981+00:00",
+  "response_received_utc": "2026-11-27T21:57:24.696+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:21.981+00:00",
+  "latency_seconds": 2.715,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:21.981+00:00",
+    "received_utc": "2026-11-27T21:57:24.696+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.715,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f96c2f1b-c71b-421e-9513-0f8f4674c5fa",
+   "object": "chat.completion",
+   "created": 1795816642,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键错误：'没退我款'被译为'you don't get my money back'，意为'你没收到退款'，而源文是'（对方）没退给我款'，施动者与受动者颠倒，语义严重偏离；'追究'译为'pursue it'模糊且弱化，'conversation'对应'对话'虽可但语境中更宜为'chat/thread'。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语'追究'译法不当（应为'hold you accountable'或'take action'），且核心退款责任方被误置，反馈显示语法基本通顺但准确性错误明显。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'追究'体现中文维权/问责语境，译文'pursue it'未体现问责文化内涵，但整体语气尚可理解，未造成严重文化冲突。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确锚定'退款责任在对方'这一语境，导致读者可能误以为说话者关心自己是否收到退款，上下文一致性受损。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 282,
+    "total_tokens": 949,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键错误：'没退我款'被译为'you don't get my money back'，意为'你没收到退款'，而源文是'（对方）没退给我款'，施动者与受动者颠倒，语义严重偏离；'追究'译为'pursue it'模糊且弱化，'conversation'对应'对话'虽可但语境中更宜为'chat/thread'。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语'追究'译法不当（应为'hold you accountable'或'take action'），且核心退款责任方被误置，反馈显示语法基本通顺但准确性错误明显。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'追究'体现中文维权/问责语境，译文'pursue it'未体现问责文化内涵，但整体语气尚可理解，未造成严重文化冲突。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确锚定'退款责任在对方'这一语境，导致读者可能误以为说话者关心自己是否收到退款，上下文一致性受损。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键错误：'没退我款'被译为'you don't get my money back'，意为'你没收到退款'，而源文是'（对方）没退给我款'，施动者与受动者颠倒，语义严重偏离；'追究'译为'pursue it'模糊且弱化，'conversation'对应'对话'虽可但语境中更宜为'chat/thread'。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语'追究'译法不当（应为'hold you accountable'或'take action'），且核心退款责任方被误置，反馈显示语法基本通顺但准确性错误明显。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'追究'体现中文维权/问责语境，译文'pursue it'未体现问责文化内涵，但整体语气尚可理解，未造成严重文化冲突。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确锚定'退款责任在对方'这一语境，导致读者可能误以为说话者关心自己是否收到退款，上下文一致性受损。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00129324,
+ "api_key_env_var": "LLM_API_KEY"
+}

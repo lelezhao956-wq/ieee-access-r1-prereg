@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1710",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5ca5c96cd0e5f2f404f499750fff388af1740fd265645b15916a6e0d07569b53"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e674ea42355a6a68bc643c85386de31ea3915e06c4bd33d91b1547645f11fe44",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:41.318+00:00",
+  "response_received_utc": "2026-11-27T22:25:43.210+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:41.318+00:00",
+  "latency_seconds": 1.892,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:41.318+00:00",
+    "received_utc": "2026-11-27T22:25:43.210+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.892,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9f6ec4d6-1029-44e0-9895-b69480a0c2fa",
+   "object": "chat.completion",
+   "created": 1795818341,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义偏差：将“长江船舶污染物接收、航运服务能力”译为“The pollutant reception and shipping service capabilities of Yangtze River ships”，其中“of Yangtze River ships”修饰“capabilities”导致语义变为“船舶的能力”，而源文指“服务区的能力”；“water green integrated service area”表达生硬，可能引起歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“水上绿色综合服务区”译法不够准确自然，“长江绿色航运建设”译为“construction of green shipping in the Yangtze River”基本达意但略显生硬；语法结构造成“capabilities of ships”的歧义，影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文未涉及明显文化习语，术语处理基本符合目标文化表达规范，但“water green integrated service area”的直译可能令目标读者费解，跨文化适应略有不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配航运专业领域背景，但部分表达不够专业地道，如“water green integrated service area”和“pollutant reception”可优化；整体语境一致性尚可，但未提供足够背景帮助理解“服务区”的具体功能。\"\n  },\n  \"overall_score\": 3.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 682,
+    "completion_tokens": 345,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 170
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义偏差：将“长江船舶污染物接收、航运服务能力”译为“The pollutant reception and shipping service capabilities of Yangtze River ships”，其中“of Yangtze River ships”修饰“capabilities”导致语义变为“船舶的能力”，而源文指“服务区的能力”；“water green integrated service area”表达生硬，可能引起歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“水上绿色综合服务区”译法不够准确自然，“长江绿色航运建设”译为“construction of green shipping in the Yangtze River”基本达意但略显生硬；语法结构造成“capabilities of ships”的歧义，影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文未涉及明显文化习语，术语处理基本符合目标文化表达规范，但“water green integrated service area”的直译可能令目标读者费解，跨文化适应略有不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配航运专业领域背景，但部分表达不够专业地道，如“water green integrated service area”和“pollutant reception”可优化；整体语境一致性尚可，但未提供足够背景帮助理解“服务区”的具体功能。\"\n  },\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义偏差：将“长江船舶污染物接收、航运服务能力”译为“The pollutant reception and shipping service capabilities of Yangtze River ships”，其中“of Yangtze River ships”修饰“capabilities”导致语义变为“船舶的能力”，而源文指“服务区的能力”；“water green integrated service area”表达生硬，可能引起歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“水上绿色综合服务区”译法不够准确自然，“长江绿色航运建设”译为“construction of green shipping in the Yangtze River”基本达意但略显生硬；语法结构造成“capabilities of ships”的歧义，影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文未涉及明显文化习语，术语处理基本符合目标文化表达规范，但“water green integrated service area”的直译可能令目标读者费解，跨文化适应略有不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配航运专业领域背景，但部分表达不够专业地道，如“water green integrated service area”和“pollutant reception”可优化；整体语境一致性尚可，但未提供足够背景帮助理解“服务区”的具体功能。\"\n  },\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156024,
+ "api_key_env_var": "LLM_API_KEY"
+}

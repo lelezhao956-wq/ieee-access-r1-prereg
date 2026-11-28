@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1643",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "be75f5adaffda88c0ec0cca5f6b7c40fe2eff976ce09208a66367c76f5f746f0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f2b0d4d2371de079e5e80bd7044ed697a3b97cc518162d682459312575c224f7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:48.182+00:00",
+  "response_received_utc": "2026-11-27T21:34:57.373+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:48.182+00:00",
+  "latency_seconds": 9.191,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:48.182+00:00",
+    "received_utc": "2026-11-27T21:34:57.373+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.191,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：餐单编号、初始预计送达时间（18:40）、经一次修改、当前预计送达时间（19:15），且‘改过一次后变为到现在预计’被自然转化为‘has been changed... after one change’，逻辑清晰无遗漏或扭曲。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实响应源文信息结构和焦点（时间变更+原因），但将‘餐单’直译为‘the menu’略显生硬——在餐饮物流语境中更常用‘order’而非‘menu’；若为外卖场景，‘order #NUMBER#’更符合英语母语者预期，属提示意图理解的小幅偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"时间格式（18:40/19:15）采用24小时制符合国际通用规范，无需本地化转换；‘estimated delivery’是英语外卖/物流场景标准表达，无文化不适或冗余，中英文语用习惯匹配良好。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文明确锚定在订单交付进度通知这一典型服务场景中，动词‘has been changed’体现状态更新，‘after one change’呼应‘改过一次’的事件性，时态、语态与上下文（实时通知）高度一致，信息颗粒度与用户预期完全吻合。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815289,
+   "id": "chatcmpl-994c1ef9-e8de-9d93-b748-b316ee4231e7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 357,
+    "prompt_tokens": 718,
+    "total_tokens": 1075
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：餐单编号、初始预计送达时间（18:40）、经一次修改、当前预计送达时间（19:15），且‘改过一次后变为到现在预计’被自然转化为‘has been changed... after one change’，逻辑清晰无遗漏或扭曲。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实响应源文信息结构和焦点（时间变更+原因），但将‘餐单’直译为‘the menu’略显生硬——在餐饮物流语境中更常用‘order’而非‘menu’；若为外卖场景，‘order #NUMBER#’更符合英语母语者预期，属提示意图理解的小幅偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"时间格式（18:40/19:15）采用24小时制符合国际通用规范，无需本地化转换；‘estimated delivery’是英语外卖/物流场景标准表达，无文化不适或冗余，中英文语用习惯匹配良好。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文明确锚定在订单交付进度通知这一典型服务场景中，动词‘has been changed’体现状态更新，‘after one change’呼应‘改过一次’的事件性，时态、语态与上下文（实时通知）高度一致，信息颗粒度与用户预期完全吻合。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：餐单编号、初始预计送达时间（18:40）、经一次修改、当前预计送达时间（19:15），且‘改过一次后变为到现在预计’被自然转化为‘has been changed... after one change’，逻辑清晰无遗漏或扭曲。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实响应源文信息结构和焦点（时间变更+原因），但将‘餐单’直译为‘the menu’略显生硬——在餐饮物流语境中更常用‘order’而非‘menu’；若为外卖场景，‘order #NUMBER#’更符合英语母语者预期，属提示意图理解的小幅偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"时间格式（18:40/19:15）采用24小时制符合国际通用规范，无需本地化转换；‘estimated delivery’是英语外卖/物流场景标准表达，无文化不适或冗余，中英文语用习惯匹配良好。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文明确锚定在订单交付进度通知这一典型服务场景中，动词‘has been changed’体现状态更新，‘after one change’呼应‘改过一次’的事件性，时态、语态与上下文（实时通知）高度一致，信息颗粒度与用户预期完全吻合。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012884,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1004",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dfb24fd6844bae16a754cb8b58fa54e7eecf5c7210bb5cb7b5dc1785f522388b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0085556bbb154fc604f4853591e7614bf0ce76221e16d724516e0c2690b2ad43",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:20.341+00:00",
+  "response_received_utc": "2026-11-27T21:39:22.006+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:20.341+00:00",
+  "latency_seconds": 1.665,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:20.341+00:00",
+    "received_utc": "2026-11-27T21:39:22.006+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.665,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d07885e9-e02d-4da5-bb27-486e01e845ce",
+   "object": "chat.completion",
+   "created": 1795815560,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：将“两个确立”误译为“two resolutions”，且结尾“responsibilities and responsibilities”重复错误，导致语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“两个确立”译法错误，且“grasp the guidance”表述生硬，未能准确传达源文含义；结尾重复用词造成语法和语义问题。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化语言风格，但政治术语“两个确立”的错误翻译可能误导读者，影响文化背景的准确传递。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未满足政治文献的术语准确性要求，“两个确立”误译且结尾表达混乱，缺乏必要的背景信息帮助读者理解。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 747,
+    "completion_tokens": 238,
+    "total_tokens": 985,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 747
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：将“两个确立”误译为“two resolutions”，且结尾“responsibilities and responsibilities”重复错误，导致语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“两个确立”译法错误，且“grasp the guidance”表述生硬，未能准确传达源文含义；结尾重复用词造成语法和语义问题。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化语言风格，但政治术语“两个确立”的错误翻译可能误导读者，影响文化背景的准确传递。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未满足政治文献的术语准确性要求，“两个确立”误译且结尾表达混乱，缺乏必要的背景信息帮助读者理解。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：将“两个确立”误译为“two resolutions”，且结尾“responsibilities and responsibilities”重复错误，导致语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“两个确立”译法错误，且“grasp the guidance”表述生硬，未能准确传达源文含义；结尾重复用词造成语法和语义问题。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化语言风格，但政治术语“两个确立”的错误翻译可能误导读者，影响文化背景的准确传递。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未满足政治文献的术语准确性要求，“两个确立”误译且结尾表达混乱，缺乏必要的背景信息帮助读者理解。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001699,
+ "api_key_env_var": "LLM_API_KEY"
+}

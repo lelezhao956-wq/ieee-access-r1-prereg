@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S0051",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "90814d8f26523264b20b0f86b90a29ef79c442d2845361a726cfd9d2565111e7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f5042ba8cd65498f91666b15cf0d934c72e2c1547405ea10fd5d0f4e8e178eba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:46:13.975+00:00",
+  "response_received_utc": "2026-11-27T22:46:17.241+00:00",
+  "first_request_sent_utc": "2026-11-27T22:46:13.975+00:00",
+  "latency_seconds": 3.266,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:46:13.975+00:00",
+    "received_utc": "2026-11-27T22:46:17.241+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.266,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "41df1279-f9d3-4b1a-bc48-3dc5d4e42298",
+   "object": "chat.completion",
+   "created": 1795819574,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation loses key meaning: 'at the very least' is mistranslated as '至少' (at least) instead of '最起码/退一步说'; 'put... right at the forefront' becomes '放在了最重要的位置' (placed in the most important position), losing the sense of openly foregrounding; 'bothered/deterred approximately no one' is rendered as '几乎没有人打扰/阻止过' with wrong subject-verb relation and awkward phrasing, distorting the intended meaning.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are inconsistently handled: 'morbidly obese' → '病态肥胖' is acceptable but 'excess skin' → '皮肤过多' is unnatural (should be '多余的皮肤' or '松垮的皮肤'); the sentence structure follows English too closely, producing run-on clauses and unclear logical relations in Chinese.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation fails to adapt to Chinese expressive norms: '它在我的经验中几乎没有人打扰/阻止过' is a literal calque of 'it has bothered/deterred approximately no one in my experience' and reads as unidiomatic and confusing; no cultural adjustment is made for the self-deprecating, candid tone of the source.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks natural Chinese phrasing for a personal narrative about weight loss and body image; terms like '皮肤过多' and the awkward passive-like construction do not fit the informal, reflective register of the source, and the overall flow is disrupted by literal translation.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 824,
+    "completion_tokens": 377,
+    "total_tokens": 1201,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 824
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation loses key meaning: 'at the very least' is mistranslated as '至少' (at least) instead of '最起码/退一步说'; 'put... right at the forefront' becomes '放在了最重要的位置' (placed in the most important position), losing the sense of openly foregrounding; 'bothered/deterred approximately no one' is rendered as '几乎没有人打扰/阻止过' with wrong subject-verb relation and awkward phrasing, distorting the intended meaning.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are inconsistently handled: 'morbidly obese' → '病态肥胖' is acceptable but 'excess skin' → '皮肤过多' is unnatural (should be '多余的皮肤' or '松垮的皮肤'); the sentence structure follows English too closely, producing run-on clauses and unclear logical relations in Chinese.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation fails to adapt to Chinese expressive norms: '它在我的经验中几乎没有人打扰/阻止过' is a literal calque of 'it has bothered/deterred approximately no one in my experience' and reads as unidiomatic and confusing; no cultural adjustment is made for the self-deprecating, candid tone of the source.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks natural Chinese phrasing for a personal narrative about weight loss and body image; terms like '皮肤过多' and the awkward passive-like construction do not fit the informal, reflective register of the source, and the overall flow is disrupted by literal translation.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation loses key meaning: 'at the very least' is mistranslated as '至少' (at least) instead of '最起码/退一步说'; 'put... right at the forefront' becomes '放在了最重要的位置' (placed in the most important position), losing the sense of openly foregrounding; 'bothered/deterred approximately no one' is rendered as '几乎没有人打扰/阻止过' with wrong subject-verb relation and awkward phrasing, distorting the intended meaning.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are inconsistently handled: 'morbidly obese' → '病态肥胖' is acceptable but 'excess skin' → '皮肤过多' is unnatural (should be '多余的皮肤' or '松垮的皮肤'); the sentence structure follows English too closely, producing run-on clauses and unclear logical relations in Chinese.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation fails to adapt to Chinese expressive norms: '它在我的经验中几乎没有人打扰/阻止过' is a literal calque of 'it has bothered/deterred approximately no one in my experience' and reads as unidiomatic and confusing; no cultural adjustment is made for the self-deprecating, candid tone of the source.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks natural Chinese phrasing for a personal narrative about weight loss and body image; terms like '皮肤过多' and the awkward passive-like construction do not fit the informal, reflective register of the source, and the overall flow is disrupted by literal translation.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002332,
+ "api_key_env_var": "LLM_API_KEY"
+}

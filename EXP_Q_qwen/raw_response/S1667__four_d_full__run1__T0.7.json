@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1667",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "41511b6836d42105ab9913c9e2f74e7ce8385486aa7f4ed4569ce9535c127ed4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c5bb34dd9669bf0548c8208cbb93e75ebf441352448a1b30bcb46d42ff1781bf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:01.438+00:00",
+  "response_received_utc": "2026-11-27T22:31:17.249+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:01.438+00:00",
+  "latency_seconds": 15.81,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:01.438+00:00",
+    "received_utc": "2026-11-27T22:31:17.249+00:00",
+    "http_status": 200,
+    "latency_seconds": 15.81,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义遗漏（如‘亲人遇难’隐含的悲剧性与亲属关系强度未充分传达），误译‘未曾中断的救助’为‘the assistance has not been interrupted so far’导致语法主谓不一致且时态生硬；‘人道救助呼吁’被直译为‘humanitarian appeal’虽字面可通，但未体现中文语境中该呼吁所承载的恳切、紧急与道德诉求；句末分句结构断裂，造成逻辑主语混淆（前句主语是‘I’，后句突然转为‘the assistance’）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘亲人遇难’译为‘the death of our loved ones’基本恰当但弱化了‘遇难’（implying sudden/violent/unexpected death）的语义；‘人道救助’译为‘humanitarian assistance’可接受，但未区分‘救助’在此语境中更接近‘ongoing support/sustained aid’而非一次性援助；语法层面存在严重问题：第二分句无主语、逗号粘连（comma splice）、时态与体态不协调（‘has not been interrupted’僵硬对应‘未曾中断’，未体现持续性+完成性的汉语体貌特征）；段落结构未能清晰复现源文的递进逻辑（30年总体感谢 → 聚焦1994年起持续援助）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未处理中文悼念语境中‘亲人遇难’所隐含的集体伤痛、伦理责任与长期守丧文化；‘以个人名义发出呼吁’在中文属谦抑表达，强调个体在体制缺位下的主动担当，而英文‘in my personal name’显得冗余且缺乏文化重量；目标文化（英语世界）对长达30余年的持续人道援助缺乏自然认知框架，译文未通过措辞（如‘unwavering’, ‘steadfast’, ‘for over three decades’）进行跨文化意义强化，亦未规避‘appeal’可能引发的法律/政治敏感联想（如asylum appeal），属文化适配失败\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配严肃纪念/悼念文本的正式语域：‘I would like to sincerely thank’过于口语化且主观化，应使用更庄重被动式或集体主语（e.g., ‘We extend our deepest gratitude’）；未体现该文本可能用于公开致谢信、纪念碑铭文或国际声明等高语境场景所需的高度凝练与情感克制；专业领域（人道援助、创伤叙事）术语处理粗糙，缺乏‘long-term psychosocial support’‘intergenerational solidarity’等可增强准确性的概念锚点\"},\n  \"overall_score\": 2.7\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818662,
+   "id": "chatcmpl-86556a0d-20d1-98f6-813e-7c1bf59f3273",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 652,
+    "prompt_tokens": 794,
+    "total_tokens": 1446
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义遗漏（如‘亲人遇难’隐含的悲剧性与亲属关系强度未充分传达），误译‘未曾中断的救助’为‘the assistance has not been interrupted so far’导致语法主谓不一致且时态生硬；‘人道救助呼吁’被直译为‘humanitarian appeal’虽字面可通，但未体现中文语境中该呼吁所承载的恳切、紧急与道德诉求；句末分句结构断裂，造成逻辑主语混淆（前句主语是‘I’，后句突然转为‘the assistance’）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘亲人遇难’译为‘the death of our loved ones’基本恰当但弱化了‘遇难’（implying sudden/violent/unexpected death）的语义；‘人道救助’译为‘humanitarian assistance’可接受，但未区分‘救助’在此语境中更接近‘ongoing support/sustained aid’而非一次性援助；语法层面存在严重问题：第二分句无主语、逗号粘连（comma splice）、时态与体态不协调（‘has not been interrupted’僵硬对应‘未曾中断’，未体现持续性+完成性的汉语体貌特征）；段落结构未能清晰复现源文的递进逻辑（30年总体感谢 → 聚焦1994年起持续援助）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未处理中文悼念语境中‘亲人遇难’所隐含的集体伤痛、伦理责任与长期守丧文化；‘以个人名义发出呼吁’在中文属谦抑表达，强调个体在体制缺位下的主动担当，而英文‘in my personal name’显得冗余且缺乏文化重量；目标文化（英语世界）对长达30余年的持续人道援助缺乏自然认知框架，译文未通过措辞（如‘unwavering’, ‘steadfast’, ‘for over three decades’）进行跨文化意义强化，亦未规避‘appeal’可能引发的法律/政治敏感联想（如asylum appeal），属文化适配失败\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配严肃纪念/悼念文本的正式语域：‘I would like to sincerely thank’过于口语化且主观化，应使用更庄重被动式或集体主语（e.g., ‘We extend our deepest gratitude’）；未体现该文本可能用于公开致谢信、纪念碑铭文或国际声明等高语境场景所需的高度凝练与情感克制；专业领域（人道援助、创伤叙事）术语处理粗糙，缺乏‘long-term psychosocial support’‘intergenerational solidarity’等可增强准确性的概念锚点\"},\n  \"overall_score\": 2.7\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义遗漏（如‘亲人遇难’隐含的悲剧性与亲属关系强度未充分传达），误译‘未曾中断的救助’为‘the assistance has not been interrupted so far’导致语法主谓不一致且时态生硬；‘人道救助呼吁’被直译为‘humanitarian appeal’虽字面可通，但未体现中文语境中该呼吁所承载的恳切、紧急与道德诉求；句末分句结构断裂，造成逻辑主语混淆（前句主语是‘I’，后句突然转为‘the assistance’）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘亲人遇难’译为‘the death of our loved ones’基本恰当但弱化了‘遇难’（implying sudden/violent/unexpected death）的语义；‘人道救助’译为‘humanitarian assistance’可接受，但未区分‘救助’在此语境中更接近‘ongoing support/sustained aid’而非一次性援助；语法层面存在严重问题：第二分句无主语、逗号粘连（comma splice）、时态与体态不协调（‘has not been interrupted’僵硬对应‘未曾中断’，未体现持续性+完成性的汉语体貌特征）；段落结构未能清晰复现源文的递进逻辑（30年总体感谢 → 聚焦1994年起持续援助）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未处理中文悼念语境中‘亲人遇难’所隐含的集体伤痛、伦理责任与长期守丧文化；‘以个人名义发出呼吁’在中文属谦抑表达，强调个体在体制缺位下的主动担当，而英文‘in my personal name’显得冗余且缺乏文化重量；目标文化（英语世界）对长达30余年的持续人道援助缺乏自然认知框架，译文未通过措辞（如‘unwavering’, ‘steadfast’, ‘for over three decades’）进行跨文化意义强化，亦未规避‘appeal’可能引发的法律/政治敏感联想（如asylum appeal），属文化适配失败\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配严肃纪念/悼念文本的正式语域：‘I would like to sincerely thank’过于口语化且主观化，应使用更庄重被动式或集体主语（e.g., ‘We extend our deepest gratitude’）；未体现该文本可能用于公开致谢信、纪念碑铭文或国际声明等高语境场景所需的高度凝练与情感克制；专业领域（人道援助、创伤叙事）术语处理粗糙，缺乏‘long-term psychosocial support’‘intergenerational solidarity’等可增强准确性的概念锚点\"},\n  \"overall_score\": 2.7\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.7,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0019392,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

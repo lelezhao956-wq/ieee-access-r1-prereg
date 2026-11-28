@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1325",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "08dde74e7865f048a676e70dae3d2d2279d98736b7af21e6ec235d07ca623976"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ff8114abfe0c209069f2294f24c93bd70d5be01931e0b62f748d1e18a9221fb2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:29.477+00:00",
+  "response_received_utc": "2026-11-27T21:51:37.832+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:29.477+00:00",
+  "latency_seconds": 8.355,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:29.477+00:00",
+    "received_utc": "2026-11-27T21:51:37.832+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.355,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘it's a problem’完全误译：源文‘麻烦了’是礼貌性致歉/致谢用语，无负面含义；‘problem’语义严重偏离，且遗漏‘好的’所含的积极应答与配合意向。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘麻烦了’被错误处理为字面义‘problem’，未考虑语境功能；语法虽正确但导致语义反转；整体一致性崩溃，因‘Ok’与‘it's a problem’逻辑矛盾，无法传达原句谦和协作的语用意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘麻烦了’是中文典型人际礼貌公式，对应英语应为‘Thanks for your trouble’或‘Sorry to bother you’等文化适配表达；直译为‘problem’不仅失礼，还触发英语母语者对实际困难/障碍的负面联想，构成严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离日常交际语境，未适配目标语自然口语风格；缺乏对汉语礼貌策略（以‘麻烦’表敬）的认知迁移，也未提供任何语境缓冲，导致目标读者完全误解说话者态度。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816290,
+   "id": "chatcmpl-d28ac679-7eca-900c-9d89-0856a0dfe8f5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 688,
+    "total_tokens": 1005
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘it's a problem’完全误译：源文‘麻烦了’是礼貌性致歉/致谢用语，无负面含义；‘problem’语义严重偏离，且遗漏‘好的’所含的积极应答与配合意向。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘麻烦了’被错误处理为字面义‘problem’，未考虑语境功能；语法虽正确但导致语义反转；整体一致性崩溃，因‘Ok’与‘it's a problem’逻辑矛盾，无法传达原句谦和协作的语用意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘麻烦了’是中文典型人际礼貌公式，对应英语应为‘Thanks for your trouble’或‘Sorry to bother you’等文化适配表达；直译为‘problem’不仅失礼，还触发英语母语者对实际困难/障碍的负面联想，构成严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离日常交际语境，未适配目标语自然口语风格；缺乏对汉语礼貌策略（以‘麻烦’表敬）的认知迁移，也未提供任何语境缓冲，导致目标读者完全误解说话者态度。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘it's a problem’完全误译：源文‘麻烦了’是礼貌性致歉/致谢用语，无负面含义；‘problem’语义严重偏离，且遗漏‘好的’所含的积极应答与配合意向。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘麻烦了’被错误处理为字面义‘problem’，未考虑语境功能；语法虽正确但导致语义反转；整体一致性崩溃，因‘Ok’与‘it's a problem’逻辑矛盾，无法传达原句谦和协作的语用意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘麻烦了’是中文典型人际礼貌公式，对应英语应为‘Thanks for your trouble’或‘Sorry to bother you’等文化适配表达；直译为‘problem’不仅失礼，还触发英语母语者对实际困难/障碍的负面联想，构成严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离日常交际语境，未适配目标语自然口语风格；缺乏对汉语礼貌策略（以‘麻烦’表敬）的认知迁移，也未提供任何语境缓冲，导致目标读者完全误解说话者态度。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011844,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0001",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "704a709783e566f89811c7953ca26bbf468d8e13ab4b8d3165f4addb19e2e76a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "78f30d457fe453364205d0cb5bfc7bb9121b16433ce9ee784fc4fb75d9737207",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:10:10.462+00:00",
+  "response_received_utc": "2026-11-27T23:10:12.011+00:00",
+  "first_request_sent_utc": "2026-11-27T23:10:10.462+00:00",
+  "latency_seconds": 1.549,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:10:10.462+00:00",
+    "received_utc": "2026-11-27T23:10:12.011+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.549,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f97fe2cf-af75-4646-aa5e-c58d9dac9ea5",
+   "object": "chat.completion",
+   "created": 1795821010,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"多处关键术语误译（如hooker译为妓女、sin-binned译为被击倒、on the ropes译为被绳索缠住、engineering tries译为进行了工程设计尝试），导致信息严重失真，语义传达错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语识别错误，未考虑橄榄球语境；译文语法结构造成歧义（如“对……进行了工程设计尝试”），整体准确性极低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未识别体育文化习语（如sin-bin、on the ropes）并直译，导致文化意象错乱，不符合目标文化表达规范。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 614,
+    "completion_tokens": 194,
+    "total_tokens": 808,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 614
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"多处关键术语误译（如hooker译为妓女、sin-binned译为被击倒、on the ropes译为被绳索缠住、engineering tries译为进行了工程设计尝试），导致信息严重失真，语义传达错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语识别错误，未考虑橄榄球语境；译文语法结构造成歧义（如“对……进行了工程设计尝试”），整体准确性极低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未识别体育文化习语（如sin-bin、on the ropes）并直译，导致文化意象错乱，不符合目标文化表达规范。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"多处关键术语误译（如hooker译为妓女、sin-binned译为被击倒、on the ropes译为被绳索缠住、engineering tries译为进行了工程设计尝试），导致信息严重失真，语义传达错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语识别错误，未考虑橄榄球语境；译文语法结构造成歧义（如“对……进行了工程设计尝试”），整体准确性极低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未识别体育文化习语（如sin-bin、on the ropes）并直译，导致文化意象错乱，不符合目标文化表达规范。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00139,
+ "api_key_env_var": "LLM_API_KEY"
+}

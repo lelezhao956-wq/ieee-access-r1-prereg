@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0053",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e28a2b1e529d612fd95e6ab527330766c915af07b864c0188a417ffebe47ec2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ef6c4e1fb974a26c1e3d139bcf7b226c7cecb99d5e93f3ac21558f6cf913a509",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:53.818+00:00",
+  "response_received_utc": "2026-11-27T22:03:03.070+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:53.818+00:00",
+  "latency_seconds": 9.252,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:53.818+00:00",
+    "received_utc": "2026-11-27T22:03:03.070+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.252,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义：价格暂无法确认、因冬季促销降价、返架后价格可能已变；但‘this will not be the price of the article’被直译为‘这很可能不是这篇文章的价格’，‘article’在电商语境中应译为‘该商品’而非生硬的‘文章’，存在轻微术语错译。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并响应了源文的交际意图（解释价格不确定性原因），结构对应清晰，因果逻辑（促销降价→返架价可能不同）得以保留，仅末句指代稍显模糊，未完全凸显‘the price’与‘this’的回指关系。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文电商客服话术的表达（如‘恐怕’‘再次上市’‘冬季促销’），无文化冲突或不当归化，‘bed’译为‘床’、‘website’译为‘网站’均自然贴切，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在电商客服场景恰当，但‘the article’误译为‘这篇文章’削弱了上下文一致性（前文明确指‘bed’），且未体现‘reduced in our winter sale’隐含的‘官方主动调价’属性，略失语境精确性。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816974,
+   "id": "chatcmpl-c99a4f2a-d1b6-9934-838d-be708cd2a194",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 737,
+    "total_tokens": 1091
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义：价格暂无法确认、因冬季促销降价、返架后价格可能已变；但‘this will not be the price of the article’被直译为‘这很可能不是这篇文章的价格’，‘article’在电商语境中应译为‘该商品’而非生硬的‘文章’，存在轻微术语错译。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并响应了源文的交际意图（解释价格不确定性原因），结构对应清晰，因果逻辑（促销降价→返架价可能不同）得以保留，仅末句指代稍显模糊，未完全凸显‘the price’与‘this’的回指关系。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文电商客服话术的表达（如‘恐怕’‘再次上市’‘冬季促销’），无文化冲突或不当归化，‘bed’译为‘床’、‘website’译为‘网站’均自然贴切，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在电商客服场景恰当，但‘the article’误译为‘这篇文章’削弱了上下文一致性（前文明确指‘bed’），且未体现‘reduced in our winter sale’隐含的‘官方主动调价’属性，略失语境精确性。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文核心语义：价格暂无法确认、因冬季促销降价、返架后价格可能已变；但‘this will not be the price of the article’被直译为‘这很可能不是这篇文章的价格’，‘article’在电商语境中应译为‘该商品’而非生硬的‘文章’，存在轻微术语错译。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并响应了源文的交际意图（解释价格不确定性原因），结构对应清晰，因果逻辑（促销降价→返架价可能不同）得以保留，仅末句指代稍显模糊，未完全凸显‘the price’与‘this’的回指关系。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文电商客服话术的表达（如‘恐怕’‘再次上市’‘冬季促销’），无文化冲突或不当归化，‘bed’译为‘床’、‘website’译为‘网站’均自然贴切，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在电商客服场景恰当，但‘the article’误译为‘这篇文章’削弱了上下文一致性（前文明确指‘bed’），且未体现‘reduced in our winter sale’隐含的‘官方主动调价’属性，略失语境精确性。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012976,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1672",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "917088e0a0543d69f7992ab3194d31d21a161c3e2ff9f5657c6ac7889c21aa9d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ed4f95e655ff41a6603e3164f97e63f4604b5fd7a41b5959a180ada5fe7fdce3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:00:34.328+00:00",
+  "response_received_utc": "2026-11-27T23:00:36.122+00:00",
+  "first_request_sent_utc": "2026-11-27T23:00:34.328+00:00",
+  "latency_seconds": 1.793,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:00:34.328+00:00",
+    "received_utc": "2026-11-27T23:00:36.122+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.793,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "02276fcc-71c4-42af-ab21-ee99c28709be",
+   "object": "chat.completion",
+   "created": 1795820434,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文使用'has been cooked'（现在完成被动）表示食物已被烹饪超过半小时，而源文'已经煮好食物半个多小时了'意为食物煮好（完成）后已过了半个多小时，即'煮好'是状态而非持续动作，时态和语态导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'煮好'的译法'has been cooked'不准确，未体现'完成并持续'的含义；语法结构'has been cooked for'造成'烹饪动作持续'的歧义，与源文'煮好后经过时间'不符。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本适配目标文化语言风格，但未处理中文'煮好'隐含的完成状态与英语时态搭配的文化差异，可能造成读者误解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配餐厅场景的日常语境，但'has been cooked'在专业餐饮语境中可能被理解为持续烹饪，与源文'煮好后放置半小时'的细节不一致，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 285,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 418
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文使用'has been cooked'（现在完成被动）表示食物已被烹饪超过半小时，而源文'已经煮好食物半个多小时了'意为食物煮好（完成）后已过了半个多小时，即'煮好'是状态而非持续动作，时态和语态导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'煮好'的译法'has been cooked'不准确，未体现'完成并持续'的含义；语法结构'has been cooked for'造成'烹饪动作持续'的歧义，与源文'煮好后经过时间'不符。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本适配目标文化语言风格，但未处理中文'煮好'隐含的完成状态与英语时态搭配的文化差异，可能造成读者误解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配餐厅场景的日常语境，但'has been cooked'在专业餐饮语境中可能被理解为持续烹饪，与源文'煮好后放置半小时'的细节不一致，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文使用'has been cooked'（现在完成被动）表示食物已被烹饪超过半小时，而源文'已经煮好食物半个多小时了'意为食物煮好（完成）后已过了半个多小时，即'煮好'是状态而非持续动作，时态和语态导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'煮好'的译法'has been cooked'不准确，未体现'完成并持续'的含义；语法结构'has been cooked for'造成'烹饪动作持续'的歧义，与源文'煮好后经过时间'不符。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本适配目标文化语言风格，但未处理中文'煮好'隐含的完成状态与英语时态搭配的文化差异，可能造成读者误解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配餐厅场景的日常语境，但'has been cooked'在专业餐饮语境中可能被理解为持续烹饪，与源文'煮好后放置半小时'的细节不一致，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156056,
+ "api_key_env_var": "LLM_API_KEY"
+}

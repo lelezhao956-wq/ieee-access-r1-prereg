@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1124",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "df9cf5756a45db750997c5a40e7e7fbb71c1e629cd294366e5c59221cc19edaa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ea33f37752581aeae7995431e0098267fbe282d497a380a22fce022b77bbd44e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:18.068+00:00",
+  "response_received_utc": "2026-11-27T21:46:28.456+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:18.068+00:00",
+  "latency_seconds": 10.388,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:18.068+00:00",
+    "received_utc": "2026-11-27T21:46:28.456+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.388,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键信息：'大全'被弱化为'Complete'（语义不匹配，应为'Comprehensive Guide'或'Ultimate Reference'），'（附光盘）'误译为'included'（语法错误且未指明介质，正确应为'with CD-ROM'或'Includes CD-ROM'）；'Red Hat Linux'作为专有名词应保留大写与空格，但语义上已过时（Red Hat Linux已于2004年终止，当前规范名称为'Red Hat Enterprise Linux'，译文未体现该历史语境导致事实性错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'大全'和'（附光盘）'译法严重失当；语法上'included'作后置修饰语无主语、无动词，结构残缺；整体未传达书名作为权威参考手册的定位，准确性与结构清晰度均极低\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语技术出版惯例——专业Linux图书标题通常采用'Guide to...', 'Handbook of...'或'...Administration'等范式，'Complete ... (included)'不符合目标文化对技术书名的规范预期，且未处理'Red Hat Linux'这一已淘汰名称所隐含的历史文化断层\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配IT专业领域语境：'system management'应为'system administration'（行业标准术语），'included'无法满足技术文档对附带介质的精确表述要求（需明确'CD-ROM'及功能属性），且未考虑英文读者对Red Hat产品线演进的认知背景\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815979,
+   "id": "chatcmpl-351b923c-742a-92f7-9abe-32879446baba",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 698,
+    "total_tokens": 1110
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键信息：'大全'被弱化为'Complete'（语义不匹配，应为'Comprehensive Guide'或'Ultimate Reference'），'（附光盘）'误译为'included'（语法错误且未指明介质，正确应为'with CD-ROM'或'Includes CD-ROM'）；'Red Hat Linux'作为专有名词应保留大写与空格，但语义上已过时（Red Hat Linux已于2004年终止，当前规范名称为'Red Hat Enterprise Linux'，译文未体现该历史语境导致事实性错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'大全'和'（附光盘）'译法严重失当；语法上'included'作后置修饰语无主语、无动词，结构残缺；整体未传达书名作为权威参考手册的定位，准确性与结构清晰度均极低\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语技术出版惯例——专业Linux图书标题通常采用'Guide to...', 'Handbook of...'或'...Administration'等范式，'Complete ... (included)'不符合目标文化对技术书名的规范预期，且未处理'Red Hat Linux'这一已淘汰名称所隐含的历史文化断层\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配IT专业领域语境：'system management'应为'system administration'（行业标准术语），'included'无法满足技术文档对附带介质的精确表述要求（需明确'CD-ROM'及功能属性），且未考虑英文读者对Red Hat产品线演进的认知背景\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键信息：'大全'被弱化为'Complete'（语义不匹配，应为'Comprehensive Guide'或'Ultimate Reference'），'（附光盘）'误译为'included'（语法错误且未指明介质，正确应为'with CD-ROM'或'Includes CD-ROM'）；'Red Hat Linux'作为专有名词应保留大写与空格，但语义上已过时（Red Hat Linux已于2004年终止，当前规范名称为'Red Hat Enterprise Linux'，译文未体现该历史语境导致事实性错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'大全'和'（附光盘）'译法严重失当；语法上'included'作后置修饰语无主语、无动词，结构残缺；整体未传达书名作为权威参考手册的定位，准确性与结构清晰度均极低\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语技术出版惯例——专业Linux图书标题通常采用'Guide to...', 'Handbook of...'或'...Administration'等范式，'Complete ... (included)'不符合目标文化对技术书名的规范预期，且未处理'Red Hat Linux'这一已淘汰名称所隐含的历史文化断层\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配IT专业领域语境：'system management'应为'system administration'（行业标准术语），'included'无法满足技术文档对附带介质的精确表述要求（需明确'CD-ROM'及功能属性），且未考虑英文读者对Red Hat产品线演进的认知背景\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013824,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0648",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b6da9db89be2b876414c255f361867d8ae9e084220147771a8bae46ee0eacfb6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0b4d64df250f3e080664c7453ef4aa209639767f56680980c8a02b90e96c4280",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:02.097+00:00",
+  "response_received_utc": "2026-11-27T22:15:10.944+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:02.097+00:00",
+  "latency_seconds": 8.847,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:02.097+00:00",
+    "received_utc": "2026-11-27T22:15:10.944+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.847,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：缺货状态及说话人将确认是否补货，但‘this is returning’译为‘这是否回归’略显生硬，更自然的表达应为‘是否会重新上架’或‘是否还会补货’，语义完整性稍有折扣。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（告知缺货+主动跟进），句式结构对应合理，主谓逻辑清晰，未出现误读指令或偏离原提示意图的情况，仅‘我只是看看’语气稍弱于原文‘I will just see…’中隐含的积极行动承诺。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘遗憾的是’自然对应‘Regrettably’，符合中文商务沟通的得体表达；‘缺货’是电商/零售领域标准术语，‘回归’虽稍书面化但可接受，整体无文化错位、禁忌或不适配现象。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于电商客服语境下基本合理，但‘我只是看看这是否回归’缺乏原文隐含的主动核查意味（‘I will just see’含即将采取行动的承诺），未充分锚定在服务提供者需向顾客传递可靠预期的对话情境中。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817703,
+   "id": "chatcmpl-4b1d8258-900e-9a52-93da-043be0225bad",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 682,
+    "total_tokens": 1019
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：缺货状态及说话人将确认是否补货，但‘this is returning’译为‘这是否回归’略显生硬，更自然的表达应为‘是否会重新上架’或‘是否还会补货’，语义完整性稍有折扣。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（告知缺货+主动跟进），句式结构对应合理，主谓逻辑清晰，未出现误读指令或偏离原提示意图的情况，仅‘我只是看看’语气稍弱于原文‘I will just see…’中隐含的积极行动承诺。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘遗憾的是’自然对应‘Regrettably’，符合中文商务沟通的得体表达；‘缺货’是电商/零售领域标准术语，‘回归’虽稍书面化但可接受，整体无文化错位、禁忌或不适配现象。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于电商客服语境下基本合理，但‘我只是看看这是否回归’缺乏原文隐含的主动核查意味（‘I will just see’含即将采取行动的承诺），未充分锚定在服务提供者需向顾客传递可靠预期的对话情境中。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：缺货状态及说话人将确认是否补货，但‘this is returning’译为‘这是否回归’略显生硬，更自然的表达应为‘是否会重新上架’或‘是否还会补货’，语义完整性稍有折扣。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（告知缺货+主动跟进），句式结构对应合理，主谓逻辑清晰，未出现误读指令或偏离原提示意图的情况，仅‘我只是看看’语气稍弱于原文‘I will just see…’中隐含的积极行动承诺。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘遗憾的是’自然对应‘Regrettably’，符合中文商务沟通的得体表达；‘缺货’是电商/零售领域标准术语，‘回归’虽稍书面化但可接受，整体无文化错位、禁忌或不适配现象。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于电商客服语境下基本合理，但‘我只是看看这是否回归’缺乏原文隐含的主动核查意味（‘I will just see’含即将采取行动的承诺），未充分锚定在服务提供者需向顾客传递可靠预期的对话情境中。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012196,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

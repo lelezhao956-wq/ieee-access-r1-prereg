@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0145",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3bd405a771f4dc14105961698669d38ac3b7324284295acb58098c0bf57cb43a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3b2d4f9f346d352dd8633a837d42be25013679eb50f1704e4d07639951de31ab",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:53.620+00:00",
+  "response_received_utc": "2026-11-27T21:36:55.433+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:53.620+00:00",
+  "latency_seconds": 1.813,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:53.620+00:00",
+    "received_utc": "2026-11-27T21:36:55.433+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.813,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8cb3ca1e-c061-4087-8765-e8ec41e8194c",
+   "object": "chat.completion",
+   "created": 1795815413,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'with two aides who were dressed up with tinsel and a Santa hat'误译为'约翰逊带着两名助手，他们穿着金属丝和一顶圣诞帽'，'dressed up with'应为'用...装饰'而非'穿着'，且'金属丝'未体现'tinsel'的装饰含义；'mixing households'译为'混合家庭'生硬且易误解，隐含的违反防疫规定之意未传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'dressed up with tinsel'、'mixing households'处理不当，导致语义偏差；语法结构'带着两名助手，他们穿着...'造成修饰关系歧义，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'tinsel'作为圣诞装饰物的文化内涵未体现，'mixing households'在疫情背景下的特定含义（不同家庭混合聚会）未做文化适应，译文生硬直译，不符合中文表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻报道的语体，'混合家庭'等表达在中文语境中不自然，缺乏对疫情社交限制背景的交代，读者难以理解原文的新闻焦点。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 313,
+    "total_tokens": 1005,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 692
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'with two aides who were dressed up with tinsel and a Santa hat'误译为'约翰逊带着两名助手，他们穿着金属丝和一顶圣诞帽'，'dressed up with'应为'用...装饰'而非'穿着'，且'金属丝'未体现'tinsel'的装饰含义；'mixing households'译为'混合家庭'生硬且易误解，隐含的违反防疫规定之意未传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'dressed up with tinsel'、'mixing households'处理不当，导致语义偏差；语法结构'带着两名助手，他们穿着...'造成修饰关系歧义，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'tinsel'作为圣诞装饰物的文化内涵未体现，'mixing households'在疫情背景下的特定含义（不同家庭混合聚会）未做文化适应，译文生硬直译，不符合中文表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻报道的语体，'混合家庭'等表达在中文语境中不自然，缺乏对疫情社交限制背景的交代，读者难以理解原文的新闻焦点。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'with two aides who were dressed up with tinsel and a Santa hat'误译为'约翰逊带着两名助手，他们穿着金属丝和一顶圣诞帽'，'dressed up with'应为'用...装饰'而非'穿着'，且'金属丝'未体现'tinsel'的装饰含义；'mixing households'译为'混合家庭'生硬且易误解，隐含的违反防疫规定之意未传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'dressed up with tinsel'、'mixing households'处理不当，导致语义偏差；语法结构'带着两名助手，他们穿着...'造成修饰关系歧义，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'tinsel'作为圣诞装饰物的文化内涵未体现，'mixing households'在疫情背景下的特定含义（不同家庭混合聚会）未做文化适应，译文生硬直译，不符合中文表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻报道的语体，'混合家庭'等表达在中文语境中不自然，缺乏对疫情社交限制背景的交代，读者难以理解原文的新闻焦点。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001944,
+ "api_key_env_var": "LLM_API_KEY"
+}

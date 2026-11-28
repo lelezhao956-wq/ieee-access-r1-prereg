@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1090",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bebccd59ff25dc136197dbb4517c951008e3666dafdfae58c327cf628c02ae5a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7a05130edd94d3bf0cc474a54fcf58c8bea0b868b71032f3d2161c2235e4ba0c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:23.695+00:00",
+  "response_received_utc": "2026-11-27T21:40:35.438+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:23.695+00:00",
+  "latency_seconds": 11.743,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:23.695+00:00",
+    "received_utc": "2026-11-27T21:40:35.438+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.743,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'一本关于颜色的黑书'被直译为'A black book on color'，误将修辞性标题当作字面描述；作者名'彭懿'错误置于年龄后作定语；'博洛尼亚获奖'主谓颠倒为'Bologna won the award'；出版社名'接力出版社'误译为'Relay Press'且未体现其作为出版主体的身份；整体信息层级混乱，关键属性（如精装、插图、适龄、获奖性质）归属错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别源文作为中文电商商品标题的功能性结构，错误将修饰成分（如'精装''插图''3到6岁'）处理为并列主谓宾，未按英语图书元数据惯例组织核心要素（Title-Author-Format-Age-Recognition-Publisher），导致信息路由失效，用户无法快速定位关键购买决策信息。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英图书营销文化差异：中文标题强调奖项权威性（'博洛尼亚获奖'指作品获博洛尼亚童书展奖项，非城市获奖）、出版社品牌价值（'接力出版社'是知名少儿社，需准确译名及行业认知）、'新阅读基础目录'作为国家级阅读推广项目需对应标准译法（New Reading Foundation Catalogue），而译文全数失准且缺乏文化锚点。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离图书商品语境：未识别'精装插图'指书籍装帧与配图属性，误拆为'hardcover illustrations'（硬封面插图）；'3到6岁'是目标读者而非作者年龄；'正版'应译为'authentic edition'或'official edition'而非'Genuine'（常用于防伪语境）；所有术语均未对接国际图书贸易标准表述。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815624,
+   "id": "chatcmpl-0d9a954f-4ae5-95c1-932b-a4d5213aa408",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 465,
+    "prompt_tokens": 729,
+    "total_tokens": 1194
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'一本关于颜色的黑书'被直译为'A black book on color'，误将修辞性标题当作字面描述；作者名'彭懿'错误置于年龄后作定语；'博洛尼亚获奖'主谓颠倒为'Bologna won the award'；出版社名'接力出版社'误译为'Relay Press'且未体现其作为出版主体的身份；整体信息层级混乱，关键属性（如精装、插图、适龄、获奖性质）归属错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别源文作为中文电商商品标题的功能性结构，错误将修饰成分（如'精装''插图''3到6岁'）处理为并列主谓宾，未按英语图书元数据惯例组织核心要素（Title-Author-Format-Age-Recognition-Publisher），导致信息路由失效，用户无法快速定位关键购买决策信息。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英图书营销文化差异：中文标题强调奖项权威性（'博洛尼亚获奖'指作品获博洛尼亚童书展奖项，非城市获奖）、出版社品牌价值（'接力出版社'是知名少儿社，需准确译名及行业认知）、'新阅读基础目录'作为国家级阅读推广项目需对应标准译法（New Reading Foundation Catalogue），而译文全数失准且缺乏文化锚点。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离图书商品语境：未识别'精装插图'指书籍装帧与配图属性，误拆为'hardcover illustrations'（硬封面插图）；'3到6岁'是目标读者而非作者年龄；'正版'应译为'authentic edition'或'official edition'而非'Genuine'（常用于防伪语境）；所有术语均未对接国际图书贸易标准表述。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'一本关于颜色的黑书'被直译为'A black book on color'，误将修辞性标题当作字面描述；作者名'彭懿'错误置于年龄后作定语；'博洛尼亚获奖'主谓颠倒为'Bologna won the award'；出版社名'接力出版社'误译为'Relay Press'且未体现其作为出版主体的身份；整体信息层级混乱，关键属性（如精装、插图、适龄、获奖性质）归属错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别源文作为中文电商商品标题的功能性结构，错误将修饰成分（如'精装''插图''3到6岁'）处理为并列主谓宾，未按英语图书元数据惯例组织核心要素（Title-Author-Format-Age-Recognition-Publisher），导致信息路由失效，用户无法快速定位关键购买决策信息。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英图书营销文化差异：中文标题强调奖项权威性（'博洛尼亚获奖'指作品获博洛尼亚童书展奖项，非城市获奖）、出版社品牌价值（'接力出版社'是知名少儿社，需准确译名及行业认知）、'新阅读基础目录'作为国家级阅读推广项目需对应标准译法（New Reading Foundation Catalogue），而译文全数失准且缺乏文化锚点。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离图书商品语境：未识别'精装插图'指书籍装帧与配图属性，误拆为'hardcover illustrations'（硬封面插图）；'3到6岁'是目标读者而非作者年龄；'正版'应译为'authentic edition'或'official edition'而非'Genuine'（常用于防伪语境）；所有术语均未对接国际图书贸易标准表述。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015132,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

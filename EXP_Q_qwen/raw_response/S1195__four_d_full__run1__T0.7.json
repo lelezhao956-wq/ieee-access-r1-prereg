@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1195",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5e87ded77129b94d6c30eae2547357b0f6532796a2798bb03caf8ae911b0f99d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c6f4b75ac81a98f97513506c436ab5ec1587f8b67b9b638ca91214fa618bd501",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:50.401+00:00",
+  "response_received_utc": "2026-11-27T22:11:06.639+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:50.401+00:00",
+  "latency_seconds": 16.238,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:50.401+00:00",
+    "received_utc": "2026-11-27T22:11:06.639+00:00",
+    "http_status": 200,
+    "latency_seconds": 16.238,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'互动宣讲'译为'interactive presentation'弱化了政治语境中‘宣讲’的权威性与教育性；'重要讲话重要指示批示精神'被冗长且逻辑混乱地译为'important instructions and instructions of General Secretary Xi Jinping's important speeches to Hunan'，出现重复（instructions and instructions）、语序错乱（'speeches to Hunan'误表'对湖南所作'）、动词搭配失当（'learn and implement the spirit of... important speeches'不合英语惯用法）；'深入学习贯彻'被机械拆解为'deeply study and implement... learn and implement... studying and implementing'，造成语义堆叠与语法断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理严重失当：'省委常委、省委宣传部部长'译为'member of the Standing Committee of the Provincial Party Committee and Minister of the Provincial Party Committee Propaganda Department'虽字面准确但冗余笨重，未采用国际通行简写（e.g., 'Provincial Party Standing Committee member and Head of the Propaganda Department'）；段落结构照搬中文长句，缺乏英语主谓宾清晰切分，导致逻辑链断裂；语法层面存在并列动词时态不一致（'gave', 'to deeply study', 'learn and implement', 'studying and implementing'）、冠词缺失（'the Malanshan Video Cultural and Creative Park'应为'at Malanshan...'或加定冠词但需统一）、修饰关系混乱（'spirit of the important instructions and instructions of... speeches'嵌套错误）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未有效处理中国特色政治话语的文化负载：'宣讲'简单对应'presentation'忽略其作为党内政治传播核心形式的仪式性与组织性；'重要讲话重要指示批示精神'作为固定政治术语，应译为'important speeches, instructions, and directives'并前置'General Secretary Xi Jinping'以符合英语政论文体惯例，而非扭曲语序制造歧义；虽保留'Malanshan Video Cultural and Creative Park'专有名词直译，但未添加必要背景说明（如'a national pilot zone for digital media industry'），削弱目标读者认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配国际主流媒体或政策传播语境：专业术语（如党代会、六中全会）未采用通用缩略或标准译法（e.g., '12th Provincial Party Congress'宜加'Communist Party of China (CPC)'限定以避免歧义）；语言风格过于直译，缺乏英文新闻稿应有的简洁性、主动语态与信息层级；未提供任何背景注释以支撑非中文读者理解'马栏山'的战略定位或'十九届六中全会'的历史坐标，违反专业外宣文本基本规范。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817451,
+   "id": "chatcmpl-48bcf1c8-cc90-92fe-ad6d-2873b798ed34",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 673,
+    "prompt_tokens": 893,
+    "total_tokens": 1566
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'互动宣讲'译为'interactive presentation'弱化了政治语境中‘宣讲’的权威性与教育性；'重要讲话重要指示批示精神'被冗长且逻辑混乱地译为'important instructions and instructions of General Secretary Xi Jinping's important speeches to Hunan'，出现重复（instructions and instructions）、语序错乱（'speeches to Hunan'误表'对湖南所作'）、动词搭配失当（'learn and implement the spirit of... important speeches'不合英语惯用法）；'深入学习贯彻'被机械拆解为'deeply study and implement... learn and implement... studying and implementing'，造成语义堆叠与语法断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理严重失当：'省委常委、省委宣传部部长'译为'member of the Standing Committee of the Provincial Party Committee and Minister of the Provincial Party Committee Propaganda Department'虽字面准确但冗余笨重，未采用国际通行简写（e.g., 'Provincial Party Standing Committee member and Head of the Propaganda Department'）；段落结构照搬中文长句，缺乏英语主谓宾清晰切分，导致逻辑链断裂；语法层面存在并列动词时态不一致（'gave', 'to deeply study', 'learn and implement', 'studying and implementing'）、冠词缺失（'the Malanshan Video Cultural and Creative Park'应为'at Malanshan...'或加定冠词但需统一）、修饰关系混乱（'spirit of the important instructions and instructions of... speeches'嵌套错误）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未有效处理中国特色政治话语的文化负载：'宣讲'简单对应'presentation'忽略其作为党内政治传播核心形式的仪式性与组织性；'重要讲话重要指示批示精神'作为固定政治术语，应译为'important speeches, instructions, and directives'并前置'General Secretary Xi Jinping'以符合英语政论文体惯例，而非扭曲语序制造歧义；虽保留'Malanshan Video Cultural and Creative Park'专有名词直译，但未添加必要背景说明（如'a national pilot zone for digital media industry'），削弱目标读者认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配国际主流媒体或政策传播语境：专业术语（如党代会、六中全会）未采用通用缩略或标准译法（e.g., '12th Provincial Party Congress'宜加'Communist Party of China (CPC)'限定以避免歧义）；语言风格过于直译，缺乏英文新闻稿应有的简洁性、主动语态与信息层级；未提供任何背景注释以支撑非中文读者理解'马栏山'的战略定位或'十九届六中全会'的历史坐标，违反专业外宣文本基本规范。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'互动宣讲'译为'interactive presentation'弱化了政治语境中‘宣讲’的权威性与教育性；'重要讲话重要指示批示精神'被冗长且逻辑混乱地译为'important instructions and instructions of General Secretary Xi Jinping's important speeches to Hunan'，出现重复（instructions and instructions）、语序错乱（'speeches to Hunan'误表'对湖南所作'）、动词搭配失当（'learn and implement the spirit of... important speeches'不合英语惯用法）；'深入学习贯彻'被机械拆解为'deeply study and implement... learn and implement... studying and implementing'，造成语义堆叠与语法断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理严重失当：'省委常委、省委宣传部部长'译为'member of the Standing Committee of the Provincial Party Committee and Minister of the Provincial Party Committee Propaganda Department'虽字面准确但冗余笨重，未采用国际通行简写（e.g., 'Provincial Party Standing Committee member and Head of the Propaganda Department'）；段落结构照搬中文长句，缺乏英语主谓宾清晰切分，导致逻辑链断裂；语法层面存在并列动词时态不一致（'gave', 'to deeply study', 'learn and implement', 'studying and implementing'）、冠词缺失（'the Malanshan Video Cultural and Creative Park'应为'at Malanshan...'或加定冠词但需统一）、修饰关系混乱（'spirit of the important instructions and instructions of... speeches'嵌套错误）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未有效处理中国特色政治话语的文化负载：'宣讲'简单对应'presentation'忽略其作为党内政治传播核心形式的仪式性与组织性；'重要讲话重要指示批示精神'作为固定政治术语，应译为'important speeches, instructions, and directives'并前置'General Secretary Xi Jinping'以符合英语政论文体惯例，而非扭曲语序制造歧义；虽保留'Malanshan Video Cultural and Creative Park'专有名词直译，但未添加必要背景说明（如'a national pilot zone for digital media industry'），削弱目标读者认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配国际主流媒体或政策传播语境：专业术语（如党代会、六中全会）未采用通用缩略或标准译法（e.g., '12th Provincial Party Congress'宜加'Communist Party of China (CPC)'限定以避免歧义）；语言风格过于直译，缺乏英文新闻稿应有的简洁性、主动语态与信息层级；未提供任何背景注释以支撑非中文读者理解'马栏山'的战略定位或'十九届六中全会'的历史坐标，违反专业外宣文本基本规范。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0020604,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

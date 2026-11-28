@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1306",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0324be4f7e0c69b46ed85a80295b301c633de2b5ba3994823a22bceb2af210c0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1b60259321b7b077cb616646218f9bd8a69447aa8ff860fdcaca4cce27f6bd07",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:58.542+00:00",
+  "response_received_utc": "2026-11-27T22:15:08.053+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:58.542+00:00",
+  "latency_seconds": 9.51,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:58.542+00:00",
+    "received_utc": "2026-11-27T22:15:08.053+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.51,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了‘想早叫餐、早吃饭，但等到7点还没吃上’的核心意思，但‘haven’t eaten it until 7 o’clock’错误暗示7点才开始吃（即until表示动作持续到该时间点并结束），而原文强调‘到现在（7点）仍没吃上’，语义方向相反，属关键逻辑偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文三段逻辑：意图（order early）、目的（eat early）、现实反差（haven’t eaten…yet），虽有语义瑕疵，但信息组织路径与源文一致，未添加或遗漏主干成分。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文对‘叫餐/点外卖’和‘吃饭延迟’的日常表达均自然，无文化负载词需特殊处理（如‘叫餐’译为order food恰当，无需本土化替换），语气（轻微抱怨）也通过but now及语序得以保留。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"原文隐含口语语境和即时性（‘现在都等到7点了’含不耐烦与时间流逝感），译文用‘now I haven’t eaten it until 7 o’clock’破坏了这一语境——英语中‘not…until’在此处不合习惯，应为‘still haven’t eaten’或‘haven’t eaten yet’，导致语境失真。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817699,
+   "id": "chatcmpl-81a9be5c-11ae-9d19-be36-9fd24afb0933",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 364,
+    "prompt_tokens": 697,
+    "total_tokens": 1061
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了‘想早叫餐、早吃饭，但等到7点还没吃上’的核心意思，但‘haven’t eaten it until 7 o’clock’错误暗示7点才开始吃（即until表示动作持续到该时间点并结束），而原文强调‘到现在（7点）仍没吃上’，语义方向相反，属关键逻辑偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文三段逻辑：意图（order early）、目的（eat early）、现实反差（haven’t eaten…yet），虽有语义瑕疵，但信息组织路径与源文一致，未添加或遗漏主干成分。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文对‘叫餐/点外卖’和‘吃饭延迟’的日常表达均自然，无文化负载词需特殊处理（如‘叫餐’译为order food恰当，无需本土化替换），语气（轻微抱怨）也通过but now及语序得以保留。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"原文隐含口语语境和即时性（‘现在都等到7点了’含不耐烦与时间流逝感），译文用‘now I haven’t eaten it until 7 o’clock’破坏了这一语境——英语中‘not…until’在此处不合习惯，应为‘still haven’t eaten’或‘haven’t eaten yet’，导致语境失真。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了‘想早叫餐、早吃饭，但等到7点还没吃上’的核心意思，但‘haven’t eaten it until 7 o’clock’错误暗示7点才开始吃（即until表示动作持续到该时间点并结束），而原文强调‘到现在（7点）仍没吃上’，语义方向相反，属关键逻辑偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文三段逻辑：意图（order early）、目的（eat early）、现实反差（haven’t eaten…yet），虽有语义瑕疵，但信息组织路径与源文一致，未添加或遗漏主干成分。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文对‘叫餐/点外卖’和‘吃饭延迟’的日常表达均自然，无文化负载词需特殊处理（如‘叫餐’译为order food恰当，无需本土化替换），语气（轻微抱怨）也通过but now及语序得以保留。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"原文隐含口语语境和即时性（‘现在都等到7点了’含不耐烦与时间流逝感），译文用‘now I haven’t eaten it until 7 o’clock’破坏了这一语境——英语中‘not…until’在此处不合习惯，应为‘still haven’t eaten’或‘haven’t eaten yet’，导致语境失真。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012856,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1103",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "761aff7004d95384a155ea8d0a7b4d2fba6229a7ef56af5485f2710e256cbbf0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a941079a823f2f0e9013154bcf7efeb4354b65adf1b86b53108d3262d2648b8a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:29.006+00:00",
+  "response_received_utc": "2026-11-27T22:35:31.294+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:29.006+00:00",
+  "latency_seconds": 2.288,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:29.006+00:00",
+    "received_utc": "2026-11-27T22:35:31.294+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.288,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "421a068a-ef3c-4c8e-9558-c794beddfd6c",
+   "object": "chat.completion",
+   "created": 1795818929,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要原则，但存在语义遗漏（如“按需设岗”中的“需”未充分体现，“谁开发、谁使用、谁负责”的责任主体关系表述不够清晰）和个别误译（如“公开”译为publicity不够准确，应为openness/transparency），且“一人一岗”译为one position with one staff略显生硬，但整体隐含意义基本可理解。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“按需设岗”“动态管理”等译法基本恰当，但部分术语处理不够精准（如“公开”译法不当），语法结构存在歧义（如“the unit that develops and uses the positions shall be responsible for it”中it指代不明），反馈显示误译和语义丢失并存，段落结构基本清晰但专业一致性有待提升。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了目标语言的专业领域风格，但“publicity”一词在英语中可能引发负面联想（宣传），未完全适配目标文化的语言习惯，且对“自愿公开”等政策细节的背景信息补充不足，整体一致性尚可。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配岗位管理领域的专业语境，但部分术语（如“公开”译为publicity）和表述（如“voluntariness”）不够符合英语专业文献的惯用表达，对源文政策细节的背景信息提供不足，影响读者对复杂语境要素的完整理解。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 393,
+    "total_tokens": 1047,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 398
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要原则，但存在语义遗漏（如“按需设岗”中的“需”未充分体现，“谁开发、谁使用、谁负责”的责任主体关系表述不够清晰）和个别误译（如“公开”译为publicity不够准确，应为openness/transparency），且“一人一岗”译为one position with one staff略显生硬，但整体隐含意义基本可理解。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“按需设岗”“动态管理”等译法基本恰当，但部分术语处理不够精准（如“公开”译法不当），语法结构存在歧义（如“the unit that develops and uses the positions shall be responsible for it”中it指代不明），反馈显示误译和语义丢失并存，段落结构基本清晰但专业一致性有待提升。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了目标语言的专业领域风格，但“publicity”一词在英语中可能引发负面联想（宣传），未完全适配目标文化的语言习惯，且对“自愿公开”等政策细节的背景信息补充不足，整体一致性尚可。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配岗位管理领域的专业语境，但部分术语（如“公开”译为publicity）和表述（如“voluntariness”）不够符合英语专业文献的惯用表达，对源文政策细节的背景信息提供不足，影响读者对复杂语境要素的完整理解。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要原则，但存在语义遗漏（如“按需设岗”中的“需”未充分体现，“谁开发、谁使用、谁负责”的责任主体关系表述不够清晰）和个别误译（如“公开”译为publicity不够准确，应为openness/transparency），且“一人一岗”译为one position with one staff略显生硬，但整体隐含意义基本可理解。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“按需设岗”“动态管理”等译法基本恰当，但部分术语处理不够精准（如“公开”译法不当），语法结构存在歧义（如“the unit that develops and uses the positions shall be responsible for it”中it指代不明），反馈显示误译和语义丢失并存，段落结构基本清晰但专业一致性有待提升。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了目标语言的专业领域风格，但“publicity”一词在英语中可能引发负面联想（宣传），未完全适配目标文化的语言习惯，且对“自愿公开”等政策细节的背景信息补充不足，整体一致性尚可。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配岗位管理领域的专业语境，但部分术语（如“公开”译为publicity）和表述（如“voluntariness”）不够符合英语专业文献的惯用表达，对源文政策细节的背景信息提供不足，影响读者对复杂语境要素的完整理解。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00197512,
+ "api_key_env_var": "LLM_API_KEY"
+}

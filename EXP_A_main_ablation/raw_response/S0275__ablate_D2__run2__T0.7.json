@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0275",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f57f6c7f2d179bd7b7162cf08af276dcaa6f12736115e28e5fe28b44aa92a132"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "62b36e0f871fdb1c024e6d85b0829c04ba123df34c8aa1e4cfc53cd27f4d5dbc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:10.288+00:00",
+  "response_received_utc": "2026-11-27T21:39:12.672+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:10.288+00:00",
+  "latency_seconds": 2.384,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:10.288+00:00",
+    "received_utc": "2026-11-27T21:39:12.672+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.384,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "75e55971-555d-4fbf-9eeb-94c5925beb74",
+   "object": "chat.completion",
+   "created": 1795815550,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将被动结构\\\"They were released to support\\\"错误处理为主动的\\\"他们被释放是为了支持\\\"，导致语义关系颠倒；同时遗漏了\\\"on trial\\\"（受审）这一关键信息，造成语义遗漏和误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了翻译任务要求，但未充分识别源文中的被动语态和关键信息点，导致语义归因出现偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"\\\"Black Lives Matter\\\"译为\\\"黑人的命也是命\\\"是常见译法，但\\\"slave trader statue\\\"译为\\\"奴隶贩子雕像\\\"可能引发歧义（雕像本身是奴隶贩子还是纪念奴隶贩子），文化背景调整不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了社会运动语境，但\\\"on trial\\\"的缺失使读者无法理解抗议者受审这一关键背景，影响语境连贯性。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 276,
+    "total_tokens": 838,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 178
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将被动结构\\\"They were released to support\\\"错误处理为主动的\\\"他们被释放是为了支持\\\"，导致语义关系颠倒；同时遗漏了\\\"on trial\\\"（受审）这一关键信息，造成语义遗漏和误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了翻译任务要求，但未充分识别源文中的被动语态和关键信息点，导致语义归因出现偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"\\\"Black Lives Matter\\\"译为\\\"黑人的命也是命\\\"是常见译法，但\\\"slave trader statue\\\"译为\\\"奴隶贩子雕像\\\"可能引发歧义（雕像本身是奴隶贩子还是纪念奴隶贩子），文化背景调整不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了社会运动语境，但\\\"on trial\\\"的缺失使读者无法理解抗议者受审这一关键背景，影响语境连贯性。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将被动结构\\\"They were released to support\\\"错误处理为主动的\\\"他们被释放是为了支持\\\"，导致语义关系颠倒；同时遗漏了\\\"on trial\\\"（受审）这一关键信息，造成语义遗漏和误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了翻译任务要求，但未充分识别源文中的被动语态和关键信息点，导致语义归因出现偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"\\\"Black Lives Matter\\\"译为\\\"黑人的命也是命\\\"是常见译法，但\\\"slave trader statue\\\"译为\\\"奴隶贩子雕像\\\"可能引发歧义（雕像本身是奴隶贩子还是纪念奴隶贩子），文化背景调整不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了社会运动语境，但\\\"on trial\\\"的缺失使读者无法理解抗议者受审这一关键背景，影响语境连贯性。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00128968,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0252",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "76e6607e54582c94f54cf414c3465cfc56aeb8a5f8c9cf982f7ac022d9de64cd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dad0cabd55646bf6d6553d2a1a50a7047f83575953dd91aae8ed2b1be55a8b62",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:51:02.996+00:00",
+  "response_received_utc": "2026-11-27T22:51:05.039+00:00",
+  "first_request_sent_utc": "2026-11-27T22:51:02.996+00:00",
+  "latency_seconds": 2.043,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:51:02.996+00:00",
+    "received_utc": "2026-11-27T22:51:05.039+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.043,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c7f756f4-dd22-4e91-b2f4-16250e804efa",
+   "object": "chat.completion",
+   "created": 1795819863,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'their'未明确指代但译文无依据地译为'家人'，造成指代错误；'hyping up'译为'炒作'带有贬义且不准确；'immediate priority'译为'当务之急'尚可，但整体语义有偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'their'和'hyping up'处理不当，译文添加了源文没有的'家人'，且'炒作'的贬义色彩与原文中性偏负面的'hyping up'不完全对应。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'good graces'译为'好感'基本达意，但'家人'的添加引入了源文未指定的文化关系，可能误导目标读者对语境的理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 585,
+    "completion_tokens": 212,
+    "total_tokens": 797,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 201
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'their'未明确指代但译文无依据地译为'家人'，造成指代错误；'hyping up'译为'炒作'带有贬义且不准确；'immediate priority'译为'当务之急'尚可，但整体语义有偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'their'和'hyping up'处理不当，译文添加了源文没有的'家人'，且'炒作'的贬义色彩与原文中性偏负面的'hyping up'不完全对应。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'good graces'译为'好感'基本达意，但'家人'的添加引入了源文未指定的文化关系，可能误导目标读者对语境的理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'their'未明确指代但译文无依据地译为'家人'，造成指代错误；'hyping up'译为'炒作'带有贬义且不准确；'immediate priority'译为'当务之急'尚可，但整体语义有偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'their'和'hyping up'处理不当，译文添加了源文没有的'家人'，且'炒作'的贬义色彩与原文中性偏负面的'hyping up'不完全对应。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'good graces'译为'好感'基本达意，但'家人'的添加引入了源文未指定的文化关系，可能误导目标读者对语境的理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00105668,
+ "api_key_env_var": "LLM_API_KEY"
+}

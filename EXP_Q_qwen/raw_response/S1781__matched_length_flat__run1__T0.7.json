@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1781",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a0d8b76f78ca364a64679e14127e0bc14ac6487496767d9619ba3e83bd498fff"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4bcfd0845cc48f88e57cca0bd9ca092e773ac2c67f74702f21a6c2df74a94e7f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:12.714+00:00",
+  "response_received_utc": "2026-11-27T22:00:21.050+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:12.714+00:00",
+  "latency_seconds": 8.336,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:12.714+00:00",
+    "received_utc": "2026-11-27T22:00:21.050+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.335,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的完整语义，疑问结构、主语‘你的骑手’、谓语‘去了哪里’均被忠实对应为‘where did your rider go’，时态（一般过去时）和语法功能完全匹配。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式类型（特指疑问句）与信息焦点（地点），未添加、删减或偏移提问意图，指令性语义路由清晰无歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语中可指骑行者、骑手或（特定语境下）外卖/快递骑手；虽中文‘骑手’在当代中国常隐含外卖员文化义项，但译文未显化该语境，属中性直译，文化适配度良好但稍欠语境特异性。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文保持了源文的口语化、即时性语境特征（如用于LBS定位查询或配送跟踪场景），但未体现可能隐含的紧急感或平台服务语境（如APP弹窗提示），语境锚定基本到位但细节张力略弱。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816813,
+   "id": "chatcmpl-40685823-f924-9584-8e69-2b164fae6048",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 661,
+    "total_tokens": 978
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的完整语义，疑问结构、主语‘你的骑手’、谓语‘去了哪里’均被忠实对应为‘where did your rider go’，时态（一般过去时）和语法功能完全匹配。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式类型（特指疑问句）与信息焦点（地点），未添加、删减或偏移提问意图，指令性语义路由清晰无歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语中可指骑行者、骑手或（特定语境下）外卖/快递骑手；虽中文‘骑手’在当代中国常隐含外卖员文化义项，但译文未显化该语境，属中性直译，文化适配度良好但稍欠语境特异性。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文保持了源文的口语化、即时性语境特征（如用于LBS定位查询或配送跟踪场景），但未体现可能隐含的紧急感或平台服务语境（如APP弹窗提示），语境锚定基本到位但细节张力略弱。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的完整语义，疑问结构、主语‘你的骑手’、谓语‘去了哪里’均被忠实对应为‘where did your rider go’，时态（一般过去时）和语法功能完全匹配。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式类型（特指疑问句）与信息焦点（地点），未添加、删减或偏移提问意图，指令性语义路由清晰无歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语中可指骑行者、骑手或（特定语境下）外卖/快递骑手；虽中文‘骑手’在当代中国常隐含外卖员文化义项，但译文未显化该语境，属中性直译，文化适配度良好但稍欠语境特异性。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文保持了源文的口语化、即时性语境特征（如用于LBS定位查询或配送跟踪场景），但未体现可能隐含的紧急感或平台服务语境（如APP弹窗提示），语境锚定基本到位但细节张力略弱。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S1905",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "28f80ad233af5479a67ca3be7b34184a9e5fd9d808c10ca789edce80c8e874fd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "440804d0a83dd89f0d849d8d9ca63366daedb5d37802d5cace4b4d836837ea9d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:05.930+00:00",
+  "response_received_utc": "2026-11-27T22:30:08.550+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:05.930+00:00",
+  "latency_seconds": 2.62,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:05.930+00:00",
+    "received_utc": "2026-11-27T22:30:08.550+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.62,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "57526f07-0436-4333-965e-5c0915e3feca",
+   "object": "chat.completion",
+   "created": 1795818606,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了源文大意，但存在多处语义不准确：'它们'的指代在译文中变为'their'可能不明确；'知道你们学不会'的主语被误加为'I know'；'搞个便宜货糊弄你们'的'搞'和'糊弄'译法生硬；'你们玩儿两次'的'玩儿'未体现；'你也不心疼'译为'you don't feel bad'语义偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'逻辑'、'潜台词'、'便宜货'、'糊弄'、'心疼'的译法不够准确或自然；语法结构存在歧义（如'I know'主语错误），整体准确性和一致性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对中文口语化表达如'糊弄'、'心疼'进行文化适应，直译导致目标读者可能难以理解其文化内涵，表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未充分适配目标语言的口语风格，部分表达生硬，且缺乏对源文讽刺语气的背景信息补充，影响读者理解。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 726,
+    "completion_tokens": 308,
+    "total_tokens": 1034,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 214
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了源文大意，但存在多处语义不准确：'它们'的指代在译文中变为'their'可能不明确；'知道你们学不会'的主语被误加为'I know'；'搞个便宜货糊弄你们'的'搞'和'糊弄'译法生硬；'你们玩儿两次'的'玩儿'未体现；'你也不心疼'译为'you don't feel bad'语义偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'逻辑'、'潜台词'、'便宜货'、'糊弄'、'心疼'的译法不够准确或自然；语法结构存在歧义（如'I know'主语错误），整体准确性和一致性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对中文口语化表达如'糊弄'、'心疼'进行文化适应，直译导致目标读者可能难以理解其文化内涵，表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未充分适配目标语言的口语风格，部分表达生硬，且缺乏对源文讽刺语气的背景信息补充，影响读者理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了源文大意，但存在多处语义不准确：'它们'的指代在译文中变为'their'可能不明确；'知道你们学不会'的主语被误加为'I know'；'搞个便宜货糊弄你们'的'搞'和'糊弄'译法生硬；'你们玩儿两次'的'玩儿'未体现；'你也不心疼'译为'you don't feel bad'语义偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'逻辑'、'潜台词'、'便宜货'、'糊弄'、'心疼'的译法不够准确或自然；语法结构存在歧义（如'I know'主语错误），整体准确性和一致性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对中文口语化表达如'糊弄'、'心疼'进行文化适应，直译导致目标读者可能难以理解其文化内涵，表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未充分适配目标语言的口语风格，部分表达生硬，且缺乏对源文讽刺语气的背景信息补充，影响读者理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145624,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1701",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "154c2e815a32bbadbf3ed55329e4bc8047b176a00cbece7235725bcd40063177"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "05ebf3eae971ab8b6f62afb3636ccd75835114bd6b314094d7af0472ece6550b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:54.720+00:00",
+  "response_received_utc": "2026-11-27T21:48:04.710+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:54.720+00:00",
+  "latency_seconds": 9.99,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:54.720+00:00",
+    "received_utc": "2026-11-27T21:48:04.710+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.99,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全颠倒源文语义：源文表达无奈接受（‘不满意也不行啦’）和对高运费（20元）的抱怨，译文却错误译为‘我只能满意！连运费都是20元’，将否定性情绪反转为肯定，且‘Even the delivery fee is 20 yuan’语法生硬、逻辑断裂，未传达‘不行啦’的让步/妥协语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文严重偏离源文指令意图——源文是用户表达不满与被迫接受的口语化反馈，译文却生成了与之矛盾的积极表态，说明模型未能正确识别并路由核心情感倾向和话语功能（抗议性让步句），导致响应方向彻底错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘不行啦’蕴含口语化妥协、轻微抱怨与自我宽慰的文化语用色彩，译文用‘I can only be satisfied!’不仅语义相反，且英语中无对应习语承载该种含蓄无奈；‘20 yuan’未转换单位或加注（如‘≈$2.8’），缺乏对目标读者货币认知的适配。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离原始对话情境——源文明显出自电商售后/物流争议场景，需传递消费者受制约的负面情绪，而译文呈现为心甘情愿的正面确认，完全丧失语境中的权力关系（消费者被动）、经济考量（运费占比高）及互动意图（申诉或施压）。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816075,
+   "id": "chatcmpl-3a14d7ae-54a4-95bf-8b4b-837a26ea24ea",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 389,
+    "prompt_tokens": 677,
+    "total_tokens": 1066
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全颠倒源文语义：源文表达无奈接受（‘不满意也不行啦’）和对高运费（20元）的抱怨，译文却错误译为‘我只能满意！连运费都是20元’，将否定性情绪反转为肯定，且‘Even the delivery fee is 20 yuan’语法生硬、逻辑断裂，未传达‘不行啦’的让步/妥协语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文严重偏离源文指令意图——源文是用户表达不满与被迫接受的口语化反馈，译文却生成了与之矛盾的积极表态，说明模型未能正确识别并路由核心情感倾向和话语功能（抗议性让步句），导致响应方向彻底错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘不行啦’蕴含口语化妥协、轻微抱怨与自我宽慰的文化语用色彩，译文用‘I can only be satisfied!’不仅语义相反，且英语中无对应习语承载该种含蓄无奈；‘20 yuan’未转换单位或加注（如‘≈$2.8’），缺乏对目标读者货币认知的适配。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离原始对话情境——源文明显出自电商售后/物流争议场景，需传递消费者受制约的负面情绪，而译文呈现为心甘情愿的正面确认，完全丧失语境中的权力关系（消费者被动）、经济考量（运费占比高）及互动意图（申诉或施压）。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全颠倒源文语义：源文表达无奈接受（‘不满意也不行啦’）和对高运费（20元）的抱怨，译文却错误译为‘我只能满意！连运费都是20元’，将否定性情绪反转为肯定，且‘Even the delivery fee is 20 yuan’语法生硬、逻辑断裂，未传达‘不行啦’的让步/妥协语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文严重偏离源文指令意图——源文是用户表达不满与被迫接受的口语化反馈，译文却生成了与之矛盾的积极表态，说明模型未能正确识别并路由核心情感倾向和话语功能（抗议性让步句），导致响应方向彻底错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘不行啦’蕴含口语化妥协、轻微抱怨与自我宽慰的文化语用色彩，译文用‘I can only be satisfied!’不仅语义相反，且英语中无对应习语承载该种含蓄无奈；‘20 yuan’未转换单位或加注（如‘≈$2.8’），缺乏对目标读者货币认知的适配。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离原始对话情境——源文明显出自电商售后/物流争议场景，需传递消费者受制约的负面情绪，而译文呈现为心甘情愿的正面确认，完全丧失语境中的权力关系（消费者被动）、经济考量（运费占比高）及互动意图（申诉或施压）。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013196,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

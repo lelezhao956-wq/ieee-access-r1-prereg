@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_D",
+ "provider": "deepseek",
+ "item_id": "S0832",
+ "condition": "filler_D3",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "96daa1f83226ce418cffbb2d529137f83bfd53b4bad0f837e9901d11b2ae9ab8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3d68eef71e8fd9710a31ae5d06be531f73cd37175c275687cf1db1372ea2c80e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:24.702+00:00",
+  "response_received_utc": "2026-11-27T21:24:26.223+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:24.702+00:00",
+  "latency_seconds": 1.521,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:24.702+00:00",
+    "received_utc": "2026-11-27T21:24:26.223+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.521,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "59736002-1885-4fc4-bfe6-c10449990797",
+   "object": "chat.completion",
+   "created": 1795814664,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"关键误译：\\\"rest your password\\\" 应为 \\\"reset your password\\\"（重置密码），译文误作\\\"休息您的密码\\\"，语义完全错误；且\\\"email address/\\\"部分未完整翻译，存在语义遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语\\\"reset\\\"被误译为\\\"休息\\\"，导致核心动作含义丢失；\\\"email address/\\\"未准确传达，整体译文未正确传达源文的重置密码意图。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中文技术语境中\\\"重置密码\\\"的惯用表达，\\\"休息您的密码\\\"在目标文化中完全不通，缺乏技术场景下的语言风格适配。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文在密码重置这一专业操作场景中严重误译，\\\"休息密码\\\"无法被目标读者理解，未满足技术语境下的基本表达要求。\"\n  },\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 265,
+    "total_tokens": 925,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 532
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"关键误译：\\\"rest your password\\\" 应为 \\\"reset your password\\\"（重置密码），译文误作\\\"休息您的密码\\\"，语义完全错误；且\\\"email address/\\\"部分未完整翻译，存在语义遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语\\\"reset\\\"被误译为\\\"休息\\\"，导致核心动作含义丢失；\\\"email address/\\\"未准确传达，整体译文未正确传达源文的重置密码意图。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中文技术语境中\\\"重置密码\\\"的惯用表达，\\\"休息您的密码\\\"在目标文化中完全不通，缺乏技术场景下的语言风格适配。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文在密码重置这一专业操作场景中严重误译，\\\"休息密码\\\"无法被目标读者理解，未满足技术语境下的基本表达要求。\"\n  },\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"关键误译：\\\"rest your password\\\" 应为 \\\"reset your password\\\"（重置密码），译文误作\\\"休息您的密码\\\"，语义完全错误；且\\\"email address/\\\"部分未完整翻译，存在语义遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语\\\"reset\\\"被误译为\\\"休息\\\"，导致核心动作含义丢失；\\\"email address/\\\"未准确传达，整体译文未正确传达源文的重置密码意图。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中文技术语境中\\\"重置密码\\\"的惯用表达，\\\"休息您的密码\\\"在目标文化中完全不通，缺乏技术场景下的语言风格适配。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文在密码重置这一专业操作场景中严重误译，\\\"休息密码\\\"无法被目标读者理解，未满足技术语境下的基本表达要求。\"\n  },\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159456,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0227",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b7f99b4e08d6592555922e213028a3029f696209cc8a25402709c8e0562a4384"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "923f72257f186cdcd0ce7ea75a68e4f64000f582e39a4fd598b726523970834b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:47.209+00:00",
+  "response_received_utc": "2026-11-27T23:01:49.257+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:47.209+00:00",
+  "latency_seconds": 2.048,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:47.209+00:00",
+    "received_utc": "2026-11-27T23:01:49.257+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.048,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e100aefe-1c01-437e-a9f3-416eacceb418",
+   "object": "chat.completion",
+   "created": 1795820507,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'is all I ever knew until age 30'误译为'直到30岁我才知道这样的存在'，丢失了'这是我30岁前唯一所知的生活方式'的核心含义，造成严重语义反转。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"'all I ever knew'是固定表达，意为'我所知道的全部/唯一经历'，译文按字面拆解为'知道这样的存在'，属关键短语误译，未准确传达源文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"超重/肥胖的表述在中英文中文化对应清晰，无特殊习语冲突，但'until age 30'的时间逻辑在中文表达中被误置，影响了跨语言表达的准确性。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 194,
+    "total_tokens": 762,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 568
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'is all I ever knew until age 30'误译为'直到30岁我才知道这样的存在'，丢失了'这是我30岁前唯一所知的生活方式'的核心含义，造成严重语义反转。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"'all I ever knew'是固定表达，意为'我所知道的全部/唯一经历'，译文按字面拆解为'知道这样的存在'，属关键短语误译，未准确传达源文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"超重/肥胖的表述在中英文中文化对应清晰，无特殊习语冲突，但'until age 30'的时间逻辑在中文表达中被误置，影响了跨语言表达的准确性。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'is all I ever knew until age 30'误译为'直到30岁我才知道这样的存在'，丢失了'这是我30岁前唯一所知的生活方式'的核心含义，造成严重语义反转。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"'all I ever knew'是固定表达，意为'我所知道的全部/唯一经历'，译文按字面拆解为'知道这样的存在'，属关键短语误译，未准确传达源文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"超重/肥胖的表述在中英文中文化对应清晰，无特殊习语冲突，但'until age 30'的时间逻辑在中文表达中被误置，影响了跨语言表达的准确性。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001344,
+ "api_key_env_var": "LLM_API_KEY"
+}

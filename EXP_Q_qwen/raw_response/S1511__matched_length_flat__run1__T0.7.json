@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1511",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9886ea86140f84cb7b47e8b88d3f0c3bb96c8a3c430287d0c284af171cc94d4f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "aa2771d81fa78cc309fcd34448af93c118901df4baaea78ffe1276c0f210b488",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:30.615+00:00",
+  "response_received_utc": "2026-11-27T21:55:39.371+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:30.615+00:00",
+  "latency_seconds": 8.756,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:30.615+00:00",
+    "received_utc": "2026-11-27T21:55:39.371+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.756,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了漏送餐品和当前仅有一个虾饺的事实，但‘shrimp dumping’是严重误译（应为shrimp dumpling），且‘missed some food in the delivery’弱化了源文‘漏送餐品’的明确责任归属，语义精度不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑一致：时间状语+主语+问题事件+结果+情绪反问，信息顺序和焦点分布（如强调‘only one’对应‘就一个’）基本合理，符合指令式表达路由要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Shrimp dumping' is a nonsensical and potentially offensive mistranslation (confusing 'dumpling' with 'dumping'), and the exclamation + question mark tone ('! ?') fails to mirror the Chinese rhetorical frustration; Western readers would perceive it as confused or unidiomatic rather than authentically annoyed. \"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation assumes a generic food delivery context but omits pragmatic cues: ‘#PRS_ORG#’ is preserved but not contextualized for English readers (e.g., no hint it’s a restaurant/app name), and ‘虾饺’ as a culturally specific dim sum item loses authenticity via the garbled term, weakening real-world usability.\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816531,
+   "id": "chatcmpl-b4fbb4bf-a6be-9cd9-93ae-aa7ba5e3b9f2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 694,
+    "total_tokens": 1031
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了漏送餐品和当前仅有一个虾饺的事实，但‘shrimp dumping’是严重误译（应为shrimp dumpling），且‘missed some food in the delivery’弱化了源文‘漏送餐品’的明确责任归属，语义精度不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑一致：时间状语+主语+问题事件+结果+情绪反问，信息顺序和焦点分布（如强调‘only one’对应‘就一个’）基本合理，符合指令式表达路由要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Shrimp dumping' is a nonsensical and potentially offensive mistranslation (confusing 'dumpling' with 'dumping'), and the exclamation + question mark tone ('! ?') fails to mirror the Chinese rhetorical frustration; Western readers would perceive it as confused or unidiomatic rather than authentically annoyed. \"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation assumes a generic food delivery context but omits pragmatic cues: ‘#PRS_ORG#’ is preserved but not contextualized for English readers (e.g., no hint it’s a restaurant/app name), and ‘虾饺’ as a culturally specific dim sum item loses authenticity via the garbled term, weakening real-world usability.\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了漏送餐品和当前仅有一个虾饺的事实，但‘shrimp dumping’是严重误译（应为shrimp dumpling），且‘missed some food in the delivery’弱化了源文‘漏送餐品’的明确责任归属，语义精度不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑一致：时间状语+主语+问题事件+结果+情绪反问，信息顺序和焦点分布（如强调‘only one’对应‘就一个’）基本合理，符合指令式表达路由要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Shrimp dumping' is a nonsensical and potentially offensive mistranslation (confusing 'dumpling' with 'dumping'), and the exclamation + question mark tone ('! ?') fails to mirror the Chinese rhetorical frustration; Western readers would perceive it as confused or unidiomatic rather than authentically annoyed. \"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation assumes a generic food delivery context but omits pragmatic cues: ‘#PRS_ORG#’ is preserved but not contextualized for English readers (e.g., no hint it’s a restaurant/app name), and ‘虾饺’ as a culturally specific dim sum item loses authenticity via the garbled term, weakening real-world usability.\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012292,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

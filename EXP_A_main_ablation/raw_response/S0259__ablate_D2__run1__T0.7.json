@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0259",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ece0ab2a2a33901cbea1fb6e0534a402fc5947938c49cec2e451193ede4d3023"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7c595bda5447cdef66743daa8371259e964a0c30ca1849348e3bccb8630d84c6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:19.414+00:00",
+  "response_received_utc": "2026-11-27T21:52:20.748+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:19.414+00:00",
+  "latency_seconds": 1.334,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:19.414+00:00",
+    "received_utc": "2026-11-27T21:52:20.748+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.334,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b69c2591-3e58-43f3-90f0-612f33b1811c",
+   "object": "chat.completion",
+   "created": 1795816339,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将习语'the other side of the picture'直译为'图片的另一面'，丢失了'另一角度/另一面情况'的隐含意义，造成语义误译。\"}, \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文的问句结构，但未识别习语性质，处理方式欠妥。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将英语习语映射为中文对应表达（如'另一面'或'另一角度'），跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"缺乏上下文时直译尚可理解，但作为独立句子未提供足够背景帮助读者把握习语含义。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 194,
+    "total_tokens": 729,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 535
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将习语'the other side of the picture'直译为'图片的另一面'，丢失了'另一角度/另一面情况'的隐含意义，造成语义误译。\"}, \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文的问句结构，但未识别习语性质，处理方式欠妥。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将英语习语映射为中文对应表达（如'另一面'或'另一角度'），跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"缺乏上下文时直译尚可理解，但作为独立句子未提供足够背景帮助读者把握习语含义。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将习语'the other side of the picture'直译为'图片的另一面'，丢失了'另一角度/另一面情况'的隐含意义，造成语义误译。\"}, \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文的问句结构，但未识别习语性质，处理方式欠妥。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将英语习语映射为中文对应表达（如'另一面'或'另一角度'），跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"缺乏上下文时直译尚可理解，但作为独立句子未提供足够背景帮助读者把握习语含义。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001311,
+ "api_key_env_var": "LLM_API_KEY"
+}

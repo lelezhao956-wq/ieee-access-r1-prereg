@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1064",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6fe2a611b6bf3036497cf9115cca1126cfbe023de07a8e5dad7b5c522ac0c3eb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "eec09ba91bf0b0838723edf87e63723b4d231f4eadef0558fd2f11c603dea359",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:24.116+00:00",
+  "response_received_utc": "2026-11-27T21:54:33.909+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:24.116+00:00",
+  "latency_seconds": 9.794,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:24.116+00:00",
+    "received_utc": "2026-11-27T21:54:33.909+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.794,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'post-season'应为'playoff'（更符合体育术语习惯）；'age group U6 to U18'语法错误且不自然，应为'athletes aged U6 to U18'；'national teams'严重误译，源文'全市256支代表队'指市级（city-level）代表队，非国家级；'a total of attracting'结构错误且冗余。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体响应了源文所有关键要素（赛制、年龄、组别、队伍数、人数），未遗漏任何显性信息点，仅在术语准确性和语法表达上失当，属于忠实执行指令但执行质量中等。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将'全市代表队'译作'national teams'构成严重文化错位，混淆中国地方赛事层级（市属 vs 国家级），且'U6/U18'等年龄分组虽为国际通用符号，但搭配错误表达削弱了目标读者对赛事性质（青少年业余联赛）的文化认知准确性。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文置于体育报道语境下基本可理解，但'national teams'会误导读者以为是国家队选拔赛，'post-season competitions'在篮球/足球语境中易与NBA/NFL等职业联赛混淆，未能准确锚定中国城市青少年业余联赛这一具体语境。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816465,
+   "id": "chatcmpl-7a8103e7-8174-94fb-9786-bbd6c620506a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 379,
+    "prompt_tokens": 754,
+    "total_tokens": 1133
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'post-season'应为'playoff'（更符合体育术语习惯）；'age group U6 to U18'语法错误且不自然，应为'athletes aged U6 to U18'；'national teams'严重误译，源文'全市256支代表队'指市级（city-level）代表队，非国家级；'a total of attracting'结构错误且冗余。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体响应了源文所有关键要素（赛制、年龄、组别、队伍数、人数），未遗漏任何显性信息点，仅在术语准确性和语法表达上失当，属于忠实执行指令但执行质量中等。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将'全市代表队'译作'national teams'构成严重文化错位，混淆中国地方赛事层级（市属 vs 国家级），且'U6/U18'等年龄分组虽为国际通用符号，但搭配错误表达削弱了目标读者对赛事性质（青少年业余联赛）的文化认知准确性。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文置于体育报道语境下基本可理解，但'national teams'会误导读者以为是国家队选拔赛，'post-season competitions'在篮球/足球语境中易与NBA/NFL等职业联赛混淆，未能准确锚定中国城市青少年业余联赛这一具体语境。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'post-season'应为'playoff'（更符合体育术语习惯）；'age group U6 to U18'语法错误且不自然，应为'athletes aged U6 to U18'；'national teams'严重误译，源文'全市256支代表队'指市级（city-level）代表队，非国家级；'a total of attracting'结构错误且冗余。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体响应了源文所有关键要素（赛制、年龄、组别、队伍数、人数），未遗漏任何显性信息点，仅在术语准确性和语法表达上失当，属于忠实执行指令但执行质量中等。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将'全市代表队'译作'national teams'构成严重文化错位，混淆中国地方赛事层级（市属 vs 国家级），且'U6/U18'等年龄分组虽为国际通用符号，但搭配错误表达削弱了目标读者对赛事性质（青少年业余联赛）的文化认知准确性。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文置于体育报道语境下基本可理解，但'national teams'会误导读者以为是国家队选拔赛，'post-season competitions'在篮球/足球语境中易与NBA/NFL等职业联赛混淆，未能准确锚定中国城市青少年业余联赛这一具体语境。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013612,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

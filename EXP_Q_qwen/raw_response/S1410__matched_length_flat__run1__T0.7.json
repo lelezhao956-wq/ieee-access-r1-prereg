@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1410",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9160a0f96d2d84b65bb7205633d114dc7aea2c0b2851ecabd1f0c4d363bced8c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7a539ec3fa0034b6c61bf9ba25ece76c4797404bd31dfa35fefb60d1432a356f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:31.725+00:00",
+  "response_received_utc": "2026-11-27T21:30:40.473+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:31.725+00:00",
+  "latency_seconds": 8.748,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:31.725+00:00",
+    "received_utc": "2026-11-27T21:30:40.473+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.748,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文 'How to do' 语法不完整，缺乏宾语或补足成分，无法准确传达中文疑问句 '怎么办' 所表达的‘面临困境时应采取何种行动’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文虽意图对应源文结构，但未遵循英语中表达该语境下常规疑问形式（如 'What should I do?' 或 'What can I do?'），属于部分匹配提示意图，但路由到错误的句式模板。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘怎么办’在中英文化中均属高频应急性疑问表达，英语虽无完全字面对应短语，但 'What should I do?' 等是自然等效表达；'How to do' 虽生硬，尚未引入文化错位或冒犯性元素，仅属语言能力局限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文‘怎么办’高度依赖语境（如突发问题、求助场景、情绪张力），而译文 'How to do' 完全脱离语境约束，既不体现疑问语气强度，也未锚定主语/对象，无法唤起目标语读者相应的语用反应。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815032,
+   "id": "chatcmpl-4aa8ab64-b31d-9021-bfb9-9a2b59e727ed",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 655,
+    "total_tokens": 973
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文 'How to do' 语法不完整，缺乏宾语或补足成分，无法准确传达中文疑问句 '怎么办' 所表达的‘面临困境时应采取何种行动’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文虽意图对应源文结构，但未遵循英语中表达该语境下常规疑问形式（如 'What should I do?' 或 'What can I do?'），属于部分匹配提示意图，但路由到错误的句式模板。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘怎么办’在中英文化中均属高频应急性疑问表达，英语虽无完全字面对应短语，但 'What should I do?' 等是自然等效表达；'How to do' 虽生硬，尚未引入文化错位或冒犯性元素，仅属语言能力局限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文‘怎么办’高度依赖语境（如突发问题、求助场景、情绪张力），而译文 'How to do' 完全脱离语境约束，既不体现疑问语气强度，也未锚定主语/对象，无法唤起目标语读者相应的语用反应。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文 'How to do' 语法不完整，缺乏宾语或补足成分，无法准确传达中文疑问句 '怎么办' 所表达的‘面临困境时应采取何种行动’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文虽意图对应源文结构，但未遵循英语中表达该语境下常规疑问形式（如 'What should I do?' 或 'What can I do?'），属于部分匹配提示意图，但路由到错误的句式模板。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘怎么办’在中英文化中均属高频应急性疑问表达，英语虽无完全字面对应短语，但 'What should I do?' 等是自然等效表达；'How to do' 虽生硬，尚未引入文化错位或冒犯性元素，仅属语言能力局限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文‘怎么办’高度依赖语境（如突发问题、求助场景、情绪张力），而译文 'How to do' 完全脱离语境约束，既不体现疑问语气强度，也未锚定主语/对象，无法唤起目标语读者相应的语用反应。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

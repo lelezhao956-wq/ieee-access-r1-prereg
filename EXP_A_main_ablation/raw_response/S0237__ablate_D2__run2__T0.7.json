@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0237",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9c286b1fae37203f46c1015c81acb68c383506bde5c010a815248f6fe28124ed"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9cfb1d88361fe5fd65d926c3f5e7d6cbee82fd5bcc0a1863cc9754a608836c4c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:16.129+00:00",
+  "response_received_utc": "2026-11-27T22:05:17.651+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:16.129+00:00",
+  "latency_seconds": 1.522,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:16.129+00:00",
+    "received_utc": "2026-11-27T22:05:17.651+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.522,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "043c0362-de07-4713-9d88-6332c0fe384d",
+   "object": "chat.completion",
+   "created": 1795817116,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文'put him on two closes in a row'是棒球术语（指连续两场作为终结投手登场），译文'关闭了他'完全误译，丢失了'put on'的'安排上场'含义、'closes'的名词术语义，且'连续两次关闭了他'造成严重语义歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未识别源文的棒球专业语境，将'closes'误作动词'关闭'处理，但'连续两次'保留了频率信息，部分对应了源文结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未对棒球文化术语'closes'做任何适应或解释，'关闭了他'在目标文化中无对应表达，造成跨文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离棒球运动语境，未提供任何领域知识或背景信息，'关闭了他'在体育语境中不可理解。\"},\n  \"overall_score\": 1.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 263,
+    "total_tokens": 798,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 535
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文'put him on two closes in a row'是棒球术语（指连续两场作为终结投手登场），译文'关闭了他'完全误译，丢失了'put on'的'安排上场'含义、'closes'的名词术语义，且'连续两次关闭了他'造成严重语义歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未识别源文的棒球专业语境，将'closes'误作动词'关闭'处理，但'连续两次'保留了频率信息，部分对应了源文结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未对棒球文化术语'closes'做任何适应或解释，'关闭了他'在目标文化中无对应表达，造成跨文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离棒球运动语境，未提供任何领域知识或背景信息，'关闭了他'在体育语境中不可理解。\"},\n  \"overall_score\": 1.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文'put him on two closes in a row'是棒球术语（指连续两场作为终结投手登场），译文'关闭了他'完全误译，丢失了'put on'的'安排上场'含义、'closes'的名词术语义，且'连续两次关闭了他'造成严重语义歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文未识别源文的棒球专业语境，将'closes'误作动词'关闭'处理，但'连续两次'保留了频率信息，部分对应了源文结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未对棒球文化术语'closes'做任何适应或解释，'关闭了他'在目标文化中无对应表达，造成跨文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离棒球运动语境，未提供任何领域知识或背景信息，'关闭了他'在体育语境中不可理解。\"},\n  \"overall_score\": 1.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001587,
+ "api_key_env_var": "LLM_API_KEY"
+}

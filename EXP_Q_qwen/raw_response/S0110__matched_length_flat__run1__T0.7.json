@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0110",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "04684056e3a13cb94c3f0e391d6aa51e3ee10bc31086d8f6f0604fcb356ab221"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "325e880eaf4739bd7dfb7bdbc3af3085e1124f5b9c77cf9492c840e18ded530d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:43.184+00:00",
+  "response_received_utc": "2026-11-27T21:34:52.307+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:43.184+00:00",
+  "latency_seconds": 9.123,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:43.184+00:00",
+    "received_utc": "2026-11-27T21:34:52.307+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.123,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'do not deliver postal tubes along with letters and small packets'误译为'不提供邮政管以及信件和小包裹'，'deliver'被错译为'提供'，'postal tubes'译成生硬直译'邮政管'（应为'邮筒'或更准确的'圆筒形邮包/邮筒状包装'），且'along with'表并列递送关系被扭曲为并列宾语，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息结构和句式逻辑（提醒+原因），但关键动词和名词搭配错误导致指令意图弱化；用户本应被警示配送限制，而译文却暗示服务缺失，提示功能部分失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文‘邮政服务’‘信件’‘小包裹’等术语符合目标语境常规表达，虽‘邮政管’欠妥但整体未引发文化误解或冒犯，属可接受的技术性偏差。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"原文属跨境物流说明场景，译文未体现‘postal tubes’作为特定运输容器（常指硬质圆筒状快递包装）的专业语境，误植为普通‘管’，削弱了对收件人实际操作（如无法投递至信箱）的提示效力。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815284,
+   "id": "chatcmpl-9ace1e40-a482-9433-b545-5ae776862227",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 692,
+    "total_tokens": 1043
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'do not deliver postal tubes along with letters and small packets'误译为'不提供邮政管以及信件和小包裹'，'deliver'被错译为'提供'，'postal tubes'译成生硬直译'邮政管'（应为'邮筒'或更准确的'圆筒形邮包/邮筒状包装'），且'along with'表并列递送关系被扭曲为并列宾语，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息结构和句式逻辑（提醒+原因），但关键动词和名词搭配错误导致指令意图弱化；用户本应被警示配送限制，而译文却暗示服务缺失，提示功能部分失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文‘邮政服务’‘信件’‘小包裹’等术语符合目标语境常规表达，虽‘邮政管’欠妥但整体未引发文化误解或冒犯，属可接受的技术性偏差。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"原文属跨境物流说明场景，译文未体现‘postal tubes’作为特定运输容器（常指硬质圆筒状快递包装）的专业语境，误植为普通‘管’，削弱了对收件人实际操作（如无法投递至信箱）的提示效力。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'do not deliver postal tubes along with letters and small packets'误译为'不提供邮政管以及信件和小包裹'，'deliver'被错译为'提供'，'postal tubes'译成生硬直译'邮政管'（应为'邮筒'或更准确的'圆筒形邮包/邮筒状包装'），且'along with'表并列递送关系被扭曲为并列宾语，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息结构和句式逻辑（提醒+原因），但关键动词和名词搭配错误导致指令意图弱化；用户本应被警示配送限制，而译文却暗示服务缺失，提示功能部分失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文‘邮政服务’‘信件’‘小包裹’等术语符合目标语境常规表达，虽‘邮政管’欠妥但整体未引发文化误解或冒犯，属可接受的技术性偏差。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"原文属跨境物流说明场景，译文未体现‘postal tubes’作为特定运输容器（常指硬质圆筒状快递包装）的专业语境，误植为普通‘管’，削弱了对收件人实际操作（如无法投递至信箱）的提示效力。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012556,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

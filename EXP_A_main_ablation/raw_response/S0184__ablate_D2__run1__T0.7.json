@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0184",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a883a33a0e178e972bbce0d9505677881ed2a1c5ee5d49f810a55afdcd6d6807"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4415f7064a7bc8ffd05461d7cf6e35629ee0e2e0726af4916130b28f5be1b9bb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:50:50.218+00:00",
+  "response_received_utc": "2026-11-27T22:50:51.620+00:00",
+  "first_request_sent_utc": "2026-11-27T22:50:50.218+00:00",
+  "latency_seconds": 1.402,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:50:50.218+00:00",
+    "received_utc": "2026-11-27T22:50:51.620+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.402,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "49d8088d-85b3-42c1-9447-b8bca2cb64af",
+   "object": "chat.completion",
+   "created": 1795819850,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"将'touched down'误译为'飞机着陆'，丢失了'touched down'在上下文中可能指飞机着陆但源文未明确'飞机'，且'get out of the parking lot'译为'离开停车场'基本准确，但整体语义因'飞机'的添加而偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未提供prompt_routing维度评估要求，但根据语义归因和语境锚定综合判断，译文基本符合任务背景但存在语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文考虑了目标文化表达规范，'停车场'和'着陆'的翻译符合中文习惯，但'touched down'的文化隐含意义（可能指飞机降落）处理不够准确。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了目标语言风格，但未提供足够背景信息帮助读者理解源文细节，且'touched down'的领域知识处理不够精确。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 256,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 164
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"将'touched down'误译为'飞机着陆'，丢失了'touched down'在上下文中可能指飞机着陆但源文未明确'飞机'，且'get out of the parking lot'译为'离开停车场'基本准确，但整体语义因'飞机'的添加而偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未提供prompt_routing维度评估要求，但根据语义归因和语境锚定综合判断，译文基本符合任务背景但存在语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文考虑了目标文化表达规范，'停车场'和'着陆'的翻译符合中文习惯，但'touched down'的文化隐含意义（可能指飞机降落）处理不够准确。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了目标语言风格，但未提供足够背景信息帮助读者理解源文细节，且'touched down'的领域知识处理不够精确。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"将'touched down'误译为'飞机着陆'，丢失了'touched down'在上下文中可能指飞机着陆但源文未明确'飞机'，且'get out of the parking lot'译为'离开停车场'基本准确，但整体语义因'飞机'的添加而偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未提供prompt_routing维度评估要求，但根据语义归因和语境锚定综合判断，译文基本符合任务背景但存在语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文考虑了目标文化表达规范，'停车场'和'着陆'的翻译符合中文习惯，但'touched down'的文化隐含意义（可能指飞机降落）处理不够准确。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了目标语言风格，但未提供足够背景信息帮助读者理解源文细节，且'touched down'的领域知识处理不够精确。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00119568,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0080",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8cdd2a170003729590b29d4f4b92d644d3b98b6c19509e3ce188ff55af0b11df"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5d6cbb565e7998f0220eb3311cf97ed1a2e4a9e72b57c13d80f6e674e4cdf282",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:42.197+00:00",
+  "response_received_utc": "2026-11-27T22:27:53.204+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:42.197+00:00",
+  "latency_seconds": 11.006,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:42.197+00:00",
+    "received_utc": "2026-11-27T22:27:53.204+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.006,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'go viral'译为'病毒式传播'（动词误作名词性短语），'eye-watering'错译为'令人垂涎的'（本义是‘令人震惊/咋舌的’，与食欲无关），'20十亿美元'属严重数字表达错误（应为'200亿美元'），'12th biggest crypto...by valuation'结构混乱且未准确体现‘按市值排名’的逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循了源文的信息结构和逻辑顺序，但关键术语处理不当（如meme-crypto未加引号或解释，'valuation'误植为'估值'而非更准确的'市值排名'），导致专业读者可能误解技术语境。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Eye-watering'作为英式英语中表强烈惊讶的习语，被直译为'令人垂涎的'造成严重文化错位（混淆视觉冲击与味觉欲望）；'meme-crypto'作为加密领域特有文化标签，未采用中文社区通用译法（如'模因币'或保留英文加注），削弱了圈内读者的认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别金融报道语境，但未能准确锚定'crypto market cap ranking'这一专业话语惯例（'12th biggest crypto by valuation'应规范译为'按市值计算全球第12大加密货币'），且'20十亿美元'暴露对中文数字单位规则（'十亿=1 billion'，故20×10^9=200亿）的严重失察，影响专业可信度。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818463,
+   "id": "chatcmpl-e3052ba8-63c9-9062-9961-21988c336b62",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 439,
+    "prompt_tokens": 759,
+    "total_tokens": 1198
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'go viral'译为'病毒式传播'（动词误作名词性短语），'eye-watering'错译为'令人垂涎的'（本义是‘令人震惊/咋舌的’，与食欲无关），'20十亿美元'属严重数字表达错误（应为'200亿美元'），'12th biggest crypto...by valuation'结构混乱且未准确体现‘按市值排名’的逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循了源文的信息结构和逻辑顺序，但关键术语处理不当（如meme-crypto未加引号或解释，'valuation'误植为'估值'而非更准确的'市值排名'），导致专业读者可能误解技术语境。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Eye-watering'作为英式英语中表强烈惊讶的习语，被直译为'令人垂涎的'造成严重文化错位（混淆视觉冲击与味觉欲望）；'meme-crypto'作为加密领域特有文化标签，未采用中文社区通用译法（如'模因币'或保留英文加注），削弱了圈内读者的认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别金融报道语境，但未能准确锚定'crypto market cap ranking'这一专业话语惯例（'12th biggest crypto by valuation'应规范译为'按市值计算全球第12大加密货币'），且'20十亿美元'暴露对中文数字单位规则（'十亿=1 billion'，故20×10^9=200亿）的严重失察，影响专业可信度。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'go viral'译为'病毒式传播'（动词误作名词性短语），'eye-watering'错译为'令人垂涎的'（本义是‘令人震惊/咋舌的’，与食欲无关），'20十亿美元'属严重数字表达错误（应为'200亿美元'），'12th biggest crypto...by valuation'结构混乱且未准确体现‘按市值排名’的逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循了源文的信息结构和逻辑顺序，但关键术语处理不当（如meme-crypto未加引号或解释，'valuation'误植为'估值'而非更准确的'市值排名'），导致专业读者可能误解技术语境。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Eye-watering'作为英式英语中表强烈惊讶的习语，被直译为'令人垂涎的'造成严重文化错位（混淆视觉冲击与味觉欲望）；'meme-crypto'作为加密领域特有文化标签，未采用中文社区通用译法（如'模因币'或保留英文加注），削弱了圈内读者的认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别金融报道语境，但未能准确锚定'crypto market cap ranking'这一专业话语惯例（'12th biggest crypto by valuation'应规范译为'按市值计算全球第12大加密货币'），且'20十亿美元'暴露对中文数字单位规则（'十亿=1 billion'，故20×10^9=200亿）的严重失察，影响专业可信度。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014852,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

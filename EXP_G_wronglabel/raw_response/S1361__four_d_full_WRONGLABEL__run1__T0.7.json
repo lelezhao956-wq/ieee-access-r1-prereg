@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1361",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3bcef29807cfc2581e1c538ffe18236c7f5440ce45b1141b692e1f774775ed85"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "10f360591ce290b5be3915da1eeb161f0935011adfe54cbe762895ef66a942dc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:28.853+00:00",
+  "response_received_utc": "2026-11-27T22:48:30.374+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:28.853+00:00",
+  "latency_seconds": 1.522,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:28.853+00:00",
+    "received_utc": "2026-11-27T22:48:30.374+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.522,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7503a010-6a92-42c2-b88c-b9cb36a3235d",
+   "object": "chat.completion",
+   "created": 1795819709,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中文错误地译为英文，且'确认订单'被译为'confirmed order'（应理解为'order confirmation'），语义方向完全错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文为中文，译文却为英文，未按翻译任务要求输出中文，关键术语'确认订单'译法不当，整体传达错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'确认订单'译为'confirmed order'在电商语境下可理解，但译文语言错误导致文化适配无意义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言（中文），且'code'直译未考虑上下文可能指'代码'或'优惠码'，语境锚定不足。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 633,
+    "completion_tokens": 215,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 633
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中文错误地译为英文，且'确认订单'被译为'confirmed order'（应理解为'order confirmation'），语义方向完全错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文为中文，译文却为英文，未按翻译任务要求输出中文，关键术语'确认订单'译法不当，整体传达错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'确认订单'译为'confirmed order'在电商语境下可理解，但译文语言错误导致文化适配无意义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言（中文），且'code'直译未考虑上下文可能指'代码'或'优惠码'，语境锚定不足。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中文错误地译为英文，且'确认订单'被译为'confirmed order'（应理解为'order confirmation'），语义方向完全错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文为中文，译文却为英文，未按翻译任务要求输出中文，关键术语'确认订单'译法不当，整体传达错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'确认订单'译为'confirmed order'在电商语境下可理解，但译文语言错误导致文化适配无意义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言（中文），且'code'直译未考虑上下文可能指'代码'或'优惠码'，语境锚定不足。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001493,
+ "api_key_env_var": "LLM_API_KEY"
+}

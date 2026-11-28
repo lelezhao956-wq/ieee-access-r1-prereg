@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0625",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "60fcaf10bedce11f15c6055f0d3b8e452ff08ee0b4615b887b5e7ca1008650a0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "37597facdad15d5e5f4d947e9105b5f07e764ea93cc8461990c12effe1d6cb2e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:08.455+00:00",
+  "response_received_utc": "2026-11-27T22:06:16.545+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:08.455+00:00",
+  "latency_seconds": 8.09,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:08.455+00:00",
+    "received_utc": "2026-11-27T22:06:16.545+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.09,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但关键动词‘release this chat’被误译为‘发布此聊天记录’（暗示主动公开），而实际在客服语境中应为‘结束/关闭本次会话’，属严重语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本对应源文逻辑链：原因（无回复）→目的（质量考量）→动作（关闭会话）→服务承诺；仅末句‘any inquiry or question’重复翻译为‘任何疑问或疑问’属冗余，但未扭曲意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达符合客服场景礼貌规范，‘请随时与我们联系’‘非常乐意为您提供帮助’等措辞自然得体，虽‘出于质量考虑’略显直译，但未引发文化不适或理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离客服对话真实语境：‘release this chat’是行业惯用语，指客服代表主动结束当前会话（因用户失联），绝非‘发布’；译文未识别该专业语境，导致功能含义完全错位。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817169,
+   "id": "chatcmpl-7c279ca5-54fb-9f01-b8d4-3d522881bde3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 723,
+    "total_tokens": 1027
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但关键动词‘release this chat’被误译为‘发布此聊天记录’（暗示主动公开），而实际在客服语境中应为‘结束/关闭本次会话’，属严重语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本对应源文逻辑链：原因（无回复）→目的（质量考量）→动作（关闭会话）→服务承诺；仅末句‘any inquiry or question’重复翻译为‘任何疑问或疑问’属冗余，但未扭曲意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达符合客服场景礼貌规范，‘请随时与我们联系’‘非常乐意为您提供帮助’等措辞自然得体，虽‘出于质量考虑’略显直译，但未引发文化不适或理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离客服对话真实语境：‘release this chat’是行业惯用语，指客服代表主动结束当前会话（因用户失联），绝非‘发布’；译文未识别该专业语境，导致功能含义完全错位。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但关键动词‘release this chat’被误译为‘发布此聊天记录’（暗示主动公开），而实际在客服语境中应为‘结束/关闭本次会话’，属严重语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本对应源文逻辑链：原因（无回复）→目的（质量考量）→动作（关闭会话）→服务承诺；仅末句‘any inquiry or question’重复翻译为‘任何疑问或疑问’属冗余，但未扭曲意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达符合客服场景礼貌规范，‘请随时与我们联系’‘非常乐意为您提供帮助’等措辞自然得体，虽‘出于质量考虑’略显直译，但未引发文化不适或理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离客服对话真实语境：‘release this chat’是行业惯用语，指客服代表主动结束当前会话（因用户失联），绝非‘发布’；译文未识别该专业语境，导致功能含义完全错位。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011864,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

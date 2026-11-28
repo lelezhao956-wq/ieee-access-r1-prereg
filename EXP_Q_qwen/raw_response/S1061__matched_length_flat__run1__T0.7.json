@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1061",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5a927b67b620e85ddc2d0e40547a7fb6f836fc04f690064ac830013a6ce0e807"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "697a0a2199503940bc9a832142d0f32e6371a2a6fecb8848a7a34faf228da8fe",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:12.199+00:00",
+  "response_received_utc": "2026-11-27T22:02:29.872+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:12.199+00:00",
+  "latency_seconds": 17.673,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:12.199+00:00",
+    "received_utc": "2026-11-27T22:02:29.872+00:00",
+    "http_status": 200,
+    "latency_seconds": 17.673,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'真实体验评价'直译为'real experience evaluation'生硬且不自然；'及时发现不足的地方'译为'let us timely find the insufficient place'语法错误、用词不当（应为'identify areas for improvement'）；'严格把控菜品的质量及分量'中'分量'误译为'quantity'（易被理解为抽象数量而非份量/portion size），且'严格把控'力度弱化为'control'；人称与机构关系混乱（'I am a restaurant \\\"Sky Cloud\\\"'严重错误，应为'I am Xiao Yun from Zhiyun Restaurant'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文作为服务型餐饮品牌客服话术的提示结构：缺失礼貌层级（如'同时非常感谢您'应体现递进式敬意）、身份标识模糊（'小雲'是拟人化服务昵称，非真名，应保留文化特色并加引号或解释，而非忽略或错译为'Xiao Yun'未出现）、联系方式呈现不专业（'WeChat synchronized'不符合英文惯用表达，应为'WeChat ID: ...'或'also available on WeChat'）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化要素严重失真：'支雲餐厅'音译为'Sky Cloud'虽可接受，但未保留'支雲'品牌名的汉字韵味与商业识别度（宜用'Zhiyun Restaurant'并首次标注拼音）；'小雲'作为亲切的服务IP昵称完全丢失（译文未出现'Xiao Yun'），削弱品牌人格化温度；中文里'期待与再此你相遇'是典型中式客套结语，译为'look forward to meeting you again'虽达意但平淡，未映射中文语境中'再此'（即'再次在此地'）所含的空间重逢感与情感浓度\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文整体置于餐饮服务反馈场景基本合理，但细节脱离真实语境：电话号码直接堆砌无格式分隔（应为'+86 189-1225-1735'），微信同步表述不明确（未说明是ID还是二维码等交互方式），'dishes'单数/复数使用未匹配中文'菜品'的集合概念，且全句缺乏中文原文隐含的服务承诺语气（如'一定采取...''严格...'等确定性情态未通过shall/will/certify等强化）\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816933,
+   "id": "chatcmpl-4fd8f7f0-3b5e-9c5b-921f-ba3f9d1b1749",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 616,
+    "prompt_tokens": 786,
+    "total_tokens": 1402
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'真实体验评价'直译为'real experience evaluation'生硬且不自然；'及时发现不足的地方'译为'let us timely find the insufficient place'语法错误、用词不当（应为'identify areas for improvement'）；'严格把控菜品的质量及分量'中'分量'误译为'quantity'（易被理解为抽象数量而非份量/portion size），且'严格把控'力度弱化为'control'；人称与机构关系混乱（'I am a restaurant \\\"Sky Cloud\\\"'严重错误，应为'I am Xiao Yun from Zhiyun Restaurant'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文作为服务型餐饮品牌客服话术的提示结构：缺失礼貌层级（如'同时非常感谢您'应体现递进式敬意）、身份标识模糊（'小雲'是拟人化服务昵称，非真名，应保留文化特色并加引号或解释，而非忽略或错译为'Xiao Yun'未出现）、联系方式呈现不专业（'WeChat synchronized'不符合英文惯用表达，应为'WeChat ID: ...'或'also available on WeChat'）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化要素严重失真：'支雲餐厅'音译为'Sky Cloud'虽可接受，但未保留'支雲'品牌名的汉字韵味与商业识别度（宜用'Zhiyun Restaurant'并首次标注拼音）；'小雲'作为亲切的服务IP昵称完全丢失（译文未出现'Xiao Yun'），削弱品牌人格化温度；中文里'期待与再此你相遇'是典型中式客套结语，译为'look forward to meeting you again'虽达意但平淡，未映射中文语境中'再此'（即'再次在此地'）所含的空间重逢感与情感浓度\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文整体置于餐饮服务反馈场景基本合理，但细节脱离真实语境：电话号码直接堆砌无格式分隔（应为'+86 189-1225-1735'），微信同步表述不明确（未说明是ID还是二维码等交互方式），'dishes'单数/复数使用未匹配中文'菜品'的集合概念，且全句缺乏中文原文隐含的服务承诺语气（如'一定采取...''严格...'等确定性情态未通过shall/will/certify等强化）\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'真实体验评价'直译为'real experience evaluation'生硬且不自然；'及时发现不足的地方'译为'let us timely find the insufficient place'语法错误、用词不当（应为'identify areas for improvement'）；'严格把控菜品的质量及分量'中'分量'误译为'quantity'（易被理解为抽象数量而非份量/portion size），且'严格把控'力度弱化为'control'；人称与机构关系混乱（'I am a restaurant \\\"Sky Cloud\\\"'严重错误，应为'I am Xiao Yun from Zhiyun Restaurant'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文作为服务型餐饮品牌客服话术的提示结构：缺失礼貌层级（如'同时非常感谢您'应体现递进式敬意）、身份标识模糊（'小雲'是拟人化服务昵称，非真名，应保留文化特色并加引号或解释，而非忽略或错译为'Xiao Yun'未出现）、联系方式呈现不专业（'WeChat synchronized'不符合英文惯用表达，应为'WeChat ID: ...'或'also available on WeChat'）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化要素严重失真：'支雲餐厅'音译为'Sky Cloud'虽可接受，但未保留'支雲'品牌名的汉字韵味与商业识别度（宜用'Zhiyun Restaurant'并首次标注拼音）；'小雲'作为亲切的服务IP昵称完全丢失（译文未出现'Xiao Yun'），削弱品牌人格化温度；中文里'期待与再此你相遇'是典型中式客套结语，译为'look forward to meeting you again'虽达意但平淡，未映射中文语境中'再此'（即'再次在此地'）所含的空间重逢感与情感浓度\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文整体置于餐饮服务反馈场景基本合理，但细节脱离真实语境：电话号码直接堆砌无格式分隔（应为'+86 189-1225-1735'），微信同步表述不明确（未说明是ID还是二维码等交互方式），'dishes'单数/复数使用未匹配中文'菜品'的集合概念，且全句缺乏中文原文隐含的服务承诺语气（如'一定采取...''严格...'等确定性情态未通过shall/will/certify等强化）\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018608,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

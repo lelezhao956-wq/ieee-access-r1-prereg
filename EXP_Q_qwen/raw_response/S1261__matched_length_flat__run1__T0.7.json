@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1261",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "79001ce9b56dc09003e57fe574985eef3ce8cef0feb74a55d91fe94093183def"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d479f362bb7c0cb5e43e048d94ce1cd54988fd7e6716e5ac1edf5850ead5347b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:47.378+00:00",
+  "response_received_utc": "2026-11-27T22:10:57.964+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:47.378+00:00",
+  "latency_seconds": 10.586,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:47.378+00:00",
+    "received_utc": "2026-11-27T22:10:57.964+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.586,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'台积电'被错译为 'Taiwan-based electricity'（台湾的电力），完全丢失公司名称 'TSMC' 及其半导体代工行业属性；'小喽啰' 被生硬译为 'a small thorn'（一根小刺），语义偏离原意（指地位低微、无足轻重的跟随者），且 'thorn' 在英语中无此贬义社会层级含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未正确识别并处理关键专有名词（TSMC、Intel）和核心比喻结构，将源文明确的商业竞争关系（初创企业 vs 行业巨头）扭曲为模糊、不合逻辑的物理意象（'small thorn in front of this giant'），表明对翻译任务目标与指令意图理解完全失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"中文'小喽啰'是带有江湖气、口语化且具明确权力层级贬义的俚语，英语中对应应为 'minor player', 'underling', 或 'nobody' 等，而 'small thorn' 既无文化等效性，又引入错误隐喻（刺 vs 人），造成文化认知断裂。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离半导体产业语境——'台积电'（TSMC）是全球知名晶圆代工厂，'英特尔'（Intel）是IDM巨头，二者存在技术路线与商业模式差异，但译文用荒谬的 'electricity' 彻底瓦解了这一专业语境，使读者无法锚定任何真实行业背景。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817448,
+   "id": "chatcmpl-2612e7d9-0784-948c-9c35-eac9546f3c95",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 413,
+    "prompt_tokens": 693,
+    "total_tokens": 1106
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'台积电'被错译为 'Taiwan-based electricity'（台湾的电力），完全丢失公司名称 'TSMC' 及其半导体代工行业属性；'小喽啰' 被生硬译为 'a small thorn'（一根小刺），语义偏离原意（指地位低微、无足轻重的跟随者），且 'thorn' 在英语中无此贬义社会层级含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未正确识别并处理关键专有名词（TSMC、Intel）和核心比喻结构，将源文明确的商业竞争关系（初创企业 vs 行业巨头）扭曲为模糊、不合逻辑的物理意象（'small thorn in front of this giant'），表明对翻译任务目标与指令意图理解完全失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"中文'小喽啰'是带有江湖气、口语化且具明确权力层级贬义的俚语，英语中对应应为 'minor player', 'underling', 或 'nobody' 等，而 'small thorn' 既无文化等效性，又引入错误隐喻（刺 vs 人），造成文化认知断裂。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离半导体产业语境——'台积电'（TSMC）是全球知名晶圆代工厂，'英特尔'（Intel）是IDM巨头，二者存在技术路线与商业模式差异，但译文用荒谬的 'electricity' 彻底瓦解了这一专业语境，使读者无法锚定任何真实行业背景。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'台积电'被错译为 'Taiwan-based electricity'（台湾的电力），完全丢失公司名称 'TSMC' 及其半导体代工行业属性；'小喽啰' 被生硬译为 'a small thorn'（一根小刺），语义偏离原意（指地位低微、无足轻重的跟随者），且 'thorn' 在英语中无此贬义社会层级含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未正确识别并处理关键专有名词（TSMC、Intel）和核心比喻结构，将源文明确的商业竞争关系（初创企业 vs 行业巨头）扭曲为模糊、不合逻辑的物理意象（'small thorn in front of this giant'），表明对翻译任务目标与指令意图理解完全失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"中文'小喽啰'是带有江湖气、口语化且具明确权力层级贬义的俚语，英语中对应应为 'minor player', 'underling', 或 'nobody' 等，而 'small thorn' 既无文化等效性，又引入错误隐喻（刺 vs 人），造成文化认知断裂。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离半导体产业语境——'台积电'（TSMC）是全球知名晶圆代工厂，'英特尔'（Intel）是IDM巨头，二者存在技术路线与商业模式差异，但译文用荒谬的 'electricity' 彻底瓦解了这一专业语境，使读者无法锚定任何真实行业背景。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013804,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

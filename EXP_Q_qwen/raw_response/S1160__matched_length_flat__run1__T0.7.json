@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1160",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e3be9c464b917e855d5eb9dc26b5ff3468cba6c26b80823aeade7f46a0318379"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7a238f0a9307feec837d09b581156e33934e226d7705af26b6362cd2b8ca0f8c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:16.513+00:00",
+  "response_received_utc": "2026-11-27T22:12:26.917+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:16.513+00:00",
+  "latency_seconds": 10.405,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:16.513+00:00",
+    "received_utc": "2026-11-27T22:12:26.917+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.405,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误和生硬直译，如'whether it is a special purpose cosmetics no'（应为'Not a special-use cosmetic'）、'suitable for skin mixing'（应为'for combination skin'）、'applicable muscle age'（应为'age group: 25–34'）、'hydrating effect stick'（应为'excellent hydration'），严重偏离源文语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按电商产品描述的常规信息架构组织，关键属性（如保质期、产地、包装特征）堆砌无逻辑顺序，缺乏分项标签（如'Shelf Life:'、'Skin Type:'）或语法整合，无法有效响应用户查询或系统解析需求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语市场表达习惯：'high-end atmosphere'生硬直译中文营销话术，应为'elegant and premium feel'；'7700+ people evaluation'不符合英文电商惯用表达（应为'7,700+ verified reviews'）；'refreshing and comfortable'未体现中文'清爽舒适'在护肤语境中的功能化内涵（如'non-greasy, instantly refreshing'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台上下文，未将'防伪''外盒''密封'等包装信息转化为消费者关心的可信度信号（如'holographic anti-counterfeiting label', 'sealed in original retail box'），也未将'99%好评率'与主流平台术语（如'99% recommend'）对齐，削弱转化力。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817537,
+   "id": "chatcmpl-5435bf5e-5ab1-917b-a8c7-a9e1c36cd8a3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 413,
+    "prompt_tokens": 917,
+    "total_tokens": 1330
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误和生硬直译，如'whether it is a special purpose cosmetics no'（应为'Not a special-use cosmetic'）、'suitable for skin mixing'（应为'for combination skin'）、'applicable muscle age'（应为'age group: 25–34'）、'hydrating effect stick'（应为'excellent hydration'），严重偏离源文语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按电商产品描述的常规信息架构组织，关键属性（如保质期、产地、包装特征）堆砌无逻辑顺序，缺乏分项标签（如'Shelf Life:'、'Skin Type:'）或语法整合，无法有效响应用户查询或系统解析需求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语市场表达习惯：'high-end atmosphere'生硬直译中文营销话术，应为'elegant and premium feel'；'7700+ people evaluation'不符合英文电商惯用表达（应为'7,700+ verified reviews'）；'refreshing and comfortable'未体现中文'清爽舒适'在护肤语境中的功能化内涵（如'non-greasy, instantly refreshing'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台上下文，未将'防伪''外盒''密封'等包装信息转化为消费者关心的可信度信号（如'holographic anti-counterfeiting label', 'sealed in original retail box'），也未将'99%好评率'与主流平台术语（如'99% recommend'）对齐，削弱转化力。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误和生硬直译，如'whether it is a special purpose cosmetics no'（应为'Not a special-use cosmetic'）、'suitable for skin mixing'（应为'for combination skin'）、'applicable muscle age'（应为'age group: 25–34'）、'hydrating effect stick'（应为'excellent hydration'），严重偏离源文语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按电商产品描述的常规信息架构组织，关键属性（如保质期、产地、包装特征）堆砌无逻辑顺序，缺乏分项标签（如'Shelf Life:'、'Skin Type:'）或语法整合，无法有效响应用户查询或系统解析需求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语市场表达习惯：'high-end atmosphere'生硬直译中文营销话术，应为'elegant and premium feel'；'7700+ people evaluation'不符合英文电商惯用表达（应为'7,700+ verified reviews'）；'refreshing and comfortable'未体现中文'清爽舒适'在护肤语境中的功能化内涵（如'non-greasy, instantly refreshing'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台上下文，未将'防伪''外盒''密封'等包装信息转化为消费者关心的可信度信号（如'holographic anti-counterfeiting label', 'sealed in original retail box'），也未将'99%好评率'与主流平台术语（如'99% recommend'）对齐，削弱转化力。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015596,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1045",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4c49642805ceddfc5dd229cacc280f7a8f9cefbc72820b90ad546a753948bd71"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "df3a30a85118ee05ce65ae329384e25a7f64e4e847f32a4df9232d211caa117b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:53.624+00:00",
+  "response_received_utc": "2026-11-27T21:36:05.188+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:53.624+00:00",
+  "latency_seconds": 11.564,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:53.624+00:00",
+    "received_utc": "2026-11-27T21:36:05.188+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.564,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'羊行屮'被错译为'Yang Xing Yao'（音近但字形、字义全错），'屮'（chè，古同'草'）被误作'Yao'；'羊行草上'的意象完全丢失；'适得其所'被泛化为'It is a suitable place'，脱离原文字面与哲理内涵；'人称“羊叔”'简化为'is called \\\"Uncle Yang\\\"'，未体现昵称亲切感与文化语用层次。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的命名逻辑与修辞结构——源文是典型的汉字拆解+生肖+意象+谐音+绰号构成的文人自号，译文却处理为普通音译加直白描述，未识别并传递'名—字—号—绰号'四重身份标记的提示意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全缺失对中文姓名文化、生肖纪年习俗、古字'屮'的训诂意义、以及'叔'作为尊称/昵称在熟人语境中的语用分寸的映射；将富有诗意的'羊行屮'降格为无文化负载的拼音拼写，且错误注音（chè误作ch è），丧失全部文化符号层次。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文作为人物简介兼雅号阐释的语境，未呈现其自述体、略带幽默与文人自矜的语气；'羊叔'的社群称谓功能（如圈内尊称/亲切昵称）未在'Uncle Yang'中体现，缺乏上下文可推导的真实交际场景锚定。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815354,
+   "id": "chatcmpl-56f9c46c-f81c-915e-a05e-40ad5cb0dd7e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 449,
+    "prompt_tokens": 738,
+    "total_tokens": 1187
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'羊行屮'被错译为'Yang Xing Yao'（音近但字形、字义全错），'屮'（chè，古同'草'）被误作'Yao'；'羊行草上'的意象完全丢失；'适得其所'被泛化为'It is a suitable place'，脱离原文字面与哲理内涵；'人称“羊叔”'简化为'is called \\\"Uncle Yang\\\"'，未体现昵称亲切感与文化语用层次。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的命名逻辑与修辞结构——源文是典型的汉字拆解+生肖+意象+谐音+绰号构成的文人自号，译文却处理为普通音译加直白描述，未识别并传递'名—字—号—绰号'四重身份标记的提示意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全缺失对中文姓名文化、生肖纪年习俗、古字'屮'的训诂意义、以及'叔'作为尊称/昵称在熟人语境中的语用分寸的映射；将富有诗意的'羊行屮'降格为无文化负载的拼音拼写，且错误注音（chè误作ch è），丧失全部文化符号层次。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文作为人物简介兼雅号阐释的语境，未呈现其自述体、略带幽默与文人自矜的语气；'羊叔'的社群称谓功能（如圈内尊称/亲切昵称）未在'Uncle Yang'中体现，缺乏上下文可推导的真实交际场景锚定。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'羊行屮'被错译为'Yang Xing Yao'（音近但字形、字义全错），'屮'（chè，古同'草'）被误作'Yao'；'羊行草上'的意象完全丢失；'适得其所'被泛化为'It is a suitable place'，脱离原文字面与哲理内涵；'人称“羊叔”'简化为'is called \\\"Uncle Yang\\\"'，未体现昵称亲切感与文化语用层次。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的命名逻辑与修辞结构——源文是典型的汉字拆解+生肖+意象+谐音+绰号构成的文人自号，译文却处理为普通音译加直白描述，未识别并传递'名—字—号—绰号'四重身份标记的提示意图。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全缺失对中文姓名文化、生肖纪年习俗、古字'屮'的训诂意义、以及'叔'作为尊称/昵称在熟人语境中的语用分寸的映射；将富有诗意的'羊行屮'降格为无文化负载的拼音拼写，且错误注音（chè误作ch è），丧失全部文化符号层次。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文作为人物简介兼雅号阐释的语境，未呈现其自述体、略带幽默与文人自矜的语气；'羊叔'的社群称谓功能（如圈内尊称/亲切昵称）未在'Uncle Yang'中体现，缺乏上下文可推导的真实交际场景锚定。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014884,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

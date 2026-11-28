@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0115",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b2fe2713b240954ca52c2cf0f1097a6f68da3b08e4987b04aa0ba34210ebdf2e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e56e82421e50955114242c1b647dd213599d735e6f2f67e3437255e0db23b994",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:48.110+00:00",
+  "response_received_utc": "2026-11-27T21:58:59.520+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:48.110+00:00",
+  "latency_seconds": 11.41,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:48.110+00:00",
+    "received_utc": "2026-11-27T21:58:59.520+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.41,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'checked the correct order'译为'检查了正确的订单'（虽'order'译作'顺序'稍欠精准，但结合上下文'骑手取件'可合理推断为'订单'，且'正确的订单'在中文外卖/物流语境中自然可接受），'currently trying to pick it up now'中'currently'与'now'语义重复，译文用'现在正在尝试拿起它'恰当处理了冗余，'pick it up'译为'拿起它'在无明确上下文时略显字面，但未造成歧义或事实错误。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑流向，主谓宾清晰，时态（现在进行时）和情态（trying）均得到恰当对应，无添加、删减或错位信息，指令性语义（核查+观察现状）完整保留。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’译为‘骑手’符合中文本地化表达（如美团、饿了么通用术语），但‘pick it up’直译为‘拿起它’在物流/外卖语境中略显口语化且不够专业；更地道的表达应为‘取件’或‘接单取货’，不过当前译法仍属可接受范围，未引发文化误解。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定在典型O2O配送场景中：‘订单’‘骑手’‘取件’等要素形成连贯语境链，动词‘检查’‘看到’‘尝试’共同构建实时操作画面，时间状语‘现在’准确传递即时性，整体与源文所处的服务跟踪对话场景高度一致。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816729,
+   "id": "chatcmpl-c5dc852c-b7d7-9c7d-868d-8f5542072983",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 688,
+    "total_tokens": 1134
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'checked the correct order'译为'检查了正确的订单'（虽'order'译作'顺序'稍欠精准，但结合上下文'骑手取件'可合理推断为'订单'，且'正确的订单'在中文外卖/物流语境中自然可接受），'currently trying to pick it up now'中'currently'与'now'语义重复，译文用'现在正在尝试拿起它'恰当处理了冗余，'pick it up'译为'拿起它'在无明确上下文时略显字面，但未造成歧义或事实错误。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑流向，主谓宾清晰，时态（现在进行时）和情态（trying）均得到恰当对应，无添加、删减或错位信息，指令性语义（核查+观察现状）完整保留。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’译为‘骑手’符合中文本地化表达（如美团、饿了么通用术语），但‘pick it up’直译为‘拿起它’在物流/外卖语境中略显口语化且不够专业；更地道的表达应为‘取件’或‘接单取货’，不过当前译法仍属可接受范围，未引发文化误解。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定在典型O2O配送场景中：‘订单’‘骑手’‘取件’等要素形成连贯语境链，动词‘检查’‘看到’‘尝试’共同构建实时操作画面，时间状语‘现在’准确传递即时性，整体与源文所处的服务跟踪对话场景高度一致。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'checked the correct order'译为'检查了正确的订单'（虽'order'译作'顺序'稍欠精准，但结合上下文'骑手取件'可合理推断为'订单'，且'正确的订单'在中文外卖/物流语境中自然可接受），'currently trying to pick it up now'中'currently'与'now'语义重复，译文用'现在正在尝试拿起它'恰当处理了冗余，'pick it up'译为'拿起它'在无明确上下文时略显字面，但未造成歧义或事实错误。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑流向，主谓宾清晰，时态（现在进行时）和情态（trying）均得到恰当对应，无添加、删减或错位信息，指令性语义（核查+观察现状）完整保留。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’译为‘骑手’符合中文本地化表达（如美团、饿了么通用术语），但‘pick it up’直译为‘拿起它’在物流/外卖语境中略显口语化且不够专业；更地道的表达应为‘取件’或‘接单取货’，不过当前译法仍属可接受范围，未引发文化误解。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定在典型O2O配送场景中：‘订单’‘骑手’‘取件’等要素形成连贯语境链，动词‘检查’‘看到’‘尝试’共同构建实时操作画面，时间状语‘现在’准确传递即时性，整体与源文所处的服务跟踪对话场景高度一致。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014424,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

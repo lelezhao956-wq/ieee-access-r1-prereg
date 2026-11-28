@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0677",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b71fadd30c7c88dfd9af5deb4932906267c2c51c31646b3fffbb85ef58a565e6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e74ff86c59e8b93169fd2f061a6c2b8e88bd57b9879106fb27e546b231ee15f1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:39:37.930+00:00",
+  "response_received_utc": "2026-11-27T22:39:39.938+00:00",
+  "first_request_sent_utc": "2026-11-27T22:39:37.930+00:00",
+  "latency_seconds": 2.008,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:39:37.930+00:00",
+    "received_utc": "2026-11-27T22:39:39.938+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.008,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8bc0df96-f8e3-463e-8b77-8d64f599a9e7",
+   "object": "chat.completion",
+   "created": 1795819178,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"语义基本准确，但'remains closed'译为'仍不营业'可能隐含'继续不营业'的意味，而源文仅陈述周末关闭的事实，略有细微偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语'remains closed'译为'仍不营业'基本恰当，但'remains'的持续含义与'仍'对应良好；整体准确，但'营业'在中文中更常用于商业场所，用于'office'稍显不自然。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，'周末不营业'符合中文表达习惯，但'办公室'通常不用于'营业'，可能引起轻微文化不适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般任务背景，无需专业术语；但'营业'一词在办公场景中不够本地化，建议使用'办公'或'开放'。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 271,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 534
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"语义基本准确，但'remains closed'译为'仍不营业'可能隐含'继续不营业'的意味，而源文仅陈述周末关闭的事实，略有细微偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语'remains closed'译为'仍不营业'基本恰当，但'remains'的持续含义与'仍'对应良好；整体准确，但'营业'在中文中更常用于商业场所，用于'office'稍显不自然。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，'周末不营业'符合中文表达习惯，但'办公室'通常不用于'营业'，可能引起轻微文化不适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般任务背景，无需专业术语；但'营业'一词在办公场景中不够本地化，建议使用'办公'或'开放'。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"语义基本准确，但'remains closed'译为'仍不营业'可能隐含'继续不营业'的意味，而源文仅陈述周末关闭的事实，略有细微偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语'remains closed'译为'仍不营业'基本恰当，但'remains'的持续含义与'仍'对应良好；整体准确，但'营业'在中文中更常用于商业场所，用于'office'稍显不自然。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，'周末不营业'符合中文表达习惯，但'办公室'通常不用于'营业'，可能引起轻微文化不适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般任务背景，无需专业术语；但'营业'一词在办公场景中不够本地化，建议使用'办公'或'开放'。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001618,
+ "api_key_env_var": "LLM_API_KEY"
+}

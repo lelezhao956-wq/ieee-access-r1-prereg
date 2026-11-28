@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1152",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f7d0e81ee805d1c85d4e2bd84a5f05fa1da5a35abe885fd9c048b754d0c0e5d0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "55b2e470506385ce3ee973fe94c61fc0e2a149488897e3c123a01a2a45718f1a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:40.993+00:00",
+  "response_received_utc": "2026-11-27T22:44:43.654+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:40.993+00:00",
+  "latency_seconds": 2.662,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:40.993+00:00",
+    "received_utc": "2026-11-27T22:44:43.654+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.662,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "58408f21-26d4-4130-bd34-3b91b99eb48c",
+   "object": "chat.completion",
+   "created": 1795819481,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义不完整和轻微误译：'获悉'的引导结构未完整译出，'比去年增加1.6万人'中的'人'被省略导致单位不精确，且'就业创业工作'译为'employment and entrepreneurship'丢失了'工作'的语义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如机构名称译法基本恰当，但'获悉'后的宾语从句结构断裂，'就业创业工作'的'工作'未译出，且'比去年增加1.6万人'的'人'省略造成语义损失，整体准确性尚可但不够严谨。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配了目标文化的新闻语体，机构名称和日期格式处理得当，但'记者阳娜'的署名格式和'视频会议'的表述符合英语新闻惯例，文化转换基本自然。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文提供了足够的背景信息，专业术语如机构名称译法准确，符合新闻领域的语境要求，但'就业创业工作'的'工作'未译出略影响专业完整性。\"\n  },\n  \"overall_score\": 3.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 319,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 404
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义不完整和轻微误译：'获悉'的引导结构未完整译出，'比去年增加1.6万人'中的'人'被省略导致单位不精确，且'就业创业工作'译为'employment and entrepreneurship'丢失了'工作'的语义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如机构名称译法基本恰当，但'获悉'后的宾语从句结构断裂，'就业创业工作'的'工作'未译出，且'比去年增加1.6万人'的'人'省略造成语义损失，整体准确性尚可但不够严谨。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配了目标文化的新闻语体，机构名称和日期格式处理得当，但'记者阳娜'的署名格式和'视频会议'的表述符合英语新闻惯例，文化转换基本自然。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文提供了足够的背景信息，专业术语如机构名称译法准确，符合新闻领域的语境要求，但'就业创业工作'的'工作'未译出略影响专业完整性。\"\n  },\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义不完整和轻微误译：'获悉'的引导结构未完整译出，'比去年增加1.6万人'中的'人'被省略导致单位不精确，且'就业创业工作'译为'employment and entrepreneurship'丢失了'工作'的语义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如机构名称译法基本恰当，但'获悉'后的宾语从句结构断裂，'就业创业工作'的'工作'未译出，且'比去年增加1.6万人'的'人'省略造成语义损失，整体准确性尚可但不够严谨。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配了目标文化的新闻语体，机构名称和日期格式处理得当，但'记者阳娜'的署名格式和'视频会议'的表述符合英语新闻惯例，文化转换基本自然。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文提供了足够的背景信息，专业术语如机构名称译法准确，符合新闻领域的语境要求，但'就业创业工作'的'工作'未译出略影响专业完整性。\"\n  },\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168512,
+ "api_key_env_var": "LLM_API_KEY"
+}

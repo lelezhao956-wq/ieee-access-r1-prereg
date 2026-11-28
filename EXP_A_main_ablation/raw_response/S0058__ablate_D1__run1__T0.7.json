@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0058",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5c5cdb4134b712affd3cbb1614dba2394f548d18ceb22ead11baf5e145bab089"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8b93c8ad71d0ae049f48f8e90f5f56e4ecfab60ff1413435d37d43ce5f3e2b2d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:13.837+00:00",
+  "response_received_utc": "2026-11-27T22:19:16.087+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:13.837+00:00",
+  "latency_seconds": 2.25,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:13.837+00:00",
+    "received_utc": "2026-11-27T22:19:16.087+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.25,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4e2bd94b-e53e-45c3-a8cf-4f5af6e6f614",
+   "object": "chat.completion",
+   "created": 1795817954,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语如'syphon money'译为'虹吸钱'生硬直译，'remit that deduction back to you separately'被误译为'汇回你单独扣除'，严重扭曲了'单独将扣除款项汇回给你'的原意。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当（'汇'回你单独扣除'语义混乱），未按步骤区分误译与语义丢失，且结尾结构混乱导致核心含义传达失败。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'税后扣除''强制性扣除'等财务概念基本可对应目标文化，但'虹吸钱'不符合中文表达习惯，且'汇回你单独扣除'在中文语境中难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配财务/税务专业语境，'汇回你单独扣除'缺乏领域知识支撑，且前后术语不一致，无法为读者提供清晰的专业背景。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 249,
+    "total_tokens": 861,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 228
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语如'syphon money'译为'虹吸钱'生硬直译，'remit that deduction back to you separately'被误译为'汇回你单独扣除'，严重扭曲了'单独将扣除款项汇回给你'的原意。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当（'汇'回你单独扣除'语义混乱），未按步骤区分误译与语义丢失，且结尾结构混乱导致核心含义传达失败。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'税后扣除''强制性扣除'等财务概念基本可对应目标文化，但'虹吸钱'不符合中文表达习惯，且'汇回你单独扣除'在中文语境中难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配财务/税务专业语境，'汇回你单独扣除'缺乏领域知识支撑，且前后术语不一致，无法为读者提供清晰的专业背景。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语如'syphon money'译为'虹吸钱'生硬直译，'remit that deduction back to you separately'被误译为'汇回你单独扣除'，严重扭曲了'单独将扣除款项汇回给你'的原意。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当（'汇'回你单独扣除'语义混乱），未按步骤区分误译与语义丢失，且结尾结构混乱导致核心含义传达失败。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'税后扣除''强制性扣除'等财务概念基本可对应目标文化，但'虹吸钱'不符合中文表达习惯，且'汇回你单独扣除'在中文语境中难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配财务/税务专业语境，'汇回你单独扣除'缺乏领域知识支撑，且前后术语不一致，无法为读者提供清晰的专业背景。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00123168,
+ "api_key_env_var": "LLM_API_KEY"
+}

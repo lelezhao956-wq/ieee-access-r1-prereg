@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1503",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b4b7f2a8c6eca7a12c0766eeff17375193e5b4385961c5d73a8c559e8358a533"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cc6162a2cf03af5032e059be7539b7104741a9137feabbb9e508e8729fab2a06",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:46.388+00:00",
+  "response_received_utc": "2026-11-27T22:28:48.099+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:46.388+00:00",
+  "latency_seconds": 1.711,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:46.388+00:00",
+    "received_utc": "2026-11-27T22:28:48.099+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.711,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "15575e51-f9fc-4e5c-aeeb-53e5ed2b52b4",
+   "object": "chat.completion",
+   "created": 1795818526,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的核心意思，但“科普”译为“popularize the science”稍显生硬，且“给不知道的男性”译为“for men who don't know”省略了“不知道什么”的隐含信息，但整体语义基本完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"译文直接对应源文的祈使/陈述意图，没有偏离任务要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"“科普”译为“popularize the science”在目标文化中可理解，但不如“explain in simple terms”自然；“男性”直译为“men”符合文化规范，未涉及文化冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般科普语境，但“popularize the science”在专业领域稍显生硬，且未补充“不知道”的具体内容，背景信息略显不足。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 261,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的核心意思，但“科普”译为“popularize the science”稍显生硬，且“给不知道的男性”译为“for men who don't know”省略了“不知道什么”的隐含信息，但整体语义基本完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"译文直接对应源文的祈使/陈述意图，没有偏离任务要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"“科普”译为“popularize the science”在目标文化中可理解，但不如“explain in simple terms”自然；“男性”直译为“men”符合文化规范，未涉及文化冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般科普语境，但“popularize the science”在专业领域稍显生硬，且未补充“不知道”的具体内容，背景信息略显不足。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的核心意思，但“科普”译为“popularize the science”稍显生硬，且“给不知道的男性”译为“for men who don't know”省略了“不知道什么”的隐含信息，但整体语义基本完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"译文直接对应源文的祈使/陈述意图，没有偏离任务要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"“科普”译为“popularize the science”在目标文化中可理解，但不如“explain in simple terms”自然；“男性”直译为“men”符合文化规范，未涉及文化冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般科普语境，但“popularize the science”在专业领域稍显生硬，且未补充“不知道”的具体内容，背景信息略显不足。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00120568,
+ "api_key_env_var": "LLM_API_KEY"
+}

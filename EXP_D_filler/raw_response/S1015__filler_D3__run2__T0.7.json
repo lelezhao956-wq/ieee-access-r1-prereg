@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1015",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "65cca112d451e3a5f0b4772742ae78f3bed91641ae36c044d0290c7a8ebc0392"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e847c6699c4b5573555f2cd94204a2ccd080d8e1a18f8a9fa2e9a9e663489673",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:52.256+00:00",
+  "response_received_utc": "2026-11-27T21:43:54.118+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:52.256+00:00",
+  "latency_seconds": 1.862,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:52.256+00:00",
+    "received_utc": "2026-11-27T21:43:54.118+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.862,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3297f38d-46f9-44e6-8b13-b32b43649133",
+   "object": "chat.completion",
+   "created": 1795815832,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达主要信息，但存在多处语义偏差：'弹性学制'误译为'flexible school system'（应为flexible academic system），'放宽休学年限'译为'relax the number of years off school'不准确（应为放宽休学期限），'休学创业时间'译为'time off school to start a business'结构混乱且歧义，整体语义不够精确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'弹性学制'、'休学创业'、'实践教育时间'译法不恰当或生硬，句子结构冗长且语法错误（如'the future of Guangxi universities will implement'主谓搭配不当），造成准确性和可读性下降。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"整体信息可理解，但文化背景术语如'广西壮族自治区教育厅'译法基本正确，然而'弹性学制'等中国教育政策概念未充分本地化，影响目标读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配新闻背景但专业术语不准确，语言风格生硬，缺乏学术或专业领域的语境要求，未能提供足够背景信息帮助理解政策细节。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 789,
+    "completion_tokens": 330,
+    "total_tokens": 1119,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 533
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达主要信息，但存在多处语义偏差：'弹性学制'误译为'flexible school system'（应为flexible academic system），'放宽休学年限'译为'relax the number of years off school'不准确（应为放宽休学期限），'休学创业时间'译为'time off school to start a business'结构混乱且歧义，整体语义不够精确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'弹性学制'、'休学创业'、'实践教育时间'译法不恰当或生硬，句子结构冗长且语法错误（如'the future of Guangxi universities will implement'主谓搭配不当），造成准确性和可读性下降。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"整体信息可理解，但文化背景术语如'广西壮族自治区教育厅'译法基本正确，然而'弹性学制'等中国教育政策概念未充分本地化，影响目标读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配新闻背景但专业术语不准确，语言风格生硬，缺乏学术或专业领域的语境要求，未能提供足够背景信息帮助理解政策细节。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达主要信息，但存在多处语义偏差：'弹性学制'误译为'flexible school system'（应为flexible academic system），'放宽休学年限'译为'relax the number of years off school'不准确（应为放宽休学期限），'休学创业时间'译为'time off school to start a business'结构混乱且歧义，整体语义不够精确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'弹性学制'、'休学创业'、'实践教育时间'译法不恰当或生硬，句子结构冗长且语法错误（如'the future of Guangxi universities will implement'主谓搭配不当），造成准确性和可读性下降。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"整体信息可理解，但文化背景术语如'广西壮族自治区教育厅'译法基本正确，然而'弹性学制'等中国教育政策概念未充分本地化，影响目标读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配新闻背景但专业术语不准确，语言风格生硬，缺乏学术或专业领域的语境要求，未能提供足够背景信息帮助理解政策细节。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00185812,
+ "api_key_env_var": "LLM_API_KEY"
+}

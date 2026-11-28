@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1051",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1e886055fc6ebe3d4f624b78a1034b34d4ceb598f39cab8361f36b8a8eae4e9a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6ebf45e2f4e9f06ef5fe9f06a7d834ca50aa97a7c65581d73710e38a9018c210",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:36.605+00:00",
+  "response_received_utc": "2026-11-27T21:44:48.402+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:36.605+00:00",
+  "latency_seconds": 11.797,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:36.605+00:00",
+    "received_utc": "2026-11-27T21:44:48.402+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.797,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'一日六餐'是网络讽刺用语，指高频、无节制的tag行为，译为字面'literally six meals a day'丧失隐喻和讽刺功能；'好生养'被误译为'good health'（应为fertile/childbearing potential）；'床上种草莓'（指吻痕）和'插'（粗俗性暗示）被直译为荒诞不可解的字面表达，完全丢失原意及侮辱性语用功能。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为控诉性私人话语的语用类型，错误将情绪化、碎片化、高语境的网络辱骂文本处理为中性描述性陈述，导致语气失衡（如省略'我...也算了'中疲惫退让的语气词与省略号所承载的情感重量），未能正确路由至'情绪化人际冲突文本'这一核心提示类别。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文彻底失败于文化映射：'一日六餐'（中文网络调侃高频骚扰）、'种草莓'（东亚流行文化中对吻痕的委婉戏称）、'好生养'（根植于传统生育观念的贬义物化表述）等均被剥离文化语境，生成英语母语者无法理解甚至误读为荒谬字面义的表达，造成文化意义全面坍塌。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始语境——该文本明显出自社交媒体受骚扰者的控诉语境，含强烈情感张力、口语化停顿（'我...也算了'）和圈内暗语，但译文以平铺直叙的书面英语呈现，抹除所有语境标记（如语气、节奏、社交平台特有话语模式），导致读者无法定位其真实交际场景与意图。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815877,
+   "id": "chatcmpl-3cf82f7a-8b68-92cb-9385-a2f5bc89829c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 469,
+    "prompt_tokens": 788,
+    "total_tokens": 1257
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'一日六餐'是网络讽刺用语，指高频、无节制的tag行为，译为字面'literally six meals a day'丧失隐喻和讽刺功能；'好生养'被误译为'good health'（应为fertile/childbearing potential）；'床上种草莓'（指吻痕）和'插'（粗俗性暗示）被直译为荒诞不可解的字面表达，完全丢失原意及侮辱性语用功能。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为控诉性私人话语的语用类型，错误将情绪化、碎片化、高语境的网络辱骂文本处理为中性描述性陈述，导致语气失衡（如省略'我...也算了'中疲惫退让的语气词与省略号所承载的情感重量），未能正确路由至'情绪化人际冲突文本'这一核心提示类别。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文彻底失败于文化映射：'一日六餐'（中文网络调侃高频骚扰）、'种草莓'（东亚流行文化中对吻痕的委婉戏称）、'好生养'（根植于传统生育观念的贬义物化表述）等均被剥离文化语境，生成英语母语者无法理解甚至误读为荒谬字面义的表达，造成文化意义全面坍塌。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始语境——该文本明显出自社交媒体受骚扰者的控诉语境，含强烈情感张力、口语化停顿（'我...也算了'）和圈内暗语，但译文以平铺直叙的书面英语呈现，抹除所有语境标记（如语气、节奏、社交平台特有话语模式），导致读者无法定位其真实交际场景与意图。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'一日六餐'是网络讽刺用语，指高频、无节制的tag行为，译为字面'literally six meals a day'丧失隐喻和讽刺功能；'好生养'被误译为'good health'（应为fertile/childbearing potential）；'床上种草莓'（指吻痕）和'插'（粗俗性暗示）被直译为荒诞不可解的字面表达，完全丢失原意及侮辱性语用功能。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为控诉性私人话语的语用类型，错误将情绪化、碎片化、高语境的网络辱骂文本处理为中性描述性陈述，导致语气失衡（如省略'我...也算了'中疲惫退让的语气词与省略号所承载的情感重量），未能正确路由至'情绪化人际冲突文本'这一核心提示类别。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文彻底失败于文化映射：'一日六餐'（中文网络调侃高频骚扰）、'种草莓'（东亚流行文化中对吻痕的委婉戏称）、'好生养'（根植于传统生育观念的贬义物化表述）等均被剥离文化语境，生成英语母语者无法理解甚至误读为荒谬字面义的表达，造成文化意义全面坍塌。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始语境——该文本明显出自社交媒体受骚扰者的控诉语境，含强烈情感张力、口语化停顿（'我...也算了'）和圈内暗语，但译文以平铺直叙的书面英语呈现，抹除所有语境标记（如语气、节奏、社交平台特有话语模式），导致读者无法定位其真实交际场景与意图。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015684,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

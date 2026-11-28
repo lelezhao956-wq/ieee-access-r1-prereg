@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1217",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0a98f71b8e797761c4c02c4719f73648c7ee8c73fbf1a93dfd869689a21e7aee"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "26a5e5bc00fd1777083251c98920c5cad8cceb1c75caeefd7ea91d9c0a664f9f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:34.958+00:00",
+  "response_received_utc": "2026-11-27T21:59:44.835+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:34.958+00:00",
+  "latency_seconds": 9.877,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:34.958+00:00",
+    "received_utc": "2026-11-27T21:59:44.835+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.877,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'data surface'为生硬直译，应为'data show/indicate'；'sales boom'缺少主语和谓语完整性，应为'are selling briskly'；'not specifically industry standards'语法错误且语义不清，应为'no dedicated industry standards'；'certain safety hazards'弱化了原文'存在一定的安全隐患'中隐含的现实风险程度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业翻译规范，将中文惯用表达（如'销售火爆''行业标准''安全隐患'）机械直译为不符合英语搭配习惯的表达，未路由到目标语言中对应的功能性表达（如'selling strongly', 'industry-specific standard', 'safety risks'），导致信息传递失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本识别了'足浴盆'作为中国家庭常见保健电器的文化属性，译为'footbaths'可接受；但未对'保健类家电'这一中国特色概念作必要解释性处理（如'wellness-oriented appliances'或'applications for foot therapy'），也未体现'传统家电'在中西语境下隐含的品类对比逻辑。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离监管与消费语境：'no dedicated industry standards'未能锚定中国市场监管背景（如GB标准缺失），'certain safety hazards'模糊了原文指向的因标准缺位导致的实际产品安全风险，削弱了政策警示与消费者提醒的语境功能。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816775,
+   "id": "chatcmpl-5d378c2c-95e5-92f1-9dbe-c2e22fdeac7c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 387,
+    "prompt_tokens": 723,
+    "total_tokens": 1110
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'data surface'为生硬直译，应为'data show/indicate'；'sales boom'缺少主语和谓语完整性，应为'are selling briskly'；'not specifically industry standards'语法错误且语义不清，应为'no dedicated industry standards'；'certain safety hazards'弱化了原文'存在一定的安全隐患'中隐含的现实风险程度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业翻译规范，将中文惯用表达（如'销售火爆''行业标准''安全隐患'）机械直译为不符合英语搭配习惯的表达，未路由到目标语言中对应的功能性表达（如'selling strongly', 'industry-specific standard', 'safety risks'），导致信息传递失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本识别了'足浴盆'作为中国家庭常见保健电器的文化属性，译为'footbaths'可接受；但未对'保健类家电'这一中国特色概念作必要解释性处理（如'wellness-oriented appliances'或'applications for foot therapy'），也未体现'传统家电'在中西语境下隐含的品类对比逻辑。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离监管与消费语境：'no dedicated industry standards'未能锚定中国市场监管背景（如GB标准缺失），'certain safety hazards'模糊了原文指向的因标准缺位导致的实际产品安全风险，削弱了政策警示与消费者提醒的语境功能。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'data surface'为生硬直译，应为'data show/indicate'；'sales boom'缺少主语和谓语完整性，应为'are selling briskly'；'not specifically industry standards'语法错误且语义不清，应为'no dedicated industry standards'；'certain safety hazards'弱化了原文'存在一定的安全隐患'中隐含的现实风险程度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业翻译规范，将中文惯用表达（如'销售火爆''行业标准''安全隐患'）机械直译为不符合英语搭配习惯的表达，未路由到目标语言中对应的功能性表达（如'selling strongly', 'industry-specific standard', 'safety risks'），导致信息传递失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本识别了'足浴盆'作为中国家庭常见保健电器的文化属性，译为'footbaths'可接受；但未对'保健类家电'这一中国特色概念作必要解释性处理（如'wellness-oriented appliances'或'applications for foot therapy'），也未体现'传统家电'在中西语境下隐含的品类对比逻辑。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离监管与消费语境：'no dedicated industry standards'未能锚定中国市场监管背景（如GB标准缺失），'certain safety hazards'模糊了原文指向的因标准缺位导致的实际产品安全风险，削弱了政策警示与消费者提醒的语境功能。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013524,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

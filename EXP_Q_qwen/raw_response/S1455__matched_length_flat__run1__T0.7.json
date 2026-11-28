@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1455",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "adce64c91440d7b3b8b3e75bc1e1996feb70e8fc36cb32365846406231525c14"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bc00f33964b403517f425d820633d27ba012e1cce3c43268a064d16ed36be20f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:35.983+00:00",
+  "response_received_utc": "2026-11-27T22:00:44.590+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:35.983+00:00",
+  "latency_seconds": 8.607,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:35.983+00:00",
+    "received_utc": "2026-11-27T22:00:44.590+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.607,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘a nice weather weekend’语法错误且语义失当，‘weather’为不可数名词，不能与‘a’连用；正确表达应为‘a weekend with nice weather’或‘a sunny weekend’，且未准确传递‘后来选择’的时间逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出核心动作（choose）和时间要素（weekend），但将‘天气好’错误处理为修饰‘weekend’的定语，导致句法结构错位，未能正确路由‘天气好’作为选择条件这一语义角色。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中英文对‘天气好’的日常表达习惯虽有差异（如中文重状态，英文倾向具体意象如sunny/rain-free），但‘nice weather’在非正式英语中可接受，无文化冒犯或严重错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离上下文可能隐含的因果逻辑（因天气好而特意择期拍摄），‘Then I chose…’缺乏前文铺垫显得突兀，且主语‘I’在源文中未明示（‘后来选择’为无主句，可能指集体或泛指），造成语境锚点偏移。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816836,
+   "id": "chatcmpl-cc31d3d8-8939-9e55-a42e-4cbc530a19fc",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 666,
+    "total_tokens": 996
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘a nice weather weekend’语法错误且语义失当，‘weather’为不可数名词，不能与‘a’连用；正确表达应为‘a weekend with nice weather’或‘a sunny weekend’，且未准确传递‘后来选择’的时间逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出核心动作（choose）和时间要素（weekend），但将‘天气好’错误处理为修饰‘weekend’的定语，导致句法结构错位，未能正确路由‘天气好’作为选择条件这一语义角色。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中英文对‘天气好’的日常表达习惯虽有差异（如中文重状态，英文倾向具体意象如sunny/rain-free），但‘nice weather’在非正式英语中可接受，无文化冒犯或严重错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离上下文可能隐含的因果逻辑（因天气好而特意择期拍摄），‘Then I chose…’缺乏前文铺垫显得突兀，且主语‘I’在源文中未明示（‘后来选择’为无主句，可能指集体或泛指），造成语境锚点偏移。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘a nice weather weekend’语法错误且语义失当，‘weather’为不可数名词，不能与‘a’连用；正确表达应为‘a weekend with nice weather’或‘a sunny weekend’，且未准确传递‘后来选择’的时间逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出核心动作（choose）和时间要素（weekend），但将‘天气好’错误处理为修饰‘weekend’的定语，导致句法结构错位，未能正确路由‘天气好’作为选择条件这一语义角色。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中英文对‘天气好’的日常表达习惯虽有差异（如中文重状态，英文倾向具体意象如sunny/rain-free），但‘nice weather’在非正式英语中可接受，无文化冒犯或严重错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离上下文可能隐含的因果逻辑（因天气好而特意择期拍摄），‘Then I chose…’缺乏前文铺垫显得突兀，且主语‘I’在源文中未明示（‘后来选择’为无主句，可能指集体或泛指），造成语境锚点偏移。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011928,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

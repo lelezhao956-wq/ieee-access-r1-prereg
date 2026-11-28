@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1246",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "78a0cb248d0073cdbc99859a2f337202b3134aa288046e87cc58b520bc5703ea"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "07eb4fd975e95d2c87c6582a3107426d5ccfed5f0735c380faab09d07efbc0d5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:48.326+00:00",
+  "response_received_utc": "2026-11-27T22:30:57.405+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:48.326+00:00",
+  "latency_seconds": 9.079,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:48.326+00:00",
+    "received_utc": "2026-11-27T22:30:57.405+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.079,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘套系’这一核心语义成分，将‘套系价格’简化为泛指的‘the price’，导致产品类型（成套组合、套装）信息完全丢失；且未说明货币单位是人民币（CNY），直接使用‘$’易被理解为美元，构成事实性误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘套系’未译出，属严重语义丢失；语法正确但准确性受损；段落结构虽简洁，却因省略关键限定而无法传达源文意图；分阶段评估显示语法无错，但准确性差，整体一致性缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘$’符号在英语文化中默认指美元，未适配中国商品定价场景，未采用‘CNY’或‘RMB’标注，也未加注‘(approx. $550 USD)’等跨文化换算提示，忽视目标读者对非美元标价的认知习惯，存在显著文化失当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在电商/零售语境下，‘套系’是重要营销概念（如家电套系、全屋定制套系），需明确译为‘set’或‘suite’；译文未体现该领域惯例，风格过于通用，缺乏专业语境锚定，但尚未造成完全不可解。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818649,
+   "id": "chatcmpl-4943f30d-242d-9b06-a945-7c094f730b1a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 696,
+    "total_tokens": 1047
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘套系’这一核心语义成分，将‘套系价格’简化为泛指的‘the price’，导致产品类型（成套组合、套装）信息完全丢失；且未说明货币单位是人民币（CNY），直接使用‘$’易被理解为美元，构成事实性误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘套系’未译出，属严重语义丢失；语法正确但准确性受损；段落结构虽简洁，却因省略关键限定而无法传达源文意图；分阶段评估显示语法无错，但准确性差，整体一致性缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘$’符号在英语文化中默认指美元，未适配中国商品定价场景，未采用‘CNY’或‘RMB’标注，也未加注‘(approx. $550 USD)’等跨文化换算提示，忽视目标读者对非美元标价的认知习惯，存在显著文化失当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在电商/零售语境下，‘套系’是重要营销概念（如家电套系、全屋定制套系），需明确译为‘set’或‘suite’；译文未体现该领域惯例，风格过于通用，缺乏专业语境锚定，但尚未造成完全不可解。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘套系’这一核心语义成分，将‘套系价格’简化为泛指的‘the price’，导致产品类型（成套组合、套装）信息完全丢失；且未说明货币单位是人民币（CNY），直接使用‘$’易被理解为美元，构成事实性误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘套系’未译出，属严重语义丢失；语法正确但准确性受损；段落结构虽简洁，却因省略关键限定而无法传达源文意图；分阶段评估显示语法无错，但准确性差，整体一致性缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘$’符号在英语文化中默认指美元，未适配中国商品定价场景，未采用‘CNY’或‘RMB’标注，也未加注‘(approx. $550 USD)’等跨文化换算提示，忽视目标读者对非美元标价的认知习惯，存在显著文化失当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在电商/零售语境下，‘套系’是重要营销概念（如家电套系、全屋定制套系），需明确译为‘set’或‘suite’；译文未体现该领域惯例，风格过于通用，缺乏专业语境锚定，但尚未造成完全不可解。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012588,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

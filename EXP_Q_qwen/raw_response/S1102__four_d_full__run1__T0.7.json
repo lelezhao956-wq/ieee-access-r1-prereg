@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1102",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "145a661a2ac0639db2e385c68908ea708bc2cfa0bec9299165985e0ac1907dbb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8a7aa0c30307e7fbbc03777b0020cc3905d6f953b6e32e86f3af313ca91f62e6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:00.498+00:00",
+  "response_received_utc": "2026-11-27T21:34:13.257+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:00.498+00:00",
+  "latency_seconds": 12.759,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:00.498+00:00",
+    "received_utc": "2026-11-27T21:34:13.257+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.759,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘精选’被弱化为‘selected from’，‘生态酿造’误译为‘ecological brewing’而非‘eco-friendly/sustainable sorghum-based production’），‘入窖发酵，出酒陈化’被直译为无主语的名词短语，造成动作主体与逻辑关系丢失；‘酒的味道更香浓’误译为‘more fragrant taste of wine’，未体现比较级隐含的‘相较于普通工艺’的语境，且‘香浓’应译为‘richer, more mellow aroma’而非字面‘more fragrant’\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘精选’（should be ‘carefully selected’ or ‘premium-grade’）、‘生态酿造’（should be ‘sustainably cultivated and traditionally fermented’）、‘入窖发酵’（‘fermented in earthen cellars’）、‘出酒陈化’（‘aged post-distillation’）均处理失当；语法结构松散、缺乏连贯主谓逻辑，将中文流水句强行拆分为并列名词短语，导致语义断裂；整体未按源文因果/工艺流程逻辑重组英语表达\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对‘窖’（traditional Chinese earthen fermentation cellar）作文化适配说明，‘白酒’译为‘liquor’虽可接受但不够精准（应为‘baijiu’ with brief gloss）；目标读者（英语市场消费者）缺乏对中国白酒工艺文化认知，译文未通过术语解释或惯用表达（如‘Chinese sorghum spirit’）降低理解门槛，仅字面直译无法触发等效文化联想\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配食品/酒类营销文本的专业语境：缺少行业惯用表达（如‘small-batch fermented’, ‘cellar-aged’, ‘mellow and complex profile’），未遵循英语产品推荐文案简洁有力、以消费者体验为导向的风格；术语层级混乱（‘aging of wine’错误混用wine指代baijiu），违背目标语言在酒类传播领域的语境规范\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815241,
+   "id": "chatcmpl-f48bd622-5830-9d00-bbdf-d6f973e78e27",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 516,
+    "prompt_tokens": 740,
+    "total_tokens": 1256
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘精选’被弱化为‘selected from’，‘生态酿造’误译为‘ecological brewing’而非‘eco-friendly/sustainable sorghum-based production’），‘入窖发酵，出酒陈化’被直译为无主语的名词短语，造成动作主体与逻辑关系丢失；‘酒的味道更香浓’误译为‘more fragrant taste of wine’，未体现比较级隐含的‘相较于普通工艺’的语境，且‘香浓’应译为‘richer, more mellow aroma’而非字面‘more fragrant’\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘精选’（should be ‘carefully selected’ or ‘premium-grade’）、‘生态酿造’（should be ‘sustainably cultivated and traditionally fermented’）、‘入窖发酵’（‘fermented in earthen cellars’）、‘出酒陈化’（‘aged post-distillation’）均处理失当；语法结构松散、缺乏连贯主谓逻辑，将中文流水句强行拆分为并列名词短语，导致语义断裂；整体未按源文因果/工艺流程逻辑重组英语表达\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对‘窖’（traditional Chinese earthen fermentation cellar）作文化适配说明，‘白酒’译为‘liquor’虽可接受但不够精准（应为‘baijiu’ with brief gloss）；目标读者（英语市场消费者）缺乏对中国白酒工艺文化认知，译文未通过术语解释或惯用表达（如‘Chinese sorghum spirit’）降低理解门槛，仅字面直译无法触发等效文化联想\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配食品/酒类营销文本的专业语境：缺少行业惯用表达（如‘small-batch fermented’, ‘cellar-aged’, ‘mellow and complex profile’），未遵循英语产品推荐文案简洁有力、以消费者体验为导向的风格；术语层级混乱（‘aging of wine’错误混用wine指代baijiu），违背目标语言在酒类传播领域的语境规范\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘精选’被弱化为‘selected from’，‘生态酿造’误译为‘ecological brewing’而非‘eco-friendly/sustainable sorghum-based production’），‘入窖发酵，出酒陈化’被直译为无主语的名词短语，造成动作主体与逻辑关系丢失；‘酒的味道更香浓’误译为‘more fragrant taste of wine’，未体现比较级隐含的‘相较于普通工艺’的语境，且‘香浓’应译为‘richer, more mellow aroma’而非字面‘more fragrant’\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘精选’（should be ‘carefully selected’ or ‘premium-grade’）、‘生态酿造’（should be ‘sustainably cultivated and traditionally fermented’）、‘入窖发酵’（‘fermented in earthen cellars’）、‘出酒陈化’（‘aged post-distillation’）均处理失当；语法结构松散、缺乏连贯主谓逻辑，将中文流水句强行拆分为并列名词短语，导致语义断裂；整体未按源文因果/工艺流程逻辑重组英语表达\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对‘窖’（traditional Chinese earthen fermentation cellar）作文化适配说明，‘白酒’译为‘liquor’虽可接受但不够精准（应为‘baijiu’ with brief gloss）；目标读者（英语市场消费者）缺乏对中国白酒工艺文化认知，译文未通过术语解释或惯用表达（如‘Chinese sorghum spirit’）降低理解门槛，仅字面直译无法触发等效文化联想\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配食品/酒类营销文本的专业语境：缺少行业惯用表达（如‘small-batch fermented’, ‘cellar-aged’, ‘mellow and complex profile’），未遵循英语产品推荐文案简洁有力、以消费者体验为导向的风格；术语层级混乱（‘aging of wine’错误混用wine指代baijiu），违背目标语言在酒类传播领域的语境规范\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001624,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

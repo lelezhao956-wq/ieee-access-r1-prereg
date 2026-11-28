@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1719",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0db327417c443f5161507a7bdf53878499a59b62c04dd294399001a915c6b4ae"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "34552d7e12430a2280a6e58110141992c3a3e246076612f1e07acb0ba43b5e80",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:16.918+00:00",
+  "response_received_utc": "2026-11-27T21:52:25.579+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:16.918+00:00",
+  "latency_seconds": 8.661,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:16.918+00:00",
+    "received_utc": "2026-11-27T21:52:25.579+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.661,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘olive impurity oil’是错误直译，应为‘olive pomace oil’；‘dissolution method’虽可接受，但行业标准术语为‘solvent extraction’，存在术语精确性偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构与信息层级：括号内英文名前置、冒号引出定义、主谓宾逻辑清晰，未增删、未倒置、未合并或拆分原意单元，路由完整且忠实。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘olive pomace oil’在英语食品标准（如Codex Alimentarius、IOC）中为规范名称，译文虽误用‘impurity oil’，但后半句明确使用正确术语‘olive pomace oil’并加‘refined’限定，整体符合目标语专业语境与行业认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于食品/油脂技术语境下基本成立，但‘oil residue’略显笼统（应特指‘pomace’即橄榄果渣），且未体现‘精炼’是对提取油的必要后处理步骤，语境细节支撑稍弱。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816337,
+   "id": "chatcmpl-1f6820e6-957a-9491-ada7-e4b1f83a6b51",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 713,
+    "total_tokens": 1043
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘olive impurity oil’是错误直译，应为‘olive pomace oil’；‘dissolution method’虽可接受，但行业标准术语为‘solvent extraction’，存在术语精确性偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构与信息层级：括号内英文名前置、冒号引出定义、主谓宾逻辑清晰，未增删、未倒置、未合并或拆分原意单元，路由完整且忠实。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘olive pomace oil’在英语食品标准（如Codex Alimentarius、IOC）中为规范名称，译文虽误用‘impurity oil’，但后半句明确使用正确术语‘olive pomace oil’并加‘refined’限定，整体符合目标语专业语境与行业认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于食品/油脂技术语境下基本成立，但‘oil residue’略显笼统（应特指‘pomace’即橄榄果渣），且未体现‘精炼’是对提取油的必要后处理步骤，语境细节支撑稍弱。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘olive impurity oil’是错误直译，应为‘olive pomace oil’；‘dissolution method’虽可接受，但行业标准术语为‘solvent extraction’，存在术语精确性偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构与信息层级：括号内英文名前置、冒号引出定义、主谓宾逻辑清晰，未增删、未倒置、未合并或拆分原意单元，路由完整且忠实。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘olive pomace oil’在英语食品标准（如Codex Alimentarius、IOC）中为规范名称，译文虽误用‘impurity oil’，但后半句明确使用正确术语‘olive pomace oil’并加‘refined’限定，整体符合目标语专业语境与行业认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于食品/油脂技术语境下基本成立，但‘oil residue’略显笼统（应特指‘pomace’即橄榄果渣），且未体现‘精炼’是对提取油的必要后处理步骤，语境细节支撑稍弱。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012304,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

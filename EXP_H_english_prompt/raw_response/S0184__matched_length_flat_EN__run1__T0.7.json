@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S0184",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "383279b830295eb26cf2b32e002a2456e1d705bde0534a8d0d04c73b44ac670a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3a7364ba74263d0a81970ed43d2ed5a8fca8877c6106da26a734f7dae6c63e59",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:50:51.429+00:00",
+  "response_received_utc": "2026-11-27T22:50:52.624+00:00",
+  "first_request_sent_utc": "2026-11-27T22:50:51.429+00:00",
+  "latency_seconds": 1.195,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:50:51.429+00:00",
+    "received_utc": "2026-11-27T22:50:52.624+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.195,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cfc3267e-c4f3-4f77-87fc-93e2a60ff78f",
+   "object": "chat.completion",
+   "created": 1795819851,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'touched down' as airplane landing instead of a tornado touching down, and adds an unsupported '飞机', significantly altering the meaning.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"The translation fails to interpret the weather-related context of 'touched down', routing the sentence to an aviation scenario instead of a storm event.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The parking lot scene is culturally neutral and preserved, but the misinterpretation of the weather event weakens the cultural context of a storm scenario.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks grounding in the source context, as 'touched down' refers to a tornado, not an airplane, and the added '飞机' is not supported by the source.\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 732,
+    "completion_tokens": 216,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 732
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'touched down' as airplane landing instead of a tornado touching down, and adds an unsupported '飞机', significantly altering the meaning.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"The translation fails to interpret the weather-related context of 'touched down', routing the sentence to an aviation scenario instead of a storm event.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The parking lot scene is culturally neutral and preserved, but the misinterpretation of the weather event weakens the cultural context of a storm scenario.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks grounding in the source context, as 'touched down' refers to a tornado, not an airplane, and the added '飞机' is not supported by the source.\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'touched down' as airplane landing instead of a tornado touching down, and adds an unsupported '飞机', significantly altering the meaning.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"The translation fails to interpret the weather-related context of 'touched down', routing the sentence to an aviation scenario instead of a storm event.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The parking lot scene is culturally neutral and preserved, but the misinterpretation of the weather event weakens the cultural context of a storm scenario.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks grounding in the source context, as 'touched down' refers to a tornado, not an airplane, and the added '飞机' is not supported by the source.\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001596,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0676",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67c1cae2bc93e87c4a76ce8912aee4df4408eece72eacd132df7b3896b78e17e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "90ea31aefe976bed61edb9443a933a1eaa91d28938f3f652669f405148ab752c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:05.792+00:00",
+  "response_received_utc": "2026-11-27T22:09:07.636+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:05.792+00:00",
+  "latency_seconds": 1.844,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:05.792+00:00",
+    "received_utc": "2026-11-27T22:09:07.636+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.844,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1e17b051-3c33-4033-aabd-a1f549e08a59",
+   "object": "chat.completion",
+   "created": 1795817345,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要意思，但\\\"again in a rude tone\\\"译为\\\"又用粗鲁的语气\\\"丢失了\\\"again\\\"所暗示的重复性（即对方此前已用过粗鲁语气），且\\\"an item\\\"泛化为\\\"物品\\\"尚可接受，但\\\"where an item was\\\"的间接疑问结构在中文中处理为\\\"物品在哪里\\\"略显生硬，存在轻微语义损失。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键短语\\\"I said I did\\\"译为\\\"我说我做到了\\\"基本恰当，\\\"asked where an item was\\\"译为\\\"问了物品在哪里\\\"准确，但\\\"again\\\"的重复义未充分体现，且\\\"又……问了\\\"的语序使\\\"again\\\"修饰关系模糊，整体准确但细节处理不够精细。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文为日常口语叙述，无特殊文化负载词，译文用\\\"粗鲁的语气\\\"\\\"物品\\\"等通用表达，符合中文口语习惯，文化适配无明显问题。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话叙述语境，无专业术语需求，\\\"我说我做到了\\\"\\\"他又用粗鲁的语气问\\\"符合中文叙述风格，但\\\"物品\\\"一词在口语中略显书面，可更自然。\"}, \"overall_score\": 3.4}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 318,
+    "total_tokens": 870,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 424
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要意思，但\\\"again in a rude tone\\\"译为\\\"又用粗鲁的语气\\\"丢失了\\\"again\\\"所暗示的重复性（即对方此前已用过粗鲁语气），且\\\"an item\\\"泛化为\\\"物品\\\"尚可接受，但\\\"where an item was\\\"的间接疑问结构在中文中处理为\\\"物品在哪里\\\"略显生硬，存在轻微语义损失。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键短语\\\"I said I did\\\"译为\\\"我说我做到了\\\"基本恰当，\\\"asked where an item was\\\"译为\\\"问了物品在哪里\\\"准确，但\\\"again\\\"的重复义未充分体现，且\\\"又……问了\\\"的语序使\\\"again\\\"修饰关系模糊，整体准确但细节处理不够精细。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文为日常口语叙述，无特殊文化负载词，译文用\\\"粗鲁的语气\\\"\\\"物品\\\"等通用表达，符合中文口语习惯，文化适配无明显问题。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话叙述语境，无专业术语需求，\\\"我说我做到了\\\"\\\"他又用粗鲁的语气问\\\"符合中文叙述风格，但\\\"物品\\\"一词在口语中略显书面，可更自然。\"}, \"overall_score\": 3.4}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要意思，但\\\"again in a rude tone\\\"译为\\\"又用粗鲁的语气\\\"丢失了\\\"again\\\"所暗示的重复性（即对方此前已用过粗鲁语气），且\\\"an item\\\"泛化为\\\"物品\\\"尚可接受，但\\\"where an item was\\\"的间接疑问结构在中文中处理为\\\"物品在哪里\\\"略显生硬，存在轻微语义损失。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键短语\\\"I said I did\\\"译为\\\"我说我做到了\\\"基本恰当，\\\"asked where an item was\\\"译为\\\"问了物品在哪里\\\"准确，但\\\"again\\\"的重复义未充分体现，且\\\"又……问了\\\"的语序使\\\"again\\\"修饰关系模糊，整体准确但细节处理不够精细。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文为日常口语叙述，无特殊文化负载词，译文用\\\"粗鲁的语气\\\"\\\"物品\\\"等通用表达，符合中文口语习惯，文化适配无明显问题。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话叙述语境，无专业术语需求，\\\"我说我做到了\\\"\\\"他又用粗鲁的语气问\\\"符合中文叙述风格，但\\\"物品\\\"一词在口语中略显书面，可更自然。\"}, \"overall_score\": 3.4}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169856,
+ "api_key_env_var": "LLM_API_KEY"
+}

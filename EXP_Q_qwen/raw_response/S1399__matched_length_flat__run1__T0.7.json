@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1399",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3bba6ab46e84bf05f85a69fd8167b943d192e78125cd2b648782f8b25d5a7bb0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "53e827ca091ba281644a7920c28a0263c62699f7e4bb6c9be775a78495573784",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:25.193+00:00",
+  "response_received_utc": "2026-11-27T22:22:33.976+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:25.193+00:00",
+  "latency_seconds": 8.783,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:25.193+00:00",
+    "received_utc": "2026-11-27T22:22:33.976+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.783,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的语义：用户在输入code时意外跳转到确认订单界面；但'become a confirmed order'略显生硬，更自然的表达应为'why did it switch to the order confirmation page'或'why did it go to order confirmation'，存在轻微语义漂移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实反映源文的疑问句式、第一人称视角和即时性语气（'I'm entering...'对应'我正在输入...'），功能意图（表达困惑与异常）完整保留，无信息增删或逻辑错位。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在电商/软件交互场景下对'code'（如优惠码、验证码）和'confirm order'（确认订单）的指代高度一致，术语使用符合目标语用户认知习惯，无文化负载词需调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未显式锚定上下文（如APP/网站界面、触发条件），'it'指代模糊（是页面？按钮？系统反馈？），而源文隐含的UI异常跳转情境在英语中需更明确的指代（e.g., 'the page' or 'the screen'）才能确保语境可解。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818146,
+   "id": "chatcmpl-b43f7cd0-cf28-9964-a9d2-5464584d5a86",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 673,
+    "total_tokens": 1010
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的语义：用户在输入code时意外跳转到确认订单界面；但'become a confirmed order'略显生硬，更自然的表达应为'why did it switch to the order confirmation page'或'why did it go to order confirmation'，存在轻微语义漂移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实反映源文的疑问句式、第一人称视角和即时性语气（'I'm entering...'对应'我正在输入...'），功能意图（表达困惑与异常）完整保留，无信息增删或逻辑错位。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在电商/软件交互场景下对'code'（如优惠码、验证码）和'confirm order'（确认订单）的指代高度一致，术语使用符合目标语用户认知习惯，无文化负载词需调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未显式锚定上下文（如APP/网站界面、触发条件），'it'指代模糊（是页面？按钮？系统反馈？），而源文隐含的UI异常跳转情境在英语中需更明确的指代（e.g., 'the page' or 'the screen'）才能确保语境可解。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的语义：用户在输入code时意外跳转到确认订单界面；但'become a confirmed order'略显生硬，更自然的表达应为'why did it switch to the order confirmation page'或'why did it go to order confirmation'，存在轻微语义漂移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实反映源文的疑问句式、第一人称视角和即时性语气（'I'm entering...'对应'我正在输入...'），功能意图（表达困惑与异常）完整保留，无信息增删或逻辑错位。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在电商/软件交互场景下对'code'（如优惠码、验证码）和'confirm order'（确认订单）的指代高度一致，术语使用符合目标语用户认知习惯，无文化负载词需调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未显式锚定上下文（如APP/网站界面、触发条件），'it'指代模糊（是页面？按钮？系统反馈？），而源文隐含的UI异常跳转情境在英语中需更明确的指代（e.g., 'the page' or 'the screen'）才能确保语境可解。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012124,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

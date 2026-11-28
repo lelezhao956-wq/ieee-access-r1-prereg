@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1172",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "40a1132ba25d136d1f87bfa15c401ff8a70b64b69c0706dbd3706ba59384e66a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e5f5215410d2aa13fe50eba29b347a6da2850c745ea293083186ad9b57a78cb5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:26.024+00:00",
+  "response_received_utc": "2026-11-27T22:12:27.315+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:26.024+00:00",
+  "latency_seconds": 1.291,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:26.024+00:00",
+    "received_utc": "2026-11-27T22:12:27.315+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.291,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "775374d9-5b6e-47cb-9326-93016b0f45a9",
+   "object": "chat.completion",
+   "created": 1795817546,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“水果捞”误译为“fruit dish”，丢失了甜品概念；“真材实料足”译为“genuine”语义不完整；“松软面粉的南方口感”结构混乱，造成歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未进行语义归因分析，直接给出译文，未满足任务要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对“水果捞”“叉烧包”“南方口感”等文化特定表达做恰当映射，目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配美食点评语境，术语翻译生硬，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 196,
+    "total_tokens": 792,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 468
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“水果捞”误译为“fruit dish”，丢失了甜品概念；“真材实料足”译为“genuine”语义不完整；“松软面粉的南方口感”结构混乱，造成歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未进行语义归因分析，直接给出译文，未满足任务要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对“水果捞”“叉烧包”“南方口感”等文化特定表达做恰当映射，目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配美食点评语境，术语翻译生硬，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“水果捞”误译为“fruit dish”，丢失了甜品概念；“真材实料足”译为“genuine”语义不完整；“松软面粉的南方口感”结构混乱，造成歧义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未进行语义归因分析，直接给出译文，未满足任务要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对“水果捞”“叉烧包”“南方口感”等文化特定表达做恰当映射，目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配美食点评语境，术语翻译生硬，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00125456,
+ "api_key_env_var": "LLM_API_KEY"
+}

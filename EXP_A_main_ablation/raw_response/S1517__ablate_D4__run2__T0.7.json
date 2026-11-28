@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1517",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e021b5e208fbd46bd07d6941f35c82a30e9a1fae3a5e2df105ac1c7fee7adc6b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e4f72371e48f4904b748aefcf7f378b706fb04f7557ee521a8928d63cb86f131",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:06.490+00:00",
+  "response_received_utc": "2026-11-27T22:23:08.018+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:06.490+00:00",
+  "latency_seconds": 1.528,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:06.490+00:00",
+    "received_utc": "2026-11-27T22:23:08.018+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.528,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4b2bc989-774d-40c6-ac0c-5663b0c8ce02",
+   "object": "chat.completion",
+   "created": 1795818186,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文第二句前缺少主句谓语（learned from... 后无宾语或主句），导致信息链断裂，且“获悉”后的内容被拆成不完整句，语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“就业创业工作视频会议”基本译出，但首句结构错误造成语义丢失，未按步骤有效传达源文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"机构名称直译可接受，但“新华社北京12月11日电”的电头格式未按英文新闻规范调整，跨文化表达规范处理不足。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 173,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 402
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文第二句前缺少主句谓语（learned from... 后无宾语或主句），导致信息链断裂，且“获悉”后的内容被拆成不完整句，语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“就业创业工作视频会议”基本译出，但首句结构错误造成语义丢失，未按步骤有效传达源文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"机构名称直译可接受，但“新华社北京12月11日电”的电头格式未按英文新闻规范调整，跨文化表达规范处理不足。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文第二句前缺少主句谓语（learned from... 后无宾语或主句），导致信息链断裂，且“获悉”后的内容被拆成不完整句，语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“就业创业工作视频会议”基本译出，但首句结构错误造成语义丢失，未按步骤有效传达源文含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"机构名称直译可接受，但“新华社北京12月11日电”的电头格式未按英文新闻规范调整，跨文化表达规范处理不足。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00109912,
+ "api_key_env_var": "LLM_API_KEY"
+}

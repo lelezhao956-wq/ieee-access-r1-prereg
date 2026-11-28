@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0132",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ac73fb99dfc5c6bf7e1c95804ac9e485b22e429f020a39a28ec9c3523d4cd88a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7ab0a43bdb2aeee2e8e15b1db0f45e0ce07d46bd82893fc35c4033ba6ad68724",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:05.109+00:00",
+  "response_received_utc": "2026-11-27T22:28:14.564+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:05.109+00:00",
+  "latency_seconds": 9.454,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:05.109+00:00",
+    "received_utc": "2026-11-27T22:28:14.564+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.454,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'scouts battalion' 被错译为‘童子军营’（暗示青少年民间组织），实为军事术语，应指精锐侦察/突击部队；'professional military dude with pay and such' 语义简化过度，丢失口语化调侃语气及‘带薪、福利等’具体信息，且‘dude’的文化负载（非正式、略带戏谑）未体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当（'scouts battalion'→‘童子军营’属文化错配误译）；语法结构虽通顺但掩盖了源文的反讽语境；整体未按提示要求分阶段核查，导致准确性与一致性双重失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'童子军营'彻底混淆英美军事文化中'scout battalion'（如美军第75游骑兵团下属侦察单位）与民间童子军（Scouts）的本质区别，引发严重文化误读；目标中文语境无对应习语适配，也未加注说明，属文化映射灾难性失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离军事专业语境，未体现源文可能出自游戏、征兵宣传或讽刺文本的语域特征；‘职业军人’表述过于笼统，未能传达原文中‘带薪+类似福利’的具体雇佣关系和非正式口吻，不符专业领域表达规范。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818486,
+   "id": "chatcmpl-8e8778eb-4d8e-9d9c-919d-ecc00cd8d3c0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 366,
+    "prompt_tokens": 731,
+    "total_tokens": 1097
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'scouts battalion' 被错译为‘童子军营’（暗示青少年民间组织），实为军事术语，应指精锐侦察/突击部队；'professional military dude with pay and such' 语义简化过度，丢失口语化调侃语气及‘带薪、福利等’具体信息，且‘dude’的文化负载（非正式、略带戏谑）未体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当（'scouts battalion'→‘童子军营’属文化错配误译）；语法结构虽通顺但掩盖了源文的反讽语境；整体未按提示要求分阶段核查，导致准确性与一致性双重失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'童子军营'彻底混淆英美军事文化中'scout battalion'（如美军第75游骑兵团下属侦察单位）与民间童子军（Scouts）的本质区别，引发严重文化误读；目标中文语境无对应习语适配，也未加注说明，属文化映射灾难性失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离军事专业语境，未体现源文可能出自游戏、征兵宣传或讽刺文本的语域特征；‘职业军人’表述过于笼统，未能传达原文中‘带薪+类似福利’的具体雇佣关系和非正式口吻，不符专业领域表达规范。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'scouts battalion' 被错译为‘童子军营’（暗示青少年民间组织），实为军事术语，应指精锐侦察/突击部队；'professional military dude with pay and such' 语义简化过度，丢失口语化调侃语气及‘带薪、福利等’具体信息，且‘dude’的文化负载（非正式、略带戏谑）未体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当（'scouts battalion'→‘童子军营’属文化错配误译）；语法结构虽通顺但掩盖了源文的反讽语境；整体未按提示要求分阶段核查，导致准确性与一致性双重失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'童子军营'彻底混淆英美军事文化中'scout battalion'（如美军第75游骑兵团下属侦察单位）与民间童子军（Scouts）的本质区别，引发严重文化误读；目标中文语境无对应习语适配，也未加注说明，属文化映射灾难性失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离军事专业语境，未体现源文可能出自游戏、征兵宣传或讽刺文本的语域特征；‘职业军人’表述过于笼统，未能传达原文中‘带薪+类似福利’的具体雇佣关系和非正式口吻，不符专业领域表达规范。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013168,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

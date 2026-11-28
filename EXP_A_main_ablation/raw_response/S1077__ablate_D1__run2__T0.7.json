@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1077",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "279429fb1779cc9dce08985ce3e26626c18b6ee1554df84d0f5de236ec764253"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d784446512b930aef01805a7396465cdf824af0653d33ae307a483b1fcc0109f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:49:42.595+00:00",
+  "response_received_utc": "2026-11-27T22:49:44.187+00:00",
+  "first_request_sent_utc": "2026-11-27T22:49:42.595+00:00",
+  "latency_seconds": 1.592,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:49:42.595+00:00",
+    "received_utc": "2026-11-27T22:49:44.187+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.592,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3797a80d-257b-4e19-8756-d9c989b575d7",
+   "object": "chat.completion",
+   "created": 1795819782,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文核心误译：将“卖方不卖了”错误译为“owner finally settled the house and agreed to sign the contract, but the seller refused to sell”，导致因果关系和语义完全颠倒，且“就差临门一脚”等关键含义丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“定金”译为deposit尚可，但“临门一脚”未恰当处理，准确性上出现严重误译和语义丢失，段落结构因矛盾表述而混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"习语“临门一脚”未做文化适配或解释，译文产生逻辑冲突（先说同意签约又说拒卖），不符合目标文化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配房屋买卖语境，错误添加“owner settled the house and agreed to sign”造成背景信息矛盾，且未保留源文无奈愤怒的语境。\"},\n  \"overall_score\": 2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 245,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 602
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文核心误译：将“卖方不卖了”错误译为“owner finally settled the house and agreed to sign the contract, but the seller refused to sell”，导致因果关系和语义完全颠倒，且“就差临门一脚”等关键含义丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“定金”译为deposit尚可，但“临门一脚”未恰当处理，准确性上出现严重误译和语义丢失，段落结构因矛盾表述而混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"习语“临门一脚”未做文化适配或解释，译文产生逻辑冲突（先说同意签约又说拒卖），不符合目标文化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配房屋买卖语境，错误添加“owner settled the house and agreed to sign”造成背景信息矛盾，且未保留源文无奈愤怒的语境。\"},\n  \"overall_score\": 2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文核心误译：将“卖方不卖了”错误译为“owner finally settled the house and agreed to sign the contract, but the seller refused to sell”，导致因果关系和语义完全颠倒，且“就差临门一脚”等关键含义丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“定金”译为deposit尚可，但“临门一脚”未恰当处理，准确性上出现严重误译和语义丢失，段落结构因矛盾表述而混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"习语“临门一脚”未做文化适配或解释，译文产生逻辑冲突（先说同意签约又说拒卖），不符合目标文化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配房屋买卖语境，错误添加“owner settled the house and agreed to sign”造成背景信息矛盾，且未保留源文无奈愤怒的语境。\"},\n  \"overall_score\": 2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001582,
+ "api_key_env_var": "LLM_API_KEY"
+}

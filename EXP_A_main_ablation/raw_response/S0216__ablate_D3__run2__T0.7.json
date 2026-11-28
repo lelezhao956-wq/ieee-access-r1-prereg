@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0216",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d6029aedc6bc52c1025692ead923633c7d21a2d851f56e9f133afc64dad6bc31"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c6743de703af9bb08523d8b27bc0a350521ac99b0655d57a57520ab523f688fb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:58.774+00:00",
+  "response_received_utc": "2026-11-27T21:53:00.408+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:58.774+00:00",
+  "latency_seconds": 1.634,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:58.774+00:00",
+    "received_utc": "2026-11-27T21:53:00.408+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.634,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "301bc8c9-41da-4633-8fbd-8d83b81d4ddb",
+   "object": "chat.completion",
+   "created": 1795816378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的'rear occasion'应为'rare occasion'（罕见场合）的拼写错误，译文将其误解为'rear'（后部）并译为'后一个场合'，完全丢失了'罕见'的核心语义，属于严重误译。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'rare occasion'被误判为空间方位词，译文未传达'这件事很少发生'的含义，反而产生'发生在后一个场合'的错误意思，语义传达彻底失败。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未识别源文拼写错误背后的惯用表达'rare occasion'，也未适配中文表达'罕见/少有发生'的语言习惯，文化语境映射缺失。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离源文语境，将频率描述误作空间顺序描述，既不满足准确传达信息的基本要求，也未提供任何有助于读者理解的背景信息。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 245,
+    "total_tokens": 780,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 151
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的'rear occasion'应为'rare occasion'（罕见场合）的拼写错误，译文将其误解为'rear'（后部）并译为'后一个场合'，完全丢失了'罕见'的核心语义，属于严重误译。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'rare occasion'被误判为空间方位词，译文未传达'这件事很少发生'的含义，反而产生'发生在后一个场合'的错误意思，语义传达彻底失败。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未识别源文拼写错误背后的惯用表达'rare occasion'，也未适配中文表达'罕见/少有发生'的语言习惯，文化语境映射缺失。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离源文语境，将频率描述误作空间顺序描述，既不满足准确传达信息的基本要求，也未提供任何有助于读者理解的背景信息。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的'rear occasion'应为'rare occasion'（罕见场合）的拼写错误，译文将其误解为'rear'（后部）并译为'后一个场合'，完全丢失了'罕见'的核心语义，属于严重误译。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'rare occasion'被误判为空间方位词，译文未传达'这件事很少发生'的含义，反而产生'发生在后一个场合'的错误意思，语义传达彻底失败。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未识别源文拼写错误背后的惯用表达'rare occasion'，也未适配中文表达'罕见/少有发生'的语言习惯，文化语境映射缺失。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离源文语境，将频率描述误作空间顺序描述，既不满足准确传达信息的基本要求，也未提供任何有助于读者理解的背景信息。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00113868,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1724",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6e56328daef71db6dcdb137ea5d49b6ef9b71a301afbc0073a4a4983d8d8b8aa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8b8406ecfcf40722aee7e376f1b990ee2ea0681b8b84cdc159cadce4b2ca69a5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:49.577+00:00",
+  "response_received_utc": "2026-11-27T22:06:59.572+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:49.577+00:00",
+  "latency_seconds": 9.994,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:49.577+00:00",
+    "received_utc": "2026-11-27T22:06:59.572+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.994,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘能救过来’错误译为‘can save’（主动态，主语不明），且‘百分之七八十’被生硬译作‘78 percent’，丢失了中文中‘百分之七八十’所表达的约数模糊性与口语化语义；核心语义（心肺复苏成功率对比）严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出源文的对比结构（Las Vegas vs. Shanghai/Beijing）和数值信息，但未正确解析‘能救过来’的隐含主语（患者）和被动语义，导致动词选择与逻辑主谓关系错位，属于中等程度的指令理解偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未添加或删减文化专有项，地名（Las Vegas, Shanghai, Beijing）处理得当，数值表达虽不地道但无文化误导；唯一问题是‘casino hotels’直译合理，符合中文源语境中‘赌场酒店’的指代功能。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自医疗急救语境（如心肺复苏存活率讨论），但译文‘78 percent can save’完全脱离该专业语境，既未体现‘患者被救活’的被动医学事实，也未锚定任何临床指标（如ROSC、survival to discharge），导致语境彻底脱钩。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817210,
+   "id": "chatcmpl-ee2b8b14-6c45-92e4-a305-5988eea97dd0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 698,
+    "total_tokens": 1060
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘能救过来’错误译为‘can save’（主动态，主语不明），且‘百分之七八十’被生硬译作‘78 percent’，丢失了中文中‘百分之七八十’所表达的约数模糊性与口语化语义；核心语义（心肺复苏成功率对比）严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出源文的对比结构（Las Vegas vs. Shanghai/Beijing）和数值信息，但未正确解析‘能救过来’的隐含主语（患者）和被动语义，导致动词选择与逻辑主谓关系错位，属于中等程度的指令理解偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未添加或删减文化专有项，地名（Las Vegas, Shanghai, Beijing）处理得当，数值表达虽不地道但无文化误导；唯一问题是‘casino hotels’直译合理，符合中文源语境中‘赌场酒店’的指代功能。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自医疗急救语境（如心肺复苏存活率讨论），但译文‘78 percent can save’完全脱离该专业语境，既未体现‘患者被救活’的被动医学事实，也未锚定任何临床指标（如ROSC、survival to discharge），导致语境彻底脱钩。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘能救过来’错误译为‘can save’（主动态，主语不明），且‘百分之七八十’被生硬译作‘78 percent’，丢失了中文中‘百分之七八十’所表达的约数模糊性与口语化语义；核心语义（心肺复苏成功率对比）严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出源文的对比结构（Las Vegas vs. Shanghai/Beijing）和数值信息，但未正确解析‘能救过来’的隐含主语（患者）和被动语义，导致动词选择与逻辑主谓关系错位，属于中等程度的指令理解偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未添加或删减文化专有项，地名（Las Vegas, Shanghai, Beijing）处理得当，数值表达虽不地道但无文化误导；唯一问题是‘casino hotels’直译合理，符合中文源语境中‘赌场酒店’的指代功能。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自医疗急救语境（如心肺复苏存活率讨论），但译文‘78 percent can save’完全脱离该专业语境，既未体现‘患者被救活’的被动医学事实，也未锚定任何临床指标（如ROSC、survival to discharge），导致语境彻底脱钩。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012824,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0259",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ece0ab2a2a33901cbea1fb6e0534a402fc5947938c49cec2e451193ede4d3023"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7c595bda5447cdef66743daa8371259e964a0c30ca1849348e3bccb8630d84c6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:19.282+00:00",
+  "response_received_utc": "2026-11-27T21:52:20.617+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:19.282+00:00",
+  "latency_seconds": 1.335,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:19.282+00:00",
+    "received_utc": "2026-11-27T21:52:20.617+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.335,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8358a1d1-8153-4423-8578-fdb0acc07eaa",
+   "object": "chat.completion",
+   "created": 1795816339,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\":{\"score\":2,\"rationale\":\"译文将习语“the other side of the picture”直译为“图片的另一面”，丢失了“另一角度/另一方面”的隐含意义，存在语义误译。\"},\"prompt_routing\":{\"score\":4,\"rationale\":\"评估维度与任务基本匹配，但译文本身简短，部分维度（如文化映射）可评估内容有限。\"},\"cultural_mapping\":{\"score\":2,\"rationale\":\"未识别英语习语“the other side of the picture”的文化含义，直译导致目标文化读者可能误解为字面图片。\"},\"contextual_grounding\":{\"score\":2,\"rationale\":\"译文未适配目标语言中“另一面/另一角度”的惯用表达，缺乏语境锚定，易造成歧义。\"},\"overall_score\":2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 183,
+    "total_tokens": 718,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 535
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\":{\"score\":2,\"rationale\":\"译文将习语“the other side of the picture”直译为“图片的另一面”，丢失了“另一角度/另一方面”的隐含意义，存在语义误译。\"},\"prompt_routing\":{\"score\":4,\"rationale\":\"评估维度与任务基本匹配，但译文本身简短，部分维度（如文化映射）可评估内容有限。\"},\"cultural_mapping\":{\"score\":2,\"rationale\":\"未识别英语习语“the other side of the picture”的文化含义，直译导致目标文化读者可能误解为字面图片。\"},\"contextual_grounding\":{\"score\":2,\"rationale\":\"译文未适配目标语言中“另一面/另一角度”的惯用表达，缺乏语境锚定，易造成歧义。\"},\"overall_score\":2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\":{\"score\":2,\"rationale\":\"译文将习语“the other side of the picture”直译为“图片的另一面”，丢失了“另一角度/另一方面”的隐含意义，存在语义误译。\"},\"prompt_routing\":{\"score\":4,\"rationale\":\"评估维度与任务基本匹配，但译文本身简短，部分维度（如文化映射）可评估内容有限。\"},\"cultural_mapping\":{\"score\":2,\"rationale\":\"未识别英语习语“the other side of the picture”的文化含义，直译导致目标文化读者可能误解为字面图片。\"},\"contextual_grounding\":{\"score\":2,\"rationale\":\"译文未适配目标语言中“另一面/另一角度”的惯用表达，缺乏语境锚定，易造成歧义。\"},\"overall_score\":2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001267,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0641",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8218958d6cf134340ee9370344f3d9b498c9f72099d42ffc32b7d807466da9e6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ad4450ad754a6a45d0aad7b3487b261be7846d155952891371ca2d24a5e0a26e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:48.314+00:00",
+  "response_received_utc": "2026-11-27T21:47:57.208+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:48.314+00:00",
+  "latency_seconds": 8.894,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:48.314+00:00",
+    "received_utc": "2026-11-27T21:47:57.208+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.894,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：'我们目前没有关于骑手和您的订单具体情况的确切信息'，'rider'译为'乘客'虽存疑（应为'骑手'，如外卖/快递配送员），但结合上下文可能属特定平台术语误判，整体语义无实质性偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑主干（主语+谓语+并列宾语），但将‘what happened to the rider as well as to your order’处理为‘乘客以及您的订单发生了什么’略显生硬，更自然的中文表达应为‘骑手及您订单的具体情况’，提示意图基本路由成功但流畅性有微瑕。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在客服语境下对“信息缺失”的委婉表达（如‘目前没有……确切信息’）高度契合，符合中文用户对服务响应的专业性与礼貌性期待，无文化不适或误植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"关键术语‘rider’在本地化场景中通常指外卖/网约车‘骑手’而非‘乘客’，译为‘乘客’属于严重语境错配，易引发用户困惑，削弱信息可信度与服务专业性。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816069,
+   "id": "chatcmpl-11d6edd7-9273-9432-808b-6cfaf564fa0d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 685,
+    "total_tokens": 1022
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：'我们目前没有关于骑手和您的订单具体情况的确切信息'，'rider'译为'乘客'虽存疑（应为'骑手'，如外卖/快递配送员），但结合上下文可能属特定平台术语误判，整体语义无实质性偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑主干（主语+谓语+并列宾语），但将‘what happened to the rider as well as to your order’处理为‘乘客以及您的订单发生了什么’略显生硬，更自然的中文表达应为‘骑手及您订单的具体情况’，提示意图基本路由成功但流畅性有微瑕。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在客服语境下对“信息缺失”的委婉表达（如‘目前没有……确切信息’）高度契合，符合中文用户对服务响应的专业性与礼貌性期待，无文化不适或误植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"关键术语‘rider’在本地化场景中通常指外卖/网约车‘骑手’而非‘乘客’，译为‘乘客’属于严重语境错配，易引发用户困惑，削弱信息可信度与服务专业性。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：'我们目前没有关于骑手和您的订单具体情况的确切信息'，'rider'译为'乘客'虽存疑（应为'骑手'，如外卖/快递配送员），但结合上下文可能属特定平台术语误判，整体语义无实质性偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑主干（主语+谓语+并列宾语），但将‘what happened to the rider as well as to your order’处理为‘乘客以及您的订单发生了什么’略显生硬，更自然的中文表达应为‘骑手及您订单的具体情况’，提示意图基本路由成功但流畅性有微瑕。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在客服语境下对“信息缺失”的委婉表达（如‘目前没有……确切信息’）高度契合，符合中文用户对服务响应的专业性与礼貌性期待，无文化不适或误植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"关键术语‘rider’在本地化场景中通常指外卖/网约车‘骑手’而非‘乘客’，译为‘乘客’属于严重语境错配，易引发用户困惑，削弱信息可信度与服务专业性。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001222,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

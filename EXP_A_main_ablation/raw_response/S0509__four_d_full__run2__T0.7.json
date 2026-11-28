@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0509",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "65f9db572e794b10148a2b7f61965adf109dd1f63eed6c7b7a46e06899ad9ae8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7189d8e2d33337d8b2baa046d7678f2e45ef3f0721b6db5fc5de8eeef7232e8a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:10.557+00:00",
+  "response_received_utc": "2026-11-27T22:28:12.167+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:10.557+00:00",
+  "latency_seconds": 1.61,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:10.557+00:00",
+    "received_utc": "2026-11-27T22:28:12.167+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.61,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8980313d-827d-4f43-9965-8fe1ab7f8c8e",
+   "object": "chat.completion",
+   "created": 1795818490,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文语法有误（应为'What was the farewell to Etho like?'），译文'告别Etho的感觉如何？'将'farewell'译为'告别'，但'farewell to Etho'可能指'对Etho的告别'或'Etho的告别'，存在歧义，且'感觉如何'偏重主观感受而非事件本身，语义传达不够准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'farewell'译法基本恰当，但译文未准确传达源文含义（源文询问告别活动的样子/情况），且未处理源文语法错误带来的理解障碍，反馈显示误译和语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'farewell'译为'告别'符合中文表达习惯，但'感觉如何'可能让中文读者理解为情感体验而非活动描述，跨文化适应尚可但不够精准。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般社交语境，但'farewell'可能指特定活动（如欢送会），译文未提供足够背景信息，且'感觉如何'在中文中更常用于询问感受而非事件描述，语境一致性不足。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 307,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 243
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文语法有误（应为'What was the farewell to Etho like?'），译文'告别Etho的感觉如何？'将'farewell'译为'告别'，但'farewell to Etho'可能指'对Etho的告别'或'Etho的告别'，存在歧义，且'感觉如何'偏重主观感受而非事件本身，语义传达不够准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'farewell'译法基本恰当，但译文未准确传达源文含义（源文询问告别活动的样子/情况），且未处理源文语法错误带来的理解障碍，反馈显示误译和语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'farewell'译为'告别'符合中文表达习惯，但'感觉如何'可能让中文读者理解为情感体验而非活动描述，跨文化适应尚可但不够精准。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般社交语境，但'farewell'可能指特定活动（如欢送会），译文未提供足够背景信息，且'感觉如何'在中文中更常用于询问感受而非事件描述，语境一致性不足。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文语法有误（应为'What was the farewell to Etho like?'），译文'告别Etho的感觉如何？'将'farewell'译为'告别'，但'farewell to Etho'可能指'对Etho的告别'或'Etho的告别'，存在歧义，且'感觉如何'偏重主观感受而非事件本身，语义传达不够准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'farewell'译法基本恰当，但译文未准确传达源文含义（源文询问告别活动的样子/情况），且未处理源文语法错误带来的理解障碍，反馈显示误译和语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'farewell'译为'告别'符合中文表达习惯，但'感觉如何'可能让中文读者理解为情感体验而非活动描述，跨文化适应尚可但不够精准。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般社交语境，但'farewell'可能指特定活动（如欢送会），译文未提供足够背景信息，且'感觉如何'在中文中更常用于询问感受而非事件描述，语境一致性不足。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00147868,
+ "api_key_env_var": "LLM_API_KEY"
+}

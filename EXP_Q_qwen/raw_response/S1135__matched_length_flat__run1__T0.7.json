@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1135",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5472eceaf0c9d285bad2d7bac9a825c12e445cd1fdf436e8afb1ad18a32aded2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "336fa092d0b1dfaf7b943d358fb1a6333364cfdd0585c7aa1f0b1b2cb201419e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:17.198+00:00",
+  "response_received_utc": "2026-11-27T22:14:27.110+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:17.198+00:00",
+  "latency_seconds": 9.912,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:17.198+00:00",
+    "received_utc": "2026-11-27T22:14:27.110+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.912,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘漏送餐品’误译为‘missed the meal’（错过整顿饭），而实际语义是‘漏掉了部分餐品’；‘就一个虾饺给我吃’含强烈不满与讽刺语气，译文‘I will eat a shrimp dumpling!’却呈现主动、甚至略带期待的语气，核心情绪和事实细节严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的句式结构和关键成分（时间、机构占位符、虾饺），但未正确路由‘漏送’这一动作主体与宾语关系，将‘PRS_ORG漏送’弱化为模糊的‘missed’，导致责任归属和事件性质传达不准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘就一个虾饺给我吃！？’是典型服务投诉中的夸张反语，隐含对分量不足、敷衍应对的愤怒；英文‘I will eat a shrimp dumpling!’缺乏对应语用标记（如‘just one?!’或‘that’s it?!’），未能映射中文特有的抱怨修辞与饮食文化中对‘诚意’和‘足量’的敏感预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖/堂食投诉语境，含强烈不满与问责意图；译文却呈现中性甚至轻微积极的陈述口吻，完全脱离原始语境的情感基调、话语角色（顾客维权）及交际目的（施压补救），语境锚定严重失效。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817658,
+   "id": "chatcmpl-378c9a92-b53a-9da5-a1d8-f762e4be855d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 387,
+    "prompt_tokens": 692,
+    "total_tokens": 1079
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘漏送餐品’误译为‘missed the meal’（错过整顿饭），而实际语义是‘漏掉了部分餐品’；‘就一个虾饺给我吃’含强烈不满与讽刺语气，译文‘I will eat a shrimp dumpling!’却呈现主动、甚至略带期待的语气，核心情绪和事实细节严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的句式结构和关键成分（时间、机构占位符、虾饺），但未正确路由‘漏送’这一动作主体与宾语关系，将‘PRS_ORG漏送’弱化为模糊的‘missed’，导致责任归属和事件性质传达不准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘就一个虾饺给我吃！？’是典型服务投诉中的夸张反语，隐含对分量不足、敷衍应对的愤怒；英文‘I will eat a shrimp dumpling!’缺乏对应语用标记（如‘just one?!’或‘that’s it?!’），未能映射中文特有的抱怨修辞与饮食文化中对‘诚意’和‘足量’的敏感预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖/堂食投诉语境，含强烈不满与问责意图；译文却呈现中性甚至轻微积极的陈述口吻，完全脱离原始语境的情感基调、话语角色（顾客维权）及交际目的（施压补救），语境锚定严重失效。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘漏送餐品’误译为‘missed the meal’（错过整顿饭），而实际语义是‘漏掉了部分餐品’；‘就一个虾饺给我吃’含强烈不满与讽刺语气，译文‘I will eat a shrimp dumpling!’却呈现主动、甚至略带期待的语气，核心情绪和事实细节严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的句式结构和关键成分（时间、机构占位符、虾饺），但未正确路由‘漏送’这一动作主体与宾语关系，将‘PRS_ORG漏送’弱化为模糊的‘missed’，导致责任归属和事件性质传达不准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘就一个虾饺给我吃！？’是典型服务投诉中的夸张反语，隐含对分量不足、敷衍应对的愤怒；英文‘I will eat a shrimp dumpling!’缺乏对应语用标记（如‘just one?!’或‘that’s it?!’），未能映射中文特有的抱怨修辞与饮食文化中对‘诚意’和‘足量’的敏感预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖/堂食投诉语境，含强烈不满与问责意图；译文却呈现中性甚至轻微积极的陈述口吻，完全脱离原始语境的情感基调、话语角色（顾客维权）及交际目的（施压补救），语境锚定严重失效。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013276,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

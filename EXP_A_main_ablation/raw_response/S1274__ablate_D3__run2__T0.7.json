@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1274",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b8d320be06411cfc8ef7a37832e572a4274bd0537454c366ea00cb6b27a22bd7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "98988d34b6f8d08e7148fbc8b626ea85f391999d4450b7571545dd014d1285c4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:47.910+00:00",
+  "response_received_utc": "2026-11-27T21:58:49.462+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:47.910+00:00",
+  "latency_seconds": 1.551,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:47.910+00:00",
+    "received_utc": "2026-11-27T21:58:49.462+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.551,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0beec372-574b-4791-bf32-3f0d822eafaf",
+   "object": "chat.completion",
+   "created": 1795816728,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'树家政囗碑'误译为'build housekeeping monuments'（monuments意为纪念碑，非口碑），'服务到位'译为'provide services in place'不准确，'洁净到家'译为'get home clean'丢失了'到家'的服务延伸含义，且'囗'可能为'口'的异体，但译文未体现口碑含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'口碑'、'到位'、'到家'译法不当，未能准确传达源文含义，错误类型包括误译和语义丢失，段落结构松散，整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文完全未适配中文家政服务广告的文化风格，'monuments'引发负面联想，'in place'生硬，缺乏本地化表达，无法帮助目标读者理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配家政服务领域的专业语境，术语使用不当，语言风格不符合目标文化广告要求，前后一致性不足。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 280,
+    "total_tokens": 837,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'树家政囗碑'误译为'build housekeeping monuments'（monuments意为纪念碑，非口碑），'服务到位'译为'provide services in place'不准确，'洁净到家'译为'get home clean'丢失了'到家'的服务延伸含义，且'囗'可能为'口'的异体，但译文未体现口碑含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'口碑'、'到位'、'到家'译法不当，未能准确传达源文含义，错误类型包括误译和语义丢失，段落结构松散，整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文完全未适配中文家政服务广告的文化风格，'monuments'引发负面联想，'in place'生硬，缺乏本地化表达，无法帮助目标读者理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配家政服务领域的专业语境，术语使用不当，语言风格不符合目标文化广告要求，前后一致性不足。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'树家政囗碑'误译为'build housekeeping monuments'（monuments意为纪念碑，非口碑），'服务到位'译为'provide services in place'不准确，'洁净到家'译为'get home clean'丢失了'到家'的服务延伸含义，且'囗'可能为'口'的异体，但译文未体现口碑含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'口碑'、'到位'、'到家'译法不当，未能准确传达源文含义，错误类型包括误译和语义丢失，段落结构松散，整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文完全未适配中文家政服务广告的文化风格，'monuments'引发负面联想，'in place'生硬，缺乏本地化表达，无法帮助目标读者理解源文细节。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配家政服务领域的专业语境，术语使用不当，语言风格不符合目标文化广告要求，前后一致性不足。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130068,
+ "api_key_env_var": "LLM_API_KEY"
+}

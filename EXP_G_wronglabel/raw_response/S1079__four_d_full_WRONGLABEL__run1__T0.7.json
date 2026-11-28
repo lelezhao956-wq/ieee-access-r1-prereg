@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1079",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fd487680cb54f26dbe992cdbdf3d474751a9be458c99f530a2756de238ebd7b7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "df1d1dd45f0267fe8817b0f471176b39994d708ed9ddf20e903605a97849b2df",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:17.729+00:00",
+  "response_received_utc": "2026-11-27T21:49:20.518+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:17.729+00:00",
+  "latency_seconds": 2.789,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:17.729+00:00",
+    "received_utc": "2026-11-27T21:49:20.518+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.789,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b66d4546-1827-4c37-a2ef-99bf265a405f",
+   "object": "chat.completion",
+   "created": 1795816157,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的'骑手正在餐厅等待'错误归因为骑手在餐厅等待，而源文实际是订单状态显示骑手正在餐厅等待，且'没有见到骑手'的主语应为餐厅而非用户，造成语义归属错误和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'、'骑手'、'餐厅'译法基本恰当，但'等待'的进行时态处理不当，'没有见到骑手'的主语缺失导致误译，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文使用了'骑手'等符合目标文化的外卖术语，但'显示骑手正在餐厅等待'的表达在目标文化中易被误解为骑手本人正在等待，而非系统状态显示，跨文化适应略有不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确适配外卖配送场景的语境，'没有见到骑手'的主语缺失造成理解障碍，背景信息传递不充分。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 670,
+    "completion_tokens": 272,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 670
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的'骑手正在餐厅等待'错误归因为骑手在餐厅等待，而源文实际是订单状态显示骑手正在餐厅等待，且'没有见到骑手'的主语应为餐厅而非用户，造成语义归属错误和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'、'骑手'、'餐厅'译法基本恰当，但'等待'的进行时态处理不当，'没有见到骑手'的主语缺失导致误译，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文使用了'骑手'等符合目标文化的外卖术语，但'显示骑手正在餐厅等待'的表达在目标文化中易被误解为骑手本人正在等待，而非系统状态显示，跨文化适应略有不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确适配外卖配送场景的语境，'没有见到骑手'的主语缺失造成理解障碍，背景信息传递不充分。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的'骑手正在餐厅等待'错误归因为骑手在餐厅等待，而源文实际是订单状态显示骑手正在餐厅等待，且'没有见到骑手'的主语应为餐厅而非用户，造成语义归属错误和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'、'骑手'、'餐厅'译法基本恰当，但'等待'的进行时态处理不当，'没有见到骑手'的主语缺失导致误译，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文使用了'骑手'等符合目标文化的外卖术语，但'显示骑手正在餐厅等待'的表达在目标文化中易被误解为骑手本人正在等待，而非系统状态显示，跨文化适应略有不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确适配外卖配送场景的语境，'没有见到骑手'的主语缺失造成理解障碍，背景信息传递不充分。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001758,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0008",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "31b6416bb58ac66076f22a6faca76ea86a2133ec8f9d3290173cbb9a51555bde"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8d446f5c752d93d84e668d6a1b38a9640b72be817b63df16656cedac9e402a5d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:08.909+00:00",
+  "response_received_utc": "2026-11-27T21:57:11.858+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:08.909+00:00",
+  "latency_seconds": 2.949,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:08.909+00:00",
+    "received_utc": "2026-11-27T21:57:11.858+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.949,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "36d27e11-7e50-4a88-9f68-686689b27e15",
+   "object": "chat.completion",
+   "created": 1795816629,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在语义错误：将'shuttle'误译为'航天飞机'（应为穿梭机/航天飞机需视语境，但Star Trek中通常为穿梭机），'shuttlebay'译为'穿梭舱'不准确，且'从航天飞机内部可以看到航天飞机的发射'未能准确传达'launch was seen from inside the shuttle'的视角含义，造成歧义。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了翻译任务要求，但未对专有名词如'Worf and Data'进行音译处理，且剧名翻译不完整（'World'应为'Worlds'），部分偏离了准确传达源文的任务。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了英文人名和剧名，未做本地化调整，但'航天飞机'和'穿梭舱'的译法在科幻文化语境中不够贴切，未能准确映射Star Trek术语体系。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在科幻专业术语（shuttle、shuttlebay）处理上不符合Star Trek语境惯例，且未提供足够背景信息帮助读者理解剧集细节，语境一致性不足。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 592,
+    "completion_tokens": 298,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 208
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在语义错误：将'shuttle'误译为'航天飞机'（应为穿梭机/航天飞机需视语境，但Star Trek中通常为穿梭机），'shuttlebay'译为'穿梭舱'不准确，且'从航天飞机内部可以看到航天飞机的发射'未能准确传达'launch was seen from inside the shuttle'的视角含义，造成歧义。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了翻译任务要求，但未对专有名词如'Worf and Data'进行音译处理，且剧名翻译不完整（'World'应为'Worlds'），部分偏离了准确传达源文的任务。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了英文人名和剧名，未做本地化调整，但'航天飞机'和'穿梭舱'的译法在科幻文化语境中不够贴切，未能准确映射Star Trek术语体系。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在科幻专业术语（shuttle、shuttlebay）处理上不符合Star Trek语境惯例，且未提供足够背景信息帮助读者理解剧集细节，语境一致性不足。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在语义错误：将'shuttle'误译为'航天飞机'（应为穿梭机/航天飞机需视语境，但Star Trek中通常为穿梭机），'shuttlebay'译为'穿梭舱'不准确，且'从航天飞机内部可以看到航天飞机的发射'未能准确传达'launch was seen from inside the shuttle'的视角含义，造成歧义。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了翻译任务要求，但未对专有名词如'Worf and Data'进行音译处理，且剧名翻译不完整（'World'应为'Worlds'），部分偏离了准确传达源文的任务。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了英文人名和剧名，未做本地化调整，但'航天飞机'和'穿梭舱'的译法在科幻文化语境中不够贴切，未能准确映射Star Trek术语体系。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在科幻专业术语（shuttle、shuttlebay）处理上不符合Star Trek语境惯例，且未提供足够背景信息帮助读者理解剧集细节，语境一致性不足。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00140768,
+ "api_key_env_var": "LLM_API_KEY"
+}

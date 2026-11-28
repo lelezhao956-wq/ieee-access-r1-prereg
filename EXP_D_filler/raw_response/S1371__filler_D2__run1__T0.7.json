@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1371",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "34744215ade59294a7ca3849f6df03eefcf94edb4bbfac110a063fb486fc787e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4d45607be753d36fd9adc61fa82ba21b118feb892d2b5550a30157440db7af43",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:16.015+00:00",
+  "response_received_utc": "2026-11-27T23:01:17.931+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:16.015+00:00",
+  "latency_seconds": 1.916,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:16.015+00:00",
+    "received_utc": "2026-11-27T23:01:17.931+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.916,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4b8de241-99a7-4a68-86f1-afc7cf24a9ab",
+   "object": "chat.completion",
+   "created": 1795820476,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文存在严重语义错误：将“集结”误译为“assembled”（应为“gathered/assembling”），将“最强大武器罕见访问关岛”错误合并为“assembled the most powerful weapons around China and rarely visited Guam”，导致主语和动作完全错乱，信息严重丢失和扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后可见译文未能忠实传达源文信息，多处关键内容（如“美三航母集结中国周边”与“最强大武器罕见访问关岛”是两个独立事件）被错误合并，细节遗漏严重。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“多维亲中共媒体”直译为“multidimensional pro communist media”，未考虑“多维”是媒体名称（Milestone/Duowei），且“亲中共”带有政治色彩，译法生硬且可能引起目标文化误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻语体，专业术语如“印太地区”误译为“Indian Pacific region”（应为Indo-Pacific），且缺乏对媒体名称和军事动态的准确背景处理，整体语境适配度低。\"\n  },\n  \"overall_score\": 1.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 323,
+    "total_tokens": 1116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 793
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文存在严重语义错误：将“集结”误译为“assembled”（应为“gathered/assembling”），将“最强大武器罕见访问关岛”错误合并为“assembled the most powerful weapons around China and rarely visited Guam”，导致主语和动作完全错乱，信息严重丢失和扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后可见译文未能忠实传达源文信息，多处关键内容（如“美三航母集结中国周边”与“最强大武器罕见访问关岛”是两个独立事件）被错误合并，细节遗漏严重。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“多维亲中共媒体”直译为“multidimensional pro communist media”，未考虑“多维”是媒体名称（Milestone/Duowei），且“亲中共”带有政治色彩，译法生硬且可能引起目标文化误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻语体，专业术语如“印太地区”误译为“Indian Pacific region”（应为Indo-Pacific），且缺乏对媒体名称和军事动态的准确背景处理，整体语境适配度低。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文存在严重语义错误：将“集结”误译为“assembled”（应为“gathered/assembling”），将“最强大武器罕见访问关岛”错误合并为“assembled the most powerful weapons around China and rarely visited Guam”，导致主语和动作完全错乱，信息严重丢失和扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后可见译文未能忠实传达源文信息，多处关键内容（如“美三航母集结中国周边”与“最强大武器罕见访问关岛”是两个独立事件）被错误合并，细节遗漏严重。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“多维亲中共媒体”直译为“multidimensional pro communist media”，未考虑“多维”是媒体名称（Milestone/Duowei），且“亲中共”带有政治色彩，译法生硬且可能引起目标文化误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻语体，专业术语如“印太地区”误译为“Indian Pacific region”（应为Indo-Pacific），且缺乏对媒体名称和军事动态的准确背景处理，整体语境适配度低。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002085,
+ "api_key_env_var": "LLM_API_KEY"
+}

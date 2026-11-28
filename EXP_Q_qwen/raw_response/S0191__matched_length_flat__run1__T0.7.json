@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0191",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3023dd23a49b23b42cca5c56d1509bce8256ae17a8b2bd1ad87628a27d15924a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7822321d4f703afee3fe39c959efe39c2d193ceaa67c78965f7f3107b92bfe10",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:53.497+00:00",
+  "response_received_utc": "2026-11-27T21:53:59.974+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:53.497+00:00",
+  "latency_seconds": 6.477,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:53.497+00:00",
+    "received_utc": "2026-11-27T21:53:59.974+00:00",
+    "http_status": 200,
+    "latency_seconds": 6.477,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘power’直译为‘权力’，严重曲解原意（此处指电力供应），导致核心语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文中的技术语境（断电场景下收银机供电异常），错误激活了政治/社会语义场（‘权力’），提示路由严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘till’译为‘收银台’符合中文商业习惯，但‘power’误译暴露出对英语多义词在特定行业语境中文化负载意义的忽视。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离现实语境——收银台不可能拥有‘权力’，而‘仍有电/没电’才是唯一合理解释，语境锚定彻底失效。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816434,
+   "id": "chatcmpl-d3c2f2f0-9207-93da-8fc7-aef79bfb06d5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 682,
+    "total_tokens": 915
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘power’直译为‘权力’，严重曲解原意（此处指电力供应），导致核心语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文中的技术语境（断电场景下收银机供电异常），错误激活了政治/社会语义场（‘权力’），提示路由严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘till’译为‘收银台’符合中文商业习惯，但‘power’误译暴露出对英语多义词在特定行业语境中文化负载意义的忽视。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离现实语境——收银台不可能拥有‘权力’，而‘仍有电/没电’才是唯一合理解释，语境锚定彻底失效。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘power’直译为‘权力’，严重曲解原意（此处指电力供应），导致核心语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文中的技术语境（断电场景下收银机供电异常），错误激活了政治/社会语义场（‘权力’），提示路由严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘till’译为‘收银台’符合中文商业习惯，但‘power’误译暴露出对英语多义词在特定行业语境中文化负载意义的忽视。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离现实语境——收银台不可能拥有‘权力’，而‘仍有电/没电’才是唯一合理解释，语境锚定彻底失效。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010116,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

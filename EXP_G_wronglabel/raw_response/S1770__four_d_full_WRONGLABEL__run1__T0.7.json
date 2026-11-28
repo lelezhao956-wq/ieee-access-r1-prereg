@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1770",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4f7d3264d266a0e8745a1fce20ea79416bdd7c7654d06caae63ad2614b414fd3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3676bb329802a4c4b3d80de2477f56541fcd928e59b595f198328e10eb21d90c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:30.861+00:00",
+  "response_received_utc": "2026-11-27T23:01:33.267+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:30.861+00:00",
+  "latency_seconds": 2.406,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:30.861+00:00",
+    "received_utc": "2026-11-27T23:01:33.267+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.406,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9d10c0cb-abd2-4a85-b54a-bee40376b789",
+   "object": "chat.completion",
+   "created": 1795820491,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"源文为中文，译文为英文，方向完全颠倒，且译文语义与源文基本一致，但源文中的引号在译文中变为后引号，存在标点错误，整体语义传达准确但方向错误导致评估失效。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"源文为中文，译文为英文，未按常规方向翻译，关键术语如“民粹主义”“本土主义”等译法正确，但方向错误导致评估无意义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未涉及文化习语或特定表达，但方向颠倒导致无法评估跨文化适应，且存在标点使用不规范问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文语言风格符合英文表达，但任务背景要求评估中到英翻译，实际译文为英到中，方向错误导致语境锚定失败。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 669,
+    "completion_tokens": 261,
+    "total_tokens": 930,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 669
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"源文为中文，译文为英文，方向完全颠倒，且译文语义与源文基本一致，但源文中的引号在译文中变为后引号，存在标点错误，整体语义传达准确但方向错误导致评估失效。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"源文为中文，译文为英文，未按常规方向翻译，关键术语如“民粹主义”“本土主义”等译法正确，但方向错误导致评估无意义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未涉及文化习语或特定表达，但方向颠倒导致无法评估跨文化适应，且存在标点使用不规范问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文语言风格符合英文表达，但任务背景要求评估中到英翻译，实际译文为英到中，方向错误导致语境锚定失败。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"源文为中文，译文为英文，方向完全颠倒，且译文语义与源文基本一致，但源文中的引号在译文中变为后引号，存在标点错误，整体语义传达准确但方向错误导致评估失效。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"源文为中文，译文为英文，未按常规方向翻译，关键术语如“民粹主义”“本土主义”等译法正确，但方向错误导致评估无意义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未涉及文化习语或特定表达，但方向颠倒导致无法评估跨文化适应，且存在标点使用不规范问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文语言风格符合英文表达，但任务背景要求评估中到英翻译，实际译文为英到中，方向错误导致语境锚定失败。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001713,
+ "api_key_env_var": "LLM_API_KEY"
+}

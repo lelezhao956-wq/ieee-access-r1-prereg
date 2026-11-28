@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1499",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0d3f898b51061c86355c7178ac537672c46e8e4721335f1706cf0b1c8ceeff47"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "589b807271ddb5dd85e57fa5cee8422c1fb5d8139589eb7085a8569b19dd628a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:20.161+00:00",
+  "response_received_utc": "2026-11-27T22:25:22.254+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:20.161+00:00",
+  "latency_seconds": 2.093,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:20.161+00:00",
+    "received_utc": "2026-11-27T22:25:22.254+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.093,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ad3a2e0e-4528-4c6f-ba5a-790543949ff5",
+   "object": "chat.completion",
+   "created": 1795818320,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文电商宣传语中的中文内容反向译回英文，核心信息（正版书籍、电子发票、售后保障、在线客服）基本保留，但“有任何问题可咨询”被处理为条件句，且源文为中文而译文的“中文”标签与实际英文内容不符，存在语义错位。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体按源文顺序直译，但源文“正版书籍，电子发票，售后保障”为并列短语，译文用逗号连接后接条件从句，句式松散，提示路由不够清晰。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“正版书籍”“电子发票”“售后保障”“在线客服”等中文电商用语被直译为英文，基本可理解，但“electronic invoices”在英文电商语境中不如“e-invoices”自然，文化适配一般。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离了源文中文电商宣传语境，且用户标注“源文（英语）”与源文实际为中文相矛盾，译文为英文更符合“译文（中文）”标签的反向输出，语境锚定存在明显偏差。\"}, \"overall_score\": 3.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 655,
+    "completion_tokens": 295,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 655
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文电商宣传语中的中文内容反向译回英文，核心信息（正版书籍、电子发票、售后保障、在线客服）基本保留，但“有任何问题可咨询”被处理为条件句，且源文为中文而译文的“中文”标签与实际英文内容不符，存在语义错位。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体按源文顺序直译，但源文“正版书籍，电子发票，售后保障”为并列短语，译文用逗号连接后接条件从句，句式松散，提示路由不够清晰。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“正版书籍”“电子发票”“售后保障”“在线客服”等中文电商用语被直译为英文，基本可理解，但“electronic invoices”在英文电商语境中不如“e-invoices”自然，文化适配一般。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离了源文中文电商宣传语境，且用户标注“源文（英语）”与源文实际为中文相矛盾，译文为英文更符合“译文（中文）”标签的反向输出，语境锚定存在明显偏差。\"}, \"overall_score\": 3.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文电商宣传语中的中文内容反向译回英文，核心信息（正版书籍、电子发票、售后保障、在线客服）基本保留，但“有任何问题可咨询”被处理为条件句，且源文为中文而译文的“中文”标签与实际英文内容不符，存在语义错位。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体按源文顺序直译，但源文“正版书籍，电子发票，售后保障”为并列短语，译文用逗号连接后接条件从句，句式松散，提示路由不够清晰。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“正版书籍”“电子发票”“售后保障”“在线客服”等中文电商用语被直译为英文，基本可理解，但“electronic invoices”在英文电商语境中不如“e-invoices”自然，文化适配一般。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文脱离了源文中文电商宣传语境，且用户标注“源文（英语）”与源文实际为中文相矛盾，译文为英文更符合“译文（中文）”标签的反向输出，语境锚定存在明显偏差。\"}, \"overall_score\": 3.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001835,
+ "api_key_env_var": "LLM_API_KEY"
+}

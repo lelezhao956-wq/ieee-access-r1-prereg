@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1443",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "534b2a0ec29f21dd4d161786033ffa6bdb089089e496f128cb4aafb8f2675b74"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9af8655651e39de30bab6b44eeb050f2f03f4c06692d1f41af3c87ef1d41abac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:20.475+00:00",
+  "response_received_utc": "2026-11-27T22:23:30.027+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:20.475+00:00",
+  "latency_seconds": 9.552,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:20.475+00:00",
+    "received_utc": "2026-11-27T22:23:30.027+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.552,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'I can't pull it to completed.'语法错误（'completed'为形容词/过去分词，不能作介词to的宾语），且'pull to completed'不符合英语表达习惯，无法准确传达源文‘拉不到完成呀’所隐含的操作失败、界面交互受阻（如拖拽进度条无法抵达完成状态）的语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文口语化、略带无奈/抱怨的语气（‘呀’字传递的语用色彩），也未适配可能的UI交互语境（如任务进度条、滑块控件等），导致指令意图和用户反馈类型识别失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘拉不到完成’属典型中式技术口语，直译‘pull to completed’在英语中无对应习语，但英语母语者或可勉强推断为操作失败；文化上虽无冒犯性，但缺乏本地化替代表达（如‘I can’t drag it all the way to Done’或‘It won’t reach completion’），映射不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离潜在上下文（如项目管理软件中的进度滑块、视频编辑时间轴拖拽等），未使用领域恰当术语（如‘drag’, ‘slider’, ‘completion point’），也未处理‘呀’所暗示的即时性与交互挫折感，语境锚定严重失效。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818201,
+   "id": "chatcmpl-ce744117-7cac-9f16-9983-ea0f1dd417ab",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 662,
+    "total_tokens": 1034
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'I can't pull it to completed.'语法错误（'completed'为形容词/过去分词，不能作介词to的宾语），且'pull to completed'不符合英语表达习惯，无法准确传达源文‘拉不到完成呀’所隐含的操作失败、界面交互受阻（如拖拽进度条无法抵达完成状态）的语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文口语化、略带无奈/抱怨的语气（‘呀’字传递的语用色彩），也未适配可能的UI交互语境（如任务进度条、滑块控件等），导致指令意图和用户反馈类型识别失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘拉不到完成’属典型中式技术口语，直译‘pull to completed’在英语中无对应习语，但英语母语者或可勉强推断为操作失败；文化上虽无冒犯性，但缺乏本地化替代表达（如‘I can’t drag it all the way to Done’或‘It won’t reach completion’），映射不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离潜在上下文（如项目管理软件中的进度滑块、视频编辑时间轴拖拽等），未使用领域恰当术语（如‘drag’, ‘slider’, ‘completion point’），也未处理‘呀’所暗示的即时性与交互挫折感，语境锚定严重失效。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'I can't pull it to completed.'语法错误（'completed'为形容词/过去分词，不能作介词to的宾语），且'pull to completed'不符合英语表达习惯，无法准确传达源文‘拉不到完成呀’所隐含的操作失败、界面交互受阻（如拖拽进度条无法抵达完成状态）的语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文口语化、略带无奈/抱怨的语气（‘呀’字传递的语用色彩），也未适配可能的UI交互语境（如任务进度条、滑块控件等），导致指令意图和用户反馈类型识别失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘拉不到完成’属典型中式技术口语，直译‘pull to completed’在英语中无对应习语，但英语母语者或可勉强推断为操作失败；文化上虽无冒犯性，但缺乏本地化替代表达（如‘I can’t drag it all the way to Done’或‘It won’t reach completion’），映射不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离潜在上下文（如项目管理软件中的进度滑块、视频编辑时间轴拖拽等），未使用领域恰当术语（如‘drag’, ‘slider’, ‘completion point’），也未处理‘呀’所暗示的即时性与交互挫折感，语境锚定严重失效。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012736,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

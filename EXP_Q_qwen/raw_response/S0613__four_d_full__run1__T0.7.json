@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0613",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "69c6cabd450334845e7cd8ca2ec6cba7b8fa11cf2ccdcbb2ed14d4e772837df2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c1a9a0b66b6f6133de5ab7db217d34954da80a92bf8f349d8de29fb893774825",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:12.136+00:00",
+  "response_received_utc": "2026-11-27T21:38:21.158+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:12.136+00:00",
+  "latency_seconds": 9.022,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:12.136+00:00",
+    "received_utc": "2026-11-27T21:38:21.158+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.022,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'on 7' 被错译为‘在7岁’，实应为‘在7楼’（楼层）；‘they were on 7’指位置而非年龄，属关键语义错误；‘she said they were not’未明确否定内容，导致指代模糊；整体语义归因失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘on 7’未标注或正确分析，误译未被识别；语法层面未发现介词短语‘on 7’在英语中表楼层的惯例，准确性评估完全缺失；段落结构虽保留原句序但语义断裂，一致性未检出。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化习语，但‘on 7’属英语空间表达惯例（楼层用on而非at/in），中文需译为‘7楼’才符合目标文化空间认知；译文未做此适配，暴露跨文化语义映射缺位，但无主动文化增删，故非恶化型错误。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"任务背景明显为服务场景（求助经理、楼层定位），属日常公共场所语境；译文将‘7’误为年龄，彻底背离该语境逻辑，无法支撑读者理解真实意图，专业语境适配得分为零。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815493,
+   "id": "chatcmpl-f03ea934-cac5-9e7a-91b7-07cf6723bea8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 737,
+    "total_tokens": 1084
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'on 7' 被错译为‘在7岁’，实应为‘在7楼’（楼层）；‘they were on 7’指位置而非年龄，属关键语义错误；‘she said they were not’未明确否定内容，导致指代模糊；整体语义归因失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘on 7’未标注或正确分析，误译未被识别；语法层面未发现介词短语‘on 7’在英语中表楼层的惯例，准确性评估完全缺失；段落结构虽保留原句序但语义断裂，一致性未检出。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化习语，但‘on 7’属英语空间表达惯例（楼层用on而非at/in），中文需译为‘7楼’才符合目标文化空间认知；译文未做此适配，暴露跨文化语义映射缺位，但无主动文化增删，故非恶化型错误。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"任务背景明显为服务场景（求助经理、楼层定位），属日常公共场所语境；译文将‘7’误为年龄，彻底背离该语境逻辑，无法支撑读者理解真实意图，专业语境适配得分为零。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'on 7' 被错译为‘在7岁’，实应为‘在7楼’（楼层）；‘they were on 7’指位置而非年龄，属关键语义错误；‘she said they were not’未明确否定内容，导致指代模糊；整体语义归因失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘on 7’未标注或正确分析，误译未被识别；语法层面未发现介词短语‘on 7’在英语中表楼层的惯例，准确性评估完全缺失；段落结构虽保留原句序但语义断裂，一致性未检出。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化习语，但‘on 7’属英语空间表达惯例（楼层用on而非at/in），中文需译为‘7楼’才符合目标文化空间认知；译文未做此适配，暴露跨文化语义映射缺位，但无主动文化增删，故非恶化型错误。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"任务背景明显为服务场景（求助经理、楼层定位），属日常公共场所语境；译文将‘7’误为年龄，彻底背离该语境逻辑，无法支撑读者理解真实意图，专业语境适配得分为零。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012836,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

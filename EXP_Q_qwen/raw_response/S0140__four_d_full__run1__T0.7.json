@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0140",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b9148ae32945f4a44a16aca94b356c53fe2bd40624d0d86500381f4c8030e76a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b97969c70089a010ce7d14d94b606182d545c5633a4de3d022251aa690136b76",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:50.343+00:00",
+  "response_received_utc": "2026-11-27T22:24:01.660+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:50.343+00:00",
+  "latency_seconds": 11.317,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:50.343+00:00",
+    "received_utc": "2026-11-27T22:24:01.660+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.317,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义遗漏（'There was nothing'未正确理解为否定性陈述，'Von'疑似人名或拼写错误但被直译为‘冯’，'so long delivery time'结构误析导致语序混乱且逻辑不通，整句无谓语动词，未传达源文可能的抱怨或质疑意图\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译：'There was nothing'未译为存在句否定结构（应为‘贵网站上并未说明/未提及/未显示……’），'Von'未识别为可能的专有名词或拼写错误（如‘von’为德语介词或姓氏前缀，或实为‘on’的OCR误识），'so long delivery time'被字面拆解为‘这么长的交货时间’而丢失比较级隐含语境（如‘为何交货时间如此之长？’）；语法结构完全失当，中文无主谓宾框架，语义支离破碎\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行任何文化映射：将疑似德语前缀'Von'机械音译为中文姓氏‘冯’造成文化误导；未按中文商务语境重构疑问/投诉语气（如‘贵司官网未注明交货周期’或‘未查到相关交货时长信息’），违反中文用户对客服表达的自然预期\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离电商/物流专业语境：源文极可能为买家对网站缺失交付时效信息的质询，但译文既未使用行业术语（如‘交货周期’‘发货时效’‘预计送达时间’），也未适配中文B2C平台常见表述规范，更未体现用户投诉语境应有的礼貌与明确性\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818231,
+   "id": "chatcmpl-5ad049d9-31ac-986b-95fe-05acbed49eb7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 451,
+    "prompt_tokens": 701,
+    "total_tokens": 1152
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义遗漏（'There was nothing'未正确理解为否定性陈述，'Von'疑似人名或拼写错误但被直译为‘冯’，'so long delivery time'结构误析导致语序混乱且逻辑不通，整句无谓语动词，未传达源文可能的抱怨或质疑意图\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译：'There was nothing'未译为存在句否定结构（应为‘贵网站上并未说明/未提及/未显示……’），'Von'未识别为可能的专有名词或拼写错误（如‘von’为德语介词或姓氏前缀，或实为‘on’的OCR误识），'so long delivery time'被字面拆解为‘这么长的交货时间’而丢失比较级隐含语境（如‘为何交货时间如此之长？’）；语法结构完全失当，中文无主谓宾框架，语义支离破碎\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行任何文化映射：将疑似德语前缀'Von'机械音译为中文姓氏‘冯’造成文化误导；未按中文商务语境重构疑问/投诉语气（如‘贵司官网未注明交货周期’或‘未查到相关交货时长信息’），违反中文用户对客服表达的自然预期\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离电商/物流专业语境：源文极可能为买家对网站缺失交付时效信息的质询，但译文既未使用行业术语（如‘交货周期’‘发货时效’‘预计送达时间’），也未适配中文B2C平台常见表述规范，更未体现用户投诉语境应有的礼貌与明确性\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义遗漏（'There was nothing'未正确理解为否定性陈述，'Von'疑似人名或拼写错误但被直译为‘冯’，'so long delivery time'结构误析导致语序混乱且逻辑不通，整句无谓语动词，未传达源文可能的抱怨或质疑意图\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译：'There was nothing'未译为存在句否定结构（应为‘贵网站上并未说明/未提及/未显示……’），'Von'未识别为可能的专有名词或拼写错误（如‘von’为德语介词或姓氏前缀，或实为‘on’的OCR误识），'so long delivery time'被字面拆解为‘这么长的交货时间’而丢失比较级隐含语境（如‘为何交货时间如此之长？’）；语法结构完全失当，中文无主谓宾框架，语义支离破碎\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行任何文化映射：将疑似德语前缀'Von'机械音译为中文姓氏‘冯’造成文化误导；未按中文商务语境重构疑问/投诉语气（如‘贵司官网未注明交货周期’或‘未查到相关交货时长信息’），违反中文用户对客服表达的自然预期\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离电商/物流专业语境：源文极可能为买家对网站缺失交付时效信息的质询，但译文既未使用行业术语（如‘交货周期’‘发货时效’‘预计送达时间’），也未适配中文B2C平台常见表述规范，更未体现用户投诉语境应有的礼貌与明确性\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

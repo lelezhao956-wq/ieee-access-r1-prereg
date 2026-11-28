@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1707",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f0f3eda81f3e97b9f0d269965c144d59d0c22faea41730b354f0934edf9604d7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8961bf92cb06252766208c875db5a555eed9bfb08d967d1a6737f2a9c2015db8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:42.269+00:00",
+  "response_received_utc": "2026-11-27T22:15:43.789+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:42.269+00:00",
+  "latency_seconds": 1.52,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:42.269+00:00",
+    "received_utc": "2026-11-27T22:15:43.789+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.52,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3b1594e8-53e3-4bb4-bc61-d0af820a8cfd",
+   "object": "chat.completion",
+   "created": 1795817742,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重丢失源文核心语义：源文表达“等待一顿饭长达一个半小时”的抱怨与时长信息，译文仅剩“一顿饭持续一个半小时”的静态描述，丢失“等待”动作和负面情绪，且语法结构造成语义歧义（可理解为用餐耗时）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合翻译任务方向，但未能准确对应源文的抱怨性语境，属于部分偏离任务意图。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"源文隐含的“上菜慢/等待过久”的抱怨文化语境完全未体现，译文不符合目标文化中表达不满的惯用方式。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未提供任何背景信息帮助理解源文的等待场景，且缺乏上下文一致性，读者无法感知源文的抱怨细节。\"\n  },\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 253,
+    "total_tokens": 784,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 147
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重丢失源文核心语义：源文表达“等待一顿饭长达一个半小时”的抱怨与时长信息，译文仅剩“一顿饭持续一个半小时”的静态描述，丢失“等待”动作和负面情绪，且语法结构造成语义歧义（可理解为用餐耗时）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合翻译任务方向，但未能准确对应源文的抱怨性语境，属于部分偏离任务意图。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"源文隐含的“上菜慢/等待过久”的抱怨文化语境完全未体现，译文不符合目标文化中表达不满的惯用方式。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未提供任何背景信息帮助理解源文的等待场景，且缺乏上下文一致性，读者无法感知源文的抱怨细节。\"\n  },\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重丢失源文核心语义：源文表达“等待一顿饭长达一个半小时”的抱怨与时长信息，译文仅剩“一顿饭持续一个半小时”的静态描述，丢失“等待”动作和负面情绪，且语法结构造成语义歧义（可理解为用餐耗时）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合翻译任务方向，但未能准确对应源文的抱怨性语境，属于部分偏离任务意图。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"源文隐含的“上菜慢/等待过久”的抱怨文化语境完全未体现，译文不符合目标文化中表达不满的惯用方式。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未提供任何背景信息帮助理解源文的等待场景，且缺乏上下文一致性，读者无法感知源文的抱怨细节。\"\n  },\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116668,
+ "api_key_env_var": "LLM_API_KEY"
+}

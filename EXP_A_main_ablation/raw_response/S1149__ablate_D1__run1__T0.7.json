@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1149",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "78965ff1b9c508b51c2f05d4deb43010079773ca8ac5ba2ca6fe198e242e6f59"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b26cdbd9cbf25ca02dbb0b5d2b8933a97aa3fbbfa86d9b2e140e79e2620bbb92",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:10:24.195+00:00",
+  "response_received_utc": "2026-11-27T23:10:25.751+00:00",
+  "first_request_sent_utc": "2026-11-27T23:10:24.195+00:00",
+  "latency_seconds": 1.556,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:10:24.195+00:00",
+    "received_utc": "2026-11-27T23:10:25.751+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.555,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ecc15b17-2c0b-48c9-a042-fc66dec567cb",
+   "object": "chat.completion",
+   "created": 1795821024,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'compensation'（赔偿/补偿）被误译为'pay me'（付钱给我），丢失了赔偿的语义，且'那是不是'的推测语气被误译为将来时'Is that going to'。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注发现'compensation'译法不当，准确传达评估显示源文'那是不是要给我compensation'的询问/推测含义被误译为直接将来付钱，错误类型为误译和语义丢失，整体一致性差。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'compensation'在中文语境中常指赔偿/补偿，译文'pay me'未考虑目标文化中赔偿与普通付款的区别，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配'compensation'作为赔偿的专业/正式语境，将正式索赔询问降格为普通付钱，语境一致性不足。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 246,
+    "total_tokens": 787,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'compensation'（赔偿/补偿）被误译为'pay me'（付钱给我），丢失了赔偿的语义，且'那是不是'的推测语气被误译为将来时'Is that going to'。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注发现'compensation'译法不当，准确传达评估显示源文'那是不是要给我compensation'的询问/推测含义被误译为直接将来付钱，错误类型为误译和语义丢失，整体一致性差。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'compensation'在中文语境中常指赔偿/补偿，译文'pay me'未考虑目标文化中赔偿与普通付款的区别，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配'compensation'作为赔偿的专业/正式语境，将正式索赔询问降格为普通付钱，语境一致性不足。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'compensation'（赔偿/补偿）被误译为'pay me'（付钱给我），丢失了赔偿的语义，且'那是不是'的推测语气被误译为将来时'Is that going to'。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注发现'compensation'译法不当，准确传达评估显示源文'那是不是要给我compensation'的询问/推测含义被误译为直接将来付钱，错误类型为误译和语义丢失，整体一致性差。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'compensation'在中文语境中常指赔偿/补偿，译文'pay me'未考虑目标文化中赔偿与普通付款的区别，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配'compensation'作为赔偿的专业/正式语境，将正式索赔询问降格为普通付钱，语境一致性不足。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00114868,
+ "api_key_env_var": "LLM_API_KEY"
+}

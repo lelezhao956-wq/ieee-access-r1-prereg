@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1346",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bf5a2253daa7cde2ef99a253846f0b02498a3c23cc5fa63640284e733e64c714"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "54af292e623cec3bed8f5c7ef363ec0c09226f64d981342ead177ae2cde0a615",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:15.615+00:00",
+  "response_received_utc": "2026-11-27T22:06:17.069+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:15.615+00:00",
+  "latency_seconds": 1.454,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:15.615+00:00",
+    "received_utc": "2026-11-27T22:06:17.069+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.454,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c6751a00-7fe6-4ba5-a5c1-17ffa5ed0615",
+   "object": "chat.completion",
+   "created": 1795817175,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了'自己可以出去买饭'的意思，但将'用不着在这儿等'误译为'don't need to be here etc'，丢失了'等'的核心语义，且'etc'无对应来源。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文保留了#PRS_ORG#占位符，但整体句子结构被重组为英文语序，未能保持源文的中文语序和占位符位置的自然对应。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为日常口语，文化专有项极少，译文未出现明显文化错配，仅'#PRS_ORG#等'的直译稍显生硬。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文'在这儿等'的等待语境在译文中被误译为'be here etc'，导致等待动作完全丢失，上下文衔接出现断裂。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 655,
+    "completion_tokens": 247,
+    "total_tokens": 902,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 655
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了'自己可以出去买饭'的意思，但将'用不着在这儿等'误译为'don't need to be here etc'，丢失了'等'的核心语义，且'etc'无对应来源。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文保留了#PRS_ORG#占位符，但整体句子结构被重组为英文语序，未能保持源文的中文语序和占位符位置的自然对应。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为日常口语，文化专有项极少，译文未出现明显文化错配，仅'#PRS_ORG#等'的直译稍显生硬。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文'在这儿等'的等待语境在译文中被误译为'be here etc'，导致等待动作完全丢失，上下文衔接出现断裂。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了'自己可以出去买饭'的意思，但将'用不着在这儿等'误译为'don't need to be here etc'，丢失了'等'的核心语义，且'etc'无对应来源。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文保留了#PRS_ORG#占位符，但整体句子结构被重组为英文语序，未能保持源文的中文语序和占位符位置的自然对应。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为日常口语，文化专有项极少，译文未出现明显文化错配，仅'#PRS_ORG#等'的直译稍显生硬。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文'在这儿等'的等待语境在译文中被误译为'be here etc'，导致等待动作完全丢失，上下文衔接出现断裂。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001643,
+ "api_key_env_var": "LLM_API_KEY"
+}

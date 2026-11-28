@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1655",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "39e7599b707984561452fa7bac78526503768a699de920f81baabcb91f685956"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "66b7b07a673e7120830fe96cc23e2508e4d4f631018ed74014eff5aaa67740c9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:46:33.009+00:00",
+  "response_received_utc": "2026-11-27T22:46:34.691+00:00",
+  "first_request_sent_utc": "2026-11-27T22:46:33.009+00:00",
+  "latency_seconds": 1.682,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:46:33.009+00:00",
+    "received_utc": "2026-11-27T22:46:34.691+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.682,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9009c9a9-9256-4939-86e4-fd6074da08ad",
+   "object": "chat.completion",
+   "created": 1795819593,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了'不要证明正确'和'何必'的意思，但'反贼'和'左癫'严重误译为'anti-thief'和'Zuo Fan'，丢失了政治贬义色彩，且'let alone let'结构生硬造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'反贼''左癫'处理不当，前者字面直译丢失文化内涵，后者音译完全未传达贬义；整体准确性因术语误译和语法生硬而受损。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"两个政治标签词的文化内涵完全丢失，'anti-thief'在英语中无对应政治贬义，'Zuo Fan'对目标读者无意义，未做任何文化适配或解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配口语化劝诫的语境，但政治术语的误译使目标读者无法理解源文的具体指涉和社会背景，背景信息严重不足。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 268,
+    "total_tokens": 835,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 439
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了'不要证明正确'和'何必'的意思，但'反贼'和'左癫'严重误译为'anti-thief'和'Zuo Fan'，丢失了政治贬义色彩，且'let alone let'结构生硬造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'反贼''左癫'处理不当，前者字面直译丢失文化内涵，后者音译完全未传达贬义；整体准确性因术语误译和语法生硬而受损。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"两个政治标签词的文化内涵完全丢失，'anti-thief'在英语中无对应政治贬义，'Zuo Fan'对目标读者无意义，未做任何文化适配或解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配口语化劝诫的语境，但政治术语的误译使目标读者无法理解源文的具体指涉和社会背景，背景信息严重不足。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了'不要证明正确'和'何必'的意思，但'反贼'和'左癫'严重误译为'anti-thief'和'Zuo Fan'，丢失了政治贬义色彩，且'let alone let'结构生硬造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'反贼''左癫'处理不当，前者字面直译丢失文化内涵，后者音译完全未传达贬义；整体准确性因术语误译和语法生硬而受损。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"两个政治标签词的文化内涵完全丢失，'anti-thief'在英语中无对应政治贬义，'Zuo Fan'对目标读者无意义，未做任何文化适配或解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配口语化劝诫的语境，但政治术语的误译使目标读者无法理解源文的具体指涉和社会背景，背景信息严重不足。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151356,
+ "api_key_env_var": "LLM_API_KEY"
+}

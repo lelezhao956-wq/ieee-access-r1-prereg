@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1399",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3471a940e795ecc80936420d8d0765d9cfae2066c526cb5a7b6ef96172052b90"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bd0dd635400216d4a7602112b27e244c98e6fb5fdce88c974ef31c1b79c066d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:10.003+00:00",
+  "response_received_utc": "2026-11-27T21:59:12.424+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:10.003+00:00",
+  "latency_seconds": 2.421,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:10.003+00:00",
+    "received_utc": "2026-11-27T21:59:12.424+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.421,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "40576226-8454-479c-9235-4834a1bf0a16",
+   "object": "chat.completion",
+   "created": 1795816750,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'变成确认订单'译为'become a confirmed order'，遗漏了'确认'作为动作或状态变化的隐含意义，且'confirmed order'可能被理解为'已确认的订单'而非'确认订单页面'，存在语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了用户对界面跳转的困惑，但'why did it become'的时态和语气与源文'为什么变成'的即时疑问略有出入，且未明确'订单确认'的界面语境。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语，表达符合目标文化规范，但'confirmed order'在电商语境中可能产生歧义，需目标文化读者自行推断。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般技术场景，但'confirmed order'作为专业术语可能指已确认的订单而非确认页面，缺乏界面语境信息帮助读者理解源文细节。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 261,
+    "total_tokens": 800,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'变成确认订单'译为'become a confirmed order'，遗漏了'确认'作为动作或状态变化的隐含意义，且'confirmed order'可能被理解为'已确认的订单'而非'确认订单页面'，存在语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了用户对界面跳转的困惑，但'why did it become'的时态和语气与源文'为什么变成'的即时疑问略有出入，且未明确'订单确认'的界面语境。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语，表达符合目标文化规范，但'confirmed order'在电商语境中可能产生歧义，需目标文化读者自行推断。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般技术场景，但'confirmed order'作为专业术语可能指已确认的订单而非确认页面，缺乏界面语境信息帮助读者理解源文细节。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'变成确认订单'译为'become a confirmed order'，遗漏了'确认'作为动作或状态变化的隐含意义，且'confirmed order'可能被理解为'已确认的订单'而非'确认订单页面'，存在语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了用户对界面跳转的困惑，但'why did it become'的时态和语气与源文'为什么变成'的即时疑问略有出入，且未明确'订单确认'的界面语境。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语，表达符合目标文化规范，但'confirmed order'在电商语境中可能产生歧义，需目标文化读者自行推断。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般技术场景，但'confirmed order'作为专业术语可能指已确认的订单而非确认页面，缺乏界面语境信息帮助读者理解源文细节。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00120668,
+ "api_key_env_var": "LLM_API_KEY"
+}

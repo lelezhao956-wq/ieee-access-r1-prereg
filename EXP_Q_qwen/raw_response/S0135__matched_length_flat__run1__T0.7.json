@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0135",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "49d3face2fe222804f299d556091e4ce6977a44880cdf6d62b32d979fc717482"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "890768992852446d346726b5c333175205310ad37f78872b3e535487e5875da8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:45.933+00:00",
+  "response_received_utc": "2026-11-27T21:47:55.542+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:45.933+00:00",
+  "latency_seconds": 9.609,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:45.933+00:00",
+    "received_utc": "2026-11-27T21:47:55.542+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.609,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'Checking here again' → '再次查看此处'，'I can see here that' → '我可以在此处看到'，'the rider accidentally marked the order as delivered' → '乘客不小心将订单标记为已送达'，无遗漏、无添加、无曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体符合指令导向，忠实还原陈述性事实和说话人视角（第一人称观察），但'riders'在本地生活服务平台语境中通常指‘骑手’（配送员）而非‘乘客’，此处术语错译导致角色指代偏差，影响任务型提示的准确路由。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'rider'译为‘乘客’属于文化-功能角色误映射：在中美外卖/跑腿语境中，rider特指执行配送的骑手（如Uber Eats/Delivery Hero/美团骑手），而‘乘客’对应passenger，该错译可能引发操作责任归属误解，削弱跨文化业务场景中的角色共识。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实业务语境——该句明显出自客服或平台运营人员对异常订单的后台核查日志，'rider'必须译为‘骑手’以匹配平台治理语境；误译为‘乘客’破坏了事件主体（配送方 vs 服务接受方）的语境逻辑链。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816066,
+   "id": "chatcmpl-397e6a14-32fc-954a-ac82-c97ec6118be9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 369,
+    "prompt_tokens": 685,
+    "total_tokens": 1054
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'Checking here again' → '再次查看此处'，'I can see here that' → '我可以在此处看到'，'the rider accidentally marked the order as delivered' → '乘客不小心将订单标记为已送达'，无遗漏、无添加、无曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体符合指令导向，忠实还原陈述性事实和说话人视角（第一人称观察），但'riders'在本地生活服务平台语境中通常指‘骑手’（配送员）而非‘乘客’，此处术语错译导致角色指代偏差，影响任务型提示的准确路由。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'rider'译为‘乘客’属于文化-功能角色误映射：在中美外卖/跑腿语境中，rider特指执行配送的骑手（如Uber Eats/Delivery Hero/美团骑手），而‘乘客’对应passenger，该错译可能引发操作责任归属误解，削弱跨文化业务场景中的角色共识。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实业务语境——该句明显出自客服或平台运营人员对异常订单的后台核查日志，'rider'必须译为‘骑手’以匹配平台治理语境；误译为‘乘客’破坏了事件主体（配送方 vs 服务接受方）的语境逻辑链。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'Checking here again' → '再次查看此处'，'I can see here that' → '我可以在此处看到'，'the rider accidentally marked the order as delivered' → '乘客不小心将订单标记为已送达'，无遗漏、无添加、无曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体符合指令导向，忠实还原陈述性事实和说话人视角（第一人称观察），但'riders'在本地生活服务平台语境中通常指‘骑手’（配送员）而非‘乘客’，此处术语错译导致角色指代偏差，影响任务型提示的准确路由。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将'rider'译为‘乘客’属于文化-功能角色误映射：在中美外卖/跑腿语境中，rider特指执行配送的骑手（如Uber Eats/Delivery Hero/美团骑手），而‘乘客’对应passenger，该错译可能引发操作责任归属误解，削弱跨文化业务场景中的角色共识。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实业务语境——该句明显出自客服或平台运营人员对异常订单的后台核查日志，'rider'必须译为‘骑手’以匹配平台治理语境；误译为‘乘客’破坏了事件主体（配送方 vs 服务接受方）的语境逻辑链。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001286,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

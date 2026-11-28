@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1502",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e83e4acf951a5ddab5621fbc5b22c6fdcedb80594d5453edb1110ac3d744e77"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cb440d4678d9c6f67737a62ebff87585bccdd3ba264ffb6a27d04869846b57a4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:31.377+00:00",
+  "response_received_utc": "2026-11-27T22:57:32.962+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:31.377+00:00",
+  "latency_seconds": 1.585,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:31.377+00:00",
+    "received_utc": "2026-11-27T22:57:32.962+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.585,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "80b4dc8c-daa1-4f8a-b025-ab8e6e9eed83",
+   "object": "chat.completion",
+   "created": 1795820251,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但将\\\"Meta\\\"误写为小写\\\"meta\\\"造成歧义，且\\\"回应\\\"译为\\\"responded\\\"未体现\\\"回应（质疑/评论）\\\"的语境，\\\"面临前所未有的竞争\\\"译为\\\"facing unprecedented competition\\\"虽可接受但略欠精确，整体语义有轻微损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"通读后整体印象是译文可理解但存在细节处理不当，如小写\\\"meta\\\"可能误导读者，\\\"原因为何\\\"译为\\\"Why?\\\"过于简略，未完全对应源文的探究语气。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文基本符合目标文化表达规范，\\\"Meta\\\"作为公司名应大写，小写处理可能造成文化认知偏差，但整体跨文化适应较好，无重大冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般新闻语境，但\\\"meta\\\"小写不符合专业领域术语规范，且未提供足够背景帮助读者理解\\\"Meta大跌\\\"的上下文，语境锚定稍弱。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 284,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 681
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但将\\\"Meta\\\"误写为小写\\\"meta\\\"造成歧义，且\\\"回应\\\"译为\\\"responded\\\"未体现\\\"回应（质疑/评论）\\\"的语境，\\\"面临前所未有的竞争\\\"译为\\\"facing unprecedented competition\\\"虽可接受但略欠精确，整体语义有轻微损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"通读后整体印象是译文可理解但存在细节处理不当，如小写\\\"meta\\\"可能误导读者，\\\"原因为何\\\"译为\\\"Why?\\\"过于简略，未完全对应源文的探究语气。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文基本符合目标文化表达规范，\\\"Meta\\\"作为公司名应大写，小写处理可能造成文化认知偏差，但整体跨文化适应较好，无重大冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般新闻语境，但\\\"meta\\\"小写不符合专业领域术语规范，且未提供足够背景帮助读者理解\\\"Meta大跌\\\"的上下文，语境锚定稍弱。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但将\\\"Meta\\\"误写为小写\\\"meta\\\"造成歧义，且\\\"回应\\\"译为\\\"responded\\\"未体现\\\"回应（质疑/评论）\\\"的语境，\\\"面临前所未有的竞争\\\"译为\\\"facing unprecedented competition\\\"虽可接受但略欠精确，整体语义有轻微损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"通读后整体印象是译文可理解但存在细节处理不当，如小写\\\"meta\\\"可能误导读者，\\\"原因为何\\\"译为\\\"Why?\\\"过于简略，未完全对应源文的探究语气。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文基本符合目标文化表达规范，\\\"Meta\\\"作为公司名应大写，小写处理可能造成文化认知偏差，但整体跨文化适应较好，无重大冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般新闻语境，但\\\"meta\\\"小写不符合专业领域术语规范，且未提供足够背景帮助读者理解\\\"Meta大跌\\\"的上下文，语境锚定稍弱。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001817,
+ "api_key_env_var": "LLM_API_KEY"
+}

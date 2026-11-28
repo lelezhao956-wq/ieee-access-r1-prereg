@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1424",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e34396d5544c8defb786b6b1b9c698f07b57d883c9b2dc069cfb094e51ea5fae"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1f23491180005e02f192495771623e92c83887d298d336e31b1b0552ee2c28c3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:02:21.941+00:00",
+  "response_received_utc": "2026-11-27T23:02:24.833+00:00",
+  "first_request_sent_utc": "2026-11-27T23:02:21.941+00:00",
+  "latency_seconds": 2.892,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:02:21.941+00:00",
+    "received_utc": "2026-11-27T23:02:24.833+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.892,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8545dc91-7604-4f0d-9808-d614cfaf022a",
+   "object": "chat.completion",
+   "created": 1795820542,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏：未译出'贴心'（intimate services 表达不当）、'积极响应'（actively responding 语气较弱），且'regulatory calls'未能准确体现'监管号召'的权威性；'young groups'表述生硬，但无重大误译。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务为一般性翻译质量评估，译文整体可理解，但部分表达不够自然，如'intimate services'和'young groups'，需进一步优化。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'贴心'译为'intimate'不符合目标文化对服务描述的惯用表达；'幸福生活'直译'happy lives'可接受但不够地道；'消费观'译为'view of consumption'较生硬，目标文化中常用'consumption habits/attitudes'。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配金融消费领域背景，但术语如'intimate services'和'young groups'不符合专业英语表达习惯，且'regulatory calls'未能充分体现监管语境。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 625,
+    "completion_tokens": 288,
+    "total_tokens": 913,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 497
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏：未译出'贴心'（intimate services 表达不当）、'积极响应'（actively responding 语气较弱），且'regulatory calls'未能准确体现'监管号召'的权威性；'young groups'表述生硬，但无重大误译。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务为一般性翻译质量评估，译文整体可理解，但部分表达不够自然，如'intimate services'和'young groups'，需进一步优化。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'贴心'译为'intimate'不符合目标文化对服务描述的惯用表达；'幸福生活'直译'happy lives'可接受但不够地道；'消费观'译为'view of consumption'较生硬，目标文化中常用'consumption habits/attitudes'。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配金融消费领域背景，但术语如'intimate services'和'young groups'不符合专业英语表达习惯，且'regulatory calls'未能充分体现监管语境。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏：未译出'贴心'（intimate services 表达不当）、'积极响应'（actively responding 语气较弱），且'regulatory calls'未能准确体现'监管号召'的权威性；'young groups'表述生硬，但无重大误译。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务为一般性翻译质量评估，译文整体可理解，但部分表达不够自然，如'intimate services'和'young groups'，需进一步优化。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'贴心'译为'intimate'不符合目标文化对服务描述的惯用表达；'幸福生活'直译'happy lives'可接受但不够地道；'消费观'译为'view of consumption'较生硬，目标文化中常用'consumption habits/attitudes'。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配金融消费领域背景，但术语如'intimate services'和'young groups'不符合专业英语表达习惯，且'regulatory calls'未能充分体现监管语境。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00165156,
+ "api_key_env_var": "LLM_API_KEY"
+}

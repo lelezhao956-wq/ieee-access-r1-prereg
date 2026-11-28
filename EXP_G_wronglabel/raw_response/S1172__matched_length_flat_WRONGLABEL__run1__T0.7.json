@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1172",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0e869809e336b79dbc55c39da64f66e60b93ab57a8648bcb9e088640a5b415f6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "da19da6b2f19fa346b16e1bb9443d1fd3d3b966e46a651d6a983451c0baa5433",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:23.983+00:00",
+  "response_received_utc": "2026-11-27T22:12:25.551+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:23.983+00:00",
+  "latency_seconds": 1.568,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:23.983+00:00",
+    "received_utc": "2026-11-27T22:12:25.551+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.568,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1c00127c-2da8-413b-8981-07ee1db8c542",
+   "object": "chat.completion",
+   "created": 1795817544,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的中文误判为英语并译成英语，导致语义完全反转，且'水果捞'被误译为'fruit dish'，'松软面粉'被误译为'light flour'，语义严重偏离。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文为中文却译成英语，译文为英语而非中文，提示路由完全错误，未按预期方向处理。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'日昌'音译为'Richang'尚可，但'水果捞'、'叉烧包'、'南方口感'等饮食文化元素在译文中丢失或扭曲，文化映射效果差。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文虽保留了'好久没来'和'第一次点'等时间线索，但整体语境因语言方向错误而断裂，未能锚定原文的点评语境。\"}, \"overall_score\": 1.8}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 693,
+    "completion_tokens": 238,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 693
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的中文误判为英语并译成英语，导致语义完全反转，且'水果捞'被误译为'fruit dish'，'松软面粉'被误译为'light flour'，语义严重偏离。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文为中文却译成英语，译文为英语而非中文，提示路由完全错误，未按预期方向处理。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'日昌'音译为'Richang'尚可，但'水果捞'、'叉烧包'、'南方口感'等饮食文化元素在译文中丢失或扭曲，文化映射效果差。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文虽保留了'好久没来'和'第一次点'等时间线索，但整体语境因语言方向错误而断裂，未能锚定原文的点评语境。\"}, \"overall_score\": 1.8}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的中文误判为英语并译成英语，导致语义完全反转，且'水果捞'被误译为'fruit dish'，'松软面粉'被误译为'light flour'，语义严重偏离。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文为中文却译成英语，译文为英语而非中文，提示路由完全错误，未按预期方向处理。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'日昌'音译为'Richang'尚可，但'水果捞'、'叉烧包'、'南方口感'等饮食文化元素在译文中丢失或扭曲，文化映射效果差。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文虽保留了'好久没来'和'第一次点'等时间线索，但整体语境因语言方向错误而断裂，未能锚定原文的点评语境。\"}, \"overall_score\": 1.8}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001645,
+ "api_key_env_var": "LLM_API_KEY"
+}

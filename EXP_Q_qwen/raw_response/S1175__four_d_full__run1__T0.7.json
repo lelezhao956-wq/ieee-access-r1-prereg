@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1175",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a38f45b4bfe190a5cb9ba276246ee68e9426062738ad3e59b36e7937919937f6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2911386701a9bc4a608988cde68da95d7c2dd74794e7158ba15ce1a830d9eb3d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:58.419+00:00",
+  "response_received_utc": "2026-11-27T22:21:09.192+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:58.419+00:00",
+  "latency_seconds": 10.772,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:58.419+00:00",
+    "received_utc": "2026-11-27T22:21:09.192+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.772,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘出错’直译为‘is wrong’语义过重且不自然，中文‘出错’指操作失误（如订单弄错、送错），非道德或本质性错误；应译为‘made a mistake’或‘messed up’更准确；无信息遗漏，隐含的不确定性语气保留良好。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘店铺’译为‘store’恰当（外卖场景中亦可用‘restaurant’，但‘store’在多平台语境下可接受）；‘骑手’译为‘rider’符合行业通用译法；语法结构清晰，但‘if the store is wrong or if the rider is wrong’重复‘if’稍显冗余，可优化为‘whether the store or the rider made a mistake’以提升简洁性与准确性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’是英语外卖生态（如Uber Eats, DoorDash）中对配送员的标准称谓，文化映射精准；‘store’虽略宽泛，但在美式英语外卖语境中常指代餐厅/商户，无需强制替换为‘restaurant’；整体表达符合目标文化对服务失误归因的中性、非指责性惯例（避免用‘wrong’而倾向‘mistake’属细微优化，不构成文化失当）。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配外卖平台用户投诉/反馈场景，语言风格简洁口语化，符合英文APP界面或客服对话体；未使用过度正式或学术化表达，但‘is wrong’略带主观评判色彩，偏离中文原句客观存疑的语气，轻微削弱语境一致性。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818059,
+   "id": "chatcmpl-de92948b-3569-9b26-939b-50abfe8a54d2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 427,
+    "prompt_tokens": 708,
+    "total_tokens": 1135
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘出错’直译为‘is wrong’语义过重且不自然，中文‘出错’指操作失误（如订单弄错、送错），非道德或本质性错误；应译为‘made a mistake’或‘messed up’更准确；无信息遗漏，隐含的不确定性语气保留良好。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘店铺’译为‘store’恰当（外卖场景中亦可用‘restaurant’，但‘store’在多平台语境下可接受）；‘骑手’译为‘rider’符合行业通用译法；语法结构清晰，但‘if the store is wrong or if the rider is wrong’重复‘if’稍显冗余，可优化为‘whether the store or the rider made a mistake’以提升简洁性与准确性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’是英语外卖生态（如Uber Eats, DoorDash）中对配送员的标准称谓，文化映射精准；‘store’虽略宽泛，但在美式英语外卖语境中常指代餐厅/商户，无需强制替换为‘restaurant’；整体表达符合目标文化对服务失误归因的中性、非指责性惯例（避免用‘wrong’而倾向‘mistake’属细微优化，不构成文化失当）。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配外卖平台用户投诉/反馈场景，语言风格简洁口语化，符合英文APP界面或客服对话体；未使用过度正式或学术化表达，但‘is wrong’略带主观评判色彩，偏离中文原句客观存疑的语气，轻微削弱语境一致性。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘出错’直译为‘is wrong’语义过重且不自然，中文‘出错’指操作失误（如订单弄错、送错），非道德或本质性错误；应译为‘made a mistake’或‘messed up’更准确；无信息遗漏，隐含的不确定性语气保留良好。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘店铺’译为‘store’恰当（外卖场景中亦可用‘restaurant’，但‘store’在多平台语境下可接受）；‘骑手’译为‘rider’符合行业通用译法；语法结构清晰，但‘if the store is wrong or if the rider is wrong’重复‘if’稍显冗余，可优化为‘whether the store or the rider made a mistake’以提升简洁性与准确性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’是英语外卖生态（如Uber Eats, DoorDash）中对配送员的标准称谓，文化映射精准；‘store’虽略宽泛，但在美式英语外卖语境中常指代餐厅/商户，无需强制替换为‘restaurant’；整体表达符合目标文化对服务失误归因的中性、非指责性惯例（避免用‘wrong’而倾向‘mistake’属细微优化，不构成文化失当）。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配外卖平台用户投诉/反馈场景，语言风格简洁口语化，符合英文APP界面或客服对话体；未使用过度正式或学术化表达，但‘is wrong’略带主观评判色彩，偏离中文原句客观存疑的语气，轻微削弱语境一致性。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014204,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

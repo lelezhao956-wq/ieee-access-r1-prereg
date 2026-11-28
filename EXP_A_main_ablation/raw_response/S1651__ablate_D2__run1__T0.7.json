@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1651",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ebded46b3a7bb10b7ce3d37b7e4a5cfcd4589944393d736c8c8cb2013dc3ab57"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "39263991c992e0d3cf48dc8377feba1a3c1f3c17db5687f29bfe22e36543c262",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:37.259+00:00",
+  "response_received_utc": "2026-11-27T22:44:38.845+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:37.259+00:00",
+  "latency_seconds": 1.587,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:37.259+00:00",
+    "received_utc": "2026-11-27T22:44:38.845+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.587,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e7cdbd03-7bc3-4631-a4d0-f4318a74f4a0",
+   "object": "chat.completion",
+   "created": 1795819477,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体准确传达了源文信息，但“百年奋斗”译为“hundred-year struggle”稍显生硬，且“以史为鉴、开创未来”的并列结构在译文中合并为“take history as a guide for action to create a future”，略有简化，但未造成重大语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配政治文献的翻译任务，术语基本准确，但“行动指南”译为“guide for action”稍显冗长，可考虑更简洁的表达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文对“初心使命”“中国特色社会主义”等文化政治术语处理得当，但“以史为鉴”的典故性表达译为“take history as a guide”虽可理解，但文化意象有所淡化。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合政治文献的正式语体，术语一致，但“第三个历史决议”的译文“the third historical resolution in the history of the Party in a hundred years”略显冗余，可优化为“the third historical resolution in the Party's hundred-year history”。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 711,
+    "completion_tokens": 309,
+    "total_tokens": 1020,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 199
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体准确传达了源文信息，但“百年奋斗”译为“hundred-year struggle”稍显生硬，且“以史为鉴、开创未来”的并列结构在译文中合并为“take history as a guide for action to create a future”，略有简化，但未造成重大语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配政治文献的翻译任务，术语基本准确，但“行动指南”译为“guide for action”稍显冗长，可考虑更简洁的表达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文对“初心使命”“中国特色社会主义”等文化政治术语处理得当，但“以史为鉴”的典故性表达译为“take history as a guide”虽可理解，但文化意象有所淡化。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合政治文献的正式语体，术语一致，但“第三个历史决议”的译文“the third historical resolution in the history of the Party in a hundred years”略显冗余，可优化为“the third historical resolution in the Party's hundred-year history”。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体准确传达了源文信息，但“百年奋斗”译为“hundred-year struggle”稍显生硬，且“以史为鉴、开创未来”的并列结构在译文中合并为“take history as a guide for action to create a future”，略有简化，但未造成重大语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配政治文献的翻译任务，术语基本准确，但“行动指南”译为“guide for action”稍显冗长，可考虑更简洁的表达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文对“初心使命”“中国特色社会主义”等文化政治术语处理得当，但“以史为鉴”的典故性表达译为“take history as a guide”虽可理解，但文化意象有所淡化。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合政治文献的正式语体，术语一致，但“第三个历史决议”的译文“the third historical resolution in the history of the Party in a hundred years”略显冗余，可优化为“the third historical resolution in the Party's hundred-year history”。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144524,
+ "api_key_env_var": "LLM_API_KEY"
+}

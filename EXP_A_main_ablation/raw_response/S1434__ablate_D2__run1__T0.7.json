@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1434",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "78d3dd80a2f3d58f0d2b502ca2a8c5f1e6d9e83a42cdeb442d47f30079ec668c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "68c813f9902c76855e568c73db6c02048d0736689a17044eb2fc00eaad99867c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:27.954+00:00",
+  "response_received_utc": "2026-11-27T21:56:29.881+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:27.954+00:00",
+  "latency_seconds": 1.927,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:27.954+00:00",
+    "received_utc": "2026-11-27T21:56:29.881+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.927,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d201739c-5c04-4025-9cd2-81415dcf239b",
+   "object": "chat.completion",
+   "created": 1795816588,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“文艺”误译为“literature and art”，丢失了“文艺”在此处指“有文艺气息/格调”的隐含意义；“情怀满满”译为“full of feelings”过于直白，未传达“情怀”的情感内涵；“信息化运用得当”译为“informationization is used properly”生硬且语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构基本对应源文，但“not only...but also...and”的并列关系略显松散，未能清晰呈现源文递进与并列的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“文艺”直译为“literature and art”未能考虑目标文化中该词作为形容词性短语的惯用表达，造成文化意象错位；“情怀”译为“feelings”过于泛化，缺乏目标文化中对应的情感共鸣表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配源文可能涉及的技术/政策语境，“informationization”为生造词，专业性和可读性不足，且整体语言风格偏直译，未能满足目标语言在专业领域的表达规范。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 295,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 569
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“文艺”误译为“literature and art”，丢失了“文艺”在此处指“有文艺气息/格调”的隐含意义；“情怀满满”译为“full of feelings”过于直白，未传达“情怀”的情感内涵；“信息化运用得当”译为“informationization is used properly”生硬且语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构基本对应源文，但“not only...but also...and”的并列关系略显松散，未能清晰呈现源文递进与并列的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“文艺”直译为“literature and art”未能考虑目标文化中该词作为形容词性短语的惯用表达，造成文化意象错位；“情怀”译为“feelings”过于泛化，缺乏目标文化中对应的情感共鸣表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配源文可能涉及的技术/政策语境，“informationization”为生造词，专业性和可读性不足，且整体语言风格偏直译，未能满足目标语言在专业领域的表达规范。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“文艺”误译为“literature and art”，丢失了“文艺”在此处指“有文艺气息/格调”的隐含意义；“情怀满满”译为“full of feelings”过于直白，未传达“情怀”的情感内涵；“信息化运用得当”译为“informationization is used properly”生硬且语义模糊。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构基本对应源文，但“not only...but also...and”的并列关系略显松散，未能清晰呈现源文递进与并列的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“文艺”直译为“literature and art”未能考虑目标文化中该词作为形容词性短语的惯用表达，造成文化意象错位；“情怀”译为“feelings”过于泛化，缺乏目标文化中对应的情感共鸣表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配源文可能涉及的技术/政策语境，“informationization”为生造词，专业性和可读性不足，且整体语言风格偏直译，未能满足目标语言在专业领域的表达规范。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001749,
+ "api_key_env_var": "LLM_API_KEY"
+}

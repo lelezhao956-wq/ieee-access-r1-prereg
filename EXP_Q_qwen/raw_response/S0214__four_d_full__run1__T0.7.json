@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0214",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3696eb2cebea3c52b66edc54b964d1e5014a421b1b39f6e0b52bff91f43825e3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4779d8949317dc981f8ea465e072f379bfadfcc990fa1cbce284cf7a6b5dd852",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:42.291+00:00",
+  "response_received_utc": "2026-11-27T22:24:51.521+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:42.291+00:00",
+  "latency_seconds": 9.23,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:42.291+00:00",
+    "received_utc": "2026-11-27T22:24:51.521+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.23,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文‘后起之秀’完全误译：源文‘a rear occasion that it happens’存在明显拼写错误（应为‘rare’而非‘rear’），正确语义是‘此事发生的概率极低/实属罕见’，而‘后起之秀’指新人崭露头角，语义毫不相关，且遗漏全部核心信息（稀有性、事件发生频率、让步/感叹语气）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘rear’未被识别为拼写错误，未触发纠错机制；‘occasion’被彻底忽略，未作任何对应翻译；语法结构（it is...that...强调句式）完全丢失；未进行分阶段语法—准确性—一致性校验，导致基础语义崩塌\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘后起之秀’是中文固定文化习语，但与源文零关联，属强行套用；未考虑英语母语者使用‘It is a rare occasion...’时隐含的正式、略带书面或感慨的语用色彩，也未为目标文化提供任何适配解释或替代表达\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离任何可推知语境（如学术、新闻或日常对话），既不符合作为强调稀有性的常见表达惯例，也不满足任何专业领域对准确性和严谨性的要求，且未提供任何上下文补偿\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818283,
+   "id": "chatcmpl-6aa83e38-97fa-9355-9b57-8128fc585e58",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 691,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文‘后起之秀’完全误译：源文‘a rear occasion that it happens’存在明显拼写错误（应为‘rare’而非‘rear’），正确语义是‘此事发生的概率极低/实属罕见’，而‘后起之秀’指新人崭露头角，语义毫不相关，且遗漏全部核心信息（稀有性、事件发生频率、让步/感叹语气）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘rear’未被识别为拼写错误，未触发纠错机制；‘occasion’被彻底忽略，未作任何对应翻译；语法结构（it is...that...强调句式）完全丢失；未进行分阶段语法—准确性—一致性校验，导致基础语义崩塌\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘后起之秀’是中文固定文化习语，但与源文零关联，属强行套用；未考虑英语母语者使用‘It is a rare occasion...’时隐含的正式、略带书面或感慨的语用色彩，也未为目标文化提供任何适配解释或替代表达\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离任何可推知语境（如学术、新闻或日常对话），既不符合作为强调稀有性的常见表达惯例，也不满足任何专业领域对准确性和严谨性的要求，且未提供任何上下文补偿\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文‘后起之秀’完全误译：源文‘a rear occasion that it happens’存在明显拼写错误（应为‘rare’而非‘rear’），正确语义是‘此事发生的概率极低/实属罕见’，而‘后起之秀’指新人崭露头角，语义毫不相关，且遗漏全部核心信息（稀有性、事件发生频率、让步/感叹语气）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘rear’未被识别为拼写错误，未触发纠错机制；‘occasion’被彻底忽略，未作任何对应翻译；语法结构（it is...that...强调句式）完全丢失；未进行分阶段语法—准确性—一致性校验，导致基础语义崩塌\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘后起之秀’是中文固定文化习语，但与源文零关联，属强行套用；未考虑英语母语者使用‘It is a rare occasion...’时隐含的正式、略带书面或感慨的语用色彩，也未为目标文化提供任何适配解释或替代表达\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离任何可推知语境（如学术、新闻或日常对话），既不符合作为强调稀有性的常见表达惯例，也不满足任何专业领域对准确性和严谨性的要求，且未提供任何上下文补偿\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012728,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

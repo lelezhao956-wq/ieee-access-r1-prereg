@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1487",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a5581b8703cc743d2b5d0bb0ddd2704a686abc45b69b05ee8757462b66b35765"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "991e709cbdb66ed3317d9dab0c22ceb94ecce9faad12d6eb35eadacfe9d2774c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:54.109+00:00",
+  "response_received_utc": "2026-11-27T21:50:03.858+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:54.109+00:00",
+  "latency_seconds": 9.749,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:54.109+00:00",
+    "received_utc": "2026-11-27T21:50:03.858+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.748,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：保留对话的指令（'别取消这个对话'→'don't cancel this conversation'）、时间条件（'5到10天没退我款'→'if I don't receive the refund in 5 to 10 days'）和后果承诺（'一定追究'→'I'll pursue it further'），无增删、无扭曲，逻辑关系完整对应。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的指令性语气与因果结构，将‘好的’自然处理为‘OK’，‘那你就…’转化为隐含主语的祈使句‘don’t cancel…’，后半句用条件从句+将来时精准复现‘如果…一定…’的强制性逻辑，提示意图完整路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘追究’译为‘pursue it further’得体且符合英语消费者维权语境，但略弱于更常见的法律/投诉场景惯用语（如‘take further action’或‘escalate the matter’），文化适配度高但细微处可更精准。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完美锚定在电商退款纠纷的典型语境中：‘this conversation’明确指代当前客服对话，‘refund’准确对应‘退款’，时间范围‘5 to 10 days’保留原文模糊区间，整体语气保持用户合理施压而不失礼貌，语境一致性极强。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816195,
+   "id": "chatcmpl-b7873255-8a65-9a8e-9ada-fef05b3551e3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 705,
+    "total_tokens": 1086
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：保留对话的指令（'别取消这个对话'→'don't cancel this conversation'）、时间条件（'5到10天没退我款'→'if I don't receive the refund in 5 to 10 days'）和后果承诺（'一定追究'→'I'll pursue it further'），无增删、无扭曲，逻辑关系完整对应。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的指令性语气与因果结构，将‘好的’自然处理为‘OK’，‘那你就…’转化为隐含主语的祈使句‘don’t cancel…’，后半句用条件从句+将来时精准复现‘如果…一定…’的强制性逻辑，提示意图完整路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘追究’译为‘pursue it further’得体且符合英语消费者维权语境，但略弱于更常见的法律/投诉场景惯用语（如‘take further action’或‘escalate the matter’），文化适配度高但细微处可更精准。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完美锚定在电商退款纠纷的典型语境中：‘this conversation’明确指代当前客服对话，‘refund’准确对应‘退款’，时间范围‘5 to 10 days’保留原文模糊区间，整体语气保持用户合理施压而不失礼貌，语境一致性极强。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：保留对话的指令（'别取消这个对话'→'don't cancel this conversation'）、时间条件（'5到10天没退我款'→'if I don't receive the refund in 5 to 10 days'）和后果承诺（'一定追究'→'I'll pursue it further'），无增删、无扭曲，逻辑关系完整对应。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的指令性语气与因果结构，将‘好的’自然处理为‘OK’，‘那你就…’转化为隐含主语的祈使句‘don’t cancel…’，后半句用条件从句+将来时精准复现‘如果…一定…’的强制性逻辑，提示意图完整路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘追究’译为‘pursue it further’得体且符合英语消费者维权语境，但略弱于更常见的法律/投诉场景惯用语（如‘take further action’或‘escalate the matter’），文化适配度高但细微处可更精准。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完美锚定在电商退款纠纷的典型语境中：‘this conversation’明确指代当前客服对话，‘refund’准确对应‘退款’，时间范围‘5 to 10 days’保留原文模糊区间，整体语气保持用户合理施压而不失礼貌，语境一致性极强。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001326,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1208",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "654de2cfe89475f18a637334cbf9a0a2363b895792455d592ed42197a3292144"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "531db43c47c628a35621e6d5f51ff1cc4a21e639a6f1159de7aadf978b3251c2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:44.702+00:00",
+  "response_received_utc": "2026-11-27T22:44:46.658+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:44.702+00:00",
+  "latency_seconds": 1.956,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:44.702+00:00",
+    "received_utc": "2026-11-27T22:44:46.658+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.956,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bac060e5-0a4e-4d70-81c6-b4668e384412",
+   "object": "chat.completion",
+   "created": 1795819484,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"The translation contains a critical numerical mistranslation (0.71万吨 = 7,100 tons, not 0.71 million tons) and omits the possessive/attributive relation ('Qinghai Lake naked carp resource reserves'), though the core meaning is partially conveyed.\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"Key term '裸鲤' is mistranslated as 'naked carp' instead of the standard 'naked carp (Gymnocypris przewalskii)' or simply 'naked carp' with proper context, and the numerical unit is mishandled; the structure is linear but accuracy suffers.\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"The translation attempts a literal rendering of '裸鲤' and '新华网' but does not adapt to target-culture conventions (e.g., 'Xinhua Net' vs. 'Xinhua Online'), and lacks explanatory context for the species, though no major cultural conflict arises.\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"The translation fails to meet professional context requirements by using non-standard terminology ('naked carp resources') and an incorrect numerical value, undermining reliability for a news/scientific report.\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 318,
+    "total_tokens": 1058,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 740
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"The translation contains a critical numerical mistranslation (0.71万吨 = 7,100 tons, not 0.71 million tons) and omits the possessive/attributive relation ('Qinghai Lake naked carp resource reserves'), though the core meaning is partially conveyed.\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"Key term '裸鲤' is mistranslated as 'naked carp' instead of the standard 'naked carp (Gymnocypris przewalskii)' or simply 'naked carp' with proper context, and the numerical unit is mishandled; the structure is linear but accuracy suffers.\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"The translation attempts a literal rendering of '裸鲤' and '新华网' but does not adapt to target-culture conventions (e.g., 'Xinhua Net' vs. 'Xinhua Online'), and lacks explanatory context for the species, though no major cultural conflict arises.\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"The translation fails to meet professional context requirements by using non-standard terminology ('naked carp resources') and an incorrect numerical value, undermining reliability for a news/scientific report.\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"The translation contains a critical numerical mistranslation (0.71万吨 = 7,100 tons, not 0.71 million tons) and omits the possessive/attributive relation ('Qinghai Lake naked carp resource reserves'), though the core meaning is partially conveyed.\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"Key term '裸鲤' is mistranslated as 'naked carp' instead of the standard 'naked carp (Gymnocypris przewalskii)' or simply 'naked carp' with proper context, and the numerical unit is mishandled; the structure is linear but accuracy suffers.\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"The translation attempts a literal rendering of '裸鲤' and '新华网' but does not adapt to target-culture conventions (e.g., 'Xinhua Net' vs. 'Xinhua Online'), and lacks explanatory context for the species, though no major cultural conflict arises.\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"The translation fails to meet professional context requirements by using non-standard terminology ('naked carp resources') and an incorrect numerical value, undermining reliability for a news/scientific report.\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002012,
+ "api_key_env_var": "LLM_API_KEY"
+}

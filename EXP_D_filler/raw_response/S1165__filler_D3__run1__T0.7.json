@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1165",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "850029f168d7fd607da67eb77a23348e58d2e3c2e4110f80bcec1696e8bce475"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5562215d0e9f8698a170a95da857b59885541bddcb72fb9f2cc7c6f6192d38a1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:21.136+00:00",
+  "response_received_utc": "2026-11-27T22:10:23.812+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:21.136+00:00",
+  "latency_seconds": 2.676,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:21.136+00:00",
+    "received_utc": "2026-11-27T22:10:23.812+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.676,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e02c47eb-179b-4590-bf9e-1863e1ed0e6a",
+   "object": "chat.completion",
+   "created": 1795817421,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要意思，但存在语义损失：源文'知识点'为复数概念，译文用单数'knowledge point'不准确；'试题重复'译为'the test questions are repeated'冗余且生硬，'single'未能准确表达'题型单一'的完整含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'知识点'译法不当（单复数错误），'题型单一'和'试题重复'的翻译不够准确，整体传达有偏差，语法上'which'从句指代尚可但表达冗余。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"整体上译文能让目标读者理解源文大意，没有明显的文化障碍，但表达不够地道，影响阅读流畅性。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般学术语境，但术语翻译不够专业（如'knowledge point'不地道），'test questions are single'不符合英语习惯，未能完全满足专业领域的表达要求。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 264,
+    "total_tokens": 922,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 530
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要意思，但存在语义损失：源文'知识点'为复数概念，译文用单数'knowledge point'不准确；'试题重复'译为'the test questions are repeated'冗余且生硬，'single'未能准确表达'题型单一'的完整含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'知识点'译法不当（单复数错误），'题型单一'和'试题重复'的翻译不够准确，整体传达有偏差，语法上'which'从句指代尚可但表达冗余。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"整体上译文能让目标读者理解源文大意，没有明显的文化障碍，但表达不够地道，影响阅读流畅性。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般学术语境，但术语翻译不够专业（如'knowledge point'不地道），'test questions are single'不符合英语习惯，未能完全满足专业领域的表达要求。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要意思，但存在语义损失：源文'知识点'为复数概念，译文用单数'knowledge point'不准确；'试题重复'译为'the test questions are repeated'冗余且生硬，'single'未能准确表达'题型单一'的完整含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'知识点'译法不当（单复数错误），'题型单一'和'试题重复'的翻译不够准确，整体传达有偏差，语法上'which'从句指代尚可但表达冗余。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"整体上译文能让目标读者理解源文大意，没有明显的文化障碍，但表达不够地道，影响阅读流畅性。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般学术语境，但术语翻译不够专业（如'knowledge point'不地道），'test questions are single'不符合英语习惯，未能完全满足专业领域的表达要求。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00158856,
+ "api_key_env_var": "LLM_API_KEY"
+}

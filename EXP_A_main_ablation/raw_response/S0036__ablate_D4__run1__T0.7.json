@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0036",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "81155e1e6cdf61d3b1d8ba20b92457542831b05b39c978277eea0a3fc3b13fc2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "627c6351488f2465dde09a4fe1b9747c7ffbaae27929f8448a4de378b69aeb8d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:36.204+00:00",
+  "response_received_utc": "2026-11-27T22:11:37.392+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:36.204+00:00",
+  "latency_seconds": 1.188,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:36.204+00:00",
+    "received_utc": "2026-11-27T22:11:37.392+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.188,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "96853c6d-30ea-4892-b307-0d9e1d2aa544",
+   "object": "chat.completion",
+   "created": 1795817496,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'Worf and Data'译为'Worf和数据'（Data是角色名，应音译），'shuttle'错误译为'航天飞机'（应为穿梭机），且'从主穿梭机发射了一架航天飞机'结构混乱，导致语义丢失和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当（Data未音译，shuttle误译），译文结构混乱，准确性差，未能清楚传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化专有项（剧集名、角色名）处理不完整，但整体可理解，跨文化适应一般。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 187,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 211
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'Worf and Data'译为'Worf和数据'（Data是角色名，应音译），'shuttle'错误译为'航天飞机'（应为穿梭机），且'从主穿梭机发射了一架航天飞机'结构混乱，导致语义丢失和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当（Data未音译，shuttle误译），译文结构混乱，准确性差，未能清楚传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化专有项（剧集名、角色名）处理不完整，但整体可理解，跨文化适应一般。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'Worf and Data'译为'Worf和数据'（Data是角色名，应音译），'shuttle'错误译为'航天飞机'（应为穿梭机），且'从主穿梭机发射了一架航天飞机'结构混乱，导致语义丢失和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当（Data未音译，shuttle误译），译文结构混乱，准确性差，未能清楚传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"文化专有项（剧集名、角色名）处理不完整，但整体可理解，跨文化适应一般。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00096668,
+ "api_key_env_var": "LLM_API_KEY"
+}

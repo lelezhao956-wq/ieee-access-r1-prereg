@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1609",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c3c87043bd9bddb54810c0ac39b1dc543c7710124de84b0a45641c546f2a489c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f9146f5bc0a9674b3984f4fd74789fb716bb81c8f4f225dffa97d176b4003def",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:46.404+00:00",
+  "response_received_utc": "2026-11-27T22:21:49.102+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:46.404+00:00",
+  "latency_seconds": 2.698,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:46.404+00:00",
+    "received_utc": "2026-11-27T22:21:49.102+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.698,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "edbe149e-e030-439f-8926-43b426064783",
+   "object": "chat.completion",
+   "created": 1795818106,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'本店东西均以实物拍摄'被误译为'The store things are photographed in kind'，丢失'均'的强调和'实物拍摄'的准确含义；'部分商品'被误译为'part of the goods'，'色差'处理为'color difference'不够准确；'中差评'漏译'中'，仅译为'bad reviews'。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'实物拍摄'、'色差'、'中差评'译法不当，译文结构松散，语法错误如'The store things are photographed in kind part of the goods'造成歧义，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化语言风格，表达生硬，如'please see this article'不自然，'consider clearly'不符合英语习惯，未能有效传达源文的警示语气。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息帮助读者理解，如'中差评'的文化含义丢失，整体语境适配性差，不符合电商评价领域的专业表达要求。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 302,
+    "total_tokens": 923,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 237
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'本店东西均以实物拍摄'被误译为'The store things are photographed in kind'，丢失'均'的强调和'实物拍摄'的准确含义；'部分商品'被误译为'part of the goods'，'色差'处理为'color difference'不够准确；'中差评'漏译'中'，仅译为'bad reviews'。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'实物拍摄'、'色差'、'中差评'译法不当，译文结构松散，语法错误如'The store things are photographed in kind part of the goods'造成歧义，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化语言风格，表达生硬，如'please see this article'不自然，'consider clearly'不符合英语习惯，未能有效传达源文的警示语气。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息帮助读者理解，如'中差评'的文化含义丢失，整体语境适配性差，不符合电商评价领域的专业表达要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'本店东西均以实物拍摄'被误译为'The store things are photographed in kind'，丢失'均'的强调和'实物拍摄'的准确含义；'部分商品'被误译为'part of the goods'，'色差'处理为'color difference'不够准确；'中差评'漏译'中'，仅译为'bad reviews'。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'实物拍摄'、'色差'、'中差评'译法不当，译文结构松散，语法错误如'The store things are photographed in kind part of the goods'造成歧义，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化语言风格，表达生硬，如'please see this article'不自然，'consider clearly'不符合英语习惯，未能有效传达源文的警示语气。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息帮助读者理解，如'中差评'的文化含义丢失，整体语境适配性差，不符合电商评价领域的专业表达要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145268,
+ "api_key_env_var": "LLM_API_KEY"
+}

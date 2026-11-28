@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0652",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e3939c4bdbb2dba91d74997624adcaf66c89bfe8509147cd1c9ad83ac71cf8cf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "39e1533f799bda32c5340dc17133701d1b2c5d55c52b81e04f1dc58fea0bb798",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:48.073+00:00",
+  "response_received_utc": "2026-11-27T22:21:58.999+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:48.073+00:00",
+  "latency_seconds": 10.927,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:48.073+00:00",
+    "received_utc": "2026-11-27T22:21:58.999+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.927,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'performing them'误译为'演奏'，但源文未限定语境，'them'指代不明（可能指乐谱、指令、任务等），'perform'在此更宜译为'执行/完成/实施'；'do me the favor to...'结构被简化为'请帮我'，弱化了礼貌请求的层级和正式性；'first and then'的时序逻辑保留，但'先读一遍'中的'一遍'属增译，源文无对应量词。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'perform'处理不当（应据上下文选择义项而非默认音乐义），语法结构基本清晰，准确性因词义误判受损，段落结构简洁但牺牲了源文的委婉语气与动作主体模糊性；分阶段评估显示语法无硬伤，准确性中等，整体一致性尚可但语用适配不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'拜托'符合中文礼貌请求习惯，替代直译'please'更自然；但'演奏'是典型文化映射失误——将英语泛义动词perform强行锚定到中文特定艺术语境，未考虑目标文化中'执行任务/照做'等更通用表达，反映出对跨文化语义宽泛性的敏感度不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全缺失语境锚定：未识别该句极可能出自教学、排练或工作指令场景，'them'需依据前文确定指代（如乐谱、步骤、文件），而'演奏'武断限定为音乐领域，严重损害专业适配性；中文母语者无法从中推断任务性质，也未提供任何语境补偿。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818109,
+   "id": "chatcmpl-92099b6a-275f-9cca-91b1-59ed44a071d3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 432,
+    "prompt_tokens": 702,
+    "total_tokens": 1134
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'performing them'误译为'演奏'，但源文未限定语境，'them'指代不明（可能指乐谱、指令、任务等），'perform'在此更宜译为'执行/完成/实施'；'do me the favor to...'结构被简化为'请帮我'，弱化了礼貌请求的层级和正式性；'first and then'的时序逻辑保留，但'先读一遍'中的'一遍'属增译，源文无对应量词。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'perform'处理不当（应据上下文选择义项而非默认音乐义），语法结构基本清晰，准确性因词义误判受损，段落结构简洁但牺牲了源文的委婉语气与动作主体模糊性；分阶段评估显示语法无硬伤，准确性中等，整体一致性尚可但语用适配不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'拜托'符合中文礼貌请求习惯，替代直译'please'更自然；但'演奏'是典型文化映射失误——将英语泛义动词perform强行锚定到中文特定艺术语境，未考虑目标文化中'执行任务/照做'等更通用表达，反映出对跨文化语义宽泛性的敏感度不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全缺失语境锚定：未识别该句极可能出自教学、排练或工作指令场景，'them'需依据前文确定指代（如乐谱、步骤、文件），而'演奏'武断限定为音乐领域，严重损害专业适配性；中文母语者无法从中推断任务性质，也未提供任何语境补偿。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'performing them'误译为'演奏'，但源文未限定语境，'them'指代不明（可能指乐谱、指令、任务等），'perform'在此更宜译为'执行/完成/实施'；'do me the favor to...'结构被简化为'请帮我'，弱化了礼貌请求的层级和正式性；'first and then'的时序逻辑保留，但'先读一遍'中的'一遍'属增译，源文无对应量词。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'perform'处理不当（应据上下文选择义项而非默认音乐义），语法结构基本清晰，准确性因词义误判受损，段落结构简洁但牺牲了源文的委婉语气与动作主体模糊性；分阶段评估显示语法无硬伤，准确性中等，整体一致性尚可但语用适配不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'拜托'符合中文礼貌请求习惯，替代直译'please'更自然；但'演奏'是典型文化映射失误——将英语泛义动词perform强行锚定到中文特定艺术语境，未考虑目标文化中'执行任务/照做'等更通用表达，反映出对跨文化语义宽泛性的敏感度不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全缺失语境锚定：未识别该句极可能出自教学、排练或工作指令场景，'them'需依据前文确定指代（如乐谱、步骤、文件），而'演奏'武断限定为音乐领域，严重损害专业适配性；中文母语者无法从中推断任务性质，也未提供任何语境补偿。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014256,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

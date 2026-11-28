@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1501",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "13b7e340ff0178d8aa281a64c91af5bdf6f1db621517187fbd94e807562d28d1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "db621b39f146d69478f01285f66647871048acedac96ead17423f5f33fcb9973",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:19.673+00:00",
+  "response_received_utc": "2026-11-27T22:27:21.261+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:19.673+00:00",
+  "latency_seconds": 1.587,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:19.673+00:00",
+    "received_utc": "2026-11-27T22:27:21.261+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.587,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1a5cbdd5-0400-4a4e-a321-3a3b50d6a58e",
+   "object": "chat.completion",
+   "created": 1795818439,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了数字和等待含义，但将“已经等了1个小时”误译为“is already 1 hour”，丢失了完成时态和“已经等了”的动态过程，且“#NUMBER# mins”位置生硬，语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“再等待20分钟”“已经等了1个小时”处理不当，译文语法结构造成“等待”与“是1小时”的语义混淆，未能准确传达源文逻辑关系。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为日常口语表达，不涉及特殊文化背景，译文在文化适配方面无明显问题，但语言自然度稍欠。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般日常对话场景，但“20mins”“#NUMBER# mins”的写法不够规范，且未能提供清晰的时间逻辑背景，影响读者理解。\"}, \"overall_score\": 2.4}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 242,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 173
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了数字和等待含义，但将“已经等了1个小时”误译为“is already 1 hour”，丢失了完成时态和“已经等了”的动态过程，且“#NUMBER# mins”位置生硬，语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“再等待20分钟”“已经等了1个小时”处理不当，译文语法结构造成“等待”与“是1小时”的语义混淆，未能准确传达源文逻辑关系。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为日常口语表达，不涉及特殊文化背景，译文在文化适配方面无明显问题，但语言自然度稍欠。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般日常对话场景，但“20mins”“#NUMBER# mins”的写法不够规范，且未能提供清晰的时间逻辑背景，影响读者理解。\"}, \"overall_score\": 2.4}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了数字和等待含义，但将“已经等了1个小时”误译为“is already 1 hour”，丢失了完成时态和“已经等了”的动态过程，且“#NUMBER# mins”位置生硬，语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“再等待20分钟”“已经等了1个小时”处理不当，译文语法结构造成“等待”与“是1小时”的语义混淆，未能准确传达源文逻辑关系。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为日常口语表达，不涉及特殊文化背景，译文在文化适配方面无明显问题，但语言自然度稍欠。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般日常对话场景，但“20mins”“#NUMBER# mins”的写法不够规范，且未能提供清晰的时间逻辑背景，影响读者理解。\"}, \"overall_score\": 2.4}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00114868,
+ "api_key_env_var": "LLM_API_KEY"
+}

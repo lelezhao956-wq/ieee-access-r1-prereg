@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0710",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "eb63194aa00fd63cfb67639cba62e17adf2bfd57c50200d6efc8cf0e10a0674e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1d37d6a22c0e1a20cd25df78103e91524202e755f9bc3b99a87366d5f2f608ee",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:21.296+00:00",
+  "response_received_utc": "2026-11-27T21:51:24.131+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:21.296+00:00",
+  "latency_seconds": 2.835,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:21.296+00:00",
+    "received_utc": "2026-11-27T21:51:24.131+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.835,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9db5fb97-7ce0-46a5-93b6-0e83243b5c33",
+   "object": "chat.completion",
+   "created": 1795816281,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要事件，但'It had lost its intensity'的'it'指代不明，且'强度'一词在中文中略显生硬，未能完全体现原文'强度减弱'的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如'commencement of examinations'译为'考试开始'基本恰当，但'pandemic and lockdowns'译为'大流行和封锁'不够准确（'lockdowns'应为'封锁措施'或'封城'），且句子结构导致因果关系不够清晰。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显文化习语，但'大流行'在中文语境中通常指'疫情'，此处直接使用'大流行'可能让读者感到突兀，缺乏对目标文化背景的适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了疫情背景，但'考试开始'和'封锁'的表述在专业语境下不够精确，且未提供足够背景信息帮助读者理解'强度'所指。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 299,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 402
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要事件，但'It had lost its intensity'的'it'指代不明，且'强度'一词在中文中略显生硬，未能完全体现原文'强度减弱'的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如'commencement of examinations'译为'考试开始'基本恰当，但'pandemic and lockdowns'译为'大流行和封锁'不够准确（'lockdowns'应为'封锁措施'或'封城'），且句子结构导致因果关系不够清晰。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显文化习语，但'大流行'在中文语境中通常指'疫情'，此处直接使用'大流行'可能让读者感到突兀，缺乏对目标文化背景的适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了疫情背景，但'考试开始'和'封锁'的表述在专业语境下不够精确，且未提供足够背景信息帮助读者理解'强度'所指。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要事件，但'It had lost its intensity'的'it'指代不明，且'强度'一词在中文中略显生硬，未能完全体现原文'强度减弱'的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如'commencement of examinations'译为'考试开始'基本恰当，但'pandemic and lockdowns'译为'大流行和封锁'不够准确（'lockdowns'应为'封锁措施'或'封城'），且句子结构导致因果关系不够清晰。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显文化习语，但'大流行'在中文语境中通常指'疫情'，此处直接使用'大流行'可能让读者感到突兀，缺乏对目标文化背景的适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了疫情背景，但'考试开始'和'封锁'的表述在专业语境下不够精确，且未提供足够背景信息帮助读者理解'强度'所指。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00160312,
+ "api_key_env_var": "LLM_API_KEY"
+}

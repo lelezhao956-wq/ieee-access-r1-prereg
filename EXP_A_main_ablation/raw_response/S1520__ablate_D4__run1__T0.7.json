@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1520",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bc9b8769d14a69353738c22cbed0d04bb32f9dc75bceebe9382b5871a132cd29"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fb4702744ddfd33c23d62844d1c403348ce3176fe2895c8b54e2eec7b649b267",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:42.704+00:00",
+  "response_received_utc": "2026-11-27T21:37:45.212+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:42.704+00:00",
+  "latency_seconds": 2.508,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:42.704+00:00",
+    "received_utc": "2026-11-27T21:37:45.212+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.508,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "23b4443b-9a01-4989-815f-ffa83cdc5a21",
+   "object": "chat.completion",
+   "created": 1795815462,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了源文的各个评价维度，但存在明显语义偏差：'外观大气'误译为'the appearance of the atmosphere'（大气被误解为大气层），'比较有质感'译为'more texture'不够准确，'毕竟越重的东西感觉越好'的因果逻辑表达生硬，且'清晰'前加'can be'造成语义模糊。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'大气'、'质感'、'轻薄程度'的译法均不恰当，'the screen resolution can be clear'语法结构造成歧义（'can be'暗示可能性而非事实），句子缺乏标点和连接词导致结构混乱，整体准确性和可读性较差。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将'大气'直译为'atmosphere'，未考虑中文产品评价中'大气'指外观大方的文化内涵，'越重的东西感觉越好'的消费心理表达也未做目标文化适配，跨文化表达规范处理不足。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 583,
+    "completion_tokens": 257,
+    "total_tokens": 840,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 327
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了源文的各个评价维度，但存在明显语义偏差：'外观大气'误译为'the appearance of the atmosphere'（大气被误解为大气层），'比较有质感'译为'more texture'不够准确，'毕竟越重的东西感觉越好'的因果逻辑表达生硬，且'清晰'前加'can be'造成语义模糊。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'大气'、'质感'、'轻薄程度'的译法均不恰当，'the screen resolution can be clear'语法结构造成歧义（'can be'暗示可能性而非事实），句子缺乏标点和连接词导致结构混乱，整体准确性和可读性较差。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将'大气'直译为'atmosphere'，未考虑中文产品评价中'大气'指外观大方的文化内涵，'越重的东西感觉越好'的消费心理表达也未做目标文化适配，跨文化表达规范处理不足。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了源文的各个评价维度，但存在明显语义偏差：'外观大气'误译为'the appearance of the atmosphere'（大气被误解为大气层），'比较有质感'译为'more texture'不够准确，'毕竟越重的东西感觉越好'的因果逻辑表达生硬，且'清晰'前加'can be'造成语义模糊。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'大气'、'质感'、'轻薄程度'的译法均不恰当，'the screen resolution can be clear'语法结构造成歧义（'can be'暗示可能性而非事实），句子缺乏标点和连接词导致结构混乱，整体准确性和可读性较差。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将'大气'直译为'atmosphere'，未考虑中文产品评价中'大气'指外观大方的文化内涵，'越重的东西感觉越好'的消费心理表达也未做目标文化适配，跨文化表达规范处理不足。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00136012,
+ "api_key_env_var": "LLM_API_KEY"
+}

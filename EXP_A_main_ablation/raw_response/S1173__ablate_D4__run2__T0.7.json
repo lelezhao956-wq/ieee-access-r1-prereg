@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1173",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a1f602928dadbc94c152f894a9cedce6934fb412b0f82919ab4915fa4ad4f6d5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bcec8009efe5cd92887e809411b1536c5bd8abb80b68f9f56bf618bcdc463226",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:32.276+00:00",
+  "response_received_utc": "2026-11-27T22:02:33.742+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:32.276+00:00",
+  "latency_seconds": 1.467,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:32.276+00:00",
+    "received_utc": "2026-11-27T22:02:33.742+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.467,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "95948e0a-3625-497b-b282-a00fff030d8a",
+   "object": "chat.completion",
+   "created": 1795816952,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'make up for'误译'脑补'（应为'imagine'），'side dishes'误译'配菜'（此处指香料配菜，非菜肴），且遗漏'主要调的'中'调'（调味）的隐含动作，导致原意丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'脑补'译法不当，'底味'译为'bottom taste'生硬且不准确，整体传达有偏差，未按步骤充分评估语义和语法。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'脑补'是网络文化习语，译为'make up for'完全错误，未考虑目标文化背景，跨文化适应失败。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 203,
+    "total_tokens": 783,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'make up for'误译'脑补'（应为'imagine'），'side dishes'误译'配菜'（此处指香料配菜，非菜肴），且遗漏'主要调的'中'调'（调味）的隐含动作，导致原意丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'脑补'译法不当，'底味'译为'bottom taste'生硬且不准确，整体传达有偏差，未按步骤充分评估语义和语法。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'脑补'是网络文化习语，译为'make up for'完全错误，未考虑目标文化背景，跨文化适应失败。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：'make up for'误译'脑补'（应为'imagine'），'side dishes'误译'配菜'（此处指香料配菜，非菜肴），且遗漏'主要调的'中'调'（调味）的隐含动作，导致原意丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'脑补'译法不当，'底味'译为'bottom taste'生硬且不准确，整体传达有偏差，未按步骤充分评估语义和语法。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'脑补'是网络文化习语，译为'make up for'完全错误，未考虑目标文化背景，跨文化适应失败。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00101568,
+ "api_key_env_var": "LLM_API_KEY"
+}

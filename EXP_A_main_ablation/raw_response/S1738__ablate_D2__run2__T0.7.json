@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1738",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6ae07a916159c9ed90a4b905eb0b5d41d92cb9716163511bcd67b4e64fc063ef"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bfd19a18bcfe1a1ce039faf3678d9a0bf25630e6d5f9e9487ce07c1f816ff778",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:33.479+00:00",
+  "response_received_utc": "2026-11-27T22:28:35.670+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:33.479+00:00",
+  "latency_seconds": 2.191,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:33.479+00:00",
+    "received_utc": "2026-11-27T22:28:35.670+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.191,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "dee16182-3148-43a9-892e-78516f12358a",
+   "object": "chat.completion",
+   "created": 1795818513,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文主要信息，但存在语义偏差：'少了'译为'reduce'弱化了'没有'的含义；'撬动保险的杠杆'译为'maximize the leverage of insurance'不够准确，有中式英语之嫌；'减轻投保人的缴费压力'译为'reducing the pressure of the insured to pay fees'结构生硬，易生歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构清晰，逻辑顺序与源文一致，但部分表达不够地道，如'From the point of view of the payment mode'略显冗长。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本直译，未涉及明显文化冲突，但'撬动保险的杠杆'这一中文习语直译后可能令目标读者费解，缺乏必要的文化调适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配保险领域背景，但术语使用不够专业，如'salesman salaries'和'pressure of the insured to pay fees'表达不精准，影响专业语境下的可读性。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 303,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 517
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文主要信息，但存在语义偏差：'少了'译为'reduce'弱化了'没有'的含义；'撬动保险的杠杆'译为'maximize the leverage of insurance'不够准确，有中式英语之嫌；'减轻投保人的缴费压力'译为'reducing the pressure of the insured to pay fees'结构生硬，易生歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构清晰，逻辑顺序与源文一致，但部分表达不够地道，如'From the point of view of the payment mode'略显冗长。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本直译，未涉及明显文化冲突，但'撬动保险的杠杆'这一中文习语直译后可能令目标读者费解，缺乏必要的文化调适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配保险领域背景，但术语使用不够专业，如'salesman salaries'和'pressure of the insured to pay fees'表达不精准，影响专业语境下的可读性。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文主要信息，但存在语义偏差：'少了'译为'reduce'弱化了'没有'的含义；'撬动保险的杠杆'译为'maximize the leverage of insurance'不够准确，有中式英语之嫌；'减轻投保人的缴费压力'译为'reducing the pressure of the insured to pay fees'结构生硬，易生歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"译文整体结构清晰，逻辑顺序与源文一致，但部分表达不够地道，如'From the point of view of the payment mode'略显冗长。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本直译，未涉及明显文化冲突，但'撬动保险的杠杆'这一中文习语直译后可能令目标读者费解，缺乏必要的文化调适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配保险领域背景，但术语使用不够专业，如'salesman salaries'和'pressure of the insured to pay fees'表达不精准，影响专业语境下的可读性。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00173156,
+ "api_key_env_var": "LLM_API_KEY"
+}

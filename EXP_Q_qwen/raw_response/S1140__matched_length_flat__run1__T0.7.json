@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1140",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2fdf42a293772a1ea317cc3eb406ff45d523d93c6fc7e96dd8752c63f0aa646d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "182f5c4b2aa247ba371727e62c09c1643e485fd29bcbbafaf5d5f17c6c3f1444",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:54.607+00:00",
+  "response_received_utc": "2026-11-27T22:03:05.534+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:54.607+00:00",
+  "latency_seconds": 10.927,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:54.607+00:00",
+    "received_utc": "2026-11-27T22:03:05.534+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.927,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'羊行屮'是谐音双关的艺名（'屮'读chè，形似草字头，暗喻'羊行草上'），译文直译为'Yang Xingkun'且括号标注错误拼音（应为chē，非chè），并将'羊行草上，适得其所'机械拆解为荒谬英文'He is suitable for his place on the grass'，完全丢失文字游戏与命名逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文核心功能是人物别号的诗意阐释与身份建构，错误将文化专有项当作普通姓名处理，未按提示要求进行归因式翻译，导致关键修辞动机（生肖、字形、意境三重互文）全然失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底失败：'羊叔'作为亲切尊称被直译为'Yang Shu'未加解释，'羊年羊月'未体现中国生肖纪年文化特异性，'屮'字文化符号（古文字中象草初生，与'羊行草上'构成动态意象）被完全抹除，无任何跨文化适配或注释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络语境下'羊叔'作为资深创作者的亲切人设，'适得其所'本指人生际遇与自然律动的哲学契合，却被降格为物理位置描述，人物形象扁平化，语境信息严重流失。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816975,
+   "id": "chatcmpl-40355fa1-2827-965b-94b1-1f3efe58eaaa",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 744,
+    "total_tokens": 1142
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'羊行屮'是谐音双关的艺名（'屮'读chè，形似草字头，暗喻'羊行草上'），译文直译为'Yang Xingkun'且括号标注错误拼音（应为chē，非chè），并将'羊行草上，适得其所'机械拆解为荒谬英文'He is suitable for his place on the grass'，完全丢失文字游戏与命名逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文核心功能是人物别号的诗意阐释与身份建构，错误将文化专有项当作普通姓名处理，未按提示要求进行归因式翻译，导致关键修辞动机（生肖、字形、意境三重互文）全然失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底失败：'羊叔'作为亲切尊称被直译为'Yang Shu'未加解释，'羊年羊月'未体现中国生肖纪年文化特异性，'屮'字文化符号（古文字中象草初生，与'羊行草上'构成动态意象）被完全抹除，无任何跨文化适配或注释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络语境下'羊叔'作为资深创作者的亲切人设，'适得其所'本指人生际遇与自然律动的哲学契合，却被降格为物理位置描述，人物形象扁平化，语境信息严重流失。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文语义：'羊行屮'是谐音双关的艺名（'屮'读chè，形似草字头，暗喻'羊行草上'），译文直译为'Yang Xingkun'且括号标注错误拼音（应为chē，非chè），并将'羊行草上，适得其所'机械拆解为荒谬英文'He is suitable for his place on the grass'，完全丢失文字游戏与命名逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文核心功能是人物别号的诗意阐释与身份建构，错误将文化专有项当作普通姓名处理，未按提示要求进行归因式翻译，导致关键修辞动机（生肖、字形、意境三重互文）全然失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"彻底失败：'羊叔'作为亲切尊称被直译为'Yang Shu'未加解释，'羊年羊月'未体现中国生肖纪年文化特异性，'屮'字文化符号（古文字中象草初生，与'羊行草上'构成动态意象）被完全抹除，无任何跨文化适配或注释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中文网络语境下'羊叔'作为资深创作者的亲切人设，'适得其所'本指人生际遇与自然律动的哲学契合，却被降格为物理位置描述，人物形象扁平化，语境信息严重流失。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013912,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0097",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ca5338119f2c33d6b6c350fef63fe34c8817ffe25524c68ad5785291607d6ab7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0891ec45e2540eb2b5553045fdc68687dfe5edf8a2cd5eff758d4fa21205e848",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:58.367+00:00",
+  "response_received_utc": "2026-11-27T21:31:00.711+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:58.367+00:00",
+  "latency_seconds": 2.344,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:58.367+00:00",
+    "received_utc": "2026-11-27T21:31:00.711+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.344,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ea141bf1-0260-4ed4-949f-0542285df171",
+   "object": "chat.completion",
+   "created": 1795815058,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文准确翻译了'deficit'为'赤字'，但将'It might just narrow'译为'它可能只是缩小'造成语义偏差：'just'修饰'one day'而非'narrow'，且'one day'被孤立置于句尾，导致时间状语与情态动词'might'的关联丢失，隐含的'总有一天'的强调意义未准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'deficit'译法恰当，但'just'和'one day'的句法位置处理不当，造成语义重心偏移；整体含义基本可理解，但'just'的限定意义和'one day'的将来时间指向在译文中被弱化。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"'赤字'是中文经济领域的常用对应词，文化适应良好；'one day'译为'有一天'符合中文表达习惯，但置于句尾略显生硬，不影响跨文化理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但未体现源文'it might just narrow your deficit one day'中'just'的限定语气和'one day'的时间强调，在需要精确传达情态和时间的语境下略显不足。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 340,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文准确翻译了'deficit'为'赤字'，但将'It might just narrow'译为'它可能只是缩小'造成语义偏差：'just'修饰'one day'而非'narrow'，且'one day'被孤立置于句尾，导致时间状语与情态动词'might'的关联丢失，隐含的'总有一天'的强调意义未准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'deficit'译法恰当，但'just'和'one day'的句法位置处理不当，造成语义重心偏移；整体含义基本可理解，但'just'的限定意义和'one day'的将来时间指向在译文中被弱化。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"'赤字'是中文经济领域的常用对应词，文化适应良好；'one day'译为'有一天'符合中文表达习惯，但置于句尾略显生硬，不影响跨文化理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但未体现源文'it might just narrow your deficit one day'中'just'的限定语气和'one day'的时间强调，在需要精确传达情态和时间的语境下略显不足。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文准确翻译了'deficit'为'赤字'，但将'It might just narrow'译为'它可能只是缩小'造成语义偏差：'just'修饰'one day'而非'narrow'，且'one day'被孤立置于句尾，导致时间状语与情态动词'might'的关联丢失，隐含的'总有一天'的强调意义未准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'deficit'译法恰当，但'just'和'one day'的句法位置处理不当，造成语义重心偏移；整体含义基本可理解，但'just'的限定意义和'one day'的将来时间指向在译文中被弱化。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"'赤字'是中文经济领域的常用对应词，文化适应良好；'one day'译为'有一天'符合中文表达习惯，但置于句尾略显生硬，不影响跨文化理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但未体现源文'it might just narrow your deficit one day'中'just'的限定语气和'one day'的时间强调，在需要精确传达情态和时间的语境下略显不足。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00161368,
+ "api_key_env_var": "LLM_API_KEY"
+}

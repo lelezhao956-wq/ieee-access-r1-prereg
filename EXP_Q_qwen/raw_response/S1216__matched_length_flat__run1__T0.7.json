@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1216",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e74a66a548a9ee7c2370a5031fb7271708f9d4f1211a1e21d56f2fabb7509abc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "44e48ff52cd4ac589055ccd2f966c34619236f5bc472080f5db24106e3fa8187",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:57.141+00:00",
+  "response_received_utc": "2026-11-27T21:48:05.666+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:57.141+00:00",
+  "latency_seconds": 8.526,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:57.141+00:00",
+    "received_utc": "2026-11-27T21:48:05.666+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.526,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文逻辑关系：源文明确指出两艘航母‘都在太平洋上游弋’，而译文用并列结构且缺失谓语动词，未表达‘正在游弋’这一核心状态，同时错误将‘亚伯拉罕·林肯号’的出发时间当作唯一信息，完全遗漏其当前也在太平洋的事实。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的信息焦点和主次结构——源文以‘现在正在太平洋上游弋’为总述，后分述两舰；译文却将出发时间前置并弱化现地状态，导致信息重心偏移、主干谓语缺失，属于典型提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"舰名翻译规范（Carl Vinson / USS Abraham Lincoln）、专有名词大小写与冠词使用符合英语军事报道惯例，无文化错位或不当归化，仅因语法缺陷间接影响专业形象。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离军事新闻语境下对舰艇实时部署状态的强调，未体现‘当前战备态势’这一关键语境锚点，将动态现况降格为静态出发事实，丧失原文的地缘政治时效性内涵。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816078,
+   "id": "chatcmpl-34ab2c21-a43d-9197-a34c-5163974ba586",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 726,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文逻辑关系：源文明确指出两艘航母‘都在太平洋上游弋’，而译文用并列结构且缺失谓语动词，未表达‘正在游弋’这一核心状态，同时错误将‘亚伯拉罕·林肯号’的出发时间当作唯一信息，完全遗漏其当前也在太平洋的事实。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的信息焦点和主次结构——源文以‘现在正在太平洋上游弋’为总述，后分述两舰；译文却将出发时间前置并弱化现地状态，导致信息重心偏移、主干谓语缺失，属于典型提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"舰名翻译规范（Carl Vinson / USS Abraham Lincoln）、专有名词大小写与冠词使用符合英语军事报道惯例，无文化错位或不当归化，仅因语法缺陷间接影响专业形象。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离军事新闻语境下对舰艇实时部署状态的强调，未体现‘当前战备态势’这一关键语境锚点，将动态现况降格为静态出发事实，丧失原文的地缘政治时效性内涵。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误读源文逻辑关系：源文明确指出两艘航母‘都在太平洋上游弋’，而译文用并列结构且缺失谓语动词，未表达‘正在游弋’这一核心状态，同时错误将‘亚伯拉罕·林肯号’的出发时间当作唯一信息，完全遗漏其当前也在太平洋的事实。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的信息焦点和主次结构——源文以‘现在正在太平洋上游弋’为总述，后分述两舰；译文却将出发时间前置并弱化现地状态，导致信息重心偏移、主干谓语缺失，属于典型提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"舰名翻译规范（Carl Vinson / USS Abraham Lincoln）、专有名词大小写与冠词使用符合英语军事报道惯例，无文化错位或不当归化，仅因语法缺陷间接影响专业形象。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离军事新闻语境下对舰艇实时部署状态的强调，未体现‘当前战备态势’这一关键语境锚点，将动态现况降格为静态出发事实，丧失原文的地缘政治时效性内涵。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012308,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

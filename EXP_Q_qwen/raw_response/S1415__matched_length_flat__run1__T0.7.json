@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1415",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cfe7804d76e276b4a44d53241eba0216721fc2abc600984b5f8275ed82f0d2f2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "be91192fedb9a16dd6069d6e3f1f66f111b16d8c1b856d49d3e1a10396f0c74d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:08.729+00:00",
+  "response_received_utc": "2026-11-27T22:27:19.436+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:08.729+00:00",
+  "latency_seconds": 10.706,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:08.729+00:00",
+    "received_utc": "2026-11-27T22:27:19.436+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.706,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文所有核心信息（书名、作者、译者、年龄定位、图书类型及年级对应），但‘Three, Four, Five, Six’直译年级编号略显生硬，未采用英语惯用的‘Grades 3–6’或‘Ages 7–12’更自然的表达，属轻微语义冗余与风格失当。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和顺序，关键词层级清晰（品牌→书名→作者→系列归属→译者→受众→品类→年级），无遗漏、无错序、无擅自增删，完全匹配源文提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘诺拉图书’译为‘[Nora Books]’虽可接受，但缺乏品牌本地化考量（如是否应加‘Publishing’或保持中文音译Nuo La）；‘任溶溶’译为‘Ren Rong Rong’未采用学界通用拼音‘Ren Rongrong’（无空格/双r小写），且未加‘(translator)’明确角色；‘三四五六’直译为数字列表而非英语教育语境中标准的‘Grades 3 to 6’，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于英文电商标题语境下整体可读且功能有效，关键词（如‘Children’s Literature’‘Sequel’）利于搜索，但‘7-9-12 Years Old’存在逻辑矛盾（9岁与12岁之间跳跃），应为‘7–12 Years Old’，削弱了目标读者群的精准锚定。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818429,
+   "id": "chatcmpl-02ac5e12-f0fa-9209-95d3-ae5a89b19e5c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 425,
+    "prompt_tokens": 746,
+    "total_tokens": 1171
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文所有核心信息（书名、作者、译者、年龄定位、图书类型及年级对应），但‘Three, Four, Five, Six’直译年级编号略显生硬，未采用英语惯用的‘Grades 3–6’或‘Ages 7–12’更自然的表达，属轻微语义冗余与风格失当。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和顺序，关键词层级清晰（品牌→书名→作者→系列归属→译者→受众→品类→年级），无遗漏、无错序、无擅自增删，完全匹配源文提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘诺拉图书’译为‘[Nora Books]’虽可接受，但缺乏品牌本地化考量（如是否应加‘Publishing’或保持中文音译Nuo La）；‘任溶溶’译为‘Ren Rong Rong’未采用学界通用拼音‘Ren Rongrong’（无空格/双r小写），且未加‘(translator)’明确角色；‘三四五六’直译为数字列表而非英语教育语境中标准的‘Grades 3 to 6’，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于英文电商标题语境下整体可读且功能有效，关键词（如‘Children’s Literature’‘Sequel’）利于搜索，但‘7-9-12 Years Old’存在逻辑矛盾（9岁与12岁之间跳跃），应为‘7–12 Years Old’，削弱了目标读者群的精准锚定。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文所有核心信息（书名、作者、译者、年龄定位、图书类型及年级对应），但‘Three, Four, Five, Six’直译年级编号略显生硬，未采用英语惯用的‘Grades 3–6’或‘Ages 7–12’更自然的表达，属轻微语义冗余与风格失当。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和顺序，关键词层级清晰（品牌→书名→作者→系列归属→译者→受众→品类→年级），无遗漏、无错序、无擅自增删，完全匹配源文提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘诺拉图书’译为‘[Nora Books]’虽可接受，但缺乏品牌本地化考量（如是否应加‘Publishing’或保持中文音译Nuo La）；‘任溶溶’译为‘Ren Rong Rong’未采用学界通用拼音‘Ren Rongrong’（无空格/双r小写），且未加‘(translator)’明确角色；‘三四五六’直译为数字列表而非英语教育语境中标准的‘Grades 3 to 6’，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于英文电商标题语境下整体可读且功能有效，关键词（如‘Children’s Literature’‘Sequel’）利于搜索，但‘7-9-12 Years Old’存在逻辑矛盾（9岁与12岁之间跳跃），应为‘7–12 Years Old’，削弱了目标读者群的精准锚定。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

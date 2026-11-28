@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1043",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3696b61b7f57519df0b52f957eb8a78e8a1e2f1a3058029bc3560e5a86f3d4eb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "df7c7dbf65e8f28ec7ba65eef2fe614752125e6a037e19a7d9f1cf86b12aa823",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:55.171+00:00",
+  "response_received_utc": "2026-11-27T22:13:56.695+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:55.171+00:00",
+  "latency_seconds": 1.524,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:55.171+00:00",
+    "received_utc": "2026-11-27T22:13:56.695+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.524,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ce9a65db-4488-4ea3-8466-023f8cc2e9f7",
+   "object": "chat.completion",
+   "created": 1795817635,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义遗漏和误译，如“六个一批”的翻译不完整，遗漏“拓宽就业见习留用一批”中的“留用”含义，误译“一生一策”为“one strategy for life”，且最后一句结构不完整，导致关键信息丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译的指令，但未能妥善处理文化特定表达和隐含意义，如对“六个一批”和“一生一策”的处理不够准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语翻译不当，“六个一批”和“一生一策”的译法未能传达原意，缺乏必要的跨文化调整，影响目标读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业语境下不够准确，术语翻译不一致，且最后一句信息不完整，未能提供足够的背景信息帮助理解。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 773,
+    "completion_tokens": 267,
+    "total_tokens": 1040,
+    "prompt_tokens_details": {
+     "cached_tokens": 639
+    },
+    "prompt_cache_hit_tokens": 639,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义遗漏和误译，如“六个一批”的翻译不完整，遗漏“拓宽就业见习留用一批”中的“留用”含义，误译“一生一策”为“one strategy for life”，且最后一句结构不完整，导致关键信息丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译的指令，但未能妥善处理文化特定表达和隐含意义，如对“六个一批”和“一生一策”的处理不够准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语翻译不当，“六个一批”和“一生一策”的译法未能传达原意，缺乏必要的跨文化调整，影响目标读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业语境下不够准确，术语翻译不一致，且最后一句信息不完整，未能提供足够的背景信息帮助理解。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义遗漏和误译，如“六个一批”的翻译不完整，遗漏“拓宽就业见习留用一批”中的“留用”含义，误译“一生一策”为“one strategy for life”，且最后一句结构不完整，导致关键信息丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译的指令，但未能妥善处理文化特定表达和隐含意义，如对“六个一批”和“一生一策”的处理不够准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语翻译不当，“六个一批”和“一生一策”的译法未能传达原意，缺乏必要的跨文化调整，影响目标读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业语境下不够准确，术语翻译不一致，且最后一句信息不完整，未能提供足够的背景信息帮助理解。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00121478,
+ "api_key_env_var": "LLM_API_KEY"
+}

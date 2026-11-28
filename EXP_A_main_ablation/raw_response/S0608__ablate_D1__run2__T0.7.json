@@ -1,0 +1,104 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0608",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6493a749d34f96384cabedbd192420dc0b44817dcae6d917ff4b16460ae6ae83"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b758b84c95dae376fc3ca22ba1ccfc9c492567f381d0b6ad95c53dc03091fa01",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:28.385+00:00",
+  "response_received_utc": "2026-11-27T21:58:30.181+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:28.385+00:00",
+  "latency_seconds": 1.797,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:28.385+00:00",
+    "received_utc": "2026-11-27T21:58:30.181+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.797,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4d207ac3-9698-486a-bcde-b9e54c59caee",
+   "object": "chat.completion",
+   "created": 1795816708,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键术语严重误译，如Solitaire Diamond Rings译为“纸牌钻石戒指”、Wedding Bands译为“婚礼乐队”、Loose Diamond Solitaire译为“松散的钻石纸牌”，导致整体语义完全偏离源文。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"术语识别错误、准确性极差、错误类型为系统性误译，段落结构虽保留但语义传递失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"“纸牌”“乐队”等译法完全无视珠宝行业文化语境，目标读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配珠宝专业领域语境，术语错误导致背景信息缺失，完全不符合目标语言专业表达规范。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 211,
+    "total_tokens": 811,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键术语严重误译，如Solitaire Diamond Rings译为“纸牌钻石戒指”、Wedding Bands译为“婚礼乐队”、Loose Diamond Solitaire译为“松散的钻石纸牌”，导致整体语义完全偏离源文。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"术语识别错误、准确性极差、错误类型为系统性误译，段落结构虽保留但语义传递失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"“纸牌”“乐队”等译法完全无视珠宝行业文化语境，目标读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配珠宝专业领域语境，术语错误导致背景信息缺失，完全不符合目标语言专业表达规范。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键术语严重误译，如Solitaire Diamond Rings译为“纸牌钻石戒指”、Wedding Bands译为“婚礼乐队”、Loose Diamond Solitaire译为“松散的钻石纸牌”，导致整体语义完全偏离源文。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"术语识别错误、准确性极差、错误类型为系统性误译，段落结构虽保留但语义传递失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"“纸牌”“乐队”等译法完全无视珠宝行业文化语境，目标读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配珠宝专业领域语境，术语错误导致背景信息缺失，完全不符合目标语言专业表达规范。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00106768,
+ "api_key_env_var": "LLM_API_KEY"
+}

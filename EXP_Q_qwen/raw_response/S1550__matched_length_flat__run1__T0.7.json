@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1550",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6f5f7db0dbd1d2474703e51e987bcdb7cc88cede7096c5ab2441b5eac1fb449a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "af82714fe5d92a5b6ff6a557b1ec6985f0ce3882a828838ad6cdaaedd952da8d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:18.065+00:00",
+  "response_received_utc": "2026-11-27T22:27:27.422+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:18.065+00:00",
+  "latency_seconds": 9.357,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:18.065+00:00",
+    "received_utc": "2026-11-27T22:27:27.422+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.357,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整、准确传达了源文全部语义信息，包括人物身份、时间、地点、事件因果链（接触史与检测阳性的时间逻辑）及国籍/地域关系，无增删、曲解或遗漏。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙述顺序，主谓宾清晰，分号连接的并列结构合理对应原文的两个感染者案例，句式组织自然符合英语新闻语体，逻辑流向与源文完全一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"关键文化专有项处理得当：'毛里求斯'译为'Mauritius'（国际通用名）、'毛卫生部长'准确译为'Mauritian Health Minister'（体现国家属性而非字面直译）、'核酸检测'译为'nucleic acid test'（虽'PCR test'更常用，但'nucleic acid test'是WHO认可的规范术语，无文化误读）。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在公共卫生疫情报道语境中高度适配：使用'infected person'（非'infectious person'）、'tested positive for nucleic acid'（精准对应中文‘核酸检测呈阳性’的临床表述）、'who had recently returned from South Africa'（准确锚定时间与行程，呼应源文‘近期曾前往南非后返回’的语义），上下文逻辑严密，专业语境归属清晰。\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818439,
+   "id": "chatcmpl-27945de2-7043-9d4d-b42a-bc993713eee6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 364,
+    "prompt_tokens": 786,
+    "total_tokens": 1150
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整、准确传达了源文全部语义信息，包括人物身份、时间、地点、事件因果链（接触史与检测阳性的时间逻辑）及国籍/地域关系，无增删、曲解或遗漏。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙述顺序，主谓宾清晰，分号连接的并列结构合理对应原文的两个感染者案例，句式组织自然符合英语新闻语体，逻辑流向与源文完全一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"关键文化专有项处理得当：'毛里求斯'译为'Mauritius'（国际通用名）、'毛卫生部长'准确译为'Mauritian Health Minister'（体现国家属性而非字面直译）、'核酸检测'译为'nucleic acid test'（虽'PCR test'更常用，但'nucleic acid test'是WHO认可的规范术语，无文化误读）。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在公共卫生疫情报道语境中高度适配：使用'infected person'（非'infectious person'）、'tested positive for nucleic acid'（精准对应中文‘核酸检测呈阳性’的临床表述）、'who had recently returned from South Africa'（准确锚定时间与行程，呼应源文‘近期曾前往南非后返回’的语义），上下文逻辑严密，专业语境归属清晰。\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整、准确传达了源文全部语义信息，包括人物身份、时间、地点、事件因果链（接触史与检测阳性的时间逻辑）及国籍/地域关系，无增删、曲解或遗漏。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙述顺序，主谓宾清晰，分号连接的并列结构合理对应原文的两个感染者案例，句式组织自然符合英语新闻语体，逻辑流向与源文完全一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"关键文化专有项处理得当：'毛里求斯'译为'Mauritius'（国际通用名）、'毛卫生部长'准确译为'Mauritian Health Minister'（体现国家属性而非字面直译）、'核酸检测'译为'nucleic acid test'（虽'PCR test'更常用，但'nucleic acid test'是WHO认可的规范术语，无文化误读）。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在公共卫生疫情报道语境中高度适配：使用'infected person'（非'infectious person'）、'tested positive for nucleic acid'（精准对应中文‘核酸检测呈阳性’的临床表述）、'who had recently returned from South Africa'（准确锚定时间与行程，呼应源文‘近期曾前往南非后返回’的语义），上下文逻辑严密，专业语境归属清晰。\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013568,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

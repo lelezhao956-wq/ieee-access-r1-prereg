@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1092",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "422568f67a4037679e4f5dda5dc1f1f5e24ec3dcf5b223893e5603c5a8538be2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "55533d67797625d44477333ecdd4dd6cda5ced1467a7e4e70257d7be7fd5561d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:08:08.362+00:00",
+  "response_received_utc": "2026-11-27T23:08:11.360+00:00",
+  "first_request_sent_utc": "2026-11-27T23:08:08.362+00:00",
+  "latency_seconds": 2.998,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:08:08.362+00:00",
+    "received_utc": "2026-11-27T23:08:11.360+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.998,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f534ec53-a2ad-4a65-8c7e-e26cf61b2a05",
+   "object": "chat.completion",
+   "created": 1795820888,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键专有名词误译：'沙特迪里耶双年展基金会'应为'Diriyah Biennale Foundation'（沙特迪里耶），译文写成'Saud-Dirier'，既拼错又丢失'沙特'；'田霏宇'应为'Philip Tinari'，译文用拼音'Tian Feiyu'，未采用其通用英文名，造成指称偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当：机构名'Saud-Dirier Biennale Foundation'拼写错误且与源文'沙特迪里耶'不符，人名未用通用译名；其余结构（联合策划、艺术总监）基本对应，但关键实体错误影响准确性。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"整体通读可见机构名与馆长人名的文化专名映射失败（Diriyah误作Dirier、田霏宇未用Philip Tinari），使专业读者难以对应真实实体，虽句式通顺但文化指称失真。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在艺术双年展专业语境下，机构与人名的标准译名是核心背景信息，译文拼写错误和拼音化人名削弱了专业适配性与可核查性。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 711,
+    "completion_tokens": 311,
+    "total_tokens": 1022,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 583
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键专有名词误译：'沙特迪里耶双年展基金会'应为'Diriyah Biennale Foundation'（沙特迪里耶），译文写成'Saud-Dirier'，既拼错又丢失'沙特'；'田霏宇'应为'Philip Tinari'，译文用拼音'Tian Feiyu'，未采用其通用英文名，造成指称偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当：机构名'Saud-Dirier Biennale Foundation'拼写错误且与源文'沙特迪里耶'不符，人名未用通用译名；其余结构（联合策划、艺术总监）基本对应，但关键实体错误影响准确性。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"整体通读可见机构名与馆长人名的文化专名映射失败（Diriyah误作Dirier、田霏宇未用Philip Tinari），使专业读者难以对应真实实体，虽句式通顺但文化指称失真。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在艺术双年展专业语境下，机构与人名的标准译名是核心背景信息，译文拼写错误和拼音化人名削弱了专业适配性与可核查性。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键专有名词误译：'沙特迪里耶双年展基金会'应为'Diriyah Biennale Foundation'（沙特迪里耶），译文写成'Saud-Dirier'，既拼错又丢失'沙特'；'田霏宇'应为'Philip Tinari'，译文用拼音'Tian Feiyu'，未采用其通用英文名，造成指称偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当：机构名'Saud-Dirier Biennale Foundation'拼写错误且与源文'沙特迪里耶'不符，人名未用通用译名；其余结构（联合策划、艺术总监）基本对应，但关键实体错误影响准确性。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"整体通读可见机构名与馆长人名的文化专名映射失败（Diriyah误作Dirier、田霏宇未用Philip Tinari），使专业读者难以对应真实实体，虽句式通顺但文化指称失真。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在艺术双年展专业语境下，机构与人名的标准译名是核心背景信息，译文拼写错误和拼音化人名削弱了专业适配性与可核查性。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00182956,
+ "api_key_env_var": "LLM_API_KEY"
+}

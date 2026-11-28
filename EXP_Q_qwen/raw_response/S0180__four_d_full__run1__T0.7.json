@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0180",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "24c3a3743167afbd355d63f6163aa97f6fdb8ab5dc55706aae3dd74bc6ef54a3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "60c6e835e9fb31d82a346d0c3b71d99bd45e7e61e8c6b2c5c669599cd4c05cbd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:00.999+00:00",
+  "response_received_utc": "2026-11-27T21:41:09.499+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:00.999+00:00",
+  "latency_seconds": 8.5,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:00.999+00:00",
+    "received_utc": "2026-11-27T21:41:09.499+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.5,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本保留了源文核心语义（不确定性的时间尺度），但遗漏了‘thing’所指代的具体事件/事物，且‘会发生什么’过度泛化，弱化了原文中对某一特定未明示事物的指涉与焦虑感；‘or what’未显性译出，略失口语中的不确定性余韵。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘two minutes or ten minutes’处理准确；译文语义传达整体忠实；无实质性误译或丢失；句式简洁清晰，结构对应合理；语法正确，准确性高，前后一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文‘两分钟或十分钟后会发生什么’是自然、地道的口语化表达，符合汉语母语者对时间不确定性表达的认知习惯；无文化习语硬译，亦无文化冲突，成功实现语用等效。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配通用口语语境，风格自然；虽未提供额外背景，但源文本身为零上下文片段，目标语言处理已足够自洽；在非专业场景下满足理解需求，仅因缺乏‘thing’所指锚定而稍欠语境丰度。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815661,
+   "id": "chatcmpl-6a1d840b-62a0-925e-98b9-929cc662cedf",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 705,
+    "total_tokens": 1022
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本保留了源文核心语义（不确定性的时间尺度），但遗漏了‘thing’所指代的具体事件/事物，且‘会发生什么’过度泛化，弱化了原文中对某一特定未明示事物的指涉与焦虑感；‘or what’未显性译出，略失口语中的不确定性余韵。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘two minutes or ten minutes’处理准确；译文语义传达整体忠实；无实质性误译或丢失；句式简洁清晰，结构对应合理；语法正确，准确性高，前后一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文‘两分钟或十分钟后会发生什么’是自然、地道的口语化表达，符合汉语母语者对时间不确定性表达的认知习惯；无文化习语硬译，亦无文化冲突，成功实现语用等效。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配通用口语语境，风格自然；虽未提供额外背景，但源文本身为零上下文片段，目标语言处理已足够自洽；在非专业场景下满足理解需求，仅因缺乏‘thing’所指锚定而稍欠语境丰度。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本保留了源文核心语义（不确定性的时间尺度），但遗漏了‘thing’所指代的具体事件/事物，且‘会发生什么’过度泛化，弱化了原文中对某一特定未明示事物的指涉与焦虑感；‘or what’未显性译出，略失口语中的不确定性余韵。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘two minutes or ten minutes’处理准确；译文语义传达整体忠实；无实质性误译或丢失；句式简洁清晰，结构对应合理；语法正确，准确性高，前后一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文‘两分钟或十分钟后会发生什么’是自然、地道的口语化表达，符合汉语母语者对时间不确定性表达的认知习惯；无文化习语硬译，亦无文化冲突，成功实现语用等效。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配通用口语语境，风格自然；虽未提供额外背景，但源文本身为零上下文片段，目标语言处理已足够自洽；在非专业场景下满足理解需求，仅因缺乏‘thing’所指锚定而稍欠语境丰度。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001198,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

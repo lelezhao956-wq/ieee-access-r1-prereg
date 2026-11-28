@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0022",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a635967c4adbd318b364869a8282b9b46cd6f3942ba7dfc6908ee1f377509f1a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c13d1d630ccc259fd951f05f470bf90033f0745436ebbd673780bc311ee363bb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:13:31.626+00:00",
+  "response_received_utc": "2026-11-27T23:13:33.177+00:00",
+  "first_request_sent_utc": "2026-11-27T23:13:31.626+00:00",
+  "latency_seconds": 1.551,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:13:31.626+00:00",
+    "received_utc": "2026-11-27T23:13:33.177+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.551,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b61d3486-964d-4b12-b085-d831b95ced0c",
+   "object": "chat.completion",
+   "created": 1795821211,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'items'误译为'项目'，'received back'误译为'他们收到的'，代词'他们'指代错误，条件关系混乱，丢失了'未被篡改'的主语逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'退款政策'、'原始状况'、'原始包装'、'篡改'译法基本正确，但句子结构破碎，条件关系未准确传达，信息组织混乱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及明显文化冲突，但语言风格生硬不自然，不符合中文电商退款政策的表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为电商退款政策文本，译文缺乏专业性和可读性，读者难以准确理解退款条件，未满足专业领域语境要求。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 231,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 458
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'items'误译为'项目'，'received back'误译为'他们收到的'，代词'他们'指代错误，条件关系混乱，丢失了'未被篡改'的主语逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'退款政策'、'原始状况'、'原始包装'、'篡改'译法基本正确，但句子结构破碎，条件关系未准确传达，信息组织混乱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及明显文化冲突，但语言风格生硬不自然，不符合中文电商退款政策的表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为电商退款政策文本，译文缺乏专业性和可读性，读者难以准确理解退款条件，未满足专业领域语境要求。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'items'误译为'项目'，'received back'误译为'他们收到的'，代词'他们'指代错误，条件关系混乱，丢失了'未被篡改'的主语逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'退款政策'、'原始状况'、'原始包装'、'篡改'译法基本正确，但句子结构破碎，条件关系未准确传达，信息组织混乱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及明显文化冲突，但语言风格生硬不自然，不符合中文电商退款政策的表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为电商退款政策文本，译文缺乏专业性和可读性，读者难以准确理解退款条件，未满足专业领域语境要求。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138456,
+ "api_key_env_var": "LLM_API_KEY"
+}

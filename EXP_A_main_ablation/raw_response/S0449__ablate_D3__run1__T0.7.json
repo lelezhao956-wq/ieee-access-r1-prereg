@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0449",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91aa99fcd81cbab92031db4010a02831c72dcdce7e1ecab9303fa050981e7dda"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ce182033be40001005a9c3a2d16f475fe998bf857e863f3a7a81ea91e0f2f0f6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:56.870+00:00",
+  "response_received_utc": "2026-11-27T21:44:58.632+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:56.870+00:00",
+  "latency_seconds": 1.762,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:56.870+00:00",
+    "received_utc": "2026-11-27T21:44:58.632+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.762,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "995e39c1-f7e8-46ac-b19e-42ce0a6e0f07",
+   "object": "chat.completion",
+   "created": 1795815897,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文开头的'点击'和'修复您的帐户'合并为'点击修复您的帐户'，但源文'Tap Repair your account'中的'Tap'和'Repair'之间可能存在界面按钮与操作说明的区分（如'Tap'为操作提示，'Repair your account'为按钮文字），译文丢失了这种结构信息，且'您的帐户'使用'帐户'而非更常用的'账户'，存在用词不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Tap'译为'点击'基本恰当，但'Repair'译为'修复'虽可接受，却未区分其作为按钮标签的语境；整体译文将两个独立成分合并，未能准确传达源文可能的界面指令结构。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文适配目标语言的界面用语风格，'点击'和'修复'均为常见表达，但'帐户'与'账户'的用字差异在中文语境中略显不统一，不影响整体理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般软件界面语境，但未体现源文可能存在的'操作提示+按钮文字'的层级关系，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 314,
+    "total_tokens": 844,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 402
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文开头的'点击'和'修复您的帐户'合并为'点击修复您的帐户'，但源文'Tap Repair your account'中的'Tap'和'Repair'之间可能存在界面按钮与操作说明的区分（如'Tap'为操作提示，'Repair your account'为按钮文字），译文丢失了这种结构信息，且'您的帐户'使用'帐户'而非更常用的'账户'，存在用词不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Tap'译为'点击'基本恰当，但'Repair'译为'修复'虽可接受，却未区分其作为按钮标签的语境；整体译文将两个独立成分合并，未能准确传达源文可能的界面指令结构。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文适配目标语言的界面用语风格，'点击'和'修复'均为常见表达，但'帐户'与'账户'的用字差异在中文语境中略显不统一，不影响整体理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般软件界面语境，但未体现源文可能存在的'操作提示+按钮文字'的层级关系，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文开头的'点击'和'修复您的帐户'合并为'点击修复您的帐户'，但源文'Tap Repair your account'中的'Tap'和'Repair'之间可能存在界面按钮与操作说明的区分（如'Tap'为操作提示，'Repair your account'为按钮文字），译文丢失了这种结构信息，且'您的帐户'使用'帐户'而非更常用的'账户'，存在用词不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Tap'译为'点击'基本恰当，但'Repair'译为'修复'虽可接受，却未区分其作为按钮标签的语境；整体译文将两个独立成分合并，未能准确传达源文可能的界面指令结构。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文适配目标语言的界面用语风格，'点击'和'修复'均为常见表达，但'帐户'与'账户'的用字差异在中文语境中略显不统一，不影响整体理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般软件界面语境，但未体现源文可能存在的'操作提示+按钮文字'的层级关系，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00166056,
+ "api_key_env_var": "LLM_API_KEY"
+}

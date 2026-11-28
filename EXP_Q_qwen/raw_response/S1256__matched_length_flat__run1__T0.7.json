@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1256",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d48f3c48c288d7fe88271e2cb75a18abfe6c9fe014ec8a148d9bf89ad616575d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1eb1e136f4288dbd40d5dfd23303c42193648e50e938d4d5e5cd49fd9c4c36cd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:53.002+00:00",
+  "response_received_utc": "2026-11-27T22:06:02.688+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:53.002+00:00",
+  "latency_seconds": 9.686,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:53.002+00:00",
+    "received_utc": "2026-11-27T22:06:02.688+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.686,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘难属们’误译为‘our families’（应为‘bereaved families’或‘families of the deceased’），导致核心指涉对象失准；‘在需要时，立即恢复’译为‘resume as soon as the need arises’略显宽泛，未充分体现‘立即’的紧迫性与确定性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑顺序：尊重决定→两年内终止→必要时立即恢复，无增删、倒置或逻辑跳跃，指令性语义路径清晰完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘难属’是中文特定语境中对逝者家属（尤指事故、灾难遇难者家属）的庄重称谓，承载哀悼、伦理与制度性关怀内涵；译文‘our families’严重弱化该文化负载，产生身份混淆（仿佛是项目方亲属），且缺乏中文原语中隐含的悲悯与责任语境。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在正式/公告语境中整体得体，使用‘terminate’‘resume’符合机构声明体裁，但‘as soon as the need arises’偏口语化且模糊，未能锚定于原文所暗示的明确触发条件（如家属正式请求、政策调整等），语境严谨性略有折损。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817154,
+   "id": "chatcmpl-716ec593-6365-9e0f-8bd2-f3ea050aaa5a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 694,
+    "total_tokens": 1055
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘难属们’误译为‘our families’（应为‘bereaved families’或‘families of the deceased’），导致核心指涉对象失准；‘在需要时，立即恢复’译为‘resume as soon as the need arises’略显宽泛，未充分体现‘立即’的紧迫性与确定性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑顺序：尊重决定→两年内终止→必要时立即恢复，无增删、倒置或逻辑跳跃，指令性语义路径清晰完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘难属’是中文特定语境中对逝者家属（尤指事故、灾难遇难者家属）的庄重称谓，承载哀悼、伦理与制度性关怀内涵；译文‘our families’严重弱化该文化负载，产生身份混淆（仿佛是项目方亲属），且缺乏中文原语中隐含的悲悯与责任语境。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在正式/公告语境中整体得体，使用‘terminate’‘resume’符合机构声明体裁，但‘as soon as the need arises’偏口语化且模糊，未能锚定于原文所暗示的明确触发条件（如家属正式请求、政策调整等），语境严谨性略有折损。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘难属们’误译为‘our families’（应为‘bereaved families’或‘families of the deceased’），导致核心指涉对象失准；‘在需要时，立即恢复’译为‘resume as soon as the need arises’略显宽泛，未充分体现‘立即’的紧迫性与确定性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑顺序：尊重决定→两年内终止→必要时立即恢复，无增删、倒置或逻辑跳跃，指令性语义路径清晰完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘难属’是中文特定语境中对逝者家属（尤指事故、灾难遇难者家属）的庄重称谓，承载哀悼、伦理与制度性关怀内涵；译文‘our families’严重弱化该文化负载，产生身份混淆（仿佛是项目方亲属），且缺乏中文原语中隐含的悲悯与责任语境。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在正式/公告语境中整体得体，使用‘terminate’‘resume’符合机构声明体裁，但‘as soon as the need arises’偏口语化且模糊，未能锚定于原文所暗示的明确触发条件（如家属正式请求、政策调整等），语境严谨性略有折损。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012772,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

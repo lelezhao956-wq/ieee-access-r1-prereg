@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S0061",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "802b4f53619d62625ffaf0d3c76a8c7d3045f070ccd85c12b1b445c9719a2e8e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1ad30421e15a4065ee59a53b7f4580ba11a9794fcfa9434db61cec6c37162c40",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:57.659+00:00",
+  "response_received_utc": "2026-11-27T22:16:59.450+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:57.659+00:00",
+  "latency_seconds": 1.792,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:57.659+00:00",
+    "received_utc": "2026-11-27T22:16:59.450+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.792,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d8e65d74-2bd0-42e6-8445-bf6c1c8d0a58",
+   "object": "chat.completion",
+   "created": 1795817817,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'rider' as '乘客' (passenger) instead of '骑手' (rider/driver), which reverses the roles, and it also loses the conditional 'once he is near' by using '当...时' (when), though it correctly renders 'call rider function' as '呼叫乘客功能' (with the same mistranslation).\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term 'rider' is inappropriately translated, the core meaning of calling the rider is distorted, and the error type is a consistent mistranslation rather than a mere loss of meaning.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The translation uses natural Chinese expressions like '应用程序' and '给他打电话', but 'rider' is a culture-specific term in delivery apps that should be '骑手' in Chinese, so the adaptation is inadequate.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"In the delivery-app context, 'rider' refers to the delivery driver, not a passenger, so the translation misrepresents the domain terminology and could confuse users.\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 287,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 740
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'rider' as '乘客' (passenger) instead of '骑手' (rider/driver), which reverses the roles, and it also loses the conditional 'once he is near' by using '当...时' (when), though it correctly renders 'call rider function' as '呼叫乘客功能' (with the same mistranslation).\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term 'rider' is inappropriately translated, the core meaning of calling the rider is distorted, and the error type is a consistent mistranslation rather than a mere loss of meaning.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The translation uses natural Chinese expressions like '应用程序' and '给他打电话', but 'rider' is a culture-specific term in delivery apps that should be '骑手' in Chinese, so the adaptation is inadequate.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"In the delivery-app context, 'rider' refers to the delivery driver, not a passenger, so the translation misrepresents the domain terminology and could confuse users.\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates 'rider' as '乘客' (passenger) instead of '骑手' (rider/driver), which reverses the roles, and it also loses the conditional 'once he is near' by using '当...时' (when), though it correctly renders 'call rider function' as '呼叫乘客功能' (with the same mistranslation).\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term 'rider' is inappropriately translated, the core meaning of calling the rider is distorted, and the error type is a consistent mistranslation rather than a mere loss of meaning.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The translation uses natural Chinese expressions like '应用程序' and '给他打电话', but 'rider' is a culture-specific term in delivery apps that should be '骑手' in Chinese, so the adaptation is inadequate.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"In the delivery-app context, 'rider' refers to the delivery driver, not a passenger, so the translation misrepresents the domain terminology and could confuse users.\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001888,
+ "api_key_env_var": "LLM_API_KEY"
+}

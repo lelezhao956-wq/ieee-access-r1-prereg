@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0138",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c1f7210dddbc16642eca7f4f8093b7d2e9b5217eef8e47dbf5aff9eb28fdb62"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0efabe17028575abb9be66224f2b85db4e8baafa10ecf74a4992b6e9be76479d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:55.404+00:00",
+  "response_received_utc": "2026-11-27T22:21:56.798+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:55.404+00:00",
+  "latency_seconds": 1.394,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:55.404+00:00",
+    "received_utc": "2026-11-27T22:21:56.798+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.394,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4940d1a6-3402-4bb6-ae68-f230872b0ce5",
+   "object": "chat.completion",
+   "created": 1795818115,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"将“check out”误译为“退房”（应为“结账/结算”），导致核心动作语义错误，但“选择照片”和“折扣邮资”部分基本正确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“check out”在电商语境下应译为“结账”，译文选用“退房”属明显误译，且“only once”译为“只退房一次”语义不通。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“check out”的酒店义项在中文中对应“退房”，但在照片购买场景下应映射为“结账”，译文未根据目标文化中的电商用语习惯调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“check out”锚定为酒店退房场景，与照片选购和邮资折扣的电商语境严重不符，整体语境适配失败。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 242,
+    "total_tokens": 901,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 531
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"将“check out”误译为“退房”（应为“结账/结算”），导致核心动作语义错误，但“选择照片”和“折扣邮资”部分基本正确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“check out”在电商语境下应译为“结账”，译文选用“退房”属明显误译，且“only once”译为“只退房一次”语义不通。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“check out”的酒店义项在中文中对应“退房”，但在照片购买场景下应映射为“结账”，译文未根据目标文化中的电商用语习惯调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“check out”锚定为酒店退房场景，与照片选购和邮资折扣的电商语境严重不符，整体语境适配失败。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"将“check out”误译为“退房”（应为“结账/结算”），导致核心动作语义错误，但“选择照片”和“折扣邮资”部分基本正确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“check out”在电商语境下应译为“结账”，译文选用“退房”属明显误译，且“only once”译为“只退房一次”语义不通。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“check out”的酒店义项在中文中对应“退房”，但在照片购买场景下应映射为“结账”，译文未根据目标文化中的电商用语习惯调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“check out”锚定为酒店退房场景，与照片选购和邮资折扣的电商语境严重不符，整体语境适配失败。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00150156,
+ "api_key_env_var": "LLM_API_KEY"
+}

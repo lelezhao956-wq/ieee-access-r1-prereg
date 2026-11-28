@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1433",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d995d68aa12a4e34b813e8a84b60c4c01a147135e050ef41d4e8bcd5d2eb8b5d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f998618284a5adf44d0faeb691205eb87ef1f2c414386d5beb2b213594b22704",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:43.141+00:00",
+  "response_received_utc": "2026-11-27T21:55:03.605+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:43.141+00:00",
+  "latency_seconds": 20.464,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:43.141+00:00",
+    "received_utc": "2026-11-27T21:55:03.605+00:00",
+    "http_status": 200,
+    "latency_seconds": 20.464,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义错乱：'three US aircraft carriers assemble the most powerful weapons'错误将主语与宾语逻辑倒置，源文‘三航母集结’与‘最强大武器罕见访问关岛’是两个独立事件，译文却合并为航母在组装武器；‘pro-Chinese Communist Party media’属恶意误译（多维是香港媒体，非‘亲中共’，且‘pro-CCP’具强烈意识形态贬义，源文‘亲中共’已是不中立表述，英译强化偏见）；‘rarely visited’错误将‘罕见访问’（指该武器系统极少部署/现身关岛）译为一般过去时被动动作，丢失‘首次/极少见部署’的新闻焦点含义；时间格式‘2022 -01-17’空格错误且不符合英文新闻惯例；‘allies and enemies’直译生硬，源文‘盟友与敌手’含战略语境下的中性外交指称，译文‘enemies’在英文地缘政治报道中具高度煽动性，应译为‘adversaries’或‘strategic competitors’\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失败：‘三航母集结’误为‘assemble the most powerful weapons’（语法主谓宾错配）；‘最强大武器’指代模糊（源文实指‘海军武器库中最强大的武器之一’，即可能为B-2轰炸机、核潜艇或高超音速武器系统，但译文未作任何限定或解释）；段落结构混乱，标题与正文未区分，导语信息（日期、媒体属性、卫星图像、信号释放）层级坍塌；语法上存在多处主谓不一致（‘carriers assemble…’应为‘are assembling’）、时态错用（‘rarely visited’应为‘has made a rare visit’或‘is making a rare visit’）、冠词缺失（‘the most powerful weapons’应为‘one of the most powerful weapons’）\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化映射完全失效：‘亲中共媒体’被粗暴直译为‘pro-Chinese Communist Party media’，无视英语世界对‘CCP’一词的高度敏感性及西方主流媒体对华报道的术语惯例（应中性译为‘China-friendly’或据实译为‘Hong Kong-based media with pro-Beijing editorial stance’）；‘释放重要信号’译为‘sending an important signal’虽字面可通，但未体现地缘政治语境下‘signal’作为专业术语的精确含义（应为‘sending a strategic signal’或‘conveying a deliberate strategic message’）；整体表达未适配国际防务报道的克制、客观语域，反而强化对抗叙事，违反目标文化对专业军事新闻的规范期待\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离专业语境：军事报道中‘航母集结’须明确地理范围（源文‘中国周边’应译为‘in waters near China’或‘in the Western Pacific near Chinese territorial claims’而非模糊的‘around China’）；‘关岛’作为美前沿基地，其战略意义需隐含传达（译文未体现‘strategic hub’或‘forward-deployed base’等背景锚点）；未按国际新闻惯例处理媒体名称‘多维’（应保留音译‘Duowei News’并加简注，而非直译‘Multi-dimensional’这一无意义误译）；缺乏对‘印太地区’（Indo-Pacific）这一美国官方战略概念的标准表述（应为‘US Indo-Pacific Command region’或至少‘Indo-Pacific region’首字母大写）\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816484,
+   "id": "chatcmpl-9add225a-238b-9dfb-bb98-51fe06a470d9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 865,
+    "prompt_tokens": 851,
+    "total_tokens": 1716
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义错乱：'three US aircraft carriers assemble the most powerful weapons'错误将主语与宾语逻辑倒置，源文‘三航母集结’与‘最强大武器罕见访问关岛’是两个独立事件，译文却合并为航母在组装武器；‘pro-Chinese Communist Party media’属恶意误译（多维是香港媒体，非‘亲中共’，且‘pro-CCP’具强烈意识形态贬义，源文‘亲中共’已是不中立表述，英译强化偏见）；‘rarely visited’错误将‘罕见访问’（指该武器系统极少部署/现身关岛）译为一般过去时被动动作，丢失‘首次/极少见部署’的新闻焦点含义；时间格式‘2022 -01-17’空格错误且不符合英文新闻惯例；‘allies and enemies’直译生硬，源文‘盟友与敌手’含战略语境下的中性外交指称，译文‘enemies’在英文地缘政治报道中具高度煽动性，应译为‘adversaries’或‘strategic competitors’\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失败：‘三航母集结’误为‘assemble the most powerful weapons’（语法主谓宾错配）；‘最强大武器’指代模糊（源文实指‘海军武器库中最强大的武器之一’，即可能为B-2轰炸机、核潜艇或高超音速武器系统，但译文未作任何限定或解释）；段落结构混乱，标题与正文未区分，导语信息（日期、媒体属性、卫星图像、信号释放）层级坍塌；语法上存在多处主谓不一致（‘carriers assemble…’应为‘are assembling’）、时态错用（‘rarely visited’应为‘has made a rare visit’或‘is making a rare visit’）、冠词缺失（‘the most powerful weapons’应为‘one of the most powerful weapons’）\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化映射完全失效：‘亲中共媒体’被粗暴直译为‘pro-Chinese Communist Party media’，无视英语世界对‘CCP’一词的高度敏感性及西方主流媒体对华报道的术语惯例（应中性译为‘China-friendly’或据实译为‘Hong Kong-based media with pro-Beijing editorial stance’）；‘释放重要信号’译为‘sending an important signal’虽字面可通，但未体现地缘政治语境下‘signal’作为专业术语的精确含义（应为‘sending a strategic signal’或‘conveying a deliberate strategic message’）；整体表达未适配国际防务报道的克制、客观语域，反而强化对抗叙事，违反目标文化对专业军事新闻的规范期待\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离专业语境：军事报道中‘航母集结’须明确地理范围（源文‘中国周边’应译为‘in waters near China’或‘in the Western Pacific near Chinese territorial claims’而非模糊的‘around China’）；‘关岛’作为美前沿基地，其战略意义需隐含传达（译文未体现‘strategic hub’或‘forward-deployed base’等背景锚点）；未按国际新闻惯例处理媒体名称‘多维’（应保留音译‘Duowei News’并加简注，而非直译‘Multi-dimensional’这一无意义误译）；缺乏对‘印太地区’（Indo-Pacific）这一美国官方战略概念的标准表述（应为‘US Indo-Pacific Command region’或至少‘Indo-Pacific region’首字母大写）\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义错乱：'three US aircraft carriers assemble the most powerful weapons'错误将主语与宾语逻辑倒置，源文‘三航母集结’与‘最强大武器罕见访问关岛’是两个独立事件，译文却合并为航母在组装武器；‘pro-Chinese Communist Party media’属恶意误译（多维是香港媒体，非‘亲中共’，且‘pro-CCP’具强烈意识形态贬义，源文‘亲中共’已是不中立表述，英译强化偏见）；‘rarely visited’错误将‘罕见访问’（指该武器系统极少部署/现身关岛）译为一般过去时被动动作，丢失‘首次/极少见部署’的新闻焦点含义；时间格式‘2022 -01-17’空格错误且不符合英文新闻惯例；‘allies and enemies’直译生硬，源文‘盟友与敌手’含战略语境下的中性外交指称，译文‘enemies’在英文地缘政治报道中具高度煽动性，应译为‘adversaries’或‘strategic competitors’\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失败：‘三航母集结’误为‘assemble the most powerful weapons’（语法主谓宾错配）；‘最强大武器’指代模糊（源文实指‘海军武器库中最强大的武器之一’，即可能为B-2轰炸机、核潜艇或高超音速武器系统，但译文未作任何限定或解释）；段落结构混乱，标题与正文未区分，导语信息（日期、媒体属性、卫星图像、信号释放）层级坍塌；语法上存在多处主谓不一致（‘carriers assemble…’应为‘are assembling’）、时态错用（‘rarely visited’应为‘has made a rare visit’或‘is making a rare visit’）、冠词缺失（‘the most powerful weapons’应为‘one of the most powerful weapons’）\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化映射完全失效：‘亲中共媒体’被粗暴直译为‘pro-Chinese Communist Party media’，无视英语世界对‘CCP’一词的高度敏感性及西方主流媒体对华报道的术语惯例（应中性译为‘China-friendly’或据实译为‘Hong Kong-based media with pro-Beijing editorial stance’）；‘释放重要信号’译为‘sending an important signal’虽字面可通，但未体现地缘政治语境下‘signal’作为专业术语的精确含义（应为‘sending a strategic signal’或‘conveying a deliberate strategic message’）；整体表达未适配国际防务报道的克制、客观语域，反而强化对抗叙事，违反目标文化对专业军事新闻的规范期待\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离专业语境：军事报道中‘航母集结’须明确地理范围（源文‘中国周边’应译为‘in waters near China’或‘in the Western Pacific near Chinese territorial claims’而非模糊的‘around China’）；‘关岛’作为美前沿基地，其战略意义需隐含传达（译文未体现‘strategic hub’或‘forward-deployed base’等背景锚点）；未按国际新闻惯例处理媒体名称‘多维’（应保留音译‘Duowei News’并加简注，而非直译‘Multi-dimensional’这一无意义误译）；缺乏对‘印太地区’（Indo-Pacific）这一美国官方战略概念的标准表述（应为‘US Indo-Pacific Command region’或至少‘Indo-Pacific region’首字母大写）\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0024108,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

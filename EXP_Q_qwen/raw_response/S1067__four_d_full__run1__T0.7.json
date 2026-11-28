@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1067",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a64a762d516fb452f8444da30b28adbd87c894ebed3987879b3654862d6fc11e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "52329e914a20c95f26bd0367c64f63e779df17c4c5796e49210a8812f6290823",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:38.761+00:00",
+  "response_received_utc": "2026-11-27T22:14:56.968+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:38.761+00:00",
+  "latency_seconds": 18.207,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:38.761+00:00",
+    "received_utc": "2026-11-27T22:14:56.968+00:00",
+    "http_status": 200,
+    "latency_seconds": 18.207,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'专电'误译为'special telephone'（应为'special dispatch'或'exclusive report'）；'广西壮族自治区'错译为'Guangxi Dynasty Autonomous Region'（'Dynasty'系荒谬误译，应为'Zhuang Autonomous Region'）；'弹性学制'译为'flexible school system'不准确（应为'flexible academic system'或'flexible credit-based system'）；'休学创业'被割裂误译为'break period of entrepreneurship'和'interruption of school start-up time'，完全丧失'leave of absence for entrepreneurship'的专业含义；'视为实践教育时间'译为'can be considered as practical education time'语法错误且语义模糊（应为'counted as practical education hours/credits'）；未处理'记者张莺'中姓名重复错误（译文误作'Zhang Zhang'）；隐含政策意图（鼓励大学生创业、学分/时间认定机制）未传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注缺失且译法全错（如'弹性学制''休学创业'无专业对应）；含义传达严重失真，政策主体（教育厅）、实施对象（高校）、制度细节（延长2–5年、实践学分认定）均被扭曲；错误类型密集交织（误译主导，叠加语法错误、信息遗漏、专有名词崩溃）；段落结构机械直译，逻辑主干断裂（如将'获悉'译为'learned from... in the future...'导致时态与因果混乱）；语法分析先行即暴露主谓宾错位、冠词缺失、名词化失败（如'break period of entrepreneurship'无语法合法性），准确性与一致性全面崩塌。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将中国省级民族自治地方'广西壮族自治区'误作'Dynasty'暴露对中国特色政治体制零认知；'专电'作为新华社特有新闻体裁未按国际通行惯例译为'Xinhua News Agency Exclusive Report'，而用字面荒诞的'special telephone'；未适配英语新闻语境——缺乏标准电头格式（如'NANNING, May 19 (Xinhua)'）、记者署名规范（'Zhang Ying', not 'Zhang Zhang'）；对'实践教育'这一中国高等教育政策术语未映射为国际可理解的'experiential learning'或'practice-based credits'，而是生造不可解短语；文化冲突处（政策激励机制）未做任何目标文化适配解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适应教育政策文本的专业语境：'弹性学制'应参照中外高等教育术语库译为'flexible academic regulations'或'credit-based flexible study system'；'休学创业'需符合OECD或UNESCO教育政策表述惯例，译为'leave of absence for entrepreneurial activities'；'实践教育时间'必须关联学分体系，译为'time counted toward mandatory experiential learning requirements'；语言风格违背英文新闻简明性原则（冗长、被动、冠词滥用），且未体现中国政府公文的权威性与精确性要求。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817679,
+   "id": "chatcmpl-4c31127b-1b1f-9253-8eaf-21bcf67db76b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 762,
+    "prompt_tokens": 840,
+    "total_tokens": 1602
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'专电'误译为'special telephone'（应为'special dispatch'或'exclusive report'）；'广西壮族自治区'错译为'Guangxi Dynasty Autonomous Region'（'Dynasty'系荒谬误译，应为'Zhuang Autonomous Region'）；'弹性学制'译为'flexible school system'不准确（应为'flexible academic system'或'flexible credit-based system'）；'休学创业'被割裂误译为'break period of entrepreneurship'和'interruption of school start-up time'，完全丧失'leave of absence for entrepreneurship'的专业含义；'视为实践教育时间'译为'can be considered as practical education time'语法错误且语义模糊（应为'counted as practical education hours/credits'）；未处理'记者张莺'中姓名重复错误（译文误作'Zhang Zhang'）；隐含政策意图（鼓励大学生创业、学分/时间认定机制）未传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注缺失且译法全错（如'弹性学制''休学创业'无专业对应）；含义传达严重失真，政策主体（教育厅）、实施对象（高校）、制度细节（延长2–5年、实践学分认定）均被扭曲；错误类型密集交织（误译主导，叠加语法错误、信息遗漏、专有名词崩溃）；段落结构机械直译，逻辑主干断裂（如将'获悉'译为'learned from... in the future...'导致时态与因果混乱）；语法分析先行即暴露主谓宾错位、冠词缺失、名词化失败（如'break period of entrepreneurship'无语法合法性），准确性与一致性全面崩塌。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将中国省级民族自治地方'广西壮族自治区'误作'Dynasty'暴露对中国特色政治体制零认知；'专电'作为新华社特有新闻体裁未按国际通行惯例译为'Xinhua News Agency Exclusive Report'，而用字面荒诞的'special telephone'；未适配英语新闻语境——缺乏标准电头格式（如'NANNING, May 19 (Xinhua)'）、记者署名规范（'Zhang Ying', not 'Zhang Zhang'）；对'实践教育'这一中国高等教育政策术语未映射为国际可理解的'experiential learning'或'practice-based credits'，而是生造不可解短语；文化冲突处（政策激励机制）未做任何目标文化适配解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适应教育政策文本的专业语境：'弹性学制'应参照中外高等教育术语库译为'flexible academic regulations'或'credit-based flexible study system'；'休学创业'需符合OECD或UNESCO教育政策表述惯例，译为'leave of absence for entrepreneurial activities'；'实践教育时间'必须关联学分体系，译为'time counted toward mandatory experiential learning requirements'；语言风格违背英文新闻简明性原则（冗长、被动、冠词滥用），且未体现中国政府公文的权威性与精确性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'专电'误译为'special telephone'（应为'special dispatch'或'exclusive report'）；'广西壮族自治区'错译为'Guangxi Dynasty Autonomous Region'（'Dynasty'系荒谬误译，应为'Zhuang Autonomous Region'）；'弹性学制'译为'flexible school system'不准确（应为'flexible academic system'或'flexible credit-based system'）；'休学创业'被割裂误译为'break period of entrepreneurship'和'interruption of school start-up time'，完全丧失'leave of absence for entrepreneurship'的专业含义；'视为实践教育时间'译为'can be considered as practical education time'语法错误且语义模糊（应为'counted as practical education hours/credits'）；未处理'记者张莺'中姓名重复错误（译文误作'Zhang Zhang'）；隐含政策意图（鼓励大学生创业、学分/时间认定机制）未传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注缺失且译法全错（如'弹性学制''休学创业'无专业对应）；含义传达严重失真，政策主体（教育厅）、实施对象（高校）、制度细节（延长2–5年、实践学分认定）均被扭曲；错误类型密集交织（误译主导，叠加语法错误、信息遗漏、专有名词崩溃）；段落结构机械直译，逻辑主干断裂（如将'获悉'译为'learned from... in the future...'导致时态与因果混乱）；语法分析先行即暴露主谓宾错位、冠词缺失、名词化失败（如'break period of entrepreneurship'无语法合法性），准确性与一致性全面崩塌。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将中国省级民族自治地方'广西壮族自治区'误作'Dynasty'暴露对中国特色政治体制零认知；'专电'作为新华社特有新闻体裁未按国际通行惯例译为'Xinhua News Agency Exclusive Report'，而用字面荒诞的'special telephone'；未适配英语新闻语境——缺乏标准电头格式（如'NANNING, May 19 (Xinhua)'）、记者署名规范（'Zhang Ying', not 'Zhang Zhang'）；对'实践教育'这一中国高等教育政策术语未映射为国际可理解的'experiential learning'或'practice-based credits'，而是生造不可解短语；文化冲突处（政策激励机制）未做任何目标文化适配解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适应教育政策文本的专业语境：'弹性学制'应参照中外高等教育术语库译为'flexible academic regulations'或'credit-based flexible study system'；'休学创业'需符合OECD或UNESCO教育政策表述惯例，译为'leave of absence for entrepreneurial activities'；'实践教育时间'必须关联学分体系，译为'time counted toward mandatory experiential learning requirements'；语言风格违背英文新闻简明性原则（冗长、被动、冠词滥用），且未体现中国政府公文的权威性与精确性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002196,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

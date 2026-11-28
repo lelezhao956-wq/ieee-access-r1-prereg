@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1131",
+ "condition": "filler_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6cf894d9ce9adf5d42c9285cf755db6b6167fe08ac731a885b623ded5b131138"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c9af63603861de5f55d9b75dc1022348346f0afdda9fc6a02c9184f2153eab26",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:56.211+00:00",
+  "response_received_utc": "2026-11-27T22:42:58.486+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:56.211+00:00",
+  "latency_seconds": 2.275,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:56.211+00:00",
+    "received_utc": "2026-11-27T22:42:58.486+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.275,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "09b256ba-eac2-498c-b2d6-da6803782460",
+   "object": "chat.completion",
+   "created": 1795819376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“0.71万吨”误译为“0.71 million tons”（应为7,100吨），且将“10.85万吨”误译为“108,500 tons”（应为108,500吨），导致数量级严重错误，同时漏译了消息来源和记者信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“裸鲤”译为“naked carp”基本可接受，但核心数字单位换算错误（万吨误作百万吨/吨），造成语义严重失真，且缺失新闻来源等结构信息。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“裸鲤”直译为“naked carp”在目标文化中可理解，但未提供学名或背景说明；数字单位换算未考虑目标读者习惯，导致文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻语体，缺失电头（新华社西宁12月11日电）和记者署名，且专业领域（资源监测）的数字表达严重错误，影响专业语境下的可信度。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 749,
+    "completion_tokens": 278,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 237
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“0.71万吨”误译为“0.71 million tons”（应为7,100吨），且将“10.85万吨”误译为“108,500 tons”（应为108,500吨），导致数量级严重错误，同时漏译了消息来源和记者信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“裸鲤”译为“naked carp”基本可接受，但核心数字单位换算错误（万吨误作百万吨/吨），造成语义严重失真，且缺失新闻来源等结构信息。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“裸鲤”直译为“naked carp”在目标文化中可理解，但未提供学名或背景说明；数字单位换算未考虑目标读者习惯，导致文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻语体，缺失电头（新华社西宁12月11日电）和记者署名，且专业领域（资源监测）的数字表达严重错误，影响专业语境下的可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“0.71万吨”误译为“0.71 million tons”（应为7,100吨），且将“10.85万吨”误译为“108,500 tons”（应为108,500吨），导致数量级严重错误，同时漏译了消息来源和记者信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“裸鲤”译为“naked carp”基本可接受，但核心数字单位换算错误（万吨误作百万吨/吨），造成语义严重失真，且缺失新闻来源等结构信息。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“裸鲤”直译为“naked carp”在目标文化中可理解，但未提供学名或背景说明；数字单位换算未考虑目标读者习惯，导致文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻语体，缺失电头（新华社西宁12月11日电）和记者署名，且专业领域（资源监测）的数字表达严重错误，影响专业语境下的可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00135924,
+ "api_key_env_var": "LLM_API_KEY"
+}

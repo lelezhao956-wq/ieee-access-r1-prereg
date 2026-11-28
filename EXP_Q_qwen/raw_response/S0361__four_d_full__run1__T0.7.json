@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0361",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "af29a78b1ccc6e97c812c0f08216a07bdc72d39df1259d891284ae408435d3d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f6eca0b63ca768fc1f926cb32d8f5ad8ab510d01fcf8a8a68bb1a0cb4691c112",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:34.361+00:00",
+  "response_received_utc": "2026-11-27T22:15:44.505+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:34.361+00:00",
+  "latency_seconds": 10.145,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:34.361+00:00",
+    "received_utc": "2026-11-27T22:15:44.505+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.145,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Font Face' 标准术语应译为'字体'或'字体名称'，'字体面孔'属生硬直译且语义错误；'Adjust font style'中'style'未被准确区分于'face'，导致功能混淆；'轻按'虽可表tap，但UI本地化中更常用'点击'或'点按'，且未体现移动端交互语境。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语标定缺失，未识别'Font Face'为固定UI术语；准确性评估停留在字面层面，未指出'下拉菜单'虽正确但缺少'展开后选择'的动作逻辑隐含义；段落结构清晰但语法层面忽略中文无主语句式在指令性文本中的接受度问题。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'字体面孔'完全无视中文排版与设计领域的专业术语体系（如'字体家族''字型'），暴露文化映射失效；未适配中文用户对系统界面术语的约定俗成认知（如iOS/Android中文系统均用'字体'而非'字体面孔'），属于典型文化失察。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配人机交互（HCI）与软件本地化专业语境：'Font Face'在UI规范中严格对应'字体'，译文违背ISO/IEC 18057等本地化标准；中文技术文档要求动词精准（'点击'优于'轻按'），且需保持动作—对象—目的逻辑链完整，当前译文断裂。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817735,
+   "id": "chatcmpl-a99170b2-af88-98dd-94a7-870834bdb75e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 721,
+    "total_tokens": 1120
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Font Face' 标准术语应译为'字体'或'字体名称'，'字体面孔'属生硬直译且语义错误；'Adjust font style'中'style'未被准确区分于'face'，导致功能混淆；'轻按'虽可表tap，但UI本地化中更常用'点击'或'点按'，且未体现移动端交互语境。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语标定缺失，未识别'Font Face'为固定UI术语；准确性评估停留在字面层面，未指出'下拉菜单'虽正确但缺少'展开后选择'的动作逻辑隐含义；段落结构清晰但语法层面忽略中文无主语句式在指令性文本中的接受度问题。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'字体面孔'完全无视中文排版与设计领域的专业术语体系（如'字体家族''字型'），暴露文化映射失效；未适配中文用户对系统界面术语的约定俗成认知（如iOS/Android中文系统均用'字体'而非'字体面孔'），属于典型文化失察。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配人机交互（HCI）与软件本地化专业语境：'Font Face'在UI规范中严格对应'字体'，译文违背ISO/IEC 18057等本地化标准；中文技术文档要求动词精准（'点击'优于'轻按'），且需保持动作—对象—目的逻辑链完整，当前译文断裂。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Font Face' 标准术语应译为'字体'或'字体名称'，'字体面孔'属生硬直译且语义错误；'Adjust font style'中'style'未被准确区分于'face'，导致功能混淆；'轻按'虽可表tap，但UI本地化中更常用'点击'或'点按'，且未体现移动端交互语境。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语标定缺失，未识别'Font Face'为固定UI术语；准确性评估停留在字面层面，未指出'下拉菜单'虽正确但缺少'展开后选择'的动作逻辑隐含义；段落结构清晰但语法层面忽略中文无主语句式在指令性文本中的接受度问题。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'字体面孔'完全无视中文排版与设计领域的专业术语体系（如'字体家族''字型'），暴露文化映射失效；未适配中文用户对系统界面术语的约定俗成认知（如iOS/Android中文系统均用'字体'而非'字体面孔'），属于典型文化失察。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配人机交互（HCI）与软件本地化专业语境：'Font Face'在UI规范中严格对应'字体'，译文违背ISO/IEC 18057等本地化标准；中文技术文档要求动词精准（'点击'优于'轻按'），且需保持动作—对象—目的逻辑链完整，当前译文断裂。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013748,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

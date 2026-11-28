@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0222",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e842ff7ef796cc6bbacbc4e864bde0615eb8ba08052705f36712ff06647e843d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7cb9f5c78f3db13adef78e73be2e74654b14580ad2cb8a5cec1f59d3c648d043",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:08.061+00:00",
+  "response_received_utc": "2026-11-27T21:29:19.986+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:08.061+00:00",
+  "latency_seconds": 11.925,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:08.061+00:00",
+    "received_utc": "2026-11-27T21:29:19.986+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.925,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'got me a car right away' 错译为 '马上给我买了一辆车'，严重误译：'got me a car' 指‘为我安排/提供了车辆’（租车场景），非‘购买’；‘a fortune’虽译为‘一大笔钱’尚可，但弱化了口语讽刺意味；'walked over to Hertz' 未体现就近、无奈的动作语境；整体遗漏源文隐含的抱怨与讽刺语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'Hertz'（专有名词直译正确）、'a fortune'（意译基本达意）处理尚可，但核心动词短语 'got me a car' 语法分析错误导致误译；段落结构忠实原文顺序，但因果逻辑（放弃→转向赫兹→被宰→即时获车）因语义偏差而削弱；语法层面主谓宾框架成立，但准确性坍塌于动词语义误判。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理英语中 'charged me a fortune' 所承载的文化语用——美式租车行业常见高价吐槽，中文需体现调侃或无奈感（如‘狠宰一笔’‘天价租金’），而非中性‘一大笔钱’；‘赫兹’作为国际租车品牌在中文语境无需解释，但译文未适配中国读者对租车服务‘即时提车’优势的认知（应强调‘当场租到’而非‘买’），存在文化功能错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配汽车租赁行业语境：'got me a car' 是租车业标准表达（= provided/rented me a vehicle），译为‘买’彻底违背专业常识；中文租车场景中‘买一辆车’属重大事实错误，易引发法律或理解歧义；未体现原文口语叙事风格（如‘finally gave up’隐含多次尝试失败），风格一致性缺失。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814949,
+   "id": "chatcmpl-1f0d00de-942f-994c-97db-3ca2d629018f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 482,
+    "prompt_tokens": 728,
+    "total_tokens": 1210
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'got me a car right away' 错译为 '马上给我买了一辆车'，严重误译：'got me a car' 指‘为我安排/提供了车辆’（租车场景），非‘购买’；‘a fortune’虽译为‘一大笔钱’尚可，但弱化了口语讽刺意味；'walked over to Hertz' 未体现就近、无奈的动作语境；整体遗漏源文隐含的抱怨与讽刺语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'Hertz'（专有名词直译正确）、'a fortune'（意译基本达意）处理尚可，但核心动词短语 'got me a car' 语法分析错误导致误译；段落结构忠实原文顺序，但因果逻辑（放弃→转向赫兹→被宰→即时获车）因语义偏差而削弱；语法层面主谓宾框架成立，但准确性坍塌于动词语义误判。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理英语中 'charged me a fortune' 所承载的文化语用——美式租车行业常见高价吐槽，中文需体现调侃或无奈感（如‘狠宰一笔’‘天价租金’），而非中性‘一大笔钱’；‘赫兹’作为国际租车品牌在中文语境无需解释，但译文未适配中国读者对租车服务‘即时提车’优势的认知（应强调‘当场租到’而非‘买’），存在文化功能错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配汽车租赁行业语境：'got me a car' 是租车业标准表达（= provided/rented me a vehicle），译为‘买’彻底违背专业常识；中文租车场景中‘买一辆车’属重大事实错误，易引发法律或理解歧义；未体现原文口语叙事风格（如‘finally gave up’隐含多次尝试失败），风格一致性缺失。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'got me a car right away' 错译为 '马上给我买了一辆车'，严重误译：'got me a car' 指‘为我安排/提供了车辆’（租车场景），非‘购买’；‘a fortune’虽译为‘一大笔钱’尚可，但弱化了口语讽刺意味；'walked over to Hertz' 未体现就近、无奈的动作语境；整体遗漏源文隐含的抱怨与讽刺语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'Hertz'（专有名词直译正确）、'a fortune'（意译基本达意）处理尚可，但核心动词短语 'got me a car' 语法分析错误导致误译；段落结构忠实原文顺序，但因果逻辑（放弃→转向赫兹→被宰→即时获车）因语义偏差而削弱；语法层面主谓宾框架成立，但准确性坍塌于动词语义误判。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理英语中 'charged me a fortune' 所承载的文化语用——美式租车行业常见高价吐槽，中文需体现调侃或无奈感（如‘狠宰一笔’‘天价租金’），而非中性‘一大笔钱’；‘赫兹’作为国际租车品牌在中文语境无需解释，但译文未适配中国读者对租车服务‘即时提车’优势的认知（应强调‘当场租到’而非‘买’），存在文化功能错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配汽车租赁行业语境：'got me a car' 是租车业标准表达（= provided/rented me a vehicle），译为‘买’彻底违背专业常识；中文租车场景中‘买一辆车’属重大事实错误，易引发法律或理解歧义；未体现原文口语叙事风格（如‘finally gave up’隐含多次尝试失败），风格一致性缺失。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015464,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

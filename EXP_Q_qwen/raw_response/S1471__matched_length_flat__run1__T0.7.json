@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1471",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c20d179404b82eecd925f8e620d0c8b81300258cdcb968951c6ea51622e47d52"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d90013250cd4ffd483281298baf0389afe817d29d2c5c8d9f1baf5017f19997c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:01.345+00:00",
+  "response_received_utc": "2026-11-27T22:10:10.416+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:01.345+00:00",
+  "latency_seconds": 9.071,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:01.345+00:00",
+    "received_utc": "2026-11-27T22:10:10.416+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.071,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，但'From before to now'生硬直译，不如'From the past to the present'或'Always'自然；'not to mention the unacceptability of such personal attacks'结构冗余且逻辑稍显错位，原文'更不能接受'是递进强调，译文却处理为补充说明，弱化了语气强度。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和逻辑流向，主谓宾清晰，否定递进关系（反对→更不能接受）虽表达略显迂回但未偏离原提示意图，关键立场和态度均完整保留。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"slander, abuse, personal attacks均为英语中对应中文‘污蔑、谩骂、人身攻击’的标准、得体且具法律/公共讨论语境共识的术语，无文化误读或不当归化，符合目标语读者对言论规范的常规认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适用于正式表态或公开声明语境，语气庄重克制，但'From before to now'略带口语化生硬感，且'not to mention...'结构在正式文本中稍欠凝练，若置于政策声明或外交回应等高语境敏感场景中，可进一步优化为更紧凑有力的表达。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817402,
+   "id": "chatcmpl-bd4ea972-5675-9656-806d-6e3ff6e9852f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 350,
+    "prompt_tokens": 698,
+    "total_tokens": 1048
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，但'From before to now'生硬直译，不如'From the past to the present'或'Always'自然；'not to mention the unacceptability of such personal attacks'结构冗余且逻辑稍显错位，原文'更不能接受'是递进强调，译文却处理为补充说明，弱化了语气强度。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和逻辑流向，主谓宾清晰，否定递进关系（反对→更不能接受）虽表达略显迂回但未偏离原提示意图，关键立场和态度均完整保留。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"slander, abuse, personal attacks均为英语中对应中文‘污蔑、谩骂、人身攻击’的标准、得体且具法律/公共讨论语境共识的术语，无文化误读或不当归化，符合目标语读者对言论规范的常规认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适用于正式表态或公开声明语境，语气庄重克制，但'From before to now'略带口语化生硬感，且'not to mention...'结构在正式文本中稍欠凝练，若置于政策声明或外交回应等高语境敏感场景中，可进一步优化为更紧凑有力的表达。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，但'From before to now'生硬直译，不如'From the past to the present'或'Always'自然；'not to mention the unacceptability of such personal attacks'结构冗余且逻辑稍显错位，原文'更不能接受'是递进强调，译文却处理为补充说明，弱化了语气强度。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实遵循源文信息结构和逻辑流向，主谓宾清晰，否定递进关系（反对→更不能接受）虽表达略显迂回但未偏离原提示意图，关键立场和态度均完整保留。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"slander, abuse, personal attacks均为英语中对应中文‘污蔑、谩骂、人身攻击’的标准、得体且具法律/公共讨论语境共识的术语，无文化误读或不当归化，符合目标语读者对言论规范的常规认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适用于正式表态或公开声明语境，语气庄重克制，但'From before to now'略带口语化生硬感，且'not to mention...'结构在正式文本中稍欠凝练，若置于政策声明或外交回应等高语境敏感场景中，可进一步优化为更紧凑有力的表达。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012584,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

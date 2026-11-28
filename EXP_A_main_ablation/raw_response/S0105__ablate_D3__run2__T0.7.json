@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0105",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "01ac57dc11647843a2a2d52be8970dae7349c9036e8921f4c5a3f2e6a1a87042"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c6fe43b79d9cf41987ad5d9d276c4a7717f882fb34c206e0bc7ad2766d610ac3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:47.723+00:00",
+  "response_received_utc": "2026-11-27T22:18:49.096+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:47.723+00:00",
+  "latency_seconds": 1.373,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:47.723+00:00",
+    "received_utc": "2026-11-27T22:18:49.096+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.373,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f2900b3c-2b38-47e4-9eb9-e226b82e8ef1",
+   "object": "chat.completion",
+   "created": 1795817927,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“since the bug's existence was disclosed”误译为“在该bug存在后的12个小时内”，丢失了“被披露”这一关键信息，且“存在后”改变了时间起点，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“bug”未译出，直接保留英文；时间状语结构错误，未能准确传达源文“披露后12小时内”的含义，反馈显示准确性存在明显问题。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“malefactors”译为“犯罪分子”，在中文语境中可理解，但“bug”未本地化处理，略显生硬，整体语言风格基本适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配网络安全领域背景，但“bug”未译且时间表述不准确，可能影响专业读者对事件时间线的理解，背景信息传达不够充分。\"},\n  \"overall_score\": 2.4\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 593,
+    "completion_tokens": 244,
+    "total_tokens": 837,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 465
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“since the bug's existence was disclosed”误译为“在该bug存在后的12个小时内”，丢失了“被披露”这一关键信息，且“存在后”改变了时间起点，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“bug”未译出，直接保留英文；时间状语结构错误，未能准确传达源文“披露后12小时内”的含义，反馈显示准确性存在明显问题。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“malefactors”译为“犯罪分子”，在中文语境中可理解，但“bug”未本地化处理，略显生硬，整体语言风格基本适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配网络安全领域背景，但“bug”未译且时间表述不准确，可能影响专业读者对事件时间线的理解，背景信息传达不够充分。\"},\n  \"overall_score\": 2.4\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“since the bug's existence was disclosed”误译为“在该bug存在后的12个小时内”，丢失了“被披露”这一关键信息，且“存在后”改变了时间起点，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“bug”未译出，直接保留英文；时间状语结构错误，未能准确传达源文“披露后12小时内”的含义，反馈显示准确性存在明显问题。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“malefactors”译为“犯罪分子”，在中文语境中可理解，但“bug”未本地化处理，略显生硬，整体语言风格基本适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配网络安全领域背景，但“bug”未译且时间表述不准确，可能影响专业读者对事件时间线的理解，背景信息传达不够充分。\"},\n  \"overall_score\": 2.4\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144356,
+ "api_key_env_var": "LLM_API_KEY"
+}

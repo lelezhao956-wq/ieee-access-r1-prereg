@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1234",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2049978ecb6f6fcd245544add449717e8d21d5ec731f529207d818d98d83208b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5cd8e96c83e79e2d4d0e6e5c3846c1f49f7e8a8a74d605cd7a8470ce5d1f6a99",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:58.975+00:00",
+  "response_received_utc": "2026-11-27T23:02:01.706+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:58.975+00:00",
+  "latency_seconds": 2.732,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:58.975+00:00",
+    "received_utc": "2026-11-27T23:02:01.706+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.732,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bfaf265a-2569-4da2-9a0c-82edeef93925",
+   "object": "chat.completion",
+   "created": 1795820519,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates '入坑' as 'enter the pit' (a literal rendering of the slang for 'getting started/joining'), drops the intensifier '极其' (extremely) before 'weak self-control', and omits the emphasis '尤其是' (especially) at the start, while also repeating 'very good choice' where the source uses '更是非常好的选择'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term '入坑' is inappropriately rendered literally, the translation loses the emphatic degree of '极其' and the contrastive '尤其是', and the repeated 'very good choice' creates awkward redundancy instead of conveying the source's emphasis.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'入坑' is internet slang meaning 'to get into/join (an industry or hobby)', and the literal 'enter the pit' misleads target readers rather than adapting the idiom to natural English, showing poor cross-cultural adjustment.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The informal, advice-giving register is partly preserved, but the slang mishandling and lost intensifiers make the sentence read unnaturally and fail to convey the practical recommendation clearly to an English-speaking audience.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 759,
+    "completion_tokens": 306,
+    "total_tokens": 1065,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 759
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates '入坑' as 'enter the pit' (a literal rendering of the slang for 'getting started/joining'), drops the intensifier '极其' (extremely) before 'weak self-control', and omits the emphasis '尤其是' (especially) at the start, while also repeating 'very good choice' where the source uses '更是非常好的选择'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term '入坑' is inappropriately rendered literally, the translation loses the emphatic degree of '极其' and the contrastive '尤其是', and the repeated 'very good choice' creates awkward redundancy instead of conveying the source's emphasis.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'入坑' is internet slang meaning 'to get into/join (an industry or hobby)', and the literal 'enter the pit' misleads target readers rather than adapting the idiom to natural English, showing poor cross-cultural adjustment.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The informal, advice-giving register is partly preserved, but the slang mishandling and lost intensifiers make the sentence read unnaturally and fail to convey the practical recommendation clearly to an English-speaking audience.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation mistranslates '入坑' as 'enter the pit' (a literal rendering of the slang for 'getting started/joining'), drops the intensifier '极其' (extremely) before 'weak self-control', and omits the emphasis '尤其是' (especially) at the start, while also repeating 'very good choice' where the source uses '更是非常好的选择'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key term '入坑' is inappropriately rendered literally, the translation loses the emphatic degree of '极其' and the contrastive '尤其是', and the repeated 'very good choice' creates awkward redundancy instead of conveying the source's emphasis.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'入坑' is internet slang meaning 'to get into/join (an industry or hobby)', and the literal 'enter the pit' misleads target readers rather than adapting the idiom to natural English, showing poor cross-cultural adjustment.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The informal, advice-giving register is partly preserved, but the slang mishandling and lost intensifiers make the sentence read unnaturally and fail to convey the practical recommendation clearly to an English-speaking audience.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001983,
+ "api_key_env_var": "LLM_API_KEY"
+}

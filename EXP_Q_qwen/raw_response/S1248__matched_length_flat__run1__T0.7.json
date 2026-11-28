@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1248",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9db212558926b5b6c27aadfa741aa8300f779337aefc957558218e8af55c0ba"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1ef4c1010533015989a4c0ae761b315461e5f9ebd224e4dbb178b6a44e901487",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:32.804+00:00",
+  "response_received_utc": "2026-11-27T22:02:43.059+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:32.804+00:00",
+  "latency_seconds": 10.255,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:32.804+00:00",
+    "received_utc": "2026-11-27T22:02:43.059+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.255,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'百忙之中都要检查'被错误译为'is busy to check'，语法错误且逻辑颠倒（忙碌不是检查的目的），'出品'误译为'products'（应为'output/quality of output'或'deliverables'），完全丢失'在繁忙中仍须抽空核查'的劝勉语气和责任要求。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的语用功能——这是一条带有礼貌但明确要求的内部工作提醒，而非客观陈述；'I hope'弱化为愿望，而原文是委婉但坚定的指令性表达，提示路由失败导致语力层级错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文'百忙之中'蕴含对对方辛劳的体谅与尊重，英语对应表达如'despite your busy schedule'或'when time permits'更贴合；译文直译成'is busy to check'不仅失礼，还违背英语母语者对职场礼貌表达的认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离餐饮/零售业运营语境：'出品'特指现场制作交付的服务质量（如餐品、商品陈列、服务流程），需译为'final output', 'daily output', or 'service delivery'等具象术语，而非泛泛的'products'，导致专业场景锚定失效。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816953,
+   "id": "chatcmpl-f1a257e8-6600-9706-93b0-5b08402183bf",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 670,
+    "total_tokens": 1031
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'百忙之中都要检查'被错误译为'is busy to check'，语法错误且逻辑颠倒（忙碌不是检查的目的），'出品'误译为'products'（应为'output/quality of output'或'deliverables'），完全丢失'在繁忙中仍须抽空核查'的劝勉语气和责任要求。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的语用功能——这是一条带有礼貌但明确要求的内部工作提醒，而非客观陈述；'I hope'弱化为愿望，而原文是委婉但坚定的指令性表达，提示路由失败导致语力层级错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文'百忙之中'蕴含对对方辛劳的体谅与尊重，英语对应表达如'despite your busy schedule'或'when time permits'更贴合；译文直译成'is busy to check'不仅失礼，还违背英语母语者对职场礼貌表达的认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离餐饮/零售业运营语境：'出品'特指现场制作交付的服务质量（如餐品、商品陈列、服务流程），需译为'final output', 'daily output', or 'service delivery'等具象术语，而非泛泛的'products'，导致专业场景锚定失效。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'百忙之中都要检查'被错误译为'is busy to check'，语法错误且逻辑颠倒（忙碌不是检查的目的），'出品'误译为'products'（应为'output/quality of output'或'deliverables'），完全丢失'在繁忙中仍须抽空核查'的劝勉语气和责任要求。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的语用功能——这是一条带有礼貌但明确要求的内部工作提醒，而非客观陈述；'I hope'弱化为愿望，而原文是委婉但坚定的指令性表达，提示路由失败导致语力层级错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文'百忙之中'蕴含对对方辛劳的体谅与尊重，英语对应表达如'despite your busy schedule'或'when time permits'更贴合；译文直译成'is busy to check'不仅失礼，还违背英语母语者对职场礼貌表达的认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离餐饮/零售业运营语境：'出品'特指现场制作交付的服务质量（如餐品、商品陈列、服务流程），需译为'final output', 'daily output', or 'service delivery'等具象术语，而非泛泛的'products'，导致专业场景锚定失效。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001258,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0028",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4c59c2e0d474818141aa8117f97587e96bfddffc9c703736441293186ea2b925"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f2d50e5046bac33eaf1fdb3e660f7356ae90b5903724e1b312e169379f56c380",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:01.366+00:00",
+  "response_received_utc": "2026-11-27T21:55:11.471+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:01.366+00:00",
+  "latency_seconds": 10.105,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:01.366+00:00",
+    "received_utc": "2026-11-27T21:55:11.471+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.105,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译关键语义：'ticked off'（生气/恼火）被错译为'被勾选'，'Sky and Jr.'（角色名Skyler和Jr./Walter Jr.）音译失当且未作必要说明，'doing something productive'（做有益的事）被生硬直译为'做了一些富有成效的事情'，语境情感完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并响应源文的反讽语气与叙事视角（叙述者主观评论），将‘I always find it odd’（我总觉奇怪）弱化处理，且关键情态副词‘incredibly’丢失，导致语用意图传递失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"角色名‘Sky’和‘Jr.’未采用中文观众普遍接受的译名‘斯凯勒’和‘小沃尔特’或‘小杰伊’，但‘Walt’译为‘沃尔特’符合惯例；‘making drugs’译为‘制造毒品’虽字面准确，但未体现美剧《绝命毒师》中‘制毒’这一高度语境化的文化概念，缺乏行业术语适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离《绝命毒师》核心语境——Walt此前长期以制毒、欺骗、暴力定义其家庭角色，因此其‘在家做点正事’才引发家人强烈不适；译文未激活该背景知识，使‘odd’和‘ticked off’的情感逻辑完全不可解。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816502,
+   "id": "chatcmpl-4f1e8ea0-983c-9e79-9df3-4ca49bb0b6ce",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 733,
+    "total_tokens": 1130
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译关键语义：'ticked off'（生气/恼火）被错译为'被勾选'，'Sky and Jr.'（角色名Skyler和Jr./Walter Jr.）音译失当且未作必要说明，'doing something productive'（做有益的事）被生硬直译为'做了一些富有成效的事情'，语境情感完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并响应源文的反讽语气与叙事视角（叙述者主观评论），将‘I always find it odd’（我总觉奇怪）弱化处理，且关键情态副词‘incredibly’丢失，导致语用意图传递失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"角色名‘Sky’和‘Jr.’未采用中文观众普遍接受的译名‘斯凯勒’和‘小沃尔特’或‘小杰伊’，但‘Walt’译为‘沃尔特’符合惯例；‘making drugs’译为‘制造毒品’虽字面准确，但未体现美剧《绝命毒师》中‘制毒’这一高度语境化的文化概念，缺乏行业术语适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离《绝命毒师》核心语境——Walt此前长期以制毒、欺骗、暴力定义其家庭角色，因此其‘在家做点正事’才引发家人强烈不适；译文未激活该背景知识，使‘odd’和‘ticked off’的情感逻辑完全不可解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译关键语义：'ticked off'（生气/恼火）被错译为'被勾选'，'Sky and Jr.'（角色名Skyler和Jr./Walter Jr.）音译失当且未作必要说明，'doing something productive'（做有益的事）被生硬直译为'做了一些富有成效的事情'，语境情感完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并响应源文的反讽语气与叙事视角（叙述者主观评论），将‘I always find it odd’（我总觉奇怪）弱化处理，且关键情态副词‘incredibly’丢失，导致语用意图传递失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"角色名‘Sky’和‘Jr.’未采用中文观众普遍接受的译名‘斯凯勒’和‘小沃尔特’或‘小杰伊’，但‘Walt’译为‘沃尔特’符合惯例；‘making drugs’译为‘制造毒品’虽字面准确，但未体现美剧《绝命毒师》中‘制毒’这一高度语境化的文化概念，缺乏行业术语适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离《绝命毒师》核心语境——Walt此前长期以制毒、欺骗、暴力定义其家庭角色，因此其‘在家做点正事’才引发家人强烈不适；译文未激活该背景知识，使‘odd’和‘ticked off’的情感逻辑完全不可解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013804,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

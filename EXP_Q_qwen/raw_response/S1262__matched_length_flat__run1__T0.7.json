@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1262",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "23c6520038dbe9a5bc50042efacba4e676b4f971c1f0a0bb0d495ccf42fb70c1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ad9a30bfe53127f98f282c27428e3117b0e69ca3114e568b560c14fe79660101",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:49.740+00:00",
+  "response_received_utc": "2026-11-27T21:33:59.304+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:49.740+00:00",
+  "latency_seconds": 9.565,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:49.740+00:00",
+    "received_utc": "2026-11-27T21:33:59.304+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.565,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错乱，如将‘美三航母集结中国周边’误译为‘U.S. three aircraft carriers gather around China's most powerful weapons’，错误地将‘最强大武器’归属为中国所有，且标题结构混乱，时间、媒体属性、事件逻辑全被扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文信息层级与新闻体裁规范：标题未分离时间/媒体/事件要素，‘亲中共媒体’直译为‘Pro-CHINA media’带有不恰当价值标签，且‘多维’重复翻译未作专名处理，导语与正文边界模糊，信息路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘亲中共’直译为‘Pro-CHINA’虽字面可解，但英文语境中易引发政治敏感联想，未采用更中性、符合国际媒体报道惯例的表述（如‘China-friendly’或加引号处理）；‘印太地区’译为‘Indo-Pacific region’正确，但整体文化立场转译缺乏语境缓冲。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离地缘政治报道语境：‘罕见访问关岛’本指美军装备部署行为，却被译成‘weapons rarely visited Guam’，将无生命武器拟人化，违背军事术语常规表达（应为‘was deployed to’或‘made a rare port call in’），导致专业可信度崩塌。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815230,
+   "id": "chatcmpl-b097cd73-0859-9f43-8a63-9446444baf15",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 834,
+    "total_tokens": 1206
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错乱，如将‘美三航母集结中国周边’误译为‘U.S. three aircraft carriers gather around China's most powerful weapons’，错误地将‘最强大武器’归属为中国所有，且标题结构混乱，时间、媒体属性、事件逻辑全被扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文信息层级与新闻体裁规范：标题未分离时间/媒体/事件要素，‘亲中共媒体’直译为‘Pro-CHINA media’带有不恰当价值标签，且‘多维’重复翻译未作专名处理，导语与正文边界模糊，信息路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘亲中共’直译为‘Pro-CHINA’虽字面可解，但英文语境中易引发政治敏感联想，未采用更中性、符合国际媒体报道惯例的表述（如‘China-friendly’或加引号处理）；‘印太地区’译为‘Indo-Pacific region’正确，但整体文化立场转译缺乏语境缓冲。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离地缘政治报道语境：‘罕见访问关岛’本指美军装备部署行为，却被译成‘weapons rarely visited Guam’，将无生命武器拟人化，违背军事术语常规表达（应为‘was deployed to’或‘made a rare port call in’），导致专业可信度崩塌。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错乱，如将‘美三航母集结中国周边’误译为‘U.S. three aircraft carriers gather around China's most powerful weapons’，错误地将‘最强大武器’归属为中国所有，且标题结构混乱，时间、媒体属性、事件逻辑全被扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文信息层级与新闻体裁规范：标题未分离时间/媒体/事件要素，‘亲中共媒体’直译为‘Pro-CHINA media’带有不恰当价值标签，且‘多维’重复翻译未作专名处理，导语与正文边界模糊，信息路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘亲中共’直译为‘Pro-CHINA’虽字面可解，但英文语境中易引发政治敏感联想，未采用更中性、符合国际媒体报道惯例的表述（如‘China-friendly’或加引号处理）；‘印太地区’译为‘Indo-Pacific region’正确，但整体文化立场转译缺乏语境缓冲。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离地缘政治报道语境：‘罕见访问关岛’本指美军装备部署行为，却被译成‘weapons rarely visited Guam’，将无生命武器拟人化，违背军事术语常规表达（应为‘was deployed to’或‘made a rare port call in’），导致专业可信度崩塌。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014112,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1051",
+ "condition": "matched_length_flat",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1e886055fc6ebe3d4f624b78a1034b34d4ceb598f39cab8361f36b8a8eae4e9a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6ebf45e2f4e9f06ef5fe9f06a7d834ca50aa97a7c65581d73710e38a9018c210",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:52.677+00:00",
+  "response_received_utc": "2026-11-27T22:17:54.437+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:52.677+00:00",
+  "latency_seconds": 1.76,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:52.677+00:00",
+    "received_utc": "2026-11-27T22:17:54.437+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.76,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "55388454-3319-4fde-b47c-0bae4c0ebce7",
+   "object": "chat.completion",
+   "created": 1795817872,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要意思，但将“变本加厉”弱化为“continued”，且“一日六餐的频率”直译生硬，部分隐晦性言论的翻译不够准确，如“好生养”译为“good health”丢失了生育能力的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循了源文的叙述顺序，但部分表达如“according to the frequency of six meals a day”和“what kind of strawberries to grow in bed”处理生硬，未能完全自然地再现原文的讽刺和羞辱语气。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化特定表达如“好生养”和“床上种草莓”的翻译未能准确传达其文化内涵，前者丢失了生育能力的隐含意义，后者直译导致歧义，影响了文化意象的传递。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在上下文中基本连贯，但部分措辞如“obscure, humiliating remarks”和“whether to insert or not”未能充分体现原文的语境和情感强度，且结尾“也算了”的无奈语气未译出。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 297,
+    "total_tokens": 1047,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要意思，但将“变本加厉”弱化为“continued”，且“一日六餐的频率”直译生硬，部分隐晦性言论的翻译不够准确，如“好生养”译为“good health”丢失了生育能力的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循了源文的叙述顺序，但部分表达如“according to the frequency of six meals a day”和“what kind of strawberries to grow in bed”处理生硬，未能完全自然地再现原文的讽刺和羞辱语气。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化特定表达如“好生养”和“床上种草莓”的翻译未能准确传达其文化内涵，前者丢失了生育能力的隐含意义，后者直译导致歧义，影响了文化意象的传递。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在上下文中基本连贯，但部分措辞如“obscure, humiliating remarks”和“whether to insert or not”未能充分体现原文的语境和情感强度，且结尾“也算了”的无奈语气未译出。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要意思，但将“变本加厉”弱化为“continued”，且“一日六餐的频率”直译生硬，部分隐晦性言论的翻译不够准确，如“好生养”译为“good health”丢失了生育能力的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体遵循了源文的叙述顺序，但部分表达如“according to the frequency of six meals a day”和“what kind of strawberries to grow in bed”处理生硬，未能完全自然地再现原文的讽刺和羞辱语气。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化特定表达如“好生养”和“床上种草莓”的翻译未能准确传达其文化内涵，前者丢失了生育能力的隐含意义，后者直译导致歧义，影响了文化意象的传递。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在上下文中基本连贯，但部分措辞如“obscure, humiliating remarks”和“whether to insert or not”未能充分体现原文的语境和情感强度，且结尾“也算了”的无奈语气未译出。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00143624,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1176",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "22a2977e914fc9300ea3f8b0a7875132865875a02a843e92541138873af6a492"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3131a0ebbb5e96d89bb2049e2f8daf41e01a8e708ca4a92a3080ed4702d98068",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:30.617+00:00",
+  "response_received_utc": "2026-11-27T22:35:40.419+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:30.617+00:00",
+  "latency_seconds": 9.802,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:30.617+00:00",
+    "received_utc": "2026-11-27T22:35:40.419+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.802,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：癌症早期检查中医生未能及时识别全部肿瘤组织将导致癌细胞后续扩散；但'early examination of cancer'语序生硬，宜为'early cancer screening/examination'，且'can not see... in time'略显口语化，未完全体现'不能及时看清'的医学语境紧迫性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实地响应了源文的信息结构和逻辑链条（举例→条件→结果），主谓宾清晰，因果关系（if... then...）对应得当；仅'for example'位置稍显突兀，更自然的英文表达常将举例嵌入主句如'For instance, during early cancer screening...'。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文未引入任何中文特有文化概念，也未误植西方医学文化预设；'tumor tissue', 'cancer cells', 'spread'等术语符合国际医学英语通用表述，无文化不适或误导。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺失关键语境线索：源文'申俊飞说'是引述专家观点，应体现其专业身份（如'dr. Shen Junfei'或'expert Shen Junfei'），而当前仅作普通姓名直译；且'afterwards'过于笼统，未呼应源文'之后'所隐含的临床时间逻辑（如'if undetected, metastasis may occur later'更契合医学语境）。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818931,
+   "id": "chatcmpl-6b28855b-1756-946c-bbbe-997f2cd59044",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 383,
+    "prompt_tokens": 714,
+    "total_tokens": 1097
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：癌症早期检查中医生未能及时识别全部肿瘤组织将导致癌细胞后续扩散；但'early examination of cancer'语序生硬，宜为'early cancer screening/examination'，且'can not see... in time'略显口语化，未完全体现'不能及时看清'的医学语境紧迫性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实地响应了源文的信息结构和逻辑链条（举例→条件→结果），主谓宾清晰，因果关系（if... then...）对应得当；仅'for example'位置稍显突兀，更自然的英文表达常将举例嵌入主句如'For instance, during early cancer screening...'。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文未引入任何中文特有文化概念，也未误植西方医学文化预设；'tumor tissue', 'cancer cells', 'spread'等术语符合国际医学英语通用表述，无文化不适或误导。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺失关键语境线索：源文'申俊飞说'是引述专家观点，应体现其专业身份（如'dr. Shen Junfei'或'expert Shen Junfei'），而当前仅作普通姓名直译；且'afterwards'过于笼统，未呼应源文'之后'所隐含的临床时间逻辑（如'if undetected, metastasis may occur later'更契合医学语境）。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：癌症早期检查中医生未能及时识别全部肿瘤组织将导致癌细胞后续扩散；但'early examination of cancer'语序生硬，宜为'early cancer screening/examination'，且'can not see... in time'略显口语化，未完全体现'不能及时看清'的医学语境紧迫性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实地响应了源文的信息结构和逻辑链条（举例→条件→结果），主谓宾清晰，因果关系（if... then...）对应得当；仅'for example'位置稍显突兀，更自然的英文表达常将举例嵌入主句如'For instance, during early cancer screening...'。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文未引入任何中文特有文化概念，也未误植西方医学文化预设；'tumor tissue', 'cancer cells', 'spread'等术语符合国际医学英语通用表述，无文化不适或误导。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺失关键语境线索：源文'申俊飞说'是引述专家观点，应体现其专业身份（如'dr. Shen Junfei'或'expert Shen Junfei'），而当前仅作普通姓名直译；且'afterwards'过于笼统，未呼应源文'之后'所隐含的临床时间逻辑（如'if undetected, metastasis may occur later'更契合医学语境）。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013372,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

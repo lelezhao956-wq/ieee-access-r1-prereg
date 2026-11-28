@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1444",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "52e53df2ba68bf67c566d494fe0885fce4d78e723d60bee5563a3ea27985b4cf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f3badce213da92a18febba7c43f4cdb0298af5a5eb41ef20466ab149ea6ac49f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:46.477+00:00",
+  "response_received_utc": "2026-11-27T22:34:48.877+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:46.477+00:00",
+  "latency_seconds": 2.4,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:46.477+00:00",
+    "received_utc": "2026-11-27T22:34:48.877+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.4,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d0c2d048-a516-4bb1-94cb-3e5697dbb9d3",
+   "object": "chat.completion",
+   "created": 1795818886,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本直译但存在语义模糊：'检查井'译为'inspection well'虽可接受但专业领域更常用'manhole'；'井壁砖模块设备'译为'well wall brick module equipment'结构混乱，'井壁砖'实指'well wall brick'但'模块设备'的修饰关系不清，导致语义歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循直译策略，但未对专业术语进行优化处理，导致译文可读性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，译文采用直译，符合技术文本的跨文化表达规范，但未考虑目标文化中'manhole'等更通用的术语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配工业设备介绍背景，但术语选择不够专业（如'inspection well'），且句子结构冗长，缺乏必要的连接词，影响专业语境下的可读性。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 260,
+    "total_tokens": 813,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 553
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本直译但存在语义模糊：'检查井'译为'inspection well'虽可接受但专业领域更常用'manhole'；'井壁砖模块设备'译为'well wall brick module equipment'结构混乱，'井壁砖'实指'well wall brick'但'模块设备'的修饰关系不清，导致语义歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循直译策略，但未对专业术语进行优化处理，导致译文可读性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，译文采用直译，符合技术文本的跨文化表达规范，但未考虑目标文化中'manhole'等更通用的术语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配工业设备介绍背景，但术语选择不够专业（如'inspection well'），且句子结构冗长，缺乏必要的连接词，影响专业语境下的可读性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本直译但存在语义模糊：'检查井'译为'inspection well'虽可接受但专业领域更常用'manhole'；'井壁砖模块设备'译为'well wall brick module equipment'结构混乱，'井壁砖'实指'well wall brick'但'模块设备'的修饰关系不清，导致语义歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循直译策略，但未对专业术语进行优化处理，导致译文可读性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，译文采用直译，符合技术文本的跨文化表达规范，但未考虑目标文化中'manhole'等更通用的术语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配工业设备介绍背景，但术语选择不够专业（如'inspection well'），且句子结构冗长，缺乏必要的连接词，影响专业语境下的可读性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001593,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0654",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4ee2bb581fd33b5aaa0c8f31e73908a6a2af34047d4b25e8f123c24b7d21bfdd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "644efe72a90399a07ca233abc4af25bed359f3abbc355a8e7635b43ffc38b2c5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:30.882+00:00",
+  "response_received_utc": "2026-11-27T22:27:40.947+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:30.882+00:00",
+  "latency_seconds": 10.065,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:30.882+00:00",
+    "received_utc": "2026-11-27T22:27:40.947+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.065,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'Don't let anyone in'被错译为'离开时不要让任何人进入'，将时间状语'as they leave'错误绑定到前半句，导致逻辑矛盾；'pay attention to people as they leave (esp kids' hands)'被简化为'关注他们（尤其是孩子的手）'，丢失'离开时注意（人们）'的动作时序和监控意图，且'kids' hands'意指防止儿童携带违禁品离开，而非字面'孩子的手'，属关键语义遗漏与文化误读。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'as they leave'未被识别为时间状语从句，错误拆解为修饰前句的条件；'pay attention to people'译为'关注他们'模糊主语与动作指向；语法结构重组造成因果倒置，准确性与段落逻辑均崩溃。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'kids' hands'是安检场景中防范儿童被利用夹带物品的典型委婉/实操表达，直译'孩子的手'完全脱离目标文化（中文安防语境）中'注意儿童随身物品''检查儿童携带物'等规范表述，缺乏跨文化功能对等调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配安防或场馆管理的专业语境，缺少'禁止入内''离场检查''重点监护儿童'等符合中文公共安全管理规范的术语，语言风格松散随意，不符合专业指令所需的明确性、强制性与可操作性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818451,
+   "id": "chatcmpl-61969d1e-d88c-95e7-81c3-a535fd4b0ecb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 393,
+    "prompt_tokens": 710,
+    "total_tokens": 1103
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'Don't let anyone in'被错译为'离开时不要让任何人进入'，将时间状语'as they leave'错误绑定到前半句，导致逻辑矛盾；'pay attention to people as they leave (esp kids' hands)'被简化为'关注他们（尤其是孩子的手）'，丢失'离开时注意（人们）'的动作时序和监控意图，且'kids' hands'意指防止儿童携带违禁品离开，而非字面'孩子的手'，属关键语义遗漏与文化误读。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'as they leave'未被识别为时间状语从句，错误拆解为修饰前句的条件；'pay attention to people'译为'关注他们'模糊主语与动作指向；语法结构重组造成因果倒置，准确性与段落逻辑均崩溃。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'kids' hands'是安检场景中防范儿童被利用夹带物品的典型委婉/实操表达，直译'孩子的手'完全脱离目标文化（中文安防语境）中'注意儿童随身物品''检查儿童携带物'等规范表述，缺乏跨文化功能对等调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配安防或场馆管理的专业语境，缺少'禁止入内''离场检查''重点监护儿童'等符合中文公共安全管理规范的术语，语言风格松散随意，不符合专业指令所需的明确性、强制性与可操作性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'Don't let anyone in'被错译为'离开时不要让任何人进入'，将时间状语'as they leave'错误绑定到前半句，导致逻辑矛盾；'pay attention to people as they leave (esp kids' hands)'被简化为'关注他们（尤其是孩子的手）'，丢失'离开时注意（人们）'的动作时序和监控意图，且'kids' hands'意指防止儿童携带违禁品离开，而非字面'孩子的手'，属关键语义遗漏与文化误读。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'as they leave'未被识别为时间状语从句，错误拆解为修饰前句的条件；'pay attention to people'译为'关注他们'模糊主语与动作指向；语法结构重组造成因果倒置，准确性与段落逻辑均崩溃。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'kids' hands'是安检场景中防范儿童被利用夹带物品的典型委婉/实操表达，直译'孩子的手'完全脱离目标文化（中文安防语境）中'注意儿童随身物品''检查儿童携带物'等规范表述，缺乏跨文化功能对等调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配安防或场馆管理的专业语境，缺少'禁止入内''离场检查''重点监护儿童'等符合中文公共安全管理规范的术语，语言风格松散随意，不符合专业指令所需的明确性、强制性与可操作性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001354,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

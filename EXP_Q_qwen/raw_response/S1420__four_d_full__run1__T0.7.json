@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1420",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "721ba478df7e58af65accdd7e1e05d95d9ca1811090c2ee2c1b600cbe4c393be"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c720e3ebdb7651f4421faed57946f9950bc7edb427ef9796d72bd16a4556fd3e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:32.856+00:00",
+  "response_received_utc": "2026-11-27T21:52:45.260+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:32.856+00:00",
+  "latency_seconds": 12.404,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:32.856+00:00",
+    "received_utc": "2026-11-27T21:52:45.260+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.403,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'underwriting offline products' 错误地将‘承保’理解为动作主体（我）在执行承保，而源文实指为客户办理线下产品的投保手续；'saves...in premiums' 语法错误且语义扭曲，保费是客户支付的金额，‘节约保费’应译为 'pays 2000–3000 yuan less in annual premiums'；'Internet customers' 未体现中文‘互联网客户’特指通过互联网渠道获客的客户，易误解为使用互联网的普通客户。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘承保’被直译为 'underwriting'（保险业中专指保险公司风险评估与核保行为），但此处实为代理销售/协助投保，应译为 'enrolled in' 或 'facilitated enrollment for'；段落结构虽保留分句顺序，但语法主谓宾错位导致逻辑断裂（'I... underwriting...' 暗示主语执行承保，违背事实）；未按步骤分层处理语法、准确性与一致性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对中文保险营销语境中‘承保’的行业惯用含义进行本地化转换，英语母语读者会误认为说话人具备核保资质；'yuan/year' 符合目标文化单位规范，但未加注说明（如 'CNY'）或换算，削弱专业可信度；整体未适配英美保险消费者对‘savings’表述的敏感性（需明确是 compared to what?）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符保险专业语境：'underwriting' 是保险公司行为，非一线销售人员职能；'saves...in premiums' 违反英语保险文案惯例（标准表达为 'reduces annual premium costs by...' 或 'secures annual savings of...'）；未体现B2C营销文本应有的清晰责任归属（谁帮谁办什么、省了谁的钱），缺乏目标市场所需的透明度与合规暗示。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816353,
+   "id": "chatcmpl-0c654bc6-7053-9d52-89af-71efececa947",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 502,
+    "prompt_tokens": 741,
+    "total_tokens": 1243
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'underwriting offline products' 错误地将‘承保’理解为动作主体（我）在执行承保，而源文实指为客户办理线下产品的投保手续；'saves...in premiums' 语法错误且语义扭曲，保费是客户支付的金额，‘节约保费’应译为 'pays 2000–3000 yuan less in annual premiums'；'Internet customers' 未体现中文‘互联网客户’特指通过互联网渠道获客的客户，易误解为使用互联网的普通客户。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘承保’被直译为 'underwriting'（保险业中专指保险公司风险评估与核保行为），但此处实为代理销售/协助投保，应译为 'enrolled in' 或 'facilitated enrollment for'；段落结构虽保留分句顺序，但语法主谓宾错位导致逻辑断裂（'I... underwriting...' 暗示主语执行承保，违背事实）；未按步骤分层处理语法、准确性与一致性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对中文保险营销语境中‘承保’的行业惯用含义进行本地化转换，英语母语读者会误认为说话人具备核保资质；'yuan/year' 符合目标文化单位规范，但未加注说明（如 'CNY'）或换算，削弱专业可信度；整体未适配英美保险消费者对‘savings’表述的敏感性（需明确是 compared to what?）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符保险专业语境：'underwriting' 是保险公司行为，非一线销售人员职能；'saves...in premiums' 违反英语保险文案惯例（标准表达为 'reduces annual premium costs by...' 或 'secures annual savings of...'）；未体现B2C营销文本应有的清晰责任归属（谁帮谁办什么、省了谁的钱），缺乏目标市场所需的透明度与合规暗示。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'underwriting offline products' 错误地将‘承保’理解为动作主体（我）在执行承保，而源文实指为客户办理线下产品的投保手续；'saves...in premiums' 语法错误且语义扭曲，保费是客户支付的金额，‘节约保费’应译为 'pays 2000–3000 yuan less in annual premiums'；'Internet customers' 未体现中文‘互联网客户’特指通过互联网渠道获客的客户，易误解为使用互联网的普通客户。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘承保’被直译为 'underwriting'（保险业中专指保险公司风险评估与核保行为），但此处实为代理销售/协助投保，应译为 'enrolled in' 或 'facilitated enrollment for'；段落结构虽保留分句顺序，但语法主谓宾错位导致逻辑断裂（'I... underwriting...' 暗示主语执行承保，违背事实）；未按步骤分层处理语法、准确性与一致性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对中文保险营销语境中‘承保’的行业惯用含义进行本地化转换，英语母语读者会误认为说话人具备核保资质；'yuan/year' 符合目标文化单位规范，但未加注说明（如 'CNY'）或换算，削弱专业可信度；整体未适配英美保险消费者对‘savings’表述的敏感性（需明确是 compared to what?）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符保险专业语境：'underwriting' 是保险公司行为，非一线销售人员职能；'saves...in premiums' 违反英语保险文案惯例（标准表达为 'reduces annual premium costs by...' 或 'secures annual savings of...'）；未体现B2C营销文本应有的清晰责任归属（谁帮谁办什么、省了谁的钱），缺乏目标市场所需的透明度与合规暗示。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015968,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

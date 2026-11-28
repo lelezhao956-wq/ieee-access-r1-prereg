@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1143",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c222c040ba37fc3adfcc0070ca63b54370af4277f652a34cc1d1626116267a7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3fa1117ea9c648a06f40ef371a123342c870db2e434e1e573d165770d060dc0d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:01.123+00:00",
+  "response_received_utc": "2026-11-27T22:20:09.435+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:01.123+00:00",
+  "latency_seconds": 8.312,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:01.123+00:00",
+    "received_utc": "2026-11-27T22:20:09.435+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.312,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'几钟'（应为'几分钟'）误译为'few hours'，且'购买须知'被严重简化为'purchase'，丢失核心语义和语法结构，语义偏差极大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文的指令性语用功能（'请花……看看……'），'take a few hours to check'在时长、动作（check vs. read/review）和对象（purchase vs. purchase instructions）三方面均错误路由了原提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽'purchase instructions'是英语电商场景标准表达，但译文完全省略该文化适配术语，仅用单一名词'purchase'，导致信息层级缺失；不过指令语气（Please…）的文化对等基本保留。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在典型电商上下文中，'购买须知'指具体条款、限制、流程说明等，需明确传达其规范性与可操作性；译文'check the purchase'语义模糊，可能被误解为检查已购商品或支付状态，严重脱离实际使用语境。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818002,
+   "id": "chatcmpl-d0609480-dae3-9374-a292-a87991f6a9c9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 668,
+    "total_tokens": 976
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'几钟'（应为'几分钟'）误译为'few hours'，且'购买须知'被严重简化为'purchase'，丢失核心语义和语法结构，语义偏差极大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文的指令性语用功能（'请花……看看……'），'take a few hours to check'在时长、动作（check vs. read/review）和对象（purchase vs. purchase instructions）三方面均错误路由了原提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽'purchase instructions'是英语电商场景标准表达，但译文完全省略该文化适配术语，仅用单一名词'purchase'，导致信息层级缺失；不过指令语气（Please…）的文化对等基本保留。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在典型电商上下文中，'购买须知'指具体条款、限制、流程说明等，需明确传达其规范性与可操作性；译文'check the purchase'语义模糊，可能被误解为检查已购商品或支付状态，严重脱离实际使用语境。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'几钟'（应为'几分钟'）误译为'few hours'，且'购买须知'被严重简化为'purchase'，丢失核心语义和语法结构，语义偏差极大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文的指令性语用功能（'请花……看看……'），'take a few hours to check'在时长、动作（check vs. read/review）和对象（purchase vs. purchase instructions）三方面均错误路由了原提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽'purchase instructions'是英语电商场景标准表达，但译文完全省略该文化适配术语，仅用单一名词'purchase'，导致信息层级缺失；不过指令语气（Please…）的文化对等基本保留。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在典型电商上下文中，'购买须知'指具体条款、限制、流程说明等，需明确传达其规范性与可操作性；译文'check the purchase'语义模糊，可能被误解为检查已购商品或支付状态，严重脱离实际使用语境。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011504,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

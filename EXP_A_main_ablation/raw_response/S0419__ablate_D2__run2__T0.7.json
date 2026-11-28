@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0419",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1dd8a7dc018c573f83ac84c75ca78eef1a063e881b45e2ef6898f49cb93d59ff"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c4fdbf3b47694f198db3174261789118aa66c3843c42a40772079e58a8b24163",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:27.338+00:00",
+  "response_received_utc": "2026-11-27T22:18:29.635+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:27.338+00:00",
+  "latency_seconds": 2.296,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:27.338+00:00",
+    "received_utc": "2026-11-27T22:18:29.635+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.296,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "88d0d62c-cdc3-4e99-bb67-48659edccb3d",
+   "object": "chat.completion",
+   "created": 1795817907,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义偏差：'deliver a eulogy in De Klerk's honor' 译为'为德克勒克致悼词'，中文表达有歧义，易误解为'向德克勒克致悼词'，而实际是'在德克勒克的追悼会上致悼词'；'Protestant Groote Kerk' 译为'新教格罗特·凯尔克教堂'，音译处理尚可，但'Groote Kerk'是南非荷兰语，指荷兰归正会教堂，译为'新教'可能不够精确；整体无重大信息遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在提示中明确定义，但根据常见评估框架，可能涉及任务适配性；译文为新闻体，基本符合原文风格，但未对南非特定文化背景（如德克勒克的身份、教堂的历史意义）做任何补充说明。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'Groote Kerk' 音译为'格罗特·凯尔克教堂'并加注'新教'，部分传达了文化信息，但未说明其荷兰归正会背景及在南非历史中的意义；'eulogy'译为'悼词'符合中文文化，但'为德克勒克致悼词'的表述可能让中文读者误以为对象是活人，文化映射不够精准。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配新闻语境，但缺乏对德克勒克（南非前总统）及教堂背景的隐含信息补充，可能影响目标读者理解；'新教格罗特·凯尔克教堂'的表述在中文语境中略显生硬，但整体可接受。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 454,
+    "total_tokens": 1052,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 214
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义偏差：'deliver a eulogy in De Klerk's honor' 译为'为德克勒克致悼词'，中文表达有歧义，易误解为'向德克勒克致悼词'，而实际是'在德克勒克的追悼会上致悼词'；'Protestant Groote Kerk' 译为'新教格罗特·凯尔克教堂'，音译处理尚可，但'Groote Kerk'是南非荷兰语，指荷兰归正会教堂，译为'新教'可能不够精确；整体无重大信息遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在提示中明确定义，但根据常见评估框架，可能涉及任务适配性；译文为新闻体，基本符合原文风格，但未对南非特定文化背景（如德克勒克的身份、教堂的历史意义）做任何补充说明。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'Groote Kerk' 音译为'格罗特·凯尔克教堂'并加注'新教'，部分传达了文化信息，但未说明其荷兰归正会背景及在南非历史中的意义；'eulogy'译为'悼词'符合中文文化，但'为德克勒克致悼词'的表述可能让中文读者误以为对象是活人，文化映射不够精准。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配新闻语境，但缺乏对德克勒克（南非前总统）及教堂背景的隐含信息补充，可能影响目标读者理解；'新教格罗特·凯尔克教堂'的表述在中文语境中略显生硬，但整体可接受。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义偏差：'deliver a eulogy in De Klerk's honor' 译为'为德克勒克致悼词'，中文表达有歧义，易误解为'向德克勒克致悼词'，而实际是'在德克勒克的追悼会上致悼词'；'Protestant Groote Kerk' 译为'新教格罗特·凯尔克教堂'，音译处理尚可，但'Groote Kerk'是南非荷兰语，指荷兰归正会教堂，译为'新教'可能不够精确；整体无重大信息遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在提示中明确定义，但根据常见评估框架，可能涉及任务适配性；译文为新闻体，基本符合原文风格，但未对南非特定文化背景（如德克勒克的身份、教堂的历史意义）做任何补充说明。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'Groote Kerk' 音译为'格罗特·凯尔克教堂'并加注'新教'，部分传达了文化信息，但未说明其荷兰归正会背景及在南非历史中的意义；'eulogy'译为'悼词'符合中文文化，但'为德克勒克致悼词'的表述可能让中文读者误以为对象是活人，文化映射不够精准。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配新闻语境，但缺乏对德克勒克（南非前总统）及教堂背景的隐含信息补充，可能影响目标读者理解；'新教格罗特·凯尔克教堂'的表述在中文语境中略显生硬，但整体可接受。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00203768,
+ "api_key_env_var": "LLM_API_KEY"
+}

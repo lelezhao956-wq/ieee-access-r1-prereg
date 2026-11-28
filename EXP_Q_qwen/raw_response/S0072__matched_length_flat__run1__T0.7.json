@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0072",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4d1142faf68490e6f7c1a184e53344696e944d35c573d0b795dd8e46e2f26949"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "658cc316011e8419e9231199e3b523b3e4dfda8113c73f00d54cc00f435c1c8a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:55.306+00:00",
+  "response_received_utc": "2026-11-27T21:53:03.595+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:55.306+00:00",
+  "latency_seconds": 8.289,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:55.306+00:00",
+    "received_utc": "2026-11-27T21:53:03.595+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.289,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：原文强调华盛顿是‘在所有可计数事项上支持度最高的地方’，而译文误译为‘我们最支持的地方’，主谓关系颠倒，且完全遗漏‘outside the Texas area’的对比范围和‘all the things you might count’的具体语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别并准确传递原文的比较级逻辑（‘most support of all’）和限定范围（‘outside the Texas area’），将复杂量化支持度表述简化为模糊的情感倾向表达，导致信息路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Washington’作为美国首都/政治中心的文化指涉得以保留，但‘support’被泛化为无明确主体和对象的‘支持’，未映射出原文隐含的政治游说、政策响应或选民基础等制度性语境，文化内涵显著弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文语境，未体现‘all the things you might count’所暗示的数据驱动、多维度评估背景（如政策议题、立法投票、民意调查等），将具体治理语境抽象为无指向的主观表态。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816376,
+   "id": "chatcmpl-0d2f023a-11a0-9841-9954-35fa87e99a9d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 693,
+    "total_tokens": 1009
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：原文强调华盛顿是‘在所有可计数事项上支持度最高的地方’，而译文误译为‘我们最支持的地方’，主谓关系颠倒，且完全遗漏‘outside the Texas area’的对比范围和‘all the things you might count’的具体语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别并准确传递原文的比较级逻辑（‘most support of all’）和限定范围（‘outside the Texas area’），将复杂量化支持度表述简化为模糊的情感倾向表达，导致信息路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Washington’作为美国首都/政治中心的文化指涉得以保留，但‘support’被泛化为无明确主体和对象的‘支持’，未映射出原文隐含的政治游说、政策响应或选民基础等制度性语境，文化内涵显著弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文语境，未体现‘all the things you might count’所暗示的数据驱动、多维度评估背景（如政策议题、立法投票、民意调查等），将具体治理语境抽象为无指向的主观表态。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：原文强调华盛顿是‘在所有可计数事项上支持度最高的地方’，而译文误译为‘我们最支持的地方’，主谓关系颠倒，且完全遗漏‘outside the Texas area’的对比范围和‘all the things you might count’的具体语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别并准确传递原文的比较级逻辑（‘most support of all’）和限定范围（‘outside the Texas area’），将复杂量化支持度表述简化为模糊的情感倾向表达，导致信息路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Washington’作为美国首都/政治中心的文化指涉得以保留，但‘support’被泛化为无明确主体和对象的‘支持’，未映射出原文隐含的政治游说、政策响应或选民基础等制度性语境，文化内涵显著弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文语境，未体现‘all the things you might count’所暗示的数据驱动、多维度评估背景（如政策议题、立法投票、民意调查等），将具体治理语境抽象为无指向的主观表态。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011864,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

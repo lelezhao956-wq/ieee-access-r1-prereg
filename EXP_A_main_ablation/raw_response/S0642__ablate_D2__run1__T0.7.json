@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0642",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c9a7dbe64ae7c7885331ca74b8cddfd67413e45767a15181f5e738ab090d6ad8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ede1120b4b8d99e99f3e4e24f4601f63f2c601691d3627fd8f23da9d21796eea",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:02:18.091+00:00",
+  "response_received_utc": "2026-11-27T23:02:19.579+00:00",
+  "first_request_sent_utc": "2026-11-27T23:02:18.091+00:00",
+  "latency_seconds": 1.487,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:02:18.091+00:00",
+    "received_utc": "2026-11-27T23:02:19.579+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.487,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e48db655-a6e4-472e-9a55-bb9f3e17c5f7",
+   "object": "chat.completion",
+   "created": 1795820538,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"误译关键短语'returning'为'被退回'，应为'补货/重新上架'，导致语义错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循了评估维度，但未在输出中体现prompt_routing维度，结构不完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无文化习语，表达基本符合中文规范，但'这个东西'口语化稍显随意。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配零售库存语境，'returning'的行业含义（补货）被错误处理为退货。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 185,
+    "total_tokens": 733,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 548
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"误译关键短语'returning'为'被退回'，应为'补货/重新上架'，导致语义错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循了评估维度，但未在输出中体现prompt_routing维度，结构不完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无文化习语，表达基本符合中文规范，但'这个东西'口语化稍显随意。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配零售库存语境，'returning'的行业含义（补货）被错误处理为退货。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"误译关键短语'returning'为'被退回'，应为'补货/重新上架'，导致语义错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循了评估维度，但未在输出中体现prompt_routing维度，结构不完整。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无文化习语，表达基本符合中文规范，但'这个东西'口语化稍显随意。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配零售库存语境，'returning'的行业含义（补货）被错误处理为退货。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001288,
+ "api_key_env_var": "LLM_API_KEY"
+}

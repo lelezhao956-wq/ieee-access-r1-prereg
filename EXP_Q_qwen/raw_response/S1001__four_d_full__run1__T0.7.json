@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1001",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ba523bcf993be1c667030ea3f20b09d009ef18ef3d91969e1338e8e5e8298497"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3619bfadcd6b740f46fb85fd4fa2b4bbc111be19cbae77c28ef872f345f5fe9c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:36.562+00:00",
+  "response_received_utc": "2026-11-27T21:38:48.067+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:36.562+00:00",
+  "latency_seconds": 11.505,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:36.562+00:00",
+    "received_utc": "2026-11-27T21:38:48.067+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.505,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'孤峰状'译为'[Solid Peak]'完全失真（应为'single-peak'或'isolated peak'），'锯齿状'错译为'[Jawtooth]'（正确应为'sawtooth'），'断崖状'中'瞰 collectively'是无意义乱码（疑似OCR或输入错误），且'finished its “function”'弱化了原文'发挥完功能'的主动工具性含义；'冲向新战场'直译'rushes to new battlefields'过度军事化且未体现网络舆论场语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部译错（孤峰→Solid Peak、锯齿→Jawtooth、断崖→Cliff），语法结构混乱（如'瞰 collectively'无法解析），段落逻辑断裂，未按源文三重并列结构清晰呈现，且未做任何术语统一性检查或上下文校验。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视中文网络流行语的文化机制：'冲榜热搜'是微博/抖音特有行为，译为'improve the search'语义空泛；'功能'指舆情工具性价值，译作'function'丧失隐喻力；'战场'在中文语境中是修辞性说法，直译'battlefields'引发真实军事联想，违背目标文化对网络话语的惯常认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配社交媒体分析专业语境：'热搜榜单'应译为'hot search list'或'Weibo Hot Search List'以明确平台属性；'周期性加热'是行业黑话（指间歇性炒作），译为'periodical heating'缺乏领域准确性；全篇未提供任何背景注释，导致目标读者无法理解该分类模型的实践逻辑。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815517,
+   "id": "chatcmpl-06066d3e-071a-994e-8af0-ea2949f0e7f1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 461,
+    "prompt_tokens": 809,
+    "total_tokens": 1270
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'孤峰状'译为'[Solid Peak]'完全失真（应为'single-peak'或'isolated peak'），'锯齿状'错译为'[Jawtooth]'（正确应为'sawtooth'），'断崖状'中'瞰 collectively'是无意义乱码（疑似OCR或输入错误），且'finished its “function”'弱化了原文'发挥完功能'的主动工具性含义；'冲向新战场'直译'rushes to new battlefields'过度军事化且未体现网络舆论场语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部译错（孤峰→Solid Peak、锯齿→Jawtooth、断崖→Cliff），语法结构混乱（如'瞰 collectively'无法解析），段落逻辑断裂，未按源文三重并列结构清晰呈现，且未做任何术语统一性检查或上下文校验。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视中文网络流行语的文化机制：'冲榜热搜'是微博/抖音特有行为，译为'improve the search'语义空泛；'功能'指舆情工具性价值，译作'function'丧失隐喻力；'战场'在中文语境中是修辞性说法，直译'battlefields'引发真实军事联想，违背目标文化对网络话语的惯常认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配社交媒体分析专业语境：'热搜榜单'应译为'hot search list'或'Weibo Hot Search List'以明确平台属性；'周期性加热'是行业黑话（指间歇性炒作），译为'periodical heating'缺乏领域准确性；全篇未提供任何背景注释，导致目标读者无法理解该分类模型的实践逻辑。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'孤峰状'译为'[Solid Peak]'完全失真（应为'single-peak'或'isolated peak'），'锯齿状'错译为'[Jawtooth]'（正确应为'sawtooth'），'断崖状'中'瞰 collectively'是无意义乱码（疑似OCR或输入错误），且'finished its “function”'弱化了原文'发挥完功能'的主动工具性含义；'冲向新战场'直译'rushes to new battlefields'过度军事化且未体现网络舆论场语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部译错（孤峰→Solid Peak、锯齿→Jawtooth、断崖→Cliff），语法结构混乱（如'瞰 collectively'无法解析），段落逻辑断裂，未按源文三重并列结构清晰呈现，且未做任何术语统一性检查或上下文校验。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视中文网络流行语的文化机制：'冲榜热搜'是微博/抖音特有行为，译为'improve the search'语义空泛；'功能'指舆情工具性价值，译作'function'丧失隐喻力；'战场'在中文语境中是修辞性说法，直译'battlefields'引发真实军事联想，违背目标文化对网络话语的惯常认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配社交媒体分析专业语境：'热搜榜单'应译为'hot search list'或'Weibo Hot Search List'以明确平台属性；'周期性加热'是行业黑话（指间歇性炒作），译为'periodical heating'缺乏领域准确性；全篇未提供任何背景注释，导致目标读者无法理解该分类模型的实践逻辑。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015692,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1472",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caeea54da7564a4ecc1a72f0b353d6a8a4a362574c67f85eb0442d785cbdfb30"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "301f59f113d6d6c3e1c585f783d071807b651af6dbee244f22b5c6cb3ea4cd6c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:52.097+00:00",
+  "response_received_utc": "2026-11-27T22:40:54.872+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:52.097+00:00",
+  "latency_seconds": 2.775,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:52.097+00:00",
+    "received_utc": "2026-11-27T22:40:54.872+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.775,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "395961c7-c6a2-4863-99a6-b147af58c5a7",
+   "object": "chat.completion",
+   "created": 1795819252,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义归因和指代模糊问题：'which' 指代不清，可能误指 'Qatar' 或整个主句，导致逻辑关系不明确；源文隐含的团结要求与应对共同挑战之间的因果/目的关系在译文中未清晰体现。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如 '海湾阿拉伯国家' 译为 'Gulf Arab countries' 恰当，但 '化解分歧' 译为 'resolve their differences' 虽可接受，却未体现外交语境下的渐进性；语法结构上 'which' 引导的定语从句造成指代歧义，影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的外交语言风格，使用 'restore relations'、'interests'、'regional stability' 等标准表述，但未提供背景信息帮助读者理解海湾国家与卡塔尔断交危机的具体语境。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配专业领域的一般要求，但作为外交文本，其复杂逻辑关系（如团结要求的目的与应对挑战的因果）未清晰传达，且 'which' 的指代模糊降低了语境连贯性，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 345,
+    "total_tokens": 935,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 206
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义归因和指代模糊问题：'which' 指代不清，可能误指 'Qatar' 或整个主句，导致逻辑关系不明确；源文隐含的团结要求与应对共同挑战之间的因果/目的关系在译文中未清晰体现。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如 '海湾阿拉伯国家' 译为 'Gulf Arab countries' 恰当，但 '化解分歧' 译为 'resolve their differences' 虽可接受，却未体现外交语境下的渐进性；语法结构上 'which' 引导的定语从句造成指代歧义，影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的外交语言风格，使用 'restore relations'、'interests'、'regional stability' 等标准表述，但未提供背景信息帮助读者理解海湾国家与卡塔尔断交危机的具体语境。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配专业领域的一般要求，但作为外交文本，其复杂逻辑关系（如团结要求的目的与应对挑战的因果）未清晰传达，且 'which' 的指代模糊降低了语境连贯性，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义归因和指代模糊问题：'which' 指代不清，可能误指 'Qatar' 或整个主句，导致逻辑关系不明确；源文隐含的团结要求与应对共同挑战之间的因果/目的关系在译文中未清晰体现。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如 '海湾阿拉伯国家' 译为 'Gulf Arab countries' 恰当，但 '化解分歧' 译为 'resolve their differences' 虽可接受，却未体现外交语境下的渐进性；语法结构上 'which' 引导的定语从句造成指代歧义，影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的外交语言风格，使用 'restore relations'、'interests'、'regional stability' 等标准表述，但未提供背景信息帮助读者理解海湾国家与卡塔尔断交危机的具体语境。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配专业领域的一般要求，但作为外交文本，其复杂逻辑关系（如团结要求的目的与应对挑战的因果）未清晰传达，且 'which' 的指代模糊降低了语境连贯性，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159368,
+ "api_key_env_var": "LLM_API_KEY"
+}

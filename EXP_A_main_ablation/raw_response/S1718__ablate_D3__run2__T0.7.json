@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1718",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "290e298c93e155b9db8a78a7b5ad2e9076c0b7a71a7980ab1e36f3c8e83b13ac"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "21584d44e7113092b9664a2aa17006552dc408c539bb901bd9ddfc952ea0cc68",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:03.212+00:00",
+  "response_received_utc": "2026-11-27T22:20:04.584+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:03.212+00:00",
+  "latency_seconds": 1.372,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:03.212+00:00",
+    "received_utc": "2026-11-27T22:20:04.584+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.372,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ee5fc04e-5719-4962-9c8b-3c1f7bde0413",
+   "object": "chat.completion",
+   "created": 1795818003,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义损失和误译，如'爱家创酷'翻译生硬，'全家爱阅读'被误译为'Family Love Reading'，且'书香嘉年华'简化为'Book Carnival'丢失文化内涵。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语翻译不当，如'爱家创酷'和'全家爱阅读'的译法不准确，且未按错误类型系统反馈，段落结构虽清楚但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项处理不佳，'书香嘉年华'的文化意象丢失，'全家爱阅读'误译导致文化含义偏差，未提供足够背景信息帮助目标读者理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标文化语言风格，术语翻译生硬，复杂文化要素处理不一致，未满足专业领域语境要求。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 639,
+    "completion_tokens": 250,
+    "total_tokens": 889,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 383
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义损失和误译，如'爱家创酷'翻译生硬，'全家爱阅读'被误译为'Family Love Reading'，且'书香嘉年华'简化为'Book Carnival'丢失文化内涵。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语翻译不当，如'爱家创酷'和'全家爱阅读'的译法不准确，且未按错误类型系统反馈，段落结构虽清楚但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项处理不佳，'书香嘉年华'的文化意象丢失，'全家爱阅读'误译导致文化含义偏差，未提供足够背景信息帮助目标读者理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标文化语言风格，术语翻译生硬，复杂文化要素处理不一致，未满足专业领域语境要求。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义损失和误译，如'爱家创酷'翻译生硬，'全家爱阅读'被误译为'Family Love Reading'，且'书香嘉年华'简化为'Book Carnival'丢失文化内涵。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语翻译不当，如'爱家创酷'和'全家爱阅读'的译法不准确，且未按错误类型系统反馈，段落结构虽清楚但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项处理不佳，'书香嘉年华'的文化意象丢失，'全家爱阅读'误译导致文化含义偏差，未提供足够背景信息帮助目标读者理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标文化语言风格，术语翻译生硬，复杂文化要素处理不一致，未满足专业领域语境要求。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138812,
+ "api_key_env_var": "LLM_API_KEY"
+}

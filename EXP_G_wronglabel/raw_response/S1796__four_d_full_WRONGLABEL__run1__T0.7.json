@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1796",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "13174ebe84855930a47f4c2c0c20482ff680aa7bac1edd5fca7273f374bee0b0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9ded33c40c0ab856f580489aff613e1fa23de03e0c7f04edf1e81a161beb9842",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:36.552+00:00",
+  "response_received_utc": "2026-11-27T21:49:38.379+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:36.552+00:00",
+  "latency_seconds": 1.826,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:36.552+00:00",
+    "received_utc": "2026-11-27T21:49:38.379+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.826,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1643ad00-3384-4226-a004-9adf0de76ff9",
+   "object": "chat.completion",
+   "created": 1795816176,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文，译文为英文，但用户指定源文英语译文中文与实际相反，译文将“大概到了周期”误译为“about the cycle”丢失推测和周期临近含义，“莫名其妙”译为“for no reason”未传达莫名感，“月经”译为“menstruation”准确但整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“周期”应译为“period”或“menstrual cycle”而非“cycle”，“大概”的推测语气丢失，译文语法结构“If it's about the cycle”造成歧义，未能准确传达源文含义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“来月经”译为“have menstruation”在目标文化中可理解，但“莫名其妙”译为“for no reason”未完全体现中文口语中“unexpectedly”的意味，跨文化适应尚可但不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配医学/健康语境，“cycle”在英文中易被误解为其他周期，“about the cycle”表达不专业，缺乏足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 299,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 651
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文，译文为英文，但用户指定源文英语译文中文与实际相反，译文将“大概到了周期”误译为“about the cycle”丢失推测和周期临近含义，“莫名其妙”译为“for no reason”未传达莫名感，“月经”译为“menstruation”准确但整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“周期”应译为“period”或“menstrual cycle”而非“cycle”，“大概”的推测语气丢失，译文语法结构“If it's about the cycle”造成歧义，未能准确传达源文含义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“来月经”译为“have menstruation”在目标文化中可理解，但“莫名其妙”译为“for no reason”未完全体现中文口语中“unexpectedly”的意味，跨文化适应尚可但不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配医学/健康语境，“cycle”在英文中易被误解为其他周期，“about the cycle”表达不专业，缺乏足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文，译文为英文，但用户指定源文英语译文中文与实际相反，译文将“大概到了周期”误译为“about the cycle”丢失推测和周期临近含义，“莫名其妙”译为“for no reason”未传达莫名感，“月经”译为“menstruation”准确但整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“周期”应译为“period”或“menstrual cycle”而非“cycle”，“大概”的推测语气丢失，译文语法结构“If it's about the cycle”造成歧义，未能准确传达源文含义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“来月经”译为“have menstruation”在目标文化中可理解，但“莫名其妙”译为“for no reason”未完全体现中文口语中“unexpectedly”的意味，跨文化适应尚可但不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配医学/健康语境，“cycle”在英文中易被误解为其他周期，“about the cycle”表达不专业，缺乏足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001847,
+ "api_key_env_var": "LLM_API_KEY"
+}

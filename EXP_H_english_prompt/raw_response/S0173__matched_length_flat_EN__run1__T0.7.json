@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S0173",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "English",
+ "tgt_lang_label": "Chinese",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "531de54748f652f280f9ee855180773029d54dc5091da6b9ea04e53b84950660"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cdb8b51077467275dac61d1e02477d7e573ff7f343422e7a2d8dd1081123b1b4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:55.493+00:00",
+  "response_received_utc": "2026-11-27T23:03:57.382+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:55.493+00:00",
+  "latency_seconds": 1.889,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:55.493+00:00",
+    "received_utc": "2026-11-27T23:03:57.382+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.889,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "59f1fccd-9f2c-42e6-9d1d-c626e5cd9090",
+   "object": "chat.completion",
+   "created": 1795820635,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation splits the sentence awkwardly and omits the explicit 'approx. US$100' as the cost of shipping, leaving the amount as a disconnected fragment.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"The translation fails to route the meaning of 'approx. US$100' as the cost of shipping, instead producing a vague statement followed by a stray amount.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The translation uses '航运' for 'shipping' which is acceptable in Chinese, but the cultural mapping is not fully effective due to the fragmented sentence structure.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not maintain the contextual link between 'shipping alone' and the approximate cost, resulting in a loss of the intended meaning.\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 718,
+    "completion_tokens": 215,
+    "total_tokens": 933,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 718
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation splits the sentence awkwardly and omits the explicit 'approx. US$100' as the cost of shipping, leaving the amount as a disconnected fragment.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"The translation fails to route the meaning of 'approx. US$100' as the cost of shipping, instead producing a vague statement followed by a stray amount.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The translation uses '航运' for 'shipping' which is acceptable in Chinese, but the cultural mapping is not fully effective due to the fragmented sentence structure.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not maintain the contextual link between 'shipping alone' and the approximate cost, resulting in a loss of the intended meaning.\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation splits the sentence awkwardly and omits the explicit 'approx. US$100' as the cost of shipping, leaving the amount as a disconnected fragment.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"The translation fails to route the meaning of 'approx. US$100' as the cost of shipping, instead producing a vague statement followed by a stray amount.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The translation uses '航运' for 'shipping' which is acceptable in Chinese, but the cultural mapping is not fully effective due to the fragmented sentence structure.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not maintain the contextual link between 'shipping alone' and the approximate cost, resulting in a loss of the intended meaning.\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001578,
+ "api_key_env_var": "LLM_API_KEY"
+}

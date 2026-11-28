@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1170",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cc4acf4700bfef122f2709cbc76386fce58f1e8998d93cecb5978a85648c6ae3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8eb410c7f49f69302e3ae8ebf3bde891c1e354b21636bee72b8486c7cfe48c31",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:09.618+00:00",
+  "response_received_utc": "2026-11-27T22:01:17.630+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:09.618+00:00",
+  "latency_seconds": 8.012,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:09.618+00:00",
+    "received_utc": "2026-11-27T22:01:17.630+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.012,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文丢失了关键信息‘下单才5分钟’的时间逻辑关系和惊讶语气，‘怎么会已完成’被过度简化为‘why is it done?’，未体现反问、质疑和时间矛盾的核心语义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本承接了源文的疑问句式和焦点（完成状态与极短时间的冲突），虽简化但意图可识别，符合常见用户质疑类prompt的响应路径。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘Five minutes, why is it done?’虽不完全地道，但在电商/客服语境下属于可理解的自然口语化表达，符合目标语使用者对异常订单状态的即时质询习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离了原始语境——这是一条用户对订单状态异常（过快完成）的震惊质问，需隐含‘订单流程尚未合理推进’的预设；而‘why is it done?’缺乏对‘order completion’这一具体事件的指称，语境锚点模糊。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816870,
+   "id": "chatcmpl-51f01fdc-3210-9c0b-83f6-b9b5a645da06",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 666,
+    "total_tokens": 949
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文丢失了关键信息‘下单才5分钟’的时间逻辑关系和惊讶语气，‘怎么会已完成’被过度简化为‘why is it done?’，未体现反问、质疑和时间矛盾的核心语义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本承接了源文的疑问句式和焦点（完成状态与极短时间的冲突），虽简化但意图可识别，符合常见用户质疑类prompt的响应路径。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘Five minutes, why is it done?’虽不完全地道，但在电商/客服语境下属于可理解的自然口语化表达，符合目标语使用者对异常订单状态的即时质询习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离了原始语境——这是一条用户对订单状态异常（过快完成）的震惊质问，需隐含‘订单流程尚未合理推进’的预设；而‘why is it done?’缺乏对‘order completion’这一具体事件的指称，语境锚点模糊。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文丢失了关键信息‘下单才5分钟’的时间逻辑关系和惊讶语气，‘怎么会已完成’被过度简化为‘why is it done?’，未体现反问、质疑和时间矛盾的核心语义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本承接了源文的疑问句式和焦点（完成状态与极短时间的冲突），虽简化但意图可识别，符合常见用户质疑类prompt的响应路径。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘Five minutes, why is it done?’虽不完全地道，但在电商/客服语境下属于可理解的自然口语化表达，符合目标语使用者对异常订单状态的即时质询习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离了原始语境——这是一条用户对订单状态异常（过快完成）的震惊质问，需隐含‘订单流程尚未合理推进’的预设；而‘why is it done?’缺乏对‘order completion’这一具体事件的指称，语境锚点模糊。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010988,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

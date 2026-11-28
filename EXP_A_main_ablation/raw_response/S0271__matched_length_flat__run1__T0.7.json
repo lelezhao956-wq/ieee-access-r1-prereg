@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0271",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b8b54219cb7a7da8167a4142a5b0e6c4db3830881efd8e69acffde76909dba88"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4c71f96daba027b6f673b8f4cd822e74438c55acf56ec6577e20b2984abceb72",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:11.128+00:00",
+  "response_received_utc": "2026-11-27T21:42:12.953+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:11.128+00:00",
+  "latency_seconds": 1.825,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:11.128+00:00",
+    "received_utc": "2026-11-27T21:42:12.953+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.825,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c88e845a-246c-4e55-80d4-debabd6b5577",
+   "object": "chat.completion",
+   "created": 1795815731,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'那又怎样'误译为'那怎么办'，导致语义偏差，但基本传达了'没有听说有人被刺伤'的部分意思。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是反问句，译文处理为疑问句，语气和意图传达有误，但尚可理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化专有项，译文基本可理解，但表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确传达源文的语境含义，反问语气丢失，影响整体理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 180,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'那又怎样'误译为'那怎么办'，导致语义偏差，但基本传达了'没有听说有人被刺伤'的部分意思。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是反问句，译文处理为疑问句，语气和意图传达有误，但尚可理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化专有项，译文基本可理解，但表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确传达源文的语境含义，反问语气丢失，影响整体理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'那又怎样'误译为'那怎么办'，导致语义偏差，但基本传达了'没有听说有人被刺伤'的部分意思。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是反问句，译文处理为疑问句，语气和意图传达有误，但尚可理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化专有项，译文基本可理解，但表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确传达源文的语境含义，反问语气丢失，影响整体理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00098068,
+ "api_key_env_var": "LLM_API_KEY"
+}

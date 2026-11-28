@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1479",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "88f0e72ad7d367c7f8744c27b591935b9bab0f9486835a3dbb2b1f88aae6db0f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1234d8dabaa632688580f9da417db29cf2ca27b21d1a1b2e351aa89b4f3dcad1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:02.269+00:00",
+  "response_received_utc": "2026-11-27T22:22:12.596+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:02.269+00:00",
+  "latency_seconds": 10.327,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:02.269+00:00",
+    "received_utc": "2026-11-27T22:22:12.596+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.327,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘送错了’的归责含义（非单纯‘by mistake’，而是配送方失误），且‘Booked a package’不符合英语惯用表达（应为‘ordered a套餐’或‘ordered a meal plan/package deal’），‘got...delivered by mistake’语法别扭且弱化责任主体，未准确传达‘有2样东西送错了’这一明确投诉语义\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘套餐’译为‘package’属泛化误译（餐饮/外卖场景下更常译为‘meal set’‘set meal’或‘subscription plan’ depending on context）；‘送错了’处理为‘delivered by mistake’属动词短语误配，未体现‘wrong items were sent/delivered’的被动责任结构；语法上主谓逻辑松散，整体句式缺乏投诉语境所需的清晰主语和责任指向\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语母语者投诉高频表达（如‘I received the wrong items’），但‘by mistake’属中性文化适配表达，未引入目标文化禁忌或误解，符合英语服务场景基本礼貌规范，仅在语用强度上略显弱化\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配典型外卖/电商投诉语境（应使用‘I ordered a set meal and received two incorrect items’以匹配平台客服系统识别惯例），缺少隐含语境线索（如‘from the restaurant’或‘in my order’），导致信息锚定模糊，影响自动化处理或人工响应效率\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818123,
+   "id": "chatcmpl-c6a4cada-bba4-97e0-ba8f-e4afd95fb927",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 701,
+    "total_tokens": 1099
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘送错了’的归责含义（非单纯‘by mistake’，而是配送方失误），且‘Booked a package’不符合英语惯用表达（应为‘ordered a套餐’或‘ordered a meal plan/package deal’），‘got...delivered by mistake’语法别扭且弱化责任主体，未准确传达‘有2样东西送错了’这一明确投诉语义\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘套餐’译为‘package’属泛化误译（餐饮/外卖场景下更常译为‘meal set’‘set meal’或‘subscription plan’ depending on context）；‘送错了’处理为‘delivered by mistake’属动词短语误配，未体现‘wrong items were sent/delivered’的被动责任结构；语法上主谓逻辑松散，整体句式缺乏投诉语境所需的清晰主语和责任指向\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语母语者投诉高频表达（如‘I received the wrong items’），但‘by mistake’属中性文化适配表达，未引入目标文化禁忌或误解，符合英语服务场景基本礼貌规范，仅在语用强度上略显弱化\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配典型外卖/电商投诉语境（应使用‘I ordered a set meal and received two incorrect items’以匹配平台客服系统识别惯例），缺少隐含语境线索（如‘from the restaurant’或‘in my order’），导致信息锚定模糊，影响自动化处理或人工响应效率\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘送错了’的归责含义（非单纯‘by mistake’，而是配送方失误），且‘Booked a package’不符合英语惯用表达（应为‘ordered a套餐’或‘ordered a meal plan/package deal’），‘got...delivered by mistake’语法别扭且弱化责任主体，未准确传达‘有2样东西送错了’这一明确投诉语义\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘套餐’译为‘package’属泛化误译（餐饮/外卖场景下更常译为‘meal set’‘set meal’或‘subscription plan’ depending on context）；‘送错了’处理为‘delivered by mistake’属动词短语误配，未体现‘wrong items were sent/delivered’的被动责任结构；语法上主谓逻辑松散，整体句式缺乏投诉语境所需的清晰主语和责任指向\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语母语者投诉高频表达（如‘I received the wrong items’），但‘by mistake’属中性文化适配表达，未引入目标文化禁忌或误解，符合英语服务场景基本礼貌规范，仅在语用强度上略显弱化\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配典型外卖/电商投诉语境（应使用‘I ordered a set meal and received two incorrect items’以匹配平台客服系统识别惯例），缺少隐含语境线索（如‘from the restaurant’或‘in my order’），导致信息锚定模糊，影响自动化处理或人工响应效率\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013568,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

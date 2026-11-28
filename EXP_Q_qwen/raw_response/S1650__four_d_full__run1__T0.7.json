@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1650",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8240504bb6faae1c1237ee7962bf4cb52481074e00187d21b4bdb9b8b1e2a260"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bb8b9b6d1c3ee013c4d3ee07180071a0552bf4e0780b20402f8882d2d70ec56a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:01.386+00:00",
+  "response_received_utc": "2026-11-27T22:30:16.279+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:01.386+00:00",
+  "latency_seconds": 14.893,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:01.386+00:00",
+    "received_utc": "2026-11-27T22:30:16.279+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.893,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'威权专制倾向'被简化为'authoritarian tendencies'，弱化了源文的批判强度；'有人怀疑……并非为了民主而是为了地缘政治目的组织了这次峰会'被误译为'to organize this summit'作目的状语，逻辑主语错置，造成‘拜登政府为地缘政治目的而组织峰会’的歧义，实则源文强调‘峰会的真实动机被质疑非民主而是地缘政治’，动词不定式结构错误导致语义归因失准；'波兰'领导人属误植（波兰是欧盟民主国家，无公认威权倾向，源文若真指波兰则属事实错误，但更可能是译者未核查而照搬）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘威权专制倾向’译为‘authoritarian tendencies’虽字面可通，但未体现中文语境中‘威权专制’作为固定政治批评术语的贬义强度；句式拆分生硬，将因果/质疑关系降级为并列陈述，削弱论证逻辑；段落结构保留原文三句形式但未重构英语因果链，导致第二、三句衔接断裂；语法上存在悬垂结构（'to organize this summit'无明确逻辑主语）和冠词缺失（'the conference'应为'the Summit'以专有名词化）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对‘民主峰会’（Summit for Democracy）这一美国官方倡议名称进行文化专有化处理（应大写并加定冠词或注释），将‘菲律宾、波兰和巴西’并列暗示同等威权性，严重违背目标文化（美英主流舆论）对波兰民主地位的共识，构成文化失实；‘地缘政治目的’直译为'geopolitical purposes'未体现中文语境下该短语隐含的负面操纵意味，缺乏英语政治话语中常用修饰如'geopolitical maneuvering'或'strategic containment'等语用补偿\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配国际政治报道的专业语境：未使用‘Summit for Democracy’标准名称，未区分‘authoritarian-leaning leaders’（学界常用表述）与模糊的‘leaders with authoritarian tendencies’；将‘拜登政府’译为‘the Biden administration’虽正确，但未在首次出现时补充‘U.S.’限定，易与他国行政机构混淆；全段缺乏必要背景锚定（如峰会时间、主办方），不符合英文新闻体对事实清晰性的要求\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818602,
+   "id": "chatcmpl-6d051ba6-d0c5-9bc7-89db-a7e6d5fa77af",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 613,
+    "prompt_tokens": 806,
+    "total_tokens": 1419
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'威权专制倾向'被简化为'authoritarian tendencies'，弱化了源文的批判强度；'有人怀疑……并非为了民主而是为了地缘政治目的组织了这次峰会'被误译为'to organize this summit'作目的状语，逻辑主语错置，造成‘拜登政府为地缘政治目的而组织峰会’的歧义，实则源文强调‘峰会的真实动机被质疑非民主而是地缘政治’，动词不定式结构错误导致语义归因失准；'波兰'领导人属误植（波兰是欧盟民主国家，无公认威权倾向，源文若真指波兰则属事实错误，但更可能是译者未核查而照搬）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘威权专制倾向’译为‘authoritarian tendencies’虽字面可通，但未体现中文语境中‘威权专制’作为固定政治批评术语的贬义强度；句式拆分生硬，将因果/质疑关系降级为并列陈述，削弱论证逻辑；段落结构保留原文三句形式但未重构英语因果链，导致第二、三句衔接断裂；语法上存在悬垂结构（'to organize this summit'无明确逻辑主语）和冠词缺失（'the conference'应为'the Summit'以专有名词化）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对‘民主峰会’（Summit for Democracy）这一美国官方倡议名称进行文化专有化处理（应大写并加定冠词或注释），将‘菲律宾、波兰和巴西’并列暗示同等威权性，严重违背目标文化（美英主流舆论）对波兰民主地位的共识，构成文化失实；‘地缘政治目的’直译为'geopolitical purposes'未体现中文语境下该短语隐含的负面操纵意味，缺乏英语政治话语中常用修饰如'geopolitical maneuvering'或'strategic containment'等语用补偿\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配国际政治报道的专业语境：未使用‘Summit for Democracy’标准名称，未区分‘authoritarian-leaning leaders’（学界常用表述）与模糊的‘leaders with authoritarian tendencies’；将‘拜登政府’译为‘the Biden administration’虽正确，但未在首次出现时补充‘U.S.’限定，易与他国行政机构混淆；全段缺乏必要背景锚定（如峰会时间、主办方），不符合英文新闻体对事实清晰性的要求\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'威权专制倾向'被简化为'authoritarian tendencies'，弱化了源文的批判强度；'有人怀疑……并非为了民主而是为了地缘政治目的组织了这次峰会'被误译为'to organize this summit'作目的状语，逻辑主语错置，造成‘拜登政府为地缘政治目的而组织峰会’的歧义，实则源文强调‘峰会的真实动机被质疑非民主而是地缘政治’，动词不定式结构错误导致语义归因失准；'波兰'领导人属误植（波兰是欧盟民主国家，无公认威权倾向，源文若真指波兰则属事实错误，但更可能是译者未核查而照搬）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如‘威权专制倾向’译为‘authoritarian tendencies’虽字面可通，但未体现中文语境中‘威权专制’作为固定政治批评术语的贬义强度；句式拆分生硬，将因果/质疑关系降级为并列陈述，削弱论证逻辑；段落结构保留原文三句形式但未重构英语因果链，导致第二、三句衔接断裂；语法上存在悬垂结构（'to organize this summit'无明确逻辑主语）和冠词缺失（'the conference'应为'the Summit'以专有名词化）\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对‘民主峰会’（Summit for Democracy）这一美国官方倡议名称进行文化专有化处理（应大写并加定冠词或注释），将‘菲律宾、波兰和巴西’并列暗示同等威权性，严重违背目标文化（美英主流舆论）对波兰民主地位的共识，构成文化失实；‘地缘政治目的’直译为'geopolitical purposes'未体现中文语境下该短语隐含的负面操纵意味，缺乏英语政治话语中常用修饰如'geopolitical maneuvering'或'strategic containment'等语用补偿\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配国际政治报道的专业语境：未使用‘Summit for Democracy’标准名称，未区分‘authoritarian-leaning leaders’（学界常用表述）与模糊的‘leaders with authoritarian tendencies’；将‘拜登政府’译为‘the Biden administration’虽正确，但未在首次出现时补充‘U.S.’限定，易与他国行政机构混淆；全段缺乏必要背景锚定（如峰会时间、主办方），不符合英文新闻体对事实清晰性的要求\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018708,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

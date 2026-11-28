@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0271",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b8b54219cb7a7da8167a4142a5b0e6c4db3830881efd8e69acffde76909dba88"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4c71f96daba027b6f673b8f4cd822e74438c55acf56ec6577e20b2984abceb72",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:23.044+00:00",
+  "response_received_utc": "2026-11-27T21:36:31.041+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:23.044+00:00",
+  "latency_seconds": 7.997,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:23.044+00:00",
+    "received_utc": "2026-11-27T21:36:31.041+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.997,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将反语性疑问句‘so what?’直译为‘那怎么办？’，丢失了原文的冷漠、质疑甚至嘲讽语气，语义重心偏移；‘don’t hear of’译为‘没有听说’基本准确，但整体未能传达原句的修辞意图和逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实反映了源文的句法结构和信息单元（条件从句+主句），未添加或遗漏成分，句式对应清晰，符合指令式翻译的基本路由要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中‘so what?’作为固定反语表达承载强烈态度，中文缺乏直接对等惯用语；‘那怎么办？’在中文里倾向表达焦虑或求助，与原文的淡漠/不屑文化内涵严重错配，未作适应性转述或注释。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文可被理解为独立疑问句，但脱离原文可能所在的批判性语境（如对媒体选择性报道的质疑），未能激活中文读者对‘刻意忽略暴力事件’这一隐含立场的认知锚点。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815384,
+   "id": "chatcmpl-eb1e0d90-6e87-9c21-a2f2-63c92bf186a8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 673,
+    "total_tokens": 974
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将反语性疑问句‘so what?’直译为‘那怎么办？’，丢失了原文的冷漠、质疑甚至嘲讽语气，语义重心偏移；‘don’t hear of’译为‘没有听说’基本准确，但整体未能传达原句的修辞意图和逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实反映了源文的句法结构和信息单元（条件从句+主句），未添加或遗漏成分，句式对应清晰，符合指令式翻译的基本路由要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中‘so what?’作为固定反语表达承载强烈态度，中文缺乏直接对等惯用语；‘那怎么办？’在中文里倾向表达焦虑或求助，与原文的淡漠/不屑文化内涵严重错配，未作适应性转述或注释。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文可被理解为独立疑问句，但脱离原文可能所在的批判性语境（如对媒体选择性报道的质疑），未能激活中文读者对‘刻意忽略暴力事件’这一隐含立场的认知锚点。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将反语性疑问句‘so what?’直译为‘那怎么办？’，丢失了原文的冷漠、质疑甚至嘲讽语气，语义重心偏移；‘don’t hear of’译为‘没有听说’基本准确，但整体未能传达原句的修辞意图和逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实反映了源文的句法结构和信息单元（条件从句+主句），未添加或遗漏成分，句式对应清晰，符合指令式翻译的基本路由要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中‘so what?’作为固定反语表达承载强烈态度，中文缺乏直接对等惯用语；‘那怎么办？’在中文里倾向表达焦虑或求助，与原文的淡漠/不屑文化内涵严重错配，未作适应性转述或注释。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文可被理解为独立疑问句，但脱离原文可能所在的批判性语境（如对媒体选择性报道的质疑），未能激活中文读者对‘刻意忽略暴力事件’这一隐含立场的认知锚点。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011404,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

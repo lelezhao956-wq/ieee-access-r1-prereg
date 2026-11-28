@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1519",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "36e85638915cbf66d3e3b204996858f29bb7a77b41d1141cbe94787a6ff1f5dd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a4bf12fdeb7f7a87c17cee25280aff01886897ed75aaf0d8bbe2c2a4ea87c3fd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:25.365+00:00",
+  "response_received_utc": "2026-11-27T21:57:27.702+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:25.365+00:00",
+  "latency_seconds": 2.337,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:25.365+00:00",
+    "received_utc": "2026-11-27T21:57:27.702+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.337,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b313c260-4a6f-4253-b499-4bc686cac6d2",
+   "object": "chat.completion",
+   "created": 1795816645,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了核心意思，但将“姐妹们”直译为“sisters”在英语中可能被理解为有血缘关系的姐妹，而非女性朋友间的亲切称呼，造成语义偏差；且“let's try”添加了源文没有的号召语气。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及专业术语或领域知识，但“sisters”和“let's try”的处理可能误导读者对源文语境的理解，适配性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“姐妹们”直译为“sisters”未考虑英语文化中该词通常指血缘姐妹，而非女性朋友间的称呼，跨文化适应不当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文语言风格偏口语化，基本适配原文的非正式语境，但“sisters”的直译可能让英语读者感到不自然，且未提供足够的文化背景信息帮助理解。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 270,
+    "total_tokens": 812,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 542
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了核心意思，但将“姐妹们”直译为“sisters”在英语中可能被理解为有血缘关系的姐妹，而非女性朋友间的亲切称呼，造成语义偏差；且“let's try”添加了源文没有的号召语气。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及专业术语或领域知识，但“sisters”和“let's try”的处理可能误导读者对源文语境的理解，适配性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“姐妹们”直译为“sisters”未考虑英语文化中该词通常指血缘姐妹，而非女性朋友间的称呼，跨文化适应不当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文语言风格偏口语化，基本适配原文的非正式语境，但“sisters”的直译可能让英语读者感到不自然，且未提供足够的文化背景信息帮助理解。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了核心意思，但将“姐妹们”直译为“sisters”在英语中可能被理解为有血缘关系的姐妹，而非女性朋友间的亲切称呼，造成语义偏差；且“let's try”添加了源文没有的号召语气。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及专业术语或领域知识，但“sisters”和“let's try”的处理可能误导读者对源文语境的理解，适配性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“姐妹们”直译为“sisters”未考虑英语文化中该词通常指血缘姐妹，而非女性朋友间的称呼，跨文化适应不当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文语言风格偏口语化，基本适配原文的非正式语境，但“sisters”的直译可能让英语读者感到不自然，且未提供足够的文化背景信息帮助理解。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001622,
+ "api_key_env_var": "LLM_API_KEY"
+}

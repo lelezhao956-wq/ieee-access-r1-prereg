@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0441",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7b70ec67d8bd1b2e1f6aa4ae5acccbd5f35db3e88fd63160888fdbde48e61401"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e61e0ae2e40f6ca894a5a56a6fdd5aa27e61f1e3785e58b5d1fc2accc2b7a8fe",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:15.979+00:00",
+  "response_received_utc": "2026-11-27T22:04:17.359+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:15.979+00:00",
+  "latency_seconds": 1.38,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:15.979+00:00",
+    "received_utc": "2026-11-27T22:04:17.359+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.38,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "914b5ecd-e70b-40de-a230-65c1b3379eaa",
+   "object": "chat.completion",
+   "created": 1795817056,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“约为100美元”错误断句为“约为。100美元”，导致语义割裂和标点误用，但核心信息“运费约100美元”基本可推断。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“Shipping”译为“运费”恰当，但译文句法结构错误造成语义传达不准确，且未按步骤体现完整评估过程。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"本地化表达“美元”符合目标文化习惯，但标点使用不符合中文规范，影响可读性。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配一般商务语境，但断句错误破坏了专业文本的清晰度和一致性。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 224,
+    "total_tokens": 762,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 154
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“约为100美元”错误断句为“约为。100美元”，导致语义割裂和标点误用，但核心信息“运费约100美元”基本可推断。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“Shipping”译为“运费”恰当，但译文句法结构错误造成语义传达不准确，且未按步骤体现完整评估过程。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"本地化表达“美元”符合目标文化习惯，但标点使用不符合中文规范，影响可读性。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配一般商务语境，但断句错误破坏了专业文本的清晰度和一致性。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“约为100美元”错误断句为“约为。100美元”，导致语义割裂和标点误用，但核心信息“运费约100美元”基本可推断。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“Shipping”译为“运费”恰当，但译文句法结构错误造成语义传达不准确，且未按步骤体现完整评估过程。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"本地化表达“美元”符合目标文化习惯，但标点使用不符合中文规范，影响可读性。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配一般商务语境，但断句错误破坏了专业文本的清晰度和一致性。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00105768,
+ "api_key_env_var": "LLM_API_KEY"
+}

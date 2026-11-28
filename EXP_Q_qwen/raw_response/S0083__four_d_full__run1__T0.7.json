@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0083",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "02219cb0f9b9cad4a5a827bb7ed67256e041104d558cf00f93fbc343dfa4e242"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c53a09050e264834fab1939cbc6a967355030f548f8623d78eeea959c616cb43",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:41.591+00:00",
+  "response_received_utc": "2026-11-27T22:19:51.227+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:41.591+00:00",
+  "latency_seconds": 9.637,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:41.591+00:00",
+    "received_utc": "2026-11-27T22:19:51.227+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.637,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在明显误译：'so that we can make things right!' 被直译为‘以便我们可以做正确的事情！’，严重偏离源文习语义（意为‘及时补救/妥善解决’），且‘负面/中立的反馈’虽字面准确但未体现电商语境下‘差评/中评’的常规表述；无实质性语义遗漏，但关键短语归因失当。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘unsatisfied with your purchase’（译为‘对您的购买不满意’）处理恰当；整体含义基本准确，结构清晰对应源文逻辑链；仅在习语转换环节出现阶段性偏差，语法层面无错误但语用适配不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未完成文化映射：‘make things right’是典型英语服务承诺习语，中文应译为‘为您妥善解决’或‘及时补救’，而非字面直译；‘负面/中立的反馈’不符合中文电商场景惯用语（应为‘差评/中评’），缺乏对目标文化消费者心理与平台语境的适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配电商客服文本类型，但语言风格偏书面生硬（如‘由于任何原因’冗余，‘做正确的事情’不合中文服务话术规范），未体现中文用户期待的礼貌、简洁、积极导向的售后沟通语境。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817982,
+   "id": "chatcmpl-fbc2fbae-10d3-9450-8ed7-117e14779f56",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 375,
+    "prompt_tokens": 737,
+    "total_tokens": 1112
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在明显误译：'so that we can make things right!' 被直译为‘以便我们可以做正确的事情！’，严重偏离源文习语义（意为‘及时补救/妥善解决’），且‘负面/中立的反馈’虽字面准确但未体现电商语境下‘差评/中评’的常规表述；无实质性语义遗漏，但关键短语归因失当。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘unsatisfied with your purchase’（译为‘对您的购买不满意’）处理恰当；整体含义基本准确，结构清晰对应源文逻辑链；仅在习语转换环节出现阶段性偏差，语法层面无错误但语用适配不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未完成文化映射：‘make things right’是典型英语服务承诺习语，中文应译为‘为您妥善解决’或‘及时补救’，而非字面直译；‘负面/中立的反馈’不符合中文电商场景惯用语（应为‘差评/中评’），缺乏对目标文化消费者心理与平台语境的适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配电商客服文本类型，但语言风格偏书面生硬（如‘由于任何原因’冗余，‘做正确的事情’不合中文服务话术规范），未体现中文用户期待的礼貌、简洁、积极导向的售后沟通语境。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在明显误译：'so that we can make things right!' 被直译为‘以便我们可以做正确的事情！’，严重偏离源文习语义（意为‘及时补救/妥善解决’），且‘负面/中立的反馈’虽字面准确但未体现电商语境下‘差评/中评’的常规表述；无实质性语义遗漏，但关键短语归因失当。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘unsatisfied with your purchase’（译为‘对您的购买不满意’）处理恰当；整体含义基本准确，结构清晰对应源文逻辑链；仅在习语转换环节出现阶段性偏差，语法层面无错误但语用适配不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未完成文化映射：‘make things right’是典型英语服务承诺习语，中文应译为‘为您妥善解决’或‘及时补救’，而非字面直译；‘负面/中立的反馈’不符合中文电商场景惯用语（应为‘差评/中评’），缺乏对目标文化消费者心理与平台语境的适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配电商客服文本类型，但语言风格偏书面生硬（如‘由于任何原因’冗余，‘做正确的事情’不合中文服务话术规范），未体现中文用户期待的礼貌、简洁、积极导向的售后沟通语境。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013396,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

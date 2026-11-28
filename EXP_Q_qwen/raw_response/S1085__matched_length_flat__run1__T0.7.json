@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1085",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f9fef5df62e621fb306c9710c939e5093477bf65a40d6ad40747585741acb2f1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7b06c007dd305e1f07247334935d4192677004ad92df31e18e9cc989f6a2536b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:06.986+00:00",
+  "response_received_utc": "2026-11-27T22:04:16.908+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:06.986+00:00",
+  "latency_seconds": 9.921,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:06.986+00:00",
+    "received_utc": "2026-11-27T22:04:16.908+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.921,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，如'都是泪'直译为'are tears'丧失情感隐喻；'后期给你算各种费用'被误译为'I will calculate all kinds of expenses for you later'，暗示主动行为而非被动被收费，且主语混乱（原文是装修公司后期向客户收费，译文变成'我'来算费）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的投诉语境与劝诫功能，未能将口语化、情绪化表达（如'不想一一说了都是泪'）转化为英语中自然的抱怨句式（e.g., 'it’s too painful to list them all'），导致话语意图路由失败\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文特有的集体经验表达（'我朋友...也是...'）和消极共识修辞（用他人遭遇强化警示），直译'because my friend asked them to decorate the house'缺乏英语消费者评论中常用的可信锚点表达（如'a friend of mine had the same experience'）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离家装投诉的真实语境：'推卸责任'译为'shirking responsibility'虽字面可接受，但未体现装修行业常见的'扯皮''踢皮球'等具象化行为；'质量不好'译为'not good quality'过于笼统，未呼应中文语境下对工艺、材料、验收等具体维度的隐含批评\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817047,
+   "id": "chatcmpl-1308768d-e770-9955-a83e-cc10a208e8fd",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 366,
+    "prompt_tokens": 744,
+    "total_tokens": 1110
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，如'都是泪'直译为'are tears'丧失情感隐喻；'后期给你算各种费用'被误译为'I will calculate all kinds of expenses for you later'，暗示主动行为而非被动被收费，且主语混乱（原文是装修公司后期向客户收费，译文变成'我'来算费）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的投诉语境与劝诫功能，未能将口语化、情绪化表达（如'不想一一说了都是泪'）转化为英语中自然的抱怨句式（e.g., 'it’s too painful to list them all'），导致话语意图路由失败\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文特有的集体经验表达（'我朋友...也是...'）和消极共识修辞（用他人遭遇强化警示），直译'because my friend asked them to decorate the house'缺乏英语消费者评论中常用的可信锚点表达（如'a friend of mine had the same experience'）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离家装投诉的真实语境：'推卸责任'译为'shirking responsibility'虽字面可接受，但未体现装修行业常见的'扯皮''踢皮球'等具象化行为；'质量不好'译为'not good quality'过于笼统，未呼应中文语境下对工艺、材料、验收等具体维度的隐含批评\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意，如'都是泪'直译为'are tears'丧失情感隐喻；'后期给你算各种费用'被误译为'I will calculate all kinds of expenses for you later'，暗示主动行为而非被动被收费，且主语混乱（原文是装修公司后期向客户收费，译文变成'我'来算费）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的投诉语境与劝诫功能，未能将口语化、情绪化表达（如'不想一一说了都是泪'）转化为英语中自然的抱怨句式（e.g., 'it’s too painful to list them all'），导致话语意图路由失败\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文特有的集体经验表达（'我朋友...也是...'）和消极共识修辞（用他人遭遇强化警示），直译'because my friend asked them to decorate the house'缺乏英语消费者评论中常用的可信锚点表达（如'a friend of mine had the same experience'）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离家装投诉的真实语境：'推卸责任'译为'shirking responsibility'虽字面可接受，但未体现装修行业常见的'扯皮''踢皮球'等具象化行为；'质量不好'译为'not good quality'过于笼统，未呼应中文语境下对工艺、材料、验收等具体维度的隐含批评\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013272,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

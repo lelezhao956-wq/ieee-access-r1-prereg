@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0355",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "821d3b64344e8fe6e1f54dcf57e23d0cd02d9f70bb2b1d6d3574135691346a28"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "278c3f5daef313a927dbd49015594b69c6f9a296758b14f8bf02b87f67f11080",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:56.150+00:00",
+  "response_received_utc": "2026-11-27T22:18:05.725+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:56.150+00:00",
+  "latency_seconds": 9.575,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:56.150+00:00",
+    "received_utc": "2026-11-27T22:18:05.725+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.575,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文所有语义成分，包括礼貌层级（'Please kindly'→'请'）、条件让步关系（'if...however if...'→'如果……但是如果……'）、祈愿语气（'may I wish you...'→'我希望您……'）及重复致谢（'thank you again'→'再次感谢您'），无遗漏、误译或歧义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语如'fill this in'（准确译为'填写此表'，隐含宾语合理补全）、'have a moment'（译为'有时间'符合中文惯用表达）、'wonderful day'（'愉快的一天'自然得体）均恰当；语法结构清晰对应源文逻辑层次，准确性与段落一致性俱佳。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用中文公务/商务信函典型礼貌范式：前置请求+柔性让步+积极祝福+叠加重谢，完全契合目标文化对尊重、委婉与温度的表达规范，未生硬直译西方句式，亦无文化冲突或不适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"适配通用办公场景（如问卷邀请），语言风格中性正式又不失亲和，符合中文行政/客服文本惯例；未引入冗余背景信息，但通过'此表'明确指代，上下文锚定精准，满足日常专业沟通语境要求。\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817877,
+   "id": "chatcmpl-cb000f2a-d5bc-94f4-a7ba-755b0119fa18",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 371,
+    "prompt_tokens": 732,
+    "total_tokens": 1103
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文所有语义成分，包括礼貌层级（'Please kindly'→'请'）、条件让步关系（'if...however if...'→'如果……但是如果……'）、祈愿语气（'may I wish you...'→'我希望您……'）及重复致谢（'thank you again'→'再次感谢您'），无遗漏、误译或歧义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语如'fill this in'（准确译为'填写此表'，隐含宾语合理补全）、'have a moment'（译为'有时间'符合中文惯用表达）、'wonderful day'（'愉快的一天'自然得体）均恰当；语法结构清晰对应源文逻辑层次，准确性与段落一致性俱佳。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用中文公务/商务信函典型礼貌范式：前置请求+柔性让步+积极祝福+叠加重谢，完全契合目标文化对尊重、委婉与温度的表达规范，未生硬直译西方句式，亦无文化冲突或不适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"适配通用办公场景（如问卷邀请），语言风格中性正式又不失亲和，符合中文行政/客服文本惯例；未引入冗余背景信息，但通过'此表'明确指代，上下文锚定精准，满足日常专业沟通语境要求。\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文所有语义成分，包括礼貌层级（'Please kindly'→'请'）、条件让步关系（'if...however if...'→'如果……但是如果……'）、祈愿语气（'may I wish you...'→'我希望您……'）及重复致谢（'thank you again'→'再次感谢您'），无遗漏、误译或歧义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语如'fill this in'（准确译为'填写此表'，隐含宾语合理补全）、'have a moment'（译为'有时间'符合中文惯用表达）、'wonderful day'（'愉快的一天'自然得体）均恰当；语法结构清晰对应源文逻辑层次，准确性与段落一致性俱佳。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用中文公务/商务信函典型礼貌范式：前置请求+柔性让步+积极祝福+叠加重谢，完全契合目标文化对尊重、委婉与温度的表达规范，未生硬直译西方句式，亦无文化冲突或不适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"适配通用办公场景（如问卷邀请），语言风格中性正式又不失亲和，符合中文行政/客服文本惯例；未引入冗余背景信息，但通过'此表'明确指代，上下文锚定精准，满足日常专业沟通语境要求。\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013276,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

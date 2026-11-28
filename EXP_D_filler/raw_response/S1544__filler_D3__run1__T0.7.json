@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1544",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0bbad33b5618e0a2787e2b08e148190e1fe3aeebc54b65266d6b4ecff6e5654f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b9f0b8d8558b27f44948188209eeea1c457d0b35f61ee5d6b9fff8d93dd4b52b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:49.155+00:00",
+  "response_received_utc": "2026-11-27T22:29:51.950+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:49.155+00:00",
+  "latency_seconds": 2.795,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:49.155+00:00",
+    "received_utc": "2026-11-27T22:29:51.950+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.795,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8dead756-b964-40b7-9184-611c2aa14442",
+   "object": "chat.completion",
+   "created": 1795818589,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文的'同事的订单'指的是同事所处理或所属的订单，译文使用'My colleague's order'将其重新解释为同事本人下的订单，改变了所属关系；同时'已经送完了'暗示同事已完成配送任务，而'has been delivered'仅表示订单已被送达，丢失了'完成'这一动作主体信息。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'译为'order'基本恰当，但'送完了'的完成体与动作归属在译文中未准确传达，且'My colleague's order'的物主结构造成归属歧义，属于语义丢失与结构歧义叠加的问题。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体句意方向可理解，但中文'同事的订单已经送完了'在配送工作场景中通常指同事负责的订单已配送完毕，译文未体现这一工作语境下的归属关系，文化/语境映射不够到位。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般日常英语表达，但在配送或工作场景中，'My colleague's order'易被理解为同事个人下的订单，未能准确锚定源文'同事负责的订单已配送完成'这一任务背景。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 633,
+    "completion_tokens": 306,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 249
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文的'同事的订单'指的是同事所处理或所属的订单，译文使用'My colleague's order'将其重新解释为同事本人下的订单，改变了所属关系；同时'已经送完了'暗示同事已完成配送任务，而'has been delivered'仅表示订单已被送达，丢失了'完成'这一动作主体信息。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'译为'order'基本恰当，但'送完了'的完成体与动作归属在译文中未准确传达，且'My colleague's order'的物主结构造成归属歧义，属于语义丢失与结构歧义叠加的问题。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体句意方向可理解，但中文'同事的订单已经送完了'在配送工作场景中通常指同事负责的订单已配送完毕，译文未体现这一工作语境下的归属关系，文化/语境映射不够到位。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般日常英语表达，但在配送或工作场景中，'My colleague's order'易被理解为同事个人下的订单，未能准确锚定源文'同事负责的订单已配送完成'这一任务背景。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文的'同事的订单'指的是同事所处理或所属的订单，译文使用'My colleague's order'将其重新解释为同事本人下的订单，改变了所属关系；同时'已经送完了'暗示同事已完成配送任务，而'has been delivered'仅表示订单已被送达，丢失了'完成'这一动作主体信息。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'译为'order'基本恰当，但'送完了'的完成体与动作归属在译文中未准确传达，且'My colleague's order'的物主结构造成归属歧义，属于语义丢失与结构歧义叠加的问题。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体句意方向可理解，但中文'同事的订单已经送完了'在配送工作场景中通常指同事负责的订单已配送完毕，译文未体现这一工作语境下的归属关系，文化/语境映射不够到位。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般日常英语表达，但在配送或工作场景中，'My colleague's order'易被理解为同事个人下的订单，未能准确锚定源文'同事负责的订单已配送完成'这一任务背景。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00148068,
+ "api_key_env_var": "LLM_API_KEY"
+}

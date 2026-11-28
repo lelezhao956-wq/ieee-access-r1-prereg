@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0364",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7a04b08c952eace16ef89c607c61ce8057379ce9439056d082d39d009b087088"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9f74534378155644cff13fd0340eadb4cafeebd52bb9480b401954fdff43ff87",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:51.876+00:00",
+  "response_received_utc": "2026-11-27T23:09:54.769+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:51.876+00:00",
+  "latency_seconds": 2.894,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:51.876+00:00",
+    "received_utc": "2026-11-27T23:09:54.769+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.894,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0e1b1ac7-7237-4974-b0d7-fbf0ea1d5e23",
+   "object": "chat.completion",
+   "created": 1795820992,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文'prior to the time it is infected'处理为'在您的设备被病毒感染之前'，但'安装并激活'的主语缺失，且'it'指代设备被译为'您的设备'，导致语法结构造成语义歧义：中文读者可能误以为'Norton订阅'是'安装并激活'的宾语而非主语，源文信息'在设备上安装并激活'的'在设备上'被遗漏。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'Norton subscription'译为'Norton订阅'基本恰当，但'installed and activated on your device'译文中'在您的设备上'这一位置状语丢失，造成准确性错误；语法上中文主语'Norton订阅'与谓语'安装并激活'搭配不当，易生歧义；整体反馈：准确性有误译和语义丢失，需修正。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无文化习语，'Norton'作为品牌名保留，符合目标文化对软件订阅的认知，表达规范基本可接受，但中文搭配习惯上'订阅...安装并激活'略生硬。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读整体，译文传达了'设备感染病毒前需安装激活Norton订阅'的大意，但遗漏'在设备上'且主谓搭配歧义，影响精确性。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 351,
+    "total_tokens": 1003,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 396
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文'prior to the time it is infected'处理为'在您的设备被病毒感染之前'，但'安装并激活'的主语缺失，且'it'指代设备被译为'您的设备'，导致语法结构造成语义歧义：中文读者可能误以为'Norton订阅'是'安装并激活'的宾语而非主语，源文信息'在设备上安装并激活'的'在设备上'被遗漏。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'Norton subscription'译为'Norton订阅'基本恰当，但'installed and activated on your device'译文中'在您的设备上'这一位置状语丢失，造成准确性错误；语法上中文主语'Norton订阅'与谓语'安装并激活'搭配不当，易生歧义；整体反馈：准确性有误译和语义丢失，需修正。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无文化习语，'Norton'作为品牌名保留，符合目标文化对软件订阅的认知，表达规范基本可接受，但中文搭配习惯上'订阅...安装并激活'略生硬。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读整体，译文传达了'设备感染病毒前需安装激活Norton订阅'的大意，但遗漏'在设备上'且主谓搭配歧义，影响精确性。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文'prior to the time it is infected'处理为'在您的设备被病毒感染之前'，但'安装并激活'的主语缺失，且'it'指代设备被译为'您的设备'，导致语法结构造成语义歧义：中文读者可能误以为'Norton订阅'是'安装并激活'的宾语而非主语，源文信息'在设备上安装并激活'的'在设备上'被遗漏。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'Norton subscription'译为'Norton订阅'基本恰当，但'installed and activated on your device'译文中'在您的设备上'这一位置状语丢失，造成准确性错误；语法上中文主语'Norton订阅'与谓语'安装并激活'搭配不当，易生歧义；整体反馈：准确性有误译和语义丢失，需修正。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无文化习语，'Norton'作为品牌名保留，符合目标文化对软件订阅的认知，表达规范基本可接受，但中文搭配习惯上'订阅...安装并激活'略生硬。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读整体，译文传达了'设备感染病毒前需安装激活Norton订阅'的大意，但遗漏'在设备上'且主谓搭配歧义，影响精确性。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00180512,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1604",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8ad0b891741e50e3fbc2929aafca8ed83b3d3ed1c78fb9304ff1d2cf8443906d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7cc3fd0c9f2c20f29926f870a8dcab3fbf6229b48571b36407dc8adc9f9205cf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:46.745+00:00",
+  "response_received_utc": "2026-11-27T22:05:49.415+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:46.745+00:00",
+  "latency_seconds": 2.671,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:46.745+00:00",
+    "received_utc": "2026-11-27T22:05:49.415+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.671,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f162efbe-f901-40dc-a3ad-07a7e4ad897b",
+   "object": "chat.completion",
+   "created": 1795817146,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误和遗漏：'opened' 误译'开放的'，'of opened land routes...' 结构错误导致修饰关系混乱，'various provinces (municipalities and municipalities directly under the central government)' 重复且遗漏'自治区'，'with specific ranges determined...' 逻辑主语错误，整体未能准确传达源文信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在评估维度中明确列出，但基于整体任务要求，译文基本遵循了翻译任务，但存在明显错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对中国行政区划术语（如'旗'、'盟'、'自治区'）的翻译处理不当，'banners'、'alliances' 可能造成目标读者困惑，且译文未考虑目标文化背景做出恰当调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域（疫情防控政策）的术语和表达上不够准确，如'口岸城市'的翻译不够专业，且句子结构复杂导致语境锚定不清。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 283,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 523
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误和遗漏：'opened' 误译'开放的'，'of opened land routes...' 结构错误导致修饰关系混乱，'various provinces (municipalities and municipalities directly under the central government)' 重复且遗漏'自治区'，'with specific ranges determined...' 逻辑主语错误，整体未能准确传达源文信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在评估维度中明确列出，但基于整体任务要求，译文基本遵循了翻译任务，但存在明显错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对中国行政区划术语（如'旗'、'盟'、'自治区'）的翻译处理不当，'banners'、'alliances' 可能造成目标读者困惑，且译文未考虑目标文化背景做出恰当调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域（疫情防控政策）的术语和表达上不够准确，如'口岸城市'的翻译不够专业，且句子结构复杂导致语境锚定不清。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误和遗漏：'opened' 误译'开放的'，'of opened land routes...' 结构错误导致修饰关系混乱，'various provinces (municipalities and municipalities directly under the central government)' 重复且遗漏'自治区'，'with specific ranges determined...' 逻辑主语错误，整体未能准确传达源文信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在评估维度中明确列出，但基于整体任务要求，译文基本遵循了翻译任务，但存在明显错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"对中国行政区划术语（如'旗'、'盟'、'自治区'）的翻译处理不当，'banners'、'alliances' 可能造成目标读者困惑，且译文未考虑目标文化背景做出恰当调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域（疫情防控政策）的术语和表达上不够准确，如'口岸城市'的翻译不够专业，且句子结构复杂导致语境锚定不清。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00165756,
+ "api_key_env_var": "LLM_API_KEY"
+}

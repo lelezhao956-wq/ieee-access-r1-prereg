@@ -1,0 +1,104 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0684",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b673571ba3f6e4d20fe9bc348ef4197f6929108a34ce34caae2803671455c279"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "90ab99648d717c814de7fe9347b4adf39af4e9965d108c0a5379322faa579de5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:16.756+00:00",
+  "response_received_utc": "2026-11-27T21:59:18.825+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:16.756+00:00",
+  "latency_seconds": 2.07,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:16.756+00:00",
+    "received_utc": "2026-11-27T21:59:18.825+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.07,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e477133e-8dd8-4726-bb7d-3849e405b72e",
+   "object": "chat.completion",
+   "created": 1795816756,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了'else'（其他）和'please'（礼貌语气），且'Is there anything'被译为'有什么需要'，将一般疑问句变为特指问句，语义有偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键成分'anything else'未恰当译为'其他什么'，'please'的礼貌语气缺失，整体准确传达不足。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达自然流畅，符合日常服务场景的本地语言风格，但礼貌程度略低于源文。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配日常对话场景，但未保留源文的礼貌客套语气，在服务语境中可能显得不够周到。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 200,
+    "total_tokens": 736,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了'else'（其他）和'please'（礼貌语气），且'Is there anything'被译为'有什么需要'，将一般疑问句变为特指问句，语义有偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键成分'anything else'未恰当译为'其他什么'，'please'的礼貌语气缺失，整体准确传达不足。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达自然流畅，符合日常服务场景的本地语言风格，但礼貌程度略低于源文。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配日常对话场景，但未保留源文的礼貌客套语气，在服务语境中可能显得不够周到。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了'else'（其他）和'please'（礼貌语气），且'Is there anything'被译为'有什么需要'，将一般疑问句变为特指问句，语义有偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键成分'anything else'未恰当译为'其他什么'，'please'的礼貌语气缺失，整体准确传达不足。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达自然流畅，符合日常服务场景的本地语言风格，但礼貌程度略低于源文。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配日常对话场景，但未保留源文的礼貌客套语气，在服务语境中可能显得不够周到。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00095968,
+ "api_key_env_var": "LLM_API_KEY"
+}

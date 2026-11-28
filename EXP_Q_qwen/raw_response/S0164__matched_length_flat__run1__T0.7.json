@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0164",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "af13d8b9661562fde56d069456b70b913fccba79e43d50908d73e71faf2cd0ce"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0a7b9504ef818974512132ea405ae619c0da472e87de608bc70da140bc939ba5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:39.887+00:00",
+  "response_received_utc": "2026-11-27T21:59:49.875+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:39.887+00:00",
+  "latency_seconds": 9.988,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:39.887+00:00",
+    "received_utc": "2026-11-27T21:59:49.875+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.988,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘Upon ordering it is to the lead time quoted’直译为‘订购时,它是报价的交货时间’，语义严重错误：原文意为‘下单后，交货期以所报交货期为准’或‘交货期按所报时间执行’，而译文语法混乱、逻辑不清，‘它是...’缺乏主语指代，且‘报价的交货时间’歧义（是‘被报价的交货时间’还是‘为报价而设的交货时间’？）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别源句的商务合同/订单语境下常见表达‘Upon ordering, it is subject to the lead time quoted’的固定逻辑结构，错误将介词短语‘to the lead time quoted’处理为表语补足语，导致核心谓词关系（be subject to）完全丢失，功能意图传达失败\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文商务语境中‘交货期以所报为准’或‘按报价交货期执行’是标准表达，译文虽生硬但未引入文化禁忌或不恰当隐喻，仅因语言能力不足导致术语本地化失效，未产生文化冒犯或严重错位\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离采购/供应链典型语境，未能锚定‘lead time’在此处特指供应商承诺的生产与交付周期，也未体现‘upon ordering’所蕴含的条款生效条件，导致读者无法判断该陈述是承诺、约束还是说明性备注\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816780,
+   "id": "chatcmpl-f74b9547-1ec1-960e-9b76-34b3febf4d85",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 393,
+    "prompt_tokens": 669,
+    "total_tokens": 1062
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘Upon ordering it is to the lead time quoted’直译为‘订购时,它是报价的交货时间’，语义严重错误：原文意为‘下单后，交货期以所报交货期为准’或‘交货期按所报时间执行’，而译文语法混乱、逻辑不清，‘它是...’缺乏主语指代，且‘报价的交货时间’歧义（是‘被报价的交货时间’还是‘为报价而设的交货时间’？）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别源句的商务合同/订单语境下常见表达‘Upon ordering, it is subject to the lead time quoted’的固定逻辑结构，错误将介词短语‘to the lead time quoted’处理为表语补足语，导致核心谓词关系（be subject to）完全丢失，功能意图传达失败\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文商务语境中‘交货期以所报为准’或‘按报价交货期执行’是标准表达，译文虽生硬但未引入文化禁忌或不恰当隐喻，仅因语言能力不足导致术语本地化失效，未产生文化冒犯或严重错位\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离采购/供应链典型语境，未能锚定‘lead time’在此处特指供应商承诺的生产与交付周期，也未体现‘upon ordering’所蕴含的条款生效条件，导致读者无法判断该陈述是承诺、约束还是说明性备注\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘Upon ordering it is to the lead time quoted’直译为‘订购时,它是报价的交货时间’，语义严重错误：原文意为‘下单后，交货期以所报交货期为准’或‘交货期按所报时间执行’，而译文语法混乱、逻辑不清，‘它是...’缺乏主语指代，且‘报价的交货时间’歧义（是‘被报价的交货时间’还是‘为报价而设的交货时间’？）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别源句的商务合同/订单语境下常见表达‘Upon ordering, it is subject to the lead time quoted’的固定逻辑结构，错误将介词短语‘to the lead time quoted’处理为表语补足语，导致核心谓词关系（be subject to）完全丢失，功能意图传达失败\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文商务语境中‘交货期以所报为准’或‘按报价交货期执行’是标准表达，译文虽生硬但未引入文化禁忌或不恰当隐喻，仅因语言能力不足导致术语本地化失效，未产生文化冒犯或严重错位\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离采购/供应链典型语境，未能锚定‘lead time’在此处特指供应商承诺的生产与交付周期，也未体现‘upon ordering’所蕴含的条款生效条件，导致读者无法判断该陈述是承诺、约束还是说明性备注\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013212,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

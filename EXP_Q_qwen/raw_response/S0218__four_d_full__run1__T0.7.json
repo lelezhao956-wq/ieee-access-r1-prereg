@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0218",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c98cbc77c8214638a6914bf5588e9cc9f0b67295b6b5427f5c112e99ff5b0073"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3f807c79f9e1d85de47b813f3126d3498a8a0c69203905bae40bf8bb78553812",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:28:46.326+00:00",
+  "response_received_utc": "2026-11-27T21:28:56.399+00:00",
+  "first_request_sent_utc": "2026-11-27T21:28:46.326+00:00",
+  "latency_seconds": 10.073,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:28:46.326+00:00",
+    "received_utc": "2026-11-27T21:28:56.399+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.073,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘you're through to #NAME#’中隐含的电话接通/转接完成的语义，‘您已经通过#NAME#’表意模糊，易误解为‘已通过某项考核或流程’，未准确传达呼叫被成功接入某位客服人员的核心含义；‘#NAME#’作为占位符未加说明，可能引发理解障碍。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘Good Afternoon’‘thank you for getting in contact with us’译法恰当；整体含义基本准确，但‘you're through to #NAME#’存在误译；语法结构无错误，但语义实现层级未达最优；段落结构清晰，符合原句三段式礼貌开场逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘下午好’符合中文电话服务场景的正式问候规范；‘感谢您今天与我们联系’是本地化得体表达；虽无直接文化习语，但译文规避了英文直译腔（如‘你已连接至#NAME#’），采用目标文化接受的服务话术风格，体现了对中文客服语境的文化适应。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配客服电话应答场景，但未体现行业惯例——标准中文客服应说‘您已接入[姓名/工号]为您服务’或‘请稍候，正在为您转接至[姓名]’，当前译文缺乏服务动作明确性及专业感，未能满足呼叫中心领域对清晰性、可操作性和用户心理安抚的语境要求。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814927,
+   "id": "chatcmpl-db4c1536-9d3b-9d65-ad23-4385a4b8a8e8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 396,
+    "prompt_tokens": 715,
+    "total_tokens": 1111
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘you're through to #NAME#’中隐含的电话接通/转接完成的语义，‘您已经通过#NAME#’表意模糊，易误解为‘已通过某项考核或流程’，未准确传达呼叫被成功接入某位客服人员的核心含义；‘#NAME#’作为占位符未加说明，可能引发理解障碍。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘Good Afternoon’‘thank you for getting in contact with us’译法恰当；整体含义基本准确，但‘you're through to #NAME#’存在误译；语法结构无错误，但语义实现层级未达最优；段落结构清晰，符合原句三段式礼貌开场逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘下午好’符合中文电话服务场景的正式问候规范；‘感谢您今天与我们联系’是本地化得体表达；虽无直接文化习语，但译文规避了英文直译腔（如‘你已连接至#NAME#’），采用目标文化接受的服务话术风格，体现了对中文客服语境的文化适应。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配客服电话应答场景，但未体现行业惯例——标准中文客服应说‘您已接入[姓名/工号]为您服务’或‘请稍候，正在为您转接至[姓名]’，当前译文缺乏服务动作明确性及专业感，未能满足呼叫中心领域对清晰性、可操作性和用户心理安抚的语境要求。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘you're through to #NAME#’中隐含的电话接通/转接完成的语义，‘您已经通过#NAME#’表意模糊，易误解为‘已通过某项考核或流程’，未准确传达呼叫被成功接入某位客服人员的核心含义；‘#NAME#’作为占位符未加说明，可能引发理解障碍。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘Good Afternoon’‘thank you for getting in contact with us’译法恰当；整体含义基本准确，但‘you're through to #NAME#’存在误译；语法结构无错误，但语义实现层级未达最优；段落结构清晰，符合原句三段式礼貌开场逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘下午好’符合中文电话服务场景的正式问候规范；‘感谢您今天与我们联系’是本地化得体表达；虽无直接文化习语，但译文规避了英文直译腔（如‘你已连接至#NAME#’），采用目标文化接受的服务话术风格，体现了对中文客服语境的文化适应。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配客服电话应答场景，但未体现行业惯例——标准中文客服应说‘您已接入[姓名/工号]为您服务’或‘请稍候，正在为您转接至[姓名]’，当前译文缺乏服务动作明确性及专业感，未能满足呼叫中心领域对清晰性、可操作性和用户心理安抚的语境要求。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001364,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

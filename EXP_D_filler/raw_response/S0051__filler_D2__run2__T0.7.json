@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0051",
+ "condition": "filler_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7b7268074b6a2f20651dc643fce4dc446b56c64594f1a2fc824fc5fb4855922e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bf9d059788668a4c9b1512d932b24728a90689065be8a1b108e1fd6d6db7494e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:46:14.087+00:00",
+  "response_received_utc": "2026-11-27T22:46:15.831+00:00",
+  "first_request_sent_utc": "2026-11-27T22:46:14.087+00:00",
+  "latency_seconds": 1.744,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:46:14.087+00:00",
+    "received_utc": "2026-11-27T22:46:15.831+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.744,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4bdb2939-a6d8-4830-8e63-26f064451e98",
+   "object": "chat.completion",
+   "created": 1795819574,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'deter some people'误译为'阻止一些人'（应为'使一些人望而却步'），'bothered/deterred approximately no one'误译为'打扰/阻止过'，丢失'approximately no one'的'几乎没有人'语义，且'put...at the forefront'译为'放在了最重要的位置'不够准确，整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文虽基本对应源文，但关键短语处理生硬（如'打扰/阻止过'），未准确传达源文口语化且略带自嘲的语气，整体可读性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了源文的直白表达，但'病态肥胖'等术语在中文语境中可能带有较强贬义，未做适当文化调适，不过整体未造成严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言的口语化叙述风格，'在我的经验中'等表达生硬，且'阻止'一词在语境中不自然，未能提供流畅的阅读体验。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 742,
+    "completion_tokens": 295,
+    "total_tokens": 1037,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 230
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'deter some people'误译为'阻止一些人'（应为'使一些人望而却步'），'bothered/deterred approximately no one'误译为'打扰/阻止过'，丢失'approximately no one'的'几乎没有人'语义，且'put...at the forefront'译为'放在了最重要的位置'不够准确，整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文虽基本对应源文，但关键短语处理生硬（如'打扰/阻止过'），未准确传达源文口语化且略带自嘲的语气，整体可读性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了源文的直白表达，但'病态肥胖'等术语在中文语境中可能带有较强贬义，未做适当文化调适，不过整体未造成严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言的口语化叙述风格，'在我的经验中'等表达生硬，且'阻止'一词在语境中不自然，未能提供流畅的阅读体验。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'deter some people'误译为'阻止一些人'（应为'使一些人望而却步'），'bothered/deterred approximately no one'误译为'打扰/阻止过'，丢失'approximately no one'的'几乎没有人'语义，且'put...at the forefront'译为'放在了最重要的位置'不够准确，整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文虽基本对应源文，但关键短语处理生硬（如'打扰/阻止过'），未准确传达源文口语化且略带自嘲的语气，整体可读性较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了源文的直白表达，但'病态肥胖'等术语在中文语境中可能带有较强贬义，未做适当文化调适，不过整体未造成严重文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配目标语言的口语化叙述风格，'在我的经验中'等表达生硬，且'阻止'一词在语境中不自然，未能提供流畅的阅读体验。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142024,
+ "api_key_env_var": "LLM_API_KEY"
+}

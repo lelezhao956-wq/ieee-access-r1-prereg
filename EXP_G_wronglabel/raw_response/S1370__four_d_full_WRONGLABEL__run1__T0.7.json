@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1370",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "20c15d0fa6c5277a010f648bcdd9851571bba02146b00221f42e0f37f5c1e9cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c97bbe42d1390b97ee37f8a56acadec9a6328e26e2dac0d8ad0aac482a8661bd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:39.095+00:00",
+  "response_received_utc": "2026-11-27T22:21:41.698+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:39.095+00:00",
+  "latency_seconds": 2.603,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:39.095+00:00",
+    "received_utc": "2026-11-27T22:21:41.698+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.603,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "859778ec-bdfd-47ad-b651-5aeed803278c",
+   "object": "chat.completion",
+   "created": 1795818099,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在语义偏差：'car' 应为 'vehicle/car cabin' 而非 '汽车'，'get stuck in half' 应为 '卡住一半' 而非 '卡在中间'，且源文隐含的'爬不出车舱'的尴尬感在译文中表达不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'getting on and off the car' 译为 '上下车' 基本恰当，但 'car' 指代车舱而非汽车，译文未准确传达；'get stuck in half' 误译为 '卡在中间'，丢失了 '一半' 的语义；整体准确性尚可，但存在误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语，'getting on and off' 译为 '上下车' 符合中文表达习惯，跨文化适应良好，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但 'car' 的指代在上下文中可能引起歧义（汽车 vs 车舱），且 '卡在中间' 未能准确传达 '卡住一半' 的具体情境，背景信息传达不够充分。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 665,
+    "completion_tokens": 323,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 665
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在语义偏差：'car' 应为 'vehicle/car cabin' 而非 '汽车'，'get stuck in half' 应为 '卡住一半' 而非 '卡在中间'，且源文隐含的'爬不出车舱'的尴尬感在译文中表达不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'getting on and off the car' 译为 '上下车' 基本恰当，但 'car' 指代车舱而非汽车，译文未准确传达；'get stuck in half' 误译为 '卡在中间'，丢失了 '一半' 的语义；整体准确性尚可，但存在误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语，'getting on and off' 译为 '上下车' 符合中文表达习惯，跨文化适应良好，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但 'car' 的指代在上下文中可能引起歧义（汽车 vs 车舱），且 '卡在中间' 未能准确传达 '卡住一半' 的具体情境，背景信息传达不够充分。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在语义偏差：'car' 应为 'vehicle/car cabin' 而非 '汽车'，'get stuck in half' 应为 '卡住一半' 而非 '卡在中间'，且源文隐含的'爬不出车舱'的尴尬感在译文中表达不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'getting on and off the car' 译为 '上下车' 基本恰当，但 'car' 指代车舱而非汽车，译文未准确传达；'get stuck in half' 误译为 '卡在中间'，丢失了 '一半' 的语义；整体准确性尚可，但存在误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语，'getting on and off' 译为 '上下车' 符合中文表达习惯，跨文化适应良好，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但 'car' 的指代在上下文中可能引起歧义（汽车 vs 车舱），且 '卡在中间' 未能准确传达 '卡住一半' 的具体情境，背景信息传达不够充分。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001957,
+ "api_key_env_var": "LLM_API_KEY"
+}

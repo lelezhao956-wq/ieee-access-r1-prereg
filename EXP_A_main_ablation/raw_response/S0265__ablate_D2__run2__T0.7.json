@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0265",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "65e30c1fdd19acb18574bb74dcaa467ce5e093f93dbc9e8bc26e936b45de5565"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3f025ef6a81107559cd9f810e1e6427fc1a2353b164d93f1c75dfc7190e09122",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:17.593+00:00",
+  "response_received_utc": "2026-11-27T21:38:19.326+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:17.593+00:00",
+  "latency_seconds": 1.733,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:17.593+00:00",
+    "received_utc": "2026-11-27T21:38:19.326+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.733,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2e627e94-96d0-409b-9ae5-ec50675caf6d",
+   "object": "chat.completion",
+   "created": 1795815497,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文逐词直译，虽保留字面意思，但“有一个伟大的一天”在中文中不自然，隐含的祝愿语气丢失，且“伟大”与“day”的搭配不当。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行结构化评估，仅输出译文，未执行语义归因等维度分析。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未考虑目标文化表达习惯，未将英语祝福语转化为中文常用祝福表达，文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不符合中文日常语境，无法在目标语言社交场景中自然使用。\"},\n  \"overall_score\": 1.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 525,
+    "completion_tokens": 192,
+    "total_tokens": 717,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 525
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文逐词直译，虽保留字面意思，但“有一个伟大的一天”在中文中不自然，隐含的祝愿语气丢失，且“伟大”与“day”的搭配不当。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行结构化评估，仅输出译文，未执行语义归因等维度分析。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未考虑目标文化表达习惯，未将英语祝福语转化为中文常用祝福表达，文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不符合中文日常语境，无法在目标语言社交场景中自然使用。\"},\n  \"overall_score\": 1.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文逐词直译，虽保留字面意思，但“有一个伟大的一天”在中文中不自然，隐含的祝愿语气丢失，且“伟大”与“day”的搭配不当。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行结构化评估，仅输出译文，未执行语义归因等维度分析。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未考虑目标文化表达习惯，未将英语祝福语转化为中文常用祝福表达，文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不符合中文日常语境，无法在目标语言社交场景中自然使用。\"},\n  \"overall_score\": 1.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001293,
+ "api_key_env_var": "LLM_API_KEY"
+}

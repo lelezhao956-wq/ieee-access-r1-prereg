@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0672",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c796e9b7434357bf8004d56d5cc2f87d9cffe9bff55dbcec1b0734657df752ff"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "de29a0d8c330dfa6f16af5d8250af712de6dfc382096d58c2b4db17d82ec9c01",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:52.191+00:00",
+  "response_received_utc": "2026-11-27T22:18:01.736+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:52.191+00:00",
+  "latency_seconds": 9.545,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:52.191+00:00",
+    "received_utc": "2026-11-27T22:18:01.736+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.545,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'have your order from us' 错译为 '收到我们的订单'，实为 '从我们这里订购（并拥有该订单）'，主客体颠倒，且遗漏 'want you to have' 所隐含的服务承诺与用户中心意图；'order' 在此指用户发出的订单，而非商家发出的订单。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'order' 被误译为施事方（我方）发出的订单，而源文明确是 'your order'（用户发起的订单），语法主谓宾关系完全错置；'since we want you to have...' 表达的是服务动因，译文未体现目的性与主体一致性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无显性文化习语，但英语商务语境中 'have your order from us' 隐含信任交付与客户主权意识，中文直译‘收到我们的订单’违背中文电商常用表达习惯（如‘顺利下单’‘成功订购’），未能适配目标文化中对客户主动性的语言尊重规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在电商客服或确认页语境下，该句应传达‘我们重视您的订购体验’这一服务承诺，译文却扭曲为商家单向发出订单，严重偏离B2C场景下的用户中心话语范式，且未体现任何专业领域（如订单履约、客户服务）应有的语义精度。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817873,
+   "id": "chatcmpl-7ae1f31f-e567-9f54-b7ed-70f2e489cf4d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 371,
+    "prompt_tokens": 694,
+    "total_tokens": 1065
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'have your order from us' 错译为 '收到我们的订单'，实为 '从我们这里订购（并拥有该订单）'，主客体颠倒，且遗漏 'want you to have' 所隐含的服务承诺与用户中心意图；'order' 在此指用户发出的订单，而非商家发出的订单。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'order' 被误译为施事方（我方）发出的订单，而源文明确是 'your order'（用户发起的订单），语法主谓宾关系完全错置；'since we want you to have...' 表达的是服务动因，译文未体现目的性与主体一致性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无显性文化习语，但英语商务语境中 'have your order from us' 隐含信任交付与客户主权意识，中文直译‘收到我们的订单’违背中文电商常用表达习惯（如‘顺利下单’‘成功订购’），未能适配目标文化中对客户主动性的语言尊重规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在电商客服或确认页语境下，该句应传达‘我们重视您的订购体验’这一服务承诺，译文却扭曲为商家单向发出订单，严重偏离B2C场景下的用户中心话语范式，且未体现任何专业领域（如订单履约、客户服务）应有的语义精度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'have your order from us' 错译为 '收到我们的订单'，实为 '从我们这里订购（并拥有该订单）'，主客体颠倒，且遗漏 'want you to have' 所隐含的服务承诺与用户中心意图；'order' 在此指用户发出的订单，而非商家发出的订单。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'order' 被误译为施事方（我方）发出的订单，而源文明确是 'your order'（用户发起的订单），语法主谓宾关系完全错置；'since we want you to have...' 表达的是服务动因，译文未体现目的性与主体一致性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无显性文化习语，但英语商务语境中 'have your order from us' 隐含信任交付与客户主权意识，中文直译‘收到我们的订单’违背中文电商常用表达习惯（如‘顺利下单’‘成功订购’），未能适配目标文化中对客户主动性的语言尊重规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在电商客服或确认页语境下，该句应传达‘我们重视您的订购体验’这一服务承诺，译文却扭曲为商家单向发出订单，严重偏离B2C场景下的用户中心话语范式，且未体现任何专业领域（如订单履约、客户服务）应有的语义精度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012972,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

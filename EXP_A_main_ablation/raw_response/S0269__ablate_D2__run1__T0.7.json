@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0269",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "77f6660511862a9f60c85f9d3e4bea7bf98da43f78d3bfe43b6c89da062e8d82"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a06b06f75e002c6ab1e51c63579260846286c21438662664d3b13a05ce97d32e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:05.709+00:00",
+  "response_received_utc": "2026-11-27T22:27:07.038+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:05.709+00:00",
+  "latency_seconds": 1.33,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:05.709+00:00",
+    "received_utc": "2026-11-27T22:27:07.038+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.33,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4b825662-e988-450d-a08c-2ffc803851c6",
+   "object": "chat.completion",
+   "created": 1795818425,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“after 50 years”误译为“在50岁后”，丢失了“服务50年”的核心信息，造成严重语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未明确任务类型，但按常规新闻标题翻译评估，译文基本可理解，然而关键信息错误影响任务完成度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“圣诞老人”文化意象直接移植可接受，但“退休”与“50岁”搭配在目标文化中易产生歧义，未做适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"新闻标题语境要求准确简洁，译文因误译导致事实错误，且未提供必要背景信息，适配性差。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 229,
+    "total_tokens": 769,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“after 50 years”误译为“在50岁后”，丢失了“服务50年”的核心信息，造成严重语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未明确任务类型，但按常规新闻标题翻译评估，译文基本可理解，然而关键信息错误影响任务完成度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“圣诞老人”文化意象直接移植可接受，但“退休”与“50岁”搭配在目标文化中易产生歧义，未做适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"新闻标题语境要求准确简洁，译文因误译导致事实错误，且未提供必要背景信息，适配性差。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“after 50 years”误译为“在50岁后”，丢失了“服务50年”的核心信息，造成严重语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未明确任务类型，但按常规新闻标题翻译评估，译文基本可理解，然而关键信息错误影响任务完成度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“圣诞老人”文化意象直接移植可接受，但“退休”与“50岁”搭配在目标文化中易产生歧义，未做适当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"新闻标题语境要求准确简洁，译文因误译导致事实错误，且未提供必要背景信息，适配性差。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00107968,
+ "api_key_env_var": "LLM_API_KEY"
+}

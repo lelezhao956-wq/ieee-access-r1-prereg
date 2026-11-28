@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1300",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7273132e3f6ba8f4a68b24e3a6b1be33c3ff5bd5daa122155c8ab47c1d2c86e4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ae075e5b671bb33257cd86a0dfb4eebe6f4c45530cbb28efa1239a60d122f84e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:41.692+00:00",
+  "response_received_utc": "2026-11-27T22:27:42.891+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:41.692+00:00",
+  "latency_seconds": 1.199,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:41.692+00:00",
+    "received_utc": "2026-11-27T22:27:42.891+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.199,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "580e37a3-446d-4d07-b09c-303ef67c45b5",
+   "object": "chat.completion",
+   "created": 1795818461,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation incorrectly renders '难属' (bereaved families) as 'refugees', which is a significant semantic error, though the rest of the sentence is accurately conveyed.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source structure but the mistranslation of a key term disrupts the intended meaning and could misroute the message.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The term '难属' carries specific cultural connotations of families of victims, which are lost by translating it as 'refugees', leading to a misleading cultural reference.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"In context, '难属' clearly refers to bereaved families, not refugees, so the translation fails to ground the reference correctly.\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 744,
+    "completion_tokens": 214,
+    "total_tokens": 958,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 744
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation incorrectly renders '难属' (bereaved families) as 'refugees', which is a significant semantic error, though the rest of the sentence is accurately conveyed.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source structure but the mistranslation of a key term disrupts the intended meaning and could misroute the message.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The term '难属' carries specific cultural connotations of families of victims, which are lost by translating it as 'refugees', leading to a misleading cultural reference.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"In context, '难属' clearly refers to bereaved families, not refugees, so the translation fails to ground the reference correctly.\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation incorrectly renders '难属' (bereaved families) as 'refugees', which is a significant semantic error, though the rest of the sentence is accurately conveyed.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source structure but the mistranslation of a key term disrupts the intended meaning and could misroute the message.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The term '难属' carries specific cultural connotations of families of victims, which are lost by translating it as 'refugees', leading to a misleading cultural reference.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"In context, '难属' clearly refers to bereaved families, not refugees, so the translation fails to ground the reference correctly.\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016,
+ "api_key_env_var": "LLM_API_KEY"
+}

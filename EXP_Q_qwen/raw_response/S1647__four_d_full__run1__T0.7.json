@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1647",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "345dff5d7cacef3fbc0253875c3144c12c28bf768d69cdb8c286530b500a19d3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "31f0aa23085c119d6b69485c0f42cfb453e9e48dbc7d79cb0a5b06e7e008cde7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:29.197+00:00",
+  "response_received_utc": "2026-11-27T22:34:39.082+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:29.197+00:00",
+  "latency_seconds": 9.885,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:29.197+00:00",
+    "received_utc": "2026-11-27T22:34:39.082+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.885,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘可以’实为许可/接受，非字面‘can’；‘另外包起’被误译为‘package transport’而丢失‘单独封装’和‘不与主餐混装’的隐含指令），且‘Bone can’完全曲解‘骨头可以（留下/带走）’的语境含义，造成语法与语义双重错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘骨头’未作语境化处理（应译为‘bones’而非‘Bone’），‘叫餐厅另外包起运送’被机械直译为无主语、无时态、动词搭配错误的碎片句，语法结构崩溃，无法传达指令性语义，各评估阶段均表现灾难性失误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文餐饮场景中‘骨头可以’是顾客对剩骨处置的常见委婉许可表达，需映射为目标文化中自然的服务指令（如‘Please pack the bones separately’），但译文既未识别该语用惯例，也未适配英语餐饮服务语境，完全缺失文化习语转换意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮服务这一专业语境，缺乏基本行业表达规范（如‘pack separately’, ‘for takeaway’, ‘no need to include with the main dish’），也未考虑英语母语者对服务指令的预期语序、礼貌层级和动词选择，导致指令不可执行、不专业。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818870,
+   "id": "chatcmpl-bd5972d1-f4f1-9930-92cc-a4fc0f407231",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 695,
+    "total_tokens": 1076
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘可以’实为许可/接受，非字面‘can’；‘另外包起’被误译为‘package transport’而丢失‘单独封装’和‘不与主餐混装’的隐含指令），且‘Bone can’完全曲解‘骨头可以（留下/带走）’的语境含义，造成语法与语义双重错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘骨头’未作语境化处理（应译为‘bones’而非‘Bone’），‘叫餐厅另外包起运送’被机械直译为无主语、无时态、动词搭配错误的碎片句，语法结构崩溃，无法传达指令性语义，各评估阶段均表现灾难性失误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文餐饮场景中‘骨头可以’是顾客对剩骨处置的常见委婉许可表达，需映射为目标文化中自然的服务指令（如‘Please pack the bones separately’），但译文既未识别该语用惯例，也未适配英语餐饮服务语境，完全缺失文化习语转换意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮服务这一专业语境，缺乏基本行业表达规范（如‘pack separately’, ‘for takeaway’, ‘no need to include with the main dish’），也未考虑英语母语者对服务指令的预期语序、礼貌层级和动词选择，导致指令不可执行、不专业。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘可以’实为许可/接受，非字面‘can’；‘另外包起’被误译为‘package transport’而丢失‘单独封装’和‘不与主餐混装’的隐含指令），且‘Bone can’完全曲解‘骨头可以（留下/带走）’的语境含义，造成语法与语义双重错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘骨头’未作语境化处理（应译为‘bones’而非‘Bone’），‘叫餐厅另外包起运送’被机械直译为无主语、无时态、动词搭配错误的碎片句，语法结构崩溃，无法传达指令性语义，各评估阶段均表现灾难性失误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文餐饮场景中‘骨头可以’是顾客对剩骨处置的常见委婉许可表达，需映射为目标文化中自然的服务指令（如‘Please pack the bones separately’），但译文既未识别该语用惯例，也未适配英语餐饮服务语境，完全缺失文化习语转换意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮服务这一专业语境，缺乏基本行业表达规范（如‘pack separately’, ‘for takeaway’, ‘no need to include with the main dish’），也未考虑英语母语者对服务指令的预期语序、礼貌层级和动词选择，导致指令不可执行、不专业。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001318,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

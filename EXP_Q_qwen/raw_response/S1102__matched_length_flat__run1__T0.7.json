@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1102",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "75c628358464cfbd3e3d8900578c5c045a404af806530ebc599960206f6c2904"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d7630cdd4e44bd9bc1eb2bf2247a2c57b51ea20cd44cce9a28e580c97057ebb6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:00.831+00:00",
+  "response_received_utc": "2026-11-27T21:34:12.100+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:00.831+00:00",
+  "latency_seconds": 11.269,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:00.831+00:00",
+    "received_utc": "2026-11-27T21:34:12.100+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.269,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'selected from sorghum ecological brewing' 严重误译‘精选高粱生态酿造’（应为‘made from carefully selected sorghum using eco-friendly brewing methods’）；‘fermentation in cellar’未体现‘入窖’这一关键工艺动作；‘aging of wine’生硬抽象，未能准确对应‘出酒陈化’的动态过程；‘more fragrant taste of wine’冗余重复且比较级无参照。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文完全照搬源文句式结构，机械直译导致英语表达不自然：‘Recommended reason’不符合英文营销文本惯例（应为‘Why we recommend it’或‘Key highlights’）；并列名词短语（harmonious fragrance, fermentation..., aging...）缺乏逻辑连接与语法整合，违背英文提示性文本需清晰引导读者的认知路径。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文白酒文化专有概念：‘入窖发酵’‘出酒陈化’是传统固态发酵工艺术语，需映射为西方读者可理解的专业表述（如‘fermented in earthen pits’‘aged post-distillation’），而非字面翻译；‘生态酿造’被误作‘ecological brewing’，易引发环保认证误解，实则指‘sustainable, traditional farming and brewing practices’。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本锚定在酒类推荐语境，但专业语境失准：未体现这是面向消费者的产品卖点文案，缺少目标读者（如国际酒类爱好者）所需的感官语言（e.g., ‘rich aroma’, ‘smooth, lingering finish’）和可信度支撑（如‘small-batch’, ‘century-old technique’），导致说服力弱化。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815241,
+   "id": "chatcmpl-d97e8cde-a75e-9412-b6d1-6dcd2cab3060",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 451,
+    "prompt_tokens": 713,
+    "total_tokens": 1164
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'selected from sorghum ecological brewing' 严重误译‘精选高粱生态酿造’（应为‘made from carefully selected sorghum using eco-friendly brewing methods’）；‘fermentation in cellar’未体现‘入窖’这一关键工艺动作；‘aging of wine’生硬抽象，未能准确对应‘出酒陈化’的动态过程；‘more fragrant taste of wine’冗余重复且比较级无参照。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文完全照搬源文句式结构，机械直译导致英语表达不自然：‘Recommended reason’不符合英文营销文本惯例（应为‘Why we recommend it’或‘Key highlights’）；并列名词短语（harmonious fragrance, fermentation..., aging...）缺乏逻辑连接与语法整合，违背英文提示性文本需清晰引导读者的认知路径。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文白酒文化专有概念：‘入窖发酵’‘出酒陈化’是传统固态发酵工艺术语，需映射为西方读者可理解的专业表述（如‘fermented in earthen pits’‘aged post-distillation’），而非字面翻译；‘生态酿造’被误作‘ecological brewing’，易引发环保认证误解，实则指‘sustainable, traditional farming and brewing practices’。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本锚定在酒类推荐语境，但专业语境失准：未体现这是面向消费者的产品卖点文案，缺少目标读者（如国际酒类爱好者）所需的感官语言（e.g., ‘rich aroma’, ‘smooth, lingering finish’）和可信度支撑（如‘small-batch’, ‘century-old technique’），导致说服力弱化。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'selected from sorghum ecological brewing' 严重误译‘精选高粱生态酿造’（应为‘made from carefully selected sorghum using eco-friendly brewing methods’）；‘fermentation in cellar’未体现‘入窖’这一关键工艺动作；‘aging of wine’生硬抽象，未能准确对应‘出酒陈化’的动态过程；‘more fragrant taste of wine’冗余重复且比较级无参照。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文完全照搬源文句式结构，机械直译导致英语表达不自然：‘Recommended reason’不符合英文营销文本惯例（应为‘Why we recommend it’或‘Key highlights’）；并列名词短语（harmonious fragrance, fermentation..., aging...）缺乏逻辑连接与语法整合，违背英文提示性文本需清晰引导读者的认知路径。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文白酒文化专有概念：‘入窖发酵’‘出酒陈化’是传统固态发酵工艺术语，需映射为西方读者可理解的专业表述（如‘fermented in earthen pits’‘aged post-distillation’），而非字面翻译；‘生态酿造’被误作‘ecological brewing’，易引发环保认证误解，实则指‘sustainable, traditional farming and brewing practices’。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本锚定在酒类推荐语境，但专业语境失准：未体现这是面向消费者的产品卖点文案，缺少目标读者（如国际酒类爱好者）所需的感官语言（e.g., ‘rich aroma’, ‘smooth, lingering finish’）和可信度支撑（如‘small-batch’, ‘century-old technique’），导致说服力弱化。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014724,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

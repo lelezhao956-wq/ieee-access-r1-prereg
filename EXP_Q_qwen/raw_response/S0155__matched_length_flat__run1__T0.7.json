@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0155",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a2f1fc25af8b1a39748bb76319ce3e12f99bfff24aa274248d7c62d1a46e1420"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dbf7da9d5fb419d76c9b6963b545a0f07c98f4a1951ce648f9c40cd03ac7039d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:21.508+00:00",
+  "response_received_utc": "2026-11-27T22:36:31.424+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:21.508+00:00",
+  "latency_seconds": 9.918,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:21.508+00:00",
+    "received_utc": "2026-11-27T22:36:31.424+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.918,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将'repainting the rear of the car'误译为'重新粉刷车尾'，实际应指'重新喷漆车尾部'（因划痕在车门，而维修涉及车尾，逻辑略显突兀，但源文本身存在指代歧义；更严重的是'租金'系'租车'的误译，属关键术语错误。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循原文信息结构和逻辑顺序，保留了时间线索（回家几周后→收信→列明损失→具体举例）、因果关系（划痕→需重喷）及语气（'据说'对应'supposedly'），仅'租金'一词偏离原意导致局部逻辑偏移。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"租车行业术语如'rental'译为'租车'更贴切，但当前译文用'租金'虽不准确，却未引发中文读者文化认知障碍；'重新粉刷'虽不够专业（汽车维修惯用'喷漆'），但在日常语境中可被理解，无文化冒犯或严重错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未澄清关键矛盾点：门上划痕为何导致车尾重喷？源文此表述本就存在逻辑跳跃，译文照搬未加注或合理化处理，削弱了事件可信度与上下文连贯性；且'租金'严重混淆租赁行为与费用概念，损害语境真实性。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818982,
+   "id": "chatcmpl-54c22976-1d19-9cfd-b9b1-48ff390c0011",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 390,
+    "prompt_tokens": 741,
+    "total_tokens": 1131
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将'repainting the rear of the car'误译为'重新粉刷车尾'，实际应指'重新喷漆车尾部'（因划痕在车门，而维修涉及车尾，逻辑略显突兀，但源文本身存在指代歧义；更严重的是'租金'系'租车'的误译，属关键术语错误。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循原文信息结构和逻辑顺序，保留了时间线索（回家几周后→收信→列明损失→具体举例）、因果关系（划痕→需重喷）及语气（'据说'对应'supposedly'），仅'租金'一词偏离原意导致局部逻辑偏移。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"租车行业术语如'rental'译为'租车'更贴切，但当前译文用'租金'虽不准确，却未引发中文读者文化认知障碍；'重新粉刷'虽不够专业（汽车维修惯用'喷漆'），但在日常语境中可被理解，无文化冒犯或严重错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未澄清关键矛盾点：门上划痕为何导致车尾重喷？源文此表述本就存在逻辑跳跃，译文照搬未加注或合理化处理，削弱了事件可信度与上下文连贯性；且'租金'严重混淆租赁行为与费用概念，损害语境真实性。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将'repainting the rear of the car'误译为'重新粉刷车尾'，实际应指'重新喷漆车尾部'（因划痕在车门，而维修涉及车尾，逻辑略显突兀，但源文本身存在指代歧义；更严重的是'租金'系'租车'的误译，属关键术语错误。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循原文信息结构和逻辑顺序，保留了时间线索（回家几周后→收信→列明损失→具体举例）、因果关系（划痕→需重喷）及语气（'据说'对应'supposedly'），仅'租金'一词偏离原意导致局部逻辑偏移。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"租车行业术语如'rental'译为'租车'更贴切，但当前译文用'租金'虽不准确，却未引发中文读者文化认知障碍；'重新粉刷'虽不够专业（汽车维修惯用'喷漆'），但在日常语境中可被理解，无文化冒犯或严重错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未澄清关键矛盾点：门上划痕为何导致车尾重喷？源文此表述本就存在逻辑跳跃，译文照搬未加注或合理化处理，削弱了事件可信度与上下文连贯性；且'租金'严重混淆租赁行为与费用概念，损害语境真实性。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013728,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

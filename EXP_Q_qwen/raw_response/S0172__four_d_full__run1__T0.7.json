@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0172",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d672b79d348a4763f52f9f881d2695879b45e30ad557f5b3109f5ba7dc81a9a1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dd097623d0ac2d71bdf50183afed6265d448d58649c6297dea3cb1bc5fdb3f18",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:13.853+00:00",
+  "response_received_utc": "2026-11-27T21:52:25.216+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:13.853+00:00",
+  "latency_seconds": 11.362,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:13.853+00:00",
+    "received_utc": "2026-11-27T21:52:25.216+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.362,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Automatically go to sleep after' 被错误译为‘自动进入睡眠后’（字面直译且语义颠倒），正确应为‘闲置一段时间后自动进入睡眠’；‘the time before your #PRS_ORG# eReader goes to sleep’被曲解为‘进入睡眠前的时间’，实指‘进入睡眠状态前所设定的闲置时长’，漏译关键逻辑关系‘after inactivity’和功能意图（倒计时阈值）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘Automatically go to sleep after’未识别为系统设置中的标准功能表述（应译为‘无操作后自动休眠’或‘闲置后自动进入睡眠’），语法结构错误导致主谓宾逻辑断裂（‘点击……旁边的列表’搭配生硬，‘选择时间’未体现其作为倒计时阈值的配置本质），段落结构未能还原源文的操作指令流（触发动作→选择参数→生效）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘goes to sleep’在电子设备语境中属技术隐喻，中文习惯用‘休眠/待机’而非字面‘睡眠’，译文未适配中文用户对功耗管理功能的认知惯例；虽无文化冲突，但缺乏本地化技术表达意识，如未采用‘休眠’‘待机’等通用术语\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配电子阅读器（eReader）产品设置语境：未使用行业通用术语（如‘休眠时间’‘自动休眠时长’），未体现UI交互逻辑（‘tap the list’对应下拉菜单选择，应译为‘点击右侧下拉列表’而非模糊的‘旁边的列表’），也未考虑目标用户对电源管理功能的理解框架\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816334,
+   "id": "chatcmpl-f7ff93a0-b613-9aa9-8e58-9af975c9c668",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 454,
+    "prompt_tokens": 729,
+    "total_tokens": 1183
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Automatically go to sleep after' 被错误译为‘自动进入睡眠后’（字面直译且语义颠倒），正确应为‘闲置一段时间后自动进入睡眠’；‘the time before your #PRS_ORG# eReader goes to sleep’被曲解为‘进入睡眠前的时间’，实指‘进入睡眠状态前所设定的闲置时长’，漏译关键逻辑关系‘after inactivity’和功能意图（倒计时阈值）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘Automatically go to sleep after’未识别为系统设置中的标准功能表述（应译为‘无操作后自动休眠’或‘闲置后自动进入睡眠’），语法结构错误导致主谓宾逻辑断裂（‘点击……旁边的列表’搭配生硬，‘选择时间’未体现其作为倒计时阈值的配置本质），段落结构未能还原源文的操作指令流（触发动作→选择参数→生效）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘goes to sleep’在电子设备语境中属技术隐喻，中文习惯用‘休眠/待机’而非字面‘睡眠’，译文未适配中文用户对功耗管理功能的认知惯例；虽无文化冲突，但缺乏本地化技术表达意识，如未采用‘休眠’‘待机’等通用术语\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配电子阅读器（eReader）产品设置语境：未使用行业通用术语（如‘休眠时间’‘自动休眠时长’），未体现UI交互逻辑（‘tap the list’对应下拉菜单选择，应译为‘点击右侧下拉列表’而非模糊的‘旁边的列表’），也未考虑目标用户对电源管理功能的理解框架\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Automatically go to sleep after' 被错误译为‘自动进入睡眠后’（字面直译且语义颠倒），正确应为‘闲置一段时间后自动进入睡眠’；‘the time before your #PRS_ORG# eReader goes to sleep’被曲解为‘进入睡眠前的时间’，实指‘进入睡眠状态前所设定的闲置时长’，漏译关键逻辑关系‘after inactivity’和功能意图（倒计时阈值）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘Automatically go to sleep after’未识别为系统设置中的标准功能表述（应译为‘无操作后自动休眠’或‘闲置后自动进入睡眠’），语法结构错误导致主谓宾逻辑断裂（‘点击……旁边的列表’搭配生硬，‘选择时间’未体现其作为倒计时阈值的配置本质），段落结构未能还原源文的操作指令流（触发动作→选择参数→生效）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘goes to sleep’在电子设备语境中属技术隐喻，中文习惯用‘休眠/待机’而非字面‘睡眠’，译文未适配中文用户对功耗管理功能的认知惯例；虽无文化冲突，但缺乏本地化技术表达意识，如未采用‘休眠’‘待机’等通用术语\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配电子阅读器（eReader）产品设置语境：未使用行业通用术语（如‘休眠时间’‘自动休眠时长’），未体现UI交互逻辑（‘tap the list’对应下拉菜单选择，应译为‘点击右侧下拉列表’而非模糊的‘旁边的列表’），也未考虑目标用户对电源管理功能的理解框架\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014912,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

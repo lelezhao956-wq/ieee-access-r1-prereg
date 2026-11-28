@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0213",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "03db57dfa2f3ad855df0d8525f04a2ff83b5519eafa9a3f0cd9000e79dfc345f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "286c30962a91e003e491b9d0f82dbe9ce70a1fad524a518ac754fcd73ac562d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:52.260+00:00",
+  "response_received_utc": "2026-11-27T22:35:01.927+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:52.260+00:00",
+  "latency_seconds": 9.667,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:52.260+00:00",
+    "received_utc": "2026-11-27T22:35:01.927+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.667,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘Tap’被误译为‘挖掘’，严重偏离原意（应为‘启用、开启、利用’）；‘Energy saving’作为名词短语被直译为‘节能’虽可接受，但与‘Tap’搭配失当；整体丢失‘交互动作性’和祈使语气，语义结构坍塌。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘Tap’未识别为动词及界面交互动词，导致核心动作误判；语法层面将动宾结构（Tap [X]）错误处理为动宾+并列名词结构；准确性完全失效；段落结构（单句）虽简洁但意义断裂，一致性归零。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Tap’在数字界面语境中是高度惯例化的触控操作动词（如iOS/Android UI指南），中文应译为‘轻点’或‘点击’，而非文化错位的‘挖掘’（隐含深度探索，与瞬时交互相悖）；未适配中文用户对移动端操作指令的认知范式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显属于移动应用UI按钮文案场景，需符合人机交互本地化规范（简洁、动词开头、祈使语气、技术中性），而‘挖掘节能和隐私’既不符合中文UI语言习惯（冗长、抽象、无动作指向），也违背专业领域（能源+隐私双主题需明确功能归属，如‘启用节能与隐私保护’）。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818893,
+   "id": "chatcmpl-0a29ab26-ffc3-98ac-b884-709d46b8e6ca",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 687,
+    "total_tokens": 1063
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘Tap’被误译为‘挖掘’，严重偏离原意（应为‘启用、开启、利用’）；‘Energy saving’作为名词短语被直译为‘节能’虽可接受，但与‘Tap’搭配失当；整体丢失‘交互动作性’和祈使语气，语义结构坍塌。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘Tap’未识别为动词及界面交互动词，导致核心动作误判；语法层面将动宾结构（Tap [X]）错误处理为动宾+并列名词结构；准确性完全失效；段落结构（单句）虽简洁但意义断裂，一致性归零。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Tap’在数字界面语境中是高度惯例化的触控操作动词（如iOS/Android UI指南），中文应译为‘轻点’或‘点击’，而非文化错位的‘挖掘’（隐含深度探索，与瞬时交互相悖）；未适配中文用户对移动端操作指令的认知范式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显属于移动应用UI按钮文案场景，需符合人机交互本地化规范（简洁、动词开头、祈使语气、技术中性），而‘挖掘节能和隐私’既不符合中文UI语言习惯（冗长、抽象、无动作指向），也违背专业领域（能源+隐私双主题需明确功能归属，如‘启用节能与隐私保护’）。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘Tap’被误译为‘挖掘’，严重偏离原意（应为‘启用、开启、利用’）；‘Energy saving’作为名词短语被直译为‘节能’虽可接受，但与‘Tap’搭配失当；整体丢失‘交互动作性’和祈使语气，语义结构坍塌。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘Tap’未识别为动词及界面交互动词，导致核心动作误判；语法层面将动宾结构（Tap [X]）错误处理为动宾+并列名词结构；准确性完全失效；段落结构（单句）虽简洁但意义断裂，一致性归零。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Tap’在数字界面语境中是高度惯例化的触控操作动词（如iOS/Android UI指南），中文应译为‘轻点’或‘点击’，而非文化错位的‘挖掘’（隐含深度探索，与瞬时交互相悖）；未适配中文用户对移动端操作指令的认知范式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显属于移动应用UI按钮文案场景，需符合人机交互本地化规范（简洁、动词开头、祈使语气、技术中性），而‘挖掘节能和隐私’既不符合中文UI语言习惯（冗长、抽象、无动作指向），也违背专业领域（能源+隐私双主题需明确功能归属，如‘启用节能与隐私保护’）。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013016,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

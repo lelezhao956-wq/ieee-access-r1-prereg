@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0016",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8a029792c75e8a85ed478cca57143afaea6b2291b087bb79059aa634d38af6ae"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "811c01012f712c97f4e44b79dd7468865efd2c5e83c10bb913dc2864a1167a13",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:49.971+00:00",
+  "response_received_utc": "2026-11-27T22:52:51.617+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:49.971+00:00",
+  "latency_seconds": 1.646,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:49.971+00:00",
+    "received_utc": "2026-11-27T22:52:51.617+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.646,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "02ac3751-8705-4d96-a42e-6c98b002d373",
+   "object": "chat.completion",
+   "created": 1795819970,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达大意，但存在多处语义问题：'article'误译为'文章'（应为商品），'reduced'译为'降低了'未体现'降价促销'含义，'likely this will not be the price'的推测语气被弱化，且长句结构造成语义歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'bed'、'price'、'website'译法基本正确，但'article'误译为'文章'属严重术语错误，'winter sale'译为'冬季特卖'尚可，整体准确传达不足，误译和语义丢失并存。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'winter sale'译为'冬季特卖'基本适配中文促销语境，但'文章'的误译暴露出对电商领域'商品'含义的缺失，本地化表达不够自然流畅。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服语境，'article'误译为'文章'严重偏离专业领域要求，长句直译导致中文表达生硬，读者难以顺畅理解源文细节。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 285,
+    "total_tokens": 893,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 480
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达大意，但存在多处语义问题：'article'误译为'文章'（应为商品），'reduced'译为'降低了'未体现'降价促销'含义，'likely this will not be the price'的推测语气被弱化，且长句结构造成语义歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'bed'、'price'、'website'译法基本正确，但'article'误译为'文章'属严重术语错误，'winter sale'译为'冬季特卖'尚可，整体准确传达不足，误译和语义丢失并存。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'winter sale'译为'冬季特卖'基本适配中文促销语境，但'文章'的误译暴露出对电商领域'商品'含义的缺失，本地化表达不够自然流畅。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服语境，'article'误译为'文章'严重偏离专业领域要求，长句直译导致中文表达生硬，读者难以顺畅理解源文细节。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达大意，但存在多处语义问题：'article'误译为'文章'（应为商品），'reduced'译为'降低了'未体现'降价促销'含义，'likely this will not be the price'的推测语气被弱化，且长句结构造成语义歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'bed'、'price'、'website'译法基本正确，但'article'误译为'文章'属严重术语错误，'winter sale'译为'冬季特卖'尚可，整体准确传达不足，误译和语义丢失并存。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'winter sale'译为'冬季特卖'基本适配中文促销语境，但'文章'的误译暴露出对电商领域'商品'含义的缺失，本地化表达不够自然流畅。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服语境，'article'误译为'文章'严重偏离专业领域要求，长句直译导致中文表达生硬，读者难以顺畅理解源文细节。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00162256,
+ "api_key_env_var": "LLM_API_KEY"
+}

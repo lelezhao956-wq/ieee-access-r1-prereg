@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1124",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "352cae6f92e070d03e4688538c12603c1b10e6a09b0d7d91fabf45c115e960a0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "947555c5b6be4b36994f3acc4277e978ce92528cb29d588f5996be4775fd4da4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:17.869+00:00",
+  "response_received_utc": "2026-11-27T21:46:28.944+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:17.869+00:00",
+  "latency_seconds": 11.075,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:17.869+00:00",
+    "received_utc": "2026-11-27T21:46:28.944+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.075,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息（Red Hat Linux、系统管理、全面性），但‘大全’译为‘Complete’略显单薄，未充分体现‘大全’所隐含的权威性、系统性与资料汇编性质；‘（附光盘）’译为‘(included)’语义模糊，未明确是‘CD-ROM included’，造成关键附件信息失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循技术图书标题的常规英文命名惯例：缺少冠词（应为‘The Complete…’或‘A Complete…’），书名结构松散（‘Red Hat Linux system management’应为‘Red Hat Linux System Management’以符合专有名词大写规范），且‘(included)’作为括号补充成分位置突兀、语法功能不明，破坏标题的提示清晰性与专业引导力。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘大全’在IT出版语境中特指权威、全面、面向实践的综合参考书，英语对应惯用表达应为‘Handbook’、‘Bible’、‘Definitive Guide’或‘Comprehensive Guide’，而‘Complete’属字面直译，缺乏目标语读者对同类经典技术图书（如‘The Linux Command Line’）的认知锚点，文化负载信息弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为图书封面/元数据标题，译文未能锚定其真实出版语境：未体现这是面向系统管理员的技术参考书，缺失‘Guide’、‘Handbook’等体裁标记词；‘(included)’脱离上下文无法判断包含物类型（光盘？代码？文档？），严重削弱用户对内容形态和使用方式的预期判断。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815979,
+   "id": "chatcmpl-51e2f694-29c3-9a4e-bb13-5efdb8be0c9a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 434,
+    "prompt_tokens": 671,
+    "total_tokens": 1105
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息（Red Hat Linux、系统管理、全面性），但‘大全’译为‘Complete’略显单薄，未充分体现‘大全’所隐含的权威性、系统性与资料汇编性质；‘（附光盘）’译为‘(included)’语义模糊，未明确是‘CD-ROM included’，造成关键附件信息失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循技术图书标题的常规英文命名惯例：缺少冠词（应为‘The Complete…’或‘A Complete…’），书名结构松散（‘Red Hat Linux system management’应为‘Red Hat Linux System Management’以符合专有名词大写规范），且‘(included)’作为括号补充成分位置突兀、语法功能不明，破坏标题的提示清晰性与专业引导力。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘大全’在IT出版语境中特指权威、全面、面向实践的综合参考书，英语对应惯用表达应为‘Handbook’、‘Bible’、‘Definitive Guide’或‘Comprehensive Guide’，而‘Complete’属字面直译，缺乏目标语读者对同类经典技术图书（如‘The Linux Command Line’）的认知锚点，文化负载信息弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为图书封面/元数据标题，译文未能锚定其真实出版语境：未体现这是面向系统管理员的技术参考书，缺失‘Guide’、‘Handbook’等体裁标记词；‘(included)’脱离上下文无法判断包含物类型（光盘？代码？文档？），严重削弱用户对内容形态和使用方式的预期判断。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息（Red Hat Linux、系统管理、全面性），但‘大全’译为‘Complete’略显单薄，未充分体现‘大全’所隐含的权威性、系统性与资料汇编性质；‘（附光盘）’译为‘(included)’语义模糊，未明确是‘CD-ROM included’，造成关键附件信息失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循技术图书标题的常规英文命名惯例：缺少冠词（应为‘The Complete…’或‘A Complete…’），书名结构松散（‘Red Hat Linux system management’应为‘Red Hat Linux System Management’以符合专有名词大写规范），且‘(included)’作为括号补充成分位置突兀、语法功能不明，破坏标题的提示清晰性与专业引导力。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文‘大全’在IT出版语境中特指权威、全面、面向实践的综合参考书，英语对应惯用表达应为‘Handbook’、‘Bible’、‘Definitive Guide’或‘Comprehensive Guide’，而‘Complete’属字面直译，缺乏目标语读者对同类经典技术图书（如‘The Linux Command Line’）的认知锚点，文化负载信息弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为图书封面/元数据标题，译文未能锚定其真实出版语境：未体现这是面向系统管理员的技术参考书，缺失‘Guide’、‘Handbook’等体裁标记词；‘(included)’脱离上下文无法判断包含物类型（光盘？代码？文档？），严重削弱用户对内容形态和使用方式的预期判断。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014048,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

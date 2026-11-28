@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1138",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a5d4a3263b23f3bd686e03b8d082cac81946631fb65417fab6fa665ad8951737"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "23cb95583f093be801b403ce5c7a3dc54da86a2e099aa55408804164f0b4de51",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:01.653+00:00",
+  "response_received_utc": "2026-11-27T22:03:03.065+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:01.653+00:00",
+  "latency_seconds": 1.412,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:01.653+00:00",
+    "received_utc": "2026-11-27T22:03:03.065+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.412,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "501a91e2-dc2d-4270-9604-503ad6bc1b2d",
+   "object": "chat.completion",
+   "created": 1795816981,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在术语误译（如'new crown pneumonia epidemic'）和表达不地道（如'unprecedented changes in the world in a hundred years'），且'交织影响'的语义处理不够精准。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文对任务背景的适配尚可，但术语翻译不专业，影响了专业领域的准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化习语'百年未有之大变局'的翻译生硬直译，未考虑目标文化背景，且'new crown pneumonia'不符合目标语言表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在语境锚定方面基本一致，但术语翻译不统一（如'new crown pneumonia'重复出现），且未提供足够背景信息帮助理解'百年未有之大变局'。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 616,
+    "completion_tokens": 259,
+    "total_tokens": 875,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 232
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在术语误译（如'new crown pneumonia epidemic'）和表达不地道（如'unprecedented changes in the world in a hundred years'），且'交织影响'的语义处理不够精准。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文对任务背景的适配尚可，但术语翻译不专业，影响了专业领域的准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化习语'百年未有之大变局'的翻译生硬直译，未考虑目标文化背景，且'new crown pneumonia'不符合目标语言表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在语境锚定方面基本一致，但术语翻译不统一（如'new crown pneumonia'重复出现），且未提供足够背景信息帮助理解'百年未有之大变局'。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在术语误译（如'new crown pneumonia epidemic'）和表达不地道（如'unprecedented changes in the world in a hundred years'），且'交织影响'的语义处理不够精准。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文对任务背景的适配尚可，但术语翻译不专业，影响了专业领域的准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化习语'百年未有之大变局'的翻译生硬直译，未考虑目标文化背景，且'new crown pneumonia'不符合目标语言表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在语境锚定方面基本一致，但术语翻译不统一（如'new crown pneumonia'重复出现），且未提供足够背景信息帮助理解'百年未有之大变局'。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127568,
+ "api_key_env_var": "LLM_API_KEY"
+}

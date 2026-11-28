@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1534",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1323e90eaef1b97aa6ae4b79758b9a1bdeed8a42d672f71df670b46a756e7aad"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "eb70858858c75c8f01d347737c226cc03af029b6d222d83c5025fb56c209a358",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:29.379+00:00",
+  "response_received_utc": "2026-11-27T21:33:39.340+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:29.379+00:00",
+  "latency_seconds": 9.961,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:29.379+00:00",
+    "received_utc": "2026-11-27T21:33:39.340+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.961,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的条件关系和威胁意图，但‘I'll call the police if you don't get a refund’错误地将‘退款’主语归为‘you’（你获得退款），而源文‘你不退款’明确指‘你（商家/对方）不给我退款’，即‘you don’t issue/refund me’；动词‘get’造成语义归属混乱，应为‘you don’t give me a refund’或‘you don’t process a refund’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的指令性/威胁性语用功能，以简洁、直接的英语条件句结构（I’ll… if…）实现了原文的施为效果和语气强度，无冗余或弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘报警’直译为‘call the police’是英语母语者可理解的常见对应，符合跨文化威胁表达惯例；但中文‘报警’隐含对公权介入的正式诉求，而英文‘call the police’在消费纠纷中略显夸张（更自然可能是‘file a complaint’或‘report you’），文化适配度良好但非最优。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于典型消费者维权语境下基本合理，能被识别为服务/交易纠纷中的最后通牒；但未显化‘我’与‘你’的权责关系（如‘as a customer’或‘for this defective item’），语境锚定稍欠具体性。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815210,
+   "id": "chatcmpl-0d8d020a-ed19-9fab-935a-f328a5410915",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 391,
+    "prompt_tokens": 668,
+    "total_tokens": 1059
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的条件关系和威胁意图，但‘I'll call the police if you don't get a refund’错误地将‘退款’主语归为‘you’（你获得退款），而源文‘你不退款’明确指‘你（商家/对方）不给我退款’，即‘you don’t issue/refund me’；动词‘get’造成语义归属混乱，应为‘you don’t give me a refund’或‘you don’t process a refund’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的指令性/威胁性语用功能，以简洁、直接的英语条件句结构（I’ll… if…）实现了原文的施为效果和语气强度，无冗余或弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘报警’直译为‘call the police’是英语母语者可理解的常见对应，符合跨文化威胁表达惯例；但中文‘报警’隐含对公权介入的正式诉求，而英文‘call the police’在消费纠纷中略显夸张（更自然可能是‘file a complaint’或‘report you’），文化适配度良好但非最优。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于典型消费者维权语境下基本合理，能被识别为服务/交易纠纷中的最后通牒；但未显化‘我’与‘你’的权责关系（如‘as a customer’或‘for this defective item’），语境锚定稍欠具体性。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的条件关系和威胁意图，但‘I'll call the police if you don't get a refund’错误地将‘退款’主语归为‘you’（你获得退款），而源文‘你不退款’明确指‘你（商家/对方）不给我退款’，即‘you don’t issue/refund me’；动词‘get’造成语义归属混乱，应为‘you don’t give me a refund’或‘you don’t process a refund’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的指令性/威胁性语用功能，以简洁、直接的英语条件句结构（I’ll… if…）实现了原文的施为效果和语气强度，无冗余或弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘报警’直译为‘call the police’是英语母语者可理解的常见对应，符合跨文化威胁表达惯例；但中文‘报警’隐含对公权介入的正式诉求，而英文‘call the police’在消费纠纷中略显夸张（更自然可能是‘file a complaint’或‘report you’），文化适配度良好但非最优。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于典型消费者维权语境下基本合理，能被识别为服务/交易纠纷中的最后通牒；但未显化‘我’与‘你’的权责关系（如‘as a customer’或‘for this defective item’），语境锚定稍欠具体性。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013164,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

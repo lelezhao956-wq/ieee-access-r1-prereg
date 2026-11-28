@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0635",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "afe15dfa1548c6e3fc4c92092a7588d5241461084af33453a5b5b86d15027d31"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74370d94fad0df4d01cefa6a9d7c0b8306b36fc1d5c7aa08e2e18e588f8ed6e9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:59.289+00:00",
+  "response_received_utc": "2026-11-27T21:47:01.062+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:59.289+00:00",
+  "latency_seconds": 1.773,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:59.289+00:00",
+    "received_utc": "2026-11-27T21:47:01.062+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.773,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fb989fb1-5d88-41c0-b1af-b7b61c6f15ad",
+   "object": "chat.completion",
+   "created": 1795816019,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将被动语态'the order was taken by the rider'误译为主动的'骑手接受了命令'，丢失了'被拿走/被取走'的被动语义，且'as he goes'译为'在去的时候'未准确传达'在行进中/骑行途中'的动态含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体通读后可见译文虽保留了基本句式结构，但核心语义关系（被动、行进状态）在对照源文时明显偏离，局部对应无法弥补整体语义损失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文无显著文化习语，'rider'译为'骑手'在目标文化中可理解，但'命令'的译法在中文语境中略显生硬，未做自然化调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对'order'（命令/订单/顺序）一词多义的语境判断，'在去的时候'表达不够地道，未能提供足够的语境线索帮助读者还原源文场景。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 638,
+    "completion_tokens": 271,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 254
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将被动语态'the order was taken by the rider'误译为主动的'骑手接受了命令'，丢失了'被拿走/被取走'的被动语义，且'as he goes'译为'在去的时候'未准确传达'在行进中/骑行途中'的动态含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体通读后可见译文虽保留了基本句式结构，但核心语义关系（被动、行进状态）在对照源文时明显偏离，局部对应无法弥补整体语义损失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文无显著文化习语，'rider'译为'骑手'在目标文化中可理解，但'命令'的译法在中文语境中略显生硬，未做自然化调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对'order'（命令/订单/顺序）一词多义的语境判断，'在去的时候'表达不够地道，未能提供足够的语境线索帮助读者还原源文场景。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将被动语态'the order was taken by the rider'误译为主动的'骑手接受了命令'，丢失了'被拿走/被取走'的被动语义，且'as he goes'译为'在去的时候'未准确传达'在行进中/骑行途中'的动态含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体通读后可见译文虽保留了基本句式结构，但核心语义关系（被动、行进状态）在对照源文时明显偏离，局部对应无法弥补整体语义损失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文无显著文化习语，'rider'译为'骑手'在目标文化中可理解，但'命令'的译法在中文语境中略显生硬，未做自然化调整。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文缺乏对'order'（命令/订单/顺序）一词多义的语境判断，'在去的时候'表达不够地道，未能提供足够的语境线索帮助读者还原源文场景。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134568,
+ "api_key_env_var": "LLM_API_KEY"
+}

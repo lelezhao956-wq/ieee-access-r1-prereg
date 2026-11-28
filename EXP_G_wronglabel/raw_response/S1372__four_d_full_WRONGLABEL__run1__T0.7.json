@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1372",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6cd74a85da70589f3dac3fca28b710716c756ec8ebd30fc2db2d1142d991939d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "57fb7283923f929091deff8067c17b4802fe0187373c2887a9ed79490954ac25",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:00.418+00:00",
+  "response_received_utc": "2026-11-27T22:47:02.150+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:00.418+00:00",
+  "latency_seconds": 1.732,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:00.418+00:00",
+    "received_utc": "2026-11-27T22:47:02.150+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.732,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7de042a8-adf9-4167-b27b-ac8208aceb5b",
+   "object": "chat.completion",
+   "created": 1795819620,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"整段源文实为中文书籍信息，却被当作英文译成英文，所有关键成分（书名、卷次、数量词、正版标识）均被机械逐字转写，语义完全错位，且末尾括号未闭合造成信息截断。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文语言与任务方向，关键术语如“美丽英文”“拓展知识”“权威美文”“经典语录”均按字面硬译，未区分书名与宣传语，段落结构虽保留但语义传递失败。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"“正版书”被直译为“genuine book”，未考虑英语图书市场惯用“authentic/original edition”等表达，中文电商宣传套话也未做任何跨文化调整。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离图书出版与电商语境，专业术语和宣传语体均未适配目标语言规范，且重复括号与未闭合结构显示缺乏基本语境校验。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 265,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 694
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"整段源文实为中文书籍信息，却被当作英文译成英文，所有关键成分（书名、卷次、数量词、正版标识）均被机械逐字转写，语义完全错位，且末尾括号未闭合造成信息截断。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文语言与任务方向，关键术语如“美丽英文”“拓展知识”“权威美文”“经典语录”均按字面硬译，未区分书名与宣传语，段落结构虽保留但语义传递失败。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"“正版书”被直译为“genuine book”，未考虑英语图书市场惯用“authentic/original edition”等表达，中文电商宣传套话也未做任何跨文化调整。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离图书出版与电商语境，专业术语和宣传语体均未适配目标语言规范，且重复括号与未闭合结构显示缺乏基本语境校验。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"整段源文实为中文书籍信息，却被当作英文译成英文，所有关键成分（书名、卷次、数量词、正版标识）均被机械逐字转写，语义完全错位，且末尾括号未闭合造成信息截断。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文语言与任务方向，关键术语如“美丽英文”“拓展知识”“权威美文”“经典语录”均按字面硬译，未区分书名与宣传语，段落结构虽保留但语义传递失败。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"“正版书”被直译为“genuine book”，未考虑英语图书市场惯用“authentic/original edition”等表达，中文电商宣传套话也未做任何跨文化调整。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离图书出版与电商语境，专业术语和宣传语体均未适配目标语言规范，且重复括号与未闭合结构显示缺乏基本语境校验。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001754,
+ "api_key_env_var": "LLM_API_KEY"
+}

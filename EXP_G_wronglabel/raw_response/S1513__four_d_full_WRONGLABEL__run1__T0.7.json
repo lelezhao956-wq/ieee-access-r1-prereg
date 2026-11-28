@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1513",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8e0c8667e7e4e944092c6cdc7854e2faf0f037b0f060765e8feb4851496ba83f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "31d785096f034ccf3295ecd66f4c2247212de61b6693142c1335d10bf863cea6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:00.493+00:00",
+  "response_received_utc": "2026-11-27T22:31:01.975+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:00.493+00:00",
+  "latency_seconds": 1.482,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:00.493+00:00",
+    "received_utc": "2026-11-27T22:31:01.975+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.482,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1b6136eb-5b61-44bb-a9d0-939ad3191d1b",
+   "object": "chat.completion",
+   "created": 1795818660,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'修好的片'指修好的照片/图片，译文误译为'edit all the photos'（编辑所有照片），丢失'修好'的完成状态且'片'被泛化为'photos'，'坐等效果'的隐含期待效果被简化为'look forward to seeing them'，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'修好的片'应译为'retouched photos'或'edited photos'，译文'edit all the photos'改变了动作性质；'坐等效果'的被动等待效果含义未准确传达，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'坐等'是中文网络口语，译文'look forward to seeing them'虽传达了期待但丢失了'坐等'的轻松等待语气，跨文化适应尚可但未充分体现口语色彩。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在摄影修图语境下基本可理解，但'edit all the photos'暗示编辑全部照片，与源文'修好的片'（修好的照片）有出入，语境适配度一般。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 297,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 642
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'修好的片'指修好的照片/图片，译文误译为'edit all the photos'（编辑所有照片），丢失'修好'的完成状态且'片'被泛化为'photos'，'坐等效果'的隐含期待效果被简化为'look forward to seeing them'，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'修好的片'应译为'retouched photos'或'edited photos'，译文'edit all the photos'改变了动作性质；'坐等效果'的被动等待效果含义未准确传达，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'坐等'是中文网络口语，译文'look forward to seeing them'虽传达了期待但丢失了'坐等'的轻松等待语气，跨文化适应尚可但未充分体现口语色彩。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在摄影修图语境下基本可理解，但'edit all the photos'暗示编辑全部照片，与源文'修好的片'（修好的照片）有出入，语境适配度一般。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'修好的片'指修好的照片/图片，译文误译为'edit all the photos'（编辑所有照片），丢失'修好'的完成状态且'片'被泛化为'photos'，'坐等效果'的隐含期待效果被简化为'look forward to seeing them'，语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'修好的片'应译为'retouched photos'或'edited photos'，译文'edit all the photos'改变了动作性质；'坐等效果'的被动等待效果含义未准确传达，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'坐等'是中文网络口语，译文'look forward to seeing them'虽传达了期待但丢失了'坐等'的轻松等待语气，跨文化适应尚可但未充分体现口语色彩。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在摄影修图语境下基本可理解，但'edit all the photos'暗示编辑全部照片，与源文'修好的片'（修好的照片）有出入，语境适配度一般。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00183,
+ "api_key_env_var": "LLM_API_KEY"
+}

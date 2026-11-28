@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_A",
+ "provider": "deepseek",
+ "item_id": "S1920",
+ "condition": "ablate_D3",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8d26a162aef09dae3d215eca0296ccaea237b3a88e676d3ef46521f9d62986c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "51f6b4d13a3d90bc3a5f643b40b9669d2e126afed19d3343f17a3b6b6b1bbf81",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:27.626+00:00",
+  "response_received_utc": "2026-11-27T21:24:30.552+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:27.626+00:00",
+  "latency_seconds": 2.926,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:27.626+00:00",
+    "received_utc": "2026-11-27T21:24:30.552+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.926,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "642e62c8-bfe7-412a-947a-cfd3edf62a9d",
+   "object": "chat.completion",
+   "created": 1795814667,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义错误和遗漏，如“保修全国联保”误译为“warranty national joint”，“显示类别指针”误译为“display category pointer”，“表底材质精钢”遗漏“材质”且“精钢”译为“stainless steel”不准确，“表盘尺寸男表39.5mm 女表27.4mm”结构混乱，且“表扣类型蝴蝶型”译为“buckle type butterfly type”冗余。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“全国联保”应为“national warranty”，“指针”应为“analog”，“精钢”应为“fine steel”，“人工蓝宝石水晶玻璃”应为“synthetic sapphire crystal”，且译文按源文顺序直译，结构不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未适配目标语言的专业表达习惯，如“保修全国联保”应译为“national warranty coverage”，“蝴蝶型表扣”应译为“butterfly clasp”，译文用词生硬，不符合英语手表产品描述惯例。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够的背景信息帮助读者理解，如“男表”“女表”未明确修饰关系，专业术语翻译不准确，影响目标读者对产品规格的理解。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 732,
+    "completion_tokens": 349,
+    "total_tokens": 1081,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 476
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义错误和遗漏，如“保修全国联保”误译为“warranty national joint”，“显示类别指针”误译为“display category pointer”，“表底材质精钢”遗漏“材质”且“精钢”译为“stainless steel”不准确，“表盘尺寸男表39.5mm 女表27.4mm”结构混乱，且“表扣类型蝴蝶型”译为“buckle type butterfly type”冗余。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“全国联保”应为“national warranty”，“指针”应为“analog”，“精钢”应为“fine steel”，“人工蓝宝石水晶玻璃”应为“synthetic sapphire crystal”，且译文按源文顺序直译，结构不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未适配目标语言的专业表达习惯，如“保修全国联保”应译为“national warranty coverage”，“蝴蝶型表扣”应译为“butterfly clasp”，译文用词生硬，不符合英语手表产品描述惯例。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够的背景信息帮助读者理解，如“男表”“女表”未明确修饰关系，专业术语翻译不准确，影响目标读者对产品规格的理解。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义错误和遗漏，如“保修全国联保”误译为“warranty national joint”，“显示类别指针”误译为“display category pointer”，“表底材质精钢”遗漏“材质”且“精钢”译为“stainless steel”不准确，“表盘尺寸男表39.5mm 女表27.4mm”结构混乱，且“表扣类型蝴蝶型”译为“buckle type butterfly type”冗余。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“全国联保”应为“national warranty”，“指针”应为“analog”，“精钢”应为“fine steel”，“人工蓝宝石水晶玻璃”应为“synthetic sapphire crystal”，且译文按源文顺序直译，结构不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未适配目标语言的专业表达习惯，如“保修全国联保”应译为“national warranty coverage”，“蝴蝶型表扣”应译为“butterfly clasp”，译文用词生硬，不符合英语手表产品描述惯例。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够的背景信息帮助读者理解，如“男表”“女表”未明确修饰关系，专业术语翻译不准确，影响目标读者对产品规格的理解。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00187712,
+ "api_key_env_var": "LLM_API_KEY"
+}

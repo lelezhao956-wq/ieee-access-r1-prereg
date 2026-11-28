@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1127",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b1c46c5b20a920795882ef3b6f4da44a2da80d44f802c8d9e9b2395f14b1e616"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0ed0bf34896b5635ed2c3b190908e02257c866843ce7890cc0593f84a8093ddf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:18.717+00:00",
+  "response_received_utc": "2026-11-27T23:09:20.529+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:18.717+00:00",
+  "latency_seconds": 1.812,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:18.717+00:00",
+    "received_utc": "2026-11-27T23:09:20.529+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.812,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f06bacfc-6ed2-4c7d-bd38-3007f5207af0",
+   "object": "chat.completion",
+   "created": 1795820958,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'冲榜热搜'译为'give rise to attention from the public'丢失'热搜榜'概念，'盘踞热搜榜单'译为'ranks on the top ones'丢失'盘踞'含义，'断崖状'误译为'bluff shape'，'冲向新战场'完全遗漏，且'new tasks have been received'语义被动偏离。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按源文结构完整翻译，遗漏'冲向新战场'等关键信息，且未处理'冲榜热搜'等术语，不符合任务要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项'热搜'、'冲榜'等未恰当处理，'断崖状'误译为'bluff shape'未能传达'断崖式下跌'的隐喻，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络热搜话题操纵的语境，专业术语翻译不准确，且遗漏背景信息，影响目标读者理解。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 282,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 521
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'冲榜热搜'译为'give rise to attention from the public'丢失'热搜榜'概念，'盘踞热搜榜单'译为'ranks on the top ones'丢失'盘踞'含义，'断崖状'误译为'bluff shape'，'冲向新战场'完全遗漏，且'new tasks have been received'语义被动偏离。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按源文结构完整翻译，遗漏'冲向新战场'等关键信息，且未处理'冲榜热搜'等术语，不符合任务要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项'热搜'、'冲榜'等未恰当处理，'断崖状'误译为'bluff shape'未能传达'断崖式下跌'的隐喻，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络热搜话题操纵的语境，专业术语翻译不准确，且遗漏背景信息，影响目标读者理解。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译，如'冲榜热搜'译为'give rise to attention from the public'丢失'热搜榜'概念，'盘踞热搜榜单'译为'ranks on the top ones'丢失'盘踞'含义，'断崖状'误译为'bluff shape'，'冲向新战场'完全遗漏，且'new tasks have been received'语义被动偏离。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按源文结构完整翻译，遗漏'冲向新战场'等关键信息，且未处理'冲榜热搜'等术语，不符合任务要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化专有项'热搜'、'冲榜'等未恰当处理，'断崖状'误译为'bluff shape'未能传达'断崖式下跌'的隐喻，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络热搜话题操纵的语境，专业术语翻译不准确，且遗漏背景信息，影响目标读者理解。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00165156,
+ "api_key_env_var": "LLM_API_KEY"
+}

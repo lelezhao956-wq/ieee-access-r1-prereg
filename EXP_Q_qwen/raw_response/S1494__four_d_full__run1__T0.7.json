@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1494",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "943526f8c29711e80493e82d9308ab2466120e423519080882caa5070893e04c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e5fcff815ee50d70cbfea7c3fbe3776482dd42d0a5b3c2e583d87139731d0f1e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:05.374+00:00",
+  "response_received_utc": "2026-11-27T22:19:15.712+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:05.374+00:00",
+  "latency_seconds": 10.338,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:05.374+00:00",
+    "received_utc": "2026-11-27T22:19:15.712+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.338,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘找不到了’误译为‘it won’t be found’（将来时被动语态，暗示客观不可寻），而源文‘找不到了’是现在完成/状态动词短语，表达骑手当前已确认丢失或无法定位某物（如订单、地点、物品），语义焦点在主观感知与即时状态，且‘it’指代不明，源文中无明确单数宾语；存在严重语义偏移和指代缺失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘找不到了’被错误处理为将来被动式，未识别其作为状态补语的本质；语法上使用won’t be found构成虚假预测性语义，与源文的现实性、即时性状态严重不符；准确性极低，整体结构虽简洁但完全扭曲原意，一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中rider say ‘can’t find it’或‘has lost it’是本地化常用表达，但译文未采用符合英美外卖/物流场景真实话术的惯用语（如‘Your rider can’t locate the address’），文化适配不足；虽无直译文化禁忌，但缺乏领域内自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自O2O配送场景（如外卖App通知），需精准传达骑手定位失败的状态；译文未体现任务背景的关键要素（如地点、订单、取送点），也未适配目标用户预期的清晰、主动、责任归属明确的客服语言风格（应为主动态、具体主语+情态动词）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817946,
+   "id": "chatcmpl-2047ce20-7070-9286-a1be-714564ccc4d7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 408,
+    "prompt_tokens": 693,
+    "total_tokens": 1101
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘找不到了’误译为‘it won’t be found’（将来时被动语态，暗示客观不可寻），而源文‘找不到了’是现在完成/状态动词短语，表达骑手当前已确认丢失或无法定位某物（如订单、地点、物品），语义焦点在主观感知与即时状态，且‘it’指代不明，源文中无明确单数宾语；存在严重语义偏移和指代缺失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘找不到了’被错误处理为将来被动式，未识别其作为状态补语的本质；语法上使用won’t be found构成虚假预测性语义，与源文的现实性、即时性状态严重不符；准确性极低，整体结构虽简洁但完全扭曲原意，一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中rider say ‘can’t find it’或‘has lost it’是本地化常用表达，但译文未采用符合英美外卖/物流场景真实话术的惯用语（如‘Your rider can’t locate the address’），文化适配不足；虽无直译文化禁忌，但缺乏领域内自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自O2O配送场景（如外卖App通知），需精准传达骑手定位失败的状态；译文未体现任务背景的关键要素（如地点、订单、取送点），也未适配目标用户预期的清晰、主动、责任归属明确的客服语言风格（应为主动态、具体主语+情态动词）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘找不到了’误译为‘it won’t be found’（将来时被动语态，暗示客观不可寻），而源文‘找不到了’是现在完成/状态动词短语，表达骑手当前已确认丢失或无法定位某物（如订单、地点、物品），语义焦点在主观感知与即时状态，且‘it’指代不明，源文中无明确单数宾语；存在严重语义偏移和指代缺失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘找不到了’被错误处理为将来被动式，未识别其作为状态补语的本质；语法上使用won’t be found构成虚假预测性语义，与源文的现实性、即时性状态严重不符；准确性极低，整体结构虽简洁但完全扭曲原意，一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中rider say ‘can’t find it’或‘has lost it’是本地化常用表达，但译文未采用符合英美外卖/物流场景真实话术的惯用语（如‘Your rider can’t locate the address’），文化适配不足；虽无直译文化禁忌，但缺乏领域内自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自O2O配送场景（如外卖App通知），需精准传达骑手定位失败的状态；译文未体现任务背景的关键要素（如地点、订单、取送点），也未适配目标用户预期的清晰、主动、责任归属明确的客服语言风格（应为主动态、具体主语+情态动词）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0225",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "46f40fc76934b2e660d98c7c8e4d763d6c213269620994fd6d49dddaf24048b6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "65ae09faa1747a47a09397f1958ab952b33131bf9c49d630ec3cea6b76ab8bc1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:04:35.549+00:00",
+  "response_received_utc": "2026-11-27T23:04:37.098+00:00",
+  "first_request_sent_utc": "2026-11-27T23:04:35.549+00:00",
+  "latency_seconds": 1.55,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:04:35.549+00:00",
+    "received_utc": "2026-11-27T23:04:37.098+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.549,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b0c50322-e0c2-4174-b0e1-d46409547f9f",
+   "object": "chat.completion",
+   "created": 1795820675,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文语义，将“leaving the trailer in the way that I didn't leave in the way”错误处理为“离开拖车的方式是我没有离开的方式”，完全丢失了“以我没做的方式停放拖车”的否定含义，造成语义扭曲和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译路线，但未对源文复杂否定结构进行合理重组，导致输出生硬且语义错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"源文无显著文化专有项，但译文未考虑目标语言表达习惯，生硬直译造成理解障碍，不符合中文自然表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配上下文语境，对“in the way”的解读脱离“停放方式”的语境，导致前后语义矛盾，缺乏背景信息辅助理解。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 265,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 566
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文语义，将“leaving the trailer in the way that I didn't leave in the way”错误处理为“离开拖车的方式是我没有离开的方式”，完全丢失了“以我没做的方式停放拖车”的否定含义，造成语义扭曲和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译路线，但未对源文复杂否定结构进行合理重组，导致输出生硬且语义错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"源文无显著文化专有项，但译文未考虑目标语言表达习惯，生硬直译造成理解障碍，不符合中文自然表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配上下文语境，对“in the way”的解读脱离“停放方式”的语境，导致前后语义矛盾，缺乏背景信息辅助理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文语义，将“leaving the trailer in the way that I didn't leave in the way”错误处理为“离开拖车的方式是我没有离开的方式”，完全丢失了“以我没做的方式停放拖车”的否定含义，造成语义扭曲和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译路线，但未对源文复杂否定结构进行合理重组，导致输出生硬且语义错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"源文无显著文化专有项，但译文未考虑目标语言表达习惯，生硬直译造成理解障碍，不符合中文自然表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配上下文语境，对“in the way”的解读脱离“停放方式”的语境，导致前后语义矛盾，缺乏背景信息辅助理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001626,
+ "api_key_env_var": "LLM_API_KEY"
+}

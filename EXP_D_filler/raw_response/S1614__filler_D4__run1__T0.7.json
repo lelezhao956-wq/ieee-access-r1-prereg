@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1614",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b241aca583f6ee37ebebb4ea3d1ff36588cee0954b9cefbf5982a1ce4ac3fcf0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3159e585eefd72ab7715b68c8ed5fd5ed0c4f90e9737714725137f468bb3fd96",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:05.593+00:00",
+  "response_received_utc": "2026-11-27T22:36:07.147+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:05.593+00:00",
+  "latency_seconds": 1.553,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:05.593+00:00",
+    "received_utc": "2026-11-27T22:36:07.147+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.553,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3fae37f9-1969-4b3a-a47e-48795e0326dd",
+   "object": "chat.completion",
+   "created": 1795818965,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重歪曲源文语义：人名全部误译（如刘遵义→Liu Liu、陈凯先→Chen Keqiang、中村修二→Zhimo Qing、李兰娟→Li Lan Qing等），'澳门大学'误为'Macao University'（应为University of Macau），'澳大荣誉博士学位'误为'Australian honorary doctorate'，并丢失'今日'、'高等学位'等关键信息。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语处理不当：大学名称、人名和'荣誉博士学位'等核心术语均未正确翻译，译文未能准确传达源文含义，且存在大量误译和语义丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'澳大'误译为'Australian'，造成文化指称错误，且人名音译完全不符合目标文化规范，跨文化适应较差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"通读全文后，译文在整体上严重偏离源文，多处关键信息错误或丢失，无法准确传达原文意思。\"\n  },\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 762,
+    "completion_tokens": 304,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 378
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重歪曲源文语义：人名全部误译（如刘遵义→Liu Liu、陈凯先→Chen Keqiang、中村修二→Zhimo Qing、李兰娟→Li Lan Qing等），'澳门大学'误为'Macao University'（应为University of Macau），'澳大荣誉博士学位'误为'Australian honorary doctorate'，并丢失'今日'、'高等学位'等关键信息。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语处理不当：大学名称、人名和'荣誉博士学位'等核心术语均未正确翻译，译文未能准确传达源文含义，且存在大量误译和语义丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'澳大'误译为'Australian'，造成文化指称错误，且人名音译完全不符合目标文化规范，跨文化适应较差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"通读全文后，译文在整体上严重偏离源文，多处关键信息错误或丢失，无法准确传达原文意思。\"\n  },\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重歪曲源文语义：人名全部误译（如刘遵义→Liu Liu、陈凯先→Chen Keqiang、中村修二→Zhimo Qing、李兰娟→Li Lan Qing等），'澳门大学'误为'Macao University'（应为University of Macau），'澳大荣誉博士学位'误为'Australian honorary doctorate'，并丢失'今日'、'高等学位'等关键信息。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语处理不当：大学名称、人名和'荣誉博士学位'等核心术语均未正确翻译，译文未能准确传达源文含义，且存在大量误译和语义丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文将'澳大'误译为'Australian'，造成文化指称错误，且人名音译完全不符合目标文化规范，跨文化适应较差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"通读全文后，译文在整体上严重偏离源文，多处关键信息错误或丢失，无法准确传达原文意思。\"\n  },\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00160168,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1603",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fb9faa3ec521c9817e17c732ee1ba22f10bf2033816524659b11f5fc6b9afcd7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ecf7ddbf696bbf495bb833b8ac689c51574673f175d3ee6ed216d17238e225e9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:59.018+00:00",
+  "response_received_utc": "2026-11-27T22:14:00.739+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:59.018+00:00",
+  "latency_seconds": 1.721,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:59.018+00:00",
+    "received_utc": "2026-11-27T22:14:00.739+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.721,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "65d2b8d4-1fc1-4502-a19e-34847b7c6dba",
+   "object": "chat.completion",
+   "created": 1795817639,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但存在语义偏差：'great scientific problems'弱于'重大科学问题'，'general scientific and technological difficulty solving'生硬且偏离'共性科学技术破解'，'global scientific understanding'窄化了'世界科学事业发展'，'bring in benefits of mankind'语法有误且'bring in'不当。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循源文信息顺序和逻辑结构，但'to promote'重复导致句子结构冗长，部分短语如'general scientific and technological difficulty solving'不符合英语搭配习惯，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语或冲突，采用直译策略基本符合目标文化表达规范，但'bring in benefits of mankind'略显生硬，可优化为更地道的表达。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配科技合作背景，但部分术语如'共性科学技术破解'翻译不准确，'great scientific problems'不够专业，且'global scientific understanding'未准确传达'世界科学事业发展'的领域内涵。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 293,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 240
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但存在语义偏差：'great scientific problems'弱于'重大科学问题'，'general scientific and technological difficulty solving'生硬且偏离'共性科学技术破解'，'global scientific understanding'窄化了'世界科学事业发展'，'bring in benefits of mankind'语法有误且'bring in'不当。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循源文信息顺序和逻辑结构，但'to promote'重复导致句子结构冗长，部分短语如'general scientific and technological difficulty solving'不符合英语搭配习惯，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语或冲突，采用直译策略基本符合目标文化表达规范，但'bring in benefits of mankind'略显生硬，可优化为更地道的表达。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配科技合作背景，但部分术语如'共性科学技术破解'翻译不准确，'great scientific problems'不够专业，且'global scientific understanding'未准确传达'世界科学事业发展'的领域内涵。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但存在语义偏差：'great scientific problems'弱于'重大科学问题'，'general scientific and technological difficulty solving'生硬且偏离'共性科学技术破解'，'global scientific understanding'窄化了'世界科学事业发展'，'bring in benefits of mankind'语法有误且'bring in'不当。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循源文信息顺序和逻辑结构，但'to promote'重复导致句子结构冗长，部分短语如'general scientific and technological difficulty solving'不符合英语搭配习惯，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显文化习语或冲突，采用直译策略基本符合目标文化表达规范，但'bring in benefits of mankind'略显生硬，可优化为更地道的表达。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配科技合作背景，但部分术语如'共性科学技术破解'翻译不准确，'great scientific problems'不够专业，且'global scientific understanding'未准确传达'世界科学事业发展'的领域内涵。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00141968,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0059",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "86d64bf32f722e0defe067ffdd8a7673b55e3e2d1237ddbc2c616f193956e365"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ea3d3ecd62f21f27399a67c0548c383d9c010d9a5a90a8ef90f2e4dcc7d61b2d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:02.226+00:00",
+  "response_received_utc": "2026-11-27T21:29:18.064+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:02.226+00:00",
+  "latency_seconds": 15.838,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:02.226+00:00",
+    "received_utc": "2026-11-27T21:29:18.064+00:00",
+    "http_status": 200,
+    "latency_seconds": 15.838,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'meme-crypto'错译为‘迷因密码’（应为‘迷因币’或‘模因加密货币’）；‘eye-watering’直译为‘令人流泪的’未体现其强调夸张程度的修辞义；‘12th biggest crypto in the world by valuation’误译为‘第12大估值密码’，混淆了‘市值排名’与‘估值大小’概念，且‘密码’完全偏离‘cryptocurrency’本义；‘it's all-time high’中it's系拼写错误（应为its），但译文未察觉并沿用错误指代。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当：‘Shiba Inu’译为‘柴犬’虽字面正确，但在加密货币语境中应加注‘SHIB代币’或说明其为代币名称；‘market cap’译为‘市值’正确，但‘$20 billion’误作‘200亿美元’（漏译‘billion’前的‘20’，实为200亿→200亿美元正确，但原文是$20 billion即200亿美元，此处数字无误；然而‘$20 billion’被译为‘200亿美元’属单位换算正确，但‘20 billion’在中文习惯宜写作‘200亿’，此处‘200亿美元’可接受；核心问题在于‘12th biggest crypto by valuation’被简化为‘第12大估值密码’，语法结构错乱，未体现‘按市值计’的介词逻辑，导致语义严重扭曲。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Meme-crypto'译为‘迷因密码’尝试音意结合，但‘密码’在中文科技语境中易与password/cryptography混淆，未采用业已通用的‘迷因币’（如Dogecoin译‘狗狗币’）；‘eye-watering’未按中文财经报道惯用语‘惊人’‘高达’等自然转译，文化适配不足；整体未考虑中文读者对加密货币排名体系的认知习惯（如需明确‘按市值排名’而非模糊‘估值’）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏金融/区块链领域专业适配：‘crypto’必须译为‘加密货币’而非‘密码’；‘by valuation’须明确为‘按市值’，而非歧义的‘估值’（valuation在金融中特指市值，但中文‘估值’常指企业价值评估，易引发混淆）；未体现原文对比语气（‘despite being down… still stands…’），削弱逻辑张力；目标语言风格未匹配财经新闻的简洁精准要求。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814943,
+   "id": "chatcmpl-b2d97e20-ac3d-9320-ac12-62495f5e92c4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 658,
+    "prompt_tokens": 778,
+    "total_tokens": 1436
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'meme-crypto'错译为‘迷因密码’（应为‘迷因币’或‘模因加密货币’）；‘eye-watering’直译为‘令人流泪的’未体现其强调夸张程度的修辞义；‘12th biggest crypto in the world by valuation’误译为‘第12大估值密码’，混淆了‘市值排名’与‘估值大小’概念，且‘密码’完全偏离‘cryptocurrency’本义；‘it's all-time high’中it's系拼写错误（应为its），但译文未察觉并沿用错误指代。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当：‘Shiba Inu’译为‘柴犬’虽字面正确，但在加密货币语境中应加注‘SHIB代币’或说明其为代币名称；‘market cap’译为‘市值’正确，但‘$20 billion’误作‘200亿美元’（漏译‘billion’前的‘20’，实为200亿→200亿美元正确，但原文是$20 billion即200亿美元，此处数字无误；然而‘$20 billion’被译为‘200亿美元’属单位换算正确，但‘20 billion’在中文习惯宜写作‘200亿’，此处‘200亿美元’可接受；核心问题在于‘12th biggest crypto by valuation’被简化为‘第12大估值密码’，语法结构错乱，未体现‘按市值计’的介词逻辑，导致语义严重扭曲。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Meme-crypto'译为‘迷因密码’尝试音意结合，但‘密码’在中文科技语境中易与password/cryptography混淆，未采用业已通用的‘迷因币’（如Dogecoin译‘狗狗币’）；‘eye-watering’未按中文财经报道惯用语‘惊人’‘高达’等自然转译，文化适配不足；整体未考虑中文读者对加密货币排名体系的认知习惯（如需明确‘按市值排名’而非模糊‘估值’）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏金融/区块链领域专业适配：‘crypto’必须译为‘加密货币’而非‘密码’；‘by valuation’须明确为‘按市值’，而非歧义的‘估值’（valuation在金融中特指市值，但中文‘估值’常指企业价值评估，易引发混淆）；未体现原文对比语气（‘despite being down… still stands…’），削弱逻辑张力；目标语言风格未匹配财经新闻的简洁精准要求。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'meme-crypto'错译为‘迷因密码’（应为‘迷因币’或‘模因加密货币’）；‘eye-watering’直译为‘令人流泪的’未体现其强调夸张程度的修辞义；‘12th biggest crypto in the world by valuation’误译为‘第12大估值密码’，混淆了‘市值排名’与‘估值大小’概念，且‘密码’完全偏离‘cryptocurrency’本义；‘it's all-time high’中it's系拼写错误（应为its），但译文未察觉并沿用错误指代。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当：‘Shiba Inu’译为‘柴犬’虽字面正确，但在加密货币语境中应加注‘SHIB代币’或说明其为代币名称；‘market cap’译为‘市值’正确，但‘$20 billion’误作‘200亿美元’（漏译‘billion’前的‘20’，实为200亿→200亿美元正确，但原文是$20 billion即200亿美元，此处数字无误；然而‘$20 billion’被译为‘200亿美元’属单位换算正确，但‘20 billion’在中文习惯宜写作‘200亿’，此处‘200亿美元’可接受；核心问题在于‘12th biggest crypto by valuation’被简化为‘第12大估值密码’，语法结构错乱，未体现‘按市值计’的介词逻辑，导致语义严重扭曲。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Meme-crypto'译为‘迷因密码’尝试音意结合，但‘密码’在中文科技语境中易与password/cryptography混淆，未采用业已通用的‘迷因币’（如Dogecoin译‘狗狗币’）；‘eye-watering’未按中文财经报道惯用语‘惊人’‘高达’等自然转译，文化适配不足；整体未考虑中文读者对加密货币排名体系的认知习惯（如需明确‘按市值排名’而非模糊‘估值’）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏金融/区块链领域专业适配：‘crypto’必须译为‘加密货币’而非‘密码’；‘by valuation’须明确为‘按市值’，而非歧义的‘估值’（valuation在金融中特指市值，但中文‘估值’常指企业价值评估，易引发混淆）；未体现原文对比语气（‘despite being down… still stands…’），削弱逻辑张力；目标语言风格未匹配财经新闻的简洁精准要求。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0019384,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

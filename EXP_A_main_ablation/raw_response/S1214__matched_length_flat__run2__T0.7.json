@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1214",
+ "condition": "matched_length_flat",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8fe03a9aa4d56869aeeb507ea0a3e99f2128836a072e43d22a72e28aa06a150f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0347c879f9c54fd12c92b7cb5aee653f6ef8abb47f9e03f36f386538e3e3e24a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:44.062+00:00",
+  "response_received_utc": "2026-11-27T21:49:45.880+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:44.062+00:00",
+  "latency_seconds": 1.818,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:44.062+00:00",
+    "received_utc": "2026-11-27T21:49:45.880+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.818,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d9a6276b-6a05-4b6b-86e4-47fde254511d",
+   "object": "chat.completion",
+   "created": 1795816184,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了图书标题、作者、译者、适读年龄等核心信息，但“大玻璃升降机”误译为“Great Glass Lifter”，且末尾“三四五六”被直译为“Three Four Five Six”，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文以列表式结构保留了源文的电商标题格式，但“三四五六”的直译和“Lifter”的误译使目标读者难以准确理解原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"书名、作者、译者等文化专有项基本保留，但“大玻璃升降机”的误译丢失了原作奇幻交通工具的文化意象，末尾数字直译也未做本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文整体保持了源文作为图书商品标题的语境，但“Lifter”和“Three Four Five Six”等表达在英语语境中不自然，影响了标题的可读性和连贯性。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 699,
+    "completion_tokens": 260,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 187
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了图书标题、作者、译者、适读年龄等核心信息，但“大玻璃升降机”误译为“Great Glass Lifter”，且末尾“三四五六”被直译为“Three Four Five Six”，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文以列表式结构保留了源文的电商标题格式，但“三四五六”的直译和“Lifter”的误译使目标读者难以准确理解原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"书名、作者、译者等文化专有项基本保留，但“大玻璃升降机”的误译丢失了原作奇幻交通工具的文化意象，末尾数字直译也未做本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文整体保持了源文作为图书商品标题的语境，但“Lifter”和“Three Four Five Six”等表达在英语语境中不自然，影响了标题的可读性和连贯性。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了图书标题、作者、译者、适读年龄等核心信息，但“大玻璃升降机”误译为“Great Glass Lifter”，且末尾“三四五六”被直译为“Three Four Five Six”，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文以列表式结构保留了源文的电商标题格式，但“三四五六”的直译和“Lifter”的误译使目标读者难以准确理解原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"书名、作者、译者等文化专有项基本保留，但“大玻璃升降机”的误译丢失了原作奇幻交通工具的文化意象，末尾数字直译也未做本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文整体保持了源文作为图书商品标题的语境，但“Lifter”和“Three Four Five Six”等表达在英语语境中不自然，影响了标题的可读性和连贯性。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00123724,
+ "api_key_env_var": "LLM_API_KEY"
+}

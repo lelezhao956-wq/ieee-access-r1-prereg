@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0069",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "eea1b0c6a0e88026f3854fff63b46c54374c3f7443ccfe9f75fe280272ab6d0c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "61836724bb3b8558479483e45278ba3f84d4fae31afb58a07eff88e084d8ceb9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:45.090+00:00",
+  "response_received_utc": "2026-11-27T22:23:54.540+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:45.090+00:00",
+  "latency_seconds": 9.449,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:45.090+00:00",
+    "received_utc": "2026-11-27T22:23:54.540+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.449,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键误译：'rental'被错译为‘租房’而非‘租用车辆’，且‘repainting the rear of the car’被误译为‘重新粉刷汽车后部’（应指车门或后保险杠等局部区域，非整个车尾），语义失准影响责任归属理解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构与源文逻辑一致，时间顺序（回家几周后→收信→列明损坏→划痕→后续重喷）、因果关系和插入成分（破折号引出举例）均得到恰当对应，句式转换自然，未发生信息错位或主次颠倒。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如‘rental’在中文语境中常规对应‘租车’而非‘租房’，虽译文出现错误，但该错误属事实性误译而非文化适配问题；其余表达（如‘划痕’‘重新粉刷’）符合中文汽车服务场景惯用表述，无文化冲突或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"关键语境线索严重错位：‘rental’明确指租车服务（car rental），译作‘租房’彻底脱离上下文（汽车划痕、车体喷漆），导致读者无法识别事件类型（交通租赁纠纷），丧失核心语境锚点，影响对索赔合理性的判断。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818226,
+   "id": "chatcmpl-b1d1c000-bec9-9b0e-98de-96608968089b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 369,
+    "prompt_tokens": 742,
+    "total_tokens": 1111
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键误译：'rental'被错译为‘租房’而非‘租用车辆’，且‘repainting the rear of the car’被误译为‘重新粉刷汽车后部’（应指车门或后保险杠等局部区域，非整个车尾），语义失准影响责任归属理解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构与源文逻辑一致，时间顺序（回家几周后→收信→列明损坏→划痕→后续重喷）、因果关系和插入成分（破折号引出举例）均得到恰当对应，句式转换自然，未发生信息错位或主次颠倒。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如‘rental’在中文语境中常规对应‘租车’而非‘租房’，虽译文出现错误，但该错误属事实性误译而非文化适配问题；其余表达（如‘划痕’‘重新粉刷’）符合中文汽车服务场景惯用表述，无文化冲突或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"关键语境线索严重错位：‘rental’明确指租车服务（car rental），译作‘租房’彻底脱离上下文（汽车划痕、车体喷漆），导致读者无法识别事件类型（交通租赁纠纷），丧失核心语境锚点，影响对索赔合理性的判断。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键误译：'rental'被错译为‘租房’而非‘租用车辆’，且‘repainting the rear of the car’被误译为‘重新粉刷汽车后部’（应指车门或后保险杠等局部区域，非整个车尾），语义失准影响责任归属理解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体结构与源文逻辑一致，时间顺序（回家几周后→收信→列明损坏→划痕→后续重喷）、因果关系和插入成分（破折号引出举例）均得到恰当对应，句式转换自然，未发生信息错位或主次颠倒。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如‘rental’在中文语境中常规对应‘租车’而非‘租房’，虽译文出现错误，但该错误属事实性误译而非文化适配问题；其余表达（如‘划痕’‘重新粉刷’）符合中文汽车服务场景惯用表述，无文化冲突或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"关键语境线索严重错位：‘rental’明确指租车服务（car rental），译作‘租房’彻底脱离上下文（汽车划痕、车体喷漆），导致读者无法识别事件类型（交通租赁纠纷），丧失核心语境锚点，影响对索赔合理性的判断。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013316,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1247",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b895a77e79e12a8edb8a1353207e9288456799284506d925189006c045d02066"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dc1381322196fea3c8472a8f5760fcc460266528ba2e25c31692464d0417155f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:23.626+00:00",
+  "response_received_utc": "2026-11-27T21:35:33.142+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:23.626+00:00",
+  "latency_seconds": 9.516,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:23.626+00:00",
+    "received_utc": "2026-11-27T21:35:33.142+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.516,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达‘要求重新发送’的动作，但‘叫’在中文中是口语化指令动词（≈‘请/让……做某事’），译为‘call for’略显生硬且语义偏移——‘call for’常表‘迫切需要’而非‘发出指令’；更自然的对应是‘request resending’或‘ask to resend’；无明显信息遗漏或文化隐含意义未处理。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘重送’译为‘resending’准确；动词‘叫’的指令性未充分还原，语法上‘call for resending’结构合法但语用不当，属误译而非语法错误；整体句式简洁，段落结构（单句）与源文一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"无文化习语或地域特异性表达，‘resending’是技术场景中通用、中立、目标文化（英语技术交流）完全接受的标准术语，无需本地化调整，符合英语母语者在IT/通信等场景下的自然指令表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配常见数字通信或系统操作语境（如邮件、文件传输失败提示），但‘Then call for resending’缺乏命令语气强度和操作明确性；专业场景中更常用祈使句如‘Resend it’或‘Please resend’，当前译文稍显被动且间接，影响执行效率。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815324,
+   "id": "chatcmpl-4c5a023e-8198-9c56-804c-bb3dec45e321",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 687,
+    "total_tokens": 1059
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达‘要求重新发送’的动作，但‘叫’在中文中是口语化指令动词（≈‘请/让……做某事’），译为‘call for’略显生硬且语义偏移——‘call for’常表‘迫切需要’而非‘发出指令’；更自然的对应是‘request resending’或‘ask to resend’；无明显信息遗漏或文化隐含意义未处理。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘重送’译为‘resending’准确；动词‘叫’的指令性未充分还原，语法上‘call for resending’结构合法但语用不当，属误译而非语法错误；整体句式简洁，段落结构（单句）与源文一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"无文化习语或地域特异性表达，‘resending’是技术场景中通用、中立、目标文化（英语技术交流）完全接受的标准术语，无需本地化调整，符合英语母语者在IT/通信等场景下的自然指令表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配常见数字通信或系统操作语境（如邮件、文件传输失败提示），但‘Then call for resending’缺乏命令语气强度和操作明确性；专业场景中更常用祈使句如‘Resend it’或‘Please resend’，当前译文稍显被动且间接，影响执行效率。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达‘要求重新发送’的动作，但‘叫’在中文中是口语化指令动词（≈‘请/让……做某事’），译为‘call for’略显生硬且语义偏移——‘call for’常表‘迫切需要’而非‘发出指令’；更自然的对应是‘request resending’或‘ask to resend’；无明显信息遗漏或文化隐含意义未处理。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘重送’译为‘resending’准确；动词‘叫’的指令性未充分还原，语法上‘call for resending’结构合法但语用不当，属误译而非语法错误；整体句式简洁，段落结构（单句）与源文一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"无文化习语或地域特异性表达，‘resending’是技术场景中通用、中立、目标文化（英语技术交流）完全接受的标准术语，无需本地化调整，符合英语母语者在IT/通信等场景下的自然指令表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配常见数字通信或系统操作语境（如邮件、文件传输失败提示），但‘Then call for resending’缺乏命令语气强度和操作明确性；专业场景中更常用祈使句如‘Resend it’或‘Please resend’，当前译文稍显被动且间接，影响执行效率。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012936,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

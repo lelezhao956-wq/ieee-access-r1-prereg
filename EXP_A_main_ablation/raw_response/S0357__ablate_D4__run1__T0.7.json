@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0357",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8251489c2c2ea2f30aaa6b239b89c561f0545b9517727cd112cc291bab914119"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "56ef59cba6c04c53fe8291eedb6256ae00455ffc10439f87a2cb6bdcc7c87d7f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:58.860+00:00",
+  "response_received_utc": "2026-11-27T22:03:01.083+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:58.860+00:00",
+  "latency_seconds": 2.224,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:58.860+00:00",
+    "received_utc": "2026-11-27T22:03:01.083+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.224,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d32b0482-c220-4fb3-8d8d-8b6a27862005",
+   "object": "chat.completion",
+   "created": 1795816979,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'are you there?'直译为'你在那里吗？'，字面意思正确，但源文在此语境下通常是确认对方是否在听或在线（如打电话、通讯中），隐含意义是'你在听吗/你在吗'，译文未传达此隐含意义，且'那里'指代不明，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'are you there'的常见交际译法应为'你在吗'或'你在听吗'，译文'你在那里吗'过于直译，未准确传达源文含义，属于语用误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该表达无特定文化习语，但中文交际中更自然的说法是'你在吗'，译文'你在那里吗'虽可理解但不符合目标语常用表达规范，跨文化适应略有不足。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 235,
+    "total_tokens": 759,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 140
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'are you there?'直译为'你在那里吗？'，字面意思正确，但源文在此语境下通常是确认对方是否在听或在线（如打电话、通讯中），隐含意义是'你在听吗/你在吗'，译文未传达此隐含意义，且'那里'指代不明，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'are you there'的常见交际译法应为'你在吗'或'你在听吗'，译文'你在那里吗'过于直译，未准确传达源文含义，属于语用误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该表达无特定文化习语，但中文交际中更自然的说法是'你在吗'，译文'你在那里吗'虽可理解但不符合目标语常用表达规范，跨文化适应略有不足。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'are you there?'直译为'你在那里吗？'，字面意思正确，但源文在此语境下通常是确认对方是否在听或在线（如打电话、通讯中），隐含意义是'你在听吗/你在吗'，译文未传达此隐含意义，且'那里'指代不明，造成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'are you there'的常见交际译法应为'你在吗'或'你在听吗'，译文'你在那里吗'过于直译，未准确传达源文含义，属于语用误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该表达无特定文化习语，但中文交际中更自然的说法是'你在吗'，译文'你在那里吗'虽可理解但不符合目标语常用表达规范，跨文化适应略有不足。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00108768,
+ "api_key_env_var": "LLM_API_KEY"
+}

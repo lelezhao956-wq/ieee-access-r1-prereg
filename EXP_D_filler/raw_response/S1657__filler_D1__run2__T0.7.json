@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1657",
+ "condition": "filler_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cf8efac4a43c40c1b4c4cd53d5c246b5095873533f9102ff34b66fab3b55247a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "758d70870ddc60190c4a49d76a6b81d09bea22c4847a28148d02b5bd64a3221e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:35.922+00:00",
+  "response_received_utc": "2026-11-27T21:47:38.900+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:35.922+00:00",
+  "latency_seconds": 2.978,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:35.922+00:00",
+    "received_utc": "2026-11-27T21:47:38.900+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.978,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1e842bee-90b5-4f21-9864-09156518e523",
+   "object": "chat.completion",
+   "created": 1795816056,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“月经无法控制”译为“Menstruation is uncontrollable”，基本传达了原意，但“starting within a few days until the end of 24 hours of bleeding”与源文“开始到结束为止的几天内24小时流血”含义不符，源文指月经期间几天内24小时持续流血，译文却表达为开始后几天直到24小时流血结束，且“can only be done with”主语缺失，整体语义偏差较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“卫生巾”误译为“toilet towel”（应为sanitary pad），“卫生棉条”误译为“sanitary cotton pad”（应为tampon），且“24小时流血”的表述顺序混乱，导致准确性严重受损，语法上主语缺失和悬垂结构也影响理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“卫生巾”直译为“toilet towel”、“卫生棉条”译为“sanitary cotton pad”，未能采用目标文化中通用的“sanitary pad”和“tampon”，造成文化适配不足，但“防止流到衣服椅子上”译为“prevent the flow of blood to the chair”基本可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未使用月经卫生用品的标准英文术语，且句子结构破碎（如“can only be done with”无明确主语），不符合健康/医学语境下的专业表达规范，背景信息传达不充分。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 701,
+    "completion_tokens": 365,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 189
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“月经无法控制”译为“Menstruation is uncontrollable”，基本传达了原意，但“starting within a few days until the end of 24 hours of bleeding”与源文“开始到结束为止的几天内24小时流血”含义不符，源文指月经期间几天内24小时持续流血，译文却表达为开始后几天直到24小时流血结束，且“can only be done with”主语缺失，整体语义偏差较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“卫生巾”误译为“toilet towel”（应为sanitary pad），“卫生棉条”误译为“sanitary cotton pad”（应为tampon），且“24小时流血”的表述顺序混乱，导致准确性严重受损，语法上主语缺失和悬垂结构也影响理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“卫生巾”直译为“toilet towel”、“卫生棉条”译为“sanitary cotton pad”，未能采用目标文化中通用的“sanitary pad”和“tampon”，造成文化适配不足，但“防止流到衣服椅子上”译为“prevent the flow of blood to the chair”基本可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未使用月经卫生用品的标准英文术语，且句子结构破碎（如“can only be done with”无明确主语），不符合健康/医学语境下的专业表达规范，背景信息传达不充分。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“月经无法控制”译为“Menstruation is uncontrollable”，基本传达了原意，但“starting within a few days until the end of 24 hours of bleeding”与源文“开始到结束为止的几天内24小时流血”含义不符，源文指月经期间几天内24小时持续流血，译文却表达为开始后几天直到24小时流血结束，且“can only be done with”主语缺失，整体语义偏差较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“卫生巾”误译为“toilet towel”（应为sanitary pad），“卫生棉条”误译为“sanitary cotton pad”（应为tampon），且“24小时流血”的表述顺序混乱，导致准确性严重受损，语法上主语缺失和悬垂结构也影响理解。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“卫生巾”直译为“toilet towel”、“卫生棉条”译为“sanitary cotton pad”，未能采用目标文化中通用的“sanitary pad”和“tampon”，造成文化适配不足，但“防止流到衣服椅子上”译为“prevent the flow of blood to the chair”基本可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未使用月经卫生用品的标准英文术语，且句子结构破碎（如“can only be done with”无明确主语），不符合健康/医学语境下的专业表达规范，背景信息传达不充分。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00165924,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0163",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "79377f72722127cd63af0bab93a8e3782419f20ca1c1bb1975c95a80a55779b5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1a8451450b382a7561857adf61aa76bc8b12f3cf4588d772d737ce4bbe5f505d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:01.296+00:00",
+  "response_received_utc": "2026-11-27T21:44:03.034+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:01.296+00:00",
+  "latency_seconds": 1.738,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:01.296+00:00",
+    "received_utc": "2026-11-27T21:44:03.034+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.738,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c958f7b5-0ae9-464d-a9f7-d299a791dcf2",
+   "object": "chat.completion",
+   "created": 1795815841,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"主要信息传达正确，但“books”在数字阅读/应用上下文中应译为“书籍”而非“账簿”（账簿易联想到会计），且“will be load”语法错误源文中的“load”应为“loaded”，译文未体现这一错误但语义上可理解为“加载”，整体语义基本准确但有术语误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后整体比较，译文基本传达了源文意思，但“账簿”一词与上下文（同步书籍）不符，属于局部误译，影响整体印象。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合中文表达规范，无明显文化习语冲突，“sign in”译为“登录”恰当，但“账簿”在中文文化中常指会计账本，与数字书籍语境不符，需调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配任务背景（账户同步），但“账簿”这一术语在数字阅读领域不专业，易引起歧义，未完全满足专业语境要求。\"\n  },\n  \"overall_score\": 3.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 668,
+    "completion_tokens": 296,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 156
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"主要信息传达正确，但“books”在数字阅读/应用上下文中应译为“书籍”而非“账簿”（账簿易联想到会计），且“will be load”语法错误源文中的“load”应为“loaded”，译文未体现这一错误但语义上可理解为“加载”，整体语义基本准确但有术语误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后整体比较，译文基本传达了源文意思，但“账簿”一词与上下文（同步书籍）不符，属于局部误译，影响整体印象。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合中文表达规范，无明显文化习语冲突，“sign in”译为“登录”恰当，但“账簿”在中文文化中常指会计账本，与数字书籍语境不符，需调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配任务背景（账户同步），但“账簿”这一术语在数字阅读领域不专业，易引起歧义，未完全满足专业语境要求。\"\n  },\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"主要信息传达正确，但“books”在数字阅读/应用上下文中应译为“书籍”而非“账簿”（账簿易联想到会计），且“will be load”语法错误源文中的“load”应为“loaded”，译文未体现这一错误但语义上可理解为“加载”，整体语义基本准确但有术语误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后整体比较，译文基本传达了源文意思，但“账簿”一词与上下文（同步书籍）不符，属于局部误译，影响整体印象。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文符合中文表达规范，无明显文化习语冲突，“sign in”译为“登录”恰当，但“账簿”在中文文化中常指会计账本，与数字书籍语境不符，需调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配任务背景（账户同步），但“账簿”这一术语在数字阅读领域不专业，易引起歧义，未完全满足专业语境要求。\"\n  },\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00135024,
+ "api_key_env_var": "LLM_API_KEY"
+}

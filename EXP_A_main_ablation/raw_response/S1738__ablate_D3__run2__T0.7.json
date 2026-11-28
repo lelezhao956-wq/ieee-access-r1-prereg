@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1738",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5c01b3fd52538bd5617ff8cf040860c0b35a55ef18e6ddedcfcf394731451d90"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "48ac172fdbc22a88b4050295bf0ff0c079b6ee04ef3d3893c3e621e3221fa62f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:33.703+00:00",
+  "response_received_utc": "2026-11-27T22:28:35.509+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:33.703+00:00",
+  "latency_seconds": 1.806,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:33.703+00:00",
+    "received_utc": "2026-11-27T22:28:35.509+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.806,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3b319230-a999-4524-87cc-ad79a4398e12",
+   "object": "chat.completion",
+   "created": 1795818513,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但存在语义偏差：'because they reduce' 误将'少了'（lack of）归因为互联网平台主动减少成本；'maximize the leverage of insurance' 对'撬动保险的杠杆'处理不够准确，未体现'利用杠杆效应'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'缴费模式'译为'payment mode'可接受，'性价比高'译为'cost-effective'基本恰当，但'撬动保险的杠杆'译法生硬；句子结构因并列成分过多导致语义层次不够清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配保险专业语境，未涉及显著文化差异，目标读者能理解大意，但'撬动杠杆'的比喻在英语中未充分本地化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般保险领域语境，但'营业网点'译为'business outlets'不够专业（宜用'physical branches'），'业务员工资'译为'salesman salaries'用词不当（宜用'agents' commissions'），影响专业语境下的准确性。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 299,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 393
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但存在语义偏差：'because they reduce' 误将'少了'（lack of）归因为互联网平台主动减少成本；'maximize the leverage of insurance' 对'撬动保险的杠杆'处理不够准确，未体现'利用杠杆效应'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'缴费模式'译为'payment mode'可接受，'性价比高'译为'cost-effective'基本恰当，但'撬动保险的杠杆'译法生硬；句子结构因并列成分过多导致语义层次不够清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配保险专业语境，未涉及显著文化差异，目标读者能理解大意，但'撬动杠杆'的比喻在英语中未充分本地化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般保险领域语境，但'营业网点'译为'business outlets'不够专业（宜用'physical branches'），'业务员工资'译为'salesman salaries'用词不当（宜用'agents' commissions'），影响专业语境下的准确性。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但存在语义偏差：'because they reduce' 误将'少了'（lack of）归因为互联网平台主动减少成本；'maximize the leverage of insurance' 对'撬动保险的杠杆'处理不够准确，未体现'利用杠杆效应'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'缴费模式'译为'payment mode'可接受，'性价比高'译为'cost-effective'基本恰当，但'撬动保险的杠杆'译法生硬；句子结构因并列成分过多导致语义层次不够清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配保险专业语境，未涉及显著文化差异，目标读者能理解大意，但'撬动杠杆'的比喻在英语中未充分本地化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般保险领域语境，但'营业网点'译为'business outlets'不够专业（宜用'physical branches'），'业务员工资'译为'salesman salaries'用词不当（宜用'agents' commissions'），影响专业语境下的准确性。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159412,
+ "api_key_env_var": "LLM_API_KEY"
+}

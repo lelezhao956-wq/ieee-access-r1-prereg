@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1333",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2e578eb31a5f19a1237b09b50a370dee6ac03414ecea81d90bd1c21f68ccf9d0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f5d9ad7f04ae04e3abcf9e31568e245004f7e632746bfb2480af5e76287b9bff",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:46.212+00:00",
+  "response_received_utc": "2026-11-27T22:47:48.268+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:46.212+00:00",
+  "latency_seconds": 2.056,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:46.212+00:00",
+    "received_utc": "2026-11-27T22:47:48.268+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.056,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6c292d4d-7c8e-418f-9ef0-1756e0b02134",
+   "object": "chat.completion",
+   "created": 1795819666,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文是中文，但被错误地标注为英语，译文是中文，源文与译文实际为同一语言，语义内容基本一致但方向颠倒，整体语义对应较好。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文语言标注错误（英语），实际为中文，导致翻译方向路由错误，译文直接复制了源文内容而非进行翻译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文中的“小主”和“支雲”在译文中以拼音和直译方式保留，文化专有项处理基本可接受，但缺乏进一步解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"由于源文语言标注错误，整个翻译任务的语境锚定失效，译文与源文实为同一文本，未体现翻译转换。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 224,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 659
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文是中文，但被错误地标注为英语，译文是中文，源文与译文实际为同一语言，语义内容基本一致但方向颠倒，整体语义对应较好。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文语言标注错误（英语），实际为中文，导致翻译方向路由错误，译文直接复制了源文内容而非进行翻译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文中的“小主”和“支雲”在译文中以拼音和直译方式保留，文化专有项处理基本可接受，但缺乏进一步解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"由于源文语言标注错误，整个翻译任务的语境锚定失效，译文与源文实为同一文本，未体现翻译转换。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文是中文，但被错误地标注为英语，译文是中文，源文与译文实际为同一语言，语义内容基本一致但方向颠倒，整体语义对应较好。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文语言标注错误（英语），实际为中文，导致翻译方向路由错误，译文直接复制了源文内容而非进行翻译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文中的“小主”和“支雲”在译文中以拼音和直译方式保留，文化专有项处理基本可接受，但缺乏进一步解释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"由于源文语言标注错误，整个翻译任务的语境锚定失效，译文与源文实为同一文本，未体现翻译转换。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001555,
+ "api_key_env_var": "LLM_API_KEY"
+}

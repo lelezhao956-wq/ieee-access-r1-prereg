@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1380",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bff9cb95c7e679a0679aa37914285e949d45249afb8af80eafd9ec221ce0990b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e51bbbb959c08368fc02997f3949332d2a028d8b518fc93b5db010daf231610c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:42.166+00:00",
+  "response_received_utc": "2026-11-27T21:54:45.107+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:42.166+00:00",
+  "latency_seconds": 2.942,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:42.166+00:00",
+    "received_utc": "2026-11-27T21:54:45.107+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.942,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9f9e4bb8-4938-4944-a842-046f240fb12d",
+   "object": "chat.completion",
+   "created": 1795816482,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了‘没有抗风险能力者慎买’和‘网购有风险’的核心意思，但‘一丁点儿’的程度强调被弱化为‘totally no’，且‘购物需谨慎’的劝诫语气在‘be cautious please’中显得生硬，存在轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语‘抗风险能力’译为‘risk resistance capacity’虽可理解但不够地道，‘慎买’处理为‘be cautious before buying’稍显冗长，整体准确性尚可但表达不够自然。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文保留了警示和劝诫的意图，但‘网购有风险，购物需谨慎’这一中文常见对仗口号在英文中缺乏相应的简洁韵律，文化语用效果有所减弱。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配英语网购警示语的习惯表达（如‘Buyer beware’），‘be cautious please’等措辞不符合目标语言在该语境下的自然风格，显得生硬且不够专业。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 300,
+    "total_tokens": 863,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 563
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了‘没有抗风险能力者慎买’和‘网购有风险’的核心意思，但‘一丁点儿’的程度强调被弱化为‘totally no’，且‘购物需谨慎’的劝诫语气在‘be cautious please’中显得生硬，存在轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语‘抗风险能力’译为‘risk resistance capacity’虽可理解但不够地道，‘慎买’处理为‘be cautious before buying’稍显冗长，整体准确性尚可但表达不够自然。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文保留了警示和劝诫的意图，但‘网购有风险，购物需谨慎’这一中文常见对仗口号在英文中缺乏相应的简洁韵律，文化语用效果有所减弱。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配英语网购警示语的习惯表达（如‘Buyer beware’），‘be cautious please’等措辞不符合目标语言在该语境下的自然风格，显得生硬且不够专业。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了‘没有抗风险能力者慎买’和‘网购有风险’的核心意思，但‘一丁点儿’的程度强调被弱化为‘totally no’，且‘购物需谨慎’的劝诫语气在‘be cautious please’中显得生硬，存在轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语‘抗风险能力’译为‘risk resistance capacity’虽可理解但不够地道，‘慎买’处理为‘be cautious before buying’稍显冗长，整体准确性尚可但表达不够自然。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文保留了警示和劝诫的意图，但‘网购有风险，购物需谨慎’这一中文常见对仗口号在英文中缺乏相应的简洁韵律，文化语用效果有所减弱。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配英语网购警示语的习惯表达（如‘Buyer beware’），‘be cautious please’等措辞不符合目标语言在该语境下的自然风格，显得生硬且不够专业。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001763,
+ "api_key_env_var": "LLM_API_KEY"
+}

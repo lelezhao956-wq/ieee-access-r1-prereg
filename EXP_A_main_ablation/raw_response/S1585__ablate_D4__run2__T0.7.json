@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1585",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ad8ad84dcd7c0474880c51405b778e11fd4bd1448bf3de3088063b9d3bb49987"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fdd649b1b49b39c4d77152b90d9e1a44a3b1065bafd3d58aa7dd8bfa7e8599a1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:09.826+00:00",
+  "response_received_utc": "2026-11-27T22:20:10.965+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:09.826+00:00",
+  "latency_seconds": 1.14,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:09.826+00:00",
+    "received_utc": "2026-11-27T22:20:10.965+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.14,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fd858b49-6bd4-4dea-9073-c36f2551e977",
+   "object": "chat.completion",
+   "created": 1795818009,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心语义传达准确，但'漏送了'译为'was missed'未明确体现'送达'含义，'我们有人'译为'someone'丢失了'我们中有人'的限定，属轻微信息丢失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'漏送'和'我们有人'处理基本恰当，但'漏送'的译法未完全体现'递送'语境，'我们有人'的范围限定略有模糊。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文符合目标文化表达规范，无文化习语冲突，'thanks'保留礼貌用语，跨文化适应自然。\"},\n  \"overall_score\": 4.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 183,
+    "total_tokens": 729,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 162
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心语义传达准确，但'漏送了'译为'was missed'未明确体现'送达'含义，'我们有人'译为'someone'丢失了'我们中有人'的限定，属轻微信息丢失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'漏送'和'我们有人'处理基本恰当，但'漏送'的译法未完全体现'递送'语境，'我们有人'的范围限定略有模糊。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文符合目标文化表达规范，无文化习语冲突，'thanks'保留礼貌用语，跨文化适应自然。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心语义传达准确，但'漏送了'译为'was missed'未明确体现'送达'含义，'我们有人'译为'someone'丢失了'我们中有人'的限定，属轻微信息丢失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'漏送'和'我们有人'处理基本恰当，但'漏送'的译法未完全体现'递送'语境，'我们有人'的范围限定略有模糊。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文符合目标文化表达规范，无文化习语冲突，'thanks'保留礼貌用语，跨文化适应自然。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00090168,
+ "api_key_env_var": "LLM_API_KEY"
+}

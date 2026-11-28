@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1554",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cbb44c749043b2f195d7a81bd32f8b2bfd44552387e3d434e7b125c8477ff577"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3a41a623c31cee37459b6af588cd6d2a8ca8c8fbf28ef2318040f25445538bbe",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:05.758+00:00",
+  "response_received_utc": "2026-11-27T22:57:08.533+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:05.758+00:00",
+  "latency_seconds": 2.775,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:05.758+00:00",
+    "received_utc": "2026-11-27T22:57:08.533+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.775,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8e740b19-2a1f-46c7-a84a-07c5900a3696",
+   "object": "chat.completion",
+   "created": 1795820225,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文传达了核心信息（13元只有一个虾饺），但'其中'被译为'One of them'，暗示从一组中选取一个，而源文'其中'更可能指'在这顿饭/订单中'，存在轻微语义偏移；'就一个'的强调语气在'only one'中有所体现，但'就'的惊讶和不满情绪未完全传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按提示要求进行结构化评估，缺少对语义归因、文化映射等维度的详细分析，仅给出简略判断。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虾饺作为广式点心无需特殊文化调整，译文直接保留'shrimp dumpling'，但未解释其文化背景，目标读者可能不了解其典型价格，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常抱怨语境，但'One of them'指代不够明确，可能造成读者困惑；未提供足够背景说明'13元'的货币单位（如人民币），在跨文化语境中可能产生歧义。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 288,
+    "total_tokens": 829,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文传达了核心信息（13元只有一个虾饺），但'其中'被译为'One of them'，暗示从一组中选取一个，而源文'其中'更可能指'在这顿饭/订单中'，存在轻微语义偏移；'就一个'的强调语气在'only one'中有所体现，但'就'的惊讶和不满情绪未完全传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按提示要求进行结构化评估，缺少对语义归因、文化映射等维度的详细分析，仅给出简略判断。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虾饺作为广式点心无需特殊文化调整，译文直接保留'shrimp dumpling'，但未解释其文化背景，目标读者可能不了解其典型价格，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常抱怨语境，但'One of them'指代不够明确，可能造成读者困惑；未提供足够背景说明'13元'的货币单位（如人民币），在跨文化语境中可能产生歧义。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文传达了核心信息（13元只有一个虾饺），但'其中'被译为'One of them'，暗示从一组中选取一个，而源文'其中'更可能指'在这顿饭/订单中'，存在轻微语义偏移；'就一个'的强调语气在'only one'中有所体现，但'就'的惊讶和不满情绪未完全传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按提示要求进行结构化评估，缺少对语义归因、文化映射等维度的详细分析，仅给出简略判断。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虾饺作为广式点心无需特殊文化调整，译文直接保留'shrimp dumpling'，但未解释其文化背景，目标读者可能不了解其典型价格，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常抱怨语境，但'One of them'指代不够明确，可能造成读者困惑；未提供足够背景说明'13元'的货币单位（如人民币），在跨文化语境中可能产生歧义。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00131668,
+ "api_key_env_var": "LLM_API_KEY"
+}

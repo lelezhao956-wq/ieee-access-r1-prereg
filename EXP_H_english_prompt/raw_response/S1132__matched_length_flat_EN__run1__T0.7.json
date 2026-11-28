@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1132",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "48c884e3c1e482157fe92fe1970be73d420076ff8939e4152fb09fbb085dee59"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ec60651686cee0f797ef9afd6337fdb39c7fc32ceb4196ec540cf862ec97810d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:22.237+00:00",
+  "response_received_utc": "2026-11-27T22:13:23.721+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:22.237+00:00",
+  "latency_seconds": 1.484,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:22.237+00:00",
+    "received_utc": "2026-11-27T22:13:23.721+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.484,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d12fc326-d238-4f1b-9631-d02a1b7ab9ea",
+   "object": "chat.completion",
+   "created": 1795817602,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation grossly misinterprets key terms: '反贼' as 'anti-drug' (should be 'rebel'), '五毛' as 'blasphemes' (should be 'fifty-cent party'), '左癫' as 'left fist' (should be 'left lunatic'), and '右狗' as 'right dog' (should be 'right dog' but used as an insult, not literally), severely distorting the meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source's overall structure and sequence, but the phrasing 'tells my friends this way' is awkward and less natural than 'tells my friends'.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The translation fails to convey the Chinese political slang and insults, instead producing nonsensical English phrases that lose the cultural context entirely.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not maintain the intended contrast between the two insults and the middle path, and the mistranslation of key terms undermines the overall context.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 766,
+    "completion_tokens": 278,
+    "total_tokens": 1044,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 766
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation grossly misinterprets key terms: '反贼' as 'anti-drug' (should be 'rebel'), '五毛' as 'blasphemes' (should be 'fifty-cent party'), '左癫' as 'left fist' (should be 'left lunatic'), and '右狗' as 'right dog' (should be 'right dog' but used as an insult, not literally), severely distorting the meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source's overall structure and sequence, but the phrasing 'tells my friends this way' is awkward and less natural than 'tells my friends'.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The translation fails to convey the Chinese political slang and insults, instead producing nonsensical English phrases that lose the cultural context entirely.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not maintain the intended contrast between the two insults and the middle path, and the mistranslation of key terms undermines the overall context.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation grossly misinterprets key terms: '反贼' as 'anti-drug' (should be 'rebel'), '五毛' as 'blasphemes' (should be 'fifty-cent party'), '左癫' as 'left fist' (should be 'left lunatic'), and '右狗' as 'right dog' (should be 'right dog' but used as an insult, not literally), severely distorting the meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source's overall structure and sequence, but the phrasing 'tells my friends this way' is awkward and less natural than 'tells my friends'.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The translation fails to convey the Chinese political slang and insults, instead producing nonsensical English phrases that lose the cultural context entirely.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not maintain the intended contrast between the two insults and the middle path, and the mistranslation of key terms undermines the overall context.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001878,
+ "api_key_env_var": "LLM_API_KEY"
+}

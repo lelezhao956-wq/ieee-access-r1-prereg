@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "F",
+ "provider": "deepseek",
+ "item_id": "S1026",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.0,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9ac8c3a79d4065fd0702575c65f12afb7b15769957dbf9a991ad4ff91b79e695"
+    }
+   ],
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "52b215a3c2319c863353f55beaa418a42104b092a300bf700dcc0b84a6a303d8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:52.858+00:00",
+  "response_received_utc": "2026-11-27T22:04:54.453+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:52.858+00:00",
+  "latency_seconds": 1.595,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:52.858+00:00",
+    "received_utc": "2026-11-27T22:04:54.453+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.595,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "eaafd121-539f-4ac3-b2fe-d910fcc0b8cb",
+   "object": "chat.completion",
+   "created": 1795817093,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误，如将“不少于5个岗位信息”误译为“no less than 500% job information”，将“有就业意愿的困难家庭毕业生”误译为“graduates who have difficulties in employment with their career aspirations”，且“六个一批”的翻译不完整、不准确，导致核心信息严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确传达源文的政策意图和具体措施，如“一生一策”误译为“one-life-one policy”，“拓宽应征入伍一批”误译为“recruiting groups”，关键信息传递错误，影响读者对原文指令的理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文对中国特色政策术语（如“六个一批”“一生一策”“应征入伍”）的翻译生硬且不准确，缺乏文化背景的适当转换，易造成目标语读者理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在上下文连贯性上存在多处断裂，如“500% job information”与后文“确保帮扶”逻辑矛盾，且“六个一批”的列举结构混乱，未能保持原文的语境逻辑。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 860,
+    "completion_tokens": 298,
+    "total_tokens": 1158,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 220
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误，如将“不少于5个岗位信息”误译为“no less than 500% job information”，将“有就业意愿的困难家庭毕业生”误译为“graduates who have difficulties in employment with their career aspirations”，且“六个一批”的翻译不完整、不准确，导致核心信息严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确传达源文的政策意图和具体措施，如“一生一策”误译为“one-life-one policy”，“拓宽应征入伍一批”误译为“recruiting groups”，关键信息传递错误，影响读者对原文指令的理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文对中国特色政策术语（如“六个一批”“一生一策”“应征入伍”）的翻译生硬且不准确，缺乏文化背景的适当转换，易造成目标语读者理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在上下文连贯性上存在多处断裂，如“500% job information”与后文“确保帮扶”逻辑矛盾，且“六个一批”的列举结构混乱，未能保持原文的语境逻辑。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误，如将“不少于5个岗位信息”误译为“no less than 500% job information”，将“有就业意愿的困难家庭毕业生”误译为“graduates who have difficulties in employment with their career aspirations”，且“六个一批”的翻译不完整、不准确，导致核心信息严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确传达源文的政策意图和具体措施，如“一生一策”误译为“one-life-one policy”，“拓宽应征入伍一批”误译为“recruiting groups”，关键信息传递错误，影响读者对原文指令的理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文对中国特色政策术语（如“六个一批”“一生一策”“应征入伍”）的翻译生硬且不准确，缺乏文化背景的适当转换，易造成目标语读者理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在上下文连贯性上存在多处断裂，如“500% job information”与后文“确保帮扶”逻辑矛盾，且“六个一批”的列举结构混乱，未能保持原文的语境逻辑。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014248,
+ "api_key_env_var": "LLM_API_KEY"
+}

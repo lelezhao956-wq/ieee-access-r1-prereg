@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1779",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "19f6201e49f0d92bfb76706c2cb7bd954dd060e6828ee93b61d83c187ad99474"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "09467f9ea56312fa2fd70a885abdc154fe17ba7c4acc3037396e3bd3560ea995",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:44.719+00:00",
+  "response_received_utc": "2026-11-27T22:48:47.270+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:44.719+00:00",
+  "latency_seconds": 2.551,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:44.719+00:00",
+    "received_utc": "2026-11-27T22:48:47.270+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.55,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e95e3461-15e1-4de5-ab42-d83537eb8850",
+   "object": "chat.completion",
+   "created": 1795819724,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文，译文为英文，但用户将源文标为英语、译文标为中文，存在方向性混淆；且译文将'此范围'回指为粘度范围，但源文'此范围'更可能指前文已述的粘度范围，语义基本可通，但'结合溶液粘稠度考虑'译为'consider the viscosity'略失'结合...考虑'的审慎含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'粘稠度'译为'viscosity'恰当，但'漏液'译为'leakage'可接受；主要问题在于语言方向标注颠倒，且'此范围'的指代在译文中未明确锚定，造成轻微歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文为直译，无文化习语或特定表达需要映射，英文表达符合技术说明规范，跨文化适应无明显冲突。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配技术说明语境，'viscosity'和'leakage'为领域常用词，但'此范围'缺少前文锚定，且源/译语言标注错误影响任务背景一致性。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 305,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 654
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文，译文为英文，但用户将源文标为英语、译文标为中文，存在方向性混淆；且译文将'此范围'回指为粘度范围，但源文'此范围'更可能指前文已述的粘度范围，语义基本可通，但'结合溶液粘稠度考虑'译为'consider the viscosity'略失'结合...考虑'的审慎含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'粘稠度'译为'viscosity'恰当，但'漏液'译为'leakage'可接受；主要问题在于语言方向标注颠倒，且'此范围'的指代在译文中未明确锚定，造成轻微歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文为直译，无文化习语或特定表达需要映射，英文表达符合技术说明规范，跨文化适应无明显冲突。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配技术说明语境，'viscosity'和'leakage'为领域常用词，但'此范围'缺少前文锚定，且源/译语言标注错误影响任务背景一致性。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文，译文为英文，但用户将源文标为英语、译文标为中文，存在方向性混淆；且译文将'此范围'回指为粘度范围，但源文'此范围'更可能指前文已述的粘度范围，语义基本可通，但'结合溶液粘稠度考虑'译为'consider the viscosity'略失'结合...考虑'的审慎含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'粘稠度'译为'viscosity'恰当，但'漏液'译为'leakage'可接受；主要问题在于语言方向标注颠倒，且'此范围'的指代在译文中未明确锚定，造成轻微歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文为直译，无文化习语或特定表达需要映射，英文表达符合技术说明规范，跨文化适应无明显冲突。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配技术说明语境，'viscosity'和'leakage'为领域常用词，但'此范围'缺少前文锚定，且源/译语言标注错误影响任务背景一致性。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001874,
+ "api_key_env_var": "LLM_API_KEY"
+}

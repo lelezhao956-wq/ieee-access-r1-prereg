@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1560",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2a5420c0edc8bb71fe2c312959e602952163248d15b3927697662c25ecf73f39"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "982438e61d70f8c403936a50215def989750a6b4893ed145ba9ee847d70866cd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:34.510+00:00",
+  "response_received_utc": "2026-11-27T21:48:43.145+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:34.510+00:00",
+  "latency_seconds": 8.635,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:34.510+00:00",
+    "received_utc": "2026-11-27T21:48:43.145+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.635,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义弱化（'no electrical problems'未能准确传达'带电问题'这一具体安全隐患，且'not strictly checked when they leave the factory'误将'出厂时没有严格把关'直译为被动检查行为，实则指质量管控缺失）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'带电问题'译为'electrical problems'不精准（应为'electric shock hazard'或'energized/leakage issues'）；'少数产品'译为'a few products'语义中性偏弱，未传递源文的警示意图；句式结构虽通顺但因果逻辑与责任归属模糊\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文采用目标语常规安全警示表达（e.g., 'does not rule out'），符合英语技术文档风险提示惯例，未引入中式直译习语，文化适配度良好\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配家电安全技术语境——'foot basins'宜译为'foot spas'或'electric foot baths'以明确品类；'strictly checked'缺乏行业术语支撑（应为'quality-assured', 'safety-certified', or 'subject to rigorous QC'），专业语境锚定不足\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816115,
+   "id": "chatcmpl-a691f668-22e2-9e9b-8151-a739d3e3e720",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 328,
+    "prompt_tokens": 740,
+    "total_tokens": 1068
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义弱化（'no electrical problems'未能准确传达'带电问题'这一具体安全隐患，且'not strictly checked when they leave the factory'误将'出厂时没有严格把关'直译为被动检查行为，实则指质量管控缺失）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'带电问题'译为'electrical problems'不精准（应为'electric shock hazard'或'energized/leakage issues'）；'少数产品'译为'a few products'语义中性偏弱，未传递源文的警示意图；句式结构虽通顺但因果逻辑与责任归属模糊\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文采用目标语常规安全警示表达（e.g., 'does not rule out'），符合英语技术文档风险提示惯例，未引入中式直译习语，文化适配度良好\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配家电安全技术语境——'foot basins'宜译为'foot spas'或'electric foot baths'以明确品类；'strictly checked'缺乏行业术语支撑（应为'quality-assured', 'safety-certified', or 'subject to rigorous QC'），专业语境锚定不足\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义弱化（'no electrical problems'未能准确传达'带电问题'这一具体安全隐患，且'not strictly checked when they leave the factory'误将'出厂时没有严格把关'直译为被动检查行为，实则指质量管控缺失）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'带电问题'译为'electrical problems'不精准（应为'electric shock hazard'或'energized/leakage issues'）；'少数产品'译为'a few products'语义中性偏弱，未传递源文的警示意图；句式结构虽通顺但因果逻辑与责任归属模糊\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文采用目标语常规安全警示表达（e.g., 'does not rule out'），符合英语技术文档风险提示惯例，未引入中式直译习语，文化适配度良好\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配家电安全技术语境——'foot basins'宜译为'foot spas'或'electric foot baths'以明确品类；'strictly checked'缺乏行业术语支撑（应为'quality-assured', 'safety-certified', or 'subject to rigorous QC'），专业语境锚定不足\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001248,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

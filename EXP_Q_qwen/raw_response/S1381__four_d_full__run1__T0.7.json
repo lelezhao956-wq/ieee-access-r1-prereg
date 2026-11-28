@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1381",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b410f7ff1f99fcdf70edb5820d00f8281e502fa43384ca9a33ec1c743318fb3a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1f40319711c06f3973f17c9033164d7f396cf0f3a2460254da70cd3afdeabe3d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:55.716+00:00",
+  "response_received_utc": "2026-11-27T22:24:11.156+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:55.716+00:00",
+  "latency_seconds": 15.441,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:55.716+00:00",
+    "received_utc": "2026-11-27T22:24:11.156+00:00",
+    "http_status": 200,
+    "latency_seconds": 15.441,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'fruit fishing' 应为 'fruit parfait' 或 'fruit lo mein'，实为粤式甜品‘水果捞’；'real material is sufficient' 生硬直译且语法错误，应为 'made with generous, high-quality ingredients'）；遗漏‘松软面粉的南方口感’的文化语义层次，将地域风味简化为字面描述；‘叉烧包’译为 'barbecued buns' 虽可理解但不专业，标准译法为 'char siu bao'；'southern taste of the soft flour' 语序混乱、逻辑错位，未传达‘松软+南方风格’的复合口感特征。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全数处理失当：'水果捞'未识别为固定饮食概念而直译为荒谬的 'fruit fishing'；'叉烧包'未采用通用音译+解释策略；'松软面粉的南方口感'被强行拆解为无语法主谓关系的碎片化短语；段落结构虽保留原句分界，但因核心词误译导致整体逻辑断裂；语法错误频发（如 'the real material is sufficient' 主谓搭配不当、不可数名词单复数混淆），准确性与一致性双重崩塌。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'水果捞'作为广府糖水变体，其名称含动作意象（‘捞’指拌匀食用），直译 'fishing' 引发文化误读，完全丧失饮食行为语境；'叉烧包'采用泛化英语 'barbecued buns' 抹杀粤菜专有名词文化身份，未遵循中餐术语本地化惯例（如 dim sum 类术语通常音译并加简注）；'南方口感'隐含岭南饮食偏好（湿润、绵软、低筋粉工艺），译文仅提 'soft flour' 而无地理/工艺锚点，文化信息严重稀释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮消费评价语境——缺乏地道点评用语（如 'spot-on', 'authentically tender', 'just like back home'）；目标语言风格偏向生硬书面化，违背中文原句口语化、带emoji情感张力（&）的社交媒体口吻；对‘日昌’（应为知名港式茶餐厅品牌 Richang，需确认拼写及是否应作 'Ri Chang' 或品牌注册名）未做品牌名核查与本地化处理；未提供任何背景补偿（如括号注释 'a Cantonese chilled fruit dessert'），导致非华语读者完全无法解码核心概念。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818236,
+   "id": "chatcmpl-b41ae0af-70e9-9469-a6c0-07bd3bc5835e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 640,
+    "prompt_tokens": 764,
+    "total_tokens": 1404
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'fruit fishing' 应为 'fruit parfait' 或 'fruit lo mein'，实为粤式甜品‘水果捞’；'real material is sufficient' 生硬直译且语法错误，应为 'made with generous, high-quality ingredients'）；遗漏‘松软面粉的南方口感’的文化语义层次，将地域风味简化为字面描述；‘叉烧包’译为 'barbecued buns' 虽可理解但不专业，标准译法为 'char siu bao'；'southern taste of the soft flour' 语序混乱、逻辑错位，未传达‘松软+南方风格’的复合口感特征。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全数处理失当：'水果捞'未识别为固定饮食概念而直译为荒谬的 'fruit fishing'；'叉烧包'未采用通用音译+解释策略；'松软面粉的南方口感'被强行拆解为无语法主谓关系的碎片化短语；段落结构虽保留原句分界，但因核心词误译导致整体逻辑断裂；语法错误频发（如 'the real material is sufficient' 主谓搭配不当、不可数名词单复数混淆），准确性与一致性双重崩塌。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'水果捞'作为广府糖水变体，其名称含动作意象（‘捞’指拌匀食用），直译 'fishing' 引发文化误读，完全丧失饮食行为语境；'叉烧包'采用泛化英语 'barbecued buns' 抹杀粤菜专有名词文化身份，未遵循中餐术语本地化惯例（如 dim sum 类术语通常音译并加简注）；'南方口感'隐含岭南饮食偏好（湿润、绵软、低筋粉工艺），译文仅提 'soft flour' 而无地理/工艺锚点，文化信息严重稀释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮消费评价语境——缺乏地道点评用语（如 'spot-on', 'authentically tender', 'just like back home'）；目标语言风格偏向生硬书面化，违背中文原句口语化、带emoji情感张力（&）的社交媒体口吻；对‘日昌’（应为知名港式茶餐厅品牌 Richang，需确认拼写及是否应作 'Ri Chang' 或品牌注册名）未做品牌名核查与本地化处理；未提供任何背景补偿（如括号注释 'a Cantonese chilled fruit dessert'），导致非华语读者完全无法解码核心概念。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'fruit fishing' 应为 'fruit parfait' 或 'fruit lo mein'，实为粤式甜品‘水果捞’；'real material is sufficient' 生硬直译且语法错误，应为 'made with generous, high-quality ingredients'）；遗漏‘松软面粉的南方口感’的文化语义层次，将地域风味简化为字面描述；‘叉烧包’译为 'barbecued buns' 虽可理解但不专业，标准译法为 'char siu bao'；'southern taste of the soft flour' 语序混乱、逻辑错位，未传达‘松软+南方风格’的复合口感特征。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全数处理失当：'水果捞'未识别为固定饮食概念而直译为荒谬的 'fruit fishing'；'叉烧包'未采用通用音译+解释策略；'松软面粉的南方口感'被强行拆解为无语法主谓关系的碎片化短语；段落结构虽保留原句分界，但因核心词误译导致整体逻辑断裂；语法错误频发（如 'the real material is sufficient' 主谓搭配不当、不可数名词单复数混淆），准确性与一致性双重崩塌。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'水果捞'作为广府糖水变体，其名称含动作意象（‘捞’指拌匀食用），直译 'fishing' 引发文化误读，完全丧失饮食行为语境；'叉烧包'采用泛化英语 'barbecued buns' 抹杀粤菜专有名词文化身份，未遵循中餐术语本地化惯例（如 dim sum 类术语通常音译并加简注）；'南方口感'隐含岭南饮食偏好（湿润、绵软、低筋粉工艺），译文仅提 'soft flour' 而无地理/工艺锚点，文化信息严重稀释。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮消费评价语境——缺乏地道点评用语（如 'spot-on', 'authentically tender', 'just like back home'）；目标语言风格偏向生硬书面化，违背中文原句口语化、带emoji情感张力（&）的社交媒体口吻；对‘日昌’（应为知名港式茶餐厅品牌 Richang，需确认拼写及是否应作 'Ri Chang' 或品牌注册名）未做品牌名核查与本地化处理；未提供任何背景补偿（如括号注释 'a Cantonese chilled fruit dessert'），导致非华语读者完全无法解码核心概念。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018912,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

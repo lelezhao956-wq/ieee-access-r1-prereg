@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1730",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ef65d7f7867433dd62041ba9c13afbdb50e05b2a0ccdc27d6324ec770e5f98be"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b5edacca7df5fac1ea75ec68181cb0e14e799131b0565fd52e1653ed2cfa9eaf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:32.975+00:00",
+  "response_received_utc": "2026-11-27T22:01:34.278+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:32.975+00:00",
+  "latency_seconds": 1.304,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:32.975+00:00",
+    "received_utc": "2026-11-27T22:01:34.278+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.304,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0857c395-d906-4d03-8fe6-3b38e2487aa3",
+   "object": "chat.completion",
+   "created": 1795816893,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"The translation adds 'China' after 'Taiwan' (not in the source) and uses awkward phrasing like 'in a way of video' and 'all over the whole world', partially distorting the original meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source's content but introduces an unsourced cultural clarification and non-idiomatic expressions, affecting faithfulness and fluency.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The addition of 'China' after 'Taiwan' imposes a political framing absent from the source, altering the cultural and political nuance significantly.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The overall context is preserved, but the inserted 'China' and awkward wording reduce natural cohesion and fidelity to the original.\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 778,
+    "completion_tokens": 212,
+    "total_tokens": 990,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 778
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"The translation adds 'China' after 'Taiwan' (not in the source) and uses awkward phrasing like 'in a way of video' and 'all over the whole world', partially distorting the original meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source's content but introduces an unsourced cultural clarification and non-idiomatic expressions, affecting faithfulness and fluency.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The addition of 'China' after 'Taiwan' imposes a political framing absent from the source, altering the cultural and political nuance significantly.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The overall context is preserved, but the inserted 'China' and awkward wording reduce natural cohesion and fidelity to the original.\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"The translation adds 'China' after 'Taiwan' (not in the source) and uses awkward phrasing like 'in a way of video' and 'all over the whole world', partially distorting the original meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation follows the source's content but introduces an unsourced cultural clarification and non-idiomatic expressions, affecting faithfulness and fluency.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The addition of 'China' after 'Taiwan' imposes a political framing absent from the source, altering the cultural and political nuance significantly.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The overall context is preserved, but the inserted 'China' and awkward wording reduce natural cohesion and fidelity to the original.\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001626,
+ "api_key_env_var": "LLM_API_KEY"
+}

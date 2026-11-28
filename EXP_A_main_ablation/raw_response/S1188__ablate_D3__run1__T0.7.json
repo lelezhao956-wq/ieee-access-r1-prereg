@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1188",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f582efb1b95a9456e093168dc52c1a7d8b23a216b4292355e070b091c43e4033"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d6527cc58cbebc1d91e0b04e85772347c2206e680d352bf147420623b299ddf8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:12:27.727+00:00",
+  "response_received_utc": "2026-11-27T23:12:30.710+00:00",
+  "first_request_sent_utc": "2026-11-27T23:12:27.727+00:00",
+  "latency_seconds": 2.982,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:12:27.727+00:00",
+    "received_utc": "2026-11-27T23:12:30.710+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.982,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "333bcca0-fffe-4f6b-851c-48cb528a50f2",
+   "object": "chat.completion",
+   "created": 1795821147,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在明显语义遗漏（如“融会贯通学”仅译为“digest them”，丢失“融会贯通”的整合理解之意；“思想自觉、政治自觉、行动自觉”仅译为“strengthen the guarding”，丢失“自觉”和“三个自觉”的层次），且有误译（“两个确立”误译为“two-establishment”，“两个维护”误译为“two-guarding”），部分术语处理不当，但核心方向性信息（结合学习、沿指引前进）大致保留。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“两个确立”“两个维护”译法错误且不一致，“全会精神”重复冗余（“the spirit of the spirit”），语法结构造成歧义（“combine the spirit of... and the spirit of...”并列不清），整体准确性和术语处理均不达标。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"政治术语“两个确立”“两个维护”的翻译完全偏离目标文化中的固定译法，且未提供任何解释性背景，目标读者难以理解其政治内涵，文化映射严重失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配政治文献的专业语境，术语翻译不专业、不一致，缺乏必要的背景信息，虽句式基本可读但不符合目标语言在政治领域的表达习惯。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 670,
+    "completion_tokens": 350,
+    "total_tokens": 1020,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 158
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在明显语义遗漏（如“融会贯通学”仅译为“digest them”，丢失“融会贯通”的整合理解之意；“思想自觉、政治自觉、行动自觉”仅译为“strengthen the guarding”，丢失“自觉”和“三个自觉”的层次），且有误译（“两个确立”误译为“two-establishment”，“两个维护”误译为“two-guarding”），部分术语处理不当，但核心方向性信息（结合学习、沿指引前进）大致保留。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“两个确立”“两个维护”译法错误且不一致，“全会精神”重复冗余（“the spirit of the spirit”），语法结构造成歧义（“combine the spirit of... and the spirit of...”并列不清），整体准确性和术语处理均不达标。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"政治术语“两个确立”“两个维护”的翻译完全偏离目标文化中的固定译法，且未提供任何解释性背景，目标读者难以理解其政治内涵，文化映射严重失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配政治文献的专业语境，术语翻译不专业、不一致，缺乏必要的背景信息，虽句式基本可读但不符合目标语言在政治领域的表达习惯。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在明显语义遗漏（如“融会贯通学”仅译为“digest them”，丢失“融会贯通”的整合理解之意；“思想自觉、政治自觉、行动自觉”仅译为“strengthen the guarding”，丢失“自觉”和“三个自觉”的层次），且有误译（“两个确立”误译为“two-establishment”，“两个维护”误译为“two-guarding”），部分术语处理不当，但核心方向性信息（结合学习、沿指引前进）大致保留。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“两个确立”“两个维护”译法错误且不一致，“全会精神”重复冗余（“the spirit of the spirit”），语法结构造成歧义（“combine the spirit of... and the spirit of...”并列不清），整体准确性和术语处理均不达标。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"政治术语“两个确立”“两个维护”的翻译完全偏离目标文化中的固定译法，且未提供任何解释性背景，目标读者难以理解其政治内涵，文化映射严重失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配政治文献的专业语境，术语翻译不专业、不一致，缺乏必要的背景信息，虽句式基本可读但不符合目标语言在政治领域的表达习惯。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156824,
+ "api_key_env_var": "LLM_API_KEY"
+}

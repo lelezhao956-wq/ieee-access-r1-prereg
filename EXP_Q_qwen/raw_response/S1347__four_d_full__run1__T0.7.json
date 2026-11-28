@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1347",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b198302ef3f561a04f7917f09a40a73413add2ec34f4dd2457f0db82fe43c5f6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bc3cd0ee466d5fd960330cc948a362dd225848de726ae68a630a882ab47ccc83",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:33.468+00:00",
+  "response_received_utc": "2026-11-27T22:24:42.316+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:33.468+00:00",
+  "latency_seconds": 8.849,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:33.468+00:00",
+    "received_utc": "2026-11-27T22:24:42.316+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.849,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏源文中的占位符'#NAME#'（应为具体人名或称谓），导致语义主体缺失；'跟你们的staff说明了'被简化为'to explain'，丢失了'向特定对象说明某事'的及物性与方向性，且未体现完成时态隐含的已发生性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#NAME#'完全未译，属致命遗漏；'staff'直译虽可接受但缺乏指代明确性（源文'你们的staff'隐含归属与互动关系）；语法上虽无错误，但准确性因核心成分缺失而崩溃，整体结构无法还原源文信息层级。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中省略主语称谓在非正式场景可行，但'#NAME#'作为待填充变量必须保留或标注，当前译法忽略本地化提示惯例（如用'[Name]'或'XXX'），未适配目标文化中技术/客服文档对占位符的标准处理规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在客户服务或系统交互语境中，'#NAME#'是关键操作标识符，其缺失导致指令不可执行；译文未体现中文原句的正式通报语气，也未满足专业场景下信息完整性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818274,
+   "id": "chatcmpl-8fcfd85a-8c25-966e-bac6-06b1c195b355",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 340,
+    "prompt_tokens": 696,
+    "total_tokens": 1036
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏源文中的占位符'#NAME#'（应为具体人名或称谓），导致语义主体缺失；'跟你们的staff说明了'被简化为'to explain'，丢失了'向特定对象说明某事'的及物性与方向性，且未体现完成时态隐含的已发生性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#NAME#'完全未译，属致命遗漏；'staff'直译虽可接受但缺乏指代明确性（源文'你们的staff'隐含归属与互动关系）；语法上虽无错误，但准确性因核心成分缺失而崩溃，整体结构无法还原源文信息层级。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中省略主语称谓在非正式场景可行，但'#NAME#'作为待填充变量必须保留或标注，当前译法忽略本地化提示惯例（如用'[Name]'或'XXX'），未适配目标文化中技术/客服文档对占位符的标准处理规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在客户服务或系统交互语境中，'#NAME#'是关键操作标识符，其缺失导致指令不可执行；译文未体现中文原句的正式通报语气，也未满足专业场景下信息完整性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏源文中的占位符'#NAME#'（应为具体人名或称谓），导致语义主体缺失；'跟你们的staff说明了'被简化为'to explain'，丢失了'向特定对象说明某事'的及物性与方向性，且未体现完成时态隐含的已发生性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#NAME#'完全未译，属致命遗漏；'staff'直译虽可接受但缺乏指代明确性（源文'你们的staff'隐含归属与互动关系）；语法上虽无错误，但准确性因核心成分缺失而崩溃，整体结构无法还原源文信息层级。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中省略主语称谓在非正式场景可行，但'#NAME#'作为待填充变量必须保留或标注，当前译法忽略本地化提示惯例（如用'[Name]'或'XXX'），未适配目标文化中技术/客服文档对占位符的标准处理规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在客户服务或系统交互语境中，'#NAME#'是关键操作标识符，其缺失导致指令不可执行；译文未体现中文原句的正式通报语气，也未满足专业场景下信息完整性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012368,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

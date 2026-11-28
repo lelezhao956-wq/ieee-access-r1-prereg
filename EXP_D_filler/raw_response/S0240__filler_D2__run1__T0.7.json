@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0240",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9f31145457f0c1d4a57f47b70d235923ce875a98e8f4887f25b9bc130ede554a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b5b310b4916d73e1b35524329bb9aadec90f2641a07e4a006dd51e95bdde7688",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:37.938+00:00",
+  "response_received_utc": "2026-11-27T22:27:40.490+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:37.938+00:00",
+  "latency_seconds": 2.553,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:37.938+00:00",
+    "received_utc": "2026-11-27T22:27:40.490+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.553,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0a009ddb-d58c-4f33-8067-9d1e5880d227",
+   "object": "chat.completion",
+   "created": 1795818458,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误解了源文复杂从句结构，将'berating me for leaving the trailer in the way that I didn't leave in the way'错误处理为'斥责我以我没有离开的方式离开拖车'，导致语义完全扭曲，遗漏了'以那种方式'的关键信息，且'leave in the way'短语被错误拆解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体比较后，译文未能准确传达源文的核心语义，尤其是后半句的复杂结构被完全误译，尽管前半句'谈话以这种方式继续了几分钟'基本正确，但整体印象较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文没有涉及明显的文化习语或特定表达，但'拖车'一词的直译在目标文化中可理解，不过源文可能隐含的居住场景（如拖车房）未得到恰当体现，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能适配上下文逻辑，'斥责我以我没有离开的方式离开拖车'在目标语言中语义不通，缺乏对源文细节的合理背景信息补充，不符合专业表达规范。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 664,
+    "completion_tokens": 300,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 664
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误解了源文复杂从句结构，将'berating me for leaving the trailer in the way that I didn't leave in the way'错误处理为'斥责我以我没有离开的方式离开拖车'，导致语义完全扭曲，遗漏了'以那种方式'的关键信息，且'leave in the way'短语被错误拆解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体比较后，译文未能准确传达源文的核心语义，尤其是后半句的复杂结构被完全误译，尽管前半句'谈话以这种方式继续了几分钟'基本正确，但整体印象较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文没有涉及明显的文化习语或特定表达，但'拖车'一词的直译在目标文化中可理解，不过源文可能隐含的居住场景（如拖车房）未得到恰当体现，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能适配上下文逻辑，'斥责我以我没有离开的方式离开拖车'在目标语言中语义不通，缺乏对源文细节的合理背景信息补充，不符合专业表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误解了源文复杂从句结构，将'berating me for leaving the trailer in the way that I didn't leave in the way'错误处理为'斥责我以我没有离开的方式离开拖车'，导致语义完全扭曲，遗漏了'以那种方式'的关键信息，且'leave in the way'短语被错误拆解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体比较后，译文未能准确传达源文的核心语义，尤其是后半句的复杂结构被完全误译，尽管前半句'谈话以这种方式继续了几分钟'基本正确，但整体印象较差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文没有涉及明显的文化习语或特定表达，但'拖车'一词的直译在目标文化中可理解，不过源文可能隐含的居住场景（如拖车房）未得到恰当体现，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能适配上下文逻辑，'斥责我以我没有离开的方式离开拖车'在目标语言中语义不通，缺乏对源文细节的合理背景信息补充，不符合专业表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001864,
+ "api_key_env_var": "LLM_API_KEY"
+}

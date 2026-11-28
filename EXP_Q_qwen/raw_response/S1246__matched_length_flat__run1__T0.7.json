@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1246",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3dd641a92eb7f4f876568211634242e10b9f2adaee502dcfc53b810b91ca82a2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "323bfd53b4da09314fce449d0d11241baab166a12dd4ebb6ca47f17e87c414db",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:47.791+00:00",
+  "response_received_utc": "2026-11-27T22:30:57.287+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:47.791+00:00",
+  "latency_seconds": 9.496,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:47.791+00:00",
+    "received_utc": "2026-11-27T22:30:57.287+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.496,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘套系价格：3999 元’的核心语义，即该套装的标价为3999元，虽未直译‘套系’一词，但‘The price is $3999’在商业语境中自然隐含所指对象为前述或上下文明确的套装，语义完整且无歧义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文作为价格标签的提示类型（陈述性信息），保留了关键数值和货币属性，但略去‘套系’这一限定性概念，导致信息粒度略有弱化；不过不影响主要指令意图（告知价格）的实现。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将人民币‘元’转换为美元符号‘$’属常见本地化处理，虽未标注货币代码（如CNY/USD）或说明换算关系，但在面向英语用户的通用电商场景中可接受；若目标市场为中国境外且实际售价确为美元，则合理；若仍以人民币计价却写成‘$’则存在文化误导风险，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文简洁、符合价格标签的典型表达惯例（主谓结构+金额），与源文在广告、电商列表等高频语境中的功能定位完全一致，无需额外上下文即可被用户即时理解并采取行动（如点击、比价）。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818648,
+   "id": "chatcmpl-ccce0bbb-4839-9336-82b2-20538a48e387",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 369,
+    "prompt_tokens": 669,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘套系价格：3999 元’的核心语义，即该套装的标价为3999元，虽未直译‘套系’一词，但‘The price is $3999’在商业语境中自然隐含所指对象为前述或上下文明确的套装，语义完整且无歧义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文作为价格标签的提示类型（陈述性信息），保留了关键数值和货币属性，但略去‘套系’这一限定性概念，导致信息粒度略有弱化；不过不影响主要指令意图（告知价格）的实现。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将人民币‘元’转换为美元符号‘$’属常见本地化处理，虽未标注货币代码（如CNY/USD）或说明换算关系，但在面向英语用户的通用电商场景中可接受；若目标市场为中国境外且实际售价确为美元，则合理；若仍以人民币计价却写成‘$’则存在文化误导风险，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文简洁、符合价格标签的典型表达惯例（主谓结构+金额），与源文在广告、电商列表等高频语境中的功能定位完全一致，无需额外上下文即可被用户即时理解并采取行动（如点击、比价）。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘套系价格：3999 元’的核心语义，即该套装的标价为3999元，虽未直译‘套系’一词，但‘The price is $3999’在商业语境中自然隐含所指对象为前述或上下文明确的套装，语义完整且无歧义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文作为价格标签的提示类型（陈述性信息），保留了关键数值和货币属性，但略去‘套系’这一限定性概念，导致信息粒度略有弱化；不过不影响主要指令意图（告知价格）的实现。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将人民币‘元’转换为美元符号‘$’属常见本地化处理，虽未标注货币代码（如CNY/USD）或说明换算关系，但在面向英语用户的通用电商场景中可接受；若目标市场为中国境外且实际售价确为美元，则合理；若仍以人民币计价却写成‘$’则存在文化误导风险，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文简洁、符合价格标签的典型表达惯例（主谓结构+金额），与源文在广告、电商列表等高频语境中的功能定位完全一致，无需额外上下文即可被用户即时理解并采取行动（如点击、比价）。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012732,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

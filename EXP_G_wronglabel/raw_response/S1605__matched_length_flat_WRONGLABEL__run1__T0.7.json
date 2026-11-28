@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1605",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "400e12605f0935bfed00c6b32bd6df259c9a869a3fce5de57101eb2290af5f5e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2522cda98d68e2b921d601a6f660b28a0b1c0e9a8bf9473a68f5fc35154dbe71",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:45:22.902+00:00",
+  "response_received_utc": "2026-11-27T22:45:24.630+00:00",
+  "first_request_sent_utc": "2026-11-27T22:45:22.902+00:00",
+  "latency_seconds": 1.728,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:45:22.902+00:00",
+    "received_utc": "2026-11-27T22:45:24.630+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.728,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7d0d26d4-6e2b-4085-9f4b-8ab794d2066e",
+   "object": "chat.completion",
+   "created": 1795819523,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文虽大体覆盖源文要点，但存在多处严重语义偏差，如将“以高水平对外开放打造合作竞争新优势”误译为“We will create new advantages in cooperation and competition with a high level of opening to the outside world”，且“喜获‘十八连丰’”生硬处理为“Eighteen Lianfeng”，导致语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文对源文的信息组织与逻辑衔接处理生硬，长句拆分不当，如“关键核心技术攻关实现新突破”被断为“key core technologies have been tackled. New breakthroughs”，造成句意割裂，未有效传递原文的递进关系。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文对“十八连丰”“碳达峰碳中和”等中国文化与政策术语缺乏恰当映射，采用拼音直译或生硬直译，目标语读者难以理解其文化内涵。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在具体语境中多处用词与源文语境不符，如“my country”在英语中易生歧义，“喜获‘十八连丰’”脱离上下文无法锚定其粮食丰收含义，整体语境连贯性不足。\"}, \"overall_score\": 1.8}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1001,
+    "completion_tokens": 303,
+    "total_tokens": 1304,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1001
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文虽大体覆盖源文要点，但存在多处严重语义偏差，如将“以高水平对外开放打造合作竞争新优势”误译为“We will create new advantages in cooperation and competition with a high level of opening to the outside world”，且“喜获‘十八连丰’”生硬处理为“Eighteen Lianfeng”，导致语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文对源文的信息组织与逻辑衔接处理生硬，长句拆分不当，如“关键核心技术攻关实现新突破”被断为“key core technologies have been tackled. New breakthroughs”，造成句意割裂，未有效传递原文的递进关系。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文对“十八连丰”“碳达峰碳中和”等中国文化与政策术语缺乏恰当映射，采用拼音直译或生硬直译，目标语读者难以理解其文化内涵。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在具体语境中多处用词与源文语境不符，如“my country”在英语中易生歧义，“喜获‘十八连丰’”脱离上下文无法锚定其粮食丰收含义，整体语境连贯性不足。\"}, \"overall_score\": 1.8}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文虽大体覆盖源文要点，但存在多处严重语义偏差，如将“以高水平对外开放打造合作竞争新优势”误译为“We will create new advantages in cooperation and competition with a high level of opening to the outside world”，且“喜获‘十八连丰’”生硬处理为“Eighteen Lianfeng”，导致语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文对源文的信息组织与逻辑衔接处理生硬，长句拆分不当，如“关键核心技术攻关实现新突破”被断为“key core technologies have been tackled. New breakthroughs”，造成句意割裂，未有效传递原文的递进关系。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文对“十八连丰”“碳达峰碳中和”等中国文化与政策术语缺乏恰当映射，采用拼音直译或生硬直译，目标语读者难以理解其文化内涵。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在具体语境中多处用词与源文语境不符，如“my country”在英语中易生歧义，“喜获‘十八连丰’”脱离上下文无法锚定其粮食丰收含义，整体语境连贯性不足。\"}, \"overall_score\": 1.8}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002213,
+ "api_key_env_var": "LLM_API_KEY"
+}

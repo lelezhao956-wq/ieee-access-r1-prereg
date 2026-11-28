@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0243",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "de08778463de816edb504842b34d5f0ed3cfa6298d88cd2e2d400b83b6154b66"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e805610ccde25e3d0535bcaa274a8c988b8daa235bea793e721db69bcb1c2762",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:07:15.122+00:00",
+  "response_received_utc": "2026-11-27T23:07:17.381+00:00",
+  "first_request_sent_utc": "2026-11-27T23:07:15.122+00:00",
+  "latency_seconds": 2.259,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:07:15.122+00:00",
+    "received_utc": "2026-11-27T23:07:17.381+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.259,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8367f5a0-8f60-4ba4-a7a6-01ecbdad0a6f",
+   "object": "chat.completion",
+   "created": 1795820835,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文'would have been'所表达的虚拟语气（与事实相反的假设/未实现的过去条件），将'They'd all have been killed'误译为直陈式的'他们都被杀了'，造成时态和语气层面的语义错误。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键结构'would have been killed'（过去将来完成时的被动，表反事实）被处理为简单过去被动'被杀了'，属误译/语义丢失，段落虽通顺但准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该句无显著文化习语，直译在目标文化中可理解，但未体现英语虚拟语气这一语法文化特征，跨语言语气适应不足。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 197,
+    "total_tokens": 724,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 399
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文'would have been'所表达的虚拟语气（与事实相反的假设/未实现的过去条件），将'They'd all have been killed'误译为直陈式的'他们都被杀了'，造成时态和语气层面的语义错误。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键结构'would have been killed'（过去将来完成时的被动，表反事实）被处理为简单过去被动'被杀了'，属误译/语义丢失，段落虽通顺但准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该句无显著文化习语，直译在目标文化中可理解，但未体现英语虚拟语气这一语法文化特征，跨语言语气适应不足。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文'would have been'所表达的虚拟语气（与事实相反的假设/未实现的过去条件），将'They'd all have been killed'误译为直陈式的'他们都被杀了'，造成时态和语气层面的语义错误。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键结构'would have been killed'（过去将来完成时的被动，表反事实）被处理为简单过去被动'被杀了'，属误译/语义丢失，段落虽通顺但准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该句无显著文化习语，直译在目标文化中可理解，但未体现英语虚拟语气这一语法文化特征，跨语言语气适应不足。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118956,
+ "api_key_env_var": "LLM_API_KEY"
+}

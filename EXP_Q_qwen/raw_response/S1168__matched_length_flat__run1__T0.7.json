@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1168",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c7325a0b535e9eef74babf923bf98c3bcdedc8686e16a6ea61c8cb663c0e0ddc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cf7f5e71bf955f649bb78a8c5ee1c17843c107f3cdd40974b2a707c0ea421694",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:15.820+00:00",
+  "response_received_utc": "2026-11-27T21:58:26.346+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:15.820+00:00",
+  "latency_seconds": 10.526,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:15.820+00:00",
+    "received_utc": "2026-11-27T21:58:26.346+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.526,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键语义偏差：'叶子南'作者名被完全省略，'考研真题详解'误译为'Examination Details'（应为'Past Graduate Entrance Exam Questions with Detailed Solutions'），'硕士研究生考试大纲辅导教材复习资料入学考试'被冗余堆砌且逻辑混乱，未准确反映中文中作为副标题/说明性短语的层级关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文作为教辅资料标题的功能性结构：中文原题是复合式书名+用途说明（笔记、真题详解、大纲辅导、复习资料、入学考试），而译文机械直译为并列名词短语，缺乏主次划分和功能导向，未能引导目标读者（如备考学生）快速识别其用途与权威性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英文教育体系关键文化概念差异：'考研'特指中国硕士研究生招生统一考试，需译为'National Postgraduate Entrance Examination'或类似规范术语；'考试大纲辅导教材'是本土化教辅概念，直译为'General Program Teaching Materials'完全失准，丢失政策性、权威性和备考针对性的文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中国高校考试出版物的实际使用语境：未体现该书作为‘备考工具书’的核心定位，缺少对目标读者（国内考研学生）、使用场景（自学复习、应试训练）及出版属性（教学参考/考试辅导类图书）的语境适配，导致英文标题在英语学术或教育语境中缺乏可理解性与可信度。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816696,
+   "id": "chatcmpl-7c1d72b0-a4cc-90d7-9e24-350c87c91e27",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 415,
+    "prompt_tokens": 720,
+    "total_tokens": 1135
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键语义偏差：'叶子南'作者名被完全省略，'考研真题详解'误译为'Examination Details'（应为'Past Graduate Entrance Exam Questions with Detailed Solutions'），'硕士研究生考试大纲辅导教材复习资料入学考试'被冗余堆砌且逻辑混乱，未准确反映中文中作为副标题/说明性短语的层级关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文作为教辅资料标题的功能性结构：中文原题是复合式书名+用途说明（笔记、真题详解、大纲辅导、复习资料、入学考试），而译文机械直译为并列名词短语，缺乏主次划分和功能导向，未能引导目标读者（如备考学生）快速识别其用途与权威性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英文教育体系关键文化概念差异：'考研'特指中国硕士研究生招生统一考试，需译为'National Postgraduate Entrance Examination'或类似规范术语；'考试大纲辅导教材'是本土化教辅概念，直译为'General Program Teaching Materials'完全失准，丢失政策性、权威性和备考针对性的文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中国高校考试出版物的实际使用语境：未体现该书作为‘备考工具书’的核心定位，缺少对目标读者（国内考研学生）、使用场景（自学复习、应试训练）及出版属性（教学参考/考试辅导类图书）的语境适配，导致英文标题在英语学术或教育语境中缺乏可理解性与可信度。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在关键语义偏差：'叶子南'作者名被完全省略，'考研真题详解'误译为'Examination Details'（应为'Past Graduate Entrance Exam Questions with Detailed Solutions'），'硕士研究生考试大纲辅导教材复习资料入学考试'被冗余堆砌且逻辑混乱，未准确反映中文中作为副标题/说明性短语的层级关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现源文作为教辅资料标题的功能性结构：中文原题是复合式书名+用途说明（笔记、真题详解、大纲辅导、复习资料、入学考试），而译文机械直译为并列名词短语，缺乏主次划分和功能导向，未能引导目标读者（如备考学生）快速识别其用途与权威性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英文教育体系关键文化概念差异：'考研'特指中国硕士研究生招生统一考试，需译为'National Postgraduate Entrance Examination'或类似规范术语；'考试大纲辅导教材'是本土化教辅概念，直译为'General Program Teaching Materials'完全失准，丢失政策性、权威性和备考针对性的文化内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中国高校考试出版物的实际使用语境：未体现该书作为‘备考工具书’的核心定位，缺少对目标读者（国内考研学生）、使用场景（自学复习、应试训练）及出版属性（教学参考/考试辅导类图书）的语境适配，导致英文标题在英语学术或教育语境中缺乏可理解性与可信度。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001406,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0603",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2a6a0777d32304d6a0a64c7ac7e3eb9d9c77a69cd2e90cd331d7e529a5dc074c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7159bb37442219536cbc09d404ae6d8229f2c422d3eec16e76defe045c8b459f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:14.571+00:00",
+  "response_received_utc": "2026-11-27T21:52:15.929+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:14.571+00:00",
+  "latency_seconds": 1.358,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:14.571+00:00",
+    "received_utc": "2026-11-27T21:52:15.929+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.358,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1087697a-b610-4f79-a821-8982a8278e8b",
+   "object": "chat.completion",
+   "created": 1795816334,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全丢失源文信息，源文为省略号与表情符号，无“小护士”“气呼呼”“快步离开”等语义，且“With that out of the way”被误译为人物动作，属严重误译。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文关键术语“With that out of the way”意为“既然那事已解决/排除障碍”，译文未识别该习语，反而凭空添加人物与动作，语法虽通顺但准确性完全背离源文。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"源文“>.<”为网络颜文字表尴尬/无奈，译文未做任何文化对应处理，反而引入“小护士”这一无依据的文化角色，跨文化适应完全失败。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 203,
+    "total_tokens": 738,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 279
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全丢失源文信息，源文为省略号与表情符号，无“小护士”“气呼呼”“快步离开”等语义，且“With that out of the way”被误译为人物动作，属严重误译。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文关键术语“With that out of the way”意为“既然那事已解决/排除障碍”，译文未识别该习语，反而凭空添加人物与动作，语法虽通顺但准确性完全背离源文。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"源文“>.<”为网络颜文字表尴尬/无奈，译文未做任何文化对应处理，反而引入“小护士”这一无依据的文化角色，跨文化适应完全失败。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全丢失源文信息，源文为省略号与表情符号，无“小护士”“气呼呼”“快步离开”等语义，且“With that out of the way”被误译为人物动作，属严重误译。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文关键术语“With that out of the way”意为“既然那事已解决/排除障碍”，译文未识别该习语，反而凭空添加人物与动作，语法虽通顺但准确性完全背离源文。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"源文“>.<”为网络颜文字表尴尬/无奈，译文未做任何文化对应处理，反而引入“小护士”这一无依据的文化角色，跨文化适应完全失败。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00109612,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1644",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "28b665467252c3cb3ecaf2021a43d76e76214b8ebfd32502aa0a0bc069a7cbdf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "04063ea8bad07ceda9c03bef1b5c03f4632cc455504129ac366dba5d4d93fa6a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:09.667+00:00",
+  "response_received_utc": "2026-11-27T21:52:19.438+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:09.667+00:00",
+  "latency_seconds": 9.771,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:09.667+00:00",
+    "received_utc": "2026-11-27T21:52:19.438+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.771,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘漏送的食物’错误理解为‘食物被遗漏了（was missed）’，实则源文意为‘这是本该送达却漏掉的食物’，即补送的漏单食物；且‘#NUMBER# 元’指金额，译文误作‘#NUMBER #’（空格错误）并模糊处理为‘has been received’，未明确是款项到账，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息要素（金额接收、食物问题），但关键逻辑关系（因果/补救：因漏送而补款/补餐）未显性传递，句式重组导致原提示意图（说明收款性质及原因）弱化，属中等程度的提示意图传达。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文‘漏送的食物’在餐饮服务场景中隐含责任归属与补救惯例，英文‘the food was missed’虽不地道，但英语母语者结合上下文可推断为配送失误；无冒犯性或文化禁忌表达，文化可通约性尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖/订单售后沟通场景（如平台客服回复），需体现‘已收到补偿款，系针对此前漏送餐品’的完整语境链；译文缺失‘compensation for’‘previously missing order’等锚定信息，无法让目标读者准确定位事件阶段和责任语境。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816330,
+   "id": "chatcmpl-372504c2-512b-9f9e-bcd3-5a23244fc7be",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 674,
+    "total_tokens": 1052
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘漏送的食物’错误理解为‘食物被遗漏了（was missed）’，实则源文意为‘这是本该送达却漏掉的食物’，即补送的漏单食物；且‘#NUMBER# 元’指金额，译文误作‘#NUMBER #’（空格错误）并模糊处理为‘has been received’，未明确是款项到账，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息要素（金额接收、食物问题），但关键逻辑关系（因果/补救：因漏送而补款/补餐）未显性传递，句式重组导致原提示意图（说明收款性质及原因）弱化，属中等程度的提示意图传达。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文‘漏送的食物’在餐饮服务场景中隐含责任归属与补救惯例，英文‘the food was missed’虽不地道，但英语母语者结合上下文可推断为配送失误；无冒犯性或文化禁忌表达，文化可通约性尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖/订单售后沟通场景（如平台客服回复），需体现‘已收到补偿款，系针对此前漏送餐品’的完整语境链；译文缺失‘compensation for’‘previously missing order’等锚定信息，无法让目标读者准确定位事件阶段和责任语境。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘漏送的食物’错误理解为‘食物被遗漏了（was missed）’，实则源文意为‘这是本该送达却漏掉的食物’，即补送的漏单食物；且‘#NUMBER# 元’指金额，译文误作‘#NUMBER #’（空格错误）并模糊处理为‘has been received’，未明确是款项到账，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息要素（金额接收、食物问题），但关键逻辑关系（因果/补救：因漏送而补款/补餐）未显性传递，句式重组导致原提示意图（说明收款性质及原因）弱化，属中等程度的提示意图传达。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文‘漏送的食物’在餐饮服务场景中隐含责任归属与补救惯例，英文‘the food was missed’虽不地道，但英语母语者结合上下文可推断为配送失误；无冒犯性或文化禁忌表达，文化可通约性尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖/订单售后沟通场景（如平台客服回复），需体现‘已收到补偿款，系针对此前漏送餐品’的完整语境链；译文缺失‘compensation for’‘previously missing order’等锚定信息，无法让目标读者准确定位事件阶段和责任语境。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012952,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

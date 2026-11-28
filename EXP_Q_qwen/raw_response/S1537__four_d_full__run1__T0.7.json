@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1537",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9e02bab00dc9940fd38b2139e1cae80ed3cbeb7f2060b819efc4f6fab63a82a4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3b10b71c63c2096ab3180fdc3923221a19e5ab3cfd63a150af1d6323362e23c9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:33.516+00:00",
+  "response_received_utc": "2026-11-27T22:01:44.212+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:33.516+00:00",
+  "latency_seconds": 10.696,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:33.516+00:00",
+    "received_utc": "2026-11-27T22:01:44.212+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.696,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘上下左右四周’被简化为‘four sides’，丢失空间维度特指；‘凹凸槽结构’误译为‘concave groove structures’，忽略‘凸’且groove不能涵盖‘槽’的工程含义；‘链锁’直译为‘chain locks’属严重误译，应为‘interlocking’或‘mechanical interlock’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘检查井’译为‘inspection shafts’勉强可接受但非行业首选（更常用‘manholes’或‘inspection chambers’）；‘组合砌筑形成链锁’完全未体现动词性过程与结果关系，语法结构松散导致逻辑断裂；未按步骤分层处理错误类型，整体组织混乱\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但‘chain locks’暴露对英语工程惯例缺乏认知——目标文化中无此术语，属生造表达；未适配英美土木工程文献惯用表述，文化映射停留在字面，未做专业语境调适\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配土木工程专业语境：‘concave groove structures’不符合ASTM/BS标准术语；‘built to form chain locks’缺乏技术精确性，未能传达模块化砌筑的核心优势（即自稳定、免砂浆、快速装配）；语言风格不符合英文技术文档简洁、被动、名词化特征\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816894,
+   "id": "chatcmpl-437e4b5f-3150-91af-82b5-ed0388e3f6bc",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 373,
+    "prompt_tokens": 737,
+    "total_tokens": 1110
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘上下左右四周’被简化为‘four sides’，丢失空间维度特指；‘凹凸槽结构’误译为‘concave groove structures’，忽略‘凸’且groove不能涵盖‘槽’的工程含义；‘链锁’直译为‘chain locks’属严重误译，应为‘interlocking’或‘mechanical interlock’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘检查井’译为‘inspection shafts’勉强可接受但非行业首选（更常用‘manholes’或‘inspection chambers’）；‘组合砌筑形成链锁’完全未体现动词性过程与结果关系，语法结构松散导致逻辑断裂；未按步骤分层处理错误类型，整体组织混乱\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但‘chain locks’暴露对英语工程惯例缺乏认知——目标文化中无此术语，属生造表达；未适配英美土木工程文献惯用表述，文化映射停留在字面，未做专业语境调适\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配土木工程专业语境：‘concave groove structures’不符合ASTM/BS标准术语；‘built to form chain locks’缺乏技术精确性，未能传达模块化砌筑的核心优势（即自稳定、免砂浆、快速装配）；语言风格不符合英文技术文档简洁、被动、名词化特征\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘上下左右四周’被简化为‘four sides’，丢失空间维度特指；‘凹凸槽结构’误译为‘concave groove structures’，忽略‘凸’且groove不能涵盖‘槽’的工程含义；‘链锁’直译为‘chain locks’属严重误译，应为‘interlocking’或‘mechanical interlock’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘检查井’译为‘inspection shafts’勉强可接受但非行业首选（更常用‘manholes’或‘inspection chambers’）；‘组合砌筑形成链锁’完全未体现动词性过程与结果关系，语法结构松散导致逻辑断裂；未按步骤分层处理错误类型，整体组织混乱\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，但‘chain locks’暴露对英语工程惯例缺乏认知——目标文化中无此术语，属生造表达；未适配英美土木工程文献惯用表述，文化映射停留在字面，未做专业语境调适\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配土木工程专业语境：‘concave groove structures’不符合ASTM/BS标准术语；‘built to form chain locks’缺乏技术精确性，未能传达模块化砌筑的核心优势（即自稳定、免砂浆、快速装配）；语言风格不符合英文技术文档简洁、被动、名词化特征\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013356,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

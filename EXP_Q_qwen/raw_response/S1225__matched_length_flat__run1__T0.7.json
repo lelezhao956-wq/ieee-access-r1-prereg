@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1225",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f6f63edbe34336b2f384de7f9f487f04e2d90ea67ca2a0b87ad289f4d0a61132"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b4e005bb228e2ff74ca8d6c74d9d669b5bc81a20d9b0e83ca68ee3375c334d06",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:10.907+00:00",
+  "response_received_utc": "2026-11-27T21:45:21.396+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:10.907+00:00",
+  "latency_seconds": 10.488,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:10.907+00:00",
+    "received_utc": "2026-11-27T21:45:21.396+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.488,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'做好没人去拿'被误译为'no one will get it when I do it well'（逻辑混乱），'冤枉我变自取'本为反讽式自嘲（意指因被冤枉而被迫‘自证清白’乃至‘自担后果’），却被直译为'wrong, I will take it myself'，丢失因果、语气与语用意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的语用结构——前句‘有#PRS_ORG#作证’是条件/依据，后句‘做好没人去拿’是讽刺性结果，末句‘#PRS_ORG#冤枉我变自取’是推论性反语；译文将其处理为并列短句，破坏原逻辑链与话语功能。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视中文网络语境中‘冤枉我变自取’这一高度语境化的反讽表达（源自‘自取其辱’‘自取灭亡’的戏仿变形），未采用英语中对应语用策略（如‘I’ll just convict myself’或‘Guess I’ll self-incriminate’），导致文化语用意义彻底流失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文对话体、口语化、带强烈情绪张力的语境，将反讽、委屈、无奈交织的语气扁平化为字面陈述，且未保留‘#PRS_ORG#’作为占位符的元语用功能，削弱了文本在真实应用（如社交媒体评论）中的可嵌入性。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815911,
+   "id": "chatcmpl-06b704d4-b3f9-9241-8f22-a769667e5977",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 711,
+    "total_tokens": 1123
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'做好没人去拿'被误译为'no one will get it when I do it well'（逻辑混乱），'冤枉我变自取'本为反讽式自嘲（意指因被冤枉而被迫‘自证清白’乃至‘自担后果’），却被直译为'wrong, I will take it myself'，丢失因果、语气与语用意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的语用结构——前句‘有#PRS_ORG#作证’是条件/依据，后句‘做好没人去拿’是讽刺性结果，末句‘#PRS_ORG#冤枉我变自取’是推论性反语；译文将其处理为并列短句，破坏原逻辑链与话语功能。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视中文网络语境中‘冤枉我变自取’这一高度语境化的反讽表达（源自‘自取其辱’‘自取灭亡’的戏仿变形），未采用英语中对应语用策略（如‘I’ll just convict myself’或‘Guess I’ll self-incriminate’），导致文化语用意义彻底流失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文对话体、口语化、带强烈情绪张力的语境，将反讽、委屈、无奈交织的语气扁平化为字面陈述，且未保留‘#PRS_ORG#’作为占位符的元语用功能，削弱了文本在真实应用（如社交媒体评论）中的可嵌入性。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'做好没人去拿'被误译为'no one will get it when I do it well'（逻辑混乱），'冤枉我变自取'本为反讽式自嘲（意指因被冤枉而被迫‘自证清白’乃至‘自担后果’），却被直译为'wrong, I will take it myself'，丢失因果、语气与语用意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文的语用结构——前句‘有#PRS_ORG#作证’是条件/依据，后句‘做好没人去拿’是讽刺性结果，末句‘#PRS_ORG#冤枉我变自取’是推论性反语；译文将其处理为并列短句，破坏原逻辑链与话语功能。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视中文网络语境中‘冤枉我变自取’这一高度语境化的反讽表达（源自‘自取其辱’‘自取灭亡’的戏仿变形），未采用英语中对应语用策略（如‘I’ll just convict myself’或‘Guess I’ll self-incriminate’），导致文化语用意义彻底流失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文对话体、口语化、带强烈情绪张力的语境，将反讽、委屈、无奈交织的语气扁平化为字面陈述，且未保留‘#PRS_ORG#’作为占位符的元语用功能，削弱了文本在真实应用（如社交媒体评论）中的可嵌入性。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013928,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

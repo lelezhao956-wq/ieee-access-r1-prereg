@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1739",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "61b9715100b944d2d2c74e6f66f36d0c0e52157456d08dd53c4534baa593479a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "643ee2981da5e7a6b1f216fe93a7bac1d8a91f1c4428837d8cbb829eaf4e8b3b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:41.803+00:00",
+  "response_received_utc": "2026-11-27T22:19:43.335+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:41.803+00:00",
+  "latency_seconds": 1.532,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:41.803+00:00",
+    "received_utc": "2026-11-27T22:19:43.335+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.532,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5fded45c-662e-49ad-b833-c11ed3448151",
+   "object": "chat.completion",
+   "created": 1795817981,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“雷鸣潜艇”误译为“thundering submarines”（应为“Thunder submarines”或保留原名），且“核三位一体”误译为“nuclear trinity”（应为“nuclear triad”），导致关键军事术语语义错误；同时“survival weapon”表达生硬，但整体信息基本无遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“核三位一体”和“雷鸣潜艇”译法不当，造成专业概念失真；语法结构基本正确，但术语错误影响整体准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“nuclear trinity”在英语中易引发宗教联想，不符合军事语境；“thundering submarines”可能被误解为普通形容词，缺乏专有名词的识别度，目标文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未采用军事领域标准术语（如“nuclear triad”），专业语境适配性差；对“雷鸣潜艇”未提供必要背景，读者难以理解其指代。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 292,
+    "total_tokens": 922,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“雷鸣潜艇”误译为“thundering submarines”（应为“Thunder submarines”或保留原名），且“核三位一体”误译为“nuclear trinity”（应为“nuclear triad”），导致关键军事术语语义错误；同时“survival weapon”表达生硬，但整体信息基本无遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“核三位一体”和“雷鸣潜艇”译法不当，造成专业概念失真；语法结构基本正确，但术语错误影响整体准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“nuclear trinity”在英语中易引发宗教联想，不符合军事语境；“thundering submarines”可能被误解为普通形容词，缺乏专有名词的识别度，目标文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未采用军事领域标准术语（如“nuclear triad”），专业语境适配性差；对“雷鸣潜艇”未提供必要背景，读者难以理解其指代。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“雷鸣潜艇”误译为“thundering submarines”（应为“Thunder submarines”或保留原名），且“核三位一体”误译为“nuclear trinity”（应为“nuclear triad”），导致关键军事术语语义错误；同时“survival weapon”表达生硬，但整体信息基本无遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“核三位一体”和“雷鸣潜艇”译法不当，造成专业概念失真；语法结构基本正确，但术语错误影响整体准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“nuclear trinity”在英语中易引发宗教联想，不符合军事语境；“thundering submarines”可能被误解为普通形容词，缺乏专有名词的识别度，目标文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未采用军事领域标准术语（如“nuclear triad”），专业语境适配性差；对“雷鸣潜艇”未提供必要背景，读者难以理解其指代。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142168,
+ "api_key_env_var": "LLM_API_KEY"
+}

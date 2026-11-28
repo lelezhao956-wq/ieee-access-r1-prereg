@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1288",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b451edf294b0ba04e899ba5832e24998725cfea646c18164d9282cb767c5d7d4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dba3b628e8e7d944b6471e858b1e94818f5c59a93f12a2e0886249a3cac6d859",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:46.512+00:00",
+  "response_received_utc": "2026-11-27T21:39:48.085+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:46.512+00:00",
+  "latency_seconds": 1.573,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:46.512+00:00",
+    "received_utc": "2026-11-27T21:39:48.085+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.573,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a139603b-a18f-47e1-af57-55e226864f39",
+   "object": "chat.completion",
+   "created": 1795815586,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“毛卫生部长”误译为“Mao Health Minister”（Mao为姓氏，非国家名），且“核酸检测”译为“nucleic acid”丢失“检测”成分，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“毛卫生部长”处理错误，造成指代不清；语法结构基本正确但语义歧义明显，未按步骤有效评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"将“毛”误解为姓氏而非毛里求斯简称，缺乏对中文缩略文化背景的适配，导致目标读者困惑。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"专业术语“核酸检测”翻译不完整，未满足卫生领域语境要求；整体信息因关键误译而失真。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 241,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 137
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“毛卫生部长”误译为“Mao Health Minister”（Mao为姓氏，非国家名），且“核酸检测”译为“nucleic acid”丢失“检测”成分，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“毛卫生部长”处理错误，造成指代不清；语法结构基本正确但语义歧义明显，未按步骤有效评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"将“毛”误解为姓氏而非毛里求斯简称，缺乏对中文缩略文化背景的适配，导致目标读者困惑。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"专业术语“核酸检测”翻译不完整，未满足卫生领域语境要求；整体信息因关键误译而失真。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“毛卫生部长”误译为“Mao Health Minister”（Mao为姓氏，非国家名），且“核酸检测”译为“nucleic acid”丢失“检测”成分，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“毛卫生部长”处理错误，造成指代不清；语法结构基本正确但语义歧义明显，未按步骤有效评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"将“毛”误解为姓氏而非毛里求斯简称，缺乏对中文缩略文化背景的适配，导致目标读者困惑。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"专业术语“核酸检测”翻译不完整，未满足卫生领域语境要求；整体信息因关键误译而失真。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00111124,
+ "api_key_env_var": "LLM_API_KEY"
+}

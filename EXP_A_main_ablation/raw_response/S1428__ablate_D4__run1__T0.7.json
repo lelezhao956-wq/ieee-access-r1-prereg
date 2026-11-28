@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1428",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7830cdd4c38518d9c3aa52db833377cc12d8dae6dc92d8de145cf0d399a65c55"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "77845fc007bd2ef31839fb86007a6ccaaf507b80707adf98103f8b10fa1388d5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:15.235+00:00",
+  "response_received_utc": "2026-11-27T21:54:17.261+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:15.235+00:00",
+  "latency_seconds": 2.026,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:15.235+00:00",
+    "received_utc": "2026-11-27T21:54:17.261+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.026,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9dbcc48f-8e46-4778-b711-896267d246a7",
+   "object": "chat.completion",
+   "created": 1795816455,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了'小编'（编辑/作者自称）和'为'（for）的指向，且'简单介绍'被处理为名词短语，导致'小编为大家介绍'的施事与受益关系完全丢失，语义严重遗漏。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'小编'未译出，'为大家'的受益对象被误置为'to everyone'的介词宾语而非介绍行为的对象，整体含义传达不准确。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'小编'是中文网络社区特有的谦称/自称表达，译文未做任何文化适配或解释，目标读者无法理解其语用含义。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 183,
+    "total_tokens": 710,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 527
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了'小编'（编辑/作者自称）和'为'（for）的指向，且'简单介绍'被处理为名词短语，导致'小编为大家介绍'的施事与受益关系完全丢失，语义严重遗漏。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'小编'未译出，'为大家'的受益对象被误置为'to everyone'的介词宾语而非介绍行为的对象，整体含义传达不准确。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'小编'是中文网络社区特有的谦称/自称表达，译文未做任何文化适配或解释，目标读者无法理解其语用含义。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了'小编'（编辑/作者自称）和'为'（for）的指向，且'简单介绍'被处理为名词短语，导致'小编为大家介绍'的施事与受益关系完全丢失，语义严重遗漏。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'小编'未译出，'为大家'的受益对象被误置为'to everyone'的介词宾语而非介绍行为的对象，整体含义传达不准确。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'小编'是中文网络社区特有的谦称/自称表达，译文未做任何文化适配或解释，目标读者无法理解其语用含义。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001259,
+ "api_key_env_var": "LLM_API_KEY"
+}

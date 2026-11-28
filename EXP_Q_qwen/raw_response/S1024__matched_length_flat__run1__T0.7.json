@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1024",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "12a01d7a95fb64b735726631cee6d33bc69941b57581ead2fe2673d99ce1cf9f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0dbd9b08e576f0740c70a0c8b337fc0570ca1a4a17d83a899ce5beb1f06bf2a6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:13.838+00:00",
+  "response_received_utc": "2026-11-27T22:20:24.106+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:13.838+00:00",
+  "latency_seconds": 10.266,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:13.838+00:00",
+    "received_utc": "2026-11-27T22:20:24.106+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.266,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘我#NAME#打电话跟你们的staff说明了’错误直译为‘My #NAME #打电话跟你们的 staff explained’，存在严重语法错误（‘My #NAME #’不符合英语所有格结构，动词explain缺少主语与宾语关系，未体现‘打电话说明’这一动作的完整语义，且中文‘说明了’是完成态，译文未表达时态和及物性）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文完全未遵循源文的句法角色分配：源文中‘我’是主语、‘打电话跟…说明’是复合谓语，而译文错误构造出‘My #NAME #’作为生硬拼接的主语，且‘explained’悬空无宾语，未能正确路由主谓宾逻辑关系\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留‘staff’这一中性职场用词符合英语文化习惯，但‘打电话说明’在英语中通常需明确说明内容（e.g., explained the situation / called to inform you），当前译文省略关键语义要素，文化适配停留在表层词汇对应，未实现交际意图的等效迁移\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离实际电话沟通语境——缺乏礼貌标记（如‘I have called’/‘I’m calling to…’）、未指明说明对象（‘you’或‘your team’模糊为‘your staff’）、且‘#NAME#’占位符未经本地化处理（英语中应为‘[Name]’或直接留空），无法支撑真实业务对话场景\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818014,
+   "id": "chatcmpl-e90d48ae-e19c-9bf8-a4ba-068cea20efbb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 673,
+    "total_tokens": 1076
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘我#NAME#打电话跟你们的staff说明了’错误直译为‘My #NAME #打电话跟你们的 staff explained’，存在严重语法错误（‘My #NAME #’不符合英语所有格结构，动词explain缺少主语与宾语关系，未体现‘打电话说明’这一动作的完整语义，且中文‘说明了’是完成态，译文未表达时态和及物性）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文完全未遵循源文的句法角色分配：源文中‘我’是主语、‘打电话跟…说明’是复合谓语，而译文错误构造出‘My #NAME #’作为生硬拼接的主语，且‘explained’悬空无宾语，未能正确路由主谓宾逻辑关系\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留‘staff’这一中性职场用词符合英语文化习惯，但‘打电话说明’在英语中通常需明确说明内容（e.g., explained the situation / called to inform you），当前译文省略关键语义要素，文化适配停留在表层词汇对应，未实现交际意图的等效迁移\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离实际电话沟通语境——缺乏礼貌标记（如‘I have called’/‘I’m calling to…’）、未指明说明对象（‘you’或‘your team’模糊为‘your staff’）、且‘#NAME#’占位符未经本地化处理（英语中应为‘[Name]’或直接留空），无法支撑真实业务对话场景\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘我#NAME#打电话跟你们的staff说明了’错误直译为‘My #NAME #打电话跟你们的 staff explained’，存在严重语法错误（‘My #NAME #’不符合英语所有格结构，动词explain缺少主语与宾语关系，未体现‘打电话说明’这一动作的完整语义，且中文‘说明了’是完成态，译文未表达时态和及物性）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文完全未遵循源文的句法角色分配：源文中‘我’是主语、‘打电话跟…说明’是复合谓语，而译文错误构造出‘My #NAME #’作为生硬拼接的主语，且‘explained’悬空无宾语，未能正确路由主谓宾逻辑关系\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留‘staff’这一中性职场用词符合英语文化习惯，但‘打电话说明’在英语中通常需明确说明内容（e.g., explained the situation / called to inform you），当前译文省略关键语义要素，文化适配停留在表层词汇对应，未实现交际意图的等效迁移\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离实际电话沟通语境——缺乏礼貌标记（如‘I have called’/‘I’m calling to…’）、未指明说明对象（‘you’或‘your team’模糊为‘your staff’）、且‘#NAME#’占位符未经本地化处理（英语中应为‘[Name]’或直接留空），无法支撑真实业务对话场景\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013444,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

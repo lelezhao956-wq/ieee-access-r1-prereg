@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0253",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0d0d00ddf56dba25fe38f633a52cde04e639961bc62963e7539c0a372735a320"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e983b3d2f984852675d71b73e6165c6633ca45c32a5670da93b1d7f0f2f67ce0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:10.919+00:00",
+  "response_received_utc": "2026-11-27T22:32:19.046+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:10.919+00:00",
+  "latency_seconds": 8.127,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:10.919+00:00",
+    "received_utc": "2026-11-27T22:32:19.046+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.127,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'went'无对应合理译法）、误译（'went'被直译为‘去了’导致主谓逻辑断裂），且未传达源文潜在含义（如预订状态变更、行程取消或系统异常等常见语境）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面完全失当（‘我有一个确认的预订去了’不符合中文主谓宾结构，动词‘去了’无明确主语；准确性极低，未识别‘went’在此处极可能为句法残缺或输入错误；整体结构彻底扭曲源文意图\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及特定文化习语，但‘确认的预订’符合中文服务场景表达规范；然而‘去了’的误译未考虑中文对动作归属的严谨性（预订本身不能‘去’），反映出对目标文化语法习惯的忽视\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配任何专业语境（如酒店/航空预订系统中常见表述应为‘我的预订已确认’或‘我的预订已失效’等），也未提供任何背景线索辅助理解，完全脱离真实使用场景\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818731,
+   "id": "chatcmpl-e8c40af1-916d-91e3-9641-67cfcdcf0980",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 690,
+    "total_tokens": 993
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'went'无对应合理译法）、误译（'went'被直译为‘去了’导致主谓逻辑断裂），且未传达源文潜在含义（如预订状态变更、行程取消或系统异常等常见语境）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面完全失当（‘我有一个确认的预订去了’不符合中文主谓宾结构，动词‘去了’无明确主语；准确性极低，未识别‘went’在此处极可能为句法残缺或输入错误；整体结构彻底扭曲源文意图\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及特定文化习语，但‘确认的预订’符合中文服务场景表达规范；然而‘去了’的误译未考虑中文对动作归属的严谨性（预订本身不能‘去’），反映出对目标文化语法习惯的忽视\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配任何专业语境（如酒店/航空预订系统中常见表述应为‘我的预订已确认’或‘我的预订已失效’等），也未提供任何背景线索辅助理解，完全脱离真实使用场景\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'went'无对应合理译法）、误译（'went'被直译为‘去了’导致主谓逻辑断裂），且未传达源文潜在含义（如预订状态变更、行程取消或系统异常等常见语境）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面完全失当（‘我有一个确认的预订去了’不符合中文主谓宾结构，动词‘去了’无明确主语；准确性极低，未识别‘went’在此处极可能为句法残缺或输入错误；整体结构彻底扭曲源文意图\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及特定文化习语，但‘确认的预订’符合中文服务场景表达规范；然而‘去了’的误译未考虑中文对动作归属的严谨性（预订本身不能‘去’），反映出对目标文化语法习惯的忽视\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配任何专业语境（如酒店/航空预订系统中常见表述应为‘我的预订已确认’或‘我的预订已失效’等），也未提供任何背景线索辅助理解，完全脱离真实使用场景\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001158,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

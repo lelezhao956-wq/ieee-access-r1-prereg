@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1724",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8137d71ea57f1dfe2f89b527503d64beebb919e75b7a8896c5e439fec7bb9adf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "94c5497c2185341eccb335ee95d4fd4cf521ff7d64abe3f04cdb6f18bda5ca46",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:51.324+00:00",
+  "response_received_utc": "2026-11-27T22:07:02.464+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:51.324+00:00",
+  "latency_seconds": 11.14,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:51.324+00:00",
+    "received_utc": "2026-11-27T22:07:02.464+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.14,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'能救过来'被误译为'can save'，主语宾语颠倒，未体现‘患者被救治成功’的被动含义）；'百分之七八十'被僵硬直译为'78 percent'，丢失约数表达和中文模糊性；'上海、北京低于1%'缺少谓语动词一致性，且未明确'救过来'的主语，造成指代不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'能救过来'译为'can save'属根本性误译（应为'can be saved/resuscitated'）；语法结构松散，连词'and'错误连接两个不平行成分；未按源文隐含主语（心搏骤停患者）补全逻辑主语，导致准确性崩塌；段落结构虽简洁但牺牲了基本语义完整性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中西方医疗语境差异——中文'救过来'在急救语境中特指心肺复苏成功，而英文需明确'resuscitated'或'survive to hospital discharge'；'赌场酒店'直译正确但未提示拉斯维加斯赌场高密度AED配置与培训水平这一文化-制度背景，影响目标读者对数据差异的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离医学急救专业语境：'save'在临床英语中极少单独使用表复苏成功，标准术语应为'achieve return of spontaneous circulation (ROSC)'或'survive OHCA'；未适配英语读者对地域对比（拉斯维加斯vs.中国超大城市）所需的制度性解释（如AED覆盖率、旁观者CPR率），导致数据失真。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817212,
+   "id": "chatcmpl-1b6b2891-9e8f-925d-92f7-433cc0211a8e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 440,
+    "prompt_tokens": 725,
+    "total_tokens": 1165
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'能救过来'被误译为'can save'，主语宾语颠倒，未体现‘患者被救治成功’的被动含义）；'百分之七八十'被僵硬直译为'78 percent'，丢失约数表达和中文模糊性；'上海、北京低于1%'缺少谓语动词一致性，且未明确'救过来'的主语，造成指代不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'能救过来'译为'can save'属根本性误译（应为'can be saved/resuscitated'）；语法结构松散，连词'and'错误连接两个不平行成分；未按源文隐含主语（心搏骤停患者）补全逻辑主语，导致准确性崩塌；段落结构虽简洁但牺牲了基本语义完整性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中西方医疗语境差异——中文'救过来'在急救语境中特指心肺复苏成功，而英文需明确'resuscitated'或'survive to hospital discharge'；'赌场酒店'直译正确但未提示拉斯维加斯赌场高密度AED配置与培训水平这一文化-制度背景，影响目标读者对数据差异的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离医学急救专业语境：'save'在临床英语中极少单独使用表复苏成功，标准术语应为'achieve return of spontaneous circulation (ROSC)'或'survive OHCA'；未适配英语读者对地域对比（拉斯维加斯vs.中国超大城市）所需的制度性解释（如AED覆盖率、旁观者CPR率），导致数据失真。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'能救过来'被误译为'can save'，主语宾语颠倒，未体现‘患者被救治成功’的被动含义）；'百分之七八十'被僵硬直译为'78 percent'，丢失约数表达和中文模糊性；'上海、北京低于1%'缺少谓语动词一致性，且未明确'救过来'的主语，造成指代不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'能救过来'译为'can save'属根本性误译（应为'can be saved/resuscitated'）；语法结构松散，连词'and'错误连接两个不平行成分；未按源文隐含主语（心搏骤停患者）补全逻辑主语，导致准确性崩塌；段落结构虽简洁但牺牲了基本语义完整性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中西方医疗语境差异——中文'救过来'在急救语境中特指心肺复苏成功，而英文需明确'resuscitated'或'survive to hospital discharge'；'赌场酒店'直译正确但未提示拉斯维加斯赌场高密度AED配置与培训水平这一文化-制度背景，影响目标读者对数据差异的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离医学急救专业语境：'save'在临床英语中极少单独使用表复苏成功，标准术语应为'achieve return of spontaneous circulation (ROSC)'或'survive OHCA'；未适配英语读者对地域对比（拉斯维加斯vs.中国超大城市）所需的制度性解释（如AED覆盖率、旁观者CPR率），导致数据失真。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00146,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

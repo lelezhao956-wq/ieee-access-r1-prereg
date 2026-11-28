@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0003",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "99dbea9675bec5a3e1b6052d018c61da6c3946deec2e1dfc5bcd8e8f60a56f9f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dff06b4a74699a97fd82b5e30880e398ddd3f27cd34db2c217087cd44d91e43c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:26.695+00:00",
+  "response_received_utc": "2026-11-27T22:27:36.552+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:26.695+00:00",
+  "latency_seconds": 9.857,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:26.695+00:00",
+    "received_utc": "2026-11-27T22:27:36.552+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.857,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'boards'指长板滑板（longboard），非‘董事会’；'sector 9s'和'Loaded Tan Tien's'是知名滑板品牌型号，直译为‘部门9s’‘装载Tan Tien’完全失义；'I'm not hating'是俚语，表认可/喜欢，并非字面‘不讨厌’；所有关键术语语义归因失败。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语未识别或错误标注；语法层面将名词复数'boards'误作机构名词，导致全句逻辑崩塌；准确性为零；段落结构虽保留原文分句形式，但语义链彻底断裂；各阶段反馈均显示系统性解码失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别'not hating'为美式街头文化中表积极态度的反语修辞；未处理滑板亚文化专有名词的品牌属性与圈内共识；直译品牌名无视中文滑板社群通用译法（如‘Sector 9’常称‘九区’，‘Loaded Tan Tien’通译‘Loaded 探田’）；完全缺乏目标文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"严重脱离滑板运动专业语境，未使用领域通用术语；中文表达不符合体育/潮流文化文本风格；无任何背景补充（如说明品牌定位、板型用途），导致目标读者无法理解所述对象；学术及专业语境要求全然未满足。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818447,
+   "id": "chatcmpl-1c3a8d45-aa76-9ac4-8715-0f5a93b0e789",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 729,
+    "total_tokens": 1114
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'boards'指长板滑板（longboard），非‘董事会’；'sector 9s'和'Loaded Tan Tien's'是知名滑板品牌型号，直译为‘部门9s’‘装载Tan Tien’完全失义；'I'm not hating'是俚语，表认可/喜欢，并非字面‘不讨厌’；所有关键术语语义归因失败。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语未识别或错误标注；语法层面将名词复数'boards'误作机构名词，导致全句逻辑崩塌；准确性为零；段落结构虽保留原文分句形式，但语义链彻底断裂；各阶段反馈均显示系统性解码失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别'not hating'为美式街头文化中表积极态度的反语修辞；未处理滑板亚文化专有名词的品牌属性与圈内共识；直译品牌名无视中文滑板社群通用译法（如‘Sector 9’常称‘九区’，‘Loaded Tan Tien’通译‘Loaded 探田’）；完全缺乏目标文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"严重脱离滑板运动专业语境，未使用领域通用术语；中文表达不符合体育/潮流文化文本风格；无任何背景补充（如说明品牌定位、板型用途），导致目标读者无法理解所述对象；学术及专业语境要求全然未满足。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'boards'指长板滑板（longboard），非‘董事会’；'sector 9s'和'Loaded Tan Tien's'是知名滑板品牌型号，直译为‘部门9s’‘装载Tan Tien’完全失义；'I'm not hating'是俚语，表认可/喜欢，并非字面‘不讨厌’；所有关键术语语义归因失败。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语未识别或错误标注；语法层面将名词复数'boards'误作机构名词，导致全句逻辑崩塌；准确性为零；段落结构虽保留原文分句形式，但语义链彻底断裂；各阶段反馈均显示系统性解码失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别'not hating'为美式街头文化中表积极态度的反语修辞；未处理滑板亚文化专有名词的品牌属性与圈内共识；直译品牌名无视中文滑板社群通用译法（如‘Sector 9’常称‘九区’，‘Loaded Tan Tien’通译‘Loaded 探田’）；完全缺乏目标文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"严重脱离滑板运动专业语境，未使用领域通用术语；中文表达不符合体育/潮流文化文本风格；无任何背景补充（如说明品牌定位、板型用途），导致目标读者无法理解所述对象；学术及专业语境要求全然未满足。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013532,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

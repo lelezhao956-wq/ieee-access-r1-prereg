@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0069",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "957869d6929d85c6f0c18832e70a46d8348b6365efa87854da797ec5e1488a8d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3522c81a7d537d0c1fa4cbd144fd6cc2466ddc72a39635c894f4bfac499a0348",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:07.284+00:00",
+  "response_received_utc": "2026-11-27T23:03:08.989+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:07.284+00:00",
+  "latency_seconds": 1.705,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:07.284+00:00",
+    "received_utc": "2026-11-27T23:03:08.989+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.705,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f26b47e1-40e4-4e6f-80ad-3b13f6e5027b",
+   "object": "chat.completion",
+   "created": 1795820587,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'rental'误译为'租房'，且'returned my rental'的语义丢失，'a few days after I returned my rental'的时间关系被错误地附加到'repainting'上，导致语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'rental'译法不当，译文未能准确传达源文含义，存在误译和语义丢失，语法结构造成歧义，整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rental'在汽车租赁语境下应译为'租的车'，译文'租房'不符合目标文化背景，但其他表达基本符合中文规范。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 187,
+    "total_tokens": 795,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 352
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'rental'误译为'租房'，且'returned my rental'的语义丢失，'a few days after I returned my rental'的时间关系被错误地附加到'repainting'上，导致语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'rental'译法不当，译文未能准确传达源文含义，存在误译和语义丢失，语法结构造成歧义，整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rental'在汽车租赁语境下应译为'租的车'，译文'租房'不符合目标文化背景，但其他表达基本符合中文规范。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'rental'误译为'租房'，且'returned my rental'的语义丢失，'a few days after I returned my rental'的时间关系被错误地附加到'repainting'上，导致语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'rental'译法不当，译文未能准确传达源文含义，存在误译和语义丢失，语法结构造成歧义，整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rental'在汽车租赁语境下应译为'租的车'，译文'租房'不符合目标文化背景，但其他表达基本符合中文规范。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00110512,
+ "api_key_env_var": "LLM_API_KEY"
+}

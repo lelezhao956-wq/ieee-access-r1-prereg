@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1486",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "82c3dd31aebc91f6ce3abe408462ad27192e87f7bb4bd813031fe4dcca49e0c8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2480987aae9f2a0ab299ad18c8a589138c2c1c20943a8178cf115844851dcf00",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:59.000+00:00",
+  "response_received_utc": "2026-11-27T22:13:00.826+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:59.000+00:00",
+  "latency_seconds": 1.826,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:59.000+00:00",
+    "received_utc": "2026-11-27T22:13:00.826+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.826,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c92e1531-9ecf-4fc3-aa5c-b4f4d7fc1b45",
+   "object": "chat.completion",
+   "created": 1795817579,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文中'那边'指代可能不明确，译文'Over there'保留了模糊性，但'订餐热线'译为'ordering hotline'基本准确，'他们说什么都不知道'译为'They say they don't know anything'语义正确，但'他们'的指代对象在译文中同样模糊，整体语义传达部分到位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'订餐热线'译法恰当，但'那边'的指代在译文中未明确，译文准确传达了字面意思，但未处理源文潜在的指代歧义，错误类型主要为语义模糊而非误译，段落结构简单直接，语法正确，准确性尚可，整体一致性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'订餐热线'直译为'ordering hotline'符合目标文化表达习惯，无需特殊文化调整，译文未涉及文化冲突或歧义，跨文化适应良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般任务背景，但'那边'的指代在缺乏上下文时可能造成理解困难，未提供额外背景信息帮助读者理解源文细节，语言风格中性，前后一致。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 307,
+    "total_tokens": 860,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文中'那边'指代可能不明确，译文'Over there'保留了模糊性，但'订餐热线'译为'ordering hotline'基本准确，'他们说什么都不知道'译为'They say they don't know anything'语义正确，但'他们'的指代对象在译文中同样模糊，整体语义传达部分到位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'订餐热线'译法恰当，但'那边'的指代在译文中未明确，译文准确传达了字面意思，但未处理源文潜在的指代歧义，错误类型主要为语义模糊而非误译，段落结构简单直接，语法正确，准确性尚可，整体一致性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'订餐热线'直译为'ordering hotline'符合目标文化表达习惯，无需特殊文化调整，译文未涉及文化冲突或歧义，跨文化适应良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般任务背景，但'那边'的指代在缺乏上下文时可能造成理解困难，未提供额外背景信息帮助读者理解源文细节，语言风格中性，前后一致。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文中'那边'指代可能不明确，译文'Over there'保留了模糊性，但'订餐热线'译为'ordering hotline'基本准确，'他们说什么都不知道'译为'They say they don't know anything'语义正确，但'他们'的指代对象在译文中同样模糊，整体语义传达部分到位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'订餐热线'译法恰当，但'那边'的指代在译文中未明确，译文准确传达了字面意思，但未处理源文潜在的指代歧义，错误类型主要为语义模糊而非误译，段落结构简单直接，语法正确，准确性尚可，整体一致性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'订餐热线'直译为'ordering hotline'符合目标文化表达习惯，无需特殊文化调整，译文未涉及文化冲突或歧义，跨文化适应良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般任务背景，但'那边'的指代在缺乏上下文时可能造成理解困难，未提供额外背景信息帮助读者理解源文细节，语言风格中性，前后一致。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00140468,
+ "api_key_env_var": "LLM_API_KEY"
+}

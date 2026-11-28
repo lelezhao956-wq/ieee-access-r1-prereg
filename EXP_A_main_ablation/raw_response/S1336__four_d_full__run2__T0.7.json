@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1336",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b159ec5fd25779861fff615891686becbb1efc997019ed70e6b8d469e8594af4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "713e190b3711089cefd71e62a81cabf35fc5b0dbdab18cc49da9e757a43f4d82",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:25.910+00:00",
+  "response_received_utc": "2026-11-27T21:51:27.828+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:25.910+00:00",
+  "latency_seconds": 1.917,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:25.910+00:00",
+    "received_utc": "2026-11-27T21:51:27.828+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.917,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b21d7a17-4400-472a-bf97-8d497e033a2d",
+   "object": "chat.completion",
+   "created": 1795816286,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'接不到就不要接了'中'接'的隐含对象（电话/任务等）在译文中完全丢失，'it'指代不明，且'not possible'未能准确对应'接不到'（无法接听/接收）的含义，存在语义遗漏和模糊化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键动词'接'未恰当处理，译文将条件关系'接不到'译为'not possible'过于泛化，未能清晰传达'如果接不了（电话）就别接'的准确含义，属于语义丢失和模糊化误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用英语中常见的否定条件结构'Don't take it if...'，符合目标文化表达规范，但'it'的模糊指代在英语中缺乏源文语境下的自然理解，跨文化适应仅部分成功。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息（如'it'指代电话或任务），在缺乏上下文时难以被目标读者准确理解，且'not possible'与'接不到'的语境适配度不足。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 297,
+    "total_tokens": 923,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 498
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'接不到就不要接了'中'接'的隐含对象（电话/任务等）在译文中完全丢失，'it'指代不明，且'not possible'未能准确对应'接不到'（无法接听/接收）的含义，存在语义遗漏和模糊化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键动词'接'未恰当处理，译文将条件关系'接不到'译为'not possible'过于泛化，未能清晰传达'如果接不了（电话）就别接'的准确含义，属于语义丢失和模糊化误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用英语中常见的否定条件结构'Don't take it if...'，符合目标文化表达规范，但'it'的模糊指代在英语中缺乏源文语境下的自然理解，跨文化适应仅部分成功。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息（如'it'指代电话或任务），在缺乏上下文时难以被目标读者准确理解，且'not possible'与'接不到'的语境适配度不足。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'接不到就不要接了'中'接'的隐含对象（电话/任务等）在译文中完全丢失，'it'指代不明，且'not possible'未能准确对应'接不到'（无法接听/接收）的含义，存在语义遗漏和模糊化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键动词'接'未恰当处理，译文将条件关系'接不到'译为'not possible'过于泛化，未能清晰传达'如果接不了（电话）就别接'的准确含义，属于语义丢失和模糊化误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文采用英语中常见的否定条件结构'Don't take it if...'，符合目标文化表达规范，但'it'的模糊指代在英语中缺乏源文语境下的自然理解，跨文化适应仅部分成功。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息（如'it'指代电话或任务），在缺乏上下文时难以被目标读者准确理解，且'not possible'与'接不到'的语境适配度不足。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168856,
+ "api_key_env_var": "LLM_API_KEY"
+}

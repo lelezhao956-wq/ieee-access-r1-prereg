@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0642",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "92e2fd3de7e0206f7fd682e9233686f29ea4cdbdd42b36eb728d961c705e8b80"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ac533b418dda9e0360603d4ab45cf9bc38295c050d2d5d08d209e1c20d06e39e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:09.710+00:00",
+  "response_received_utc": "2026-11-27T21:37:18.717+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:09.710+00:00",
+  "latency_seconds": 9.007,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:09.710+00:00",
+    "received_utc": "2026-11-27T21:37:18.717+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.007,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的语义：‘out of stock’译为‘没有库存’恰当，‘I will just see if this is returning’意为‘我会查看该商品是否会补货/重新上架’，但‘是否会被退回’误将‘returning’理解为顾客退货（return），而非商品回归库存（restocking），属关键动词归因偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点，无遗漏、无添加，句式结构对应合理，语气（遗憾+试探性承诺）在中文中自然得体，提示意图（告知缺货并主动跟进）清晰传递。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘遗憾的是’准确对应‘Regrettably’的礼貌致歉语气；‘目前没有库存’是电商场景下中文用户的惯用表达；‘我就看看……’以口语化、谦和的措辞还原原文‘I will just see’的轻量承诺感，符合中文客服话术文化习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"‘退回’严重偏离商业语境——在库存管理场景中‘this is returning’明确指商品将重新上架（supplier restock），而非被顾客退回；该误译可能引发客户对商品质量问题或退货潮的误解，损害信任，语境锚定失效。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815430,
+   "id": "chatcmpl-3d8cbff6-a0ac-991e-8da8-89b356ca2156",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 684,
+    "total_tokens": 1032
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的语义：‘out of stock’译为‘没有库存’恰当，‘I will just see if this is returning’意为‘我会查看该商品是否会补货/重新上架’，但‘是否会被退回’误将‘returning’理解为顾客退货（return），而非商品回归库存（restocking），属关键动词归因偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点，无遗漏、无添加，句式结构对应合理，语气（遗憾+试探性承诺）在中文中自然得体，提示意图（告知缺货并主动跟进）清晰传递。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘遗憾的是’准确对应‘Regrettably’的礼貌致歉语气；‘目前没有库存’是电商场景下中文用户的惯用表达；‘我就看看……’以口语化、谦和的措辞还原原文‘I will just see’的轻量承诺感，符合中文客服话术文化习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"‘退回’严重偏离商业语境——在库存管理场景中‘this is returning’明确指商品将重新上架（supplier restock），而非被顾客退回；该误译可能引发客户对商品质量问题或退货潮的误解，损害信任，语境锚定失效。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的语义：‘out of stock’译为‘没有库存’恰当，‘I will just see if this is returning’意为‘我会查看该商品是否会补货/重新上架’，但‘是否会被退回’误将‘returning’理解为顾客退货（return），而非商品回归库存（restocking），属关键动词归因偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点，无遗漏、无添加，句式结构对应合理，语气（遗憾+试探性承诺）在中文中自然得体，提示意图（告知缺货并主动跟进）清晰传递。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘遗憾的是’准确对应‘Regrettably’的礼貌致歉语气；‘目前没有库存’是电商场景下中文用户的惯用表达；‘我就看看……’以口语化、谦和的措辞还原原文‘I will just see’的轻量承诺感，符合中文客服话术文化习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"‘退回’严重偏离商业语境——在库存管理场景中‘this is returning’明确指商品将重新上架（supplier restock），而非被顾客退回；该误译可能引发客户对商品质量问题或退货潮的误解，损害信任，语境锚定失效。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012432,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

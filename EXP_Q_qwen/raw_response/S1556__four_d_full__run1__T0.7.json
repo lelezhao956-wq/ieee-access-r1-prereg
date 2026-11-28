@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1556",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b5fc1e8bdf80b76b50a92f0c23ea5f5db806da35f4dbab3f6022d41b47dc79b7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d2dfbdae21d64bbdea09966a54ec289d0a842e4166426ef5f2f19acb6b103fe8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:02.959+00:00",
+  "response_received_utc": "2026-11-27T22:36:14.045+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:02.959+00:00",
+  "latency_seconds": 11.086,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:02.959+00:00",
+    "received_utc": "2026-11-27T22:36:14.045+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.086,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'car' 应为 'vehicle/cabin'（指代如太空舱、狭窄载具等非普通汽车）；'get stuck in half' 是字面直译，完全错误，应为 'get stuck halfway' 或 'be trapped halfway out'；括号内因果逻辑失真，且'climb out'不自然，源文'爬不出'是口语化夸张，译文未作恰当归化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上下车'译为'getting on and off the car'窄化语义且不合语境（实际可能指航天器/特种车辆）；语法结构混乱（'get stuck in half'违反英语搭配）；准确性差，未识别'卡住一半'是空间状态描述而非字面'一半身体'；段落结构虽保留括号形式，但内部语义断裂；语法错误优先于准确性修正。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未识别源文隐含的幽默尴尬语境（中式口语自嘲），'a little awkward'弱化语气；'climb out'和'in half'暴露直译思维，未按英语母语者描述窘迫体态的习惯表达（如 'you might get wedged' 或 'can’t fully exit'）进行文化适配，但无明显文化禁忌或冒犯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配潜在高保真语境（如航天、医疗转运或无障碍设计场景），'car'严重误导领域认知；语言风格过于直白生硬，不符合英语技术说明或用户提示中惯用的委婉/功能性表达（如 'mind your posture when entering/exiting'）；缺乏对目标读者背景知识的预设调整。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818963,
+   "id": "chatcmpl-abaabd60-3edf-9523-b251-4032a9ae476b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 442,
+    "prompt_tokens": 734,
+    "total_tokens": 1176
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'car' 应为 'vehicle/cabin'（指代如太空舱、狭窄载具等非普通汽车）；'get stuck in half' 是字面直译，完全错误，应为 'get stuck halfway' 或 'be trapped halfway out'；括号内因果逻辑失真，且'climb out'不自然，源文'爬不出'是口语化夸张，译文未作恰当归化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上下车'译为'getting on and off the car'窄化语义且不合语境（实际可能指航天器/特种车辆）；语法结构混乱（'get stuck in half'违反英语搭配）；准确性差，未识别'卡住一半'是空间状态描述而非字面'一半身体'；段落结构虽保留括号形式，但内部语义断裂；语法错误优先于准确性修正。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未识别源文隐含的幽默尴尬语境（中式口语自嘲），'a little awkward'弱化语气；'climb out'和'in half'暴露直译思维，未按英语母语者描述窘迫体态的习惯表达（如 'you might get wedged' 或 'can’t fully exit'）进行文化适配，但无明显文化禁忌或冒犯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配潜在高保真语境（如航天、医疗转运或无障碍设计场景），'car'严重误导领域认知；语言风格过于直白生硬，不符合英语技术说明或用户提示中惯用的委婉/功能性表达（如 'mind your posture when entering/exiting'）；缺乏对目标读者背景知识的预设调整。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'car' 应为 'vehicle/cabin'（指代如太空舱、狭窄载具等非普通汽车）；'get stuck in half' 是字面直译，完全错误，应为 'get stuck halfway' 或 'be trapped halfway out'；括号内因果逻辑失真，且'climb out'不自然，源文'爬不出'是口语化夸张，译文未作恰当归化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上下车'译为'getting on and off the car'窄化语义且不合语境（实际可能指航天器/特种车辆）；语法结构混乱（'get stuck in half'违反英语搭配）；准确性差，未识别'卡住一半'是空间状态描述而非字面'一半身体'；段落结构虽保留括号形式，但内部语义断裂；语法错误优先于准确性修正。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未识别源文隐含的幽默尴尬语境（中式口语自嘲），'a little awkward'弱化语气；'climb out'和'in half'暴露直译思维，未按英语母语者描述窘迫体态的习惯表达（如 'you might get wedged' 或 'can’t fully exit'）进行文化适配，但无明显文化禁忌或冒犯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配潜在高保真语境（如航天、医疗转运或无障碍设计场景），'car'严重误导领域认知；语言风格过于直白生硬，不符合英语技术说明或用户提示中惯用的委婉/功能性表达（如 'mind your posture when entering/exiting'）；缺乏对目标读者背景知识的预设调整。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014712,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

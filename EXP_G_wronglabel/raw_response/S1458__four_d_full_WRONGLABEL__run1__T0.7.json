@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1458",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "12eb7d2f4dbefd293635bb744b9e56b703175536d4e65f858386bda2da4fdad9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fe5a4dd87c945e06decbc398a6b4088f765f4db089efe0a0d2172a8f9d02502e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:43.557+00:00",
+  "response_received_utc": "2026-11-27T22:37:45.171+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:43.557+00:00",
+  "latency_seconds": 1.613,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:43.557+00:00",
+    "received_utc": "2026-11-27T22:37:45.171+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.613,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b69e70e0-2ebb-4f3e-addc-02f0aea639ee",
+   "object": "chat.completion",
+   "created": 1795819063,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文而译文为英文，方向颠倒导致完全未翻译，信息丢失且未传达任何语义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按要求进行中译英，关键术语未翻译，语法结构虽正确但完全偏离任务。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未处理任何文化习语或表达，未考虑目标文化背景，跨文化适应完全缺失。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任务背景（应为中译英），未满足目标语言语境要求，完全不可用。\"},\n  \"overall_score\": 1.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 178,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 627
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文而译文为英文，方向颠倒导致完全未翻译，信息丢失且未传达任何语义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按要求进行中译英，关键术语未翻译，语法结构虽正确但完全偏离任务。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未处理任何文化习语或表达，未考虑目标文化背景，跨文化适应完全缺失。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任务背景（应为中译英），未满足目标语言语境要求，完全不可用。\"},\n  \"overall_score\": 1.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文为中文而译文为英文，方向颠倒导致完全未翻译，信息丢失且未传达任何语义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按要求进行中译英，关键术语未翻译，语法结构虽正确但完全偏离任务。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未处理任何文化习语或表达，未考虑目标文化背景，跨文化适应完全缺失。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任务背景（应为中译英），未满足目标语言语境要求，完全不可用。\"},\n  \"overall_score\": 1.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001339,
+ "api_key_env_var": "LLM_API_KEY"
+}

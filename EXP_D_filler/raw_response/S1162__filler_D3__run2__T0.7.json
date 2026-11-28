@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1162",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8de0a6c0d83f26155b7e45bdcb6813b195bbc52776c95bb5646187772b1ae933"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f3c487b3fe2bb054155b201f8a6019e764e2ef73c657a85e6052bafedf4e3cf1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:40.483+00:00",
+  "response_received_utc": "2026-11-27T22:36:42.809+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:40.483+00:00",
+  "latency_seconds": 2.326,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:40.483+00:00",
+    "received_utc": "2026-11-27T22:36:42.809+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.326,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7a659e05-f199-4f1e-80a5-6cd43704f286",
+   "object": "chat.completion",
+   "created": 1795819000,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文“我只怕”中“只”的限定含义（仅担心这一件事），且“他送错了地址”被误译为“he sent the wrong address”（他寄错了地址），而源文实际指他送东西/人时去了错误地点，核心语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“送错了地址”应理解为送东西/人时去了错误地点，译文处理为寄错地址，属于误译；同时“我只怕”的限定语气未传达，语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体语境为日常口语担忧，译文基本可理解，但“send the wrong address”在英语中不自然，且未准确映射“送错地址”的常见含义。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但未体现“我只怕”的限定语气，且“send the wrong address”在目标语言中语义不够自然准确。\"},\n  \"overall_score\": 2.4\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 636,
+    "completion_tokens": 268,
+    "total_tokens": 904,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 252
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文“我只怕”中“只”的限定含义（仅担心这一件事），且“他送错了地址”被误译为“he sent the wrong address”（他寄错了地址），而源文实际指他送东西/人时去了错误地点，核心语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“送错了地址”应理解为送东西/人时去了错误地点，译文处理为寄错地址，属于误译；同时“我只怕”的限定语气未传达，语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体语境为日常口语担忧，译文基本可理解，但“send the wrong address”在英语中不自然，且未准确映射“送错地址”的常见含义。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但未体现“我只怕”的限定语气，且“send the wrong address”在目标语言中语义不够自然准确。\"},\n  \"overall_score\": 2.4\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文“我只怕”中“只”的限定含义（仅担心这一件事），且“他送错了地址”被误译为“he sent the wrong address”（他寄错了地址），而源文实际指他送东西/人时去了错误地点，核心语义偏差明显。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“送错了地址”应理解为送东西/人时去了错误地点，译文处理为寄错地址，属于误译；同时“我只怕”的限定语气未传达，语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体语境为日常口语担忧，译文基本可理解，但“send the wrong address”在英语中不自然，且未准确映射“送错地址”的常见含义。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话场景，但未体现“我只怕”的限定语气，且“send the wrong address”在目标语言中语义不够自然准确。\"},\n  \"overall_score\": 2.4\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00133168,
+ "api_key_env_var": "LLM_API_KEY"
+}

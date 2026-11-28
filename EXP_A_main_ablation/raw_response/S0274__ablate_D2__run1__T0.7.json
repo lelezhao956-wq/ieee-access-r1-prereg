@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0274",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7042329db0c9edc9099d51c29d4398a8b7f68fe93acecbb49035fdb31997c38e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "11df301bb401a3a12b71a2977434b427ae3708b1b33cfa931ea1665f4e4a17bc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:16.559+00:00",
+  "response_received_utc": "2026-11-27T21:36:19.012+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:16.559+00:00",
+  "latency_seconds": 2.453,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:16.559+00:00",
+    "received_utc": "2026-11-27T21:36:19.012+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.453,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bc884b05-d6e6-4d7f-a62e-04b9c83af7b6",
+   "object": "chat.completion",
+   "created": 1795815376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文信息，但“很多客户都说这是有礼貌的”将“to be polite”的目的状语处理为判断句，略有语义偏移，且“客户”未明确对应“customers”的复数泛指。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度虽未在源文中明确定义，但译文在语用意图上基本对应，然而“很多客户都说这是有礼貌的”可能被误解为客户在评价“说你好”这一行为本身，而非解释客户说“你好”的礼貌动机。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"“你好”作为“hello”的对应表达符合中文文化习惯，礼貌概念映射自然，无需特殊文化调整。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配一般社交语境，表达通顺，但“很多客户都说这是有礼貌的”在中文中稍显冗余，可更简洁地表达为“很多客户出于礼貌都会这么说”。\"},\n  \"overall_score\": 3.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 262,
+    "total_tokens": 809,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 547
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文信息，但“很多客户都说这是有礼貌的”将“to be polite”的目的状语处理为判断句，略有语义偏移，且“客户”未明确对应“customers”的复数泛指。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度虽未在源文中明确定义，但译文在语用意图上基本对应，然而“很多客户都说这是有礼貌的”可能被误解为客户在评价“说你好”这一行为本身，而非解释客户说“你好”的礼貌动机。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"“你好”作为“hello”的对应表达符合中文文化习惯，礼貌概念映射自然，无需特殊文化调整。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配一般社交语境，表达通顺，但“很多客户都说这是有礼貌的”在中文中稍显冗余，可更简洁地表达为“很多客户出于礼貌都会这么说”。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文信息，但“很多客户都说这是有礼貌的”将“to be polite”的目的状语处理为判断句，略有语义偏移，且“客户”未明确对应“customers”的复数泛指。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度虽未在源文中明确定义，但译文在语用意图上基本对应，然而“很多客户都说这是有礼貌的”可能被误解为客户在评价“说你好”这一行为本身，而非解释客户说“你好”的礼貌动机。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"“你好”作为“hello”的对应表达符合中文文化习惯，礼貌概念映射自然，无需特殊文化调整。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配一般社交语境，表达通顺，但“很多客户都说这是有礼貌的”在中文中稍显冗余，可更简洁地表达为“很多客户出于礼貌都会这么说”。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001595,
+ "api_key_env_var": "LLM_API_KEY"
+}

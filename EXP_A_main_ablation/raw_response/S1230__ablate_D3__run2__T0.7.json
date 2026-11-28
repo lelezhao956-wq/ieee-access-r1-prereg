@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1230",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dbf0f32e470f6a181d24b1e37f35007e5f0cd82808d8434346c4b281be2d458f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1c057b1dfe3ea8c468e04125d84af1a8955f97243d7f6d80cf12a31641321c73",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:51.155+00:00",
+  "response_received_utc": "2026-11-27T22:31:53.239+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:51.155+00:00",
+  "latency_seconds": 2.083,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:51.155+00:00",
+    "received_utc": "2026-11-27T22:31:53.239+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.083,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9e96ccd2-9d82-4c78-be2c-21f2873b5345",
+   "object": "chat.completion",
+   "created": 1795818711,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'接不到'指无法接住或接通，'接'的宾语不明（可能是电话、物品等），译文'get it'将'接不到'误译为'拿不到'，且'接不到'与'不要接'的语义关联（接不住就别接了）被弱化，存在误译和隐含意义丢失。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'接'未做多义辨析，译文按'拿取'处理而非'接听/接住'，语法结构上'if you can't get it'造成'接'与'get'的歧义，准确性反馈显示核心动词误译。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为口语化日常表达，译文保持了口语风格，但'接'在中文中常见的'接电话/接球'等语境未在目标语中得到文化适配的体现。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏上下文时译文未提供足够背景，'get it'在英语中易被理解为'得到它'，与源文'接'的动作语义不匹配，专业或日常语境适配不足。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 297,
+    "total_tokens": 832,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 407
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'接不到'指无法接住或接通，'接'的宾语不明（可能是电话、物品等），译文'get it'将'接不到'误译为'拿不到'，且'接不到'与'不要接'的语义关联（接不住就别接了）被弱化，存在误译和隐含意义丢失。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'接'未做多义辨析，译文按'拿取'处理而非'接听/接住'，语法结构上'if you can't get it'造成'接'与'get'的歧义，准确性反馈显示核心动词误译。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为口语化日常表达，译文保持了口语风格，但'接'在中文中常见的'接电话/接球'等语境未在目标语中得到文化适配的体现。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏上下文时译文未提供足够背景，'get it'在英语中易被理解为'得到它'，与源文'接'的动作语义不匹配，专业或日常语境适配不足。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'接不到'指无法接住或接通，'接'的宾语不明（可能是电话、物品等），译文'get it'将'接不到'误译为'拿不到'，且'接不到'与'不要接'的语义关联（接不住就别接了）被弱化，存在误译和隐含意义丢失。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'接'未做多义辨析，译文按'拿取'处理而非'接听/接住'，语法结构上'if you can't get it'造成'接'与'get'的歧义，准确性反馈显示核心动词误译。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为口语化日常表达，译文保持了口语风格，但'接'在中文中常见的'接电话/接球'等语境未在目标语中得到文化适配的体现。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏上下文时译文未提供足够背景，'get it'在英语中易被理解为'得到它'，与源文'接'的动作语义不匹配，专业或日常语境适配不足。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159756,
+ "api_key_env_var": "LLM_API_KEY"
+}

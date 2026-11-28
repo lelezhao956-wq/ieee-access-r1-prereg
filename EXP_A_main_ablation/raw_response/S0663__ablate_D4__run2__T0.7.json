@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0663",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "71ebe1570cba19b8602f5720d23e9c59b67934e49604bba92d1380a58f9e6c32"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6f6a51b40b9eb5a5300f3b4ed7ba31c4687345fc919a30032729c7d930bcba96",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:12.674+00:00",
+  "response_received_utc": "2026-11-27T21:39:14.042+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:12.674+00:00",
+  "latency_seconds": 1.369,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:12.674+00:00",
+    "received_utc": "2026-11-27T21:39:14.042+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.369,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "43157167-4c10-401d-a4a0-226b74871966",
+   "object": "chat.completion",
+   "created": 1795815552,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心短语'get'在口语中意为'理解'，译文误译为'得到'，导致语义严重偏离，且'thing'在语境中应理解为'关键点/道理'而非具体物品。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'get'和'thing'均未按上下文准确处理，语法结构虽通顺但未能传达源文隐含的'人们不明白这个道理'之意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'get'的'理解'义是英语口语常见习语，译文未做文化适配，直译导致目标读者无法获得等效理解。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 180,
+    "total_tokens": 710,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 402
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心短语'get'在口语中意为'理解'，译文误译为'得到'，导致语义严重偏离，且'thing'在语境中应理解为'关键点/道理'而非具体物品。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'get'和'thing'均未按上下文准确处理，语法结构虽通顺但未能传达源文隐含的'人们不明白这个道理'之意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'get'的'理解'义是英语口语常见习语，译文未做文化适配，直译导致目标读者无法获得等效理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心短语'get'在口语中意为'理解'，译文误译为'得到'，导致语义严重偏离，且'thing'在语境中应理解为'关键点/道理'而非具体物品。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'get'和'thing'均未按上下文准确处理，语法结构虽通顺但未能传达源文隐含的'人们不明白这个道理'之意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'get'的'理解'义是英语口语常见习语，译文未做文化适配，直译导致目标读者无法获得等效理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00112456,
+ "api_key_env_var": "LLM_API_KEY"
+}

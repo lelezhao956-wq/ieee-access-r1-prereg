@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1127",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3ffd28333b5a31d9383a13d091e91b705626ffc7df9529bf907cf9c6f9ff80d1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d6d985f0177fb2741f4892baa731df73ce73cf8668ef005beb2e364a26a1ab99",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:21.201+00:00",
+  "response_received_utc": "2026-11-27T23:09:24.119+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:21.201+00:00",
+  "latency_seconds": 2.918,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:21.201+00:00",
+    "received_utc": "2026-11-27T23:09:24.119+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.918,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6e7e01c2-7d93-4fec-b484-2917f5398146",
+   "object": "chat.completion",
+   "created": 1795820961,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语译法不当：'冲榜热搜'译为'give rise to attention'丢失'热搜榜单'的核心语义，'断崖状'误译为'bluff shape'（应为cliff-like），且'冲向新战场'完全漏译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注不准确（'孤峰状'用isolated peak尚可但'锯齿状'与'sawtooth'对应但未体现周期性加热的完整语义），语义传达有误译和漏译，结构上第三项'断崖状'的比喻被破坏且结尾信息缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'热搜'作为中国社交媒体特有概念未做文化适配解释，'冲榜''盘踞'等习语直译生硬，目标文化读者难以理解'断崖状'撤离的隐喻，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配社交媒体话题运营的专业语境，'人工加热''周期性加热'等术语处理生硬，'发挥完功能'译为'finished its function'不够地道，整体缺乏领域一致性。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 296,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语译法不当：'冲榜热搜'译为'give rise to attention'丢失'热搜榜单'的核心语义，'断崖状'误译为'bluff shape'（应为cliff-like），且'冲向新战场'完全漏译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注不准确（'孤峰状'用isolated peak尚可但'锯齿状'与'sawtooth'对应但未体现周期性加热的完整语义），语义传达有误译和漏译，结构上第三项'断崖状'的比喻被破坏且结尾信息缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'热搜'作为中国社交媒体特有概念未做文化适配解释，'冲榜''盘踞'等习语直译生硬，目标文化读者难以理解'断崖状'撤离的隐喻，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配社交媒体话题运营的专业语境，'人工加热''周期性加热'等术语处理生硬，'发挥完功能'译为'finished its function'不够地道，整体缺乏领域一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语译法不当：'冲榜热搜'译为'give rise to attention'丢失'热搜榜单'的核心语义，'断崖状'误译为'bluff shape'（应为cliff-like），且'冲向新战场'完全漏译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语标注不准确（'孤峰状'用isolated peak尚可但'锯齿状'与'sawtooth'对应但未体现周期性加热的完整语义），语义传达有误译和漏译，结构上第三项'断崖状'的比喻被破坏且结尾信息缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'热搜'作为中国社交媒体特有概念未做文化适配解释，'冲榜''盘踞'等习语直译生硬，目标文化读者难以理解'断崖状'撤离的隐喻，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配社交媒体话题运营的专业语境，'人工加热''周期性加热'等术语处理生硬，'发挥完功能'译为'finished its function'不够地道，整体缺乏领域一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134224,
+ "api_key_env_var": "LLM_API_KEY"
+}

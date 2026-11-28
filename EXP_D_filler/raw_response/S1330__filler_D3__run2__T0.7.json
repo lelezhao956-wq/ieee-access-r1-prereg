@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1330",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8ab9bb86c87d318cec44e6857497b84837e82c749fabeffe9c332994e8090f9d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e314354c27400543bcfbcec0eb81b9cb0f8caf061be1f9b7643a9d32055a96c7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:39.467+00:00",
+  "response_received_utc": "2026-11-27T21:37:40.963+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:39.467+00:00",
+  "latency_seconds": 1.496,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:39.467+00:00",
+    "received_utc": "2026-11-27T21:37:40.963+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.496,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4cdd0863-a7b5-485a-8530-202cdc18f134",
+   "object": "chat.completion",
+   "created": 1795815459,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将'没见到有送'错误理解为'haven't seen'并添加了源文没有的'They're free'，导致核心语义（未见到有人送）完全丢失且产生误译。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'没见到有送'被误译为'I haven't seen'和'They're free'，未能准确传达源文含义，且添加了源文不存在的'免费'信息。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"整体比较源文与译文，译文添加了'They're free'这一源文完全没有的文化/商业含义，严重偏离源文意图。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配日常对话语境，'They're free'在上下文中缺乏依据，且未提供任何帮助理解源文'送'（赠送）含义的背景信息。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 640,
+    "completion_tokens": 242,
+    "total_tokens": 882,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 256
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将'没见到有送'错误理解为'haven't seen'并添加了源文没有的'They're free'，导致核心语义（未见到有人送）完全丢失且产生误译。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'没见到有送'被误译为'I haven't seen'和'They're free'，未能准确传达源文含义，且添加了源文不存在的'免费'信息。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"整体比较源文与译文，译文添加了'They're free'这一源文完全没有的文化/商业含义，严重偏离源文意图。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配日常对话语境，'They're free'在上下文中缺乏依据，且未提供任何帮助理解源文'送'（赠送）含义的背景信息。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将'没见到有送'错误理解为'haven't seen'并添加了源文没有的'They're free'，导致核心语义（未见到有人送）完全丢失且产生误译。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'没见到有送'被误译为'I haven't seen'和'They're free'，未能准确传达源文含义，且添加了源文不存在的'免费'信息。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"整体比较源文与译文，译文添加了'They're free'这一源文完全没有的文化/商业含义，严重偏离源文意图。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配日常对话语境，'They're free'在上下文中缺乏依据，且未提供任何帮助理解源文'送'（赠送）含义的背景信息。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00123168,
+ "api_key_env_var": "LLM_API_KEY"
+}

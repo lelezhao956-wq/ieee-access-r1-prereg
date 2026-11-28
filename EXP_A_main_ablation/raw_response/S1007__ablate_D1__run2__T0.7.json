@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1007",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1dd4915d18d92cd3e4e5a8fe64058b06e9d41548ecf0c8eff19f821c3c1c468d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d233d040bb6f5fab1d9ffac2b2a72a156fce1f726fafa7a271c86e327846b93b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:44.739+00:00",
+  "response_received_utc": "2026-11-27T23:03:46.643+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:44.739+00:00",
+  "latency_seconds": 1.903,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:44.739+00:00",
+    "received_utc": "2026-11-27T23:03:46.643+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.903,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fafb53dd-968f-40e8-ab8e-0be6bc5ed0d3",
+   "object": "chat.completion",
+   "created": 1795820624,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译严重，如奥密克戎译为Omick variation、豪登省译为Houden province，且'医师组织报告说'的'报告'被误译为关系代词that，导致语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当，语法结构错误（如that从句误用），准确性差，整体一致性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本保留了原文信息，但地名和变种名未采用标准译法，可能影响目标文化读者的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确，语法错误影响信息传递，未能满足新闻翻译的语境要求。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 631,
+    "completion_tokens": 201,
+    "total_tokens": 832,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 247
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译严重，如奥密克戎译为Omick variation、豪登省译为Houden province，且'医师组织报告说'的'报告'被误译为关系代词that，导致语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当，语法结构错误（如that从句误用），准确性差，整体一致性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本保留了原文信息，但地名和变种名未采用标准译法，可能影响目标文化读者的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确，语法错误影响信息传递，未能满足新闻翻译的语境要求。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译严重，如奥密克戎译为Omick variation、豪登省译为Houden province，且'医师组织报告说'的'报告'被误译为关系代词that，导致语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语处理不当，语法结构错误（如that从句误用），准确性差，整体一致性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本保留了原文信息，但地名和变种名未采用标准译法，可能影响目标文化读者的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确，语法错误影响信息传递，未能满足新闻翻译的语境要求。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00105868,
+ "api_key_env_var": "LLM_API_KEY"
+}

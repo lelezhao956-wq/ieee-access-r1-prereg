@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1595",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "784de768ef323d9bbffe1275d2be841bd4d9d21ae56c616411f2db25d9ae35e2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dd7034c4912afa1d02effed18c7bb7726d0345fdcff045c37b0abd9c8222a61e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:28:05.860+00:00",
+  "response_received_utc": "2026-11-27T21:28:14.768+00:00",
+  "first_request_sent_utc": "2026-11-27T21:28:05.860+00:00",
+  "latency_seconds": 8.907,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:28:05.860+00:00",
+    "received_utc": "2026-11-27T21:28:14.768+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.907,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：骑手声称‘找不到’，‘it’合理指代前文语境中缺失/丢失的目标物（如订单、取货点、顾客地址等），无信息增删或扭曲。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文指令性与陈述性混合的语用功能，将中文口语化告示句自然转为英语常用客服表达，主语、时态、情态（couldn’t）和人称一致，路由逻辑清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘he couldn’t find it’符合目标文化对配送场景的常规表述，但中文‘找不到了’隐含轻微焦虑或求助意味，而英文译文略偏中性；若加‘seems to have lost it’或‘is unable to locate it’可更贴近服务语境中的委婉度。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在典型外卖/即时配送语境下高度适配，‘rider’是行业标准术语，‘couldn’t find it’默认锚定于订单相关实体（如取餐点、送达地址），无需额外上下文即可被目标用户准确理解。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814887,
+   "id": "chatcmpl-1a8153b6-3e4e-9bda-80fd-d8c9d4ac08ec",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 666,
+    "total_tokens": 985
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：骑手声称‘找不到’，‘it’合理指代前文语境中缺失/丢失的目标物（如订单、取货点、顾客地址等），无信息增删或扭曲。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文指令性与陈述性混合的语用功能，将中文口语化告示句自然转为英语常用客服表达，主语、时态、情态（couldn’t）和人称一致，路由逻辑清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘he couldn’t find it’符合目标文化对配送场景的常规表述，但中文‘找不到了’隐含轻微焦虑或求助意味，而英文译文略偏中性；若加‘seems to have lost it’或‘is unable to locate it’可更贴近服务语境中的委婉度。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在典型外卖/即时配送语境下高度适配，‘rider’是行业标准术语，‘couldn’t find it’默认锚定于订单相关实体（如取餐点、送达地址），无需额外上下文即可被目标用户准确理解。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：骑手声称‘找不到’，‘it’合理指代前文语境中缺失/丢失的目标物（如订单、取货点、顾客地址等），无信息增删或扭曲。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文指令性与陈述性混合的语用功能，将中文口语化告示句自然转为英语常用客服表达，主语、时态、情态（couldn’t）和人称一致，路由逻辑清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘he couldn’t find it’符合目标文化对配送场景的常规表述，但中文‘找不到了’隐含轻微焦虑或求助意味，而英文译文略偏中性；若加‘seems to have lost it’或‘is unable to locate it’可更贴近服务语境中的委婉度。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在典型外卖/即时配送语境下高度适配，‘rider’是行业标准术语，‘couldn’t find it’默认锚定于订单相关实体（如取餐点、送达地址），无需额外上下文即可被目标用户准确理解。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011708,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

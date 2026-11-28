@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1266",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "462f62d35144b8a8b5a4c0e7d05e5cc387c5803cf9a70ef1f5d6a306a74bb5c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c4bb1ded82b914c4a050211e9e333e72680d9dd5599ab72aecdffb371609f687",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:10.544+00:00",
+  "response_received_utc": "2026-11-27T21:45:19.511+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:10.544+00:00",
+  "latency_seconds": 8.967,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:10.544+00:00",
+    "received_utc": "2026-11-27T21:45:19.511+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.967,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘那总之’所承载的语用功能（如妥协、让步、话题收束），且‘我不叫了’是明确终止动作，而‘I won't call anyway’隐含‘即使有理由/条件也仍不打’，引入了源文未有的让步语气和潜在反事实前提，造成语义偏移。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"‘那总之’作为话语标记被完全省略，关键语用成分丢失；‘叫’在口语中常指‘打电话’，但译文未通过上下文锚定该义项，导致多义性未消解；语法结构正确但语义指向偏离源文意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘anyway’虽非直译，但在英语口语中可自然承担类似‘那总之’的话轮收束与态度弱化功能，属合理文化适配；未使用生硬直译（如‘In any case, I won’t call’）更符合目标语自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺乏对对话语境（如前文是否提及通话原因、情绪张力）的呼应，未能体现中文原句常见的‘赌气式让步’语用色彩，导致语境适配度不足。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815911,
+   "id": "chatcmpl-ce529fac-7547-96ed-99ae-ebd38f03cb89",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 688,
+    "total_tokens": 1026
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘那总之’所承载的语用功能（如妥协、让步、话题收束），且‘我不叫了’是明确终止动作，而‘I won't call anyway’隐含‘即使有理由/条件也仍不打’，引入了源文未有的让步语气和潜在反事实前提，造成语义偏移。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"‘那总之’作为话语标记被完全省略，关键语用成分丢失；‘叫’在口语中常指‘打电话’，但译文未通过上下文锚定该义项，导致多义性未消解；语法结构正确但语义指向偏离源文意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘anyway’虽非直译，但在英语口语中可自然承担类似‘那总之’的话轮收束与态度弱化功能，属合理文化适配；未使用生硬直译（如‘In any case, I won’t call’）更符合目标语自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺乏对对话语境（如前文是否提及通话原因、情绪张力）的呼应，未能体现中文原句常见的‘赌气式让步’语用色彩，导致语境适配度不足。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘那总之’所承载的语用功能（如妥协、让步、话题收束），且‘我不叫了’是明确终止动作，而‘I won't call anyway’隐含‘即使有理由/条件也仍不打’，引入了源文未有的让步语气和潜在反事实前提，造成语义偏移。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"‘那总之’作为话语标记被完全省略，关键语用成分丢失；‘叫’在口语中常指‘打电话’，但译文未通过上下文锚定该义项，导致多义性未消解；语法结构正确但语义指向偏离源文意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘anyway’虽非直译，但在英语口语中可自然承担类似‘那总之’的话轮收束与态度弱化功能，属合理文化适配；未使用生硬直译（如‘In any case, I won’t call’）更符合目标语自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺乏对对话语境（如前文是否提及通话原因、情绪张力）的呼应，未能体现中文原句常见的‘赌气式让步’语用色彩，导致语境适配度不足。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012264,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

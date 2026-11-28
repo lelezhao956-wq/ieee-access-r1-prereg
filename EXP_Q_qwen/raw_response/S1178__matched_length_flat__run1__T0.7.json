@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1178",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "866b16dbb07209e624ffb8b9bbcfd75728518c4bee57f06ab31113ac557c9777"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3394249616ab45b0e853ffacb16279b3ea063260671efdb9745da0bd63d2231b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:51.620+00:00",
+  "response_received_utc": "2026-11-27T22:04:03.387+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:51.620+00:00",
+  "latency_seconds": 11.766,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:51.620+00:00",
+    "received_utc": "2026-11-27T22:04:03.387+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.766,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意：'一根儿筋，无理可讲'被误译为'mean and unreasonable'，丢失了'固执偏执、不可理喻'的核心语义；'左癫'音译为'Zuozhi'未加解释，且'Zuozhi'拼写不规范（应为'Zuo Dian'或注释性翻译），导致关键贬义概念完全失焦。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的修辞结构和情感强度——原文使用并列否定+比喻性俗语强化蔑视语气，而译文用平淡陈述句弱化了攻击性与讽刺性，未能将'不要试图讲理'这一指令性语用功能有效路由到目标语表达中。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'汉奸'（historical-political pejorative）和'左癫'（当代网络贬义俚语）均属高度语境化、意识形态负载的中文特有标签，译文既未采用学界通行译法（如'Han traitor'需历史化处理，'leftist lunatic'或'hardline leftist extremist'需语境补偿），也未提供必要文化注释，造成目标读者完全无法解码其政治语义和情感重量。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文强烈的口语化、论战语境，将带有群众动员色彩的激愤话语转化为中性书面表达，丢失了原句在特定社会舆论场中的对抗性语用功能和身份站位信号。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817032,
+   "id": "chatcmpl-4b846a06-aee8-98f6-8712-6a9eea6930fa",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 693,
+    "total_tokens": 1092
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意：'一根儿筋，无理可讲'被误译为'mean and unreasonable'，丢失了'固执偏执、不可理喻'的核心语义；'左癫'音译为'Zuozhi'未加解释，且'Zuozhi'拼写不规范（应为'Zuo Dian'或注释性翻译），导致关键贬义概念完全失焦。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的修辞结构和情感强度——原文使用并列否定+比喻性俗语强化蔑视语气，而译文用平淡陈述句弱化了攻击性与讽刺性，未能将'不要试图讲理'这一指令性语用功能有效路由到目标语表达中。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'汉奸'（historical-political pejorative）和'左癫'（当代网络贬义俚语）均属高度语境化、意识形态负载的中文特有标签，译文既未采用学界通行译法（如'Han traitor'需历史化处理，'leftist lunatic'或'hardline leftist extremist'需语境补偿），也未提供必要文化注释，造成目标读者完全无法解码其政治语义和情感重量。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文强烈的口语化、论战语境，将带有群众动员色彩的激愤话语转化为中性书面表达，丢失了原句在特定社会舆论场中的对抗性语用功能和身份站位信号。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离原意：'一根儿筋，无理可讲'被误译为'mean and unreasonable'，丢失了'固执偏执、不可理喻'的核心语义；'左癫'音译为'Zuozhi'未加解释，且'Zuozhi'拼写不规范（应为'Zuo Dian'或注释性翻译），导致关键贬义概念完全失焦。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的修辞结构和情感强度——原文使用并列否定+比喻性俗语强化蔑视语气，而译文用平淡陈述句弱化了攻击性与讽刺性，未能将'不要试图讲理'这一指令性语用功能有效路由到目标语表达中。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'汉奸'（historical-political pejorative）和'左癫'（当代网络贬义俚语）均属高度语境化、意识形态负载的中文特有标签，译文既未采用学界通行译法（如'Han traitor'需历史化处理，'leftist lunatic'或'hardline leftist extremist'需语境补偿），也未提供必要文化注释，造成目标读者完全无法解码其政治语义和情感重量。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文强烈的口语化、论战语境，将带有群众动员色彩的激愤话语转化为中性书面表达，丢失了原句在特定社会舆论场中的对抗性语用功能和身份站位信号。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013524,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,104 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0093",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e478d245ca70e20b8655b447b4d8639a003f28327394643db069c42da0c4a737"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d361f64a52ae9fc11f66950a3cb2619da1140327b6d67fbffa44143baa7e0600",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:21.102+00:00",
+  "response_received_utc": "2026-11-27T21:41:23.366+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:21.102+00:00",
+  "latency_seconds": 2.264,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:21.102+00:00",
+    "received_utc": "2026-11-27T21:41:23.366+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.264,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c9a4d58f-a331-4cf0-9cd9-d988b13b8b96",
+   "object": "chat.completion",
+   "created": 1795815681,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'new daily infections'误译为'每天登记了'，造成时态和语义错误，且'每日新增'信息丢失，'marking'的因果关系也未准确传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构基本对应，但'每天'的误译导致语义偏差，属于中等质量问题。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文表达习惯，无文化冲突，数字格式使用逗号分隔（1，686）虽非中文规范但可接受。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语'COVID-19'保留英文，'第五波大流行'表述可理解，但'每天登记'不符合新闻语境的专业表达。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 210,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 211
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'new daily infections'误译为'每天登记了'，造成时态和语义错误，且'每日新增'信息丢失，'marking'的因果关系也未准确传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构基本对应，但'每天'的误译导致语义偏差，属于中等质量问题。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文表达习惯，无文化冲突，数字格式使用逗号分隔（1，686）虽非中文规范但可接受。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语'COVID-19'保留英文，'第五波大流行'表述可理解，但'每天登记'不符合新闻语境的专业表达。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'new daily infections'误译为'每天登记了'，造成时态和语义错误，且'每日新增'信息丢失，'marking'的因果关系也未准确传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构基本对应，但'每天'的误译导致语义偏差，属于中等质量问题。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文表达习惯，无文化冲突，数字格式使用逗号分隔（1，686）虽非中文规范但可接受。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语'COVID-19'保留英文，'第五波大流行'表述可理解，但'每天登记'不符合新闻语境的专业表达。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00105868,
+ "api_key_env_var": "LLM_API_KEY"
+}

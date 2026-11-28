@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "F",
+ "provider": "deepseek",
+ "item_id": "S0093",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.0,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5a8e60ffaa145d6ad7620be6de1be5202787de2301f14954e09f4be35ed261db"
+    }
+   ],
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "66cb1b07eb6643eb735b066aa23d52c123d8f362fee91de231b27380c25a4ba4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:18.325+00:00",
+  "response_received_utc": "2026-11-27T21:41:20.031+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:18.325+00:00",
+  "latency_seconds": 1.707,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:18.325+00:00",
+    "received_utc": "2026-11-27T21:41:20.031+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.707,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a144458c-d7b8-48e0-9f0e-e88973df01db",
+   "object": "chat.completion",
+   "created": 1795815678,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要信息，但将“daily”误译为“每天”导致时态和语义偏差，且数字格式使用了中文逗号而非英文逗号。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖了源文的所有信息点，没有遗漏或添加。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文符合中文表达习惯，没有文化冲突或不当映射。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体语境连贯，但“每天登记”的表述与源文“daily”作为形容词的语境略有偏差。\"},\n  \"overall_score\": 4.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 180,
+    "total_tokens": 872,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 180
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要信息，但将“daily”误译为“每天”导致时态和语义偏差，且数字格式使用了中文逗号而非英文逗号。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖了源文的所有信息点，没有遗漏或添加。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文符合中文表达习惯，没有文化冲突或不当映射。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体语境连贯，但“每天登记”的表述与源文“daily”作为形容词的语境略有偏差。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要信息，但将“daily”误译为“每天”导致时态和语义偏差，且数字格式使用了中文逗号而非英文逗号。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖了源文的所有信息点，没有遗漏或添加。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文符合中文表达习惯，没有文化冲突或不当映射。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文整体语境连贯，但“每天登记”的表述与源文“daily”作为形容词的语境略有偏差。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00091024,
+ "api_key_env_var": "LLM_API_KEY"
+}

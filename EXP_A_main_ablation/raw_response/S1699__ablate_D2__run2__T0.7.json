@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1699",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "13b7faad5546c4abd5868f75d0827ec312154d0692565fdd51474cc81cb371fa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6da6ae21b2b184b475144aead7fe1d466a1fe53aeaf500b59e05f35279dbd7af",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:28.461+00:00",
+  "response_received_utc": "2026-11-27T22:20:30.526+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:28.461+00:00",
+  "latency_seconds": 2.065,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:28.461+00:00",
+    "received_utc": "2026-11-27T22:20:30.526+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.064,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a9fbc140-5638-4af1-9b80-b02a0bc6d77f",
+   "object": "chat.completion",
+   "created": 1795818028,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"语义基本准确，但'赵宇空介绍说'被处理为句末的'according to Yuke Zhao'，略微改变了信息焦点；'相对申请者人数'译为'relative to the number of applicants'正确，但'录取率最低'译为'had the lowest acceptance rates for Asians'稍显生硬，未明确'亚裔在所有族裔中录取率最低'的比较关系，但整体可理解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在用户指令中明确要求，但JSON输出中包含了此字段，可能为误设；若视为对提示遵循的评估，译文基本遵循了翻译任务，但输出格式与要求不完全一致（如未明确按维度评估）。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"文化表达如人名'赵宇空'音译为'Yuke Zhao'，符合英语习惯；'族裔'译为'ethnic groups'恰当；无显著文化冲突，但'高校'译为'colleges'可能弱化'高校'的广义性，但可接受。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配学术语境，术语如'录取率'（acceptance rates）使用准确；但'２０１４年'数字全角转半角处理正确，整体语境一致，背景信息足够。\"},\n  \"overall_score\": 3.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 592,
+    "completion_tokens": 335,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 464
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"语义基本准确，但'赵宇空介绍说'被处理为句末的'according to Yuke Zhao'，略微改变了信息焦点；'相对申请者人数'译为'relative to the number of applicants'正确，但'录取率最低'译为'had the lowest acceptance rates for Asians'稍显生硬，未明确'亚裔在所有族裔中录取率最低'的比较关系，但整体可理解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在用户指令中明确要求，但JSON输出中包含了此字段，可能为误设；若视为对提示遵循的评估，译文基本遵循了翻译任务，但输出格式与要求不完全一致（如未明确按维度评估）。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"文化表达如人名'赵宇空'音译为'Yuke Zhao'，符合英语习惯；'族裔'译为'ethnic groups'恰当；无显著文化冲突，但'高校'译为'colleges'可能弱化'高校'的广义性，但可接受。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配学术语境，术语如'录取率'（acceptance rates）使用准确；但'２０１４年'数字全角转半角处理正确，整体语境一致，背景信息足够。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"语义基本准确，但'赵宇空介绍说'被处理为句末的'according to Yuke Zhao'，略微改变了信息焦点；'相对申请者人数'译为'relative to the number of applicants'正确，但'录取率最低'译为'had the lowest acceptance rates for Asians'稍显生硬，未明确'亚裔在所有族裔中录取率最低'的比较关系，但整体可理解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"该维度未在用户指令中明确要求，但JSON输出中包含了此字段，可能为误设；若视为对提示遵循的评估，译文基本遵循了翻译任务，但输出格式与要求不完全一致（如未明确按维度评估）。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"文化表达如人名'赵宇空'音译为'Yuke Zhao'，符合英语习惯；'族裔'译为'ethnic groups'恰当；无显著文化冲突，但'高校'译为'colleges'可能弱化'高校'的广义性，但可接受。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配学术语境，术语如'录取率'（acceptance rates）使用准确；但'２０１４年'数字全角转半角处理正确，整体语境一致，背景信息足够。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00180656,
+ "api_key_env_var": "LLM_API_KEY"
+}

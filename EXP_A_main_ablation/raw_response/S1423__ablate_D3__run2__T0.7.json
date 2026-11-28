@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1423",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c6ea6007795dfa4e8365504693ee1b2bd62183727c2f21659fcf43812cd3953c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "de9ea0c3d68a561c0c211809ba2abda32db57e1cfae3196e0dd264c1d7912f68",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:00:43.638+00:00",
+  "response_received_utc": "2026-11-27T23:00:46.085+00:00",
+  "first_request_sent_utc": "2026-11-27T23:00:43.638+00:00",
+  "latency_seconds": 2.447,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:00:43.638+00:00",
+    "received_utc": "2026-11-27T23:00:46.085+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.447,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "00d670f3-7a5c-48ce-a36c-dea5e33cbc0a",
+   "object": "chat.completion",
+   "created": 1795820443,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了“套系价格”和“1000元”的核心信息，但“套系”译为“Set”可能弱化其“套餐/系列”的隐含意义，且“yuan”未大写，存在轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“套系价格”译为“Set price”基本恰当，但“套系”在商业语境中更常对应“package”或“series”，译文整体准确，无重大误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未对“元”进行本地化处理（如“RMB”），目标文化读者可能对货币单位产生疑问，文化适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配商业价格说明的语境，术语简洁，但“Set price”在专业领域可能不如“Package price”明确，背景信息提供不足。\"\n  },\n  \"overall_score\": 3.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 268,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了“套系价格”和“1000元”的核心信息，但“套系”译为“Set”可能弱化其“套餐/系列”的隐含意义，且“yuan”未大写，存在轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“套系价格”译为“Set price”基本恰当，但“套系”在商业语境中更常对应“package”或“series”，译文整体准确，无重大误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未对“元”进行本地化处理（如“RMB”），目标文化读者可能对货币单位产生疑问，文化适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配商业价格说明的语境，术语简洁，但“Set price”在专业领域可能不如“Package price”明确，背景信息提供不足。\"\n  },\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了“套系价格”和“1000元”的核心信息，但“套系”译为“Set”可能弱化其“套餐/系列”的隐含意义，且“yuan”未大写，存在轻微语义损失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“套系价格”译为“Set price”基本恰当，但“套系”在商业语境中更常对应“package”或“series”，译文整体准确，无重大误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未对“元”进行本地化处理（如“RMB”），目标文化读者可能对货币单位产生疑问，文化适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配商业价格说明的语境，术语简洁，但“Set price”在专业领域可能不如“Package price”明确，背景信息提供不足。\"\n  },\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00123168,
+ "api_key_env_var": "LLM_API_KEY"
+}

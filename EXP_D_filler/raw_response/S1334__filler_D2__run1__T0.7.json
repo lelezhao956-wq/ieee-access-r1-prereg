@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1334",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c6efaea8a49849b0824327d43131cba7fb1be7f66fc2948be76c55410e8c474c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "55f123ed6fe0b0e68fde06faa73b35e7e4ed7a2e582e19b2a67ff5d3d5947fb9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:10.577+00:00",
+  "response_received_utc": "2026-11-27T21:46:13.412+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:10.577+00:00",
+  "latency_seconds": 2.835,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:10.577+00:00",
+    "received_utc": "2026-11-27T21:46:13.412+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.835,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b1b1ce14-f252-4b51-a8da-3e50cb10999b",
+   "object": "chat.completion",
+   "created": 1795815970,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达大意，但存在多处误译和语义丢失，如“买笔记本觉得还行”误译为“买笔记本真好”，“屁股”误译为“ass”，“整体都比期待值高出很多”误译为“the whole is much higher than the expected value”，“女生也挺适合的”误译为“girls are also very suitable”，且“做设计”的语境信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体对照后，译文虽覆盖主要信息点，但细节处理粗糙，多处表达生硬且偏离原意，未准确还原源文的评价语气和具体描述。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“屁股上的红”直译为“the red on the ass”在目标文化中显得粗俗且不自然，未考虑产品描述中委婉表达的习惯；“性价比高”译为“cost-effective”基本可接受，但整体跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配产品评价的语境，如“设计”未明确为设计用途，“期待值”误译为“expected value”（数学术语），且“女生也挺适合的”表达不符合英语习惯，缺乏对目标语言语境的适应。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 741,
+    "completion_tokens": 309,
+    "total_tokens": 1050,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 613
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达大意，但存在多处误译和语义丢失，如“买笔记本觉得还行”误译为“买笔记本真好”，“屁股”误译为“ass”，“整体都比期待值高出很多”误译为“the whole is much higher than the expected value”，“女生也挺适合的”误译为“girls are also very suitable”，且“做设计”的语境信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体对照后，译文虽覆盖主要信息点，但细节处理粗糙，多处表达生硬且偏离原意，未准确还原源文的评价语气和具体描述。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“屁股上的红”直译为“the red on the ass”在目标文化中显得粗俗且不自然，未考虑产品描述中委婉表达的习惯；“性价比高”译为“cost-effective”基本可接受，但整体跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配产品评价的语境，如“设计”未明确为设计用途，“期待值”误译为“expected value”（数学术语），且“女生也挺适合的”表达不符合英语习惯，缺乏对目标语言语境的适应。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达大意，但存在多处误译和语义丢失，如“买笔记本觉得还行”误译为“买笔记本真好”，“屁股”误译为“ass”，“整体都比期待值高出很多”误译为“the whole is much higher than the expected value”，“女生也挺适合的”误译为“girls are also very suitable”，且“做设计”的语境信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体对照后，译文虽覆盖主要信息点，但细节处理粗糙，多处表达生硬且偏离原意，未准确还原源文的评价语气和具体描述。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“屁股上的红”直译为“the red on the ass”在目标文化中显得粗俗且不自然，未考虑产品描述中委婉表达的习惯；“性价比高”译为“cost-effective”基本可接受，但整体跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配产品评价的语境，如“设计”未明确为设计用途，“期待值”误译为“expected value”（数学术语），且“女生也挺适合的”表达不符合英语习惯，缺乏对目标语言语境的适应。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00185156,
+ "api_key_env_var": "LLM_API_KEY"
+}

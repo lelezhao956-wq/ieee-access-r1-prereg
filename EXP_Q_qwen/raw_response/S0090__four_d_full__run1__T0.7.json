@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0090",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "74a3b14ea82efa399accdef56cc87f0c649665b5390fb50214a933b864a6ef45"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c5b68040a0713b215bb98f4ea1d68b0cb8af7cd4858029103bc489420d7d484b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:21.253+00:00",
+  "response_received_utc": "2026-11-27T22:09:33.030+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:21.253+00:00",
+  "latency_seconds": 11.778,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:21.253+00:00",
+    "received_utc": "2026-11-27T22:09:33.030+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.778,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'bug'译为'虫子'是字面直译，完全违背IT领域术语惯例（应译为'漏洞'）；'malefactors'译为'恶性因素'属概念错误（应为'恶意行为者/攻击者'）；'fully weaponised'虽加引号但未解释其隐喻义（指漏洞已被封装成可直接利用的攻击载荷），且'它'指代模糊，易误解为'虫子'被武器化而非漏洞被武器化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失当：'bug'、'weaponised'、'malefactors'均未按技术语境正确释义；语法上'这只虫子'采用口语化定冠词+量词，与源文客观报道语体冲突；段落结构虽保留时间状语顺序，但核心语义链（漏洞披露→武器化→攻击工具分发）因术语误译而断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'weaponised'在网络安全文化中是高度特化的隐喻，需本地化为‘具备实战攻击能力’或‘已形成攻击工具链’，而非字面‘武器化’；中文技术语境中绝无将安全漏洞称作‘虫子’的用法（‘虫’在中文IT圈仅用于‘虫洞’等极少数借喻，且不指漏洞），译文未做文化适配反而强化了误导性类比。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离网络安全专业语境：未采用‘0day漏洞’‘EXP工具’‘漏洞利用链’等目标领域标准表述；‘恶性因素’不符合中文技术文档对攻击主体的规范命名（应为‘攻击者’‘黑客组织’或‘恶意行为者’）；整体风格既非学术亦非行业通报，缺乏基本领域可信度。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817362,
+   "id": "chatcmpl-b20e094a-905a-9dc2-9323-0fcb448331ad",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 470,
+    "prompt_tokens": 756,
+    "total_tokens": 1226
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'bug'译为'虫子'是字面直译，完全违背IT领域术语惯例（应译为'漏洞'）；'malefactors'译为'恶性因素'属概念错误（应为'恶意行为者/攻击者'）；'fully weaponised'虽加引号但未解释其隐喻义（指漏洞已被封装成可直接利用的攻击载荷），且'它'指代模糊，易误解为'虫子'被武器化而非漏洞被武器化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失当：'bug'、'weaponised'、'malefactors'均未按技术语境正确释义；语法上'这只虫子'采用口语化定冠词+量词，与源文客观报道语体冲突；段落结构虽保留时间状语顺序，但核心语义链（漏洞披露→武器化→攻击工具分发）因术语误译而断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'weaponised'在网络安全文化中是高度特化的隐喻，需本地化为‘具备实战攻击能力’或‘已形成攻击工具链’，而非字面‘武器化’；中文技术语境中绝无将安全漏洞称作‘虫子’的用法（‘虫’在中文IT圈仅用于‘虫洞’等极少数借喻，且不指漏洞），译文未做文化适配反而强化了误导性类比。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离网络安全专业语境：未采用‘0day漏洞’‘EXP工具’‘漏洞利用链’等目标领域标准表述；‘恶性因素’不符合中文技术文档对攻击主体的规范命名（应为‘攻击者’‘黑客组织’或‘恶意行为者’）；整体风格既非学术亦非行业通报，缺乏基本领域可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'bug'译为'虫子'是字面直译，完全违背IT领域术语惯例（应译为'漏洞'）；'malefactors'译为'恶性因素'属概念错误（应为'恶意行为者/攻击者'）；'fully weaponised'虽加引号但未解释其隐喻义（指漏洞已被封装成可直接利用的攻击载荷），且'它'指代模糊，易误解为'虫子'被武器化而非漏洞被武器化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失当：'bug'、'weaponised'、'malefactors'均未按技术语境正确释义；语法上'这只虫子'采用口语化定冠词+量词，与源文客观报道语体冲突；段落结构虽保留时间状语顺序，但核心语义链（漏洞披露→武器化→攻击工具分发）因术语误译而断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'weaponised'在网络安全文化中是高度特化的隐喻，需本地化为‘具备实战攻击能力’或‘已形成攻击工具链’，而非字面‘武器化’；中文技术语境中绝无将安全漏洞称作‘虫子’的用法（‘虫’在中文IT圈仅用于‘虫洞’等极少数借喻，且不指漏洞），译文未做文化适配反而强化了误导性类比。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离网络安全专业语境：未采用‘0day漏洞’‘EXP工具’‘漏洞利用链’等目标领域标准表述；‘恶性因素’不符合中文技术文档对攻击主体的规范命名（应为‘攻击者’‘黑客组织’或‘恶意行为者’）；整体风格既非学术亦非行业通报，缺乏基本领域可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015448,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1015",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "32ae4d4882c1dfd0df67e38008bc98fef2d40f5fe1ebe86cd0179a49f3e98f32"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1b1b483ccf03393ec90e5b553a69eb6bc267882f5e07a3c18798905831d01dc7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:52.044+00:00",
+  "response_received_utc": "2026-11-27T21:43:54.423+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:52.044+00:00",
+  "latency_seconds": 2.379,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:52.044+00:00",
+    "received_utc": "2026-11-27T21:43:54.423+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.379,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "abe5eb14-7612-4089-8e01-b79d3d4194d0",
+   "object": "chat.completion",
+   "created": 1795815832,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义错误：将“放宽休学年限”误译为“relax the number of years off school”（应为延长休学期限）；“休学创业”被错误拆解为“time off school to start a business”，丢失了“休学”与“创业”的关联；译文语法混乱造成歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“弹性学制”译为“flexible school system”生硬，“休学年限”处理错误，且译文语法结构（如“relax the number of years”）导致语义不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"基本传达了政策内容，但“休学创业”这一中国教育政策背景未准确体现，目标读者可能难以理解其具体含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻专业语境，术语翻译不准确，语法错误影响可读性，且缺乏必要的背景解释，不符合目标语言在专业领域的表达要求。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 691,
+    "completion_tokens": 288,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 179
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义错误：将“放宽休学年限”误译为“relax the number of years off school”（应为延长休学期限）；“休学创业”被错误拆解为“time off school to start a business”，丢失了“休学”与“创业”的关联；译文语法混乱造成歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“弹性学制”译为“flexible school system”生硬，“休学年限”处理错误，且译文语法结构（如“relax the number of years”）导致语义不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"基本传达了政策内容，但“休学创业”这一中国教育政策背景未准确体现，目标读者可能难以理解其具体含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻专业语境，术语翻译不准确，语法错误影响可读性，且缺乏必要的背景解释，不符合目标语言在专业领域的表达要求。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义错误：将“放宽休学年限”误译为“relax the number of years off school”（应为延长休学期限）；“休学创业”被错误拆解为“time off school to start a business”，丢失了“休学”与“创业”的关联；译文语法混乱造成歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“弹性学制”译为“flexible school system”生硬，“休学年限”处理错误，且译文语法结构（如“relax the number of years”）导致语义不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"基本传达了政策内容，但“休学创业”这一中国教育政策背景未准确体现，目标读者可能难以理解其具体含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻专业语境，术语翻译不准确，语法错误影响可读性，且缺乏必要的背景解释，不符合目标语言在专业领域的表达要求。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134124,
+ "api_key_env_var": "LLM_API_KEY"
+}

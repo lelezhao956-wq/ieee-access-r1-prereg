@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0106",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b6e421d59f58d3c300a2b5c7ab2c1a35311179693155c5cd1b894e05b8e3aebb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "18ce2f1680fd15d2b78e7c1a59f8b0404d0256490c3b127132563295f3cc59d6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:22.495+00:00",
+  "response_received_utc": "2026-11-27T22:17:34.095+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:22.495+00:00",
+  "latency_seconds": 11.599,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:22.495+00:00",
+    "received_utc": "2026-11-27T22:17:34.095+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.599,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'prepared for flying debris'直译为'准备飞行碎片'，严重误译——'prepared for'应译为'防范/应对……的威胁'，而非字面'准备……'；'flying debris'被错误处理为名词宾语而非危险源，导致逻辑主谓错位；'danger to life'加引号虽保留原文强调，但未体现其作为气象/应急术语的固定表述（如'危及生命'更符合中文预警语境）。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'The Hebrides', 'Highlands', 'Argyll and Bute'地名翻译准确；语法结构基本清晰，但动词短语'been warned to be prepared for...'的被动语态与不定式嵌套关系在中文中未有效重构，导致'警告准备碎片'这一不合逻辑表层结构；准确性受损主要源于动词搭配误译，而非信息遗漏或段落结构混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文灾害预警文本惯用'危及生命安全'而非直译'生命危险'，译文虽稍显生硬但仍在可接受范围内；'flying debris'译为'飞行碎片'虽字面正确，但中文应急语境中更常用'坠落物''飞散物'或'高空坠物'，此处未依目标文化惯例优化，属微调不足而非文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"该文本属公共气象灾害预警，需符合中国《突发事件预警信息发布规范》中‘明确风险主体、危害方式、影响范围’的要求；译文未凸显'flying debris'是风暴引发的次生风险（如强风卷起的物体），也未体现'warning'的强制性防御含义（应含'立即采取防范措施'等隐含指令），专业语境适配度不足。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817843,
+   "id": "chatcmpl-8f2a40d0-1cc7-91fb-bfcc-ab811d29f438",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 462,
+    "prompt_tokens": 757,
+    "total_tokens": 1219
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'prepared for flying debris'直译为'准备飞行碎片'，严重误译——'prepared for'应译为'防范/应对……的威胁'，而非字面'准备……'；'flying debris'被错误处理为名词宾语而非危险源，导致逻辑主谓错位；'danger to life'加引号虽保留原文强调，但未体现其作为气象/应急术语的固定表述（如'危及生命'更符合中文预警语境）。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'The Hebrides', 'Highlands', 'Argyll and Bute'地名翻译准确；语法结构基本清晰，但动词短语'been warned to be prepared for...'的被动语态与不定式嵌套关系在中文中未有效重构，导致'警告准备碎片'这一不合逻辑表层结构；准确性受损主要源于动词搭配误译，而非信息遗漏或段落结构混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文灾害预警文本惯用'危及生命安全'而非直译'生命危险'，译文虽稍显生硬但仍在可接受范围内；'flying debris'译为'飞行碎片'虽字面正确，但中文应急语境中更常用'坠落物''飞散物'或'高空坠物'，此处未依目标文化惯例优化，属微调不足而非文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"该文本属公共气象灾害预警，需符合中国《突发事件预警信息发布规范》中‘明确风险主体、危害方式、影响范围’的要求；译文未凸显'flying debris'是风暴引发的次生风险（如强风卷起的物体），也未体现'warning'的强制性防御含义（应含'立即采取防范措施'等隐含指令），专业语境适配度不足。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'prepared for flying debris'直译为'准备飞行碎片'，严重误译——'prepared for'应译为'防范/应对……的威胁'，而非字面'准备……'；'flying debris'被错误处理为名词宾语而非危险源，导致逻辑主谓错位；'danger to life'加引号虽保留原文强调，但未体现其作为气象/应急术语的固定表述（如'危及生命'更符合中文预警语境）。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'The Hebrides', 'Highlands', 'Argyll and Bute'地名翻译准确；语法结构基本清晰，但动词短语'been warned to be prepared for...'的被动语态与不定式嵌套关系在中文中未有效重构，导致'警告准备碎片'这一不合逻辑表层结构；准确性受损主要源于动词搭配误译，而非信息遗漏或段落结构混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文灾害预警文本惯用'危及生命安全'而非直译'生命危险'，译文虽稍显生硬但仍在可接受范围内；'flying debris'译为'飞行碎片'虽字面正确，但中文应急语境中更常用'坠落物''飞散物'或'高空坠物'，此处未依目标文化惯例优化，属微调不足而非文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"该文本属公共气象灾害预警，需符合中国《突发事件预警信息发布规范》中‘明确风险主体、危害方式、影响范围’的要求；译文未凸显'flying debris'是风暴引发的次生风险（如强风卷起的物体），也未体现'warning'的强制性防御含义（应含'立即采取防范措施'等隐含指令），专业语境适配度不足。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015296,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

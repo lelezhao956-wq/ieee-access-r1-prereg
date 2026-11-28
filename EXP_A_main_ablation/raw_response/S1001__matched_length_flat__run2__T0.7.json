@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1001",
+ "condition": "matched_length_flat",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "73e7946b933f094a29a6d91ec7f8ab5837a1d25a17e9de70bbe1fed479501518"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "26e5572e65a7be44817ca159a237f874ab08cea5ad8fce81dfbe859eae3761a6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:54.066+00:00",
+  "response_received_utc": "2026-11-27T22:47:55.966+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:54.066+00:00",
+  "latency_seconds": 1.9,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:54.066+00:00",
+    "received_utc": "2026-11-27T22:47:55.966+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.9,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "89431a1a-246c-41a1-8c7d-a39811958a38",
+   "object": "chat.completion",
+   "created": 1795819674,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了三类热搜操作的大意，但存在多处语义偏差：将'冲榜热搜'译为'improve the search'不准确，'锯齿状'译为'Jawtooth'（应为sawtooth）拼写错误，'断崖状'部分混入乱码'瞰'，'盘踞热搜榜单'译为'takes the top spot'弱化了持续占据的含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文结构上对应了源文的三个分项，但'Jawtooth'拼写错误、'瞰'为无意义乱码字符，且'接到新任务、冲向新战场'的并列逻辑在译文中被'then'割裂，提示信息的路由不够清晰。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'冲榜''盘踞热搜''发挥功能'等中文网络舆论操作术语在译文中被直译或弱化，英语读者难以还原其背后的热搜操控文化语境，'Solid Peak/Jawtooth/Cliff'的比喻也未能自然映射。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文整体围绕热搜加热与撤离的语境展开，但'improve the search'、'takes the top spot'等表述偏离了'冲榜''盘踞榜单'的原文语境，且乱码字符破坏了上下文连贯性。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 744,
+    "completion_tokens": 338,
+    "total_tokens": 1082,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 744
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了三类热搜操作的大意，但存在多处语义偏差：将'冲榜热搜'译为'improve the search'不准确，'锯齿状'译为'Jawtooth'（应为sawtooth）拼写错误，'断崖状'部分混入乱码'瞰'，'盘踞热搜榜单'译为'takes the top spot'弱化了持续占据的含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文结构上对应了源文的三个分项，但'Jawtooth'拼写错误、'瞰'为无意义乱码字符，且'接到新任务、冲向新战场'的并列逻辑在译文中被'then'割裂，提示信息的路由不够清晰。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'冲榜''盘踞热搜''发挥功能'等中文网络舆论操作术语在译文中被直译或弱化，英语读者难以还原其背后的热搜操控文化语境，'Solid Peak/Jawtooth/Cliff'的比喻也未能自然映射。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文整体围绕热搜加热与撤离的语境展开，但'improve the search'、'takes the top spot'等表述偏离了'冲榜''盘踞榜单'的原文语境，且乱码字符破坏了上下文连贯性。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了三类热搜操作的大意，但存在多处语义偏差：将'冲榜热搜'译为'improve the search'不准确，'锯齿状'译为'Jawtooth'（应为sawtooth）拼写错误，'断崖状'部分混入乱码'瞰'，'盘踞热搜榜单'译为'takes the top spot'弱化了持续占据的含义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文结构上对应了源文的三个分项，但'Jawtooth'拼写错误、'瞰'为无意义乱码字符，且'接到新任务、冲向新战场'的并列逻辑在译文中被'then'割裂，提示信息的路由不够清晰。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'冲榜''盘踞热搜''发挥功能'等中文网络舆论操作术语在译文中被直译或弱化，英语读者难以还原其背后的热搜操控文化语境，'Solid Peak/Jawtooth/Cliff'的比喻也未能自然映射。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文整体围绕热搜加热与撤离的语境展开，但'improve the search'、'takes the top spot'等表述偏离了'冲榜''盘踞榜单'的原文语境，且乱码字符破坏了上下文连贯性。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002096,
+ "api_key_env_var": "LLM_API_KEY"
+}

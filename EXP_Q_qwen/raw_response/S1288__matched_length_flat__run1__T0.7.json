@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1288",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d46f3dc24fca4f0642f36960e37af79a7fe0979ea90cb186b31e8d4d5eb5a354"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "33b794103c1276657468374da58517246485bb10d47b0381ed363ace9c38f272",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:47.873+00:00",
+  "response_received_utc": "2026-11-27T21:42:57.605+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:47.873+00:00",
+  "latency_seconds": 9.733,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:47.873+00:00",
+    "received_utc": "2026-11-27T21:42:57.605+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.733,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部核心语义信息，包括感染者身份、旅行轨迹、时间点（11月27日抵达、11月30日检测阳性）、接触史逻辑链及因果关系，无添加、删减或扭曲。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与叙述逻辑，主谓宾清晰，分号连接的两个并列事实句式对应原文分号结构，时序和因果关系（‘after contacting…’）精准映射原文‘接触后…呈阳性’的语义路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘核酸检测’译为‘nucleic acid test’虽技术准确，但英语新闻语境中更惯用‘PCR test’或‘COVID-19 test’；‘毛卫生部长’译为‘Mao Health Minister’可能引发歧义（易被误读为‘Mao’指中国毛泽东），应译为‘Mauritius Health Minister’并补全姓名‘Kelesh Jagutpal’以符合英语读者对国家名称的预期认知。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在公共卫生疫情通报语境下保持高度适配：使用正式简洁的被动/主动混合句式（‘tested positive’）、标准日期格式（November 27）、地理名称规范（South Africa, Mauritius），且关键术语（infected person, local resident, returned from a trip）符合WHO及国际媒体通用表述惯例。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815768,
+   "id": "chatcmpl-d27b15ab-8de5-9664-bf9a-1b84edfb402f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 789,
+    "total_tokens": 1166
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部核心语义信息，包括感染者身份、旅行轨迹、时间点（11月27日抵达、11月30日检测阳性）、接触史逻辑链及因果关系，无添加、删减或扭曲。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与叙述逻辑，主谓宾清晰，分号连接的两个并列事实句式对应原文分号结构，时序和因果关系（‘after contacting…’）精准映射原文‘接触后…呈阳性’的语义路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘核酸检测’译为‘nucleic acid test’虽技术准确，但英语新闻语境中更惯用‘PCR test’或‘COVID-19 test’；‘毛卫生部长’译为‘Mao Health Minister’可能引发歧义（易被误读为‘Mao’指中国毛泽东），应译为‘Mauritius Health Minister’并补全姓名‘Kelesh Jagutpal’以符合英语读者对国家名称的预期认知。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在公共卫生疫情通报语境下保持高度适配：使用正式简洁的被动/主动混合句式（‘tested positive’）、标准日期格式（November 27）、地理名称规范（South Africa, Mauritius），且关键术语（infected person, local resident, returned from a trip）符合WHO及国际媒体通用表述惯例。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部核心语义信息，包括感染者身份、旅行轨迹、时间点（11月27日抵达、11月30日检测阳性）、接触史逻辑链及因果关系，无添加、删减或扭曲。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与叙述逻辑，主谓宾清晰，分号连接的两个并列事实句式对应原文分号结构，时序和因果关系（‘after contacting…’）精准映射原文‘接触后…呈阳性’的语义路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘核酸检测’译为‘nucleic acid test’虽技术准确，但英语新闻语境中更惯用‘PCR test’或‘COVID-19 test’；‘毛卫生部长’译为‘Mao Health Minister’可能引发歧义（易被误读为‘Mao’指中国毛泽东），应译为‘Mauritius Health Minister’并补全姓名‘Kelesh Jagutpal’以符合英语读者对国家名称的预期认知。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在公共卫生疫情通报语境下保持高度适配：使用正式简洁的被动/主动混合句式（‘tested positive’）、标准日期格式（November 27）、地理名称规范（South Africa, Mauritius），且关键术语（infected person, local resident, returned from a trip）符合WHO及国际媒体通用表述惯例。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013852,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

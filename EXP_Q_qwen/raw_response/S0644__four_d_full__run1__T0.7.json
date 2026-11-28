@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0644",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "97dd6e969d7378f6e0bb3792f051a3c5c11b2e3da0ceca767875c7752634ea9f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8134549f9365e346d12b56d63f8f0eaf3ebf5c652c1eb6de346fbcb51bc4e0ba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:45.205+00:00",
+  "response_received_utc": "2026-11-27T21:41:54.730+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:45.205+00:00",
+  "latency_seconds": 9.525,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:45.205+00:00",
+    "received_utc": "2026-11-27T21:41:54.730+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.525,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'actual items' 误译为‘实际的项目’（应为‘实物’或‘实拍商品’），'what you see is what you get' 直译僵硬且丢失习语内涵（应译为‘所见即所得’这一固定表达），句式结构导致逻辑关系模糊，未体现源文强调消费者信任的修辞意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如 'actual items' 和 'what you see is what you get' 处理严重失当；语法上中文主谓宾混乱（‘图像是……所以你可以有信心……’缺乏自然因果衔接）；准确性低，整体一致性差，未分阶段修正基础错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'所见即所得'是中文电商常用习语，但译文未采用，反映出对目标文化营销语境适配不足；直译‘实际的项目’不符合中文消费者认知习惯，虽无冒犯性文化冲突，但本地化意识薄弱。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电子商务场景的专业语境，缺乏行业惯用表达（如‘实物图’‘实拍’‘所见即所得’），语言风格生硬、非口语化，无法满足电商平台提升转化率所需的可信感与亲和力。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815706,
+   "id": "chatcmpl-e06503e8-1fd8-9e3a-b535-093fc2361589",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 344,
+    "prompt_tokens": 712,
+    "total_tokens": 1056
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'actual items' 误译为‘实际的项目’（应为‘实物’或‘实拍商品’），'what you see is what you get' 直译僵硬且丢失习语内涵（应译为‘所见即所得’这一固定表达），句式结构导致逻辑关系模糊，未体现源文强调消费者信任的修辞意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如 'actual items' 和 'what you see is what you get' 处理严重失当；语法上中文主谓宾混乱（‘图像是……所以你可以有信心……’缺乏自然因果衔接）；准确性低，整体一致性差，未分阶段修正基础错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'所见即所得'是中文电商常用习语，但译文未采用，反映出对目标文化营销语境适配不足；直译‘实际的项目’不符合中文消费者认知习惯，虽无冒犯性文化冲突，但本地化意识薄弱。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电子商务场景的专业语境，缺乏行业惯用表达（如‘实物图’‘实拍’‘所见即所得’），语言风格生硬、非口语化，无法满足电商平台提升转化率所需的可信感与亲和力。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'actual items' 误译为‘实际的项目’（应为‘实物’或‘实拍商品’），'what you see is what you get' 直译僵硬且丢失习语内涵（应译为‘所见即所得’这一固定表达），句式结构导致逻辑关系模糊，未体现源文强调消费者信任的修辞意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如 'actual items' 和 'what you see is what you get' 处理严重失当；语法上中文主谓宾混乱（‘图像是……所以你可以有信心……’缺乏自然因果衔接）；准确性低，整体一致性差，未分阶段修正基础错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'所见即所得'是中文电商常用习语，但译文未采用，反映出对目标文化营销语境适配不足；直译‘实际的项目’不符合中文消费者认知习惯，虽无冒犯性文化冲突，但本地化意识薄弱。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电子商务场景的专业语境，缺乏行业惯用表达（如‘实物图’‘实拍’‘所见即所得’），语言风格生硬、非口语化，无法满足电商平台提升转化率所需的可信感与亲和力。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012576,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

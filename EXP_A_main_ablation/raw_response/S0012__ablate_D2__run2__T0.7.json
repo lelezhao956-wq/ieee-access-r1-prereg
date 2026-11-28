@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0012",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4e8af6b1b4ce692131d6f3e6ab70d024b34b867d0831bb65f25e21a28ab1a47d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b5661ef95525c26e4d57f80dd6c0bbb526b969d860bcb3444644f4532d9dd53e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:45:28.924+00:00",
+  "response_received_utc": "2026-11-27T22:45:31.811+00:00",
+  "first_request_sent_utc": "2026-11-27T22:45:28.924+00:00",
+  "latency_seconds": 2.887,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:45:28.924+00:00",
+    "received_utc": "2026-11-27T22:45:31.811+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.887,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e6973d31-92b4-4a3f-a7a8-e1245113cd4a",
+   "object": "chat.completion",
+   "created": 1795819529,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：将“able to keep tabs on”误译为“能够密切关注”，实际应为“由于人员减少而难以密切关注”；“metaphorical balls being kept in the air”的隐喻意义（指同时处理多项任务）被直译丢失；句末“匹配”为无意义添加；因果关系表达混乱。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循了评估维度要求，但整体判断受语义错误影响，且未明确处理“prompt_routing”维度（可能指任务路由），导致部分评估维度未充分展开。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化习语“keep tabs on”和“balls in the air”未做恰当文化转换，直译导致目标读者难以理解；未考虑目标文化背景知识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“host broadcaster”译为“主播”不准确（应为“转播方”）；体育语境中“Ashes Test”保留“灰烬测试”但未提供背景；整体语言风格不符合中文体育新闻表达习惯。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 616,
+    "completion_tokens": 285,
+    "total_tokens": 901,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 232
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：将“able to keep tabs on”误译为“能够密切关注”，实际应为“由于人员减少而难以密切关注”；“metaphorical balls being kept in the air”的隐喻意义（指同时处理多项任务）被直译丢失；句末“匹配”为无意义添加；因果关系表达混乱。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循了评估维度要求，但整体判断受语义错误影响，且未明确处理“prompt_routing”维度（可能指任务路由），导致部分评估维度未充分展开。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化习语“keep tabs on”和“balls in the air”未做恰当文化转换，直译导致目标读者难以理解；未考虑目标文化背景知识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“host broadcaster”译为“主播”不准确（应为“转播方”）；体育语境中“Ashes Test”保留“灰烬测试”但未提供背景；整体语言风格不符合中文体育新闻表达习惯。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：将“able to keep tabs on”误译为“能够密切关注”，实际应为“由于人员减少而难以密切关注”；“metaphorical balls being kept in the air”的隐喻意义（指同时处理多项任务）被直译丢失；句末“匹配”为无意义添加；因果关系表达混乱。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循了评估维度要求，但整体判断受语义错误影响，且未明确处理“prompt_routing”维度（可能指任务路由），导致部分评估维度未充分展开。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"文化习语“keep tabs on”和“balls in the air”未做恰当文化转换，直译导致目标读者难以理解；未考虑目标文化背景知识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“host broadcaster”译为“主播”不准确（应为“转播方”）；体育语境中“Ashes Test”保留“灰烬测试”但未提供背景；整体语言风格不符合中文体育新闻表达习惯。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00137968,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1262",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1ecae65ad5c3095dfbae6fc392eed11805caaa74e32060895cf9ca9323dbf900"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e85f6ac0936017b85b53b643cca1443462218e2d1ec68c725a7b70a16da4ce28",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:48.125+00:00",
+  "response_received_utc": "2026-11-27T21:34:02.556+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:48.125+00:00",
+  "latency_seconds": 14.431,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:48.125+00:00",
+    "received_utc": "2026-11-27T21:34:02.556+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.431,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义混淆：'U.S. three aircraft carriers gather around China's most powerful weapons rarely visit Guam' 将源文两个独立主语（三航母集结、最强大武器罕见访问关岛）错误合并为一个病句，导致‘中国最强大的武器’被误译为‘China's most powerful weapons’，完全曲解原意；‘亲中共媒体’误译为‘Pro-CHINA media’（带贬义且不符合英文新闻惯例）；时间格式、标点、大小写混乱；‘assembling’应为‘deploying’或‘converging’更准确；‘rarely visited’时态错误（应为现在进行/现在时表当前动态事件），且‘rarely’修饰位置错误造成逻辑矛盾。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘三航母集结’译为‘three aircraft carriers are assembling’勉强可接受但不够专业（军事报道常用‘converge’/‘deploy’）；‘最强大武器’错译为‘most powerful weapons’（复数+所有格归属错误，源文指美军武器库中的武器，非中国武器）；段落结构未区分标题、日期、信源、正文，导致信息层级崩溃；语法错误贯穿全句（主谓不一致、悬垂修饰、冠词缺失、大小写滥用），准确性与一致性均严重失衡。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘亲中共媒体’直译为‘Pro-CHINA media’带有西方冷战式标签化倾向，违背中立新闻翻译规范，应译为‘media outlets with close ties to the Chinese government’或‘China-friendly media’；‘印太地区’译为‘Indo-Pacific region’正确，但未加注说明该术语系美国战略话语建构，缺乏文化语境提示；整体未适配目标文化对地缘政治报道的客观性期待，强化了偏见性框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配国际军事新闻专业语境：‘航母集结’需体现战略意图（如‘strategic convergence’），‘罕见访问’应强调‘first-time’或‘unprecedented’而非‘rarely’（后者暗示频率而非事件特殊性）；未提供必要背景（如关岛作为美军核心基地的战略地位），亦未统一术语（‘US Navy’s arsenal’宜为‘US Navy’s inventory’或‘fleet’）；语言风格偏向口语化，不符专业新闻英文规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815229,
+   "id": "chatcmpl-45d7bebb-c7be-95d6-8d4d-dd9c56c65fb9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 595,
+    "prompt_tokens": 861,
+    "total_tokens": 1456
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义混淆：'U.S. three aircraft carriers gather around China's most powerful weapons rarely visit Guam' 将源文两个独立主语（三航母集结、最强大武器罕见访问关岛）错误合并为一个病句，导致‘中国最强大的武器’被误译为‘China's most powerful weapons’，完全曲解原意；‘亲中共媒体’误译为‘Pro-CHINA media’（带贬义且不符合英文新闻惯例）；时间格式、标点、大小写混乱；‘assembling’应为‘deploying’或‘converging’更准确；‘rarely visited’时态错误（应为现在进行/现在时表当前动态事件），且‘rarely’修饰位置错误造成逻辑矛盾。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘三航母集结’译为‘three aircraft carriers are assembling’勉强可接受但不够专业（军事报道常用‘converge’/‘deploy’）；‘最强大武器’错译为‘most powerful weapons’（复数+所有格归属错误，源文指美军武器库中的武器，非中国武器）；段落结构未区分标题、日期、信源、正文，导致信息层级崩溃；语法错误贯穿全句（主谓不一致、悬垂修饰、冠词缺失、大小写滥用），准确性与一致性均严重失衡。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘亲中共媒体’直译为‘Pro-CHINA media’带有西方冷战式标签化倾向，违背中立新闻翻译规范，应译为‘media outlets with close ties to the Chinese government’或‘China-friendly media’；‘印太地区’译为‘Indo-Pacific region’正确，但未加注说明该术语系美国战略话语建构，缺乏文化语境提示；整体未适配目标文化对地缘政治报道的客观性期待，强化了偏见性框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配国际军事新闻专业语境：‘航母集结’需体现战略意图（如‘strategic convergence’），‘罕见访问’应强调‘first-time’或‘unprecedented’而非‘rarely’（后者暗示频率而非事件特殊性）；未提供必要背景（如关岛作为美军核心基地的战略地位），亦未统一术语（‘US Navy’s arsenal’宜为‘US Navy’s inventory’或‘fleet’）；语言风格偏向口语化，不符专业新闻英文规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义混淆：'U.S. three aircraft carriers gather around China's most powerful weapons rarely visit Guam' 将源文两个独立主语（三航母集结、最强大武器罕见访问关岛）错误合并为一个病句，导致‘中国最强大的武器’被误译为‘China's most powerful weapons’，完全曲解原意；‘亲中共媒体’误译为‘Pro-CHINA media’（带贬义且不符合英文新闻惯例）；时间格式、标点、大小写混乱；‘assembling’应为‘deploying’或‘converging’更准确；‘rarely visited’时态错误（应为现在进行/现在时表当前动态事件），且‘rarely’修饰位置错误造成逻辑矛盾。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘三航母集结’译为‘three aircraft carriers are assembling’勉强可接受但不够专业（军事报道常用‘converge’/‘deploy’）；‘最强大武器’错译为‘most powerful weapons’（复数+所有格归属错误，源文指美军武器库中的武器，非中国武器）；段落结构未区分标题、日期、信源、正文，导致信息层级崩溃；语法错误贯穿全句（主谓不一致、悬垂修饰、冠词缺失、大小写滥用），准确性与一致性均严重失衡。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘亲中共媒体’直译为‘Pro-CHINA media’带有西方冷战式标签化倾向，违背中立新闻翻译规范，应译为‘media outlets with close ties to the Chinese government’或‘China-friendly media’；‘印太地区’译为‘Indo-Pacific region’正确，但未加注说明该术语系美国战略话语建构，缺乏文化语境提示；整体未适配目标文化对地缘政治报道的客观性期待，强化了偏见性框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配国际军事新闻专业语境：‘航母集结’需体现战略意图（如‘strategic convergence’），‘罕见访问’应强调‘first-time’或‘unprecedented’而非‘rarely’（后者暗示频率而非事件特殊性）；未提供必要背景（如关岛作为美军核心基地的战略地位），亦未统一术语（‘US Navy’s arsenal’宜为‘US Navy’s inventory’或‘fleet’）；语言风格偏向口语化，不符专业新闻英文规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018788,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

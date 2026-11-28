@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0250",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1b06f5f7fe76c3ae7a915491d2877e70ae20337f38a1e2d842e7a355fbd9a115"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dac6eb89156b459c056ec4bb871414fd8f6ce78b09b8f460bdbb12e956d95454",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:37.107+00:00",
+  "response_received_utc": "2026-11-27T21:35:47.583+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:37.107+00:00",
+  "latency_seconds": 10.476,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:37.107+00:00",
+    "received_utc": "2026-11-27T21:35:47.583+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.476,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'will not be returning to stock' 被直译为‘不会回到股票’，完全错误（stock 在此指库存，非金融‘股票’）；‘discontinued’译为‘停产’基本可接受，但未体现‘已停售/已下架’的商务语境隐含义；‘we do apologize’弱化为‘我们很抱歉’，丢失了原文礼貌强调的语用力度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘stock’误译为‘股票’暴露基础术语处理失败；语法上‘回到股票’构成中文语义荒谬，违背主谓宾逻辑；准确性严重缺失；段落结构虽为单句对应，但语义断裂导致整体意思无法传达；语法先行即发现致命错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化映射：英语商务场景中‘discontinued… will not be returning to stock’是标准售后告知话术，中文应采用‘已下架’‘不再补货’等本土电商/零售惯用表达，而非字面直译；‘we do apologize’需适配中文客服语境，如‘敬请谅解’更得体，当前译法缺乏跨文化语用调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配电商客服专业语境：‘股票’属严重领域术语错配（金融vs零售库存），破坏可信度；语言风格僵硬生硬，不符合中文消费者沟通习惯；未提供任何语境补偿（如加注‘库存’释义），也未遵循国内主流平台（如淘宝、京东）的标准化售后表述规范。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815338,
+   "id": "chatcmpl-71c12ffb-4543-9476-99db-3c12649274a1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 705,
+    "total_tokens": 1117
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'will not be returning to stock' 被直译为‘不会回到股票’，完全错误（stock 在此指库存，非金融‘股票’）；‘discontinued’译为‘停产’基本可接受，但未体现‘已停售/已下架’的商务语境隐含义；‘we do apologize’弱化为‘我们很抱歉’，丢失了原文礼貌强调的语用力度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘stock’误译为‘股票’暴露基础术语处理失败；语法上‘回到股票’构成中文语义荒谬，违背主谓宾逻辑；准确性严重缺失；段落结构虽为单句对应，但语义断裂导致整体意思无法传达；语法先行即发现致命错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化映射：英语商务场景中‘discontinued… will not be returning to stock’是标准售后告知话术，中文应采用‘已下架’‘不再补货’等本土电商/零售惯用表达，而非字面直译；‘we do apologize’需适配中文客服语境，如‘敬请谅解’更得体，当前译法缺乏跨文化语用调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配电商客服专业语境：‘股票’属严重领域术语错配（金融vs零售库存），破坏可信度；语言风格僵硬生硬，不符合中文消费者沟通习惯；未提供任何语境补偿（如加注‘库存’释义），也未遵循国内主流平台（如淘宝、京东）的标准化售后表述规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'will not be returning to stock' 被直译为‘不会回到股票’，完全错误（stock 在此指库存，非金融‘股票’）；‘discontinued’译为‘停产’基本可接受，但未体现‘已停售/已下架’的商务语境隐含义；‘we do apologize’弱化为‘我们很抱歉’，丢失了原文礼貌强调的语用力度。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘stock’误译为‘股票’暴露基础术语处理失败；语法上‘回到股票’构成中文语义荒谬，违背主谓宾逻辑；准确性严重缺失；段落结构虽为单句对应，但语义断裂导致整体意思无法传达；语法先行即发现致命错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化映射：英语商务场景中‘discontinued… will not be returning to stock’是标准售后告知话术，中文应采用‘已下架’‘不再补货’等本土电商/零售惯用表达，而非字面直译；‘we do apologize’需适配中文客服语境，如‘敬请谅解’更得体，当前译法缺乏跨文化语用调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配电商客服专业语境：‘股票’属严重领域术语错配（金融vs零售库存），破坏可信度；语言风格僵硬生硬，不符合中文消费者沟通习惯；未提供任何语境补偿（如加注‘库存’释义），也未遵循国内主流平台（如淘宝、京东）的标准化售后表述规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001388,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

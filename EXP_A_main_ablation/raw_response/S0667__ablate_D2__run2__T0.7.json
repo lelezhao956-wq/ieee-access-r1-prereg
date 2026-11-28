@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0667",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "34133982d600475d66bea09e23939550565e7dacc3ccce6fbd41a4e24d9cbde2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ee42b2237655287bfaa163759572d7d3edfed292a8b493a6629e6813c66523bf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:11.345+00:00",
+  "response_received_utc": "2026-11-27T21:34:14.197+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:11.345+00:00",
+  "latency_seconds": 2.852,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:11.345+00:00",
+    "received_utc": "2026-11-27T21:34:14.197+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.852,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e5d5e557-f6cf-4328-b01a-f3633edcda95",
+   "object": "chat.completion",
+   "created": 1795815251,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将“given credibility to”误译为“具有可信度”，完全颠倒了施受关系，丢失了“使……获得可信度/为……赋予可信度”的核心语义，且“transphobia”译为“跨性别恐惧症”在语境中易被误解为医学病症而非偏见。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"译文未遵循语义归因、文化映射、语境锚定等评估约束，输出内容与源文语义严重不符，无法体现对翻译任务要求的响应。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"“跨性别恐惧症”在中文语境中常指精神医学诊断，与源文“transphobia”（对跨性别者的偏见与歧视）的社会文化含义严重错位，未做跨文化适应调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文完全脱离源文的社会政治语境，将“赋予可信度”误作“具有可信度”，导致读者无法理解源文对跨性别恐惧症正当化的批评意图。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 292,
+    "total_tokens": 826,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 534
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将“given credibility to”误译为“具有可信度”，完全颠倒了施受关系，丢失了“使……获得可信度/为……赋予可信度”的核心语义，且“transphobia”译为“跨性别恐惧症”在语境中易被误解为医学病症而非偏见。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"译文未遵循语义归因、文化映射、语境锚定等评估约束，输出内容与源文语义严重不符，无法体现对翻译任务要求的响应。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"“跨性别恐惧症”在中文语境中常指精神医学诊断，与源文“transphobia”（对跨性别者的偏见与歧视）的社会文化含义严重错位，未做跨文化适应调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文完全脱离源文的社会政治语境，将“赋予可信度”误作“具有可信度”，导致读者无法理解源文对跨性别恐惧症正当化的批评意图。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将“given credibility to”误译为“具有可信度”，完全颠倒了施受关系，丢失了“使……获得可信度/为……赋予可信度”的核心语义，且“transphobia”译为“跨性别恐惧症”在语境中易被误解为医学病症而非偏见。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"译文未遵循语义归因、文化映射、语境锚定等评估约束，输出内容与源文语义严重不符，无法体现对翻译任务要求的响应。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"“跨性别恐惧症”在中文语境中常指精神医学诊断，与源文“transphobia”（对跨性别者的偏见与歧视）的社会文化含义严重错位，未做跨文化适应调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文完全脱离源文的社会政治语境，将“赋予可信度”误作“具有可信度”，导致读者无法理解源文对跨性别恐惧症正当化的批评意图。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001702,
+ "api_key_env_var": "LLM_API_KEY"
+}

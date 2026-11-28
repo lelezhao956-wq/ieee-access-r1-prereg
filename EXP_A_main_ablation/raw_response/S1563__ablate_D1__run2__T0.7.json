@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1563",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f0adc20b0e504a37bc5f933864aa845c271a27fe7632ca4d30e8f155ffaf4908"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a667fe6597273dc2795caf088a32149d8607a8f0f7b30e7f92ce8144fb2bee16",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:44.964+00:00",
+  "response_received_utc": "2026-11-27T22:08:47.224+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:44.964+00:00",
+  "latency_seconds": 2.26,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:44.964+00:00",
+    "received_utc": "2026-11-27T22:08:47.224+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.26,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f294de26-6172-47c7-bd01-4a4c92039afb",
+   "object": "chat.completion",
+   "created": 1795817325,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文表达的是说话者无法接受订单等待超过20分钟仍未送达，译文将主语变为'orders waiting'，语义角色发生偏移，且'accept orders waiting'搭配不当，未能准确传达原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'译法基本对应，但'不能接受'与'accept'的语义不完全对等，且未处理源文隐含的抱怨语气，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及明显文化习语，表达基本符合目标语规范，但'orders waiting'的拟人化用法在英语中不自然，跨文化表达适配性一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在配送服务语境下未能清晰传达'订单等待20分钟未送达'这一核心信息，搭配偏差影响语境一致性。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 239,
+    "total_tokens": 795,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文表达的是说话者无法接受订单等待超过20分钟仍未送达，译文将主语变为'orders waiting'，语义角色发生偏移，且'accept orders waiting'搭配不当，未能准确传达原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'译法基本对应，但'不能接受'与'accept'的语义不完全对等，且未处理源文隐含的抱怨语气，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及明显文化习语，表达基本符合目标语规范，但'orders waiting'的拟人化用法在英语中不自然，跨文化表达适配性一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在配送服务语境下未能清晰传达'订单等待20分钟未送达'这一核心信息，搭配偏差影响语境一致性。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文表达的是说话者无法接受订单等待超过20分钟仍未送达，译文将主语变为'orders waiting'，语义角色发生偏移，且'accept orders waiting'搭配不当，未能准确传达原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'订单'译法基本对应，但'不能接受'与'accept'的语义不完全对等，且未处理源文隐含的抱怨语气，整体准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未涉及明显文化习语，表达基本符合目标语规范，但'orders waiting'的拟人化用法在英语中不自然，跨文化表达适配性一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在配送服务语境下未能清晰传达'订单等待20分钟未送达'这一核心信息，搭配偏差影响语境一致性。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00113568,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1531",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ed604ec315ad7b60a9ea5c5bc3898592d92aaca3da834c4c09004c77761767ad"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "aa31cb7ca9cd42bc2b76f045ec8270157f4153672e2b33cd2e501222602d134c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:49.727+00:00",
+  "response_received_utc": "2026-11-27T21:54:52.914+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:49.727+00:00",
+  "latency_seconds": 3.187,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:49.727+00:00",
+    "received_utc": "2026-11-27T21:54:52.914+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.187,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "abac615b-899c-4ce4-ae3e-5a7768d5e6bc",
+   "object": "chat.completion",
+   "created": 1795816489,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“通入”误译为“pass into”，且缺少宾语（如“into the chip”），导致操作对象不明；同时“请勿通入与PC发生化学反应的溶剂”被处理为“do not pass into the solvent...”，冠词“the”暗示特定溶剂，与源文泛指“任何会反应的溶剂”不符，存在语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“上盖板”译为“upper cover”基本可接受，“微流控芯片”译为“microfluidic chip”恰当；但“通入”这一操作动词误译为“pass into”，且未补出通入的对象（芯片通道），造成操作语义不清，属于误译加语义丢失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为技术说明文体，无文化习语；译文基本保持技术说明语气，但“Please do not pass into”不符合英文技术文档的表达规范，目标文化中此类警示通常用“Do not introduce/allow...into”等结构。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文可见译文虽传达了“盖板为PC材质、勿用反应性溶剂”的大意，但“pass into the solvent”结构不完整且易被误读为“不要进入溶剂”，整体操作警示的明确性明显弱于源文。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 336,
+    "total_tokens": 1003,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“通入”误译为“pass into”，且缺少宾语（如“into the chip”），导致操作对象不明；同时“请勿通入与PC发生化学反应的溶剂”被处理为“do not pass into the solvent...”，冠词“the”暗示特定溶剂，与源文泛指“任何会反应的溶剂”不符，存在语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“上盖板”译为“upper cover”基本可接受，“微流控芯片”译为“microfluidic chip”恰当；但“通入”这一操作动词误译为“pass into”，且未补出通入的对象（芯片通道），造成操作语义不清，属于误译加语义丢失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为技术说明文体，无文化习语；译文基本保持技术说明语气，但“Please do not pass into”不符合英文技术文档的表达规范，目标文化中此类警示通常用“Do not introduce/allow...into”等结构。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文可见译文虽传达了“盖板为PC材质、勿用反应性溶剂”的大意，但“pass into the solvent”结构不完整且易被误读为“不要进入溶剂”，整体操作警示的明确性明显弱于源文。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“通入”误译为“pass into”，且缺少宾语（如“into the chip”），导致操作对象不明；同时“请勿通入与PC发生化学反应的溶剂”被处理为“do not pass into the solvent...”，冠词“the”暗示特定溶剂，与源文泛指“任何会反应的溶剂”不符，存在语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“上盖板”译为“upper cover”基本可接受，“微流控芯片”译为“microfluidic chip”恰当；但“通入”这一操作动词误译为“pass into”，且未补出通入的对象（芯片通道），造成操作语义不清，属于误译加语义丢失。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为技术说明文体，无文化习语；译文基本保持技术说明语气，但“Please do not pass into”不符合英文技术文档的表达规范，目标文化中此类警示通常用“Do not introduce/allow...into”等结构。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文可见译文虽传达了“盖板为PC材质、勿用反应性溶剂”的大意，但“pass into the solvent”结构不完整且易被误读为“不要进入溶剂”，整体操作警示的明确性明显弱于源文。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00150924,
+ "api_key_env_var": "LLM_API_KEY"
+}

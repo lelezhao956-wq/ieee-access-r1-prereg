@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0692",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c4faeeb998f557760c00cd2ea36e515080bf9d5dde7a3c7e1921f5846ea8d748"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1f4d6fe7d37e24012eff7d9c73936fdb38d99f0d2c0f7641e455764d4c8a5207",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:30.570+00:00",
+  "response_received_utc": "2026-11-27T21:56:39.654+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:30.570+00:00",
+  "latency_seconds": 9.084,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:30.570+00:00",
+    "received_utc": "2026-11-27T21:56:39.654+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.084,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘请2分钟’存在严重语义遗漏（缺少谓语动词和逻辑主语），未传达源文隐含的请求/指令意义（如‘请等2分钟’或‘请预留2分钟’）；‘please’被完全省略，且‘2 minutes’直译为‘2分钟’未加动词，导致语法残缺与语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘please’误译为零处理，‘2 minutes’未映射为完整动宾结构；语法层面主谓宾缺失，准确性极低；段落结构（单句）虽简洁但无法传达原意；分阶段评估均显示基础错误：语法不合格、语义不准确、整体不一致。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中类似场合常用‘请稍等两分钟’或‘麻烦预留两分钟’，译文‘请2分钟’生硬套译，未适配中文礼貌指令的惯用结构（需动词+时量补语），但尚无文化禁忌或冒犯性表达，属中性失当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"无论日常对话、客服场景或专业会议，该译文均不符合中文表达规范：缺乏动词使指令无效，不符合目标语言在任何实用语境下的功能要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816591,
+   "id": "chatcmpl-a5d6e9fc-d185-96d7-add7-3685a9bd6d9d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 684,
+    "total_tokens": 1030
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘请2分钟’存在严重语义遗漏（缺少谓语动词和逻辑主语），未传达源文隐含的请求/指令意义（如‘请等2分钟’或‘请预留2分钟’）；‘please’被完全省略，且‘2 minutes’直译为‘2分钟’未加动词，导致语法残缺与语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘please’误译为零处理，‘2 minutes’未映射为完整动宾结构；语法层面主谓宾缺失，准确性极低；段落结构（单句）虽简洁但无法传达原意；分阶段评估均显示基础错误：语法不合格、语义不准确、整体不一致。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中类似场合常用‘请稍等两分钟’或‘麻烦预留两分钟’，译文‘请2分钟’生硬套译，未适配中文礼貌指令的惯用结构（需动词+时量补语），但尚无文化禁忌或冒犯性表达，属中性失当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"无论日常对话、客服场景或专业会议，该译文均不符合中文表达规范：缺乏动词使指令无效，不符合目标语言在任何实用语境下的功能要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘请2分钟’存在严重语义遗漏（缺少谓语动词和逻辑主语），未传达源文隐含的请求/指令意义（如‘请等2分钟’或‘请预留2分钟’）；‘please’被完全省略，且‘2 minutes’直译为‘2分钟’未加动词，导致语法残缺与语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘please’误译为零处理，‘2 minutes’未映射为完整动宾结构；语法层面主谓宾缺失，准确性极低；段落结构（单句）虽简洁但无法传达原意；分阶段评估均显示基础错误：语法不合格、语义不准确、整体不一致。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中类似场合常用‘请稍等两分钟’或‘麻烦预留两分钟’，译文‘请2分钟’生硬套译，未适配中文礼貌指令的惯用结构（需动词+时量补语），但尚无文化禁忌或冒犯性表达，属中性失当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"无论日常对话、客服场景或专业会议，该译文均不符合中文表达规范：缺乏动词使指令无效，不符合目标语言在任何实用语境下的功能要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012392,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

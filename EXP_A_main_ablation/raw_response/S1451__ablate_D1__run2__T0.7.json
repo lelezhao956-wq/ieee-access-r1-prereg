@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1451",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bbba05ddeaef9107bee8ae5d53bcd162f9ec512744f6f4390f8bf979e095edc9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9f6761640074c7f3d6a0bd281160a1d29bdff7ecd062f417bd50e1031b97551e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:18.382+00:00",
+  "response_received_utc": "2026-11-27T22:21:20.887+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:18.382+00:00",
+  "latency_seconds": 2.505,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:18.382+00:00",
+    "received_utc": "2026-11-27T22:21:20.887+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.505,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3df9c1e5-781c-4ac5-aba6-991dff243d8c",
+   "object": "chat.completion",
+   "created": 1795818078,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"“题主”译为“title owner”是明显的误译，应为“question poster”或“the person who asked the question”；“液晶电视”译为“LCD televisions”虽可接受，但“traditional televisions”与“LCD televisions”的对应关系在英语中略显生硬，整体语义基本传达但术语处理有瑕疵。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“题主”误译，导致语义偏差；“传统电视”译为“traditional televisions”可接受但不够精确；句子结构基本保留，但“the following two points”略显冗余，整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“题主”是中文网络社区特有称呼，直译为“title owner”未考虑目标文化背景，应调整为“the question poster”或类似表达；其余部分无显著文化冲突，但跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般性讨论语境，但“题主”的误译影响读者理解；专业术语“液晶电视”“激光电视”处理基本得当，但整体语言风格偏直译，学术或专业语境下不够自然。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 597,
+    "completion_tokens": 306,
+    "total_tokens": 903,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 213
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"“题主”译为“title owner”是明显的误译，应为“question poster”或“the person who asked the question”；“液晶电视”译为“LCD televisions”虽可接受，但“traditional televisions”与“LCD televisions”的对应关系在英语中略显生硬，整体语义基本传达但术语处理有瑕疵。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“题主”误译，导致语义偏差；“传统电视”译为“traditional televisions”可接受但不够精确；句子结构基本保留，但“the following two points”略显冗余，整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“题主”是中文网络社区特有称呼，直译为“title owner”未考虑目标文化背景，应调整为“the question poster”或类似表达；其余部分无显著文化冲突，但跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般性讨论语境，但“题主”的误译影响读者理解；专业术语“液晶电视”“激光电视”处理基本得当，但整体语言风格偏直译，学术或专业语境下不够自然。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"“题主”译为“title owner”是明显的误译，应为“question poster”或“the person who asked the question”；“液晶电视”译为“LCD televisions”虽可接受，但“traditional televisions”与“LCD televisions”的对应关系在英语中略显生硬，整体语义基本传达但术语处理有瑕疵。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“题主”误译，导致语义偏差；“传统电视”译为“traditional televisions”可接受但不够精确；句子结构基本保留，但“the following two points”略显冗余，整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“题主”是中文网络社区特有称呼，直译为“title owner”未考虑目标文化背景，应调整为“the question poster”或类似表达；其余部分无显著文化冲突，但跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般性讨论语境，但“题主”的误译影响读者理解；专业术语“液晶电视”“激光电视”处理基本得当，但整体语言风格偏直译，学术或专业语境下不够自然。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144468,
+ "api_key_env_var": "LLM_API_KEY"
+}

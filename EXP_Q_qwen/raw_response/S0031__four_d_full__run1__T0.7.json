@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0031",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a71e91fedaa864b20ed0381fef0f40e23b0dc149c3e836d5dbb9df56704b8b84"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "408c0d3190ff48b90767c33ccaf942c2d769ed458a82bd5ed10021bddbb609a2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:09.267+00:00",
+  "response_received_utc": "2026-11-27T21:33:23.098+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:09.267+00:00",
+  "latency_seconds": 13.83,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:09.267+00:00",
+    "received_utc": "2026-11-27T21:33:23.098+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.83,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义误译：'all-action display'错译为‘全能表现’（应为‘全场积极拼抢/攻防俱佳的表现’），'capped by a captivating try'直译僵硬且‘captivating’误译为‘迷人的’（体育语境中应为‘精彩绝伦的/令人难忘的达阵’），'one-way traffic'直译为‘单向交通’完全丢失隐喻义（应为‘压倒性优势/一边倒局面’），'showed his class'译为‘展示他的班级’属典型词汇误译（实指‘展现其顶级水准/巨星风范’）；半句‘it became one-way traffic...’主语指代模糊，译文未厘清逻辑主语（指比赛局势），构成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘all-action’‘try’‘class’‘one-way traffic’均未按体育语境正确识别与路由，语法结构处理失败（如‘capped by...’的被动逻辑被弱化，‘it became...’中‘it’指代缺失），段落因果链断裂（巴伯里下场→局势逆转的逻辑未清晰呈现），各阶段反馈均暴露基础理解与转换失误。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视英式橄榄球文化背景：‘try’是核心得分动作，必须译为‘达阵’而非模糊的‘尝试’；‘showed his class’是英语体育报道惯用习语，需本地化为‘尽显名将本色’等符合中文体育话语规范的表达；‘one-way traffic’作为高频隐喻，在中文体育报道中固定对应‘一边倒’或‘压着打’，直译彻底破坏文化可读性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配职业橄榄球报道语境：缺乏领域术语准确性（如‘try’‘half-time’‘43rd minute’需统一为‘达阵’‘中场休息’‘第43分钟’），语言风格生硬直译，不符合中文体育新闻简洁有力、善用四字短语和动态动词的规范，也未通过增补（如‘黄蜂队’前加‘英式橄榄球’限定）帮助非专业读者锚定语境。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815190,
+   "id": "chatcmpl-8caed526-c466-9343-b1fe-d5dab6d40677",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 565,
+    "prompt_tokens": 791,
+    "total_tokens": 1356
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义误译：'all-action display'错译为‘全能表现’（应为‘全场积极拼抢/攻防俱佳的表现’），'capped by a captivating try'直译僵硬且‘captivating’误译为‘迷人的’（体育语境中应为‘精彩绝伦的/令人难忘的达阵’），'one-way traffic'直译为‘单向交通’完全丢失隐喻义（应为‘压倒性优势/一边倒局面’），'showed his class'译为‘展示他的班级’属典型词汇误译（实指‘展现其顶级水准/巨星风范’）；半句‘it became one-way traffic...’主语指代模糊，译文未厘清逻辑主语（指比赛局势），构成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘all-action’‘try’‘class’‘one-way traffic’均未按体育语境正确识别与路由，语法结构处理失败（如‘capped by...’的被动逻辑被弱化，‘it became...’中‘it’指代缺失），段落因果链断裂（巴伯里下场→局势逆转的逻辑未清晰呈现），各阶段反馈均暴露基础理解与转换失误。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视英式橄榄球文化背景：‘try’是核心得分动作，必须译为‘达阵’而非模糊的‘尝试’；‘showed his class’是英语体育报道惯用习语，需本地化为‘尽显名将本色’等符合中文体育话语规范的表达；‘one-way traffic’作为高频隐喻，在中文体育报道中固定对应‘一边倒’或‘压着打’，直译彻底破坏文化可读性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配职业橄榄球报道语境：缺乏领域术语准确性（如‘try’‘half-time’‘43rd minute’需统一为‘达阵’‘中场休息’‘第43分钟’），语言风格生硬直译，不符合中文体育新闻简洁有力、善用四字短语和动态动词的规范，也未通过增补（如‘黄蜂队’前加‘英式橄榄球’限定）帮助非专业读者锚定语境。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义误译：'all-action display'错译为‘全能表现’（应为‘全场积极拼抢/攻防俱佳的表现’），'capped by a captivating try'直译僵硬且‘captivating’误译为‘迷人的’（体育语境中应为‘精彩绝伦的/令人难忘的达阵’），'one-way traffic'直译为‘单向交通’完全丢失隐喻义（应为‘压倒性优势/一边倒局面’），'showed his class'译为‘展示他的班级’属典型词汇误译（实指‘展现其顶级水准/巨星风范’）；半句‘it became one-way traffic...’主语指代模糊，译文未厘清逻辑主语（指比赛局势），构成语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘all-action’‘try’‘class’‘one-way traffic’均未按体育语境正确识别与路由，语法结构处理失败（如‘capped by...’的被动逻辑被弱化，‘it became...’中‘it’指代缺失），段落因果链断裂（巴伯里下场→局势逆转的逻辑未清晰呈现），各阶段反馈均暴露基础理解与转换失误。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视英式橄榄球文化背景：‘try’是核心得分动作，必须译为‘达阵’而非模糊的‘尝试’；‘showed his class’是英语体育报道惯用习语，需本地化为‘尽显名将本色’等符合中文体育话语规范的表达；‘one-way traffic’作为高频隐喻，在中文体育报道中固定对应‘一边倒’或‘压着打’，直译彻底破坏文化可读性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配职业橄榄球报道语境：缺乏领域术语准确性（如‘try’‘half-time’‘43rd minute’需统一为‘达阵’‘中场休息’‘第43分钟’），语言风格生硬直译，不符合中文体育新闻简洁有力、善用四字短语和动态动词的规范，也未通过增补（如‘黄蜂队’前加‘英式橄榄球’限定）帮助非专业读者锚定语境。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1630",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "65498027c6a62577a6e4b78cebc7b297754e879288b72129c8f2614bedbb53f7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2cbc96f05688fe63ca4fb77625bc9985aa5fbe18e7e45345a325f98b5de395b1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:20.576+00:00",
+  "response_received_utc": "2026-11-27T22:30:22.471+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:20.576+00:00",
+  "latency_seconds": 1.895,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:20.576+00:00",
+    "received_utc": "2026-11-27T22:30:22.471+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.895,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "854653e8-9c52-4987-ae75-7bdd96b7f8b2",
+   "object": "chat.completion",
+   "created": 1795818620,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在关键术语误译：将“红牌威士忌”直译为“red brand whisky”而非品牌名“Johnnie Walker Red Label”，导致语义偏差；同时“品酒”译为“wine tasting”虽可接受，但未突出威士忌语境。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“红牌威士忌”未按品牌名处理，造成误译；语法结构基本正确，但“Scotch whisky”前缺少冠词，且并列句使用“and”连接略显冗余，整体准确性因术语问题打折扣。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未识别“红牌威士忌”为尊尼获加红牌这一文化品牌，直译导致目标读者无法关联实际产品，文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般性介绍文本的语境，但未提供品牌背景信息，且“International Wine Competition”的译法可能让读者误以为与葡萄酒相关，专业领域一致性稍弱。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 307,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 496
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在关键术语误译：将“红牌威士忌”直译为“red brand whisky”而非品牌名“Johnnie Walker Red Label”，导致语义偏差；同时“品酒”译为“wine tasting”虽可接受，但未突出威士忌语境。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“红牌威士忌”未按品牌名处理，造成误译；语法结构基本正确，但“Scotch whisky”前缺少冠词，且并列句使用“and”连接略显冗余，整体准确性因术语问题打折扣。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未识别“红牌威士忌”为尊尼获加红牌这一文化品牌，直译导致目标读者无法关联实际产品，文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般性介绍文本的语境，但未提供品牌背景信息，且“International Wine Competition”的译法可能让读者误以为与葡萄酒相关，专业领域一致性稍弱。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在关键术语误译：将“红牌威士忌”直译为“red brand whisky”而非品牌名“Johnnie Walker Red Label”，导致语义偏差；同时“品酒”译为“wine tasting”虽可接受，但未突出威士忌语境。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“红牌威士忌”未按品牌名处理，造成误译；语法结构基本正确，但“Scotch whisky”前缺少冠词，且并列句使用“and”连接略显冗余，整体准确性因术语问题打折扣。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未识别“红牌威士忌”为尊尼获加红牌这一文化品牌，直译导致目标读者无法关联实际产品，文化适配性不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般性介绍文本的语境，但未提供品牌背景信息，且“International Wine Competition”的译法可能让读者误以为与葡萄酒相关，专业领域一致性稍弱。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00172656,
+ "api_key_env_var": "LLM_API_KEY"
+}

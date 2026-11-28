@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1657",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2c45da1321ec443702d3326205e689a8338e0854333e272f5e8da1b834ff84fe"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0bcd9c1def986ac8512d8dc6d20dce83f03c61cb9e4fe49ecc3d5308f7b9348d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:46.338+00:00",
+  "response_received_utc": "2026-11-27T22:05:56.670+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:46.338+00:00",
+  "latency_seconds": 10.333,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:46.338+00:00",
+    "received_utc": "2026-11-27T22:05:56.670+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.333,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'开始到结束为止的几天内24小时流血'被误译为'starting within a few days until the end of 24 hours of bleeding'，逻辑混乱且时序错误；'卫生巾或卫生棉条'错译为'toilet towel or sanitary cotton pad'（toilet towel是厕所用毛巾，完全错误）；'防止流到衣服椅子上'遗漏'clothes'且'chair'单数泛指不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的核心命题（失控性经期出血及其应对方式），关键信息要素错配、动词主谓关系断裂（如'can only be done with...'无主语）、语法结构崩溃，导致指令意图（准确传达医学生活化描述）彻底失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽使用了'sanitary cotton pad'（勉强对应卫生棉条）等部分可识别术语，但'toilet towel'暴露对中文'卫生巾'文化概念的误读；英语母语者无法从中理解真实月经管理实践，文化负载词处理失当，但尚未完全脱离生理卫生语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离医疗健康语境：'uncontrollable'未体现临床意义（如月经过多症），'24 hours of bleeding'错误暗示持续全天出血而非周期性，且缺失'period'核心概念，使读者无法锚定在月经生理这一具体场景中。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817147,
+   "id": "chatcmpl-8545f5cd-e33f-9b9c-9b9f-7806fca6709a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 387,
+    "prompt_tokens": 730,
+    "total_tokens": 1117
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'开始到结束为止的几天内24小时流血'被误译为'starting within a few days until the end of 24 hours of bleeding'，逻辑混乱且时序错误；'卫生巾或卫生棉条'错译为'toilet towel or sanitary cotton pad'（toilet towel是厕所用毛巾，完全错误）；'防止流到衣服椅子上'遗漏'clothes'且'chair'单数泛指不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的核心命题（失控性经期出血及其应对方式），关键信息要素错配、动词主谓关系断裂（如'can only be done with...'无主语）、语法结构崩溃，导致指令意图（准确传达医学生活化描述）彻底失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽使用了'sanitary cotton pad'（勉强对应卫生棉条）等部分可识别术语，但'toilet towel'暴露对中文'卫生巾'文化概念的误读；英语母语者无法从中理解真实月经管理实践，文化负载词处理失当，但尚未完全脱离生理卫生语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离医疗健康语境：'uncontrollable'未体现临床意义（如月经过多症），'24 hours of bleeding'错误暗示持续全天出血而非周期性，且缺失'period'核心概念，使读者无法锚定在月经生理这一具体场景中。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'开始到结束为止的几天内24小时流血'被误译为'starting within a few days until the end of 24 hours of bleeding'，逻辑混乱且时序错误；'卫生巾或卫生棉条'错译为'toilet towel or sanitary cotton pad'（toilet towel是厕所用毛巾，完全错误）；'防止流到衣服椅子上'遗漏'clothes'且'chair'单数泛指不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的核心命题（失控性经期出血及其应对方式），关键信息要素错配、动词主谓关系断裂（如'can only be done with...'无主语）、语法结构崩溃，导致指令意图（准确传达医学生活化描述）彻底失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽使用了'sanitary cotton pad'（勉强对应卫生棉条）等部分可识别术语，但'toilet towel'暴露对中文'卫生巾'文化概念的误读；英语母语者无法从中理解真实月经管理实践，文化负载词处理失当，但尚未完全脱离生理卫生语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离医疗健康语境：'uncontrollable'未体现临床意义（如月经过多症），'24 hours of bleeding'错误暗示持续全天出血而非周期性，且缺失'period'核心概念，使读者无法锚定在月经生理这一具体场景中。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001358,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

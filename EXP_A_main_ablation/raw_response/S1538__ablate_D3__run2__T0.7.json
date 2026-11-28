@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1538",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "be1fa2ec8594fa9f4010842af83d22fff4115a28271c1e5bfb9728de9f127507"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8e1d9c29b5526b2a14c999a9a59d2af4ecebdfb155146ce32511095f90b00b04",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:55.633+00:00",
+  "response_received_utc": "2026-11-27T21:53:57.925+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:55.633+00:00",
+  "latency_seconds": 2.292,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:55.633+00:00",
+    "received_utc": "2026-11-27T21:53:57.925+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.292,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "02b31da6-de52-4a5f-9eb3-d656e3916dcc",
+   "object": "chat.completion",
+   "created": 1795816435,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思，但将'正式地化妆'译为'formal makeup'略显生硬，且'哇～简直不敢相信'的语气词'哇'未体现，'也会变得那么好看'的时态和语气略有偏差，但整体隐含意义（惊喜于自己的变化）得以保留。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'正式地化妆'译为'formal makeup'不够地道，'哇'未译出，但主要信息（第一次化妆、不敢相信自己好看）得到传达，错误类型主要为语气词丢失和用词不够自然。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的一般表达，'formal makeup'虽不完美但可理解，'haha'对应'哈哈'，整体语言风格自然，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语语境，无需专业术语，表达清晰，但'formal makeup'可能引起轻微歧义（正式场合的妆容 vs. 正式地化妆），不影响整体理解。\"},\n  \"overall_score\": 3.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 577,
+    "completion_tokens": 279,
+    "total_tokens": 856,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 449
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思，但将'正式地化妆'译为'formal makeup'略显生硬，且'哇～简直不敢相信'的语气词'哇'未体现，'也会变得那么好看'的时态和语气略有偏差，但整体隐含意义（惊喜于自己的变化）得以保留。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'正式地化妆'译为'formal makeup'不够地道，'哇'未译出，但主要信息（第一次化妆、不敢相信自己好看）得到传达，错误类型主要为语气词丢失和用词不够自然。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的一般表达，'formal makeup'虽不完美但可理解，'haha'对应'哈哈'，整体语言风格自然，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语语境，无需专业术语，表达清晰，但'formal makeup'可能引起轻微歧义（正式场合的妆容 vs. 正式地化妆），不影响整体理解。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的核心意思，但将'正式地化妆'译为'formal makeup'略显生硬，且'哇～简直不敢相信'的语气词'哇'未体现，'也会变得那么好看'的时态和语气略有偏差，但整体隐含意义（惊喜于自己的变化）得以保留。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'正式地化妆'译为'formal makeup'不够地道，'哇'未译出，但主要信息（第一次化妆、不敢相信自己好看）得到传达，错误类型主要为语气词丢失和用词不够自然。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的一般表达，'formal makeup'虽不完美但可理解，'haha'对应'哈哈'，整体语言风格自然，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语语境，无需专业术语，表达清晰，但'formal makeup'可能引起轻微歧义（正式场合的妆容 vs. 正式地化妆），不影响整体理解。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156756,
+ "api_key_env_var": "LLM_API_KEY"
+}

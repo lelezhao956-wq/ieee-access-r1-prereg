@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1653",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3c53b402535392e7983feed130a4fbc162295ec34031796863303c6cfdb3f403"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "26912a7afe4fbb6f83d4442c69d730987f35192c3556d32d80558fc62f8f297a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:35.679+00:00",
+  "response_received_utc": "2026-11-27T21:29:47.149+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:35.679+00:00",
+  "latency_seconds": 11.469,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:35.679+00:00",
+    "received_utc": "2026-11-27T21:29:47.149+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.469,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏信息：源文‘味道赞/肉类好/主食赞’是三个并列的短评（感叹式、口语化），分别评价‘整体味道’‘肉类品质’‘主食品质’，而译文仅译出‘肉类的味道好’，丢失‘主食’和‘赞’（即高度肯定的语气）两个核心语义成分，且将‘味道赞’错误归因为‘肉的味道’，造成语义归属错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘赞’未译为对应英语强调性表达（如excellent/delicious/outstanding），‘肉类好’被误处理为‘the taste of meat’而非‘the meat is high-quality’，‘主食’完全缺失；语法上主谓宾结构单一僵化，无法映射源文三重并列短评的节奏与焦点分布。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文是典型中文外卖/点评平台短评体（省略主语、高频使用单字叹词‘赞’表极致褒义），译文未采用英语本地化等效表达（如‘Delicious! Great meat! Excellent staples!’或‘Outstanding flavor, premium meat, and top-notch carbs!’），未适配目标文化中餐饮评价的惯用范式（分项+情感强化+简洁性），反而生成不符合英语真实语境的生硬学术句式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮点评场景的语言风格（应简短、分项、带情感强度），缺乏领域常识（‘主食’在中文餐饮语境中特指米饭/面食等碳水主项，需明确译为‘staples’或‘carbs’而非省略）；未提供任何语境锚点帮助英语读者理解这种碎片化高密度评价的意图。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814976,
+   "id": "chatcmpl-5b9804da-6207-9ddb-8fe3-897c0d326fcb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 460,
+    "prompt_tokens": 691,
+    "total_tokens": 1151
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏信息：源文‘味道赞/肉类好/主食赞’是三个并列的短评（感叹式、口语化），分别评价‘整体味道’‘肉类品质’‘主食品质’，而译文仅译出‘肉类的味道好’，丢失‘主食’和‘赞’（即高度肯定的语气）两个核心语义成分，且将‘味道赞’错误归因为‘肉的味道’，造成语义归属错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘赞’未译为对应英语强调性表达（如excellent/delicious/outstanding），‘肉类好’被误处理为‘the taste of meat’而非‘the meat is high-quality’，‘主食’完全缺失；语法上主谓宾结构单一僵化，无法映射源文三重并列短评的节奏与焦点分布。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文是典型中文外卖/点评平台短评体（省略主语、高频使用单字叹词‘赞’表极致褒义），译文未采用英语本地化等效表达（如‘Delicious! Great meat! Excellent staples!’或‘Outstanding flavor, premium meat, and top-notch carbs!’），未适配目标文化中餐饮评价的惯用范式（分项+情感强化+简洁性），反而生成不符合英语真实语境的生硬学术句式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮点评场景的语言风格（应简短、分项、带情感强度），缺乏领域常识（‘主食’在中文餐饮语境中特指米饭/面食等碳水主项，需明确译为‘staples’或‘carbs’而非省略）；未提供任何语境锚点帮助英语读者理解这种碎片化高密度评价的意图。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏信息：源文‘味道赞/肉类好/主食赞’是三个并列的短评（感叹式、口语化），分别评价‘整体味道’‘肉类品质’‘主食品质’，而译文仅译出‘肉类的味道好’，丢失‘主食’和‘赞’（即高度肯定的语气）两个核心语义成分，且将‘味道赞’错误归因为‘肉的味道’，造成语义归属错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘赞’未译为对应英语强调性表达（如excellent/delicious/outstanding），‘肉类好’被误处理为‘the taste of meat’而非‘the meat is high-quality’，‘主食’完全缺失；语法上主谓宾结构单一僵化，无法映射源文三重并列短评的节奏与焦点分布。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文是典型中文外卖/点评平台短评体（省略主语、高频使用单字叹词‘赞’表极致褒义），译文未采用英语本地化等效表达（如‘Delicious! Great meat! Excellent staples!’或‘Outstanding flavor, premium meat, and top-notch carbs!’），未适配目标文化中餐饮评价的惯用范式（分项+情感强化+简洁性），反而生成不符合英语真实语境的生硬学术句式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮点评场景的语言风格（应简短、分项、带情感强度），缺乏领域常识（‘主食’在中文餐饮语境中特指米饭/面食等碳水主项，需明确译为‘staples’或‘carbs’而非省略）；未提供任何语境锚点帮助英语读者理解这种碎片化高密度评价的意图。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014728,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

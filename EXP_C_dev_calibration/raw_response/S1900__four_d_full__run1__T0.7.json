@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S1900",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ab728011a3eb2c94b9fcd3b16e6da072d8293c336345cc43636392470b264dc4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7eef3ffea87ee0312ecc23c4623e5fc9cb6fde3f587577081eda0503484195de",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:41:31.621+00:00",
+  "response_received_utc": "2026-11-27T22:41:34.027+00:00",
+  "first_request_sent_utc": "2026-11-27T22:41:31.621+00:00",
+  "latency_seconds": 2.406,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:41:31.621+00:00",
+    "received_utc": "2026-11-27T22:41:34.027+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.406,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6b634243-40be-4430-9e14-fae6e8d59803",
+   "object": "chat.completion",
+   "created": 1795819291,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文‘切除不到位’误译为‘excision’，丢失了‘不到位’（不充分/不彻底）的语义，且‘早期检测’与‘切除’并列时‘不到位’仅修饰切除，译文未体现这一修饰关系，导致语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语‘切除不到位’译法不当，‘不到位’被完全省略；译文虽基本传达‘与灯有关’，但核心信息‘不充分’丢失，属于语义遗漏和误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"‘手术室用的灯’译为‘lights used by doctors in the operating room’符合目标文化表达，无文化习语冲突，跨文化适应良好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配医学专业语境，但‘excision’未体现‘不到位’这一关键限定，在专业准确性上有所欠缺，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 277,
+    "total_tokens": 929,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 652
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文‘切除不到位’误译为‘excision’，丢失了‘不到位’（不充分/不彻底）的语义，且‘早期检测’与‘切除’并列时‘不到位’仅修饰切除，译文未体现这一修饰关系，导致语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语‘切除不到位’译法不当，‘不到位’被完全省略；译文虽基本传达‘与灯有关’，但核心信息‘不充分’丢失，属于语义遗漏和误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"‘手术室用的灯’译为‘lights used by doctors in the operating room’符合目标文化表达，无文化习语冲突，跨文化适应良好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配医学专业语境，但‘excision’未体现‘不到位’这一关键限定，在专业准确性上有所欠缺，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文‘切除不到位’误译为‘excision’，丢失了‘不到位’（不充分/不彻底）的语义，且‘早期检测’与‘切除’并列时‘不到位’仅修饰切除，译文未体现这一修饰关系，导致语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语‘切除不到位’译法不当，‘不到位’被完全省略；译文虽基本传达‘与灯有关’，但核心信息‘不充分’丢失，属于语义遗漏和误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"‘手术室用的灯’译为‘lights used by doctors in the operating room’符合目标文化表达，无文化习语冲突，跨文化适应良好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配医学专业语境，但‘excision’未体现‘不到位’这一关键限定，在专业准确性上有所欠缺，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00176,
+ "api_key_env_var": "LLM_API_KEY"
+}

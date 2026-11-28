@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_D",
+ "provider": "deepseek",
+ "item_id": "S0942",
+ "condition": "filler_D4",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bb1d88d7a6350da1ae511b5cfc35889ea67226a999d242127c5fc52286343f09"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a3bdf83aa6fec8ff4e916841f036678946064c02d42d6d8fe266664b94942aa0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:51.523+00:00",
+  "response_received_utc": "2026-11-27T21:24:53.497+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:51.523+00:00",
+  "latency_seconds": 1.975,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:51.523+00:00",
+    "received_utc": "2026-11-27T21:24:53.497+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.974,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "41773ca3-c0cb-4511-bda3-001c73204d94",
+   "object": "chat.completion",
+   "created": 1795814691,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“meal boxes”直译为“饭盒”，但源文指代的是“餐食套餐/便当盒”（meal kit/box），“饭盒”通常指空容器，造成语义偏差；“insane proposition”译为“疯狂的提议”基本准确，但“proposition”在此语境更接近“主意/方案”，整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“meal boxes”译法不当，“proposition”译“提议”略偏；译文仅保留字面结构，未准确传达源文对“餐食套餐”商业概念的评价，反馈阶段表明语法基本正确但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“meal boxes”在英语文化中常指订阅式餐食套餐或便当配送服务，直译“饭盒”未考虑目标文化中该词多指容器，缺乏跨文化适应，易造成理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读源文和译文后，整体印象是译文仅字面转换，未能在语境中准确传达“meal boxes”作为餐食套餐的含义，影响整体一致性。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 304,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 378
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“meal boxes”直译为“饭盒”，但源文指代的是“餐食套餐/便当盒”（meal kit/box），“饭盒”通常指空容器，造成语义偏差；“insane proposition”译为“疯狂的提议”基本准确，但“proposition”在此语境更接近“主意/方案”，整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“meal boxes”译法不当，“proposition”译“提议”略偏；译文仅保留字面结构，未准确传达源文对“餐食套餐”商业概念的评价，反馈阶段表明语法基本正确但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“meal boxes”在英语文化中常指订阅式餐食套餐或便当配送服务，直译“饭盒”未考虑目标文化中该词多指容器，缺乏跨文化适应，易造成理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读源文和译文后，整体印象是译文仅字面转换，未能在语境中准确传达“meal boxes”作为餐食套餐的含义，影响整体一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“meal boxes”直译为“饭盒”，但源文指代的是“餐食套餐/便当盒”（meal kit/box），“饭盒”通常指空容器，造成语义偏差；“insane proposition”译为“疯狂的提议”基本准确，但“proposition”在此语境更接近“主意/方案”，整体语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“meal boxes”译法不当，“proposition”译“提议”略偏；译文仅保留字面结构，未准确传达源文对“餐食套餐”商业概念的评价，反馈阶段表明语法基本正确但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“meal boxes”在英语文化中常指订阅式餐食套餐或便当配送服务，直译“饭盒”未考虑目标文化中该词多指容器，缺乏跨文化适应，易造成理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读源文和译文后，整体印象是译文仅字面转换，未能在语境中准确传达“meal boxes”作为餐食套餐的含义，影响整体一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159912,
+ "api_key_env_var": "LLM_API_KEY"
+}

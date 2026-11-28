@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0183",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0ca9cd46abbcf31c00df02f49403b9ca167912d346b9e289560e13a9960e47e3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dadf480aa2d6d94351cf45d31986de0c72b802158123e2c1989ee146c9389d49",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:42.718+00:00",
+  "response_received_utc": "2026-11-27T21:52:51.001+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:42.718+00:00",
+  "latency_seconds": 8.283,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:42.718+00:00",
+    "received_utc": "2026-11-27T21:52:51.001+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.283,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘他们现在是安全’将名词性表语‘security’错误译为形容词‘安全’，丢失了源文‘they are security’所表达的‘他们是安保人员/安全部队’这一核心语义，属于严重语义错译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了源文结构（主系表），但未识别‘security’在此语境下为集合名词指代人（如security personnel），导致词性误判和功能错配，提示路由存在中等偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文中‘安全’作名词时通常指抽象状态，虽无直接对应‘security’指人的惯用表达，但通过添加‘人员’‘力量’等成分可自然适配；当前译文虽不地道，但未引发文化冒犯或不可解歧义，属可理解的文化缺省。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在典型上下文中（如机场、场馆、危机响应场景），‘They are security’明确指代执行安保职能的人员，而‘他们是安全’完全脱离现实语境，造成角色指称失效，严重损害语境锚定。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816363,
+   "id": "chatcmpl-9c8b2d3f-b081-90f9-96a9-c5fcd3dfb9a0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 313,
+    "prompt_tokens": 659,
+    "total_tokens": 972
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘他们现在是安全’将名词性表语‘security’错误译为形容词‘安全’，丢失了源文‘they are security’所表达的‘他们是安保人员/安全部队’这一核心语义，属于严重语义错译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了源文结构（主系表），但未识别‘security’在此语境下为集合名词指代人（如security personnel），导致词性误判和功能错配，提示路由存在中等偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文中‘安全’作名词时通常指抽象状态，虽无直接对应‘security’指人的惯用表达，但通过添加‘人员’‘力量’等成分可自然适配；当前译文虽不地道，但未引发文化冒犯或不可解歧义，属可理解的文化缺省。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在典型上下文中（如机场、场馆、危机响应场景），‘They are security’明确指代执行安保职能的人员，而‘他们是安全’完全脱离现实语境，造成角色指称失效，严重损害语境锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘他们现在是安全’将名词性表语‘security’错误译为形容词‘安全’，丢失了源文‘they are security’所表达的‘他们是安保人员/安全部队’这一核心语义，属于严重语义错译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了源文结构（主系表），但未识别‘security’在此语境下为集合名词指代人（如security personnel），导致词性误判和功能错配，提示路由存在中等偏差。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文中‘安全’作名词时通常指抽象状态，虽无直接对应‘security’指人的惯用表达，但通过添加‘人员’‘力量’等成分可自然适配；当前译文虽不地道，但未引发文化冒犯或不可解歧义，属可理解的文化缺省。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在典型上下文中（如机场、场馆、危机响应场景），‘They are security’明确指代执行安保职能的人员，而‘他们是安全’完全脱离现实语境，造成角色指称失效，严重损害语境锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011532,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

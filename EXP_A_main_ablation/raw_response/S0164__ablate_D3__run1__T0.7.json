@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0164",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "37e1aaeb330e8bbdeeb5859fa094d74afff8fe97144944583042ca56b586dc00"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "55703b04ff04a2f3a9592292d5d5438e3765e1f21dd606bdfe95aed5e403a95d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:58.978+00:00",
+  "response_received_utc": "2026-11-27T22:04:01.422+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:58.978+00:00",
+  "latency_seconds": 2.444,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:58.978+00:00",
+    "received_utc": "2026-11-27T22:04:01.422+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.444,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d9caa0b6-e377-4de0-8274-2486be6cd19b",
+   "object": "chat.completion",
+   "created": 1795817039,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“it is to the lead time quoted”误译为“它是报价的交货时间”，丢失了“to”（依据/取决于）的语义，且“quoted”被误译为“报价”而非“所报的（交货时间）”，导致原意“下单后即按所报交货时间执行”被扭曲。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“lead time”译作“交货时间”尚可，但“quoted”与“to”的处理不当，译文未准确传达条件关系，且“它是”结构生硬造成指代不清。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化冲突，但中文表达生硬，未采用商务语境中常见的“以所报交货期为准”等自然说法。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为商务/订单语境，译文未准确传达“以报价交货期为准”的专业含义，术语搭配不符合行业惯例，读者易误解。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 258,
+    "total_tokens": 797,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“it is to the lead time quoted”误译为“它是报价的交货时间”，丢失了“to”（依据/取决于）的语义，且“quoted”被误译为“报价”而非“所报的（交货时间）”，导致原意“下单后即按所报交货时间执行”被扭曲。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“lead time”译作“交货时间”尚可，但“quoted”与“to”的处理不当，译文未准确传达条件关系，且“它是”结构生硬造成指代不清。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化冲突，但中文表达生硬，未采用商务语境中常见的“以所报交货期为准”等自然说法。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为商务/订单语境，译文未准确传达“以报价交货期为准”的专业含义，术语搭配不符合行业惯例，读者易误解。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“it is to the lead time quoted”误译为“它是报价的交货时间”，丢失了“to”（依据/取决于）的语义，且“quoted”被误译为“报价”而非“所报的（交货时间）”，导致原意“下单后即按所报交货时间执行”被扭曲。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“lead time”译作“交货时间”尚可，但“quoted”与“to”的处理不当，译文未准确传达条件关系，且“它是”结构生硬造成指代不清。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化冲突，但中文表达生硬，未采用商务语境中常见的“以所报交货期为准”等自然说法。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为商务/订单语境，译文未准确传达“以报价交货期为准”的专业含义，术语搭配不符合行业惯例，读者易误解。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00119468,
+ "api_key_env_var": "LLM_API_KEY"
+}

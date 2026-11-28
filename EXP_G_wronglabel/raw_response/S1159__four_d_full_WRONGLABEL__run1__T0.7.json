@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1159",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "249d37c4aa7a59ca788c2357131a6b9f3218354e34038e0eaab1a51eb683350a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4c20bf779ccd248f68c2376b08e224fb39ad43cad3fca9a9c4046831d02396ef",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:06:22.548+00:00",
+  "response_received_utc": "2026-11-27T23:06:25.720+00:00",
+  "first_request_sent_utc": "2026-11-27T23:06:22.548+00:00",
+  "latency_seconds": 3.172,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:06:22.548+00:00",
+    "received_utc": "2026-11-27T23:06:25.720+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.172,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "42be9d32-11d5-4dd0-9042-b8ba51360f69",
+   "object": "chat.completion",
+   "created": 1795820782,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本按词序直译，但存在多处语义偏差：'一本关于颜色的黑书'被译成'A black book about color'，丢失了'一本'的量词和书名号隐含的书籍属性，'黑书'可能被误解为黑色封面的书而非书名；'博洛尼亚获奖'译成'Bologna won the award'主谓颠倒，语义错误；'入选新阅读基础目录'译成'in the new reading basic catalogue'丢失'入选'的动态含义；'正版'译成'Genuine Edition'尚可但不够自然。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'精装插图'译为'hardcover illustration'不够准确（应为'hardcover illustrated'），'接力出版社'译名正确但'正版'处理生硬；整体为逐词直译，缺乏英语绘本商品标题的惯用表达，语义传达不完整。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文图书营销惯用语（如'正版'、'入选目录'）做目标文化适配，'Bologna won the award'不符合英语表达习惯（应为'Bologna Award winner'或'Bologna Ragazzi Award winner'），跨文化可读性较差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配图书商品标题的语境不足，专业术语如'新阅读基础目录'直译后目标读者难以理解，'Genuine Edition'在英语图书语境中不自然，整体缺乏英语儿童绘本商品描述的语境一致性。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 390,
+    "total_tokens": 1079,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 689
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本按词序直译，但存在多处语义偏差：'一本关于颜色的黑书'被译成'A black book about color'，丢失了'一本'的量词和书名号隐含的书籍属性，'黑书'可能被误解为黑色封面的书而非书名；'博洛尼亚获奖'译成'Bologna won the award'主谓颠倒，语义错误；'入选新阅读基础目录'译成'in the new reading basic catalogue'丢失'入选'的动态含义；'正版'译成'Genuine Edition'尚可但不够自然。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'精装插图'译为'hardcover illustration'不够准确（应为'hardcover illustrated'），'接力出版社'译名正确但'正版'处理生硬；整体为逐词直译，缺乏英语绘本商品标题的惯用表达，语义传达不完整。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文图书营销惯用语（如'正版'、'入选目录'）做目标文化适配，'Bologna won the award'不符合英语表达习惯（应为'Bologna Award winner'或'Bologna Ragazzi Award winner'），跨文化可读性较差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配图书商品标题的语境不足，专业术语如'新阅读基础目录'直译后目标读者难以理解，'Genuine Edition'在英语图书语境中不自然，整体缺乏英语儿童绘本商品描述的语境一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本按词序直译，但存在多处语义偏差：'一本关于颜色的黑书'被译成'A black book about color'，丢失了'一本'的量词和书名号隐含的书籍属性，'黑书'可能被误解为黑色封面的书而非书名；'博洛尼亚获奖'译成'Bologna won the award'主谓颠倒，语义错误；'入选新阅读基础目录'译成'in the new reading basic catalogue'丢失'入选'的动态含义；'正版'译成'Genuine Edition'尚可但不够自然。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'精装插图'译为'hardcover illustration'不够准确（应为'hardcover illustrated'），'接力出版社'译名正确但'正版'处理生硬；整体为逐词直译，缺乏英语绘本商品标题的惯用表达，语义传达不完整。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文图书营销惯用语（如'正版'、'入选目录'）做目标文化适配，'Bologna won the award'不符合英语表达习惯（应为'Bologna Award winner'或'Bologna Ragazzi Award winner'），跨文化可读性较差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配图书商品标题的语境不足，专业术语如'新阅读基础目录'直译后目标读者难以理解，'Genuine Edition'在英语图书语境中不自然，整体缺乏英语儿童绘本商品描述的语境一致性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002249,
+ "api_key_env_var": "LLM_API_KEY"
+}

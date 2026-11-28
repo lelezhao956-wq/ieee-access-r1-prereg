@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1524",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8cade4d8e178a3d0474f1ced2938f4981b5ebc53843dee3d10b5dcc08d022382"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f7cba96930fa1d7c65d69b765006bb770ec9066b436ebfa6e5edb0f89b32135d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:08.789+00:00",
+  "response_received_utc": "2026-11-27T22:37:11.336+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:08.789+00:00",
+  "latency_seconds": 2.546,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:08.789+00:00",
+    "received_utc": "2026-11-27T22:37:11.336+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.546,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "57f4b195-60e6-4d2f-b72f-dac5b351de7c",
+   "object": "chat.completion",
+   "created": 1795819028,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语法结构造成的歧义（'for children... for the country' 修饰关系不清），且'5岁至11岁'译为'5 years old to 11 years old'不够简洁，但无重大语义遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'辉瑞新冠疫苗'译为'Pfizer COVID-19 vaccine'恰当，但句子结构被动语态使用不当导致主语指代不清（'they'指代不明），且'for the country'冗余，整体准确性尚可但表达不够清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的语言风格，'Ministry of Health of Cyprus'和'Pfizer COVID-19 vaccine'符合英语表达习惯，未涉及复杂文化要素，但'for the country'稍显冗余，不影响整体理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配公共卫生领域的专业语境，术语使用正确，但句子结构不够专业（被动语态与主动语态混用），且'for the country'提供了不必要的背景信息，整体满足基本语境要求但不够精炼。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 303,
+    "total_tokens": 887,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语法结构造成的歧义（'for children... for the country' 修饰关系不清），且'5岁至11岁'译为'5 years old to 11 years old'不够简洁，但无重大语义遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'辉瑞新冠疫苗'译为'Pfizer COVID-19 vaccine'恰当，但句子结构被动语态使用不当导致主语指代不清（'they'指代不明），且'for the country'冗余，整体准确性尚可但表达不够清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的语言风格，'Ministry of Health of Cyprus'和'Pfizer COVID-19 vaccine'符合英语表达习惯，未涉及复杂文化要素，但'for the country'稍显冗余，不影响整体理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配公共卫生领域的专业语境，术语使用正确，但句子结构不够专业（被动语态与主动语态混用），且'for the country'提供了不必要的背景信息，整体满足基本语境要求但不够精炼。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语法结构造成的歧义（'for children... for the country' 修饰关系不清），且'5岁至11岁'译为'5 years old to 11 years old'不够简洁，但无重大语义遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'辉瑞新冠疫苗'译为'Pfizer COVID-19 vaccine'恰当，但句子结构被动语态使用不当导致主语指代不清（'they'指代不明），且'for the country'冗余，整体准确性尚可但表达不够清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的语言风格，'Ministry of Health of Cyprus'和'Pfizer COVID-19 vaccine'符合英语表达习惯，未涉及复杂文化要素，但'for the country'稍显冗余，不影响整体理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配公共卫生领域的专业语境，术语使用正确，但句子结构不够专业（被动语态与主动语态混用），且'for the country'提供了不必要的背景信息，整体满足基本语境要求但不够精炼。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00141968,
+ "api_key_env_var": "LLM_API_KEY"
+}

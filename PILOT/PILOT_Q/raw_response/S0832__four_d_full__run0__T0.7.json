@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S0832",
+ "condition": "four_d_full",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b6106fb043571be344b0a5b9f6c75f5aa09466bd9815c7137bb156093f8127e5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "13957f01a845b28b4eaedba6bebaa87473756848330be18d528d2a81e215e5b2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:43.665+00:00",
+  "response_received_utc": "2026-11-27T21:24:51.994+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:43.665+00:00",
+  "latency_seconds": 8.329,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:43.665+00:00",
+    "received_utc": "2026-11-27T21:24:51.994+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.329,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rest your password'被错译为‘休息您的密码’（应为‘重置密码’）；'anjahoehne'作为用户名不应与‘电子邮件地址’连写且缺少空格和标点，造成语义混淆；斜杠‘/’使用不当，破坏句子逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘reset your password’完全误译；语法结构混乱（如将用户名与email地址错误合并），句段结构未能反映源文的两个独立信息单元（身份确认+操作指引），整体信息路由失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无文化习语，但‘重置密码’是中文数字服务通用术语，译文未采用该规范表达，暴露对目标文化数字交互惯例缺乏适配；斜杠‘/’直译未按中文习惯转为顿号或分句，体现文化映射意识薄弱。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全不适配用户账户管理这一专业数字服务语境，‘休息密码’违背IT领域术语规范，缺乏基本技术语境意识，也未体现中文用户界面简洁、指令明确的语言风格。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814684,
+   "id": "chatcmpl-18aa9efa-2c48-954e-a615-03d09dd1eb2c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 312,
+    "prompt_tokens": 718,
+    "total_tokens": 1030
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rest your password'被错译为‘休息您的密码’（应为‘重置密码’）；'anjahoehne'作为用户名不应与‘电子邮件地址’连写且缺少空格和标点，造成语义混淆；斜杠‘/’使用不当，破坏句子逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘reset your password’完全误译；语法结构混乱（如将用户名与email地址错误合并），句段结构未能反映源文的两个独立信息单元（身份确认+操作指引），整体信息路由失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无文化习语，但‘重置密码’是中文数字服务通用术语，译文未采用该规范表达，暴露对目标文化数字交互惯例缺乏适配；斜杠‘/’直译未按中文习惯转为顿号或分句，体现文化映射意识薄弱。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全不适配用户账户管理这一专业数字服务语境，‘休息密码’违背IT领域术语规范，缺乏基本技术语境意识，也未体现中文用户界面简洁、指令明确的语言风格。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rest your password'被错译为‘休息您的密码’（应为‘重置密码’）；'anjahoehne'作为用户名不应与‘电子邮件地址’连写且缺少空格和标点，造成语义混淆；斜杠‘/’使用不当，破坏句子逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘reset your password’完全误译；语法结构混乱（如将用户名与email地址错误合并），句段结构未能反映源文的两个独立信息单元（身份确认+操作指引），整体信息路由失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽无文化习语，但‘重置密码’是中文数字服务通用术语，译文未采用该规范表达，暴露对目标文化数字交互惯例缺乏适配；斜杠‘/’直译未按中文习惯转为顿号或分句，体现文化映射意识薄弱。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全不适配用户账户管理这一专业数字服务语境，‘休息密码’违背IT领域术语规范，缺乏基本技术语境意识，也未体现中文用户界面简洁、指令明确的语言风格。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011984,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

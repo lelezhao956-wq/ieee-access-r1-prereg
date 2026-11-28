@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0012",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bd2e6656d74f153f5e9607650aaa5b28638fe36a0d5c88acf1c193bdbfd25489"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1e59a3bcd4c6baf17d3763d00cc000158c45b4b658711245cb85edf3e79e70fe",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:45:29.538+00:00",
+  "response_received_utc": "2026-11-27T22:45:32.317+00:00",
+  "first_request_sent_utc": "2026-11-27T22:45:29.538+00:00",
+  "latency_seconds": 2.779,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:45:29.538+00:00",
+    "received_utc": "2026-11-27T22:45:32.317+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.779,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "27fe3a77-6ba5-424e-9af9-46a99d1c8b0c",
+   "object": "chat.completion",
+   "created": 1795819529,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重扭曲因果关系：源文说人手减少加剧了差异，译文却说人手减少使工作人员能关注隐喻球从而加剧差异；'vastly reduced crew'被误译为'大量减少'但'能够'的插入造成逻辑错误；末尾'匹配'为无源衍文；'metaphorical balls'直译生硬但语义可辨。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'host broadcaster'译'主播'不准确应为'主转播方'，'Ashes Test'译'灰烬测试'未体现板球赛事背景；因果逻辑链在译文中断裂，'能够密切关注'与'人手减少'矛盾，属误译导致语义丢失。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Ashes Test'（板球灰烬系列赛）文化背景完全缺失，'metaphorical balls'（隐喻多线任务并行）直译未传递原意，目标读者难以理解板球语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业领域（板球转播）术语处理不当，'主播''灰烬测试''隐喻球'均不符合中文体育新闻表达习惯，且译文未提供必要背景，逻辑混乱影响专业语境可读性。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 620,
+    "completion_tokens": 314,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 236
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重扭曲因果关系：源文说人手减少加剧了差异，译文却说人手减少使工作人员能关注隐喻球从而加剧差异；'vastly reduced crew'被误译为'大量减少'但'能够'的插入造成逻辑错误；末尾'匹配'为无源衍文；'metaphorical balls'直译生硬但语义可辨。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'host broadcaster'译'主播'不准确应为'主转播方'，'Ashes Test'译'灰烬测试'未体现板球赛事背景；因果逻辑链在译文中断裂，'能够密切关注'与'人手减少'矛盾，属误译导致语义丢失。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Ashes Test'（板球灰烬系列赛）文化背景完全缺失，'metaphorical balls'（隐喻多线任务并行）直译未传递原意，目标读者难以理解板球语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业领域（板球转播）术语处理不当，'主播''灰烬测试''隐喻球'均不符合中文体育新闻表达习惯，且译文未提供必要背景，逻辑混乱影响专业语境可读性。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重扭曲因果关系：源文说人手减少加剧了差异，译文却说人手减少使工作人员能关注隐喻球从而加剧差异；'vastly reduced crew'被误译为'大量减少'但'能够'的插入造成逻辑错误；末尾'匹配'为无源衍文；'metaphorical balls'直译生硬但语义可辨。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'host broadcaster'译'主播'不准确应为'主转播方'，'Ashes Test'译'灰烬测试'未体现板球赛事背景；因果逻辑链在译文中断裂，'能够密切关注'与'人手减少'矛盾，属误译导致语义丢失。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Ashes Test'（板球灰烬系列赛）文化背景完全缺失，'metaphorical balls'（隐喻多线任务并行）直译未传递原意，目标读者难以理解板球语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业领域（板球转播）术语处理不当，'主播''灰烬测试''隐喻球'均不符合中文体育新闻表达习惯，且译文未提供必要背景，逻辑混乱影响专业语境可读性。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149968,
+ "api_key_env_var": "LLM_API_KEY"
+}

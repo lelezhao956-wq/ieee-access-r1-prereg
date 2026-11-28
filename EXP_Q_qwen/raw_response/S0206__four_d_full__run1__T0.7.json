@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0206",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c5e161f551b37d49abe58f16e88438edd6406194ef83e5982c1bad5790de347c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "51ba5733608593a377f65287ce5df793a3b76a73c7e908ac9030e59a4eb01593",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:30.231+00:00",
+  "response_received_utc": "2026-11-27T21:47:40.880+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:30.231+00:00",
+  "latency_seconds": 10.649,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:30.231+00:00",
+    "received_utc": "2026-11-27T21:47:40.880+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.649,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'prior to the time it is infected by a virus' 被错误译为‘然后才能感染病毒’，将时间条件关系完全颠倒，且‘感染病毒’主语错置（设备被感染，而非诺顿订购被感染），造成逻辑荒谬；'Norton subscription' 译为‘诺顿订购’生硬不专业，应为‘诺顿订阅服务’或‘诺顿订阅’；‘must be installed and activated’ 的情态与被动语态未体现强制前提性。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如 'subscription' 误译为‘订购’（动词化错误）、'infected' 主语错配导致语法崩溃；未识别源文核心逻辑是‘安装激活必须先于病毒感染’这一防护前提，译文却呈现为因果倒置的荒谬条件；段落结构完全失序，无阶段化准确传达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘诺顿’作为国际知名安全软件品牌在中文市场通用，译名可接受；但‘订购’一词带有电商交易色彩，不符合IT领域惯用术语‘订阅’，属文化适配不足；未考虑中文用户对杀毒软件部署流程的认知习惯（强调前置防护），导致表达违背技术常识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符信息安全领域专业语境：‘subscription’在SaaS语境中固定译为‘订阅’（非‘订购’），‘infected’须明确主语为‘设备’且需体现被动防护逻辑；译文缺乏技术文档应有的严谨性、前置条件强调和风险警示语气，无法满足终端用户操作指导的实际需求。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816051,
+   "id": "chatcmpl-5b8b5034-0743-90bf-94cd-4d9a95847235",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 422,
+    "prompt_tokens": 715,
+    "total_tokens": 1137
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'prior to the time it is infected by a virus' 被错误译为‘然后才能感染病毒’，将时间条件关系完全颠倒，且‘感染病毒’主语错置（设备被感染，而非诺顿订购被感染），造成逻辑荒谬；'Norton subscription' 译为‘诺顿订购’生硬不专业，应为‘诺顿订阅服务’或‘诺顿订阅’；‘must be installed and activated’ 的情态与被动语态未体现强制前提性。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如 'subscription' 误译为‘订购’（动词化错误）、'infected' 主语错配导致语法崩溃；未识别源文核心逻辑是‘安装激活必须先于病毒感染’这一防护前提，译文却呈现为因果倒置的荒谬条件；段落结构完全失序，无阶段化准确传达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘诺顿’作为国际知名安全软件品牌在中文市场通用，译名可接受；但‘订购’一词带有电商交易色彩，不符合IT领域惯用术语‘订阅’，属文化适配不足；未考虑中文用户对杀毒软件部署流程的认知习惯（强调前置防护），导致表达违背技术常识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符信息安全领域专业语境：‘subscription’在SaaS语境中固定译为‘订阅’（非‘订购’），‘infected’须明确主语为‘设备’且需体现被动防护逻辑；译文缺乏技术文档应有的严谨性、前置条件强调和风险警示语气，无法满足终端用户操作指导的实际需求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'prior to the time it is infected by a virus' 被错误译为‘然后才能感染病毒’，将时间条件关系完全颠倒，且‘感染病毒’主语错置（设备被感染，而非诺顿订购被感染），造成逻辑荒谬；'Norton subscription' 译为‘诺顿订购’生硬不专业，应为‘诺顿订阅服务’或‘诺顿订阅’；‘must be installed and activated’ 的情态与被动语态未体现强制前提性。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如 'subscription' 误译为‘订购’（动词化错误）、'infected' 主语错配导致语法崩溃；未识别源文核心逻辑是‘安装激活必须先于病毒感染’这一防护前提，译文却呈现为因果倒置的荒谬条件；段落结构完全失序，无阶段化准确传达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘诺顿’作为国际知名安全软件品牌在中文市场通用，译名可接受；但‘订购’一词带有电商交易色彩，不符合IT领域惯用术语‘订阅’，属文化适配不足；未考虑中文用户对杀毒软件部署流程的认知习惯（强调前置防护），导致表达违背技术常识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符信息安全领域专业语境：‘subscription’在SaaS语境中固定译为‘订阅’（非‘订购’），‘infected’须明确主语为‘设备’且需体现被动防护逻辑；译文缺乏技术文档应有的严谨性、前置条件强调和风险警示语气，无法满足终端用户操作指导的实际需求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001416,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

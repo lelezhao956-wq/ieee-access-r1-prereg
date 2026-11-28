@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1008",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "01e979b539ba4ec3e189b1c90af67a8b6cf2533572a9eaf6b5edd7565572a5e1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "791cc93f5db003428d8f161757423f5816f0552c4b3461091c59a05a9961043d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:59.280+00:00",
+  "response_received_utc": "2026-11-27T22:41:00.713+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:59.280+00:00",
+  "latency_seconds": 1.433,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:59.280+00:00",
+    "received_utc": "2026-11-27T22:41:00.713+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.433,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "18c0899c-8e14-401e-86bc-731f2ee612bd",
+   "object": "chat.completion",
+   "created": 1795819259,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译，如将“爱家创酷”误译为“beef creator”，将“豆果创客”误译为“beef creator”等，且遗漏了“据悉”、“爱家创酷”等关键信息，语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语翻译不当，如“豆果创客”译为“beef creator”完全错误；译文语法结构造成歧义，如“It is that”结构不完整；整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化专有名词如“爱家创酷”、“豆果创客”、“老牛儿童探索馆”等翻译完全错误，未能适配目标文化语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译错误，译文不符合科技教育活动语境，语言风格生硬，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 244,
+    "total_tokens": 901,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 657
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译，如将“爱家创酷”误译为“beef creator”，将“豆果创客”误译为“beef creator”等，且遗漏了“据悉”、“爱家创酷”等关键信息，语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语翻译不当，如“豆果创客”译为“beef creator”完全错误；译文语法结构造成歧义，如“It is that”结构不完整；整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化专有名词如“爱家创酷”、“豆果创客”、“老牛儿童探索馆”等翻译完全错误，未能适配目标文化语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译错误，译文不符合科技教育活动语境，语言风格生硬，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译，如将“爱家创酷”误译为“beef creator”，将“豆果创客”误译为“beef creator”等，且遗漏了“据悉”、“爱家创酷”等关键信息，语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语翻译不当，如“豆果创客”译为“beef creator”完全错误；译文语法结构造成歧义，如“It is that”结构不完整；整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化专有名词如“爱家创酷”、“豆果创客”、“老牛儿童探索馆”等翻译完全错误，未能适配目标文化语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译错误，译文不符合科技教育活动语境，语言风格生硬，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001633,
+ "api_key_env_var": "LLM_API_KEY"
+}

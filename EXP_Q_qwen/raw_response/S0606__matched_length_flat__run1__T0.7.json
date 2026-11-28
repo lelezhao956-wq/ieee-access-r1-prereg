@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0606",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c2e6090c32e4c8d1afec4d139f417927fa54fd84cc932ebfa46b59b74c6d3b74"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b4b043264dc5340ac945f42ee72003b6d4e9373dcfef22f10f14bdf4a96f7c8a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:13.576+00:00",
+  "response_received_utc": "2026-11-27T21:51:22.369+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:13.576+00:00",
+  "latency_seconds": 8.793,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:13.576+00:00",
+    "received_utc": "2026-11-27T21:51:22.369+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.793,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘I had a line of customers’直译为‘我有一条客户线’不够自然，应译为‘我正接待一排顾客’或‘我前面排着一队顾客’，语义完整性稍有损耗。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙事逻辑：时间状语前置、并列转折关系清晰（‘但’准确对应‘but’），动作主体（Karen）、行为（跳过队伍）、目的（问我某物位置）均一一对应，无添加、删减或错序。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘skip the line’在英语中含轻微负面意味（插队），中文‘跳过这条线’虽达意但弱化了社会规约冲突感；‘凯伦’音译得当，但未采用更常见的‘凯伦’或‘卡伦’变体差异不影响理解，文化适配度良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定零售服务场景（忙、顾客排队、询问商品位置），但‘有什么东西在哪里’略显口语化且指代模糊，不如‘某个商品放在哪儿’更贴合实际工作语境，语境真实感略有折扣。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816274,
+   "id": "chatcmpl-5aac47b1-beb2-9cb2-a1c9-37297a0dbf31",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 335,
+    "prompt_tokens": 709,
+    "total_tokens": 1044
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘I had a line of customers’直译为‘我有一条客户线’不够自然，应译为‘我正接待一排顾客’或‘我前面排着一队顾客’，语义完整性稍有损耗。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙事逻辑：时间状语前置、并列转折关系清晰（‘但’准确对应‘but’），动作主体（Karen）、行为（跳过队伍）、目的（问我某物位置）均一一对应，无添加、删减或错序。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘skip the line’在英语中含轻微负面意味（插队），中文‘跳过这条线’虽达意但弱化了社会规约冲突感；‘凯伦’音译得当，但未采用更常见的‘凯伦’或‘卡伦’变体差异不影响理解，文化适配度良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定零售服务场景（忙、顾客排队、询问商品位置），但‘有什么东西在哪里’略显口语化且指代模糊，不如‘某个商品放在哪儿’更贴合实际工作语境，语境真实感略有折扣。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘I had a line of customers’直译为‘我有一条客户线’不够自然，应译为‘我正接待一排顾客’或‘我前面排着一队顾客’，语义完整性稍有损耗。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙事逻辑：时间状语前置、并列转折关系清晰（‘但’准确对应‘but’），动作主体（Karen）、行为（跳过队伍）、目的（问我某物位置）均一一对应，无添加、删减或错序。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘skip the line’在英语中含轻微负面意味（插队），中文‘跳过这条线’虽达意但弱化了社会规约冲突感；‘凯伦’音译得当，但未采用更常见的‘凯伦’或‘卡伦’变体差异不影响理解，文化适配度良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定零售服务场景（忙、顾客排队、询问商品位置），但‘有什么东西在哪里’略显口语化且指代模糊，不如‘某个商品放在哪儿’更贴合实际工作语境，语境真实感略有折扣。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012372,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

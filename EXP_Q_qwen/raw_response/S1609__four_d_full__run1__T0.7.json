@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1609",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "481c3d8d4432402e1310a48cf743f267cebc342f3fcfd87971f58e59d6d43f66"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3d0be1d83c6937ed41e391660bea341b97b731cb9410823602de86631322054b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:18.205+00:00",
+  "response_received_utc": "2026-11-27T22:19:32.831+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:18.205+00:00",
+  "latency_seconds": 14.627,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:18.205+00:00",
+    "received_utc": "2026-11-27T22:19:32.831+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.627,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘本店东西均以实物拍摄’误译为‘The store things are photographed in kind’，语法错误且丢失‘全部’‘实物’的强调义）；‘不接受任何色差的请看清这条’被直译为‘do not accept any color difference, please see this article’，逻辑混乱，混淆主语与祈使对象；‘中差评’误作‘bad reviews’（未体现‘中评’这一电商特有评级层级）；‘色差问题不作为……理由’结构破碎，未传达法律/平台规则语境下的免责效力。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘实物拍摄’（应译为‘photographed from actual items’或‘true-to-life photography’）、‘中差评’（需译为‘neutral or negative reviews’或平台适配表达如‘1–3 star reviews’）处理严重失当；段落结构松散无逻辑连接词，原文因果与条件关系（如‘因显示器和光线等问题→可能色差→请确认→否则不退换’）完全断裂；语法层面充斥中式英语（如‘The store things’, ‘in kind’, ‘see this article’），严重影响准确性与一致性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘中差评’为中国电商平台（如淘宝、京东）特有的三级评价体系（好评/中评/差评），直译‘bad reviews’彻底抹除‘中评’的文化语用功能；‘请看清这条，考虑清楚再购买’隐含对消费者审慎义务的提示，属中国电商合规话术，译文‘please see this article, consider clearly before buying’僵硬生硬，不符合英语电商场景中自然、友好而明确的消费者告知规范（如‘Please note: …’, ‘Color variation is normal and does not qualify for return’）；未适配目标文化对免责声明的惯用措辞与法律预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电子商务领域专业语境：缺乏平台术语（如‘return policy’, ‘review guidelines’, ‘color variance disclaimer’）；语言风格既非正式合规文本亦非自然营销文案，违反英语电商页面简洁、主动、责任清晰的表达惯例；对‘显示器和光线’等技术因素的表述未采用目标文化通用说法（如‘screen calibration’, ‘lighting conditions’）；全篇未提供任何语境锚点帮助英语读者理解该声明的约束范围与商业意图。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817959,
+   "id": "chatcmpl-aebfb5c0-a825-9770-924a-bee30d135719",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 597,
+    "prompt_tokens": 780,
+    "total_tokens": 1377
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘本店东西均以实物拍摄’误译为‘The store things are photographed in kind’，语法错误且丢失‘全部’‘实物’的强调义）；‘不接受任何色差的请看清这条’被直译为‘do not accept any color difference, please see this article’，逻辑混乱，混淆主语与祈使对象；‘中差评’误作‘bad reviews’（未体现‘中评’这一电商特有评级层级）；‘色差问题不作为……理由’结构破碎，未传达法律/平台规则语境下的免责效力。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘实物拍摄’（应译为‘photographed from actual items’或‘true-to-life photography’）、‘中差评’（需译为‘neutral or negative reviews’或平台适配表达如‘1–3 star reviews’）处理严重失当；段落结构松散无逻辑连接词，原文因果与条件关系（如‘因显示器和光线等问题→可能色差→请确认→否则不退换’）完全断裂；语法层面充斥中式英语（如‘The store things’, ‘in kind’, ‘see this article’），严重影响准确性与一致性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘中差评’为中国电商平台（如淘宝、京东）特有的三级评价体系（好评/中评/差评），直译‘bad reviews’彻底抹除‘中评’的文化语用功能；‘请看清这条，考虑清楚再购买’隐含对消费者审慎义务的提示，属中国电商合规话术，译文‘please see this article, consider clearly before buying’僵硬生硬，不符合英语电商场景中自然、友好而明确的消费者告知规范（如‘Please note: …’, ‘Color variation is normal and does not qualify for return’）；未适配目标文化对免责声明的惯用措辞与法律预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电子商务领域专业语境：缺乏平台术语（如‘return policy’, ‘review guidelines’, ‘color variance disclaimer’）；语言风格既非正式合规文本亦非自然营销文案，违反英语电商页面简洁、主动、责任清晰的表达惯例；对‘显示器和光线’等技术因素的表述未采用目标文化通用说法（如‘screen calibration’, ‘lighting conditions’）；全篇未提供任何语境锚点帮助英语读者理解该声明的约束范围与商业意图。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘本店东西均以实物拍摄’误译为‘The store things are photographed in kind’，语法错误且丢失‘全部’‘实物’的强调义）；‘不接受任何色差的请看清这条’被直译为‘do not accept any color difference, please see this article’，逻辑混乱，混淆主语与祈使对象；‘中差评’误作‘bad reviews’（未体现‘中评’这一电商特有评级层级）；‘色差问题不作为……理由’结构破碎，未传达法律/平台规则语境下的免责效力。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘实物拍摄’（应译为‘photographed from actual items’或‘true-to-life photography’）、‘中差评’（需译为‘neutral or negative reviews’或平台适配表达如‘1–3 star reviews’）处理严重失当；段落结构松散无逻辑连接词，原文因果与条件关系（如‘因显示器和光线等问题→可能色差→请确认→否则不退换’）完全断裂；语法层面充斥中式英语（如‘The store things’, ‘in kind’, ‘see this article’），严重影响准确性与一致性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘中差评’为中国电商平台（如淘宝、京东）特有的三级评价体系（好评/中评/差评），直译‘bad reviews’彻底抹除‘中评’的文化语用功能；‘请看清这条，考虑清楚再购买’隐含对消费者审慎义务的提示，属中国电商合规话术，译文‘please see this article, consider clearly before buying’僵硬生硬，不符合英语电商场景中自然、友好而明确的消费者告知规范（如‘Please note: …’, ‘Color variation is normal and does not qualify for return’）；未适配目标文化对免责声明的惯用措辞与法律预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电子商务领域专业语境：缺乏平台术语（如‘return policy’, ‘review guidelines’, ‘color variance disclaimer’）；语言风格既非正式合规文本亦非自然营销文案，违反英语电商页面简洁、主动、责任清晰的表达惯例；对‘显示器和光线’等技术因素的表述未采用目标文化通用说法（如‘screen calibration’, ‘lighting conditions’）；全篇未提供任何语境锚点帮助英语读者理解该声明的约束范围与商业意图。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001818,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

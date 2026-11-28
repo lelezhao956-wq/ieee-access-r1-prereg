@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0654",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8eda1ff7884ad047a669ede9d518c7d28b3d1dbca74d8dcfad9faa194d7460fa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6fc9d293d7a6cad754491fce19b1c31d2af7dc6a40a2248a77a541ccaf10d015",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:31.825+00:00",
+  "response_received_utc": "2026-11-27T22:27:40.029+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:31.825+00:00",
+  "latency_seconds": 8.204,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:31.825+00:00",
+    "received_utc": "2026-11-27T22:27:40.029+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.204,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文是两条并列指令（'Don't let anyone in' 和 'pay attention to people as they leave'），而译文将二者错误合并为‘离开时不要让任何人进入’，逻辑矛盾且丢失‘注意离场人员（尤其孩子手部）’的监控意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令结构错位：源文明确区分‘禁止入内’与‘离场观察’两个独立动作，译文却用时间状语‘离开时’强行捆绑，导致安全指令的优先级、时序和对象关系完全错乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘关注孩子的手’在中文安防语境中虽略显直白，但可理解为防范偷窃或走失的常见提示，未出现文化禁忌或不可接受表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离实际安防场景：源文明显出自场馆/活动入口管控指令（如博物馆、游乐园），需同时控制进出流；译文将‘as they leave’错误锚定为动作发生时间，忽略‘离场者’才是被观察对象，彻底瓦解上下文逻辑。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818452,
+   "id": "chatcmpl-1ad327b1-cb6d-9f5b-b2d4-84f76b43690a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 683,
+    "total_tokens": 994
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文是两条并列指令（'Don't let anyone in' 和 'pay attention to people as they leave'），而译文将二者错误合并为‘离开时不要让任何人进入’，逻辑矛盾且丢失‘注意离场人员（尤其孩子手部）’的监控意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令结构错位：源文明确区分‘禁止入内’与‘离场观察’两个独立动作，译文却用时间状语‘离开时’强行捆绑，导致安全指令的优先级、时序和对象关系完全错乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘关注孩子的手’在中文安防语境中虽略显直白，但可理解为防范偷窃或走失的常见提示，未出现文化禁忌或不可接受表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离实际安防场景：源文明显出自场馆/活动入口管控指令（如博物馆、游乐园），需同时控制进出流；译文将‘as they leave’错误锚定为动作发生时间，忽略‘离场者’才是被观察对象，彻底瓦解上下文逻辑。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文是两条并列指令（'Don't let anyone in' 和 'pay attention to people as they leave'），而译文将二者错误合并为‘离开时不要让任何人进入’，逻辑矛盾且丢失‘注意离场人员（尤其孩子手部）’的监控意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令结构错位：源文明确区分‘禁止入内’与‘离场观察’两个独立动作，译文却用时间状语‘离开时’强行捆绑，导致安全指令的优先级、时序和对象关系完全错乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘关注孩子的手’在中文安防语境中虽略显直白，但可理解为防范偷窃或走失的常见提示，未出现文化禁忌或不可接受表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离实际安防场景：源文明显出自场馆/活动入口管控指令（如博物馆、游乐园），需同时控制进出流；译文将‘as they leave’错误锚定为动作发生时间，忽略‘离场者’才是被观察对象，彻底瓦解上下文逻辑。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011684,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

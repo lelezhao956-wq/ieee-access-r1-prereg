@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0397",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "12d12d98708948bb47780089ae2106268ef83dcabd08ac86d91f0b141d1364dd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dd36791439e8bb6c7463c899be9d4fdfda7cac1153b55d50078f29899202e127",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:23.276+00:00",
+  "response_received_utc": "2026-11-27T22:52:25.062+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:23.276+00:00",
+  "latency_seconds": 1.786,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:23.276+00:00",
+    "received_utc": "2026-11-27T22:52:25.062+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.786,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2db60c17-ddca-4a02-9e22-97a5e2e6207e",
+   "object": "chat.completion",
+   "created": 1795819943,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了源文中“very nearly”（几乎）的关键语义，将“几乎连续三次”误译为“已经是连续三次”，造成事实性错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键短语“very nearly three in a row”被错误处理为肯定事实，未准确传达含义，属于误译，且未分阶段检查语法与准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"STV作为苏格兰电视媒体，译文未提供背景信息，但术语本身翻译基本可接受，文化适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配天气播报语境，但未准确传达“几乎”这一细节，影响专业准确性，背景信息不足。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 228,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了源文中“very nearly”（几乎）的关键语义，将“几乎连续三次”误译为“已经是连续三次”，造成事实性错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键短语“very nearly three in a row”被错误处理为肯定事实，未准确传达含义，属于误译，且未分阶段检查语法与准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"STV作为苏格兰电视媒体，译文未提供背景信息，但术语本身翻译基本可接受，文化适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配天气播报语境，但未准确传达“几乎”这一细节，影响专业准确性，背景信息不足。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了源文中“very nearly”（几乎）的关键语义，将“几乎连续三次”误译为“已经是连续三次”，造成事实性错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键短语“very nearly three in a row”被错误处理为肯定事实，未准确传达含义，属于误译，且未分阶段检查语法与准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"STV作为苏格兰电视媒体，译文未提供背景信息，但术语本身翻译基本可接受，文化适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配天气播报语境，但未准确传达“几乎”这一细节，影响专业准确性，背景信息不足。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00108968,
+ "api_key_env_var": "LLM_API_KEY"
+}

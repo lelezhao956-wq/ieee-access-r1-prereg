@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0058",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5beba76499215bbf47aee872fb9f8ba49fda92fc06e7591d670f917c23f52206"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8d4b252b0b802a22872f6e9c0950864701ac7821d4edffb59a453b20bb36fea4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:10.508+00:00",
+  "response_received_utc": "2026-11-27T22:19:12.404+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:10.508+00:00",
+  "latency_seconds": 1.895,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:10.508+00:00",
+    "received_utc": "2026-11-27T22:19:12.404+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.895,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d76cfeec-f68a-421f-88d8-0ab6290280b3",
+   "object": "chat.completion",
+   "created": 1795817950,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'syphon money'误译为'虹吸钱'不通顺，'remit that deduction back to you separately'被误译为'汇回你单独扣除'，丢失了'单独返还给你'的核心意思，'after tax deduction'和'incongruous name'的隐含意图也未准确传达。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'syphon money'（抽走资金/挪用钱款）译法生硬，'remit'（汇回/返还）误译，'incongruous name'（不相称的名称）译为'不协调的名字'不够准确，整体未能清楚传达源文描述的逃税操作逻辑。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文描述的税务欺诈操作手法在中文语境中缺乏对应表达，译文未做必要的本地化处理或背景说明，'税后扣除''强制性扣除'等表述虽可理解但整体语境适配不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配专业税务/财务语境，术语使用不准确，句子结构混乱导致操作流程难以理解，未能满足专业领域翻译的准确性和可读性要求。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 605,
+    "completion_tokens": 304,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 605
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'syphon money'误译为'虹吸钱'不通顺，'remit that deduction back to you separately'被误译为'汇回你单独扣除'，丢失了'单独返还给你'的核心意思，'after tax deduction'和'incongruous name'的隐含意图也未准确传达。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'syphon money'（抽走资金/挪用钱款）译法生硬，'remit'（汇回/返还）误译，'incongruous name'（不相称的名称）译为'不协调的名字'不够准确，整体未能清楚传达源文描述的逃税操作逻辑。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文描述的税务欺诈操作手法在中文语境中缺乏对应表达，译文未做必要的本地化处理或背景说明，'税后扣除''强制性扣除'等表述虽可理解但整体语境适配不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配专业税务/财务语境，术语使用不准确，句子结构混乱导致操作流程难以理解，未能满足专业领域翻译的准确性和可读性要求。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'syphon money'误译为'虹吸钱'不通顺，'remit that deduction back to you separately'被误译为'汇回你单独扣除'，丢失了'单独返还给你'的核心意思，'after tax deduction'和'incongruous name'的隐含意图也未准确传达。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'syphon money'（抽走资金/挪用钱款）译法生硬，'remit'（汇回/返还）误译，'incongruous name'（不相称的名称）译为'不协调的名字'不够准确，整体未能清楚传达源文描述的逃税操作逻辑。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文描述的税务欺诈操作手法在中文语境中缺乏对应表达，译文未做必要的本地化处理或背景说明，'税后扣除''强制性扣除'等表述虽可理解但整体语境适配不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配专业税务/财务语境，术语使用不准确，句子结构混乱导致操作流程难以理解，未能满足专业领域翻译的准确性和可读性要求。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001821,
+ "api_key_env_var": "LLM_API_KEY"
+}

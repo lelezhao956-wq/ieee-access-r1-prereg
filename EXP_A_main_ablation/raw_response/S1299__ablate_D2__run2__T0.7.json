@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1299",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "380d689c770c746e12cbf42006286192cd5c55978770333176cf782ccb7d65ee"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "93efb3eee33e23d174ab00b3807d09a66cad6e023458001df8890e3d23d11279",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:39:54.576+00:00",
+  "response_received_utc": "2026-11-27T22:39:56.872+00:00",
+  "first_request_sent_utc": "2026-11-27T22:39:54.576+00:00",
+  "latency_seconds": 2.296,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:39:54.576+00:00",
+    "received_utc": "2026-11-27T22:39:56.872+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.296,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "13de1b71-4346-4fb4-9d3d-c01fc54126ea",
+   "object": "chat.completion",
+   "created": 1795819194,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要语义，但“入口”译为“The mouth”稍显生硬，且“浓醇”仅以“rich”对应，略有信息简化，不过整体无重大遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在指令中明确定义，但根据上下文推测可能涉及任务适配性；译文基本符合品酒笔记的文体，但“The mouth”的表述不够专业，影响任务完成度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将“入口”处理为“The mouth”，虽非目标文化惯用表达，但未造成文化冲突；整体符合英语品酒描述习惯，跨文化适应较好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配品酒笔记的专业语境，术语使用基本准确，但“The mouth”不如“On the palate”专业，且未补充背景信息，略有不足。\"\n  },\n  \"overall_score\": 3.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 274,
+    "total_tokens": 823,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 549
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要语义，但“入口”译为“The mouth”稍显生硬，且“浓醇”仅以“rich”对应，略有信息简化，不过整体无重大遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在指令中明确定义，但根据上下文推测可能涉及任务适配性；译文基本符合品酒笔记的文体，但“The mouth”的表述不够专业，影响任务完成度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将“入口”处理为“The mouth”，虽非目标文化惯用表达，但未造成文化冲突；整体符合英语品酒描述习惯，跨文化适应较好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配品酒笔记的专业语境，术语使用基本准确，但“The mouth”不如“On the palate”专业，且未补充背景信息，略有不足。\"\n  },\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要语义，但“入口”译为“The mouth”稍显生硬，且“浓醇”仅以“rich”对应，略有信息简化，不过整体无重大遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在指令中明确定义，但根据上下文推测可能涉及任务适配性；译文基本符合品酒笔记的文体，但“The mouth”的表述不够专业，影响任务完成度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将“入口”处理为“The mouth”，虽非目标文化惯用表达，但未造成文化冲突；整体符合英语品酒描述习惯，跨文化适应较好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配品酒笔记的专业语境，术语使用基本准确，但“The mouth”不如“On the palate”专业，且未补充背景信息，略有不足。\"\n  },\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001645,
+ "api_key_env_var": "LLM_API_KEY"
+}

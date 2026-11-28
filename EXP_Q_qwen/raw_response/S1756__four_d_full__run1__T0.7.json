@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1756",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "de94b590168206aa0f5db3e926cd93b6d1bd12050ec875b3f984e54432f695e2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5d66fab3c03d0be06f47aebfaacedc814625c7e5148fd5ed17151c1db08043b8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:40.735+00:00",
+  "response_received_utc": "2026-11-27T22:17:49.954+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:40.735+00:00",
+  "latency_seconds": 9.22,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:40.735+00:00",
+    "received_utc": "2026-11-27T22:17:49.954+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.22,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了无奈语气和请求动作，但‘没有办法啦’的口语化感叹与委婉无奈感弱化为生硬的‘No way!’，且‘ask about that restaurant’语义模糊（是问地址？营业时间？还是代为预约？），未准确对应‘帮我问下’这一明确委托动作。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘没有办法啦’译为‘No way!’属意译合理但情感粒度失准；‘帮我问下’译为‘Help me ask’语法正确但动词搭配不地道（应为‘ask them’或‘check with them’）；段落结构简洁无误，但语法上缺失宾语导致语义锚定松散。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘No way!’在英语中多表强烈否定或惊讶，易误解为拒绝而非无奈让步，未适配中文原句中含蓄妥协的社交语用功能；目标文化更自然的表达应为‘I’m stuck!’或‘I can’t figure it out!’，当前译法未做文化适应性调整。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语场景，风格符合非正式跨文化沟通需求，虽未显式补全语境（如餐厅名称、询问目的），但在轻量任务背景下可接受，整体语境锚定清晰。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817861,
+   "id": "chatcmpl-19420bd2-2dc3-9f6c-8307-2c5bb68d7bee",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 696,
+    "total_tokens": 1052
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了无奈语气和请求动作，但‘没有办法啦’的口语化感叹与委婉无奈感弱化为生硬的‘No way!’，且‘ask about that restaurant’语义模糊（是问地址？营业时间？还是代为预约？），未准确对应‘帮我问下’这一明确委托动作。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘没有办法啦’译为‘No way!’属意译合理但情感粒度失准；‘帮我问下’译为‘Help me ask’语法正确但动词搭配不地道（应为‘ask them’或‘check with them’）；段落结构简洁无误，但语法上缺失宾语导致语义锚定松散。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘No way!’在英语中多表强烈否定或惊讶，易误解为拒绝而非无奈让步，未适配中文原句中含蓄妥协的社交语用功能；目标文化更自然的表达应为‘I’m stuck!’或‘I can’t figure it out!’，当前译法未做文化适应性调整。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语场景，风格符合非正式跨文化沟通需求，虽未显式补全语境（如餐厅名称、询问目的），但在轻量任务背景下可接受，整体语境锚定清晰。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了无奈语气和请求动作，但‘没有办法啦’的口语化感叹与委婉无奈感弱化为生硬的‘No way!’，且‘ask about that restaurant’语义模糊（是问地址？营业时间？还是代为预约？），未准确对应‘帮我问下’这一明确委托动作。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘没有办法啦’译为‘No way!’属意译合理但情感粒度失准；‘帮我问下’译为‘Help me ask’语法正确但动词搭配不地道（应为‘ask them’或‘check with them’）；段落结构简洁无误，但语法上缺失宾语导致语义锚定松散。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘No way!’在英语中多表强烈否定或惊讶，易误解为拒绝而非无奈让步，未适配中文原句中含蓄妥协的社交语用功能；目标文化更自然的表达应为‘I’m stuck!’或‘I can’t figure it out!’，当前译法未做文化适应性调整。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语场景，风格符合非正式跨文化沟通需求，虽未显式补全语境（如餐厅名称、询问目的），但在轻量任务背景下可接受，整体语境锚定清晰。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012688,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0672",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c796e9b7434357bf8004d56d5cc2f87d9cffe9bff55dbcec1b0734657df752ff"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "de29a0d8c330dfa6f16af5d8250af712de6dfc382096d58c2b4db17d82ec9c01",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:23.184+00:00",
+  "response_received_utc": "2026-11-27T21:52:25.197+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:23.184+00:00",
+  "latency_seconds": 2.012,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:23.184+00:00",
+    "received_utc": "2026-11-27T21:52:25.197+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.012,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "12aa8713-9fff-4e92-91eb-98eb966eff55",
+   "object": "chat.completion",
+   "created": 1795816343,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“您收到我们的订单”误译为“您收到我们的订单”，方向完全颠倒，源文意为“您收到来自我们的订单”，即您从我们这里收到订单，而非我们收到您的订单。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语“have your order from us”被误译为“收到我们的订单”，导致核心含义错误，且“since”因果逻辑虽保留但语义完全偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语，表达符合中文规范，但语义错误导致跨文化传递失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在订单语境中方向性错误，可能造成业务理解歧义，未准确适配专业场景。\"},\n  \"overall_score\": 1.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 629,
+    "completion_tokens": 211,
+    "total_tokens": 840,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 245
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“您收到我们的订单”误译为“您收到我们的订单”，方向完全颠倒，源文意为“您收到来自我们的订单”，即您从我们这里收到订单，而非我们收到您的订单。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语“have your order from us”被误译为“收到我们的订单”，导致核心含义错误，且“since”因果逻辑虽保留但语义完全偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语，表达符合中文规范，但语义错误导致跨文化传递失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在订单语境中方向性错误，可能造成业务理解歧义，未准确适配专业场景。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“您收到我们的订单”误译为“您收到我们的订单”，方向完全颠倒，源文意为“您收到来自我们的订单”，即您从我们这里收到订单，而非我们收到您的订单。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语“have your order from us”被误译为“收到我们的订单”，导致核心含义错误，且“since”因果逻辑虽保留但语义完全偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语，表达符合中文规范，但语义错误导致跨文化传递失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在订单语境中方向性错误，可能造成业务理解歧义，未准确适配专业场景。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00109668,
+ "api_key_env_var": "LLM_API_KEY"
+}

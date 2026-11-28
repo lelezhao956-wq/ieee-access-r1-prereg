@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1553",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0536f09c6d4e734d90cfb31ebc3211cf323d0d3e3010c7290c2dc5aa89200f55"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d0529397465ea6ad1830a4e41ae41595fc9d084dd5c944c5359990259af67215",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:01.305+00:00",
+  "response_received_utc": "2026-11-27T21:44:11.693+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:01.305+00:00",
+  "latency_seconds": 10.388,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:01.305+00:00",
+    "received_utc": "2026-11-27T21:44:11.693+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.388,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘寻拐行动’错误译为‘kidnapping operation’（绑架行动），完全颠倒主语立场——原文指警方/社会力量寻找被拐儿童的行动，而非犯罪分子实施绑架；‘难度增加一分’直译为‘increase by one point’生硬且不自然，应为‘increases accordingly’或‘grows significantly’等更符合英语表达习惯的表述。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的因果逻辑链条（耽搁→远离→难度增加），但关键主语错位导致推理前提失真；‘a step further away’虽具形象性，却弱化了时间推移带来的累积性风险，未准确传递‘多耽搁一分钟’所强调的紧迫性与线性恶化关系。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘寻拐行动’承载强烈社会共情与执法正义语境，而‘kidnapping operation’在英语中专指犯罪行为，触发完全相反的道德判断和法律联想，造成严重文化误读；缺乏对‘孩子—家长’关系中中文特有的伦理重量（如孝亲、监护责任）及打拐行动背后的国家治理叙事（如‘团圆行动’）的映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离公安执法语境和公益传播场景，未能锚定于中国打拐专项行动的真实背景（如全国公安机关‘夏季治安打击整治行动’中的寻亲模块），用词与官方话语体系（e.g., ‘anti-child trafficking efforts’, ‘missing child search operation’）严重脱节，导致专业可信度归零。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815842,
+   "id": "chatcmpl-d5681d2c-a400-92b6-b856-79cd4c9166d2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 408,
+    "prompt_tokens": 709,
+    "total_tokens": 1117
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘寻拐行动’错误译为‘kidnapping operation’（绑架行动），完全颠倒主语立场——原文指警方/社会力量寻找被拐儿童的行动，而非犯罪分子实施绑架；‘难度增加一分’直译为‘increase by one point’生硬且不自然，应为‘increases accordingly’或‘grows significantly’等更符合英语表达习惯的表述。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的因果逻辑链条（耽搁→远离→难度增加），但关键主语错位导致推理前提失真；‘a step further away’虽具形象性，却弱化了时间推移带来的累积性风险，未准确传递‘多耽搁一分钟’所强调的紧迫性与线性恶化关系。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘寻拐行动’承载强烈社会共情与执法正义语境，而‘kidnapping operation’在英语中专指犯罪行为，触发完全相反的道德判断和法律联想，造成严重文化误读；缺乏对‘孩子—家长’关系中中文特有的伦理重量（如孝亲、监护责任）及打拐行动背后的国家治理叙事（如‘团圆行动’）的映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离公安执法语境和公益传播场景，未能锚定于中国打拐专项行动的真实背景（如全国公安机关‘夏季治安打击整治行动’中的寻亲模块），用词与官方话语体系（e.g., ‘anti-child trafficking efforts’, ‘missing child search operation’）严重脱节，导致专业可信度归零。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘寻拐行动’错误译为‘kidnapping operation’（绑架行动），完全颠倒主语立场——原文指警方/社会力量寻找被拐儿童的行动，而非犯罪分子实施绑架；‘难度增加一分’直译为‘increase by one point’生硬且不自然，应为‘increases accordingly’或‘grows significantly’等更符合英语表达习惯的表述。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的因果逻辑链条（耽搁→远离→难度增加），但关键主语错位导致推理前提失真；‘a step further away’虽具形象性，却弱化了时间推移带来的累积性风险，未准确传递‘多耽搁一分钟’所强调的紧迫性与线性恶化关系。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘寻拐行动’承载强烈社会共情与执法正义语境，而‘kidnapping operation’在英语中专指犯罪行为，触发完全相反的道德判断和法律联想，造成严重文化误读；缺乏对‘孩子—家长’关系中中文特有的伦理重量（如孝亲、监护责任）及打拐行动背后的国家治理叙事（如‘团圆行动’）的映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离公安执法语境和公益传播场景，未能锚定于中国打拐专项行动的真实背景（如全国公安机关‘夏季治安打击整治行动’中的寻亲模块），用词与官方话语体系（e.g., ‘anti-child trafficking efforts’, ‘missing child search operation’）严重脱节，导致专业可信度归零。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013832,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

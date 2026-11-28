@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0071",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "aabd1f4892c03c200cad9ecc5064866e09ca85566d1aefced0a4c7d1b6c94b61"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b53729bcfb4d3cc32ff07df4ecdbbdf2eba8eeef24d99609ff6435b4af8cc701",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:13.074+00:00",
+  "response_received_utc": "2026-11-27T22:24:15.602+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:13.074+00:00",
+  "latency_seconds": 2.528,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:13.074+00:00",
+    "received_utc": "2026-11-27T22:24:15.602+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.528,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "338917b0-c200-4f53-b476-87f1e1a7611b",
+   "object": "chat.completion",
+   "created": 1795818253,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处关键误译：'fused with'（与……熔合/连在一起）被误译为'熔断'，'go down'（停机/瘫痪）被误译为'下降'，'loss'（信号丢失）译为'丢失'尚可，但'测试比赛'对Test match（板球对抗赛）处理失准，导致因果链和语义严重偏差。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体按评估约束逐项处理，但未在JSON中体现分维度理由的充分展开，且'prompt_routing'命名与内容对应关系不明确。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Test match'是板球特定赛制，译文'测试比赛'未做文化/体育背景映射，DRS（Decision Review System）未加说明，目标读者难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"体育转播与电力系统专业语境处理不足，'熔断'与'下降'不符合电力/广播领域表达，术语一致性差，未提供必要背景信息。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 277,
+    "total_tokens": 878,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 217
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处关键误译：'fused with'（与……熔合/连在一起）被误译为'熔断'，'go down'（停机/瘫痪）被误译为'下降'，'loss'（信号丢失）译为'丢失'尚可，但'测试比赛'对Test match（板球对抗赛）处理失准，导致因果链和语义严重偏差。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体按评估约束逐项处理，但未在JSON中体现分维度理由的充分展开，且'prompt_routing'命名与内容对应关系不明确。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Test match'是板球特定赛制，译文'测试比赛'未做文化/体育背景映射，DRS（Decision Review System）未加说明，目标读者难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"体育转播与电力系统专业语境处理不足，'熔断'与'下降'不符合电力/广播领域表达，术语一致性差，未提供必要背景信息。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处关键误译：'fused with'（与……熔合/连在一起）被误译为'熔断'，'go down'（停机/瘫痪）被误译为'下降'，'loss'（信号丢失）译为'丢失'尚可，但'测试比赛'对Test match（板球对抗赛）处理失准，导致因果链和语义严重偏差。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体按评估约束逐项处理，但未在JSON中体现分维度理由的充分展开，且'prompt_routing'命名与内容对应关系不明确。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Test match'是板球特定赛制，译文'测试比赛'未做文化/体育背景映射，DRS（Decision Review System）未加说明，目标读者难以理解。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"体育转播与电力系统专业语境处理不足，'熔断'与'下降'不符合电力/广播领域表达，术语一致性差，未提供必要背景信息。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00133268,
+ "api_key_env_var": "LLM_API_KEY"
+}

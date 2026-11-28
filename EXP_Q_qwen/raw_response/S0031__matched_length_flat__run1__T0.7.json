@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0031",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c9a8914b244a3545eb19277f46d542425706173990f77c0462d9a5b0dc1182ed"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6f18f75ed09fa4c1497d416dacbab2a1d1b9082b00b6466cb4a2af2dedcfc6e3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:09.276+00:00",
+  "response_received_utc": "2026-11-27T21:33:20.568+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:09.276+00:00",
+  "latency_seconds": 11.292,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:09.276+00:00",
+    "received_utc": "2026-11-27T21:33:20.568+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.292,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'all-action display'误译为‘全能表现’（应为‘全场积极拼抢/攻防俱佳的表现’），‘capped by a captivating try’直译为‘被一次迷人的尝试所封盖’完全失实（‘capped’指‘以……作精彩收尾’，‘captivating try’应译‘精彩达阵’）；‘showed his class’错译为‘展示他的班级’（实为‘展现实力/水准’）；‘one-way traffic’译作‘单向交通’未作体育语境适配（应为‘压倒性优势/一边倒局面’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业体育报道的表达惯例和术语规范，关键动词（capped, showed, finish）和名词（try, class, traffic）均未按目标语境正确路由，导致信息传递失效，提示意图严重偏离\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未完成 rugby 专有文化概念的本地化转换：‘try’未译为中文通用术语‘达阵’，‘showed his class’未映射到中文体育话语中‘尽显名将风范/实力碾压’等惯用表达，‘one-way traffic’未转化为符合中文读者认知的比喻（如‘完全掌控节奏’或‘压倒性攻势’）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离橄榄球比赛语境，将技术性描述（半场换人、达阵、43分钟得分）与错误字面义强行组合，未能锚定于真实赛事逻辑（如‘finish in the 43rd minute’指‘第43分钟完成达阵’，非模糊的‘展示班级’），导致事件因果链断裂\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815190,
+   "id": "chatcmpl-30069269-dc2f-9765-a0d1-421282afe711",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 449,
+    "prompt_tokens": 764,
+    "total_tokens": 1213
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'all-action display'误译为‘全能表现’（应为‘全场积极拼抢/攻防俱佳的表现’），‘capped by a captivating try’直译为‘被一次迷人的尝试所封盖’完全失实（‘capped’指‘以……作精彩收尾’，‘captivating try’应译‘精彩达阵’）；‘showed his class’错译为‘展示他的班级’（实为‘展现实力/水准’）；‘one-way traffic’译作‘单向交通’未作体育语境适配（应为‘压倒性优势/一边倒局面’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业体育报道的表达惯例和术语规范，关键动词（capped, showed, finish）和名词（try, class, traffic）均未按目标语境正确路由，导致信息传递失效，提示意图严重偏离\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未完成 rugby 专有文化概念的本地化转换：‘try’未译为中文通用术语‘达阵’，‘showed his class’未映射到中文体育话语中‘尽显名将风范/实力碾压’等惯用表达，‘one-way traffic’未转化为符合中文读者认知的比喻（如‘完全掌控节奏’或‘压倒性攻势’）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离橄榄球比赛语境，将技术性描述（半场换人、达阵、43分钟得分）与错误字面义强行组合，未能锚定于真实赛事逻辑（如‘finish in the 43rd minute’指‘第43分钟完成达阵’，非模糊的‘展示班级’），导致事件因果链断裂\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'all-action display'误译为‘全能表现’（应为‘全场积极拼抢/攻防俱佳的表现’），‘capped by a captivating try’直译为‘被一次迷人的尝试所封盖’完全失实（‘capped’指‘以……作精彩收尾’，‘captivating try’应译‘精彩达阵’）；‘showed his class’错译为‘展示他的班级’（实为‘展现实力/水准’）；‘one-way traffic’译作‘单向交通’未作体育语境适配（应为‘压倒性优势/一边倒局面’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业体育报道的表达惯例和术语规范，关键动词（capped, showed, finish）和名词（try, class, traffic）均未按目标语境正确路由，导致信息传递失效，提示意图严重偏离\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未完成 rugby 专有文化概念的本地化转换：‘try’未译为中文通用术语‘达阵’，‘showed his class’未映射到中文体育话语中‘尽显名将风范/实力碾压’等惯用表达，‘one-way traffic’未转化为符合中文读者认知的比喻（如‘完全掌控节奏’或‘压倒性攻势’）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离橄榄球比赛语境，将技术性描述（半场换人、达阵、43分钟得分）与错误字面义强行组合，未能锚定于真实赛事逻辑（如‘finish in the 43rd minute’指‘第43分钟完成达阵’，非模糊的‘展示班级’），导致事件因果链断裂\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015092,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

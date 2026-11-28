@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0608",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c62c0109704bb1d6711050df1a4fed0ff6f2538d9f8d4807b2b8da894f28800"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a4e7e91ff379bf089b045571cb0d1470bc574901349720c33309bf62fd57571a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:14.323+00:00",
+  "response_received_utc": "2026-11-27T21:41:23.321+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:14.323+00:00",
+  "latency_seconds": 8.998,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:14.323+00:00",
+    "received_utc": "2026-11-27T21:41:23.321+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.998,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Solitaire'被错译为'纸牌'（应为'单颗宝石'），'Wedding Bands'误译为'婚礼乐队'（应为'结婚对戒'），'Loose Diamond Solitaire'结构理解错误导致语义混乱；'many gift items'泛化过度，未体现珠宝礼品的专业属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当，语法层面'松散的钻石纸牌'等短语违背中文名词修饰逻辑，准确性全面崩塌，段落结构虽保留并列形式但语义链条断裂，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'Solitaire'作为珠宝行业专有文化概念（单钻镶嵌）被直译为扑克牌，完全无视中西方珠宝文化中'solitaire ring'的固定指代；'Wedding Bands'未按中国婚俗习惯译为'对戒'或'婚戒'，暴露文化映射彻底失效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏珠宝行业专业语境意识：'Custom Made'应译为'定制'而非笼统'专门定制'，'Loose Diamond'是标准术语'裸钻'，译为'松散的钻石'暴露领域知识缺失，且未适配中文珠宝消费市场的语言规范。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815675,
+   "id": "chatcmpl-782d17cc-4710-9ffd-ba1f-2fa9ffa746ec",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 748,
+    "total_tokens": 1093
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Solitaire'被错译为'纸牌'（应为'单颗宝石'），'Wedding Bands'误译为'婚礼乐队'（应为'结婚对戒'），'Loose Diamond Solitaire'结构理解错误导致语义混乱；'many gift items'泛化过度，未体现珠宝礼品的专业属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当，语法层面'松散的钻石纸牌'等短语违背中文名词修饰逻辑，准确性全面崩塌，段落结构虽保留并列形式但语义链条断裂，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'Solitaire'作为珠宝行业专有文化概念（单钻镶嵌）被直译为扑克牌，完全无视中西方珠宝文化中'solitaire ring'的固定指代；'Wedding Bands'未按中国婚俗习惯译为'对戒'或'婚戒'，暴露文化映射彻底失效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏珠宝行业专业语境意识：'Custom Made'应译为'定制'而非笼统'专门定制'，'Loose Diamond'是标准术语'裸钻'，译为'松散的钻石'暴露领域知识缺失，且未适配中文珠宝消费市场的语言规范。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Solitaire'被错译为'纸牌'（应为'单颗宝石'），'Wedding Bands'误译为'婚礼乐队'（应为'结婚对戒'），'Loose Diamond Solitaire'结构理解错误导致语义混乱；'many gift items'泛化过度，未体现珠宝礼品的专业属性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当，语法层面'松散的钻石纸牌'等短语违背中文名词修饰逻辑，准确性全面崩塌，段落结构虽保留并列形式但语义链条断裂，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'Solitaire'作为珠宝行业专有文化概念（单钻镶嵌）被直译为扑克牌，完全无视中西方珠宝文化中'solitaire ring'的固定指代；'Wedding Bands'未按中国婚俗习惯译为'对戒'或'婚戒'，暴露文化映射彻底失效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏珠宝行业专业语境意识：'Custom Made'应译为'定制'而非笼统'专门定制'，'Loose Diamond'是标准术语'裸钻'，译为'松散的钻石'暴露领域知识缺失，且未适配中文珠宝消费市场的语言规范。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012884,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

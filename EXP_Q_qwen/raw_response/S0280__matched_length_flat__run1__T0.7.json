@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0280",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "586d833a5547f0da8874781a2b1abfa1823babf0c0f7cf94255c8eba98b7c52b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f1f864bdb186e2ff38c578aa7f219d74502a8dd476d5e9fa73c9ca7e8da8f307",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:49.363+00:00",
+  "response_received_utc": "2026-11-27T22:01:58.409+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:49.363+00:00",
+  "latency_seconds": 9.046,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:49.363+00:00",
+    "received_utc": "2026-11-27T22:01:58.409+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.046,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘It was part of a chain’的核心语义，‘那是锁链的一部分’完整对应原句的主谓结构、指代关系和部分-整体逻辑，无增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的语法结构与信息焦点，未引入额外提示、解释或引导性成分，忠实实现指令式翻译目标。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘chain’译为‘锁链’在中文中通常带有物理束缚或负面隐喻色彩，而英文原文中‘a chain’在不同语境下可指商业连锁（如restaurant chain）、工业链条或抽象关联链；此处虽无上下文，但‘锁链’略窄化语义可能性，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文缺乏上下文（如前文是否提及商业机构、机械系统或比喻用法），译文‘锁链’默认采用最常见具象义，可能与真实语境错位；若原文实际指‘连锁店’（如‘part of a restaurant chain’），则译文产生严重语用偏差。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816910,
+   "id": "chatcmpl-90e53f56-12c8-9b38-a6dd-4b67223476da",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 661,
+    "total_tokens": 970
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘It was part of a chain’的核心语义，‘那是锁链的一部分’完整对应原句的主谓结构、指代关系和部分-整体逻辑，无增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的语法结构与信息焦点，未引入额外提示、解释或引导性成分，忠实实现指令式翻译目标。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘chain’译为‘锁链’在中文中通常带有物理束缚或负面隐喻色彩，而英文原文中‘a chain’在不同语境下可指商业连锁（如restaurant chain）、工业链条或抽象关联链；此处虽无上下文，但‘锁链’略窄化语义可能性，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文缺乏上下文（如前文是否提及商业机构、机械系统或比喻用法），译文‘锁链’默认采用最常见具象义，可能与真实语境错位；若原文实际指‘连锁店’（如‘part of a restaurant chain’），则译文产生严重语用偏差。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘It was part of a chain’的核心语义，‘那是锁链的一部分’完整对应原句的主谓结构、指代关系和部分-整体逻辑，无增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的语法结构与信息焦点，未引入额外提示、解释或引导性成分，忠实实现指令式翻译目标。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘chain’译为‘锁链’在中文中通常带有物理束缚或负面隐喻色彩，而英文原文中‘a chain’在不同语境下可指商业连锁（如restaurant chain）、工业链条或抽象关联链；此处虽无上下文，但‘锁链’略窄化语义可能性，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文缺乏上下文（如前文是否提及商业机构、机械系统或比喻用法），译文‘锁链’默认采用最常见具象义，可能与真实语境错位；若原文实际指‘连锁店’（如‘part of a restaurant chain’），则译文产生严重语用偏差。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

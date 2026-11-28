@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1705",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4918d42acd399f28ca1281419d17980355fde791db0f5329ef2be2d76680685f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "48b08fc8600552165c78883e420a39a401f67e5e554d248d8492bec222091cb1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:20.820+00:00",
+  "response_received_utc": "2026-11-27T22:22:28.993+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:20.820+00:00",
+  "latency_seconds": 8.173,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:20.820+00:00",
+    "received_utc": "2026-11-27T22:22:28.993+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.173,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：‘先豁免’对应‘waive it first’，‘调查完再收取月费’对应‘charge my monthly fee after your investigation’，疑问语气‘这样行吗？’自然转化为‘Is this OK?’，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留源文的请求意图、时间逻辑（先后顺序）和协商语气，句式结构清晰映射原文信息流，未发生焦点偏移或指令性误转。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘waive’在英语商务语境中是标准术语，但中文‘豁免’隐含正式政策依据，而‘Is this OK?’略显口语化；更地道的专业表达可能是‘Would that be acceptable?’或‘Could we arrange this?’，故轻微文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定服务场景（如电信/订阅类业务）、权力关系（用户向机构提出协商请求）及临时性安排语境，代词‘your investigation’明确指向对方机构行为，符合真实客服对话逻辑。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818141,
+   "id": "chatcmpl-12765de4-7e76-9a67-bef1-4afed9124dba",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 688,
+    "total_tokens": 996
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：‘先豁免’对应‘waive it first’，‘调查完再收取月费’对应‘charge my monthly fee after your investigation’，疑问语气‘这样行吗？’自然转化为‘Is this OK?’，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留源文的请求意图、时间逻辑（先后顺序）和协商语气，句式结构清晰映射原文信息流，未发生焦点偏移或指令性误转。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘waive’在英语商务语境中是标准术语，但中文‘豁免’隐含正式政策依据，而‘Is this OK?’略显口语化；更地道的专业表达可能是‘Would that be acceptable?’或‘Could we arrange this?’，故轻微文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定服务场景（如电信/订阅类业务）、权力关系（用户向机构提出协商请求）及临时性安排语境，代词‘your investigation’明确指向对方机构行为，符合真实客服对话逻辑。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的全部语义：‘先豁免’对应‘waive it first’，‘调查完再收取月费’对应‘charge my monthly fee after your investigation’，疑问语气‘这样行吗？’自然转化为‘Is this OK?’，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留源文的请求意图、时间逻辑（先后顺序）和协商语气，句式结构清晰映射原文信息流，未发生焦点偏移或指令性误转。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘waive’在英语商务语境中是标准术语，但中文‘豁免’隐含正式政策依据，而‘Is this OK?’略显口语化；更地道的专业表达可能是‘Would that be acceptable?’或‘Could we arrange this?’，故轻微文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定服务场景（如电信/订阅类业务）、权力关系（用户向机构提出协商请求）及临时性安排语境，代词‘your investigation’明确指向对方机构行为，符合真实客服对话逻辑。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011664,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

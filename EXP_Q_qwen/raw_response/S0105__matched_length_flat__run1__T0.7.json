@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0105",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f657bea4f0b844edcc47225a10bc347eeda109fa62375757e34135af9f0cfe99"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "656ad5d793f162052209445b8702bdd3621e850bf0f29541a2f641c1c9ec4098",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:12.803+00:00",
+  "response_received_utc": "2026-11-27T21:45:22.427+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:12.803+00:00",
+  "latency_seconds": 9.624,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:12.803+00:00",
+    "received_utc": "2026-11-27T21:45:22.427+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.624,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文精准传达了源文所有语义要素：时间（周五早上、bug披露后的12小时内）、核心断言（‘fully weaponised’）、定义性解释（犯罪分子已开发并分发利用工具），无增删、无曲解、无逻辑偏移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和焦点分布，主谓宾关系清晰，引述动词‘said’对应‘他在…说’，修饰成分位置合理，因果逻辑（‘meaning’引导的解释从句）通过‘这意味着’自然衔接，符合中文表达惯性与指令意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘weaponised’译为‘武器化’是网络安全领域通用术语，中文读者可准确理解其隐喻义（即被恶意利用）；‘malefactors’译为‘犯罪分子’虽略偏正式/法律化（相较‘攻击者’或‘黑客’更常见），但语义覆盖充分且无文化冒犯或误解风险，属可接受的中性适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全锚定在网络安全事件语境中，‘bug’‘exploit’‘tools’等术语译法一致且专业（‘漏洞’‘利用’‘工具’虽未显式出现，但‘该bug’‘利用它的工具’已清晰承袭上下文认知，无需额外背景即可理解事件紧迫性与技术性质。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815913,
+   "id": "chatcmpl-673751c8-4196-9f95-b271-a4e967979b76",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 371,
+    "prompt_tokens": 726,
+    "total_tokens": 1097
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文精准传达了源文所有语义要素：时间（周五早上、bug披露后的12小时内）、核心断言（‘fully weaponised’）、定义性解释（犯罪分子已开发并分发利用工具），无增删、无曲解、无逻辑偏移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和焦点分布，主谓宾关系清晰，引述动词‘said’对应‘他在…说’，修饰成分位置合理，因果逻辑（‘meaning’引导的解释从句）通过‘这意味着’自然衔接，符合中文表达惯性与指令意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘weaponised’译为‘武器化’是网络安全领域通用术语，中文读者可准确理解其隐喻义（即被恶意利用）；‘malefactors’译为‘犯罪分子’虽略偏正式/法律化（相较‘攻击者’或‘黑客’更常见），但语义覆盖充分且无文化冒犯或误解风险，属可接受的中性适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全锚定在网络安全事件语境中，‘bug’‘exploit’‘tools’等术语译法一致且专业（‘漏洞’‘利用’‘工具’虽未显式出现，但‘该bug’‘利用它的工具’已清晰承袭上下文认知，无需额外背景即可理解事件紧迫性与技术性质。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文精准传达了源文所有语义要素：时间（周五早上、bug披露后的12小时内）、核心断言（‘fully weaponised’）、定义性解释（犯罪分子已开发并分发利用工具），无增删、无曲解、无逻辑偏移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和焦点分布，主谓宾关系清晰，引述动词‘said’对应‘他在…说’，修饰成分位置合理，因果逻辑（‘meaning’引导的解释从句）通过‘这意味着’自然衔接，符合中文表达惯性与指令意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘weaponised’译为‘武器化’是网络安全领域通用术语，中文读者可准确理解其隐喻义（即被恶意利用）；‘malefactors’译为‘犯罪分子’虽略偏正式/法律化（相较‘攻击者’或‘黑客’更常见），但语义覆盖充分且无文化冒犯或误解风险，属可接受的中性适配。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全锚定在网络安全事件语境中，‘bug’‘exploit’‘tools’等术语译法一致且专业（‘漏洞’‘利用’‘工具’虽未显式出现，但‘该bug’‘利用它的工具’已清晰承袭上下文认知，无需额外背景即可理解事件紧迫性与技术性质。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013228,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1028",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7ffff6af924e131acc5bae7d6f27edb9f12f14a7a2160d45a992cd4981ab528d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5b344158e6fd1dcf9f2c7f6cc7940a861cd5300192b0ca4aced491d8604c9e1f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:49.536+00:00",
+  "response_received_utc": "2026-11-27T22:02:52.124+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:49.536+00:00",
+  "latency_seconds": 2.588,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:49.536+00:00",
+    "received_utc": "2026-11-27T22:02:52.124+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.588,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d03fa6c7-2f81-4f6a-a7ff-444f2e13ba28",
+   "object": "chat.completion",
+   "created": 1795816969,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重误译和语义丢失，如'好生养'误译为'good health'，'床上种草莓'误译为'what kind of bed to grow strawberries'，'要不要插'误译为'do you want to insert'，且'变本加厉'的将来时态处理不当，整体未能准确传达源文的羞辱性隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'好生养''种草莓''插'等翻译完全不恰当，译文结构虽大致对应但语义准确性差，语法上'what kind of bed to grow strawberries'造成歧义，反馈显示误译和语义丢失是主要问题。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未能适配目标文化，'种草莓'等文化隐喻被直译导致完全无法理解，'好生养'的生育能力含义丢失，整体不符合英语表达习惯，造成文化误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络骚扰的语境，专业术语如'种草莓'处理不当，目标语言风格生硬，未提供足够背景信息帮助读者理解源文的羞辱性细节，前后一致性差。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 307,
+    "total_tokens": 974,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重误译和语义丢失，如'好生养'误译为'good health'，'床上种草莓'误译为'what kind of bed to grow strawberries'，'要不要插'误译为'do you want to insert'，且'变本加厉'的将来时态处理不当，整体未能准确传达源文的羞辱性隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'好生养''种草莓''插'等翻译完全不恰当，译文结构虽大致对应但语义准确性差，语法上'what kind of bed to grow strawberries'造成歧义，反馈显示误译和语义丢失是主要问题。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未能适配目标文化，'种草莓'等文化隐喻被直译导致完全无法理解，'好生养'的生育能力含义丢失，整体不符合英语表达习惯，造成文化误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络骚扰的语境，专业术语如'种草莓'处理不当，目标语言风格生硬，未提供足够背景信息帮助读者理解源文的羞辱性细节，前后一致性差。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重误译和语义丢失，如'好生养'误译为'good health'，'床上种草莓'误译为'what kind of bed to grow strawberries'，'要不要插'误译为'do you want to insert'，且'变本加厉'的将来时态处理不当，整体未能准确传达源文的羞辱性隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'好生养''种草莓''插'等翻译完全不恰当，译文结构虽大致对应但语义准确性差，语法上'what kind of bed to grow strawberries'造成歧义，反馈显示误译和语义丢失是主要问题。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未能适配目标文化，'种草莓'等文化隐喻被直译导致完全无法理解，'好生养'的生育能力含义丢失，整体不符合英语表达习惯，造成文化误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络骚扰的语境，专业术语如'种草莓'处理不当，目标语言风格生硬，未提供足够背景信息帮助读者理解源文的羞辱性细节，前后一致性差。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00139324,
+ "api_key_env_var": "LLM_API_KEY"
+}

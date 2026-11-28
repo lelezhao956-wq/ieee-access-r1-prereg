@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1357",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bd6473b323ed13855209bd185a13c0582a976d47d662e8bce9dd639eb456bccd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "39ee7cc258e8591c65e47ecfef66e2d798018921b5a1ec96d88fd27c8ca1d3c7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:45.617+00:00",
+  "response_received_utc": "2026-11-27T21:45:55.180+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:45.617+00:00",
+  "latency_seconds": 9.563,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:45.617+00:00",
+    "received_utc": "2026-11-27T21:45:55.180+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.563,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏源文中的占位符'#NAME#'（应为说话人姓名或称谓），且'跟你们的staff说明了'被泛化为'and told them'，丢失了'向…说明'这一带方向性、对象明确性的语义；'staff'单复数及指代模糊，未体现中文'你们的staff'所暗示的机构归属与正式沟通语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#NAME#'完全未译（属致命遗漏），'staff'未加冠词或限定导致语法不完整，'told them'缺乏宾语补足语（如what/that…）致使语义断裂；整体结构简化过度，未能分阶段保真还原源文的主谓宾-补结构与交际意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中直接使用'your staff'在商务语境中可接受，但省略具体称谓（如'Mr. Smith'或'the customer service team'）削弱了中文原句隐含的礼貌距离与责任指向；未按英语惯例补充'about this matter'等语境锚点，文化适配停留在字面层面。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电话沟通的正式职场语境，缺乏必要细节（如时间、事由、接收方身份），无法满足客户服务或商务协作所需的可追溯性与责任归属要求，专业语境信息严重缺失。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815946,
+   "id": "chatcmpl-f4299778-8050-9c9f-aea4-8da36ac8b897",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 697,
+    "total_tokens": 1069
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏源文中的占位符'#NAME#'（应为说话人姓名或称谓），且'跟你们的staff说明了'被泛化为'and told them'，丢失了'向…说明'这一带方向性、对象明确性的语义；'staff'单复数及指代模糊，未体现中文'你们的staff'所暗示的机构归属与正式沟通语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#NAME#'完全未译（属致命遗漏），'staff'未加冠词或限定导致语法不完整，'told them'缺乏宾语补足语（如what/that…）致使语义断裂；整体结构简化过度，未能分阶段保真还原源文的主谓宾-补结构与交际意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中直接使用'your staff'在商务语境中可接受，但省略具体称谓（如'Mr. Smith'或'the customer service team'）削弱了中文原句隐含的礼貌距离与责任指向；未按英语惯例补充'about this matter'等语境锚点，文化适配停留在字面层面。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电话沟通的正式职场语境，缺乏必要细节（如时间、事由、接收方身份），无法满足客户服务或商务协作所需的可追溯性与责任归属要求，专业语境信息严重缺失。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏源文中的占位符'#NAME#'（应为说话人姓名或称谓），且'跟你们的staff说明了'被泛化为'and told them'，丢失了'向…说明'这一带方向性、对象明确性的语义；'staff'单复数及指代模糊，未体现中文'你们的staff'所暗示的机构归属与正式沟通语境。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'#NAME#'完全未译（属致命遗漏），'staff'未加冠词或限定导致语法不完整，'told them'缺乏宾语补足语（如what/that…）致使语义断裂；整体结构简化过度，未能分阶段保真还原源文的主谓宾-补结构与交际意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语中直接使用'your staff'在商务语境中可接受，但省略具体称谓（如'Mr. Smith'或'the customer service team'）削弱了中文原句隐含的礼貌距离与责任指向；未按英语惯例补充'about this matter'等语境锚点，文化适配停留在字面层面。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电话沟通的正式职场语境，缺乏必要细节（如时间、事由、接收方身份），无法满足客户服务或商务协作所需的可追溯性与责任归属要求，专业语境信息严重缺失。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013016,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

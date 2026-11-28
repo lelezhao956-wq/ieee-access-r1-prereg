@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0730",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "00a544f9db3c079a8d879a4d2979a7ea5a305e7a752fb2a809ac89f9449fdd53"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "906dfd1ca13f0445989d71266097c76c25f937500aed6463faaffafab0dc23ba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:18.075+00:00",
+  "response_received_utc": "2026-11-27T22:08:27.983+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:18.075+00:00",
+  "latency_seconds": 9.909,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:18.075+00:00",
+    "received_utc": "2026-11-27T22:08:27.983+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.909,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在明显误译：'this can be deliver to the new address' 中 'deliver' 是动词原形误用（应为被动式 'be delivered'），译文错误理解为‘可以将订单发送’，实则源文语法错误但意图是‘该订单仍可送达新地址’；‘this’指代模糊，译文未澄清指代对象（是订单本身还是配送服务），造成语义归因偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如 'order', 'address', 'deliver' 基本译法恰当；含义主干传达基本准确；但未识别并修正源文语法错误导致的逻辑断裂，段落结构清晰但隐含因果关系（‘虽不能改址，但仍可送达’）表达稍显生硬，未优化为更自然的中文因果句式。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文电商客服场景的简洁、礼貌表达（如‘无法更改……但是可以……’），无文化习语但风格适配目标用户认知习惯；未引入源语文化特有概念，规避了跨文化冲突，完全遵循中文服务文本规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配电商订单管理专业语境，术语使用准确；语言风格符合中文消费者服务文本惯例（中性、明确、略带安抚语气）；前后一致，未出现语域跳跃；虽未添加注释说明源文语法问题，但对目标用户而言无需额外背景即可理解核心信息。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817299,
+   "id": "chatcmpl-3db30a1f-a3d5-9c1e-a5e1-735ccb0dad77",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 384,
+    "prompt_tokens": 711,
+    "total_tokens": 1095
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在明显误译：'this can be deliver to the new address' 中 'deliver' 是动词原形误用（应为被动式 'be delivered'），译文错误理解为‘可以将订单发送’，实则源文语法错误但意图是‘该订单仍可送达新地址’；‘this’指代模糊，译文未澄清指代对象（是订单本身还是配送服务），造成语义归因偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如 'order', 'address', 'deliver' 基本译法恰当；含义主干传达基本准确；但未识别并修正源文语法错误导致的逻辑断裂，段落结构清晰但隐含因果关系（‘虽不能改址，但仍可送达’）表达稍显生硬，未优化为更自然的中文因果句式。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文电商客服场景的简洁、礼貌表达（如‘无法更改……但是可以……’），无文化习语但风格适配目标用户认知习惯；未引入源语文化特有概念，规避了跨文化冲突，完全遵循中文服务文本规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配电商订单管理专业语境，术语使用准确；语言风格符合中文消费者服务文本惯例（中性、明确、略带安抚语气）；前后一致，未出现语域跳跃；虽未添加注释说明源文语法问题，但对目标用户而言无需额外背景即可理解核心信息。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在明显误译：'this can be deliver to the new address' 中 'deliver' 是动词原形误用（应为被动式 'be delivered'），译文错误理解为‘可以将订单发送’，实则源文语法错误但意图是‘该订单仍可送达新地址’；‘this’指代模糊，译文未澄清指代对象（是订单本身还是配送服务），造成语义归因偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如 'order', 'address', 'deliver' 基本译法恰当；含义主干传达基本准确；但未识别并修正源文语法错误导致的逻辑断裂，段落结构清晰但隐含因果关系（‘虽不能改址，但仍可送达’）表达稍显生硬，未优化为更自然的中文因果句式。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文电商客服场景的简洁、礼貌表达（如‘无法更改……但是可以……’），无文化习语但风格适配目标用户认知习惯；未引入源语文化特有概念，规避了跨文化冲突，完全遵循中文服务文本规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配电商订单管理专业语境，术语使用准确；语言风格符合中文消费者服务文本惯例（中性、明确、略带安抚语气）；前后一致，未出现语域跳跃；虽未添加注释说明源文语法问题，但对目标用户而言无需额外背景即可理解核心信息。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013368,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

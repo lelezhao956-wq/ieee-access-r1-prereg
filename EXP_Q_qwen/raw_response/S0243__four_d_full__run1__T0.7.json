@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0243",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b329381617745e5779088a694819d826ae1d3e6afde3db309768ad9285f184e7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3edd2f0906a519523320a68f3e180319fd14147f0a7413e8e95409eedefa3d46",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:34.340+00:00",
+  "response_received_utc": "2026-11-27T21:33:42.851+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:34.340+00:00",
+  "latency_seconds": 8.51,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:34.340+00:00",
+    "received_utc": "2026-11-27T21:33:42.851+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.51,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文的虚拟语气和情态含义（'d = would have），将反事实假设误译为既成事实，造成语义本质偏差；'all' 的强调意味未在‘都’中充分凸显，且未体现‘本该/本会’的未实现性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'They'd all have been killed' 中的过去完成虚拟结构被简化为直陈式过去时，语法层面失准；准确性受损源于未识别would have been的反事实标记功能；段落结构虽简洁但丢失逻辑模态层级，一致性停留在字面而非语义层。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文无严格语法虚拟标记，译文采用零形式‘被杀了’属常见归化处理，符合汉语表达习惯；虽牺牲语法模态，但通过语境可推断潜在假设性，文化适应度尚可，未引发目标文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配可能的语境（如悬疑、战争、法庭证词等需明确虚拟/现实界限的场景），缺乏对‘本会但未发生’这一关键认知框架的显化提示，学术或叙事严谨性不足。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815215,
+   "id": "chatcmpl-599883e1-37dd-9823-92b4-ffc55372998e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 687,
+    "total_tokens": 1014
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文的虚拟语气和情态含义（'d = would have），将反事实假设误译为既成事实，造成语义本质偏差；'all' 的强调意味未在‘都’中充分凸显，且未体现‘本该/本会’的未实现性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'They'd all have been killed' 中的过去完成虚拟结构被简化为直陈式过去时，语法层面失准；准确性受损源于未识别would have been的反事实标记功能；段落结构虽简洁但丢失逻辑模态层级，一致性停留在字面而非语义层。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文无严格语法虚拟标记，译文采用零形式‘被杀了’属常见归化处理，符合汉语表达习惯；虽牺牲语法模态，但通过语境可推断潜在假设性，文化适应度尚可，未引发目标文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配可能的语境（如悬疑、战争、法庭证词等需明确虚拟/现实界限的场景），缺乏对‘本会但未发生’这一关键认知框架的显化提示，学术或叙事严谨性不足。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文的虚拟语气和情态含义（'d = would have），将反事实假设误译为既成事实，造成语义本质偏差；'all' 的强调意味未在‘都’中充分凸显，且未体现‘本该/本会’的未实现性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'They'd all have been killed' 中的过去完成虚拟结构被简化为直陈式过去时，语法层面失准；准确性受损源于未识别would have been的反事实标记功能；段落结构虽简洁但丢失逻辑模态层级，一致性停留在字面而非语义层。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文无严格语法虚拟标记，译文采用零形式‘被杀了’属常见归化处理，符合汉语表达习惯；虽牺牲语法模态，但通过语境可推断潜在假设性，文化适应度尚可，未引发目标文化理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配可能的语境（如悬疑、战争、法庭证词等需明确虚拟/现实界限的场景），缺乏对‘本会但未发生’这一关键认知框架的显化提示，学术或叙事严谨性不足。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012036,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1116",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cf958966969126e1d3e1033473a3f0d7b43b70fbd44ebab9bff376024935cb57"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "94d246160acc69b503e060e937a3127553949a858470031d70a0482fdda480b7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:08:29.995+00:00",
+  "response_received_utc": "2026-11-27T23:08:32.317+00:00",
+  "first_request_sent_utc": "2026-11-27T23:08:29.995+00:00",
+  "latency_seconds": 2.322,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:08:29.995+00:00",
+    "received_utc": "2026-11-27T23:08:32.317+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.322,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "026e6054-c013-4261-bde8-4b0c40b6d9ba",
+   "object": "chat.completion",
+   "created": 1795820910,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了“实现港内船舶‘一次靠泊、多项服务’”的关键信息，且将“使得常年航行在长江的船员工作更高效、生活更便捷”误译为船员本身高效便捷，语义传达不完整且存在误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“政务服务”译为government affairs services不够准确，整体译文因语法残缺（缺少主语）导致语义不清，错误类型包括语义丢失和误译。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文基本适配专业领域背景，但“政务服务”的译法未体现中国语境下政府公共服务的内涵，且目标语言风格因句子结构断裂而不够正式流畅。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能完整传达源文的专业细节和逻辑关系，如“一次靠泊、多项服务”的便利性未体现，影响读者对服务区功能的理解。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 672,
+    "completion_tokens": 249,
+    "total_tokens": 921,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 544
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了“实现港内船舶‘一次靠泊、多项服务’”的关键信息，且将“使得常年航行在长江的船员工作更高效、生活更便捷”误译为船员本身高效便捷，语义传达不完整且存在误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“政务服务”译为government affairs services不够准确，整体译文因语法残缺（缺少主语）导致语义不清，错误类型包括语义丢失和误译。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文基本适配专业领域背景，但“政务服务”的译法未体现中国语境下政府公共服务的内涵，且目标语言风格因句子结构断裂而不够正式流畅。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能完整传达源文的专业细节和逻辑关系，如“一次靠泊、多项服务”的便利性未体现，影响读者对服务区功能的理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了“实现港内船舶‘一次靠泊、多项服务’”的关键信息，且将“使得常年航行在长江的船员工作更高效、生活更便捷”误译为船员本身高效便捷，语义传达不完整且存在误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“政务服务”译为government affairs services不够准确，整体译文因语法残缺（缺少主语）导致语义不清，错误类型包括语义丢失和误译。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文基本适配专业领域背景，但“政务服务”的译法未体现中国语境下政府公共服务的内涵，且目标语言风格因句子结构断裂而不够正式流畅。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能完整传达源文的专业细节和逻辑关系，如“一次靠泊、多项服务”的便利性未体现，影响读者对服务区功能的理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00154256,
+ "api_key_env_var": "LLM_API_KEY"
+}

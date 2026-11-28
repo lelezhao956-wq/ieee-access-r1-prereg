@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1587",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3f93956cd747c9b3d130a13bbccd4c0515d1cf930fb66235044d2629d7d196f1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c1a0ac86caed2f89e23edb881f828ada83091510af15c4206cbdf8c5d74a93ca",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:39.615+00:00",
+  "response_received_utc": "2026-11-27T23:09:41.969+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:39.615+00:00",
+  "latency_seconds": 2.354,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:39.615+00:00",
+    "received_utc": "2026-11-27T23:09:41.969+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.354,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "610f06b6-87dc-45b3-93b7-12c17f277815",
+   "object": "chat.completion",
+   "created": 1795820979,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了字面意思，但源文'面对高利贷为啥不报警'是反问句，隐含'应该报警'的责备语气，译文改为直接问句，语气削弱；'是否有难处'译为'any difficulties'过于宽泛，丢失'难处'的具体困境含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'高利贷'译为'loan sharks'基本恰当，但'警察还特地问了'的'还特地'强调意味未体现；语法正确，但反问句处理造成语气偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'高利贷'和'报警'的文化语境基本可理解，但'loan sharks'在英语中侧重放贷人而非借贷行为，与中文'高利贷'概念略有偏差；反问句的文化语用功能未充分转换。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般对话场景，但未能充分传达源文反问的责备语气和'难处'的具体困境含义，背景信息补充不足。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 278,
+    "total_tokens": 846,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 568
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了字面意思，但源文'面对高利贷为啥不报警'是反问句，隐含'应该报警'的责备语气，译文改为直接问句，语气削弱；'是否有难处'译为'any difficulties'过于宽泛，丢失'难处'的具体困境含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'高利贷'译为'loan sharks'基本恰当，但'警察还特地问了'的'还特地'强调意味未体现；语法正确，但反问句处理造成语气偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'高利贷'和'报警'的文化语境基本可理解，但'loan sharks'在英语中侧重放贷人而非借贷行为，与中文'高利贷'概念略有偏差；反问句的文化语用功能未充分转换。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般对话场景，但未能充分传达源文反问的责备语气和'难处'的具体困境含义，背景信息补充不足。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了字面意思，但源文'面对高利贷为啥不报警'是反问句，隐含'应该报警'的责备语气，译文改为直接问句，语气削弱；'是否有难处'译为'any difficulties'过于宽泛，丢失'难处'的具体困境含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'高利贷'译为'loan sharks'基本恰当，但'警察还特地问了'的'还特地'强调意味未体现；语法正确，但反问句处理造成语气偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'高利贷'和'报警'的文化语境基本可理解，但'loan sharks'在英语中侧重放贷人而非借贷行为，与中文'高利贷'概念略有偏差；反问句的文化语用功能未充分转换。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般对话场景，但未能充分传达源文反问的责备语气和'难处'的具体困境含义，背景信息补充不足。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168,
+ "api_key_env_var": "LLM_API_KEY"
+}

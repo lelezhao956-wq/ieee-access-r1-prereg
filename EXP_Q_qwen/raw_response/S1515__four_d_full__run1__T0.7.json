@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1515",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "daaaf6ab1fdc9747a804138f4b4be8302a33b19287de2ef3048b2ef7b23073f8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d6a25cee4929575067ae06a3e26a4e035f125d88c3057d4553248afd10696728",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:14.423+00:00",
+  "response_received_utc": "2026-11-27T21:40:23.694+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:14.423+00:00",
+  "latency_seconds": 9.27,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:14.423+00:00",
+    "received_utc": "2026-11-27T21:40:23.694+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.27,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'light damage' 应为 'light pollution'；'wide field of vision facing the northeast' 语序歧义，易误解为‘视野面向东北’而非‘观测方向朝向东北’；未显化‘月亮落下后’指天文晨光前的暗夜窗口期这一隐含天文观测常识。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘郊区/乡村’（suburbs/rural areas）、‘海拔高’（high altitude）译法恰当；整体含义基本准确，但‘耐心等待’直译为‘wait patiently’略显冗余，专业文本中常简化为‘wait for’；段落结构与源文逻辑一致，语法无重大错误但有优化空间。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"未使用文化习语，但‘light pollution’是国际天文科普标准术语，符合目标文化认知；‘northeast-facing location’经调整后更符合英语母语者对观测点方位的描述习惯，体现了对目标文化空间表达规范的适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配专业天文观测语境：‘observe visually’应为‘observe with the naked eye’以区别于望远镜观测；缺乏对‘月落后’即‘astronomical twilight begins’这一关键时间条件的说明，影响实操指导性；语言风格偏通用而欠专业。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815615,
+   "id": "chatcmpl-60703ea7-58bf-9463-9ed3-b7cf6600d0c3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 767,
+    "total_tokens": 1126
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'light damage' 应为 'light pollution'；'wide field of vision facing the northeast' 语序歧义，易误解为‘视野面向东北’而非‘观测方向朝向东北’；未显化‘月亮落下后’指天文晨光前的暗夜窗口期这一隐含天文观测常识。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘郊区/乡村’（suburbs/rural areas）、‘海拔高’（high altitude）译法恰当；整体含义基本准确，但‘耐心等待’直译为‘wait patiently’略显冗余，专业文本中常简化为‘wait for’；段落结构与源文逻辑一致，语法无重大错误但有优化空间。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"未使用文化习语，但‘light pollution’是国际天文科普标准术语，符合目标文化认知；‘northeast-facing location’经调整后更符合英语母语者对观测点方位的描述习惯，体现了对目标文化空间表达规范的适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配专业天文观测语境：‘observe visually’应为‘observe with the naked eye’以区别于望远镜观测；缺乏对‘月落后’即‘astronomical twilight begins’这一关键时间条件的说明，影响实操指导性；语言风格偏通用而欠专业。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'light damage' 应为 'light pollution'；'wide field of vision facing the northeast' 语序歧义，易误解为‘视野面向东北’而非‘观测方向朝向东北’；未显化‘月亮落下后’指天文晨光前的暗夜窗口期这一隐含天文观测常识。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘郊区/乡村’（suburbs/rural areas）、‘海拔高’（high altitude）译法恰当；整体含义基本准确，但‘耐心等待’直译为‘wait patiently’略显冗余，专业文本中常简化为‘wait for’；段落结构与源文逻辑一致，语法无重大错误但有优化空间。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"未使用文化习语，但‘light pollution’是国际天文科普标准术语，符合目标文化认知；‘northeast-facing location’经调整后更符合英语母语者对观测点方位的描述习惯，体现了对目标文化空间表达规范的适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配专业天文观测语境：‘observe visually’应为‘observe with the naked eye’以区别于望远镜观测；缺乏对‘月落后’即‘astronomical twilight begins’这一关键时间条件的说明，影响实操指导性；语言风格偏通用而欠专业。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013316,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

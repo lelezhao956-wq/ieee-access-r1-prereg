@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1347",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e0474f8180d980050dc01617ee178af26cc468853fdf7a79e7f1da434e69f13"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8f4665d986a5b753a0abe71031d213922d089f2999fd316767a7db550fd88d3f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:34.545+00:00",
+  "response_received_utc": "2026-11-27T22:24:42.288+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:34.545+00:00",
+  "latency_seconds": 7.743,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:34.545+00:00",
+    "received_utc": "2026-11-27T22:24:42.288+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.743,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文中关键的占位符 '#NAME#'（应为具体人名或称谓），导致语义不完整，无法准确归因动作执行者；'说明了'译为 'to explain' 未体现完成时态和具体说明内容，语义弱化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本承接了源文的交际意图（主动致电解释），主谓宾结构清晰，动词'called...to explain'合理对应源文动作链，虽有细节缺失但核心指令性功能得以传递。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在职场沟通中均接受‘I called your staff’作为得体、中性的表达，无需文化适配调整；无禁忌、冗余或文化错位成分，符合目标语惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文含明显上下文依赖标记 '#NAME#'（如系统生成模板中的变量），译文完全删除该锚点，导致话语指涉断裂，无法与前序/后续对话或身份信息关联，严重削弱语境连贯性。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818275,
+   "id": "chatcmpl-fb8ca47b-a4e6-9d6e-bc9f-59fb6953951e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 669,
+    "total_tokens": 962
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文中关键的占位符 '#NAME#'（应为具体人名或称谓），导致语义不完整，无法准确归因动作执行者；'说明了'译为 'to explain' 未体现完成时态和具体说明内容，语义弱化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本承接了源文的交际意图（主动致电解释），主谓宾结构清晰，动词'called...to explain'合理对应源文动作链，虽有细节缺失但核心指令性功能得以传递。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在职场沟通中均接受‘I called your staff’作为得体、中性的表达，无需文化适配调整；无禁忌、冗余或文化错位成分，符合目标语惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文含明显上下文依赖标记 '#NAME#'（如系统生成模板中的变量），译文完全删除该锚点，导致话语指涉断裂，无法与前序/后续对话或身份信息关联，严重削弱语境连贯性。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文中关键的占位符 '#NAME#'（应为具体人名或称谓），导致语义不完整，无法准确归因动作执行者；'说明了'译为 'to explain' 未体现完成时态和具体说明内容，语义弱化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本承接了源文的交际意图（主动致电解释），主谓宾结构清晰，动词'called...to explain'合理对应源文动作链，虽有细节缺失但核心指令性功能得以传递。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在职场沟通中均接受‘I called your staff’作为得体、中性的表达，无需文化适配调整；无禁忌、冗余或文化错位成分，符合目标语惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文含明显上下文依赖标记 '#NAME#'（如系统生成模板中的变量），译文完全删除该锚点，导致话语指涉断裂，无法与前序/后续对话或身份信息关联，严重削弱语境连贯性。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011212,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

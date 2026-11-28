@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S0887",
+ "condition": "four_d_full",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cc332c5a0b9feff85b7d8157640de191d143cfab7b625c748817b8f662504e75"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "85a830ed23005fdce53df1bda4d1679e1f5b6eec20501cbb4dfb92faa1bfd2d6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:30.611+00:00",
+  "response_received_utc": "2026-11-27T21:24:41.955+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:30.611+00:00",
+  "latency_seconds": 11.344,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:30.611+00:00",
+    "received_utc": "2026-11-27T21:24:41.955+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.344,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义冗余（四重引号）和误译：'rate my chat' 是功能按钮/操作名称，直译为'评价我的聊天'生硬且不符合中文产品界面常用表达（应为'评价本次会话'或'为本次服务打分'）；'you will be sent' 被译为被动式‘你将被发送’，中文中更自然的表达是‘系统将向您发送’或‘您将收到’，当前译法有语法别扭和主语模糊问题。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'rate my chat' 译法不恰当（未本地化为中文用户熟悉的UI用语）；含义基本传达但准确性不足；错误类型主要为误译与语态不当；段落结构简单对应但缺乏产品文本应有的清晰性与行动导向；语法层面存在被动语态生硬、标点嵌套混乱（四重引号）等问题，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rate my chat' 属数字服务场景中的功能标签，中文文化中无直接对应习语，需本地化为符合中国用户习惯的服务反馈话术（如'对本次服务做出评价'），当前直译未体现文化适配；四重引号违反中文引号使用规范（应为双引号嵌套单引号或直接用书名号/不加引号），暴露文化表达规范疏忽。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配客服/IM系统场景，虽用词不够专业精准，但整体指向用户反馈机制；符合中文界面文本简洁性要求，仅在术语本地化和语体正式度上略有欠缺；前后一致地保持第二人称通知语气；满足基础产品文案语境需求，但未达优质SaaS本地化文案标准。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814671,
+   "id": "chatcmpl-47f11590-bc39-953a-a77b-2b8eeac4cded",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 453,
+    "prompt_tokens": 716,
+    "total_tokens": 1169
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义冗余（四重引号）和误译：'rate my chat' 是功能按钮/操作名称，直译为'评价我的聊天'生硬且不符合中文产品界面常用表达（应为'评价本次会话'或'为本次服务打分'）；'you will be sent' 被译为被动式‘你将被发送’，中文中更自然的表达是‘系统将向您发送’或‘您将收到’，当前译法有语法别扭和主语模糊问题。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'rate my chat' 译法不恰当（未本地化为中文用户熟悉的UI用语）；含义基本传达但准确性不足；错误类型主要为误译与语态不当；段落结构简单对应但缺乏产品文本应有的清晰性与行动导向；语法层面存在被动语态生硬、标点嵌套混乱（四重引号）等问题，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rate my chat' 属数字服务场景中的功能标签，中文文化中无直接对应习语，需本地化为符合中国用户习惯的服务反馈话术（如'对本次服务做出评价'），当前直译未体现文化适配；四重引号违反中文引号使用规范（应为双引号嵌套单引号或直接用书名号/不加引号），暴露文化表达规范疏忽。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配客服/IM系统场景，虽用词不够专业精准，但整体指向用户反馈机制；符合中文界面文本简洁性要求，仅在术语本地化和语体正式度上略有欠缺；前后一致地保持第二人称通知语气；满足基础产品文案语境需求，但未达优质SaaS本地化文案标准。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义冗余（四重引号）和误译：'rate my chat' 是功能按钮/操作名称，直译为'评价我的聊天'生硬且不符合中文产品界面常用表达（应为'评价本次会话'或'为本次服务打分'）；'you will be sent' 被译为被动式‘你将被发送’，中文中更自然的表达是‘系统将向您发送’或‘您将收到’，当前译法有语法别扭和主语模糊问题。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 'rate my chat' 译法不恰当（未本地化为中文用户熟悉的UI用语）；含义基本传达但准确性不足；错误类型主要为误译与语态不当；段落结构简单对应但缺乏产品文本应有的清晰性与行动导向；语法层面存在被动语态生硬、标点嵌套混乱（四重引号）等问题，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'rate my chat' 属数字服务场景中的功能标签，中文文化中无直接对应习语，需本地化为符合中国用户习惯的服务反馈话术（如'对本次服务做出评价'），当前直译未体现文化适配；四重引号违反中文引号使用规范（应为双引号嵌套单引号或直接用书名号/不加引号），暴露文化表达规范疏忽。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配客服/IM系统场景，虽用词不够专业精准，但整体指向用户反馈机制；符合中文界面文本简洁性要求，仅在术语本地化和语体正式度上略有欠缺；前后一致地保持第二人称通知语气；满足基础产品文案语境需求，但未达优质SaaS本地化文案标准。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014788,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

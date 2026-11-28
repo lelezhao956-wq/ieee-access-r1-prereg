@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1099",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e76665406e576a3f43d97dbbb5c858e8d3f1585502f1bb1033fb9cd051fbdcd1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "60bcf4ade84f6e904aaa04a1ea1ac4087b496caaf211c21166f3aa1a01db19cb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:55.069+00:00",
+  "response_received_utc": "2026-11-27T22:31:57.645+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:55.069+00:00",
+  "latency_seconds": 2.576,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:55.069+00:00",
+    "received_utc": "2026-11-27T22:31:57.645+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.576,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "60637001-d4df-428a-ad38-798305e6ac8e",
+   "object": "chat.completion",
+   "created": 1795818715,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译'好不容易看中的房子'为'It is not easy to see the house'，丢失'看中'（中意、选中）的含义；'临门一脚'直译为'a foot in the door'，完全错误传达'就差最后一步'的隐含意义；'seller does not sell'语义生硬但基本可懂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'看中'、'临门一脚'处理不当，'定金'译为deposit尚可但'房款'译为house payment不够准确；整体语义传达存在多处误译和语义丢失，语法结构造成'It is not easy to see the house'的歧义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"成语'临门一脚'被错误直译，完全未传达文化内涵；译文句式生硬，不符合英语叙事习惯，缺乏对目标读者必要的背景信息处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语叙事文体，专业术语（如房款、定金）处理不够准确，文化习语处理失败，整体可读性差，未能有效传达源文情境。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 605,
+    "completion_tokens": 302,
+    "total_tokens": 907,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 221
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译'好不容易看中的房子'为'It is not easy to see the house'，丢失'看中'（中意、选中）的含义；'临门一脚'直译为'a foot in the door'，完全错误传达'就差最后一步'的隐含意义；'seller does not sell'语义生硬但基本可懂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'看中'、'临门一脚'处理不当，'定金'译为deposit尚可但'房款'译为house payment不够准确；整体语义传达存在多处误译和语义丢失，语法结构造成'It is not easy to see the house'的歧义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"成语'临门一脚'被错误直译，完全未传达文化内涵；译文句式生硬，不符合英语叙事习惯，缺乏对目标读者必要的背景信息处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语叙事文体，专业术语（如房款、定金）处理不够准确，文化习语处理失败，整体可读性差，未能有效传达源文情境。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译'好不容易看中的房子'为'It is not easy to see the house'，丢失'看中'（中意、选中）的含义；'临门一脚'直译为'a foot in the door'，完全错误传达'就差最后一步'的隐含意义；'seller does not sell'语义生硬但基本可懂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'看中'、'临门一脚'处理不当，'定金'译为deposit尚可但'房款'译为house payment不够准确；整体语义传达存在多处误译和语义丢失，语法结构造成'It is not easy to see the house'的歧义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"成语'临门一脚'被错误直译，完全未传达文化内涵；译文句式生硬，不符合英语叙事习惯，缺乏对目标读者必要的背景信息处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语叙事文体，专业术语（如房款、定金）处理不够准确，文化习语处理失败，整体可读性差，未能有效传达源文情境。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00143668,
+ "api_key_env_var": "LLM_API_KEY"
+}

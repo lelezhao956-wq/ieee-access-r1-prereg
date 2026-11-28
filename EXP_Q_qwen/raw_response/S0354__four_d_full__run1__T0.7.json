@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0354",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "25541ce4487998109bbb65537af59d440aac155e5e4df8614c63988d961ea3c1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e7ad71bb7cb82d157f73f111d5f59f1ad0329d6db4967a35c7c8b8043476bd54",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:33.703+00:00",
+  "response_received_utc": "2026-11-27T21:39:42.001+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:33.703+00:00",
+  "latency_seconds": 8.298,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:33.703+00:00",
+    "received_utc": "2026-11-27T21:39:42.001+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.298,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确，但‘没有换货’存在歧义——源文‘a replacement is not available’指‘无可用替换商品’（供应/库存层面），而非‘不提供换货服务’（政策层面），‘没有换货’易被理解为拒绝换货行为，属语义归因偏差\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘replacement’译为‘换货’恰当（符合电商语境），‘not available’处理为‘没有’虽简略但可接受；语法结构清晰，逻辑关系（唯一条件句）完整保留；无误译或遗漏，整体传达准确\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文电商场景惯用‘换货’指代replacement，符合目标文化表达规范；但‘只有在……才能……’句式略显生硬，更自然的本地化表达应为‘若无法提供换货，方可退款’，现有译法未充分优化文化适配度\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"适配电商售后政策语境，术语‘换货’‘退款’均为标准行业用语，风格简洁中性，符合中文消费者条款阅读习惯，无专业或文化语境失当\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815574,
+   "id": "chatcmpl-e56342be-6c67-97d7-95ca-45c1c609afbe",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 698,
+    "total_tokens": 1014
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确，但‘没有换货’存在歧义——源文‘a replacement is not available’指‘无可用替换商品’（供应/库存层面），而非‘不提供换货服务’（政策层面），‘没有换货’易被理解为拒绝换货行为，属语义归因偏差\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘replacement’译为‘换货’恰当（符合电商语境），‘not available’处理为‘没有’虽简略但可接受；语法结构清晰，逻辑关系（唯一条件句）完整保留；无误译或遗漏，整体传达准确\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文电商场景惯用‘换货’指代replacement，符合目标文化表达规范；但‘只有在……才能……’句式略显生硬，更自然的本地化表达应为‘若无法提供换货，方可退款’，现有译法未充分优化文化适配度\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"适配电商售后政策语境，术语‘换货’‘退款’均为标准行业用语，风格简洁中性，符合中文消费者条款阅读习惯，无专业或文化语境失当\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确，但‘没有换货’存在歧义——源文‘a replacement is not available’指‘无可用替换商品’（供应/库存层面），而非‘不提供换货服务’（政策层面），‘没有换货’易被理解为拒绝换货行为，属语义归因偏差\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘replacement’译为‘换货’恰当（符合电商语境），‘not available’处理为‘没有’虽简略但可接受；语法结构清晰，逻辑关系（唯一条件句）完整保留；无误译或遗漏，整体传达准确\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文电商场景惯用‘换货’指代replacement，符合目标文化表达规范；但‘只有在……才能……’句式略显生硬，更自然的本地化表达应为‘若无法提供换货，方可退款’，现有译法未充分优化文化适配度\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"适配电商售后政策语境，术语‘换货’‘退款’均为标准行业用语，风格简洁中性，符合中文消费者条款阅读习惯，无专业或文化语境失当\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011904,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

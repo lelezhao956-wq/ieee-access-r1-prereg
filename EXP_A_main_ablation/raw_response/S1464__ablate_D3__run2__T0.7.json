@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1464",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "03ebc43edc9994365b93b7903b68150db3863fb52288244a1c3d69d15ca9d55f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "604fb29d7926bea6280b549df80b8f04c5c7f7b62b94dd77abd6e46b591b539f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:50.807+00:00",
+  "response_received_utc": "2026-11-27T22:48:52.543+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:50.807+00:00",
+  "latency_seconds": 1.737,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:50.807+00:00",
+    "received_utc": "2026-11-27T22:48:52.543+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.737,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cbdc1999-977c-4126-92d7-f94e0728a83f",
+   "object": "chat.completion",
+   "created": 1795819730,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义遗漏（如“全效滋养肌肤”未译出）和误译（如“保湿去斑”译为“moisturizes the skin effectively and effectively removes spots”，重复使用effectively且结构不当），且“提升肌肤的提升自我修护能力”处理为“enhance the skin's ability to enhance its self-repair”冗余且不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“深层清洁”“细致毛孔”译法基本恰当，但“油光”译为“shine”不够准确，“全效滋养”遗漏，且句子结构造成语义重复和歧义（如“effectively”重复）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的语言风格，无明显文化冲突，但表达不够简洁专业。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配护肤品推荐语境，但专业术语处理不够精准（如“全效滋养”缺失），且部分表达冗余，影响专业度。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 294,
+    "total_tokens": 945,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 139
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义遗漏（如“全效滋养肌肤”未译出）和误译（如“保湿去斑”译为“moisturizes the skin effectively and effectively removes spots”，重复使用effectively且结构不当），且“提升肌肤的提升自我修护能力”处理为“enhance the skin's ability to enhance its self-repair”冗余且不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“深层清洁”“细致毛孔”译法基本恰当，但“油光”译为“shine”不够准确，“全效滋养”遗漏，且句子结构造成语义重复和歧义（如“effectively”重复）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的语言风格，无明显文化冲突，但表达不够简洁专业。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配护肤品推荐语境，但专业术语处理不够精准（如“全效滋养”缺失），且部分表达冗余，影响专业度。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义遗漏（如“全效滋养肌肤”未译出）和误译（如“保湿去斑”译为“moisturizes the skin effectively and effectively removes spots”，重复使用effectively且结构不当），且“提升肌肤的提升自我修护能力”处理为“enhance the skin's ability to enhance its self-repair”冗余且不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“深层清洁”“细致毛孔”译法基本恰当，但“油光”译为“shine”不够准确，“全效滋养”遗漏，且句子结构造成语义重复和歧义（如“effectively”重复）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的语言风格，无明显文化冲突，但表达不够简洁专业。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配护肤品推荐语境，但专业术语处理不够精准（如“全效滋养”缺失），且部分表达冗余，影响专业度。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00132524,
+ "api_key_env_var": "LLM_API_KEY"
+}

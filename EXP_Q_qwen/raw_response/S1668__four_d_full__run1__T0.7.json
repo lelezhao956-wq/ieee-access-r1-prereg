@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1668",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "44cdeae89df72a94fc33af9e7de7fdcf756be6fa69b5a4548aa724dcf16c279b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4e5ece2ff993c175e7dc6790b40b4a1107f71416af46f989fe55bfdcfe856d1b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:53.160+00:00",
+  "response_received_utc": "2026-11-27T22:36:03.857+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:53.160+00:00",
+  "latency_seconds": 10.697,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:53.160+00:00",
+    "received_utc": "2026-11-27T22:36:03.857+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.697,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文‘推迟’是动词原形/名词性动词，语义中性且无时态、人称、体貌标记；译文‘postponing’为动名词/现在分词，隐含进行态或非限定动作，丢失了源文的体态中立性与句法灵活性（如作谓语动词需加助动词），存在语法范畴误投和语义窄化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘推迟’对应‘postpone’为正确词根，但未按上下文判断应选原形动词（to postpone）、名词（postponement）或过去分词（postponed）；译文形式基本可理解，语法结构清晰但功能适配不足，分阶段评估显示语法成立（+1）、准确性有偏差（-1）、一致性尚可（±0）。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘postponing’在英语中属通用、中性、无文化负载的正式表达，无习语、禁忌或地域变体问题，完全符合目标文化对行政/日常事务类单字动词的常规映射习惯，无需文化调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"单字‘推迟’在真实语境中极少独立使用——必依附于主语、宾语或时间状语（如‘会议推迟’‘推迟至下周’）；译文‘postponing’脱离语境后无法判定逻辑主语、是否完成、是否被动，严重损害专业场景（如日程系统、法律文书、项目管理）所需的语义确定性与可操作性。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818954,
+   "id": "chatcmpl-85779d84-c0d4-9b01-85ee-6fdc26e889d0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 411,
+    "prompt_tokens": 682,
+    "total_tokens": 1093
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文‘推迟’是动词原形/名词性动词，语义中性且无时态、人称、体貌标记；译文‘postponing’为动名词/现在分词，隐含进行态或非限定动作，丢失了源文的体态中立性与句法灵活性（如作谓语动词需加助动词），存在语法范畴误投和语义窄化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘推迟’对应‘postpone’为正确词根，但未按上下文判断应选原形动词（to postpone）、名词（postponement）或过去分词（postponed）；译文形式基本可理解，语法结构清晰但功能适配不足，分阶段评估显示语法成立（+1）、准确性有偏差（-1）、一致性尚可（±0）。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘postponing’在英语中属通用、中性、无文化负载的正式表达，无习语、禁忌或地域变体问题，完全符合目标文化对行政/日常事务类单字动词的常规映射习惯，无需文化调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"单字‘推迟’在真实语境中极少独立使用——必依附于主语、宾语或时间状语（如‘会议推迟’‘推迟至下周’）；译文‘postponing’脱离语境后无法判定逻辑主语、是否完成、是否被动，严重损害专业场景（如日程系统、法律文书、项目管理）所需的语义确定性与可操作性。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文‘推迟’是动词原形/名词性动词，语义中性且无时态、人称、体貌标记；译文‘postponing’为动名词/现在分词，隐含进行态或非限定动作，丢失了源文的体态中立性与句法灵活性（如作谓语动词需加助动词），存在语法范畴误投和语义窄化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘推迟’对应‘postpone’为正确词根，但未按上下文判断应选原形动词（to postpone）、名词（postponement）或过去分词（postponed）；译文形式基本可理解，语法结构清晰但功能适配不足，分阶段评估显示语法成立（+1）、准确性有偏差（-1）、一致性尚可（±0）。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘postponing’在英语中属通用、中性、无文化负载的正式表达，无习语、禁忌或地域变体问题，完全符合目标文化对行政/日常事务类单字动词的常规映射习惯，无需文化调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"单字‘推迟’在真实语境中极少独立使用——必依附于主语、宾语或时间状语（如‘会议推迟’‘推迟至下周’）；译文‘postponing’脱离语境后无法判定逻辑主语、是否完成、是否被动，严重损害专业场景（如日程系统、法律文书、项目管理）所需的语义确定性与可操作性。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013676,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

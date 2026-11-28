@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1339",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "141bd46b34a22b58efb2e401987dc148bca80674d858409ffae3324ede99e5a3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "acaaa9f4c6849c86e0571e1bf651e89c3275129d1703b8ee5d7ec8031f4761d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:07:22.580+00:00",
+  "response_received_utc": "2026-11-27T22:07:32.795+00:00",
+  "first_request_sent_utc": "2026-11-27T22:07:22.580+00:00",
+  "latency_seconds": 10.214,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:07:22.580+00:00",
+    "received_utc": "2026-11-27T22:07:32.795+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.214,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文省略了主语和时态标记，'Waited a few hours' 是悬垂分词结构，缺乏语法主语，且未体现‘等’的持续性或完成性（如 'have been waiting' 或 'had been waiting'），导致动作主体与时间关系模糊；'a few hours' 语义基本对应，但未保留源文中隐含的被动等待感与时间煎熬感。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘等’译为 'waited' 形式正确但体貌失当（缺进行/完成体）；语法上为不完整句子（无主语、无上下文支撑），准确性中等；错误类型属语法缺失+语义弱化；段落结构不适用（单句无段落）；分阶段评估显示语法不合格，准确性受限于形式缺陷，整体一致性尚可但基础薄弱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中 'Waited a few hours' 作为标题或字幕常见省略结构，符合目标文化对简洁性与语境依赖的接受习惯，无文化习语冲突，也无需本地化调整，属于中性、通用表达，文化适配合理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未标明语境（如对话、字幕、日志、医疗记录等），导致时态、人称、正式度等风格选择缺乏依据；在需明确责任主体或时间参照的专业场景（如客服日志、法庭笔录）中会引发歧义，语境锚定不足。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817243,
+   "id": "chatcmpl-7e32d250-d4dd-9c64-ad8f-55336091a0a0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 395,
+    "prompt_tokens": 687,
+    "total_tokens": 1082
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文省略了主语和时态标记，'Waited a few hours' 是悬垂分词结构，缺乏语法主语，且未体现‘等’的持续性或完成性（如 'have been waiting' 或 'had been waiting'），导致动作主体与时间关系模糊；'a few hours' 语义基本对应，但未保留源文中隐含的被动等待感与时间煎熬感。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘等’译为 'waited' 形式正确但体貌失当（缺进行/完成体）；语法上为不完整句子（无主语、无上下文支撑），准确性中等；错误类型属语法缺失+语义弱化；段落结构不适用（单句无段落）；分阶段评估显示语法不合格，准确性受限于形式缺陷，整体一致性尚可但基础薄弱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中 'Waited a few hours' 作为标题或字幕常见省略结构，符合目标文化对简洁性与语境依赖的接受习惯，无文化习语冲突，也无需本地化调整，属于中性、通用表达，文化适配合理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未标明语境（如对话、字幕、日志、医疗记录等），导致时态、人称、正式度等风格选择缺乏依据；在需明确责任主体或时间参照的专业场景（如客服日志、法庭笔录）中会引发歧义，语境锚定不足。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文省略了主语和时态标记，'Waited a few hours' 是悬垂分词结构，缺乏语法主语，且未体现‘等’的持续性或完成性（如 'have been waiting' 或 'had been waiting'），导致动作主体与时间关系模糊；'a few hours' 语义基本对应，但未保留源文中隐含的被动等待感与时间煎熬感。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘等’译为 'waited' 形式正确但体貌失当（缺进行/完成体）；语法上为不完整句子（无主语、无上下文支撑），准确性中等；错误类型属语法缺失+语义弱化；段落结构不适用（单句无段落）；分阶段评估显示语法不合格，准确性受限于形式缺陷，整体一致性尚可但基础薄弱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中 'Waited a few hours' 作为标题或字幕常见省略结构，符合目标文化对简洁性与语境依赖的接受习惯，无文化习语冲突，也无需本地化调整，属于中性、通用表达，文化适配合理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未标明语境（如对话、字幕、日志、医疗记录等），导致时态、人称、正式度等风格选择缺乏依据；在需明确责任主体或时间参照的专业场景（如客服日志、法庭笔录）中会引发歧义，语境锚定不足。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013396,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

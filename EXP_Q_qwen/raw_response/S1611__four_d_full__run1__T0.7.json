@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1611",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1a24054754b20a46b7c674db8ff148dae824985fafd2e3eb15c903ee661b4829"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d8fa8126d1a0f255f52792b9acc3db133e17f886b2541d1494c04cf50fbb2e11",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:18.601+00:00",
+  "response_received_utc": "2026-11-27T22:29:28.673+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:18.601+00:00",
+  "latency_seconds": 10.072,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:18.601+00:00",
+    "received_utc": "2026-11-27T22:29:28.673+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.072,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'下城分局'错译为'downtown branch'（应为Xiacheng Branch），'新京报'错译为'New York Times'，人名'吉佳丽'和'吉佳艳'均音译错误且混淆为同一拼写Jigari，'募捐'误译为'raised a donation'（应为'was raising funds'或'spearheaded a fundraising campaign for'），且语法上'raised a donation for her sister Jigari'错误暗示姐妹同名，彻底扭曲事实。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译且未作核查；准确性完全失效；段落结构虽保留时间-主体-引述框架，但因核心信息全错而无法传达原意；语法错误频出（如主谓搭配不当、冠词缺失、专有名词失范），准确性与一致性双重崩溃。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将中国地方公安分局译为'downtown branch'暴露对中国特色行政体系无知；将国内主流媒体《新京报》直译为国际知名媒体'New York Times'构成严重文化误植，未做任何本地化适配或加注说明，违背基本跨文化翻译伦理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不匹配新闻报道语境：专业机构名称、媒体名称、人名 transliteration 均违反中文专名英译国家标准（GB/T 16159）及国际新闻惯例；未体现中国基层公安宣传工作的正式性与公信力，语言风格粗糙失当。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818559,
+   "id": "chatcmpl-77315034-851e-9021-a89a-5aa22909ff47",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 394,
+    "prompt_tokens": 747,
+    "total_tokens": 1141
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'下城分局'错译为'downtown branch'（应为Xiacheng Branch），'新京报'错译为'New York Times'，人名'吉佳丽'和'吉佳艳'均音译错误且混淆为同一拼写Jigari，'募捐'误译为'raised a donation'（应为'was raising funds'或'spearheaded a fundraising campaign for'），且语法上'raised a donation for her sister Jigari'错误暗示姐妹同名，彻底扭曲事实。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译且未作核查；准确性完全失效；段落结构虽保留时间-主体-引述框架，但因核心信息全错而无法传达原意；语法错误频出（如主谓搭配不当、冠词缺失、专有名词失范），准确性与一致性双重崩溃。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将中国地方公安分局译为'downtown branch'暴露对中国特色行政体系无知；将国内主流媒体《新京报》直译为国际知名媒体'New York Times'构成严重文化误植，未做任何本地化适配或加注说明，违背基本跨文化翻译伦理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不匹配新闻报道语境：专业机构名称、媒体名称、人名 transliteration 均违反中文专名英译国家标准（GB/T 16159）及国际新闻惯例；未体现中国基层公安宣传工作的正式性与公信力，语言风格粗糙失当。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'下城分局'错译为'downtown branch'（应为Xiacheng Branch），'新京报'错译为'New York Times'，人名'吉佳丽'和'吉佳艳'均音译错误且混淆为同一拼写Jigari，'募捐'误译为'raised a donation'（应为'was raising funds'或'spearheaded a fundraising campaign for'），且语法上'raised a donation for her sister Jigari'错误暗示姐妹同名，彻底扭曲事实。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全数误译且未作核查；准确性完全失效；段落结构虽保留时间-主体-引述框架，但因核心信息全错而无法传达原意；语法错误频出（如主谓搭配不当、冠词缺失、专有名词失范），准确性与一致性双重崩溃。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将中国地方公安分局译为'downtown branch'暴露对中国特色行政体系无知；将国内主流媒体《新京报》直译为国际知名媒体'New York Times'构成严重文化误植，未做任何本地化适配或加注说明，违背基本跨文化翻译伦理。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不匹配新闻报道语境：专业机构名称、媒体名称、人名 transliteration 均违反中文专名英译国家标准（GB/T 16159）及国际新闻惯例；未体现中国基层公安宣传工作的正式性与公信力，语言风格粗糙失当。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013856,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

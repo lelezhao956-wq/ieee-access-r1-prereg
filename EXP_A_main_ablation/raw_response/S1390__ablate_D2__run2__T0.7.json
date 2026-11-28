@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1390",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2217f044f113ba15eb38916df8dcfc1bb114cfef4bed2cc6b696d398e10aff93"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3718a2d45eac8f10ab507839efa19e31f39695f45f8804afa1069756f010b680",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:59:10.771+00:00",
+  "response_received_utc": "2026-11-27T22:59:12.451+00:00",
+  "first_request_sent_utc": "2026-11-27T22:59:10.771+00:00",
+  "latency_seconds": 1.68,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:59:10.771+00:00",
+    "received_utc": "2026-11-27T22:59:12.451+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.68,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "95b965ba-dba3-4ac0-8958-103ad00d1b41",
+   "object": "chat.completion",
+   "created": 1795820350,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文的并列关系（疑惑，害怕）错误处理为因果关系（confused and afraid that...），导致语义结构改变和信息丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未按指令要求对prompt_routing维度进行评估，输出中缺少该维度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"源文无特定文化习语，译文用词常规，但未处理中文并列结构在英语中的自然表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但因果结构改变了原句的语境逻辑，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 206,
+    "total_tokens": 741,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 535
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文的并列关系（疑惑，害怕）错误处理为因果关系（confused and afraid that...），导致语义结构改变和信息丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未按指令要求对prompt_routing维度进行评估，输出中缺少该维度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"源文无特定文化习语，译文用词常规，但未处理中文并列结构在英语中的自然表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但因果结构改变了原句的语境逻辑，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文的并列关系（疑惑，害怕）错误处理为因果关系（confused and afraid that...），导致语义结构改变和信息丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未按指令要求对prompt_routing维度进行评估，输出中缺少该维度。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"源文无特定文化习语，译文用词常规，但未处理中文并列结构在英语中的自然表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但因果结构改变了原句的语境逻辑，影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001359,
+ "api_key_env_var": "LLM_API_KEY"
+}

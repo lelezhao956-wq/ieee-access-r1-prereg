@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0121",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "79def38c09c1e016d15df08ecbe383d1ca3d5b5109a9380e4a779a72f9667d83"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b49435ce6a9a8a89a9b5b8354c63c82cd7e730868774abc7296b8936b872f837",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:53:20.279+00:00",
+  "response_received_utc": "2026-11-27T22:53:21.866+00:00",
+  "first_request_sent_utc": "2026-11-27T22:53:20.279+00:00",
+  "latency_seconds": 1.587,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:53:20.279+00:00",
+    "received_utc": "2026-11-27T22:53:21.866+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.587,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "499069bb-e069-4dfe-9d2b-3f46399de340",
+   "object": "chat.completion",
+   "created": 1795820000,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：将“not registering my voice”译为“没有注册我的声音”属字面直译，在中文中语义不通，正确应为“未能识别我的声音”；其余信息基本保留，无重大遗漏。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语“speech to text”译作“语音转文本”恰当，“microphone port”译作“麦克风端口”可接受；但“registering”一词多义处理错误，导致核心语义偏差，语法结构本身通顺无歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"产品名与功能描述符合中文技术语境，无文化专有项需特殊映射；仅“注册我的声音”不符合中文技术表达习惯，但不涉及文化背景缺失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"整体适配智能手表技术讨论的语境，但“注册声音”在专业表达中不自然，可能让读者误解为主动登记声音而非设备未能识别，影响专业语境下的可读性。\"}, \"overall_score\": 2.8}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 583,
+    "completion_tokens": 264,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 583
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：将“not registering my voice”译为“没有注册我的声音”属字面直译，在中文中语义不通，正确应为“未能识别我的声音”；其余信息基本保留，无重大遗漏。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语“speech to text”译作“语音转文本”恰当，“microphone port”译作“麦克风端口”可接受；但“registering”一词多义处理错误，导致核心语义偏差，语法结构本身通顺无歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"产品名与功能描述符合中文技术语境，无文化专有项需特殊映射；仅“注册我的声音”不符合中文技术表达习惯，但不涉及文化背景缺失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"整体适配智能手表技术讨论的语境，但“注册声音”在专业表达中不自然，可能让读者误解为主动登记声音而非设备未能识别，影响专业语境下的可读性。\"}, \"overall_score\": 2.8}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：将“not registering my voice”译为“没有注册我的声音”属字面直译，在中文中语义不通，正确应为“未能识别我的声音”；其余信息基本保留，无重大遗漏。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语“speech to text”译作“语音转文本”恰当，“microphone port”译作“麦克风端口”可接受；但“registering”一词多义处理错误，导致核心语义偏差，语法结构本身通顺无歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"产品名与功能描述符合中文技术语境，无文化专有项需特殊映射；仅“注册我的声音”不符合中文技术表达习惯，但不涉及文化背景缺失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"整体适配智能手表技术讨论的语境，但“注册声音”在专业表达中不自然，可能让读者误解为主动登记声音而非设备未能识别，影响专业语境下的可读性。\"}, \"overall_score\": 2.8}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001639,
+ "api_key_env_var": "LLM_API_KEY"
+}

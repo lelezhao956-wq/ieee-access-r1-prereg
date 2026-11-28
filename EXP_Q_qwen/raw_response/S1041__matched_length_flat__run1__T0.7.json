@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1041",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f1c04f54c9c33433e828e7ce3ffae0b5b53da57b4ceedab9c1a60d101a9c296b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "db2d478b2c284243d9486a3ca4befe0baa2afd5eda93dc75b194199c94f71997",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:33.790+00:00",
+  "response_received_utc": "2026-11-27T22:16:42.184+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:33.790+00:00",
+  "latency_seconds": 8.394,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:33.790+00:00",
+    "received_utc": "2026-11-27T22:16:42.184+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.394,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心概念：'古着'（vintage clothing）被错译为'ancient work'和'ancient books'，完全偏离原意；'百度词条'被直译为'ask Baidu entries'，语法和语义均错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的指令性语用功能（引导新手查阅术语定义），反而生成了不合逻辑的荒诞指令（'ask Baidu ancient books entries'），导致用户无法执行原意动作。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'古着'是东亚二手时尚文化专有概念，对应英文标准术语'vintage clothing'，而译文用'ancient work/books'唤起西方对文物/古籍的联想，造成严重文化错位与语义污染。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离电商消费语境：源文面向首次购买古着的中文消费者，需提供可操作的术语认知支持；译文却虚构出'购买古籍'场景，且'Baidu entries'不符合英语母语者搜索行为（应为'search Baidu for...'或'look up...'）。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817794,
+   "id": "chatcmpl-2ee8515c-a660-98f7-969c-3c180c3a636e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 706,
+    "total_tokens": 1024
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心概念：'古着'（vintage clothing）被错译为'ancient work'和'ancient books'，完全偏离原意；'百度词条'被直译为'ask Baidu entries'，语法和语义均错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的指令性语用功能（引导新手查阅术语定义），反而生成了不合逻辑的荒诞指令（'ask Baidu ancient books entries'），导致用户无法执行原意动作。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'古着'是东亚二手时尚文化专有概念，对应英文标准术语'vintage clothing'，而译文用'ancient work/books'唤起西方对文物/古籍的联想，造成严重文化错位与语义污染。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离电商消费语境：源文面向首次购买古着的中文消费者，需提供可操作的术语认知支持；译文却虚构出'购买古籍'场景，且'Baidu entries'不符合英语母语者搜索行为（应为'search Baidu for...'或'look up...'）。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心概念：'古着'（vintage clothing）被错译为'ancient work'和'ancient books'，完全偏离原意；'百度词条'被直译为'ask Baidu entries'，语法和语义均错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的指令性语用功能（引导新手查阅术语定义），反而生成了不合逻辑的荒诞指令（'ask Baidu ancient books entries'），导致用户无法执行原意动作。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'古着'是东亚二手时尚文化专有概念，对应英文标准术语'vintage clothing'，而译文用'ancient work/books'唤起西方对文物/古籍的联想，造成严重文化错位与语义污染。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离电商消费语境：源文面向首次购买古着的中文消费者，需提供可操作的术语认知支持；译文却虚构出'购买古籍'场景，且'Baidu entries'不符合英语母语者搜索行为（应为'search Baidu for...'或'look up...'）。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012008,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

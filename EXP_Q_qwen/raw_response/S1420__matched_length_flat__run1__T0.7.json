@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1420",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b53a81f92034637d390f855663289df8915f359dbb7d8f56bc144454e00000a3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d89461238466c7af52c7b77bf3d1244ed8f399a088f7444a1f4111c65b160fbd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:30.143+00:00",
+  "response_received_utc": "2026-11-27T21:52:40.617+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:30.143+00:00",
+  "latency_seconds": 10.474,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:30.143+00:00",
+    "received_utc": "2026-11-27T21:52:40.617+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.474,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息（帮助59位互联网客户、承保线下产品、每人年省保费2000–3000元），但'underwriting offline products'存在语义偏差：源文‘承保线下产品’指为客户提供线下保险产品的投保服务，而非译文所暗示的‘我本人执行承保决策’，易误解为说话人具备核保资质；更准确应为‘facilitating enrollment in offline insurance products’或‘helping customers purchase offline insurance products’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，未添加、删减或重组关键要素（人数、客户类型、产品性质、节约金额及单位），句式清晰对应，符合直译+可读性平衡的提示要求。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘互联网客户’译为‘Internet customers’在英语语境中略显宽泛（可能被理解为电商用户或网民），而中文原意特指通过互联网渠道获取的保险客户，更贴切可译为‘online-sourced insurance customers’；但‘yuan/year’保留人民币单位并加/year符合国际商务文本惯例，文化适配度总体良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于保险销售或客户服务语境下基本合理，但‘underwriting’一词严重脱离真实行业语境（一线销售/客服人员不执行承保，承保由保险公司核保部门完成），削弱了专业可信度；应使用‘enrolling’, ‘purchasing’, 或 ‘securing coverage for’等更符合角色定位的动词。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816351,
+   "id": "chatcmpl-b043a7a8-6c66-9ebe-8713-8cb0a04445c7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 413,
+    "prompt_tokens": 714,
+    "total_tokens": 1127
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息（帮助59位互联网客户、承保线下产品、每人年省保费2000–3000元），但'underwriting offline products'存在语义偏差：源文‘承保线下产品’指为客户提供线下保险产品的投保服务，而非译文所暗示的‘我本人执行承保决策’，易误解为说话人具备核保资质；更准确应为‘facilitating enrollment in offline insurance products’或‘helping customers purchase offline insurance products’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，未添加、删减或重组关键要素（人数、客户类型、产品性质、节约金额及单位），句式清晰对应，符合直译+可读性平衡的提示要求。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘互联网客户’译为‘Internet customers’在英语语境中略显宽泛（可能被理解为电商用户或网民），而中文原意特指通过互联网渠道获取的保险客户，更贴切可译为‘online-sourced insurance customers’；但‘yuan/year’保留人民币单位并加/year符合国际商务文本惯例，文化适配度总体良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于保险销售或客户服务语境下基本合理，但‘underwriting’一词严重脱离真实行业语境（一线销售/客服人员不执行承保，承保由保险公司核保部门完成），削弱了专业可信度；应使用‘enrolling’, ‘purchasing’, 或 ‘securing coverage for’等更符合角色定位的动词。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息（帮助59位互联网客户、承保线下产品、每人年省保费2000–3000元），但'underwriting offline products'存在语义偏差：源文‘承保线下产品’指为客户提供线下保险产品的投保服务，而非译文所暗示的‘我本人执行承保决策’，易误解为说话人具备核保资质；更准确应为‘facilitating enrollment in offline insurance products’或‘helping customers purchase offline insurance products’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，未添加、删减或重组关键要素（人数、客户类型、产品性质、节约金额及单位），句式清晰对应，符合直译+可读性平衡的提示要求。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘互联网客户’译为‘Internet customers’在英语语境中略显宽泛（可能被理解为电商用户或网民），而中文原意特指通过互联网渠道获取的保险客户，更贴切可译为‘online-sourced insurance customers’；但‘yuan/year’保留人民币单位并加/year符合国际商务文本惯例，文化适配度总体良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于保险销售或客户服务语境下基本合理，但‘underwriting’一词严重脱离真实行业语境（一线销售/客服人员不执行承保，承保由保险公司核保部门完成），削弱了专业可信度；应使用‘enrolling’, ‘purchasing’, 或 ‘securing coverage for’等更符合角色定位的动词。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013972,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

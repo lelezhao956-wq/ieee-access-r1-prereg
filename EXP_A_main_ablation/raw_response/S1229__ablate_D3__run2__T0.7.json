@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1229",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4c072ce03751a93bbabc462c24ad1ce5083fa31c86b84f38f6b2ff72f3c5dd46"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0ac1866b19abd510ef67dd07096ebe24717fb47bac2d205df76073762879782b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:12:18.306+00:00",
+  "response_received_utc": "2026-11-27T23:12:21.473+00:00",
+  "first_request_sent_utc": "2026-11-27T23:12:18.306+00:00",
+  "latency_seconds": 3.167,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:12:18.306+00:00",
+    "received_utc": "2026-11-27T23:12:21.473+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.167,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "76090559-77e5-405f-a849-e3ffa1f0e6fc",
+   "object": "chat.completion",
+   "created": 1795821138,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“无人能匹”译为“No one can match them”虽可接受，但“绝对是可以一马当先”的强调语气略有减弱）和误译（“背锅”译为“backing the blame”不准确，应为“taking the blame”），且“救火”译为“fighting fires”在上下文中可能产生歧义（字面意思与比喻义混淆）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“项目经理”译为“project managers”恰当，但“搬砖”直译为“carrying bricks”未能传达比喻义，“背锅”误译；整体准确性一般，语法结构基本正确但存在时态不一致（“there is”与“can lead”时态不协调），段落结构基本清晰但衔接稍显生硬。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化特定表达处理不足：“搬砖”直译丢失了比喻含义，“背锅”误译导致文化意象扭曲，且未提供任何背景信息帮助目标读者理解这些中文网络用语的内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配项目管理领域的专业语境，但“救火”等术语在目标文化中可能被误解为字面意义，且整体语言风格偏向直译，未能充分本地化，影响了目标读者的理解。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 371,
+    "total_tokens": 1034,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 151
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“无人能匹”译为“No one can match them”虽可接受，但“绝对是可以一马当先”的强调语气略有减弱）和误译（“背锅”译为“backing the blame”不准确，应为“taking the blame”），且“救火”译为“fighting fires”在上下文中可能产生歧义（字面意思与比喻义混淆）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“项目经理”译为“project managers”恰当，但“搬砖”直译为“carrying bricks”未能传达比喻义，“背锅”误译；整体准确性一般，语法结构基本正确但存在时态不一致（“there is”与“can lead”时态不协调），段落结构基本清晰但衔接稍显生硬。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化特定表达处理不足：“搬砖”直译丢失了比喻含义，“背锅”误译导致文化意象扭曲，且未提供任何背景信息帮助目标读者理解这些中文网络用语的内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配项目管理领域的专业语境，但“救火”等术语在目标文化中可能被误解为字面意义，且整体语言风格偏向直译，未能充分本地化，影响了目标读者的理解。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“无人能匹”译为“No one can match them”虽可接受，但“绝对是可以一马当先”的强调语气略有减弱）和误译（“背锅”译为“backing the blame”不准确，应为“taking the blame”），且“救火”译为“fighting fires”在上下文中可能产生歧义（字面意思与比喻义混淆）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“项目经理”译为“project managers”恰当，但“搬砖”直译为“carrying bricks”未能传达比喻义，“背锅”误译；整体准确性一般，语法结构基本正确但存在时态不一致（“there is”与“can lead”时态不协调），段落结构基本清晰但衔接稍显生硬。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化特定表达处理不足：“搬砖”直译丢失了比喻含义，“背锅”误译导致文化意象扭曲，且未提供任何背景信息帮助目标读者理解这些中文网络用语的内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配项目管理领域的专业语境，但“救火”等术语在目标文化中可能被误解为字面意义，且整体语言风格偏向直译，未能充分本地化，影响了目标读者的理解。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00164524,
+ "api_key_env_var": "LLM_API_KEY"
+}

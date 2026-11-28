@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0060",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cc7548d2ff8d8cfee409ab0b95f1405e56a0a8064b768272e25ec4fb44a887f3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "579bf686c085f05230fb21568a901d23f949c8aa99c5c9f9e8d936b24c799240",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:15.714+00:00",
+  "response_received_utc": "2026-11-27T22:19:26.532+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:15.714+00:00",
+  "latency_seconds": 10.818,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:15.714+00:00",
+    "received_utc": "2026-11-27T22:19:26.532+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.818,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'old Barber Vintage Vibe'被误译为‘旧的理发师复古盛传’（完全无意义），'for a fraction of the price'错译为‘价格的一小部分’（应为‘远低于其价格’或‘仅需其一小部分价格’），且‘virtually zero maintenance’漏译‘virtually’并生硬直译为‘几乎零维护’，未体现口语化强调语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的营销语境和修辞意图——原文使用夸张、怀旧、性价比导向的广告语言（如‘close relative’‘Vintage Vibe’‘fraction of the price’），而译文沦为字面堆砌，丢失全部说服力与品牌调性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Straight/Cut Throat razor’作为西方传统剃须文化符号，译为‘直式/切喉剃须刀’虽字面可懂，但‘Cut Throat razor’在中文消费语境中易引发负面联想，未采用通用译名‘直柄剃刀’或加注说明；‘Barber Vintage Vibe’完全未实现文化适配，‘复古盛传’属无中生有，无法唤起目标受众对经典理发文化的共鸣。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商产品文案的实际语境：缺乏对消费者关切点（安全性、易用性、怀旧体验）的精准回应，句式生硬断裂（如‘为您提供……的价格的一小部分’语法错误），未将‘zero maintenance’转化为中文用户理解的‘无需保养’或‘免维护设计’等自然表达。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817956,
+   "id": "chatcmpl-71ead6d9-e21e-9645-842d-db7f6213f499",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 430,
+    "prompt_tokens": 716,
+    "total_tokens": 1146
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'old Barber Vintage Vibe'被误译为‘旧的理发师复古盛传’（完全无意义），'for a fraction of the price'错译为‘价格的一小部分’（应为‘远低于其价格’或‘仅需其一小部分价格’），且‘virtually zero maintenance’漏译‘virtually’并生硬直译为‘几乎零维护’，未体现口语化强调语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的营销语境和修辞意图——原文使用夸张、怀旧、性价比导向的广告语言（如‘close relative’‘Vintage Vibe’‘fraction of the price’），而译文沦为字面堆砌，丢失全部说服力与品牌调性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Straight/Cut Throat razor’作为西方传统剃须文化符号，译为‘直式/切喉剃须刀’虽字面可懂，但‘Cut Throat razor’在中文消费语境中易引发负面联想，未采用通用译名‘直柄剃刀’或加注说明；‘Barber Vintage Vibe’完全未实现文化适配，‘复古盛传’属无中生有，无法唤起目标受众对经典理发文化的共鸣。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商产品文案的实际语境：缺乏对消费者关切点（安全性、易用性、怀旧体验）的精准回应，句式生硬断裂（如‘为您提供……的价格的一小部分’语法错误），未将‘zero maintenance’转化为中文用户理解的‘无需保养’或‘免维护设计’等自然表达。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'old Barber Vintage Vibe'被误译为‘旧的理发师复古盛传’（完全无意义），'for a fraction of the price'错译为‘价格的一小部分’（应为‘远低于其价格’或‘仅需其一小部分价格’），且‘virtually zero maintenance’漏译‘virtually’并生硬直译为‘几乎零维护’，未体现口语化强调语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的营销语境和修辞意图——原文使用夸张、怀旧、性价比导向的广告语言（如‘close relative’‘Vintage Vibe’‘fraction of the price’），而译文沦为字面堆砌，丢失全部说服力与品牌调性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Straight/Cut Throat razor’作为西方传统剃须文化符号，译为‘直式/切喉剃须刀’虽字面可懂，但‘Cut Throat razor’在中文消费语境中易引发负面联想，未采用通用译名‘直柄剃刀’或加注说明；‘Barber Vintage Vibe’完全未实现文化适配，‘复古盛传’属无中生有，无法唤起目标受众对经典理发文化的共鸣。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商产品文案的实际语境：缺乏对消费者关切点（安全性、易用性、怀旧体验）的精准回应，句式生硬断裂（如‘为您提供……的价格的一小部分’语法错误），未将‘zero maintenance’转化为中文用户理解的‘无需保养’或‘免维护设计’等自然表达。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014328,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

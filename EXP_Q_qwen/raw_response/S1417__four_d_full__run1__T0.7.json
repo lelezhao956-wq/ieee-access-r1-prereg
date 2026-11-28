@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1417",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "60ddc859ee1a296b79f83ac190e06eb2c4657b49ea1afb6e4b5b68b7fc680e96"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "51cde352e4918e03daf20140c1a0e6cf55024cd49c9f112bda08dbe70e7cb84d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:44.808+00:00",
+  "response_received_utc": "2026-11-27T22:11:53.991+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:44.808+00:00",
+  "latency_seconds": 9.183,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:44.808+00:00",
+    "received_utc": "2026-11-27T22:11:53.991+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.183,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘另一间’指代不明，未体现‘另一间系统/房间/办公室’的逻辑关系），误译‘不太方便’为‘not convenient’（应强调系统操作不便而非物理不便），且‘they use another room’主语‘they’无源文依据，造成指代错误和语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘系统’译为‘system’恰当，但‘另一间’未标注指代对象（如‘another system’或‘a different room’），语法层面主谓不一致（‘the system is… they use…’）、逻辑断裂；准确性差，整体结构未传达源文隐含的对比/替代关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未使用英语文化习语，但‘not convenient’属中性表达，未适配英语母语者对系统可用性（usability）的惯常表述（如‘clunky’, ‘unintuitive’, ‘hard to use’），文化适配不足但无冒犯性错误。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全缺失任务背景线索（如IT系统、办公场所或医疗环境），未体现专业语境下‘系统’与‘房间’可能存在的技术映射（如不同服务器机房、隔离终端区），导致读者无法推断真实场景。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817505,
+   "id": "chatcmpl-3912b745-648e-9b0a-94eb-7f88a847f23a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 698,
+    "total_tokens": 1054
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘另一间’指代不明，未体现‘另一间系统/房间/办公室’的逻辑关系），误译‘不太方便’为‘not convenient’（应强调系统操作不便而非物理不便），且‘they use another room’主语‘they’无源文依据，造成指代错误和语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘系统’译为‘system’恰当，但‘另一间’未标注指代对象（如‘another system’或‘a different room’），语法层面主谓不一致（‘the system is… they use…’）、逻辑断裂；准确性差，整体结构未传达源文隐含的对比/替代关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未使用英语文化习语，但‘not convenient’属中性表达，未适配英语母语者对系统可用性（usability）的惯常表述（如‘clunky’, ‘unintuitive’, ‘hard to use’），文化适配不足但无冒犯性错误。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全缺失任务背景线索（如IT系统、办公场所或医疗环境），未体现专业语境下‘系统’与‘房间’可能存在的技术映射（如不同服务器机房、隔离终端区），导致读者无法推断真实场景。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘另一间’指代不明，未体现‘另一间系统/房间/办公室’的逻辑关系），误译‘不太方便’为‘not convenient’（应强调系统操作不便而非物理不便），且‘they use another room’主语‘they’无源文依据，造成指代错误和语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘系统’译为‘system’恰当，但‘另一间’未标注指代对象（如‘another system’或‘a different room’），语法层面主谓不一致（‘the system is… they use…’）、逻辑断裂；准确性差，整体结构未传达源文隐含的对比/替代关系。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未使用英语文化习语，但‘not convenient’属中性表达，未适配英语母语者对系统可用性（usability）的惯常表述（如‘clunky’, ‘unintuitive’, ‘hard to use’），文化适配不足但无冒犯性错误。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全缺失任务背景线索（如IT系统、办公场所或医疗环境），未体现专业语境下‘系统’与‘房间’可能存在的技术映射（如不同服务器机房、隔离终端区），导致读者无法推断真实场景。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

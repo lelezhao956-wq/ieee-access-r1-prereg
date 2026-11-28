@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0288",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "da10d07464e089588c489e501bf1abdf973dc37831475d0bc890a28df4001e4a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "56f6b7fc2a8f5556290a7f4b034d0ef2acb629605a6277c6d4bd3827aa1f57cd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:39.770+00:00",
+  "response_received_utc": "2026-11-27T21:47:48.313+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:39.770+00:00",
+  "latency_seconds": 8.542,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:39.770+00:00",
+    "received_utc": "2026-11-27T21:47:48.313+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.542,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘它是怎么做到的？’错误地将疑问焦点从事件结果或过程（how did it go? ≈ ‘情况如何？进展怎样？’）扭曲为对主语能力或机制的追问，完全丢失了源文作为寒暄式结果询问的核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为典型对话启始/跟进话轮的语用功能，错将中性、开放的结果评估问句转译为带有技术性或因果探究倾向的设问，导致交际意图严重错配。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文中‘怎么样？’是自然对应的寒暄表达，但译文选择生硬直译字面结构‘怎么做到的’，引入了英语母语者不会产生的隐含质疑或惊奇语气，文化适配度偏低但未造成冒犯性误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文‘how did it go?’高度依赖语境（如面试、演讲、会议后），默认询问整体体验/结果；译文脱离该默认语境锚点，强行植入‘实现机制’这一无关语境框架，导致指涉失焦。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816060,
+   "id": "chatcmpl-00749836-f8fd-96be-8423-466eff99ac50",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 313,
+    "prompt_tokens": 659,
+    "total_tokens": 972
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘它是怎么做到的？’错误地将疑问焦点从事件结果或过程（how did it go? ≈ ‘情况如何？进展怎样？’）扭曲为对主语能力或机制的追问，完全丢失了源文作为寒暄式结果询问的核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为典型对话启始/跟进话轮的语用功能，错将中性、开放的结果评估问句转译为带有技术性或因果探究倾向的设问，导致交际意图严重错配。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文中‘怎么样？’是自然对应的寒暄表达，但译文选择生硬直译字面结构‘怎么做到的’，引入了英语母语者不会产生的隐含质疑或惊奇语气，文化适配度偏低但未造成冒犯性误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文‘how did it go?’高度依赖语境（如面试、演讲、会议后），默认询问整体体验/结果；译文脱离该默认语境锚点，强行植入‘实现机制’这一无关语境框架，导致指涉失焦。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘它是怎么做到的？’错误地将疑问焦点从事件结果或过程（how did it go? ≈ ‘情况如何？进展怎样？’）扭曲为对主语能力或机制的追问，完全丢失了源文作为寒暄式结果询问的核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为典型对话启始/跟进话轮的语用功能，错将中性、开放的结果评估问句转译为带有技术性或因果探究倾向的设问，导致交际意图严重错配。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文中‘怎么样？’是自然对应的寒暄表达，但译文选择生硬直译字面结构‘怎么做到的’，引入了英语母语者不会产生的隐含质疑或惊奇语气，文化适配度偏低但未造成冒犯性误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文‘how did it go?’高度依赖语境（如面试、演讲、会议后），默认询问整体体验/结果；译文脱离该默认语境锚点，强行植入‘实现机制’这一无关语境框架，导致指涉失焦。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011532,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

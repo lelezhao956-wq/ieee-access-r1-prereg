@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1118",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "37c05fb385a4db6353e14bd94e741805284ab9426dac9af00227922a7ee9368f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6085734d9155e1e8a10f1b00c915c09d092b1a937dbade06216caafee6320016",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:04:47.875+00:00",
+  "response_received_utc": "2026-11-27T23:04:49.807+00:00",
+  "first_request_sent_utc": "2026-11-27T23:04:47.875+00:00",
+  "latency_seconds": 1.933,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:04:47.875+00:00",
+    "received_utc": "2026-11-27T23:04:49.807+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.933,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1df7be5d-2baa-428f-a554-ff1c31ed9e23",
+   "object": "chat.completion",
+   "created": 1795820688,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键数字误译：0.71万吨应为0.71万吨（7100吨），译文写成0.71 million tons（71万吨），且10.85万吨应为108,500 tons而非108,500 tons（实为10.85万吨），数字错误严重；但主要信息结构基本保留。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务类型识别正确，按新闻翻译处理，但数字单位转换错误反映领域知识不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"机构名称和地名翻译规范，文化特定表达如'裸鲤'译为naked carp可接受，无重大文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"新闻语体适配，专业术语基本准确，但数字单位错误影响专业可信度。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 677,
+    "completion_tokens": 222,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 165
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键数字误译：0.71万吨应为0.71万吨（7100吨），译文写成0.71 million tons（71万吨），且10.85万吨应为108,500 tons而非108,500 tons（实为10.85万吨），数字错误严重；但主要信息结构基本保留。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务类型识别正确，按新闻翻译处理，但数字单位转换错误反映领域知识不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"机构名称和地名翻译规范，文化特定表达如'裸鲤'译为naked carp可接受，无重大文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"新闻语体适配，专业术语基本准确，但数字单位错误影响专业可信度。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键数字误译：0.71万吨应为0.71万吨（7100吨），译文写成0.71 million tons（71万吨），且10.85万吨应为108,500 tons而非108,500 tons（实为10.85万吨），数字错误严重；但主要信息结构基本保留。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务类型识别正确，按新闻翻译处理，但数字单位转换错误反映领域知识不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"机构名称和地名翻译规范，文化特定表达如'裸鲤'译为naked carp可接受，无重大文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"新闻语体适配，专业术语基本准确，但数字单位错误影响专业可信度。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00106324,
+ "api_key_env_var": "LLM_API_KEY"
+}

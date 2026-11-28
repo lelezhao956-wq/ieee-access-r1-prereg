@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1426",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b67e236cbe20f90d72b616a6700a143c7f0fd0e91c238e1755178c01165b9999"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3c3dcd9a2e3c7b06e0ae8e3f557b897b0311589a0e5beeecdc460df43d13a921",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:40.552+00:00",
+  "response_received_utc": "2026-11-27T22:32:49.995+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:40.552+00:00",
+  "latency_seconds": 9.443,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:40.552+00:00",
+    "received_utc": "2026-11-27T22:32:49.995+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.443,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的请求意图和核心语义——询问某事（隐含为预订、订单或服务）是否被取消，‘Can you help me check if it was cancelled?’ 完全对应‘可以帮我查看有没有取消吗’，时态、情态和疑问结构均恰当。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实复现源文的交互功能：这是一个礼貌的求助型疑问句，译文使用‘Can you help me…’自然对应中文‘可以帮我…吗’的委婉请求结构，句式类型、主语隐含逻辑（双方共知‘it’所指）、动词层级（‘check’对应‘查看’）均精准对齐。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在服务场景下表达取消确认时均倾向使用被动/中性表述（如‘was cancelled’/‘有没有取消’），避免归责，符合跨文化交际惯例；‘help me check’也体现英语母语者惯用的协作式语气，无文化不适或冗余负载。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"尽管源文未明示上下文，但译文保留了源文必要的语境开放性——用‘it’承袭对话中已知的前指对象（如订单、预约），与中文‘有没有取消’的零形回指策略一致，符合真实服务对话中依赖共有语境的理解习惯。\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818761,
+   "id": "chatcmpl-ca9346bc-613c-9650-a412-2d80369f9f3b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 365,
+    "prompt_tokens": 666,
+    "total_tokens": 1031
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的请求意图和核心语义——询问某事（隐含为预订、订单或服务）是否被取消，‘Can you help me check if it was cancelled?’ 完全对应‘可以帮我查看有没有取消吗’，时态、情态和疑问结构均恰当。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实复现源文的交互功能：这是一个礼貌的求助型疑问句，译文使用‘Can you help me…’自然对应中文‘可以帮我…吗’的委婉请求结构，句式类型、主语隐含逻辑（双方共知‘it’所指）、动词层级（‘check’对应‘查看’）均精准对齐。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在服务场景下表达取消确认时均倾向使用被动/中性表述（如‘was cancelled’/‘有没有取消’），避免归责，符合跨文化交际惯例；‘help me check’也体现英语母语者惯用的协作式语气，无文化不适或冗余负载。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"尽管源文未明示上下文，但译文保留了源文必要的语境开放性——用‘it’承袭对话中已知的前指对象（如订单、预约），与中文‘有没有取消’的零形回指策略一致，符合真实服务对话中依赖共有语境的理解习惯。\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的请求意图和核心语义——询问某事（隐含为预订、订单或服务）是否被取消，‘Can you help me check if it was cancelled?’ 完全对应‘可以帮我查看有没有取消吗’，时态、情态和疑问结构均恰当。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实复现源文的交互功能：这是一个礼貌的求助型疑问句，译文使用‘Can you help me…’自然对应中文‘可以帮我…吗’的委婉请求结构，句式类型、主语隐含逻辑（双方共知‘it’所指）、动词层级（‘check’对应‘查看’）均精准对齐。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在服务场景下表达取消确认时均倾向使用被动/中性表述（如‘was cancelled’/‘有没有取消’），避免归责，符合跨文化交际惯例；‘help me check’也体现英语母语者惯用的协作式语气，无文化不适或冗余负载。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"尽管源文未明示上下文，但译文保留了源文必要的语境开放性——用‘it’承袭对话中已知的前指对象（如订单、预约），与中文‘有没有取消’的零形回指策略一致，符合真实服务对话中依赖共有语境的理解习惯。\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

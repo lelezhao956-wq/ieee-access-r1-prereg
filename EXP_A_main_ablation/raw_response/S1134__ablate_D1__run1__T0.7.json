@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1134",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "74d3a6054e36239afacb85a0318860ef944506674ec945f67e21a566a68bc5dc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a56ee9c8b13de58061a5b54049561ac55d09683b703e9d40e2b7332231fe8dc0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:53.702+00:00",
+  "response_received_utc": "2026-11-27T22:12:55.043+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:53.702+00:00",
+  "latency_seconds": 1.341,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:53.702+00:00",
+    "received_utc": "2026-11-27T22:12:55.043+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.341,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "98a6e358-6f6b-4bca-8a41-c731c43afb63",
+   "object": "chat.completion",
+   "created": 1795817573,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键单位翻译错误：'0.71万吨' 应为 '7,100 tons' 而非 '0.71 million tons'（相差约100倍），导致事实性错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语 '裸鲤' 译为 'naked carp' 可接受，但单位换算错误未在准确性评估中被纠正，整体传达失真。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'裸鲤' 直译 'naked carp' 在英语中可理解，无需特殊文化调整；但单位错误影响跨文化信息传递。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为新闻标题，译文未适配英语新闻的简洁规范（如 'Qinghai Lake naked carp reserves up 7,100 tons this year'），且数字错误破坏专业语境。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 231,
+    "total_tokens": 799,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 568
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键单位翻译错误：'0.71万吨' 应为 '7,100 tons' 而非 '0.71 million tons'（相差约100倍），导致事实性错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语 '裸鲤' 译为 'naked carp' 可接受，但单位换算错误未在准确性评估中被纠正，整体传达失真。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'裸鲤' 直译 'naked carp' 在英语中可理解，无需特殊文化调整；但单位错误影响跨文化信息传递。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为新闻标题，译文未适配英语新闻的简洁规范（如 'Qinghai Lake naked carp reserves up 7,100 tons this year'），且数字错误破坏专业语境。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键单位翻译错误：'0.71万吨' 应为 '7,100 tons' 而非 '0.71 million tons'（相差约100倍），导致事实性错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语 '裸鲤' 译为 'naked carp' 可接受，但单位换算错误未在准确性评估中被纠正，整体传达失真。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'裸鲤' 直译 'naked carp' 在英语中可理解，无需特殊文化调整；但单位错误影响跨文化信息传递。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为新闻标题，译文未适配英语新闻的简洁规范（如 'Qinghai Lake naked carp reserves up 7,100 tons this year'），且数字错误破坏专业语境。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001492,
+ "api_key_env_var": "LLM_API_KEY"
+}

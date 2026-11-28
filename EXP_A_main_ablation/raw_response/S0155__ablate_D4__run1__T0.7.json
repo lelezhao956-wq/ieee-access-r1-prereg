@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0155",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "31e2c3b3356580204543f298837d566f33b10235462f524246012e3962d62221"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5c8271f25cefa91fedb19bcd1ff730f00c68202148343834f8d7ee8c2d2b0867",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:11.050+00:00",
+  "response_received_utc": "2026-11-27T22:40:12.215+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:11.050+00:00",
+  "latency_seconds": 1.165,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:11.050+00:00",
+    "received_utc": "2026-11-27T22:40:12.215+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.165,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "90535cc3-a4fc-44dc-9cc4-6d54f57d104e",
+   "object": "chat.completion",
+   "created": 1795819211,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“rental”误译为“租金”，原文意为“租来的车”，导致“交还租金”语义不通；虽基本保留损失清单信息，但关键误译造成语义扭曲。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rental”处理不当，未按上下文译为“租车/租赁车辆”，且“rear of the car”译为“车尾”可接受，但整体准确性因核心误译受损。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车损坏赔偿属常见跨文化场景，译文未涉及特殊文化习语，但“rental”误译削弱了目标读者对租车语境的理解。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 185,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 222
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“rental”误译为“租金”，原文意为“租来的车”，导致“交还租金”语义不通；虽基本保留损失清单信息，但关键误译造成语义扭曲。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rental”处理不当，未按上下文译为“租车/租赁车辆”，且“rear of the car”译为“车尾”可接受，但整体准确性因核心误译受损。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车损坏赔偿属常见跨文化场景，译文未涉及特殊文化习语，但“rental”误译削弱了目标读者对租车语境的理解。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“rental”误译为“租金”，原文意为“租来的车”，导致“交还租金”语义不通；虽基本保留损失清单信息，但关键误译造成语义扭曲。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rental”处理不当，未按上下文译为“租车/租赁车辆”，且“rear of the car”译为“车尾”可接受，但整体准确性因核心误译受损。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车损坏赔偿属常见跨文化场景，译文未涉及特殊文化习语，但“rental”误译削弱了目标读者对租车语境的理解。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00096968,
+ "api_key_env_var": "LLM_API_KEY"
+}

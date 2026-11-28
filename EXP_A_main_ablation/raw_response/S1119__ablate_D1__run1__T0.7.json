@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1119",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9da80795d5ef95b3ee1dd83c54685768945fee90e73039c57043da75682d9e20"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d57c54e52bccd002cb8769c7be5cfcaa387d43f95f017a33737852bbe80ee530",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:08.495+00:00",
+  "response_received_utc": "2026-11-27T22:15:11.526+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:08.495+00:00",
+  "latency_seconds": 3.032,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:08.495+00:00",
+    "received_utc": "2026-11-27T22:15:11.526+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.032,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "579ddb9a-282a-408f-af67-a6fa3cbae6f5",
+   "object": "chat.completion",
+   "created": 1795817708,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键数字单位误译：'几千万甚至是几个亿'译为'tens of millions or even hundreds of billions'，'几个亿'应为'hundreds of millions'而非'hundreds of billions'，且'你想那么多的厂家'的'想'（考虑/想想）被误译为'think so many manufacturers'，改变了主语和语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"按步骤检查发现：关键术语'广告费'译法基本可行，但数字表达严重误译导致准确性不足；语法上句子结构松散，'And you think...'与后句衔接不自然；整体一致性因数字错误和主语偏移而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文'你想'作为话语标记译为'you think'虽不地道但可理解，数字文化表达（万/亿）转换时未按英语习惯正确换算，跨文化适应不足但无严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配商务讨论语境，'hundreds of billions'严重夸大广告费规模，且'what does this cost'未能准确传达'这个费用何来'（费用从何而来/谁承担）的质疑语气。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 314,
+    "total_tokens": 887,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 573
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键数字单位误译：'几千万甚至是几个亿'译为'tens of millions or even hundreds of billions'，'几个亿'应为'hundreds of millions'而非'hundreds of billions'，且'你想那么多的厂家'的'想'（考虑/想想）被误译为'think so many manufacturers'，改变了主语和语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"按步骤检查发现：关键术语'广告费'译法基本可行，但数字表达严重误译导致准确性不足；语法上句子结构松散，'And you think...'与后句衔接不自然；整体一致性因数字错误和主语偏移而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文'你想'作为话语标记译为'you think'虽不地道但可理解，数字文化表达（万/亿）转换时未按英语习惯正确换算，跨文化适应不足但无严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配商务讨论语境，'hundreds of billions'严重夸大广告费规模，且'what does this cost'未能准确传达'这个费用何来'（费用从何而来/谁承担）的质疑语气。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键数字单位误译：'几千万甚至是几个亿'译为'tens of millions or even hundreds of billions'，'几个亿'应为'hundreds of millions'而非'hundreds of billions'，且'你想那么多的厂家'的'想'（考虑/想想）被误译为'think so many manufacturers'，改变了主语和语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"按步骤检查发现：关键术语'广告费'译法基本可行，但数字表达严重误译导致准确性不足；语法上句子结构松散，'And you think...'与后句衔接不自然；整体一致性因数字错误和主语偏移而受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文'你想'作为话语标记译为'you think'虽不地道但可理解，数字文化表达（万/亿）转换时未按英语习惯正确换算，跨文化适应不足但无严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配商务讨论语境，'hundreds of billions'严重夸大广告费规模，且'what does this cost'未能准确传达'这个费用何来'（费用从何而来/谁承担）的质疑语气。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001829,
+ "api_key_env_var": "LLM_API_KEY"
+}

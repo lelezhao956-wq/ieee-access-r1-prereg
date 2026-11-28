@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1141",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "badc736dc30bade64069c794e12d7b7bfe6bf9d2fa27a313d520f05cf19d9cf7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "62d5a5d409155cdf0eabbfad3e89630c00302f2098879a0b34b4d7692b73c890",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:04.756+00:00",
+  "response_received_utc": "2026-11-27T22:30:14.664+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:04.756+00:00",
+  "latency_seconds": 9.907,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:04.756+00:00",
+    "received_utc": "2026-11-27T22:30:14.664+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.907,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在多处语义断裂和语法错误（如‘whether it is a special-purpose cosmetic product’缺少谓语动词，‘suitable for skin texture combination’应为‘suitable for combination skin’），导致关键属性表述不准确或难以理解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按源文逻辑结构进行合理组织，将并列属性强行直译为零散短语堆砌，缺乏英语产品描述应有的语法完整性与信息分层（如未将‘是否为特殊用途化妆品否’正确译为‘Not a special-purpose cosmetic’），提示意图严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"部分中式表达（如‘高端大气’直译为‘high-end atmosphere’）未适配英语消费语境中自然的营销用语（应译为‘luxurious and sophisticated’等），但核心功能术语（如‘moisturizing’‘hydrating’）基本符合目标市场认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全忽视电商产品页的语境惯例：未将参数转化为符合英文阅读习惯的规范格式（如‘120ml+120ml+100ml+6g*3’未说明是套装组成；‘7700+人评价’译为‘7700 + people have evaluated it’不符合英文数字与单位空格规范且语态生硬；‘99% approval rate’应为‘99% positive rating’），严重影响专业可信度。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818605,
+   "id": "chatcmpl-6b77e0db-2cf2-98e5-a19d-f0f3c3659325",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 391,
+    "prompt_tokens": 909,
+    "total_tokens": 1300
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在多处语义断裂和语法错误（如‘whether it is a special-purpose cosmetic product’缺少谓语动词，‘suitable for skin texture combination’应为‘suitable for combination skin’），导致关键属性表述不准确或难以理解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按源文逻辑结构进行合理组织，将并列属性强行直译为零散短语堆砌，缺乏英语产品描述应有的语法完整性与信息分层（如未将‘是否为特殊用途化妆品否’正确译为‘Not a special-purpose cosmetic’），提示意图严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"部分中式表达（如‘高端大气’直译为‘high-end atmosphere’）未适配英语消费语境中自然的营销用语（应译为‘luxurious and sophisticated’等），但核心功能术语（如‘moisturizing’‘hydrating’）基本符合目标市场认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全忽视电商产品页的语境惯例：未将参数转化为符合英文阅读习惯的规范格式（如‘120ml+120ml+100ml+6g*3’未说明是套装组成；‘7700+人评价’译为‘7700 + people have evaluated it’不符合英文数字与单位空格规范且语态生硬；‘99% approval rate’应为‘99% positive rating’），严重影响专业可信度。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在多处语义断裂和语法错误（如‘whether it is a special-purpose cosmetic product’缺少谓语动词，‘suitable for skin texture combination’应为‘suitable for combination skin’），导致关键属性表述不准确或难以理解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未按源文逻辑结构进行合理组织，将并列属性强行直译为零散短语堆砌，缺乏英语产品描述应有的语法完整性与信息分层（如未将‘是否为特殊用途化妆品否’正确译为‘Not a special-purpose cosmetic’），提示意图严重偏离。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"部分中式表达（如‘高端大气’直译为‘high-end atmosphere’）未适配英语消费语境中自然的营销用语（应译为‘luxurious and sophisticated’等），但核心功能术语（如‘moisturizing’‘hydrating’）基本符合目标市场认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全忽视电商产品页的语境惯例：未将参数转化为符合英文阅读习惯的规范格式（如‘120ml+120ml+100ml+6g*3’未说明是套装组成；‘7700+人评价’译为‘7700 + people have evaluated it’不符合英文数字与单位空格规范且语态生硬；‘99% approval rate’应为‘99% positive rating’），严重影响专业可信度。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015092,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

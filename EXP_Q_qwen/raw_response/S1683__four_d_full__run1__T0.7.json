@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1683",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9be9a021aa21681f7316e790066c69767e0a5dda04c70da448e14e75d493b393"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6cc1a55514a23fc4ce3ce4dfa7f7413f5cc5d103587e089b3b94d55c526bc885",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:12.524+00:00",
+  "response_received_utc": "2026-11-27T21:55:25.248+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:12.524+00:00",
+  "latency_seconds": 12.725,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:12.524+00:00",
+    "received_utc": "2026-11-27T21:55:25.248+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.725,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏‘红茶’（black tea在中文语境中特指发酵茶，但此处‘红茶’应译为red tea或更为准确的Chinese black tea；而源文‘采完绿茶采红茶、黑茶’明确并列三种茶类，译文误将‘红茶’和‘黑茶’合并为‘green tea and black tea’，导致语义严重错乱，且‘采完…采…’的时间顺序与并列关系被扭曲\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘红茶’未被单独译出（应为red tea或oolong-informed distinction，但实际译为black tea，造成与中国茶分类体系冲突）；‘产值’误译为‘output value’（正确应为‘output value’可接受，但更精准为‘output value’或‘production value’，问题不大），主要错误在于结构误析：源文‘采完绿茶采红茶、黑茶’是‘绿茶→红茶→黑茶’的时序+并列，译文简化为‘after picking green tea and black tea’，完全丢失红茶独立地位及采摘序列逻辑\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中国茶类命名的文化专有性：英语中black tea泛指全发酵茶（如印度阿萨姆），而中国‘红茶’实为fully oxidized tea，虽国际惯用black tea，但源文并列‘红茶、黑茶’（即red tea and dark tea/fermented post-processed tea），必须区分；译文用同一术语black tea指代两者，引发文化指称混淆，未做必要注释或术语区分\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配农业经济报道语境基本合格，但未体现茶产业季节性轮作的专业逻辑（‘一年四季有收入’源于多茶类错峰采摘，译文‘all year round’笼统成立，但未呼应前文轮作机制，削弱专业说服力；术语‘tea gardens’可接受，但‘output value’略显生硬，行业常用‘production value’或‘revenue per mu’等更具体表达）\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816513,
+   "id": "chatcmpl-11c8d1bc-399b-9342-aa2e-87d073fcca92",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 516,
+    "prompt_tokens": 741,
+    "total_tokens": 1257
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏‘红茶’（black tea在中文语境中特指发酵茶，但此处‘红茶’应译为red tea或更为准确的Chinese black tea；而源文‘采完绿茶采红茶、黑茶’明确并列三种茶类，译文误将‘红茶’和‘黑茶’合并为‘green tea and black tea’，导致语义严重错乱，且‘采完…采…’的时间顺序与并列关系被扭曲\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘红茶’未被单独译出（应为red tea或oolong-informed distinction，但实际译为black tea，造成与中国茶分类体系冲突）；‘产值’误译为‘output value’（正确应为‘output value’可接受，但更精准为‘output value’或‘production value’，问题不大），主要错误在于结构误析：源文‘采完绿茶采红茶、黑茶’是‘绿茶→红茶→黑茶’的时序+并列，译文简化为‘after picking green tea and black tea’，完全丢失红茶独立地位及采摘序列逻辑\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中国茶类命名的文化专有性：英语中black tea泛指全发酵茶（如印度阿萨姆），而中国‘红茶’实为fully oxidized tea，虽国际惯用black tea，但源文并列‘红茶、黑茶’（即red tea and dark tea/fermented post-processed tea），必须区分；译文用同一术语black tea指代两者，引发文化指称混淆，未做必要注释或术语区分\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配农业经济报道语境基本合格，但未体现茶产业季节性轮作的专业逻辑（‘一年四季有收入’源于多茶类错峰采摘，译文‘all year round’笼统成立，但未呼应前文轮作机制，削弱专业说服力；术语‘tea gardens’可接受，但‘output value’略显生硬，行业常用‘production value’或‘revenue per mu’等更具体表达）\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏‘红茶’（black tea在中文语境中特指发酵茶，但此处‘红茶’应译为red tea或更为准确的Chinese black tea；而源文‘采完绿茶采红茶、黑茶’明确并列三种茶类，译文误将‘红茶’和‘黑茶’合并为‘green tea and black tea’，导致语义严重错乱，且‘采完…采…’的时间顺序与并列关系被扭曲\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘红茶’未被单独译出（应为red tea或oolong-informed distinction，但实际译为black tea，造成与中国茶分类体系冲突）；‘产值’误译为‘output value’（正确应为‘output value’可接受，但更精准为‘output value’或‘production value’，问题不大），主要错误在于结构误析：源文‘采完绿茶采红茶、黑茶’是‘绿茶→红茶→黑茶’的时序+并列，译文简化为‘after picking green tea and black tea’，完全丢失红茶独立地位及采摘序列逻辑\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中国茶类命名的文化专有性：英语中black tea泛指全发酵茶（如印度阿萨姆），而中国‘红茶’实为fully oxidized tea，虽国际惯用black tea，但源文并列‘红茶、黑茶’（即red tea and dark tea/fermented post-processed tea），必须区分；译文用同一术语black tea指代两者，引发文化指称混淆，未做必要注释或术语区分\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配农业经济报道语境基本合格，但未体现茶产业季节性轮作的专业逻辑（‘一年四季有收入’源于多茶类错峰采摘，译文‘all year round’笼统成立，但未呼应前文轮作机制，削弱专业说服力；术语‘tea gardens’可接受，但‘output value’略显生硬，行业常用‘production value’或‘revenue per mu’等更具体表达）\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016248,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

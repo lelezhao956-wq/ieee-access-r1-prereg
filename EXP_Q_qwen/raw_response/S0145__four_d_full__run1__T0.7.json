@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0145",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3bd405a771f4dc14105961698669d38ac3b7324284295acb58098c0bf57cb43a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3b2d4f9f346d352dd8633a837d42be25013679eb50f1704e4d07639951de31ab",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:56.761+00:00",
+  "response_received_utc": "2026-11-27T21:42:06.774+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:56.761+00:00",
+  "latency_seconds": 10.013,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:56.761+00:00",
+    "received_utc": "2026-11-27T21:42:06.774+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.013,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'tinsel'错译为‘金属丝’（应为‘亮彩带/圣诞亮片饰带’），'mixing households'漏译核心政策含义（指英国新冠期间禁止不同家庭混居的禁令），且‘穿着金属丝’语义荒谬，造成事实性错误；‘not socially distanced’结构被错误切分，削弱因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘tinsel’‘socially distanced’‘mixing households’均处理失当；语法层面将破折号后内容误作同位语修饰‘Santa hat’，导致逻辑主次颠倒；整体未按源文‘现象—违规特征—政策语境’三层递进结构传达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射英国‘household mixing’这一特定防疫政策概念，直译‘混合家庭’引发中文读者误解（易理解为婚恋或人口学概念）；‘tinsel’未转化为中文读者熟悉的‘圣诞拉花/亮彩带’，丧失节日文化具象感；缺乏对‘social distancing’在英防疫语境中作为法定行为规范的权威性传达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻报道专业语境，缺失对英国疫情政策背景的隐含锚定；‘戴着两名助手’等表述违背中文新闻语体规范；未通过措辞（如‘违反防疫规定’‘跨家庭聚会’）补足目标文化读者所需的制度性背景信息。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815717,
+   "id": "chatcmpl-865e47a5-c957-9fc4-87aa-61933f9ae203",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 391,
+    "prompt_tokens": 759,
+    "total_tokens": 1150
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'tinsel'错译为‘金属丝’（应为‘亮彩带/圣诞亮片饰带’），'mixing households'漏译核心政策含义（指英国新冠期间禁止不同家庭混居的禁令），且‘穿着金属丝’语义荒谬，造成事实性错误；‘not socially distanced’结构被错误切分，削弱因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘tinsel’‘socially distanced’‘mixing households’均处理失当；语法层面将破折号后内容误作同位语修饰‘Santa hat’，导致逻辑主次颠倒；整体未按源文‘现象—违规特征—政策语境’三层递进结构传达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射英国‘household mixing’这一特定防疫政策概念，直译‘混合家庭’引发中文读者误解（易理解为婚恋或人口学概念）；‘tinsel’未转化为中文读者熟悉的‘圣诞拉花/亮彩带’，丧失节日文化具象感；缺乏对‘social distancing’在英防疫语境中作为法定行为规范的权威性传达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻报道专业语境，缺失对英国疫情政策背景的隐含锚定；‘戴着两名助手’等表述违背中文新闻语体规范；未通过措辞（如‘违反防疫规定’‘跨家庭聚会’）补足目标文化读者所需的制度性背景信息。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'tinsel'错译为‘金属丝’（应为‘亮彩带/圣诞亮片饰带’），'mixing households'漏译核心政策含义（指英国新冠期间禁止不同家庭混居的禁令），且‘穿着金属丝’语义荒谬，造成事实性错误；‘not socially distanced’结构被错误切分，削弱因果逻辑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘tinsel’‘socially distanced’‘mixing households’均处理失当；语法层面将破折号后内容误作同位语修饰‘Santa hat’，导致逻辑主次颠倒；整体未按源文‘现象—违规特征—政策语境’三层递进结构传达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射英国‘household mixing’这一特定防疫政策概念，直译‘混合家庭’引发中文读者误解（易理解为婚恋或人口学概念）；‘tinsel’未转化为中文读者熟悉的‘圣诞拉花/亮彩带’，丧失节日文化具象感；缺乏对‘social distancing’在英防疫语境中作为法定行为规范的权威性传达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻报道专业语境，缺失对英国疫情政策背景的隐含锚定；‘戴着两名助手’等表述违背中文新闻语体规范；未通过措辞（如‘违反防疫规定’‘跨家庭聚会’）补足目标文化读者所需的制度性背景信息。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013892,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

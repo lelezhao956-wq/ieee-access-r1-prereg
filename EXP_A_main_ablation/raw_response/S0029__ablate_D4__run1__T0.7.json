@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0029",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "816a7dbe9809cd9654e9b6912622c5f9b118fd1a332fcc270b750dd0d771c4da"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "15ab0c3d01c479942900d8b1cadc194cdba18543cc445cf71e19b65d98cee3e3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:13.155+00:00",
+  "response_received_utc": "2026-11-27T22:31:14.607+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:13.155+00:00",
+  "latency_seconds": 1.452,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:13.155+00:00",
+    "received_utc": "2026-11-27T22:31:14.607+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.452,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "350d7fa6-85c6-4671-a19f-863c58e13900",
+   "object": "chat.completion",
+   "created": 1795818673,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'shuttlebays'和'shuttlecraft'未翻译，'studio set'误译为'工作室套装'，'represent'误译为'代表'，导致核心语义丢失和误解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语未恰当翻译，'set'的多义性处理错误，整体准确性差，仅保留部分结构。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"影视制作术语未做文化适应，直译导致目标文化读者难以理解，不符合中文表达规范。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 160,
+    "total_tokens": 722,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 306
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'shuttlebays'和'shuttlecraft'未翻译，'studio set'误译为'工作室套装'，'represent'误译为'代表'，导致核心语义丢失和误解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语未恰当翻译，'set'的多义性处理错误，整体准确性差，仅保留部分结构。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"影视制作术语未做文化适应，直译导致目标文化读者难以理解，不符合中文表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'shuttlebays'和'shuttlecraft'未翻译，'studio set'误译为'工作室套装'，'represent'误译为'代表'，导致核心语义丢失和误解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语未恰当翻译，'set'的多义性处理错误，整体准确性差，仅保留部分结构。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"影视制作术语未做文化适应，直译导致目标文化读者难以理解，不符合中文表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00095112,
+ "api_key_env_var": "LLM_API_KEY"
+}

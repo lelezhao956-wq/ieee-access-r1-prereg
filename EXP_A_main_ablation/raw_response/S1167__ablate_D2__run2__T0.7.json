@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1167",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b0d637afc973c4ac0e084ec09b35182e2ee4d71ea9d2cd24cf702fd0738f227f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ded4a92353182728716b176656f82fc8ad4df072cc699d27610c37fb2ec431bc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:20.461+00:00",
+  "response_received_utc": "2026-11-27T22:00:22.460+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:20.461+00:00",
+  "latency_seconds": 1.999,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:20.461+00:00",
+    "received_utc": "2026-11-27T22:00:22.460+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.999,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "99da713c-1977-425c-aa79-a1e608747fa3",
+   "object": "chat.completion",
+   "created": 1795816820,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐词对应但存在多处语义问题：'Bologna was selected as a new reading basic catalogue'语法错误且语义混乱（应为该书入选博洛尼亚书展或相关目录），'black book about color'丢失'一本'的量词感但尚可，'Genuine Edition'生硬对应'正版'，整体传达源文信息但不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未适配图书营销文案的目标语言风格，如'hardcover illustration'应为'hardcover illustrated'，'Preschool children's books'与'3 to 6 years old children's picture book'重复冗余，缺乏英语图书标题/描述的流畅表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专有名词如'Peng Yi'、'Relay Publishing House'直接音译/直译可接受，'Bologna'保留原文化指称但未说明是书展奖项，目标文化读者可能难以理解'入选新阅读基础目录'的本地语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文作为图书元数据/标题描述缺乏专业出版领域术语的规范处理（如'Bologna'应明确为Bologna Children's Book Fair相关荣誉），且'new reading basic catalogue'为中式直译，未提供足够背景信息帮助目标读者理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 599,
+    "completion_tokens": 343,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 215
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐词对应但存在多处语义问题：'Bologna was selected as a new reading basic catalogue'语法错误且语义混乱（应为该书入选博洛尼亚书展或相关目录），'black book about color'丢失'一本'的量词感但尚可，'Genuine Edition'生硬对应'正版'，整体传达源文信息但不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未适配图书营销文案的目标语言风格，如'hardcover illustration'应为'hardcover illustrated'，'Preschool children's books'与'3 to 6 years old children's picture book'重复冗余，缺乏英语图书标题/描述的流畅表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专有名词如'Peng Yi'、'Relay Publishing House'直接音译/直译可接受，'Bologna'保留原文化指称但未说明是书展奖项，目标文化读者可能难以理解'入选新阅读基础目录'的本地语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文作为图书元数据/标题描述缺乏专业出版领域术语的规范处理（如'Bologna'应明确为Bologna Children's Book Fair相关荣誉），且'new reading basic catalogue'为中式直译，未提供足够背景信息帮助目标读者理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐词对应但存在多处语义问题：'Bologna was selected as a new reading basic catalogue'语法错误且语义混乱（应为该书入选博洛尼亚书展或相关目录），'black book about color'丢失'一本'的量词感但尚可，'Genuine Edition'生硬对应'正版'，整体传达源文信息但不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未适配图书营销文案的目标语言风格，如'hardcover illustration'应为'hardcover illustrated'，'Preschool children's books'与'3 to 6 years old children's picture book'重复冗余，缺乏英语图书标题/描述的流畅表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专有名词如'Peng Yi'、'Relay Publishing House'直接音译/直译可接受，'Bologna'保留原文化指称但未说明是书展奖项，目标文化读者可能难以理解'入选新阅读基础目录'的本地语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文作为图书元数据/标题描述缺乏专业出版领域术语的规范处理（如'Bologna'应明确为Bologna Children's Book Fair相关荣誉），且'new reading basic catalogue'为中式直译，未提供足够背景信息帮助目标读者理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159468,
+ "api_key_env_var": "LLM_API_KEY"
+}

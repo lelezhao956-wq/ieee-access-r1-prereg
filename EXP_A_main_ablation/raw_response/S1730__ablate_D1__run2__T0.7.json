@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1730",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "62b2ae650c300d2aaa28d2888b0f488100f624044c38aee4b7ca48b9b21ae2c9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c87aa3e805a20bb049dd1eaab2c9a3013c9f420c3de4abc7134b33d382f993f6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:31.407+00:00",
+  "response_received_utc": "2026-11-27T22:01:32.973+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:31.407+00:00",
+  "latency_seconds": 1.566,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:31.407+00:00",
+    "received_utc": "2026-11-27T22:01:32.973+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.566,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "789fd799-358d-4258-a074-cec6e712118c",
+   "object": "chat.completion",
+   "created": 1795816891,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“台湾领导人”译为“the leader of Taiwan, China”，添加了“China”这一源文未有的限定，改变了原文语义，且“为期两天”译为“of 2 days”生硬不自然。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“视频方式”译法冗余（“in a way of video”），整体句式重复累赘，准确性上因添加“China”导致误译，语义有偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文对“台湾领导人”的处理涉及敏感政治文化语境，添加“China”可能引发歧义或冲突，未恰当考虑目标文化背景与表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般新闻语境不足，表达不够专业简洁，且因添加“China”造成信息不一致，未能准确传达源文细节。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 605,
+    "completion_tokens": 240,
+    "total_tokens": 845,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 605
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“台湾领导人”译为“the leader of Taiwan, China”，添加了“China”这一源文未有的限定，改变了原文语义，且“为期两天”译为“of 2 days”生硬不自然。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“视频方式”译法冗余（“in a way of video”），整体句式重复累赘，准确性上因添加“China”导致误译，语义有偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文对“台湾领导人”的处理涉及敏感政治文化语境，添加“China”可能引发歧义或冲突，未恰当考虑目标文化背景与表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般新闻语境不足，表达不够专业简洁，且因添加“China”造成信息不一致，未能准确传达源文细节。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“台湾领导人”译为“the leader of Taiwan, China”，添加了“China”这一源文未有的限定，改变了原文语义，且“为期两天”译为“of 2 days”生硬不自然。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“视频方式”译法冗余（“in a way of video”），整体句式重复累赘，准确性上因添加“China”导致误译，语义有偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文对“台湾领导人”的处理涉及敏感政治文化语境，添加“China”可能引发歧义或冲突，未恰当考虑目标文化背景与表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般新闻语境不足，表达不够专业简洁，且因添加“China”造成信息不一致，未能准确传达源文细节。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001565,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1324",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d384cbef28ecf74907d2b61869d30702defc5c9fd59f7245d2ba29423d9062dc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "957aecffca3857eb9dd707c3250c10c784ec940eecd89164f90a9e60abe1d588",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:12.008+00:00",
+  "response_received_utc": "2026-11-27T21:55:20.212+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:12.008+00:00",
+  "latency_seconds": 8.204,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:12.008+00:00",
+    "received_utc": "2026-11-27T21:55:20.212+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.204,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的两个核心意图：先查询物流状态，以及希望货物送达；但'If you can'错误归因了主语能力（源文‘如果可以’指物流状态允许/条件具备，而非收件人能否执行配送），存在轻微语义偏移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的祈使—条件—期望三层逻辑结构和话语功能顺序，句式节奏与原文信息推进方式高度一致，指令清晰、条件明确、结果导向自然。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在物流场景下对‘在路上’（on the way）、‘送到就最好’（it's best to deliver it）的表达习惯完全兼容，无文化负载词或隐含预设冲突，符合目标语读者日常商务沟通认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定在物流跟进语境中，但‘it's best to deliver it’略显冗余且主语模糊（未明确是‘you’ deliver还是‘it arrives’），相较源文简洁克制的‘送到就最好’，语境适配度稍逊。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816513,
+   "id": "chatcmpl-30296550-98ac-9f08-82a5-536ef6df0c19",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 310,
+    "prompt_tokens": 687,
+    "total_tokens": 997
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的两个核心意图：先查询物流状态，以及希望货物送达；但'If you can'错误归因了主语能力（源文‘如果可以’指物流状态允许/条件具备，而非收件人能否执行配送），存在轻微语义偏移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的祈使—条件—期望三层逻辑结构和话语功能顺序，句式节奏与原文信息推进方式高度一致，指令清晰、条件明确、结果导向自然。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在物流场景下对‘在路上’（on the way）、‘送到就最好’（it's best to deliver it）的表达习惯完全兼容，无文化负载词或隐含预设冲突，符合目标语读者日常商务沟通认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定在物流跟进语境中，但‘it's best to deliver it’略显冗余且主语模糊（未明确是‘you’ deliver还是‘it arrives’），相较源文简洁克制的‘送到就最好’，语境适配度稍逊。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的两个核心意图：先查询物流状态，以及希望货物送达；但'If you can'错误归因了主语能力（源文‘如果可以’指物流状态允许/条件具备，而非收件人能否执行配送），存在轻微语义偏移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的祈使—条件—期望三层逻辑结构和话语功能顺序，句式节奏与原文信息推进方式高度一致，指令清晰、条件明确、结果导向自然。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在物流场景下对‘在路上’（on the way）、‘送到就最好’（it's best to deliver it）的表达习惯完全兼容，无文化负载词或隐含预设冲突，符合目标语读者日常商务沟通认知。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定在物流跟进语境中，但‘it's best to deliver it’略显冗余且主语模糊（未明确是‘you’ deliver还是‘it arrives’），相较源文简洁克制的‘送到就最好’，语境适配度稍逊。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011696,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

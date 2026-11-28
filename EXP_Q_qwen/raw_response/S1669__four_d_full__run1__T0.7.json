@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1669",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "db41bc51311e6e20bf7224c94439d49bbad19a2f1d4113629cb17a911ef2f57b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ee663681518c2e4f62d56acadd8c79e41a5943325d9a98a259161712f3fb463b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:00.419+00:00",
+  "response_received_utc": "2026-11-27T22:00:11.210+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:00.419+00:00",
+  "latency_seconds": 10.791,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:00.419+00:00",
+    "received_utc": "2026-11-27T22:00:11.210+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.791,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘很有问题’的强调程度（‘very serious issue’而非中性‘has a problem’），且‘rider’在无上下文时易被理解为摩托车手/骑马者，而非外卖平台语境中的‘骑手’（delivery rider/courier）；‘麻烦好好处理’的委婉责备语气弱化为普通祈使句，隐含的投诉严肃性和服务问责感未传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘骑手’误译为模糊的‘rider’，未按平台行业惯例译为‘courier’或‘delivery rider’；‘很有问题’降级为‘has a problem’属误译；语法正确但准确性不足；段落结构简洁却牺牲关键语用功能；分阶段评估显示语法无错，但准确性和一致性均未达专业客服语境要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘rider’在英语文化中无外卖配送员默认义，属文化错配；中文‘麻烦好好处理’含制度性诉求与礼貌施压，英语直译‘please deal with it’缺乏客服场景中应有的责任指向（e.g., ‘please address this urgently’）和机构问责暗示，未适配英语母语用户对服务投诉的预期表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配外卖平台专业语境——行业标准术语应为‘courier’；语气风格偏中性，不符中文原句隐含的升级投诉语境；未通过措辞（如‘immediately’, ‘investigate’, ‘hold accountable’）锚定服务故障处理的正式性，导致目标语言读者难以识别事件严重等级。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816801,
+   "id": "chatcmpl-89094084-3ded-9640-86fb-cb536f905a00",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 426,
+    "prompt_tokens": 703,
+    "total_tokens": 1129
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘很有问题’的强调程度（‘very serious issue’而非中性‘has a problem’），且‘rider’在无上下文时易被理解为摩托车手/骑马者，而非外卖平台语境中的‘骑手’（delivery rider/courier）；‘麻烦好好处理’的委婉责备语气弱化为普通祈使句，隐含的投诉严肃性和服务问责感未传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘骑手’误译为模糊的‘rider’，未按平台行业惯例译为‘courier’或‘delivery rider’；‘很有问题’降级为‘has a problem’属误译；语法正确但准确性不足；段落结构简洁却牺牲关键语用功能；分阶段评估显示语法无错，但准确性和一致性均未达专业客服语境要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘rider’在英语文化中无外卖配送员默认义，属文化错配；中文‘麻烦好好处理’含制度性诉求与礼貌施压，英语直译‘please deal with it’缺乏客服场景中应有的责任指向（e.g., ‘please address this urgently’）和机构问责暗示，未适配英语母语用户对服务投诉的预期表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配外卖平台专业语境——行业标准术语应为‘courier’；语气风格偏中性，不符中文原句隐含的升级投诉语境；未通过措辞（如‘immediately’, ‘investigate’, ‘hold accountable’）锚定服务故障处理的正式性，导致目标语言读者难以识别事件严重等级。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘很有问题’的强调程度（‘very serious issue’而非中性‘has a problem’），且‘rider’在无上下文时易被理解为摩托车手/骑马者，而非外卖平台语境中的‘骑手’（delivery rider/courier）；‘麻烦好好处理’的委婉责备语气弱化为普通祈使句，隐含的投诉严肃性和服务问责感未传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘骑手’误译为模糊的‘rider’，未按平台行业惯例译为‘courier’或‘delivery rider’；‘很有问题’降级为‘has a problem’属误译；语法正确但准确性不足；段落结构简洁却牺牲关键语用功能；分阶段评估显示语法无错，但准确性和一致性均未达专业客服语境要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘rider’在英语文化中无外卖配送员默认义，属文化错配；中文‘麻烦好好处理’含制度性诉求与礼貌施压，英语直译‘please deal with it’缺乏客服场景中应有的责任指向（e.g., ‘please address this urgently’）和机构问责暗示，未适配英语母语用户对服务投诉的预期表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配外卖平台专业语境——行业标准术语应为‘courier’；语气风格偏中性，不符中文原句隐含的升级投诉语境；未通过措辞（如‘immediately’, ‘investigate’, ‘hold accountable’）锚定服务故障处理的正式性，导致目标语言读者难以识别事件严重等级。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014144,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

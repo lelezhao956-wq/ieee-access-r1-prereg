@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0135",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c9e8acc3b0f1994528739fdefa0c4352d601b7e622eadd649249586194a9b31f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3a4039275bc9ed992481c612b84f5de8e4accb7180060b74f460f81073fbd543",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:45.831+00:00",
+  "response_received_utc": "2026-11-27T21:47:54.719+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:45.831+00:00",
+  "latency_seconds": 8.888,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:45.831+00:00",
+    "received_utc": "2026-11-27T21:47:54.719+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.888,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'rider' 在外卖/物流语境中指配送员（骑手），而非乘客；'marked the order as delivered' 是系统操作行为，译为‘标记为已送达’虽字面可通，但未体现平台操作语境，且‘不小心’弱化了责任归属，源文隐含操作失误需澄清的业务含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’译为‘乘客’属严重误译；语法结构正确但逻辑主语错位导致责任主体混淆；段落结构未体现‘checking here again’所暗示的操作追溯性与系统界面语境。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文本地化中‘骑手’已是外卖行业通用术语，译作‘乘客’违背目标文化行业认知；虽无直接文化习语，但术语选择未适配中国O2O平台语境，缺乏对目标用户认知框架的基本映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离外卖平台运维场景——‘rider’必须译为‘骑手’以匹配行业术语规范；‘marked the order as delivered’应体现后台操作属性（如‘误点完成’或‘错误标记为已送达’），当前译文无法支撑客服或运营人员的故障归因判断。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816066,
+   "id": "chatcmpl-8f365864-ee3a-96ea-9b61-46c66c1d4e97",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 339,
+    "prompt_tokens": 712,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'rider' 在外卖/物流语境中指配送员（骑手），而非乘客；'marked the order as delivered' 是系统操作行为，译为‘标记为已送达’虽字面可通，但未体现平台操作语境，且‘不小心’弱化了责任归属，源文隐含操作失误需澄清的业务含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’译为‘乘客’属严重误译；语法结构正确但逻辑主语错位导致责任主体混淆；段落结构未体现‘checking here again’所暗示的操作追溯性与系统界面语境。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文本地化中‘骑手’已是外卖行业通用术语，译作‘乘客’违背目标文化行业认知；虽无直接文化习语，但术语选择未适配中国O2O平台语境，缺乏对目标用户认知框架的基本映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离外卖平台运维场景——‘rider’必须译为‘骑手’以匹配行业术语规范；‘marked the order as delivered’应体现后台操作属性（如‘误点完成’或‘错误标记为已送达’），当前译文无法支撑客服或运营人员的故障归因判断。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'rider' 在外卖/物流语境中指配送员（骑手），而非乘客；'marked the order as delivered' 是系统操作行为，译为‘标记为已送达’虽字面可通，但未体现平台操作语境，且‘不小心’弱化了责任归属，源文隐含操作失误需澄清的业务含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’译为‘乘客’属严重误译；语法结构正确但逻辑主语错位导致责任主体混淆；段落结构未体现‘checking here again’所暗示的操作追溯性与系统界面语境。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文本地化中‘骑手’已是外卖行业通用术语，译作‘乘客’违背目标文化行业认知；虽无直接文化习语，但术语选择未适配中国O2O平台语境，缺乏对目标用户认知框架的基本映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离外卖平台运维场景——‘rider’必须译为‘骑手’以匹配行业术语规范；‘marked the order as delivered’应体现后台操作属性（如‘误点完成’或‘错误标记为已送达’），当前译文无法支撑客服或运营人员的故障归因判断。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012476,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

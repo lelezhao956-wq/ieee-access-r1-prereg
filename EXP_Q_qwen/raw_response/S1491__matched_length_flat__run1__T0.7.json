@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1491",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8cbe9e5dbdedf8df654b58f67b98ef53af321d493cea3f2f43e6eba2c75f2e17"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "74cd8f7c29a828fc7fea9fe87cd1d553237e764e7a734fde6715c71441a03785",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:14.699+00:00",
+  "response_received_utc": "2026-11-27T21:59:23.851+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:14.699+00:00",
+  "latency_seconds": 9.151,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:14.699+00:00",
+    "received_utc": "2026-11-27T21:59:23.851+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.151,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：对对方未能按时送达的责备与对未及早告知的质疑，'can't deliver on time'合理对应'送不到'，'why didn't you tell me earlier'精准对应'怎么不早点讲啊'，语气、逻辑和因果关系完全一致。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息成分（能力缺失、时间性、责任归属、反问语气），无遗漏、无添加、无错位，句式结构自然映射中文口语化反问逻辑，符合提示到输出的忠实路由要求。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语译文使用自然、地道的口语表达（如'why didn't you tell me earlier?'），符合英语母语者在类似情境下的抱怨方式；但中文原句隐含的轻微委屈/失望语气（通过语序和‘啊’体现）在英语中略弱化，未用更细腻的语调标记（如'...earlier? *sigh*'），故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文明确锚定在物流/交付场景中（'deliver'），'on time'补全了中文省略但语境默认的时间维度，'tell me'清晰指向对话双方关系，整体语境一致性高，无需额外上下文即可理解交际意图。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816755,
+   "id": "chatcmpl-81b9b8b4-0ca0-9bf9-bcb0-8902dda1f829",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 355,
+    "prompt_tokens": 675,
+    "total_tokens": 1030
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：对对方未能按时送达的责备与对未及早告知的质疑，'can't deliver on time'合理对应'送不到'，'why didn't you tell me earlier'精准对应'怎么不早点讲啊'，语气、逻辑和因果关系完全一致。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息成分（能力缺失、时间性、责任归属、反问语气），无遗漏、无添加、无错位，句式结构自然映射中文口语化反问逻辑，符合提示到输出的忠实路由要求。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语译文使用自然、地道的口语表达（如'why didn't you tell me earlier?'），符合英语母语者在类似情境下的抱怨方式；但中文原句隐含的轻微委屈/失望语气（通过语序和‘啊’体现）在英语中略弱化，未用更细腻的语调标记（如'...earlier? *sigh*'），故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文明确锚定在物流/交付场景中（'deliver'），'on time'补全了中文省略但语境默认的时间维度，'tell me'清晰指向对话双方关系，整体语境一致性高，无需额外上下文即可理解交际意图。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：对对方未能按时送达的责备与对未及早告知的质疑，'can't deliver on time'合理对应'送不到'，'why didn't you tell me earlier'精准对应'怎么不早点讲啊'，语气、逻辑和因果关系完全一致。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息成分（能力缺失、时间性、责任归属、反问语气），无遗漏、无添加、无错位，句式结构自然映射中文口语化反问逻辑，符合提示到输出的忠实路由要求。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语译文使用自然、地道的口语表达（如'why didn't you tell me earlier?'），符合英语母语者在类似情境下的抱怨方式；但中文原句隐含的轻微委屈/失望语气（通过语序和‘啊’体现）在英语中略弱化，未用更细腻的语调标记（如'...earlier? *sigh*'），故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文明确锚定在物流/交付场景中（'deliver'），'on time'补全了中文省略但语境默认的时间维度，'tell me'清晰指向对话双方关系，整体语境一致性高，无需额外上下文即可理解交际意图。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00125,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

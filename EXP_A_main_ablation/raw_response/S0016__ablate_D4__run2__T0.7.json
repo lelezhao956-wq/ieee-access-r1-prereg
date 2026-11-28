@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0016",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e0286abbe608fa9153ef2518881a825690af0c33e9d88ef90c1ec399088ece42"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8a6843d91765542079deee543b70027a3fe1c890c8f375ba75f7666fce11cfb2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:49.854+00:00",
+  "response_received_utc": "2026-11-27T22:52:51.128+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:49.854+00:00",
+  "latency_seconds": 1.274,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:49.854+00:00",
+    "received_utc": "2026-11-27T22:52:51.128+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.274,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ee973464-2a5e-412a-848a-cbf9d132b7ab",
+   "object": "chat.completion",
+   "created": 1795819970,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达主要信息，但存在误译：'article'应译为'商品/物品'而非'文章'；'until it is available on the website again'的译法'直到它再次在网站上提供'略显生硬，但语义正确；'I am afraid'译为'恐怕'恰当；整体语义基本可理解但不够准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'website'译为'网站'正确，但'article'误译为'文章'；语法结构生硬，如'当它被添加回网站'被动式使用不当；反馈显示误译和表达不自然，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，'winter sale'译为'冬季特卖'符合目标文化表达；整体无跨文化冲突，但译文表达不够地道。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 229,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 220
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达主要信息，但存在误译：'article'应译为'商品/物品'而非'文章'；'until it is available on the website again'的译法'直到它再次在网站上提供'略显生硬，但语义正确；'I am afraid'译为'恐怕'恰当；整体语义基本可理解但不够准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'website'译为'网站'正确，但'article'误译为'文章'；语法结构生硬，如'当它被添加回网站'被动式使用不当；反馈显示误译和表达不自然，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，'winter sale'译为'冬季特卖'符合目标文化表达；整体无跨文化冲突，但译文表达不够地道。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达主要信息，但存在误译：'article'应译为'商品/物品'而非'文章'；'until it is available on the website again'的译法'直到它再次在网站上提供'略显生硬，但语义正确；'I am afraid'译为'恐怕'恰当；整体语义基本可理解但不够准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'website'译为'网站'正确，但'article'误译为'文章'；语法结构生硬，如'当它被添加回网站'被动式使用不当；反馈显示误译和表达不自然，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，'winter sale'译为'冬季特卖'符合目标文化表达；整体无跨文化冲突，但译文表达不够地道。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00114368,
+ "api_key_env_var": "LLM_API_KEY"
+}

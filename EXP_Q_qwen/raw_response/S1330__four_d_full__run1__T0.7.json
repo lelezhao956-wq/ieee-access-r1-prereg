@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1330",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cac49d369165d92ddb23b2f91d0c4c5c4d94d7eb753133cf6ac3cc04c0e088a4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ed8a72a744da33978a163f752af91f8d36af8ae8fbebe7770b3f8daed7d5a599",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:04.819+00:00",
+  "response_received_utc": "2026-11-27T22:32:13.941+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:04.819+00:00",
+  "latency_seconds": 9.122,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:04.819+00:00",
+    "received_utc": "2026-11-27T22:32:13.941+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.122,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'没见到有送'被错误理解为'free'（免费），而源文实际表达的是‘六盒货物未收到/未见配送’，属关键语义丢失与虚构信息；'They're free'完全无源文依据，且引入误导性含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法结构混乱：将单一句子拆为两句导致逻辑断裂；'There are six boxes I haven't seen'模糊了‘没见到’的所指（是没见过盒子？还是没见到送货动作？），未锚定‘送’这一核心动词；关键成分‘有送啊’（表质疑/确认是否已发货）彻底缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘free’是典型文化误植：中文‘没见到有送’属物流场景下的质疑性口语，隐含对履约状态的关切，而英语‘free’触发价格/赠品联想，完全偏离源语用意图，未适配目标文化中物流沟通的常规表达（如‘haven’t been delivered’, ‘not yet shipped’）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离电商/物流语境：未使用行业惯用术语（如‘shipped’, ‘delivered’, ‘tracking status’），‘free’更与售后客服或订单查询场景严重冲突，无法支持真实业务沟通需求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818725,
+   "id": "chatcmpl-3c7a0838-3d30-94cc-aa46-030156239c23",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 698,
+    "total_tokens": 1052
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'没见到有送'被错误理解为'free'（免费），而源文实际表达的是‘六盒货物未收到/未见配送’，属关键语义丢失与虚构信息；'They're free'完全无源文依据，且引入误导性含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法结构混乱：将单一句子拆为两句导致逻辑断裂；'There are six boxes I haven't seen'模糊了‘没见到’的所指（是没见过盒子？还是没见到送货动作？），未锚定‘送’这一核心动词；关键成分‘有送啊’（表质疑/确认是否已发货）彻底缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘free’是典型文化误植：中文‘没见到有送’属物流场景下的质疑性口语，隐含对履约状态的关切，而英语‘free’触发价格/赠品联想，完全偏离源语用意图，未适配目标文化中物流沟通的常规表达（如‘haven’t been delivered’, ‘not yet shipped’）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离电商/物流语境：未使用行业惯用术语（如‘shipped’, ‘delivered’, ‘tracking status’），‘free’更与售后客服或订单查询场景严重冲突，无法支持真实业务沟通需求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'没见到有送'被错误理解为'free'（免费），而源文实际表达的是‘六盒货物未收到/未见配送’，属关键语义丢失与虚构信息；'They're free'完全无源文依据，且引入误导性含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法结构混乱：将单一句子拆为两句导致逻辑断裂；'There are six boxes I haven't seen'模糊了‘没见到’的所指（是没见过盒子？还是没见到送货动作？），未锚定‘送’这一核心动词；关键成分‘有送啊’（表质疑/确认是否已发货）彻底缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘free’是典型文化误植：中文‘没见到有送’属物流场景下的质疑性口语，隐含对履约状态的关切，而英语‘free’触发价格/赠品联想，完全偏离源语用意图，未适配目标文化中物流沟通的常规表达（如‘haven’t been delivered’, ‘not yet shipped’）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离电商/物流语境：未使用行业惯用术语（如‘shipped’, ‘delivered’, ‘tracking status’），‘free’更与售后客服或订单查询场景严重冲突，无法支持真实业务沟通需求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012664,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

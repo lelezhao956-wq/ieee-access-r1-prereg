@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0316",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "83749264b36aeb45513586abb9e1da1770e6e3b3b5fd8a4eab871793ada8fa5f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "eac20944b7f279f684308896c9fd7401e7a506e08801eaa4bbb116aa9c2ad892",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:04.104+00:00",
+  "response_received_utc": "2026-11-27T21:45:13.294+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:04.104+00:00",
+  "latency_seconds": 9.19,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:04.104+00:00",
+    "received_utc": "2026-11-27T21:45:13.294+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.19,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文语义，但‘drift apart’作为固定习语特指关系（如友情、爱情）随时间逐渐疏远，而‘分开’在中文中更常指物理或明确的断绝关系，弱化了‘缓慢、渐进、非主动断裂’的隐含语义，存在细微语义衰减。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘drift apart’被准确识别为关系疏远义，译文语法正确、结构清晰，主谓宾完整，无歧义；‘slowly’对应‘慢慢地’恰当，时态与疑问语气均忠实保留。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘drift apart’是英语中描述人际关系淡化的高频委婉表达，中文无完全对等习语；‘慢慢地分开了吗’虽略显直白，但符合中文口语表达习惯，未引入目标文化不兼容元素，也未过度归化（如译作‘心渐行渐远’则过度文学化），属合理文化适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话语境，语气自然，符合中文人际交流中对敏感关系话题的含蓄表达倾向；虽未显性补充‘关系’主语（如‘你们的关系’），但上下文通常可推知，未影响理解，整体风格一致。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815905,
+   "id": "chatcmpl-decba810-f54e-9f27-9a90-04425a226835",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 688,
+    "total_tokens": 1042
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文语义，但‘drift apart’作为固定习语特指关系（如友情、爱情）随时间逐渐疏远，而‘分开’在中文中更常指物理或明确的断绝关系，弱化了‘缓慢、渐进、非主动断裂’的隐含语义，存在细微语义衰减。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘drift apart’被准确识别为关系疏远义，译文语法正确、结构清晰，主谓宾完整，无歧义；‘slowly’对应‘慢慢地’恰当，时态与疑问语气均忠实保留。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘drift apart’是英语中描述人际关系淡化的高频委婉表达，中文无完全对等习语；‘慢慢地分开了吗’虽略显直白，但符合中文口语表达习惯，未引入目标文化不兼容元素，也未过度归化（如译作‘心渐行渐远’则过度文学化），属合理文化适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话语境，语气自然，符合中文人际交流中对敏感关系话题的含蓄表达倾向；虽未显性补充‘关系’主语（如‘你们的关系’），但上下文通常可推知，未影响理解，整体风格一致。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文语义，但‘drift apart’作为固定习语特指关系（如友情、爱情）随时间逐渐疏远，而‘分开’在中文中更常指物理或明确的断绝关系，弱化了‘缓慢、渐进、非主动断裂’的隐含语义，存在细微语义衰减。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘drift apart’被准确识别为关系疏远义，译文语法正确、结构清晰，主谓宾完整，无歧义；‘slowly’对应‘慢慢地’恰当，时态与疑问语气均忠实保留。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘drift apart’是英语中描述人际关系淡化的高频委婉表达，中文无完全对等习语；‘慢慢地分开了吗’虽略显直白，但符合中文口语表达习惯，未引入目标文化不兼容元素，也未过度归化（如译作‘心渐行渐远’则过度文学化），属合理文化适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话语境，语气自然，符合中文人际交流中对敏感关系话题的含蓄表达倾向；虽未显性补充‘关系’主语（如‘你们的关系’），但上下文通常可推知，未影响理解，整体风格一致。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012584,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

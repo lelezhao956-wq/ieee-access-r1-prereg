@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1210",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "48b64c9032b12a87ad1269091133d2f86aaa831a7272b40dca87342eb9d73327"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ba8bc038d4e97dcf6d52161b22698840e8272478028151b27bdc5a42ef420e5e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:13.996+00:00",
+  "response_received_utc": "2026-11-27T21:49:23.946+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:13.996+00:00",
+  "latency_seconds": 9.951,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:13.996+00:00",
+    "received_utc": "2026-11-27T21:49:23.946+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.951,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'high-speed rail actually home' 是对'高铁居然之家'的字面硬译，完全丢失品牌名'Juyi Home'和地理/商业语义；'you will be on The Dianping'语法错误且语义荒谬；遗漏'找装修公司，就上大众点评'的号召性功能语义与平台定位\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全错（'高铁居然之家'未识别为专有商标'Juyi Home at Urumqi High-Speed Rail Station'；语法结构混乱，主谓宾断裂，连词滥用，段落逻辑崩解，未按步骤分层处理错误类型\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化映射：'居然之家'是全国连锁家居卖场品牌，必须音译+解释或采用既定英文名'Juyi Home'；'大众点评'应译为'Dianping'（国际通用品牌名），而非'The Dianping'（冠词错误且文化陌生化）；目标文化中不存在'actually home'这种表达，造成严重文化误读\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不适配本地化商业信息服务语境：未采用O2O平台标准英文话术（如'Find trusted renovation contractors on Dianping'），专业术语（营业时间→business hours虽可接受但缺少标准格式open/closing hours）、品牌命名、行动号召（'就上...'→'Go to Dianping'或'Book now on Dianping'）全部失效\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816154,
+   "id": "chatcmpl-6295d98e-b760-908d-b9e3-68bf774a902f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 390,
+    "prompt_tokens": 759,
+    "total_tokens": 1149
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'high-speed rail actually home' 是对'高铁居然之家'的字面硬译，完全丢失品牌名'Juyi Home'和地理/商业语义；'you will be on The Dianping'语法错误且语义荒谬；遗漏'找装修公司，就上大众点评'的号召性功能语义与平台定位\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全错（'高铁居然之家'未识别为专有商标'Juyi Home at Urumqi High-Speed Rail Station'；语法结构混乱，主谓宾断裂，连词滥用，段落逻辑崩解，未按步骤分层处理错误类型\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化映射：'居然之家'是全国连锁家居卖场品牌，必须音译+解释或采用既定英文名'Juyi Home'；'大众点评'应译为'Dianping'（国际通用品牌名），而非'The Dianping'（冠词错误且文化陌生化）；目标文化中不存在'actually home'这种表达，造成严重文化误读\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不适配本地化商业信息服务语境：未采用O2O平台标准英文话术（如'Find trusted renovation contractors on Dianping'），专业术语（营业时间→business hours虽可接受但缺少标准格式open/closing hours）、品牌命名、行动号召（'就上...'→'Go to Dianping'或'Book now on Dianping'）全部失效\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'high-speed rail actually home' 是对'高铁居然之家'的字面硬译，完全丢失品牌名'Juyi Home'和地理/商业语义；'you will be on The Dianping'语法错误且语义荒谬；遗漏'找装修公司，就上大众点评'的号召性功能语义与平台定位\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语全错（'高铁居然之家'未识别为专有商标'Juyi Home at Urumqi High-Speed Rail Station'；语法结构混乱，主谓宾断裂，连词滥用，段落逻辑崩解，未按步骤分层处理错误类型\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化映射：'居然之家'是全国连锁家居卖场品牌，必须音译+解释或采用既定英文名'Juyi Home'；'大众点评'应译为'Dianping'（国际通用品牌名），而非'The Dianping'（冠词错误且文化陌生化）；目标文化中不存在'actually home'这种表达，造成严重文化误读\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不适配本地化商业信息服务语境：未采用O2O平台标准英文话术（如'Find trusted renovation contractors on Dianping'），专业术语（营业时间→business hours虽可接受但缺少标准格式open/closing hours）、品牌命名、行动号召（'就上...'→'Go to Dianping'或'Book now on Dianping'）全部失效\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

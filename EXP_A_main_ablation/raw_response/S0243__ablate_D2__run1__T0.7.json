@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0243",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "26750253c13801f2715f8f2c5babac852a4cab47a4d39bf867d6dc6debd4c06c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "106c91332506c36674acc25f51463ad19303be98b50d41754aa90ef31dbaf2b9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:07:13.608+00:00",
+  "response_received_utc": "2026-11-27T23:07:15.449+00:00",
+  "first_request_sent_utc": "2026-11-27T23:07:13.608+00:00",
+  "latency_seconds": 1.841,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:07:13.608+00:00",
+    "received_utc": "2026-11-27T23:07:15.449+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.841,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "73b03c4d-e9b2-4b74-b3f6-17d3cc552002",
+   "object": "chat.completion",
+   "created": 1795820833,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'would have been killed'表达的是虚拟语气（反事实假设），译文'都被杀了'丢失了'would have'的虚拟含义，变为对事实的陈述，造成语义遗漏。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了'被杀'的核心动作，但未区分虚拟与事实，需结合上下文判断是否可接受。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句不涉及特殊文化习语，译文符合中文表达规范，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现源文的虚拟语气，在需要精确传达反事实假设的语境中可能造成误导。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 197,
+    "total_tokens": 724,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 143
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'would have been killed'表达的是虚拟语气（反事实假设），译文'都被杀了'丢失了'would have'的虚拟含义，变为对事实的陈述，造成语义遗漏。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了'被杀'的核心动作，但未区分虚拟与事实，需结合上下文判断是否可接受。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句不涉及特殊文化习语，译文符合中文表达规范，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现源文的虚拟语气，在需要精确传达反事实假设的语境中可能造成误导。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'would have been killed'表达的是虚拟语气（反事实假设），译文'都被杀了'丢失了'would have'的虚拟含义，变为对事实的陈述，造成语义遗漏。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了'被杀'的核心动作，但未区分虚拟与事实，需结合上下文判断是否可接受。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句不涉及特殊文化习语，译文符合中文表达规范，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现源文的虚拟语气，在需要精确传达反事实假设的语境中可能造成误导。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00093868,
+ "api_key_env_var": "LLM_API_KEY"
+}

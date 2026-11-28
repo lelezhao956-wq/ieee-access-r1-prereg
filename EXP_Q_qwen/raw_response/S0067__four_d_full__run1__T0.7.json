@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0067",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9d02e80f0319e90f67be9ffc8591d598eb28118038707055144be395e85623b5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b27ceda4bb1a45806aaf69ca5155f96a681f057fd65ddb46bc15f78bc03027c7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:22.429+00:00",
+  "response_received_utc": "2026-11-27T21:45:32.328+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:22.429+00:00",
+  "latency_seconds": 9.899,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:22.429+00:00",
+    "received_utc": "2026-11-27T21:45:32.328+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.899,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘pieces’在此语境中应指‘货物/货件/零部件’而非‘作品’，属严重误译；‘expecting more’译为‘期待更多’生硬直译，未传达‘预计何时到货’的商务隐含义；‘at the moment’‘appears’等语气词未体现谨慎推测语气，造成语义扁平化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘pieces’误译为‘作品’，完全偏离物流/供应链语境；语法上‘我会检查看看我们什么时候期待更多’结构冗余、动词搭配错误（‘期待’不能与时间状语直接搭配），且未还原源文‘I will check to see when we are expecting more’中嵌套宾语从句的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘期待更多’是字面直译，未适配中文商务场景惯用表达（如‘后续货件何时抵达’或‘下一批货预计何时到’），缺乏对中文职场语用中委婉、高效、结果导向表达规范的映射；但未引入明显文化冲突或不当习语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离供应链/物流专业语境：‘pieces’在该领域固定译为‘货件’‘部件’或‘批次’，而非文艺向的‘作品’；译文未体现商务沟通所需的明确性、时效性和责任归属（如‘我将确认’比‘我会检查看看’更符合中文职场语体）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815923,
+   "id": "chatcmpl-91d92869-5133-919a-b3a1-ea3c14a005a1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 714,
+    "total_tokens": 1102
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘pieces’在此语境中应指‘货物/货件/零部件’而非‘作品’，属严重误译；‘expecting more’译为‘期待更多’生硬直译，未传达‘预计何时到货’的商务隐含义；‘at the moment’‘appears’等语气词未体现谨慎推测语气，造成语义扁平化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘pieces’误译为‘作品’，完全偏离物流/供应链语境；语法上‘我会检查看看我们什么时候期待更多’结构冗余、动词搭配错误（‘期待’不能与时间状语直接搭配），且未还原源文‘I will check to see when we are expecting more’中嵌套宾语从句的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘期待更多’是字面直译，未适配中文商务场景惯用表达（如‘后续货件何时抵达’或‘下一批货预计何时到’），缺乏对中文职场语用中委婉、高效、结果导向表达规范的映射；但未引入明显文化冲突或不当习语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离供应链/物流专业语境：‘pieces’在该领域固定译为‘货件’‘部件’或‘批次’，而非文艺向的‘作品’；译文未体现商务沟通所需的明确性、时效性和责任归属（如‘我将确认’比‘我会检查看看’更符合中文职场语体）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘pieces’在此语境中应指‘货物/货件/零部件’而非‘作品’，属严重误译；‘expecting more’译为‘期待更多’生硬直译，未传达‘预计何时到货’的商务隐含义；‘at the moment’‘appears’等语气词未体现谨慎推测语气，造成语义扁平化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘pieces’误译为‘作品’，完全偏离物流/供应链语境；语法上‘我会检查看看我们什么时候期待更多’结构冗余、动词搭配错误（‘期待’不能与时间状语直接搭配），且未还原源文‘I will check to see when we are expecting more’中嵌套宾语从句的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘期待更多’是字面直译，未适配中文商务场景惯用表达（如‘后续货件何时抵达’或‘下一批货预计何时到’），缺乏对中文职场语用中委婉、高效、结果导向表达规范的映射；但未引入明显文化冲突或不当习语。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离供应链/物流专业语境：‘pieces’在该领域固定译为‘货件’‘部件’或‘批次’，而非文艺向的‘作品’；译文未体现商务沟通所需的明确性、时效性和责任归属（如‘我将确认’比‘我会检查看看’更符合中文职场语体）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013472,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

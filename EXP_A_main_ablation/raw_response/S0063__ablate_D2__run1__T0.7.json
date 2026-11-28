@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0063",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "853cbfc7338685c5e7ced855c65be64da2454fb3a95b28b00f893c0382157436"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0956bac5a4586d2206bd93b0f113e579749d82d31ae6c0aaf61c221338f9dc08",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:21.686+00:00",
+  "response_received_utc": "2026-11-27T21:47:23.930+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:21.686+00:00",
+  "latency_seconds": 2.244,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:21.686+00:00",
+    "received_utc": "2026-11-27T21:47:23.930+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.244,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0e50d6df-34bb-4017-ae53-a8ab0b84e013",
+   "object": "chat.completion",
+   "created": 1795816041,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键短语'place the items on hold'被误译为'放置物品'，丢失了'保留/暂存'的核心语义，且'initially'未译出，导致信息丢失和误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体指令遵循基本要求，但未对术语'hold'做正确语义路由，导致核心概念传递失败。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特殊文化习语，但'place on hold'作为商业场景固定表达未做恰当目标语对应，跨文化商务语境适配不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业订单/预约场景的专业表达，'放置物品'在目标语境中产生歧义，缺乏领域术语一致性。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 209,
+    "total_tokens": 793,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键短语'place the items on hold'被误译为'放置物品'，丢失了'保留/暂存'的核心语义，且'initially'未译出，导致信息丢失和误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体指令遵循基本要求，但未对术语'hold'做正确语义路由，导致核心概念传递失败。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特殊文化习语，但'place on hold'作为商业场景固定表达未做恰当目标语对应，跨文化商务语境适配不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业订单/预约场景的专业表达，'放置物品'在目标语境中产生歧义，缺乏领域术语一致性。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键短语'place the items on hold'被误译为'放置物品'，丢失了'保留/暂存'的核心语义，且'initially'未译出，导致信息丢失和误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体指令遵循基本要求，但未对术语'hold'做正确语义路由，导致核心概念传递失败。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特殊文化习语，但'place on hold'作为商业场景固定表达未做恰当目标语对应，跨文化商务语境适配不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业订单/预约场景的专业表达，'放置物品'在目标语境中产生歧义，缺乏领域术语一致性。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00104368,
+ "api_key_env_var": "LLM_API_KEY"
+}

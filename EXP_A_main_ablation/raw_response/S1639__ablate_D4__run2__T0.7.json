@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1639",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7dc1f3b69be770fac0616bba09769a300bf35a27ebf8b6e3ac086a14a8e3a13d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "96ba2c9e06d3b7d57c7cb5f050d53675310daa4e235f26e3da9a42f20f123097",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:04.117+00:00",
+  "response_received_utc": "2026-11-27T22:32:07.460+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:04.117+00:00",
+  "latency_seconds": 3.342,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:04.117+00:00",
+    "received_utc": "2026-11-27T22:32:07.460+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.342,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "39e133ff-f5a2-47bd-ba70-ac72efd1cb8c",
+   "object": "chat.completion",
+   "created": 1795818724,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'狠心割草'误译为'made up my mind to buy it'，丢失了'割草'即'花钱购买'的隐喻；'就是单手拿有点沉'被误译为'which is a little heavy once carried in one hand'，错误地将'heavy'与'dust'关联；'湿拖有待改善'译为'The wet mop needs to be improved'，但'湿拖'指湿拖功能而非拖把本身；'来回脱会有尘痕'译为'there will be dust marks back and forth'，表达生硬且语义不清。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'割草'（网络用语，意为花钱购买）未恰当处理；译文准确度低，存在误译和语义丢失；错误类型包括误译（如'割草'）、语义丢失（'狠心'未体现）和语法歧义（'which'指代不清）；段落结构基本保留但语义传达不清；语法上存在悬垂修饰（'which'指代不明）和表达不自然（'back and forth'）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语'割草'未识别和恰当翻译，导致目标文化读者无法理解；译文未考虑目标文化背景，如'割草'在中文网络语境中意为购买，译文直译或误译造成文化冲突；表达规范上，'dust marks back and forth'不符合英语习惯；目标文化背景对译文处理方式影响不足，文化冲突处处理不当。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 638,
+    "completion_tokens": 396,
+    "total_tokens": 1034,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 382
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'狠心割草'误译为'made up my mind to buy it'，丢失了'割草'即'花钱购买'的隐喻；'就是单手拿有点沉'被误译为'which is a little heavy once carried in one hand'，错误地将'heavy'与'dust'关联；'湿拖有待改善'译为'The wet mop needs to be improved'，但'湿拖'指湿拖功能而非拖把本身；'来回脱会有尘痕'译为'there will be dust marks back and forth'，表达生硬且语义不清。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'割草'（网络用语，意为花钱购买）未恰当处理；译文准确度低，存在误译和语义丢失；错误类型包括误译（如'割草'）、语义丢失（'狠心'未体现）和语法歧义（'which'指代不清）；段落结构基本保留但语义传达不清；语法上存在悬垂修饰（'which'指代不明）和表达不自然（'back and forth'）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语'割草'未识别和恰当翻译，导致目标文化读者无法理解；译文未考虑目标文化背景，如'割草'在中文网络语境中意为购买，译文直译或误译造成文化冲突；表达规范上，'dust marks back and forth'不符合英语习惯；目标文化背景对译文处理方式影响不足，文化冲突处处理不当。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'狠心割草'误译为'made up my mind to buy it'，丢失了'割草'即'花钱购买'的隐喻；'就是单手拿有点沉'被误译为'which is a little heavy once carried in one hand'，错误地将'heavy'与'dust'关联；'湿拖有待改善'译为'The wet mop needs to be improved'，但'湿拖'指湿拖功能而非拖把本身；'来回脱会有尘痕'译为'there will be dust marks back and forth'，表达生硬且语义不清。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'割草'（网络用语，意为花钱购买）未恰当处理；译文准确度低，存在误译和语义丢失；错误类型包括误译（如'割草'）、语义丢失（'狠心'未体现）和语法歧义（'which'指代不清）；段落结构基本保留但语义传达不清；语法上存在悬垂修饰（'which'指代不明）和表达不自然（'back and forth'）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语'割草'未识别和恰当翻译，导致目标文化读者无法理解；译文未考虑目标文化背景，如'割草'在中文网络语境中意为购买，译文直译或误译造成文化冲突；表达规范上，'dust marks back and forth'不符合英语习惯；目标文化背景对译文处理方式影响不足，文化冲突处处理不当。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00197112,
+ "api_key_env_var": "LLM_API_KEY"
+}

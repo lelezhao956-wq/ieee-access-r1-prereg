@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1742",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f75bb8d528bbf894bf52c1e511359762fa75bb410dfd43fdb75f26bb9310e558"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1b4a1e50e515c4e543d8cfc12b4c14a0ac03106e9ffd249a06f796e76cd1acd1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:05.636+00:00",
+  "response_received_utc": "2026-11-27T22:25:07.735+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:05.636+00:00",
+  "latency_seconds": 2.099,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:05.636+00:00",
+    "received_utc": "2026-11-27T22:25:07.735+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.099,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1ca3ef30-6884-4f6b-a95b-82b29764935e",
+   "object": "chat.completion",
+   "created": 1795818305,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：'全美学自联（IFCSS）和明尼苏达中国民主基金会（MCDF）从事人道主义救助32年的历史'中，'从事'的主语是两个组织，译文用'between'扭曲为两者之间的互助历史，且'全美学自联'全称信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现'陶业按'的编者按属性，且'全美学自联'缩写IFCSS未展开，不符合专业领域术语处理要求。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'陶业按'译为'Taoye Press'可能造成目标读者误解为出版社，未恰当映射中文'按'的编者按文化含义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"上下文将两个组织的人道救助历史误译为'between'关系，且未提供IFCSS全称等背景信息，削弱了读者理解。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 252,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 212
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：'全美学自联（IFCSS）和明尼苏达中国民主基金会（MCDF）从事人道主义救助32年的历史'中，'从事'的主语是两个组织，译文用'between'扭曲为两者之间的互助历史，且'全美学自联'全称信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现'陶业按'的编者按属性，且'全美学自联'缩写IFCSS未展开，不符合专业领域术语处理要求。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'陶业按'译为'Taoye Press'可能造成目标读者误解为出版社，未恰当映射中文'按'的编者按文化含义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"上下文将两个组织的人道救助历史误译为'between'关系，且未提供IFCSS全称等背景信息，削弱了读者理解。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：'全美学自联（IFCSS）和明尼苏达中国民主基金会（MCDF）从事人道主义救助32年的历史'中，'从事'的主语是两个组织，译文用'between'扭曲为两者之间的互助历史，且'全美学自联'全称信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现'陶业按'的编者按属性，且'全美学自联'缩写IFCSS未展开，不符合专业领域术语处理要求。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'陶业按'译为'Taoye Press'可能造成目标读者误解为出版社，未恰当映射中文'按'的编者按文化含义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"上下文将两个组织的人道救助历史误译为'between'关系，且未提供IFCSS全称等背景信息，削弱了读者理解。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00122768,
+ "api_key_env_var": "LLM_API_KEY"
+}

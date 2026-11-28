@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1361",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "72535bd734f2da82f34f6179eab3e4fa3eddb662206f751c81f7aa8f038ef72a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8dd46750222dde5d08cad368d8da42bbfd37f10dd6f1399f7131fa6c9e5fd62d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:30.739+00:00",
+  "response_received_utc": "2026-11-27T22:48:33.105+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:30.739+00:00",
+  "latency_seconds": 2.366,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:30.739+00:00",
+    "received_utc": "2026-11-27T22:48:33.105+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.366,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "84124af7-255e-4ce9-a613-d2806e3874bc",
+   "object": "chat.completion",
+   "created": 1795819710,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本含义保留，但“确认订单”作为系统状态/结果的隐含意义被译为“a confirmed order”（一个已确认的订单），丢失了“变成（系统界面/状态）”的语境，且“code”未加冠词，指代模糊。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“code”译为code可接受，“确认订单”译为confirmed order基本对应，但“正在输入”与“变成”的进行/变化逻辑在英文中衔接不够自然，语法上“Why does it become”略显生硬。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及明显文化专有项，但中文“确认订单”常指界面按钮/状态，英文读者可能理解为订单已被确认，语境映射不够明确。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配一般用户反馈场景，但未体现“输入code却跳转/变成确认订单页面”的界面操作语境，专业性与上下文一致性一般。\"}, \"overall_score\": 3.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 256,
+    "total_tokens": 798,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本含义保留，但“确认订单”作为系统状态/结果的隐含意义被译为“a confirmed order”（一个已确认的订单），丢失了“变成（系统界面/状态）”的语境，且“code”未加冠词，指代模糊。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“code”译为code可接受，“确认订单”译为confirmed order基本对应，但“正在输入”与“变成”的进行/变化逻辑在英文中衔接不够自然，语法上“Why does it become”略显生硬。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及明显文化专有项，但中文“确认订单”常指界面按钮/状态，英文读者可能理解为订单已被确认，语境映射不够明确。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配一般用户反馈场景，但未体现“输入code却跳转/变成确认订单页面”的界面操作语境，专业性与上下文一致性一般。\"}, \"overall_score\": 3.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本含义保留，但“确认订单”作为系统状态/结果的隐含意义被译为“a confirmed order”（一个已确认的订单），丢失了“变成（系统界面/状态）”的语境，且“code”未加冠词，指代模糊。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“code”译为code可接受，“确认订单”译为confirmed order基本对应，但“正在输入”与“变成”的进行/变化逻辑在英文中衔接不够自然，语法上“Why does it become”略显生硬。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及明显文化专有项，但中文“确认订单”常指界面按钮/状态，英文读者可能理解为订单已被确认，语境映射不够明确。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"适配一般用户反馈场景，但未体现“输入code却跳转/变成确认订单页面”的界面操作语境，专业性与上下文一致性一般。\"}, \"overall_score\": 3.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118968,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1430",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2cb04cd71ff794135ceef410138b4d909d8cee4d9a90d6f6babd2c47b32413a1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "df7afcde79b54c06a51fc103a886e43e236080f72e616edffd53e3c21898a30b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:07:05.065+00:00",
+  "response_received_utc": "2026-11-27T23:07:07.863+00:00",
+  "first_request_sent_utc": "2026-11-27T23:07:05.065+00:00",
+  "latency_seconds": 2.798,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:07:05.065+00:00",
+    "received_utc": "2026-11-27T23:07:07.863+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.798,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1fd010d2-36d2-4432-a8e2-3697ead3f4e1",
+   "object": "chat.completion",
+   "created": 1795820825,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文隐含的对比（“没想到”与“看不起”的转折）弱化为非限制性定语从句，丢失了“当年”与“如今”的时间对比和“却也要”的强调语气，且“giant”未体现复数“巨头们”。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“晶圆制造服务”译为“wafer manufacturing services”尚可，但“晶圆代工”译为“foundry work”不够专业（宜用“foundry services/business”），且“doing foundry work”口语化，削弱了商业语境。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“看不起”译为“looked down on”基本传达态度，但“没想到”译为“I didn't expect”带有个人口吻，源文更接近客观评述，文化语用适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未体现半导体行业语境中“巨头”的复数含义及“晶圆代工”的专业表述，且非限制性定语从句改变了原句的断言结构，语境锚定不足。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 313,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 142
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文隐含的对比（“没想到”与“看不起”的转折）弱化为非限制性定语从句，丢失了“当年”与“如今”的时间对比和“却也要”的强调语气，且“giant”未体现复数“巨头们”。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“晶圆制造服务”译为“wafer manufacturing services”尚可，但“晶圆代工”译为“foundry work”不够专业（宜用“foundry services/business”），且“doing foundry work”口语化，削弱了商业语境。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“看不起”译为“looked down on”基本传达态度，但“没想到”译为“I didn't expect”带有个人口吻，源文更接近客观评述，文化语用适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未体现半导体行业语境中“巨头”的复数含义及“晶圆代工”的专业表述，且非限制性定语从句改变了原句的断言结构，语境锚定不足。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将源文隐含的对比（“没想到”与“看不起”的转折）弱化为非限制性定语从句，丢失了“当年”与“如今”的时间对比和“却也要”的强调语气，且“giant”未体现复数“巨头们”。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“晶圆制造服务”译为“wafer manufacturing services”尚可，但“晶圆代工”译为“foundry work”不够专业（宜用“foundry services/business”），且“doing foundry work”口语化，削弱了商业语境。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“看不起”译为“looked down on”基本传达态度，但“没想到”译为“I didn't expect”带有个人口吻，源文更接近客观评述，文化语用适配性一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未体现半导体行业语境中“巨头”的复数含义及“晶圆代工”的专业表述，且非限制性定语从句改变了原句的断言结构，语境锚定不足。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00140424,
+ "api_key_env_var": "LLM_API_KEY"
+}

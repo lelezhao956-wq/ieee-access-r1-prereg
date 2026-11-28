@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1760",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "51f13f182ff417f038b4c6f8bff0b7ae712a8a608f5cb3895c375f7473d2fb7d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2acef13a2302fef3dfc010f061b985c6e34e14661a1e07a610f1fe3434250908",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:02.451+00:00",
+  "response_received_utc": "2026-11-27T22:17:10.724+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:02.451+00:00",
+  "latency_seconds": 8.273,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:02.451+00:00",
+    "received_utc": "2026-11-27T22:17:10.724+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.273,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的请求意图（联系骑手、询问是否仍在途中），但‘rider’未加冠词或限定，且‘it's still on the way’错误地将‘rider’替换为‘it’，造成指代偏差，语义完整性略受损。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并转换了源文的礼貌祈使功能（‘你好，能否帮忙…’→‘Hello, can you…’），指令结构清晰，但‘contact rider’缺少冠词，削弱了指令的自然性与可执行性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在日常服务场景（如外卖/快递）中均习惯用‘rider’指代配送员，‘on the way’是地道表达，无文化错位或不当归化，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文隐含了典型O2O服务语境（如外卖追踪），但未显化‘rider’所处的具体平台或角色（如‘the delivery rider’），略弱于源文中‘rider’在中文语境下依赖上下文的自然理解度。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817823,
+   "id": "chatcmpl-925a081c-fbee-9f29-a13d-f6f62bf122cf",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 679,
+    "total_tokens": 994
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的请求意图（联系骑手、询问是否仍在途中），但‘rider’未加冠词或限定，且‘it's still on the way’错误地将‘rider’替换为‘it’，造成指代偏差，语义完整性略受损。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并转换了源文的礼貌祈使功能（‘你好，能否帮忙…’→‘Hello, can you…’），指令结构清晰，但‘contact rider’缺少冠词，削弱了指令的自然性与可执行性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在日常服务场景（如外卖/快递）中均习惯用‘rider’指代配送员，‘on the way’是地道表达，无文化错位或不当归化，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文隐含了典型O2O服务语境（如外卖追踪），但未显化‘rider’所处的具体平台或角色（如‘the delivery rider’），略弱于源文中‘rider’在中文语境下依赖上下文的自然理解度。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的请求意图（联系骑手、询问是否仍在途中），但‘rider’未加冠词或限定，且‘it's still on the way’错误地将‘rider’替换为‘it’，造成指代偏差，语义完整性略受损。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并转换了源文的礼貌祈使功能（‘你好，能否帮忙…’→‘Hello, can you…’），指令结构清晰，但‘contact rider’缺少冠词，削弱了指令的自然性与可执行性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在日常服务场景（如外卖/快递）中均习惯用‘rider’指代配送员，‘on the way’是地道表达，无文化错位或不当归化，符合目标语用户认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文隐含了典型O2O服务语境（如外卖追踪），但未显化‘rider’所处的具体平台或角色（如‘the delivery rider’），略弱于源文中‘rider’在中文语境下依赖上下文的自然理解度。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011732,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

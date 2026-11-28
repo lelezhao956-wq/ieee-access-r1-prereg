@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1494",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "493176bb9d93e812029577e0b8277e4a4d1c40442a511284289edbb0f12c19e2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "84aa04beb4d665f1adf11dfe4be2a5cf18fc867fa6db7d8ea851e20b238c9f26",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:07.279+00:00",
+  "response_received_utc": "2026-11-27T22:19:15.512+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:07.279+00:00",
+  "latency_seconds": 8.233,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:07.279+00:00",
+    "received_utc": "2026-11-27T22:19:15.512+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.233,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘it won’t be found’错误地将‘找不到了’理解为客观上无法被找到（未来被动否定），而源文是骑手主观陈述当前已找不到（现在时+完成/失败状态），语义焦点和时态严重错位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本承接了源文的主谓结构（Your rider says…），但将宾语从句内容替换为不合逻辑的预测性表述，属于中度偏离原提示意图的误译。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘rider says it won’t be found’虽不自然，但在外卖/物流语境下用户可能勉强理解为‘送餐员表示找不到（地址）’，未引入文化禁忌或不可解概念，文化可通约性尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在真实外卖场景中，‘找不到了’通常指骑手定位失败或地址模糊，应译为‘can’t find it/has lost it/can’t locate the address’等，而‘won’t be found’暗示永久性、被动性失败，完全脱离实际服务语境。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817948,
+   "id": "chatcmpl-2510693b-50f4-915e-813c-f405eaf3448b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 666,
+    "total_tokens": 973
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘it won’t be found’错误地将‘找不到了’理解为客观上无法被找到（未来被动否定），而源文是骑手主观陈述当前已找不到（现在时+完成/失败状态），语义焦点和时态严重错位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本承接了源文的主谓结构（Your rider says…），但将宾语从句内容替换为不合逻辑的预测性表述，属于中度偏离原提示意图的误译。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘rider says it won’t be found’虽不自然，但在外卖/物流语境下用户可能勉强理解为‘送餐员表示找不到（地址）’，未引入文化禁忌或不可解概念，文化可通约性尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在真实外卖场景中，‘找不到了’通常指骑手定位失败或地址模糊，应译为‘can’t find it/has lost it/can’t locate the address’等，而‘won’t be found’暗示永久性、被动性失败，完全脱离实际服务语境。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘it won’t be found’错误地将‘找不到了’理解为客观上无法被找到（未来被动否定），而源文是骑手主观陈述当前已找不到（现在时+完成/失败状态），语义焦点和时态严重错位。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本承接了源文的主谓结构（Your rider says…），但将宾语从句内容替换为不合逻辑的预测性表述，属于中度偏离原提示意图的误译。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘rider says it won’t be found’虽不自然，但在外卖/物流语境下用户可能勉强理解为‘送餐员表示找不到（地址）’，未引入文化禁忌或不可解概念，文化可通约性尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在真实外卖场景中，‘找不到了’通常指骑手定位失败或地址模糊，应译为‘can’t find it/has lost it/can’t locate the address’等，而‘won’t be found’暗示永久性、被动性失败，完全脱离实际服务语境。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0161",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c180e0389fa4594c7d507be268949aa496aaba7d4457376ee42a90015556cae6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2d70c2d858202f67b27bf590d7770b28f20840ba2a2f6e166053a6148acc5ff2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:57.023+00:00",
+  "response_received_utc": "2026-11-27T21:54:05.850+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:57.023+00:00",
+  "latency_seconds": 8.827,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:57.023+00:00",
+    "received_utc": "2026-11-27T21:54:05.850+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.827,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'agent'直译为'特工'，严重歪曲语义（此处应为租车公司的'工作人员/业务员'），导致责任归属和场景可信度失真；括号内'我没有造成'虽传达否定归因，但未明确对应'which I did not cause'的修饰关系，语义链弱化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构与逻辑顺序：时间状语→主谓宾→补充说明，句式对应清晰，无信息增删或顺序错乱，仅'agent'一词引发歧路，属局部术语误选而非路由错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'特工'在中文语境中强烈关联间谍、国家安全等高敏感领域，与租车业务场景完全脱节，造成严重文化错位；正确译法'工作人员'或'租车专员'才能激活目标语读者对租赁服务场景的合理认知框架。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别基本情境（还车场景）和核心事件（发现划痕），但'特工'一词彻底破坏语境可信度，使读者无法将该事件锚定于真实租车服务流程中，削弱了对'责任争议'这一隐含语用意图的理解基础。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816438,
+   "id": "chatcmpl-62525fde-caa3-98b3-867d-39de98e9f334",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 689,
+    "total_tokens": 1027
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'agent'直译为'特工'，严重歪曲语义（此处应为租车公司的'工作人员/业务员'），导致责任归属和场景可信度失真；括号内'我没有造成'虽传达否定归因，但未明确对应'which I did not cause'的修饰关系，语义链弱化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构与逻辑顺序：时间状语→主谓宾→补充说明，句式对应清晰，无信息增删或顺序错乱，仅'agent'一词引发歧路，属局部术语误选而非路由错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'特工'在中文语境中强烈关联间谍、国家安全等高敏感领域，与租车业务场景完全脱节，造成严重文化错位；正确译法'工作人员'或'租车专员'才能激活目标语读者对租赁服务场景的合理认知框架。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别基本情境（还车场景）和核心事件（发现划痕），但'特工'一词彻底破坏语境可信度，使读者无法将该事件锚定于真实租车服务流程中，削弱了对'责任争议'这一隐含语用意图的理解基础。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'agent'直译为'特工'，严重歪曲语义（此处应为租车公司的'工作人员/业务员'），导致责任归属和场景可信度失真；括号内'我没有造成'虽传达否定归因，但未明确对应'which I did not cause'的修饰关系，语义链弱化。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构与逻辑顺序：时间状语→主谓宾→补充说明，句式对应清晰，无信息增删或顺序错乱，仅'agent'一词引发歧路，属局部术语误选而非路由错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'特工'在中文语境中强烈关联间谍、国家安全等高敏感领域，与租车业务场景完全脱节，造成严重文化错位；正确译法'工作人员'或'租车专员'才能激活目标语读者对租赁服务场景的合理认知框架。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别基本情境（还车场景）和核心事件（发现划痕），但'特工'一词彻底破坏语境可信度，使读者无法将该事件锚定于真实租车服务流程中，削弱了对'责任争议'这一隐含语用意图的理解基础。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012272,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

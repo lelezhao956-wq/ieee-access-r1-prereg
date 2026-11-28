@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1162",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "873f4d9b8268406f731a15aecc0a289ace929437bab2737cd280624af88ef75d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a745c53282e0d5baf858d3457234f0f84d1e2af727ef177a8dd32ad6df48e170",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:08.423+00:00",
+  "response_received_utc": "2026-11-27T21:53:16.917+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:08.423+00:00",
+  "latency_seconds": 8.494,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:08.423+00:00",
+    "received_utc": "2026-11-27T21:53:16.917+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.494,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘送错了地址’误译为‘sent the wrong address’，混淆了动作主体与受事：源文指‘他把东西寄到了错误的地址’，而非‘他发送了一个错误的地址’；‘只怕’表达的是担忧而非客观事实，译文缺少情态弱化（如‘I’m afraid that...’更自然，但核心问题在语义归因错误）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘送错了地址’被字面直译为‘sent the wrong address’，未识别其真实语义是‘delivered to the wrong address’；语法上虽无错误，但准确性受损，整体结构传达含义失真\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘I’m afraid he…’是自然得体的委婉担忧表达，符合英美文化中避免直接指责的语用习惯，文化适配良好，无习语误用或文化冲突\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现日常口语语境中‘好的，我只怕……’所含的即时反应与轻微焦虑语气；目标语言风格偏中性，缺乏源文的对话节奏和人际协商感，但无专业领域失配问题\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816389,
+   "id": "chatcmpl-43e805cb-9e20-9fbf-a18a-85b076606ab3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 694,
+    "total_tokens": 1015
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘送错了地址’误译为‘sent the wrong address’，混淆了动作主体与受事：源文指‘他把东西寄到了错误的地址’，而非‘他发送了一个错误的地址’；‘只怕’表达的是担忧而非客观事实，译文缺少情态弱化（如‘I’m afraid that...’更自然，但核心问题在语义归因错误）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘送错了地址’被字面直译为‘sent the wrong address’，未识别其真实语义是‘delivered to the wrong address’；语法上虽无错误，但准确性受损，整体结构传达含义失真\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘I’m afraid he…’是自然得体的委婉担忧表达，符合英美文化中避免直接指责的语用习惯，文化适配良好，无习语误用或文化冲突\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现日常口语语境中‘好的，我只怕……’所含的即时反应与轻微焦虑语气；目标语言风格偏中性，缺乏源文的对话节奏和人际协商感，但无专业领域失配问题\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘送错了地址’误译为‘sent the wrong address’，混淆了动作主体与受事：源文指‘他把东西寄到了错误的地址’，而非‘他发送了一个错误的地址’；‘只怕’表达的是担忧而非客观事实，译文缺少情态弱化（如‘I’m afraid that...’更自然，但核心问题在语义归因错误）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘送错了地址’被字面直译为‘sent the wrong address’，未识别其真实语义是‘delivered to the wrong address’；语法上虽无错误，但准确性受损，整体结构传达含义失真\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘I’m afraid he…’是自然得体的委婉担忧表达，符合英美文化中避免直接指责的语用习惯，文化适配良好，无习语误用或文化冲突\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现日常口语语境中‘好的，我只怕……’所含的即时反应与轻微焦虑语气；目标语言风格偏中性，缺乏源文的对话节奏和人际协商感，但无专业领域失配问题\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011972,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

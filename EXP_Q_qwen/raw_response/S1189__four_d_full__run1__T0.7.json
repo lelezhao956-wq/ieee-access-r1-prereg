@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1189",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a415821bb6ddf5a25abae9167db2cd245373cc98a3152550e7bd646ad68034f2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b7ba080bbdc04f3a58f335304a7d3812fb26b4f29a079ef04910c49462bcfbcc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:28.343+00:00",
+  "response_received_utc": "2026-11-27T22:15:37.528+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:28.343+00:00",
+  "latency_seconds": 9.184,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:28.343+00:00",
+    "received_utc": "2026-11-27T22:15:37.528+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.184,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'Omicillin poison strain'完全错误，应为'Omicron variant'），遗漏关键信息（'综合新华社驻外记者报道'未译，'首次报告发现'简化为'for the first time cases'语法错误且语义不清），且'poison strain'构成严重语义扭曲，违背医学常识。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法结构混乱（主谓不全、冠词缺失、名词搭配错误），关键术语翻译失当（奥密克戎→Omicillin），段落逻辑断裂（未体现‘综合报道’的权威信源属性），各评估步骤均暴露基础性错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语新闻语境规范（如机构名‘Xinhua News Agency’大小写与冠词错误，日期格式不符合国际通讯社惯例），'poison strain'触发西方读者对生物危害的负面文化联想，与源文客观通报意图严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全违背公共卫生领域专业表达规范（'Omicron variant of SARS-CoV-2'是WHO标准术语），未体现新闻稿的正式语域特征（缺少‘reports confirm’等权威动词），亦未提供必要背景（如‘B.1.1.529 lineage’或‘designated variant of concern’）以助英语读者理解。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817729,
+   "id": "chatcmpl-52444b74-d1e6-908d-b673-b5062fae453a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 758,
+    "total_tokens": 1114
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'Omicillin poison strain'完全错误，应为'Omicron variant'），遗漏关键信息（'综合新华社驻外记者报道'未译，'首次报告发现'简化为'for the first time cases'语法错误且语义不清），且'poison strain'构成严重语义扭曲，违背医学常识。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法结构混乱（主谓不全、冠词缺失、名词搭配错误），关键术语翻译失当（奥密克戎→Omicillin），段落逻辑断裂（未体现‘综合报道’的权威信源属性），各评估步骤均暴露基础性错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语新闻语境规范（如机构名‘Xinhua News Agency’大小写与冠词错误，日期格式不符合国际通讯社惯例），'poison strain'触发西方读者对生物危害的负面文化联想，与源文客观通报意图严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全违背公共卫生领域专业表达规范（'Omicron variant of SARS-CoV-2'是WHO标准术语），未体现新闻稿的正式语域特征（缺少‘reports confirm’等权威动词），亦未提供必要背景（如‘B.1.1.529 lineage’或‘designated variant of concern’）以助英语读者理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译（'Omicillin poison strain'完全错误，应为'Omicron variant'），遗漏关键信息（'综合新华社驻外记者报道'未译，'首次报告发现'简化为'for the first time cases'语法错误且语义不清），且'poison strain'构成严重语义扭曲，违背医学常识。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法结构混乱（主谓不全、冠词缺失、名词搭配错误），关键术语翻译失当（奥密克戎→Omicillin），段落逻辑断裂（未体现‘综合报道’的权威信源属性），各评估步骤均暴露基础性错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语新闻语境规范（如机构名‘Xinhua News Agency’大小写与冠词错误，日期格式不符合国际通讯社惯例），'poison strain'触发西方读者对生物危害的负面文化联想，与源文客观通报意图严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全违背公共卫生领域专业表达规范（'Omicron variant of SARS-CoV-2'是WHO标准术语），未体现新闻稿的正式语域特征（缺少‘reports confirm’等权威动词），亦未提供必要背景（如‘B.1.1.529 lineage’或‘designated variant of concern’）以助英语读者理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013184,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

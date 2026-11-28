@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1296",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "40b3ff4ea8e0ebf980088f4884917666673eedf955fece0d69586b4ea1809d60"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "47d38c616ef17588c93252554c1af6da6ac6639988117688a76136d994fdd756",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:41.445+00:00",
+  "response_received_utc": "2026-11-27T21:35:43.184+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:41.445+00:00",
+  "latency_seconds": 1.739,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:41.445+00:00",
+    "received_utc": "2026-11-27T21:35:43.184+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.739,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "29345818-1ba9-4a99-9f4a-459bde5dfbf0",
+   "object": "chat.completion",
+   "created": 1795815341,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的'上查的到'误译为'check'，导致'香港**上查的到该机器序列号'的语义（在香港某网站上能查到序列号）完全丢失，核心语义传达严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循源文的指令性/陈述性结构，将'查的到'处理为祈使动词'check'，与源文'能查到'的陈述语气不符，提示路由完全错位。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文中的'**'可能指代特定网站或平台（如官网），译文保留为'* *'未做文化语境适配，且'香港**上'的本地化表达在译文中完全消失。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文语境，将'查的到'误译为祈使动作'check'，使'序列号可查'这一语境锚点丢失，读者无法还原原意。\"}, \"overall_score\": 1.8}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 653,
+    "completion_tokens": 264,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 653
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的'上查的到'误译为'check'，导致'香港**上查的到该机器序列号'的语义（在香港某网站上能查到序列号）完全丢失，核心语义传达严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循源文的指令性/陈述性结构，将'查的到'处理为祈使动词'check'，与源文'能查到'的陈述语气不符，提示路由完全错位。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文中的'**'可能指代特定网站或平台（如官网），译文保留为'* *'未做文化语境适配，且'香港**上'的本地化表达在译文中完全消失。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文语境，将'查的到'误译为祈使动作'check'，使'序列号可查'这一语境锚点丢失，读者无法还原原意。\"}, \"overall_score\": 1.8}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的'上查的到'误译为'check'，导致'香港**上查的到该机器序列号'的语义（在香港某网站上能查到序列号）完全丢失，核心语义传达严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循源文的指令性/陈述性结构，将'查的到'处理为祈使动词'check'，与源文'能查到'的陈述语气不符，提示路由完全错位。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文中的'**'可能指代特定网站或平台（如官网），译文保留为'* *'未做文化语境适配，且'香港**上'的本地化表达在译文中完全消失。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离源文语境，将'查的到'误译为祈使动作'check'，使'序列号可查'这一语境锚点丢失，读者无法还原原意。\"}, \"overall_score\": 1.8}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001709,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1018",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "05f41a0468a070847153c714b7a924deaf3c94c4988f49fdc7cc7a5332bd3e55"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1343e1ed42e4ed247e57c5b6c944838be34974f9857d71f6ba12c0857cf8ea89",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:42.741+00:00",
+  "response_received_utc": "2026-11-27T22:06:51.322+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:42.741+00:00",
+  "latency_seconds": 8.581,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:42.741+00:00",
+    "received_utc": "2026-11-27T22:06:51.322+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.581,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘玉子烧’误译为peanuts，‘馒头’误译为pancakes）和错误单位（‘元’译为Dollar未加冠词且未处理复数/不可数问题），且‘退了’译为withdrew语义不当（应为refunded）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部误译（玉子烧→peanuts、馒头→pancakes、退了→withdrew），语法结构虽基本完整但动词选择导致核心语义反转，整体一致性完全缺失\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘玉子烧’（Japanese-style rolled omelet）和‘馒头’（steamed bun）为东亚特有食品，直接替换为西方常见食物造成文化失真；‘元’未按目标语境适配为CNY或RMB，暴露文化锚定失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配电商/物流退款场景的专业语境（‘退了#NUMBER#元’应译为refunded #NUMBER# CNY），未采用目标文化中标准退款表述，缺乏领域语义锚定\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817203,
+   "id": "chatcmpl-395b78b9-97da-9563-a4a2-649950cc302e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 723,
+    "total_tokens": 1030
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘玉子烧’误译为peanuts，‘馒头’误译为pancakes）和错误单位（‘元’译为Dollar未加冠词且未处理复数/不可数问题），且‘退了’译为withdrew语义不当（应为refunded）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部误译（玉子烧→peanuts、馒头→pancakes、退了→withdrew），语法结构虽基本完整但动词选择导致核心语义反转，整体一致性完全缺失\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘玉子烧’（Japanese-style rolled omelet）和‘馒头’（steamed bun）为东亚特有食品，直接替换为西方常见食物造成文化失真；‘元’未按目标语境适配为CNY或RMB，暴露文化锚定失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配电商/物流退款场景的专业语境（‘退了#NUMBER#元’应译为refunded #NUMBER# CNY），未采用目标文化中标准退款表述，缺乏领域语义锚定\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘玉子烧’误译为peanuts，‘馒头’误译为pancakes）和错误单位（‘元’译为Dollar未加冠词且未处理复数/不可数问题），且‘退了’译为withdrew语义不当（应为refunded）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部误译（玉子烧→peanuts、馒头→pancakes、退了→withdrew），语法结构虽基本完整但动词选择导致核心语义反转，整体一致性完全缺失\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘玉子烧’（Japanese-style rolled omelet）和‘馒头’（steamed bun）为东亚特有食品，直接替换为西方常见食物造成文化失真；‘元’未按目标语境适配为CNY或RMB，暴露文化锚定失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配电商/物流退款场景的专业语境（‘退了#NUMBER#元’应译为refunded #NUMBER# CNY），未采用目标文化中标准退款表述，缺乏领域语义锚定\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011924,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

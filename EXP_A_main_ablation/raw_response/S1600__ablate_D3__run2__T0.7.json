@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1600",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2d5904884f9aaf6339287145cd4978c30a7452a10554910b1857fbbae527906b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c7d7cad7c38c177d644f5404c11852ca6817dd48170a51ffa6c08b8ed93fa0e7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:33.439+00:00",
+  "response_received_utc": "2026-11-27T21:40:36.098+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:33.439+00:00",
+  "latency_seconds": 2.659,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:33.439+00:00",
+    "received_utc": "2026-11-27T21:40:36.098+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.659,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a4a6ce5d-fc71-4a77-8a06-8dd4efc847b6",
+   "object": "chat.completion",
+   "created": 1795815633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要语义，但'很难再拿到'中的'再'（表示之前可以、现在不行）这一隐含的时间对比意义在'it is difficult'中有所弱化，属于细微语义损失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'隐私政策'译为'privacy policy'、'广告投放'译为'advertising delivery'均恰当，整体含义传达准确，但'再'的语义丢失属于细微的准确性瑕疵。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标语言的专业语境，Meta、Apple等专有名词保留得当，'advertising delivery'符合广告行业用语习惯，本地化处理良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配科技/商业领域的专业语境，术语使用一致，背景信息足够帮助读者理解，但'再'所暗示的'此前可获取、现因政策调整而受限'这一因果时间关系在译文中表达不够充分。\"},\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 572,
+    "completion_tokens": 263,
+    "total_tokens": 835,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 444
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要语义，但'很难再拿到'中的'再'（表示之前可以、现在不行）这一隐含的时间对比意义在'it is difficult'中有所弱化，属于细微语义损失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'隐私政策'译为'privacy policy'、'广告投放'译为'advertising delivery'均恰当，整体含义传达准确，但'再'的语义丢失属于细微的准确性瑕疵。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标语言的专业语境，Meta、Apple等专有名词保留得当，'advertising delivery'符合广告行业用语习惯，本地化处理良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配科技/商业领域的专业语境，术语使用一致，背景信息足够帮助读者理解，但'再'所暗示的'此前可获取、现因政策调整而受限'这一因果时间关系在译文中表达不够充分。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要语义，但'很难再拿到'中的'再'（表示之前可以、现在不行）这一隐含的时间对比意义在'it is difficult'中有所弱化，属于细微语义损失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'隐私政策'译为'privacy policy'、'广告投放'译为'advertising delivery'均恰当，整体含义传达准确，但'再'的语义丢失属于细微的准确性瑕疵。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标语言的专业语境，Meta、Apple等专有名词保留得当，'advertising delivery'符合广告行业用语习惯，本地化处理良好。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配科技/商业领域的专业语境，术语使用一致，背景信息足够帮助读者理解，但'再'所暗示的'此前可获取、现因政策调整而受限'这一因果时间关系在译文中表达不够充分。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149856,
+ "api_key_env_var": "LLM_API_KEY"
+}

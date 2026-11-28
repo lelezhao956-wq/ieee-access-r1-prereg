@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1473",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1a6314b8d834f393f32931038cc55ac982b8680df2a29614c2ed60039fb5498f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "41f99f5b8231c1bf98056cafaa55d47575fe3c579efecbb70f19aa6058be1020",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:39.495+00:00",
+  "response_received_utc": "2026-11-27T21:40:49.788+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:39.495+00:00",
+  "latency_seconds": 10.293,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:39.495+00:00",
+    "received_utc": "2026-11-27T21:40:49.788+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.293,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'not friendly'误译'不友好'（应为'不亲民/不易上手'）；'in proportional to'语法错误且语义失准（应为'inversely proportional'或'positively correlated'）；'industrial garbage'过度直译，贬义过重且不符合羽毛球器材专业语境；遗漏'事实上'的强调语气与逻辑衔接功能。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'入门拍'译为'entry-level rackets'恰当；整体含义基本传达，但语法错误（如'was not friendly'时态错配源文现在时）、逻辑连接词缺失（'事实上'未体现因果/让步关系）、段落结构松散导致论证力度弱化。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Industrial garbage'是严重文化失当表达——英语中无此习语指代低端运动器材，易引发法律或商业误解；目标文化（欧美羽毛球圈）习惯用'low-end', 'beginner-unfriendly', 'poorly balanced'等中性专业表述，而非侮辱性工业隐喻；未对中文网络语境下夸张修辞进行文化软化处理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配羽毛球专业语境：'friendly'在器材评测中固定指'容错率高、易控、适合新手'，应译为'forgiving'或'beginner-friendly'；'entry-level'虽术语正确，但未补充说明其实际市场定位（如'budget-oriented'或'lacking advanced materials'），缺乏领域必要背景支撑。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815640,
+   "id": "chatcmpl-ecdaf003-4cdc-97a8-8994-182efddaca62",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 406,
+    "prompt_tokens": 772,
+    "total_tokens": 1178
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'not friendly'误译'不友好'（应为'不亲民/不易上手'）；'in proportional to'语法错误且语义失准（应为'inversely proportional'或'positively correlated'）；'industrial garbage'过度直译，贬义过重且不符合羽毛球器材专业语境；遗漏'事实上'的强调语气与逻辑衔接功能。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'入门拍'译为'entry-level rackets'恰当；整体含义基本传达，但语法错误（如'was not friendly'时态错配源文现在时）、逻辑连接词缺失（'事实上'未体现因果/让步关系）、段落结构松散导致论证力度弱化。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Industrial garbage'是严重文化失当表达——英语中无此习语指代低端运动器材，易引发法律或商业误解；目标文化（欧美羽毛球圈）习惯用'low-end', 'beginner-unfriendly', 'poorly balanced'等中性专业表述，而非侮辱性工业隐喻；未对中文网络语境下夸张修辞进行文化软化处理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配羽毛球专业语境：'friendly'在器材评测中固定指'容错率高、易控、适合新手'，应译为'forgiving'或'beginner-friendly'；'entry-level'虽术语正确，但未补充说明其实际市场定位（如'budget-oriented'或'lacking advanced materials'），缺乏领域必要背景支撑。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'not friendly'误译'不友好'（应为'不亲民/不易上手'）；'in proportional to'语法错误且语义失准（应为'inversely proportional'或'positively correlated'）；'industrial garbage'过度直译，贬义过重且不符合羽毛球器材专业语境；遗漏'事实上'的强调语气与逻辑衔接功能。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'入门拍'译为'entry-level rackets'恰当；整体含义基本传达，但语法错误（如'was not friendly'时态错配源文现在时）、逻辑连接词缺失（'事实上'未体现因果/让步关系）、段落结构松散导致论证力度弱化。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Industrial garbage'是严重文化失当表达——英语中无此习语指代低端运动器材，易引发法律或商业误解；目标文化（欧美羽毛球圈）习惯用'low-end', 'beginner-unfriendly', 'poorly balanced'等中性专业表述，而非侮辱性工业隐喻；未对中文网络语境下夸张修辞进行文化软化处理。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配羽毛球专业语境：'friendly'在器材评测中固定指'容错率高、易控、适合新手'，应译为'forgiving'或'beginner-friendly'；'entry-level'虽术语正确，但未补充说明其实际市场定位（如'budget-oriented'或'lacking advanced materials'），缺乏领域必要背景支撑。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014296,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

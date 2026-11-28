@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1194",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "843fe1154c5fcc3cc572ce3df87afd8beeb4130ce7d06a9375a2a4c0d52fa04b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "37617f0646941eb69a471004e922f4243cae9a49db72c7092a11bf45844d0be8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:50:35.742+00:00",
+  "response_received_utc": "2026-11-27T21:50:43.890+00:00",
+  "first_request_sent_utc": "2026-11-27T21:50:35.742+00:00",
+  "latency_seconds": 8.148,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:50:35.742+00:00",
+    "received_utc": "2026-11-27T21:50:43.890+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.148,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但‘送错’被直译为‘the wrong delivery’，语义模糊且缺乏主语，未明确是‘送错了礼物/东西’还是‘配送出错’，导致关键动作主体和逻辑关系失真。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文语序基本对应，句式简洁，符合常规翻译提示的路由逻辑（时间状语+主谓宾），但第二分句缺乏连接词，略显生硬，影响连贯性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'冬至节日'在中文中常指民俗节气日（winter solstice），并非正式法定‘festival’；英语中‘winter solstice’本身即具文化意义，加‘festival’易误导为类似春节的庆祝性节日，属文化过载与误映射。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现源文潜在语境（如电商退货、节日赠礼场景），‘the wrong delivery’缺乏上下文锚定，读者难以判断是物流失误、选品错误还是人际误会，语境还原度不足。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816236,
+   "id": "chatcmpl-2275be19-c27f-970a-93f7-0fae123b8795",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 676,
+    "total_tokens": 982
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但‘送错’被直译为‘the wrong delivery’，语义模糊且缺乏主语，未明确是‘送错了礼物/东西’还是‘配送出错’，导致关键动作主体和逻辑关系失真。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文语序基本对应，句式简洁，符合常规翻译提示的路由逻辑（时间状语+主谓宾），但第二分句缺乏连接词，略显生硬，影响连贯性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'冬至节日'在中文中常指民俗节气日（winter solstice），并非正式法定‘festival’；英语中‘winter solstice’本身即具文化意义，加‘festival’易误导为类似春节的庆祝性节日，属文化过载与误映射。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现源文潜在语境（如电商退货、节日赠礼场景），‘the wrong delivery’缺乏上下文锚定，读者难以判断是物流失误、选品错误还是人际误会，语境还原度不足。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但‘送错’被直译为‘the wrong delivery’，语义模糊且缺乏主语，未明确是‘送错了礼物/东西’还是‘配送出错’，导致关键动作主体和逻辑关系失真。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文语序基本对应，句式简洁，符合常规翻译提示的路由逻辑（时间状语+主谓宾），但第二分句缺乏连接词，略显生硬，影响连贯性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'冬至节日'在中文中常指民俗节气日（winter solstice），并非正式法定‘festival’；英语中‘winter solstice’本身即具文化意义，加‘festival’易误导为类似春节的庆祝性节日，属文化过载与误映射。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现源文潜在语境（如电商退货、节日赠礼场景），‘the wrong delivery’缺乏上下文锚定，读者难以判断是物流失误、选品错误还是人际误会，语境还原度不足。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011528,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

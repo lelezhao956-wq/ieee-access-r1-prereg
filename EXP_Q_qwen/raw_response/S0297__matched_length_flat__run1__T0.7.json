@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0297",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0ce846eb6dd4d37bf4cccaa375448ec26a2dd77405584ea6cfe9b98f07170990"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "950a2f52c4b81c084a991dddaddb33381f15c61d3ea1cab8f263d2ce561bf4bb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:02.689+00:00",
+  "response_received_utc": "2026-11-27T22:06:10.812+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:02.689+00:00",
+  "latency_seconds": 8.123,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:02.689+00:00",
+    "received_utc": "2026-11-27T22:06:10.812+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.123,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将定语从句'whose online infrastructure...'错误地嫁接在'公司'上，导致语义归因错位——原文中'whose'指代Cloudflare，但中文译文结构使读者误以为是'没有风险的公司'拥有该基础设施。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息流顺序和引语结构，引述主体（Joe Sullivan）、身份（Cloudflare首席安全官）、核心陈述（'我很难想到...'）及后置说明均得到保留，仅存在一处逻辑衔接偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘hard-pressed to think of’译为‘很难想到’自然贴切，符合中文表达习惯；‘malicious actors’译为‘恶意行为者’准确传达网络安全领域通用术语，无文化不适或冗余。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重破坏原句语法与逻辑锚点：'whose'明确指代前文Cloudflare，但中文将‘它的在线基础设施’紧接在‘没有风险的公司’之后，造成指代歧义，违背技术语境下责任主体必须清晰的基本要求。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817163,
+   "id": "chatcmpl-91e71b84-1727-93aa-818a-f4e096b79fcd",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 721,
+    "total_tokens": 1027
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将定语从句'whose online infrastructure...'错误地嫁接在'公司'上，导致语义归因错位——原文中'whose'指代Cloudflare，但中文译文结构使读者误以为是'没有风险的公司'拥有该基础设施。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息流顺序和引语结构，引述主体（Joe Sullivan）、身份（Cloudflare首席安全官）、核心陈述（'我很难想到...'）及后置说明均得到保留，仅存在一处逻辑衔接偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘hard-pressed to think of’译为‘很难想到’自然贴切，符合中文表达习惯；‘malicious actors’译为‘恶意行为者’准确传达网络安全领域通用术语，无文化不适或冗余。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重破坏原句语法与逻辑锚点：'whose'明确指代前文Cloudflare，但中文将‘它的在线基础设施’紧接在‘没有风险的公司’之后，造成指代歧义，违背技术语境下责任主体必须清晰的基本要求。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将定语从句'whose online infrastructure...'错误地嫁接在'公司'上，导致语义归因错位——原文中'whose'指代Cloudflare，但中文译文结构使读者误以为是'没有风险的公司'拥有该基础设施。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息流顺序和引语结构，引述主体（Joe Sullivan）、身份（Cloudflare首席安全官）、核心陈述（'我很难想到...'）及后置说明均得到保留，仅存在一处逻辑衔接偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘hard-pressed to think of’译为‘很难想到’自然贴切，符合中文表达习惯；‘malicious actors’译为‘恶意行为者’准确传达网络安全领域通用术语，无文化不适或冗余。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文严重破坏原句语法与逻辑锚点：'whose'明确指代前文Cloudflare，但中文将‘它的在线基础设施’紧接在‘没有风险的公司’之后，造成指代歧义，违背技术语境下责任主体必须清晰的基本要求。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011888,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

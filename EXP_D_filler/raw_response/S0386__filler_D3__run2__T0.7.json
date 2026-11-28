@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0386",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "41fb28e2a99b3d0655e3819aed613c0d236de2fe489e0045730ab86105709aa0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "093759cfc5b4e45ca0f8a9f2d4cb36004b39ac3f924fddec10842c23cfc636ab",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:54.861+00:00",
+  "response_received_utc": "2026-11-27T21:55:56.446+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:54.861+00:00",
+  "latency_seconds": 1.586,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:54.861+00:00",
+    "received_utc": "2026-11-27T21:55:56.446+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.586,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a5a9b58c-3990-4886-a663-6e7dfdbf6d3b",
+   "object": "chat.completion",
+   "created": 1795816555,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“使用应用程序的订单地址”错误地修饰为“订单地址使用应用程序”，导致语义关系混乱，且“once he is near”被误译为“靠近时”而丢失了“靠近哪里”的明确指向，信息传达严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“app”译为“应用程序”尚可，但“using the app”的修饰关系被错误归属，造成核心动作逻辑错误，且译文语法结构生硬，未能清晰传达源文的操作指令。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"整体译文因修饰语错位导致操作场景描述混乱，目标读者难以准确理解“通过应用联系骑手”的实用意图，文化适配性差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能准确适配外卖配送场景的指令性语境，“订单地址使用应用程序”不符合领域常识，削弱了操作指导的可用性。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 273,
+    "total_tokens": 930,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 529
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“使用应用程序的订单地址”错误地修饰为“订单地址使用应用程序”，导致语义关系混乱，且“once he is near”被误译为“靠近时”而丢失了“靠近哪里”的明确指向，信息传达严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“app”译为“应用程序”尚可，但“using the app”的修饰关系被错误归属，造成核心动作逻辑错误，且译文语法结构生硬，未能清晰传达源文的操作指令。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"整体译文因修饰语错位导致操作场景描述混乱，目标读者难以准确理解“通过应用联系骑手”的实用意图，文化适配性差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能准确适配外卖配送场景的指令性语境，“订单地址使用应用程序”不符合领域常识，削弱了操作指导的可用性。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“使用应用程序的订单地址”错误地修饰为“订单地址使用应用程序”，导致语义关系混乱，且“once he is near”被误译为“靠近时”而丢失了“靠近哪里”的明确指向，信息传达严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“app”译为“应用程序”尚可，但“using the app”的修饰关系被错误归属，造成核心动作逻辑错误，且译文语法结构生硬，未能清晰传达源文的操作指令。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"整体译文因修饰语错位导致操作场景描述混乱，目标读者难以准确理解“通过应用联系骑手”的实用意图，文化适配性差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能准确适配外卖配送场景的指令性语境，“订单地址使用应用程序”不符合领域常识，削弱了操作指导的可用性。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00162356,
+ "api_key_env_var": "LLM_API_KEY"
+}

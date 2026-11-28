@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1053",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8edcc1af0ea6eb0f873b4b9b57d029a3bda2510bf5d0eeeba0b4c7ed01104b6b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "66fa6ed6dd1b642160626c2e05ab986e74103818e0df50f3928fa39e5d6b46d9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:23.715+00:00",
+  "response_received_utc": "2026-11-27T22:17:34.226+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:23.715+00:00",
+  "latency_seconds": 10.511,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:23.715+00:00",
+    "received_utc": "2026-11-27T22:17:34.226+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.511,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'反贼'被错译为'anti thief'（字面直译且完全失义），'五毛'作为政治贬称未作恰当文化转译而直译为'five cents'，'左癫'音译为'Zuo Dian'未加解释，'右狗'直译为'right dog'丧失讥讽语境，'中间道路'虽字面对应但因前置错误导致整体逻辑崩塌。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别原文的讽刺修辞结构和政治话语功能，将反讽性自我标榜（用对立阵营的贬称反证立场正当）处理为字面行为描述，未能路由至符合英语政治话语惯例的表达策略（如使用'left-wing extremists'/'online nationalists'等可理解范畴）。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'五毛'（网络政治贬称，指受雇发帖者）、'左癫/右狗'（中文网络极端派别标签）等高度语境化概念未经本地化转换，直译导致英语读者无法识别其政治光谱定位及嘲讽意图，甚至产生字面荒诞感（如'dog'无政治贬义关联）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文辛辣、调侃、圈内共识的语境，将中文网络亚文化政治论战语境降格为字面荒诞剧，未锚定在目标语读者可理解的政治话语框架（如US/UK语境中的'centrist'/'moderate' discourse）中重构表达。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817844,
+   "id": "chatcmpl-1b7b1c5c-73b0-979f-9367-3d0b0753de53",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 723,
+    "total_tokens": 1135
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'反贼'被错译为'anti thief'（字面直译且完全失义），'五毛'作为政治贬称未作恰当文化转译而直译为'five cents'，'左癫'音译为'Zuo Dian'未加解释，'右狗'直译为'right dog'丧失讥讽语境，'中间道路'虽字面对应但因前置错误导致整体逻辑崩塌。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别原文的讽刺修辞结构和政治话语功能，将反讽性自我标榜（用对立阵营的贬称反证立场正当）处理为字面行为描述，未能路由至符合英语政治话语惯例的表达策略（如使用'left-wing extremists'/'online nationalists'等可理解范畴）。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'五毛'（网络政治贬称，指受雇发帖者）、'左癫/右狗'（中文网络极端派别标签）等高度语境化概念未经本地化转换，直译导致英语读者无法识别其政治光谱定位及嘲讽意图，甚至产生字面荒诞感（如'dog'无政治贬义关联）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文辛辣、调侃、圈内共识的语境，将中文网络亚文化政治论战语境降格为字面荒诞剧，未锚定在目标语读者可理解的政治话语框架（如US/UK语境中的'centrist'/'moderate' discourse）中重构表达。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'反贼'被错译为'anti thief'（字面直译且完全失义），'五毛'作为政治贬称未作恰当文化转译而直译为'five cents'，'左癫'音译为'Zuo Dian'未加解释，'右狗'直译为'right dog'丧失讥讽语境，'中间道路'虽字面对应但因前置错误导致整体逻辑崩塌。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别原文的讽刺修辞结构和政治话语功能，将反讽性自我标榜（用对立阵营的贬称反证立场正当）处理为字面行为描述，未能路由至符合英语政治话语惯例的表达策略（如使用'left-wing extremists'/'online nationalists'等可理解范畴）。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'五毛'（网络政治贬称，指受雇发帖者）、'左癫/右狗'（中文网络极端派别标签）等高度语境化概念未经本地化转换，直译导致英语读者无法识别其政治光谱定位及嘲讽意图，甚至产生字面荒诞感（如'dog'无政治贬义关联）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文辛辣、调侃、圈内共识的语境，将中文网络亚文化政治论战语境降格为字面荒诞剧，未锚定在目标语读者可理解的政治话语框架（如US/UK语境中的'centrist'/'moderate' discourse）中重构表达。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014024,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

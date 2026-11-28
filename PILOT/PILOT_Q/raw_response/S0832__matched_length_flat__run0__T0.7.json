@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S0832",
+ "condition": "matched_length_flat",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2a433e4907e63c519b7efc0c622a77bad942c5de7f9561c809858cdcb49d924e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3fa5171fba468b3c75776d5c0bac2d5d30b51a2e568feebc97b7aeeb77c89578",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:47.284+00:00",
+  "response_received_utc": "2026-11-27T21:24:54.694+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:47.284+00:00",
+  "latency_seconds": 7.41,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:47.284+00:00",
+    "received_utc": "2026-11-27T21:24:54.694+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.41,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'rest your password'被直译为‘休息您的密码’，正确应为‘重置您的密码’；且用户名与邮箱地址之间缺乏标点分隔，导致语义混淆。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是系统提示类文本（账户凭证+操作指引），但译文未体现其功能属性，句式生硬、逻辑断裂，未能准确识别并传递‘通知+操作引导’的双重指令意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽‘用户名’‘邮箱地址’‘链接’等术语在中文数字语境中通用，但‘rest your password’误译暴露对目标语言技术表达惯例（如‘重置密码’为固定短语）缺乏文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离用户账户管理场景的真实语境——缺少‘密码找回’这一核心交互目的，未体现系统自动发送链接的上下文逻辑，导致用户无法据此完成预期操作。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814688,
+   "id": "chatcmpl-ab1ea76e-0140-9ae8-9e29-62887b24beb4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 274,
+    "prompt_tokens": 691,
+    "total_tokens": 965
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'rest your password'被直译为‘休息您的密码’，正确应为‘重置您的密码’；且用户名与邮箱地址之间缺乏标点分隔，导致语义混淆。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是系统提示类文本（账户凭证+操作指引），但译文未体现其功能属性，句式生硬、逻辑断裂，未能准确识别并传递‘通知+操作引导’的双重指令意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽‘用户名’‘邮箱地址’‘链接’等术语在中文数字语境中通用，但‘rest your password’误译暴露对目标语言技术表达惯例（如‘重置密码’为固定短语）缺乏文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离用户账户管理场景的真实语境——缺少‘密码找回’这一核心交互目的，未体现系统自动发送链接的上下文逻辑，导致用户无法据此完成预期操作。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'rest your password'被直译为‘休息您的密码’，正确应为‘重置您的密码’；且用户名与邮箱地址之间缺乏标点分隔，导致语义混淆。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文是系统提示类文本（账户凭证+操作指引），但译文未体现其功能属性，句式生硬、逻辑断裂，未能准确识别并传递‘通知+操作引导’的双重指令意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽‘用户名’‘邮箱地址’‘链接’等术语在中文数字语境中通用，但‘rest your password’误译暴露对目标语言技术表达惯例（如‘重置密码’为固定短语）缺乏文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离用户账户管理场景的真实语境——缺少‘密码找回’这一核心交互目的，未体现系统自动发送链接的上下文逻辑，导致用户无法据此完成预期操作。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011008,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0035",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d3ce08993a0cb3ae62a59cb745b0b4ba8127634f74efbde1ce2fe72c02c395aa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6b65655324b19dfe4f73e9dbedab7d4db6915a168ba5b7d9900fb249f2bbb1a6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:52.706+00:00",
+  "response_received_utc": "2026-11-27T21:34:54.284+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:52.706+00:00",
+  "latency_seconds": 1.579,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:52.706+00:00",
+    "received_utc": "2026-11-27T21:34:54.284+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.579,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d322bac5-51a3-4732-8b8b-35ee9ef9baee",
+   "object": "chat.completion",
+   "created": 1795815292,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"存在严重误译：将“missing”译为“失踪”，将“ill-fated”译为“不幸遇难”，将“starting XV”译为“首发的第十五场比赛”，语义完全偏离源文。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语翻译不当，如“United Rugby Championship”译为“联合橄榄球锦标赛”不够准确，“starting XV”处理错误，导致整体含义传达失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未适配体育语境，将“XV”误解为比赛场次，且“不幸遇难”带有死亡含义，与源文“倒霉的”不符，文化映射错误。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文在专业体育领域语境下不专业，术语误译造成严重歧义，无法帮助读者理解源文细节。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 231,
+    "total_tokens": 846,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 487
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"存在严重误译：将“missing”译为“失踪”，将“ill-fated”译为“不幸遇难”，将“starting XV”译为“首发的第十五场比赛”，语义完全偏离源文。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语翻译不当，如“United Rugby Championship”译为“联合橄榄球锦标赛”不够准确，“starting XV”处理错误，导致整体含义传达失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未适配体育语境，将“XV”误解为比赛场次，且“不幸遇难”带有死亡含义，与源文“倒霉的”不符，文化映射错误。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文在专业体育领域语境下不专业，术语误译造成严重歧义，无法帮助读者理解源文细节。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"存在严重误译：将“missing”译为“失踪”，将“ill-fated”译为“不幸遇难”，将“starting XV”译为“首发的第十五场比赛”，语义完全偏离源文。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语翻译不当，如“United Rugby Championship”译为“联合橄榄球锦标赛”不够准确，“starting XV”处理错误，导致整体含义传达失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未适配体育语境，将“XV”误解为比赛场次，且“不幸遇难”带有死亡含义，与源文“倒霉的”不符，文化映射错误。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文在专业体育领域语境下不专业，术语误译造成严重歧义，无法帮助读者理解源文细节。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00141356,
+ "api_key_env_var": "LLM_API_KEY"
+}

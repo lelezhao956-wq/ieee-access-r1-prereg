@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0036",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3f2aa9c1d55d844534e8af2cd016aff17232cf77cd070ddd302eb3a1977feeaf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dbf628ec5531d94887c9b148a07df333c883ba2a9472e6d680a88d73e6a22597",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:36.276+00:00",
+  "response_received_utc": "2026-11-27T22:11:39.124+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:36.276+00:00",
+  "latency_seconds": 2.848,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:36.276+00:00",
+    "received_utc": "2026-11-27T22:11:39.124+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.848,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "752bfb12-0714-4402-8876-9715cab61b14",
+   "object": "chat.completion",
+   "created": 1795817496,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误：'Data'未译为'数据'（应为人名'Data'），'shuttle'误译为'航天飞机'（应为'穿梭机'），'main shuttlebay'误译为'主穿梭机'（应为'主穿梭机舱'），且'from inside the shuttle'的指代关系模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当：'Data'（人名）未音译，'shuttle'与'shuttlebay'混淆，且'航天飞机'与'穿梭机'混用导致指代不清；语法结构虽通顺但语义传达不准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"剧集名称《The Best of Both Worlds, Part II》译为'两全其美，第二部分'虽可接受，但未采用通行译名；人名'Worf'音译尚可，但'Data'未按科幻文化惯例处理。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配《星际迷航》专业语境：'shuttle'在星际迷航中固定译为'穿梭机'，'Data'是角色名不应译为'数据'，且'主穿梭机'与'航天飞机'的混用造成逻辑矛盾。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 351,
+    "total_tokens": 1041,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 178
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误：'Data'未译为'数据'（应为人名'Data'），'shuttle'误译为'航天飞机'（应为'穿梭机'），'main shuttlebay'误译为'主穿梭机'（应为'主穿梭机舱'），且'from inside the shuttle'的指代关系模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当：'Data'（人名）未音译，'shuttle'与'shuttlebay'混淆，且'航天飞机'与'穿梭机'混用导致指代不清；语法结构虽通顺但语义传达不准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"剧集名称《The Best of Both Worlds, Part II》译为'两全其美，第二部分'虽可接受，但未采用通行译名；人名'Worf'音译尚可，但'Data'未按科幻文化惯例处理。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配《星际迷航》专业语境：'shuttle'在星际迷航中固定译为'穿梭机'，'Data'是角色名不应译为'数据'，且'主穿梭机'与'航天飞机'的混用造成逻辑矛盾。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误：'Data'未译为'数据'（应为人名'Data'），'shuttle'误译为'航天飞机'（应为'穿梭机'），'main shuttlebay'误译为'主穿梭机'（应为'主穿梭机舱'），且'from inside the shuttle'的指代关系模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当：'Data'（人名）未音译，'shuttle'与'shuttlebay'混淆，且'航天飞机'与'穿梭机'混用导致指代不清；语法结构虽通顺但语义传达不准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"剧集名称《The Best of Both Worlds, Part II》译为'两全其美，第二部分'虽可接受，但未采用通行译名；人名'Worf'音译尚可，但'Data'未按科幻文化惯例处理。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配《星际迷航》专业语境：'shuttle'在星际迷航中固定译为'穿梭机'，'Data'是角色名不应译为'数据'，且'主穿梭机'与'航天飞机'的混用造成逻辑矛盾。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159224,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1306",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9502638417c6214bc5f070d77a44f64e3d75fef664e578727e7d4eaa102ca968"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d7972fa151667298e4ea3f9a0be41b5b4e9ba52ad1fa233f4c99045e78ca4a27",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:56.466+00:00",
+  "response_received_utc": "2026-11-27T22:15:08.796+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:56.466+00:00",
+  "latency_seconds": 12.329,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:56.466+00:00",
+    "received_utc": "2026-11-27T22:15:08.796+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.329,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘想着’所蕴含的主观意图与未实现的期待（非实际行为），误将‘等到7点’直译为‘haven’t eaten it until 7 o’clock’（暗示7点才吃上），而源文强调‘至今仍未吃上’，时间状语逻辑错误；‘it’指代模糊且冗余，中文‘叫餐’未被准确译为‘place an order’或‘order takeout’，‘吃上’的完成体意味（成功吃到）被弱化为一般现在完成时，语义偏移明显。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘想着’应译为‘had intended to’或‘was hoping to’以体现未实现意图，但译文用了现在时‘I want to’，导致时态错配；‘等到7点了还没有吃上’结构未按汉语‘时间推移+结果未达成’的因果-失望逻辑重构，而是生硬套用英语until结构，造成语义反转；语法上主谓一致和代词指代（‘it’）不清晰，准确性与结构传达均受损。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘order food early so I can eat early’虽略显直白，但属可接受的日常表达；未引入中式文化负载词，也未强加西方习语，回避了文化冲突；‘7 o’clock’符合英语时间表达规范，但未采用更自然的‘It’s already 7 and I still haven’t eaten’来匹配英美口语中对延迟/ frustration 的惯常表达方式，本地化程度中等偏上。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语语境，无专业术语干扰；语言风格符合目标文化中抱怨性独白的简洁直率特征；虽未显式补充‘takeout/delivery’背景，但上下文足以推断；整体满足通用生活场景的语境要求，仅在情感强度与语用自然度上略有折损。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817697,
+   "id": "chatcmpl-1453e3b0-0442-93d9-a48e-ec06eeb0bec5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 498,
+    "prompt_tokens": 724,
+    "total_tokens": 1222
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘想着’所蕴含的主观意图与未实现的期待（非实际行为），误将‘等到7点’直译为‘haven’t eaten it until 7 o’clock’（暗示7点才吃上），而源文强调‘至今仍未吃上’，时间状语逻辑错误；‘it’指代模糊且冗余，中文‘叫餐’未被准确译为‘place an order’或‘order takeout’，‘吃上’的完成体意味（成功吃到）被弱化为一般现在完成时，语义偏移明显。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘想着’应译为‘had intended to’或‘was hoping to’以体现未实现意图，但译文用了现在时‘I want to’，导致时态错配；‘等到7点了还没有吃上’结构未按汉语‘时间推移+结果未达成’的因果-失望逻辑重构，而是生硬套用英语until结构，造成语义反转；语法上主谓一致和代词指代（‘it’）不清晰，准确性与结构传达均受损。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘order food early so I can eat early’虽略显直白，但属可接受的日常表达；未引入中式文化负载词，也未强加西方习语，回避了文化冲突；‘7 o’clock’符合英语时间表达规范，但未采用更自然的‘It’s already 7 and I still haven’t eaten’来匹配英美口语中对延迟/ frustration 的惯常表达方式，本地化程度中等偏上。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语语境，无专业术语干扰；语言风格符合目标文化中抱怨性独白的简洁直率特征；虽未显式补充‘takeout/delivery’背景，但上下文足以推断；整体满足通用生活场景的语境要求，仅在情感强度与语用自然度上略有折损。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了‘想着’所蕴含的主观意图与未实现的期待（非实际行为），误将‘等到7点’直译为‘haven’t eaten it until 7 o’clock’（暗示7点才吃上），而源文强调‘至今仍未吃上’，时间状语逻辑错误；‘it’指代模糊且冗余，中文‘叫餐’未被准确译为‘place an order’或‘order takeout’，‘吃上’的完成体意味（成功吃到）被弱化为一般现在完成时，语义偏移明显。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘想着’应译为‘had intended to’或‘was hoping to’以体现未实现意图，但译文用了现在时‘I want to’，导致时态错配；‘等到7点了还没有吃上’结构未按汉语‘时间推移+结果未达成’的因果-失望逻辑重构，而是生硬套用英语until结构，造成语义反转；语法上主谓一致和代词指代（‘it’）不清晰，准确性与结构传达均受损。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中‘order food early so I can eat early’虽略显直白，但属可接受的日常表达；未引入中式文化负载词，也未强加西方习语，回避了文化冲突；‘7 o’clock’符合英语时间表达规范，但未采用更自然的‘It’s already 7 and I still haven’t eaten’来匹配英美口语中对延迟/ frustration 的惯常表达方式，本地化程度中等偏上。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常口语语境，无专业术语干扰；语言风格符合目标文化中抱怨性独白的简洁直率特征；虽未显式补充‘takeout/delivery’背景，但上下文足以推断；整体满足通用生活场景的语境要求，仅在情感强度与语用自然度上略有折损。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015752,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1629",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2c84ed713f55a564c44f82cb1d47bb4c25b7fcea4e7c09d0e500d0e03c1975d3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7cf278b4d07f02a41993f4c9214a9650edc698dc6757f0f08fe0700d876a59df",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:40.309+00:00",
+  "response_received_utc": "2026-11-27T22:24:52.682+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:40.309+00:00",
+  "latency_seconds": 12.373,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:40.309+00:00",
+    "received_utc": "2026-11-27T22:24:52.682+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.373,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘按考区划分考场’被误译为‘test centers are divided into test centers’，逻辑循环且丢失‘考场’与‘考区’的层级关系）；关键术语‘考点’‘考区’‘考场’混淆为同一词test center；‘以小时为单位划分时段’被字面僵化处理为‘time period is divided into hours’，丧失‘分时段入场’的时序调度含义；未传达‘学生按时段进入不同考区考场’这一核心操作逻辑，导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘考点’应译为test site或examination venue（非test center），‘考区’为examination zone/area，‘考场’为examination room；译文未区分三者，造成概念坍缩；语法上出现主谓不一致（‘test centers are divided into test centers’）、冗余重复、被动误用；段落结构未能反映源文‘划分依据→时间粒度→当日执行流程’的逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无显性文化习语，但‘考点/考区/考场’是中国标准化考试特有的三级空间组织体系，译文未通过加注或术语区分适配英语教育文化中常见的venue–hall–room层级，仅用单一test center导致目标读者无法理解考试管理逻辑；虽未违反英语表达规范，但缺乏对目标文化中考试组织常识（如UK’s exam centre–room或US’s testing location–seat assignment）的映射适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配教育考试专业语境：‘test center’在英语中通常指机构级考点（如ETS授权中心），而源文‘考点’是物理场所入口，‘考区’是功能分区，‘考场’是具体房间；译文未体现考试管理流程的专业性（如timed entry, zone-based seating），也未满足学术文本对术语精确性、逻辑清晰性和操作可执行性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818281,
+   "id": "chatcmpl-5085fab4-6c6b-9140-9ebd-1f8987e948fb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 500,
+    "prompt_tokens": 755,
+    "total_tokens": 1255
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘按考区划分考场’被误译为‘test centers are divided into test centers’，逻辑循环且丢失‘考场’与‘考区’的层级关系）；关键术语‘考点’‘考区’‘考场’混淆为同一词test center；‘以小时为单位划分时段’被字面僵化处理为‘time period is divided into hours’，丧失‘分时段入场’的时序调度含义；未传达‘学生按时段进入不同考区考场’这一核心操作逻辑，导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘考点’应译为test site或examination venue（非test center），‘考区’为examination zone/area，‘考场’为examination room；译文未区分三者，造成概念坍缩；语法上出现主谓不一致（‘test centers are divided into test centers’）、冗余重复、被动误用；段落结构未能反映源文‘划分依据→时间粒度→当日执行流程’的逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无显性文化习语，但‘考点/考区/考场’是中国标准化考试特有的三级空间组织体系，译文未通过加注或术语区分适配英语教育文化中常见的venue–hall–room层级，仅用单一test center导致目标读者无法理解考试管理逻辑；虽未违反英语表达规范，但缺乏对目标文化中考试组织常识（如UK’s exam centre–room或US’s testing location–seat assignment）的映射适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配教育考试专业语境：‘test center’在英语中通常指机构级考点（如ETS授权中心），而源文‘考点’是物理场所入口，‘考区’是功能分区，‘考场’是具体房间；译文未体现考试管理流程的专业性（如timed entry, zone-based seating），也未满足学术文本对术语精确性、逻辑清晰性和操作可执行性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘按考区划分考场’被误译为‘test centers are divided into test centers’，逻辑循环且丢失‘考场’与‘考区’的层级关系）；关键术语‘考点’‘考区’‘考场’混淆为同一词test center；‘以小时为单位划分时段’被字面僵化处理为‘time period is divided into hours’，丧失‘分时段入场’的时序调度含义；未传达‘学生按时段进入不同考区考场’这一核心操作逻辑，导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘考点’应译为test site或examination venue（非test center），‘考区’为examination zone/area，‘考场’为examination room；译文未区分三者，造成概念坍缩；语法上出现主谓不一致（‘test centers are divided into test centers’）、冗余重复、被动误用；段落结构未能反映源文‘划分依据→时间粒度→当日执行流程’的逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无显性文化习语，但‘考点/考区/考场’是中国标准化考试特有的三级空间组织体系，译文未通过加注或术语区分适配英语教育文化中常见的venue–hall–room层级，仅用单一test center导致目标读者无法理解考试管理逻辑；虽未违反英语表达规范，但缺乏对目标文化中考试组织常识（如UK’s exam centre–room或US’s testing location–seat assignment）的映射适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配教育考试专业语境：‘test center’在英语中通常指机构级考点（如ETS授权中心），而源文‘考点’是物理场所入口，‘考区’是功能分区，‘考场’是具体房间；译文未体现考试管理流程的专业性（如timed entry, zone-based seating），也未满足学术文本对术语精确性、逻辑清晰性和操作可执行性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001604,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

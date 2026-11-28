@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1307",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3b1a5ab8dccc8a5e906f97b7b715929b03659b3fbe64b0f21f7f413b12223e31"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "eb6ebf98a588d25941eaae6768e440bd28221c8f2ec2b577f3d4622592548f60",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:50:42.755+00:00",
+  "response_received_utc": "2026-11-27T22:50:44.393+00:00",
+  "first_request_sent_utc": "2026-11-27T22:50:42.755+00:00",
+  "latency_seconds": 1.638,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:50:42.755+00:00",
+    "received_utc": "2026-11-27T22:50:44.393+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.638,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cb0d1cb7-0761-4211-a69f-fed2985087b3",
+   "object": "chat.completion",
+   "created": 1795819842,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“呈‘个’字型”误译为“with the character of 'G' on it”，且引号位置错误导致语义混乱，同时遗漏了“网传”的“传”所隐含的传播意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"评估维度基本覆盖，但未明确区分“prompt_routing”与“contextual_grounding”的职责，且输出格式中“prompt_routing”与“contextual_grounding”字段存在重叠。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未对“人肉靶子”这一暴力文化表达进行恰当处理，直译“Human flesh target”可能引发目标文化误解，且“个”字型姿势的文化含义完全丢失。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文语法错误（引号位置不当）造成歧义，且未提供任何背景信息帮助读者理解“人肉靶子”的争议性语境。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 281,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 138
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“呈‘个’字型”误译为“with the character of 'G' on it”，且引号位置错误导致语义混乱，同时遗漏了“网传”的“传”所隐含的传播意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"评估维度基本覆盖，但未明确区分“prompt_routing”与“contextual_grounding”的职责，且输出格式中“prompt_routing”与“contextual_grounding”字段存在重叠。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未对“人肉靶子”这一暴力文化表达进行恰当处理，直译“Human flesh target”可能引发目标文化误解，且“个”字型姿势的文化含义完全丢失。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文语法错误（引号位置不当）造成歧义，且未提供任何背景信息帮助读者理解“人肉靶子”的争议性语境。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“呈‘个’字型”误译为“with the character of 'G' on it”，且引号位置错误导致语义混乱，同时遗漏了“网传”的“传”所隐含的传播意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"评估维度基本覆盖，但未明确区分“prompt_routing”与“contextual_grounding”的职责，且输出格式中“prompt_routing”与“contextual_grounding”字段存在重叠。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未对“人肉靶子”这一暴力文化表达进行恰当处理，直译“Human flesh target”可能引发目标文化误解，且“个”字型姿势的文化含义完全丢失。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文语法错误（引号位置不当）造成歧义，且未提供任何背景信息帮助读者理解“人肉靶子”的争议性语境。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127224,
+ "api_key_env_var": "LLM_API_KEY"
+}

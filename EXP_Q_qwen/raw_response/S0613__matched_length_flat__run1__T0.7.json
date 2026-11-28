@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0613",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cb99301084b4fc6e96cf9648e33f97a7452233139abebd48171ce2504eac0971"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fe8db51bfd7a02b9866bb2ae730e694069ced3b48f1ae029e7f650c2b319fb30",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:10.348+00:00",
+  "response_received_utc": "2026-11-27T21:38:17.549+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:10.348+00:00",
+  "latency_seconds": 7.201,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:10.348+00:00",
+    "received_utc": "2026-11-27T21:38:17.549+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.201,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘on 7’错误直译为‘在7岁’，而源文语境中明显指楼层（如第7层），属严重语义错译，核心信息完全失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并正确处理关键指代‘they’及数字‘7’的语境义（楼层编号），导致指令性信息（求助+定位偏差）未能准确传递，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达‘一位经理现在就在附近’‘问他是否可以帮助她’符合中文服务场景惯用语序和礼貌策略，文化适配自然，仅因语义错误牵连局部表述合理性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实物理语境（如商场、酒店等多层建筑中‘on 7’必指楼层），将空间定位错误锚定为年龄，彻底破坏对话的现实基础与逻辑连贯性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815491,
+   "id": "chatcmpl-0b64832b-1dd1-943b-aa8f-e0cbef4c022c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 710,
+    "total_tokens": 975
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘on 7’错误直译为‘在7岁’，而源文语境中明显指楼层（如第7层），属严重语义错译，核心信息完全失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并正确处理关键指代‘they’及数字‘7’的语境义（楼层编号），导致指令性信息（求助+定位偏差）未能准确传递，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达‘一位经理现在就在附近’‘问他是否可以帮助她’符合中文服务场景惯用语序和礼貌策略，文化适配自然，仅因语义错误牵连局部表述合理性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实物理语境（如商场、酒店等多层建筑中‘on 7’必指楼层），将空间定位错误锚定为年龄，彻底破坏对话的现实基础与逻辑连贯性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘on 7’错误直译为‘在7岁’，而源文语境中明显指楼层（如第7层），属严重语义错译，核心信息完全失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并正确处理关键指代‘they’及数字‘7’的语境义（楼层编号），导致指令性信息（求助+定位偏差）未能准确传递，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达‘一位经理现在就在附近’‘问他是否可以帮助她’符合中文服务场景惯用语序和礼貌策略，文化适配自然，仅因语义错误牵连局部表述合理性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实物理语境（如商场、酒店等多层建筑中‘on 7’必指楼层），将空间定位错误锚定为年龄，彻底破坏对话的现实基础与逻辑连贯性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001098,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

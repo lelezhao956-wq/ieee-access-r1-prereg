@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1067",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3bbdc8e38309b40fab6f9371d84da7f7d57149bb189ddfb5f94fa30322bcb149"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "46c48debc0519432d846ac48150047199548882af808ba51cfd97f1cfb103273",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:39.394+00:00",
+  "response_received_utc": "2026-11-27T22:14:50.255+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:39.394+00:00",
+  "latency_seconds": 10.861,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:39.394+00:00",
+    "received_utc": "2026-11-27T22:14:50.255+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.861,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：如‘专电’误译为‘special telephone’（应为‘special dispatch’或‘exclusive report’），‘广西壮族自治区’错译为‘Guangxi Dynasty Autonomous Region’（‘Dynasty’属严重误译），‘休学创业’译为‘break period of entrepreneurship’不准确（应为‘taking leave to start a business’），且‘视为实践教育时间’的逻辑关系未清晰体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循新闻英语规范体例：导语结构混乱（括号内记者信息格式错误），机构名称、日期格式（‘May 19th’应为‘May 19’）、术语（‘flexible school system’应为‘flexible academic system’或‘flexible enrollment system’）均未适配专业新闻翻译惯例，提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化专有项严重失准：‘广西壮族自治区’被荒谬译为‘Guangxi Dynasty Autonomous Region’，混淆‘Zhuang’民族自治属性与历史朝代概念；‘弹性学制’‘实践教育’等政策术语缺乏中国高等教育语境下的准确对应，未体现政策文本的文化制度内涵。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文大体锚定在教育政策报道语境中，保留了主体（高校、教育厅、大学生）、行为（休学、创业、延长年限）和功能（实践教育认定）等主干要素，但细节疏漏（如‘在校生’未明确译为‘currently enrolled students’）削弱了政策适用对象的精确性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817680,
+   "id": "chatcmpl-48ddf569-9d78-9491-8828-6fc42cc6b909",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 426,
+    "prompt_tokens": 813,
+    "total_tokens": 1239
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：如‘专电’误译为‘special telephone’（应为‘special dispatch’或‘exclusive report’），‘广西壮族自治区’错译为‘Guangxi Dynasty Autonomous Region’（‘Dynasty’属严重误译），‘休学创业’译为‘break period of entrepreneurship’不准确（应为‘taking leave to start a business’），且‘视为实践教育时间’的逻辑关系未清晰体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循新闻英语规范体例：导语结构混乱（括号内记者信息格式错误），机构名称、日期格式（‘May 19th’应为‘May 19’）、术语（‘flexible school system’应为‘flexible academic system’或‘flexible enrollment system’）均未适配专业新闻翻译惯例，提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化专有项严重失准：‘广西壮族自治区’被荒谬译为‘Guangxi Dynasty Autonomous Region’，混淆‘Zhuang’民族自治属性与历史朝代概念；‘弹性学制’‘实践教育’等政策术语缺乏中国高等教育语境下的准确对应，未体现政策文本的文化制度内涵。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文大体锚定在教育政策报道语境中，保留了主体（高校、教育厅、大学生）、行为（休学、创业、延长年限）和功能（实践教育认定）等主干要素，但细节疏漏（如‘在校生’未明确译为‘currently enrolled students’）削弱了政策适用对象的精确性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：如‘专电’误译为‘special telephone’（应为‘special dispatch’或‘exclusive report’），‘广西壮族自治区’错译为‘Guangxi Dynasty Autonomous Region’（‘Dynasty’属严重误译），‘休学创业’译为‘break period of entrepreneurship’不准确（应为‘taking leave to start a business’），且‘视为实践教育时间’的逻辑关系未清晰体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循新闻英语规范体例：导语结构混乱（括号内记者信息格式错误），机构名称、日期格式（‘May 19th’应为‘May 19’）、术语（‘flexible school system’应为‘flexible academic system’或‘flexible enrollment system’）均未适配专业新闻翻译惯例，提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化专有项严重失准：‘广西壮族自治区’被荒谬译为‘Guangxi Dynasty Autonomous Region’，混淆‘Zhuang’民族自治属性与历史朝代概念；‘弹性学制’‘实践教育’等政策术语缺乏中国高等教育语境下的准确对应，未体现政策文本的文化制度内涵。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文大体锚定在教育政策报道语境中，保留了主体（高校、教育厅、大学生）、行为（休学、创业、延长年限）和功能（实践教育认定）等主干要素，但细节疏漏（如‘在校生’未明确译为‘currently enrolled students’）削弱了政策适用对象的精确性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015024,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

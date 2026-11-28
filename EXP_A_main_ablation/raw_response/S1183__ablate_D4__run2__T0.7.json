@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1183",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3d5422d46b149689951892af35c0997fa18aa1071587ef6203099276af564c9f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d9fb0c8903587e221ea5b8174eff8094aa9c9797661390e59f186cb0a262876",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:50:10.140+00:00",
+  "response_received_utc": "2026-11-27T22:50:11.628+00:00",
+  "first_request_sent_utc": "2026-11-27T22:50:10.140+00:00",
+  "latency_seconds": 1.489,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:50:10.140+00:00",
+    "received_utc": "2026-11-27T22:50:11.628+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.489,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5c46bbdf-5ec1-452c-bb11-24e2dc647ac8",
+   "object": "chat.completion",
+   "created": 1795819810,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如“统筹国内国际两个大局”译为“coordinating both domestic and international situations”不够准确，“百年变局和世纪疫情”译为“changes in the century and the epidemic of the century”生硬且可能误导，“强化宏观政策跨周期调节”结构混乱导致语义不清，且遗漏“奋力”等修饰词，整体信息传达不完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“稳中求进”译为“seeking progress while maintaining stability”基本恰当，但“新发展格局”译为“new development pattern”可接受，然而“跨周期调节”处理错误导致语法结构混乱，且多个“着力”未准确体现，译文准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"政治术语如“党中央”译为“CPC Central Committee”符合惯例，但“百年变局和世纪疫情”直译未能充分考虑目标文化背景，可能造成理解困难，跨文化适应一般。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 718,
+    "completion_tokens": 272,
+    "total_tokens": 990,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 206
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如“统筹国内国际两个大局”译为“coordinating both domestic and international situations”不够准确，“百年变局和世纪疫情”译为“changes in the century and the epidemic of the century”生硬且可能误导，“强化宏观政策跨周期调节”结构混乱导致语义不清，且遗漏“奋力”等修饰词，整体信息传达不完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“稳中求进”译为“seeking progress while maintaining stability”基本恰当，但“新发展格局”译为“new development pattern”可接受，然而“跨周期调节”处理错误导致语法结构混乱，且多个“着力”未准确体现，译文准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"政治术语如“党中央”译为“CPC Central Committee”符合惯例，但“百年变局和世纪疫情”直译未能充分考虑目标文化背景，可能造成理解困难，跨文化适应一般。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如“统筹国内国际两个大局”译为“coordinating both domestic and international situations”不够准确，“百年变局和世纪疫情”译为“changes in the century and the epidemic of the century”生硬且可能误导，“强化宏观政策跨周期调节”结构混乱导致语义不清，且遗漏“奋力”等修饰词，整体信息传达不完整。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“稳中求进”译为“seeking progress while maintaining stability”基本恰当，但“新发展格局”译为“new development pattern”可接受，然而“跨周期调节”处理错误导致语法结构混乱，且多个“着力”未准确体现，译文准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"政治术语如“党中央”译为“CPC Central Committee”符合惯例，但“百年变局和世纪疫情”直译未能充分考虑目标文化背景，可能造成理解困难，跨文化适应一般。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130424,
+ "api_key_env_var": "LLM_API_KEY"
+}

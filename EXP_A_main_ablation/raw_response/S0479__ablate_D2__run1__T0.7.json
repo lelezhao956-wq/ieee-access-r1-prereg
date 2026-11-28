@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0479",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a9d1ade2a8bc5639437b15bc1c712642fd1b5d85d93e562e10d9b70b53b33d88"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a4d4d387dde6be124f247e6ca1f345842412779c17425636c5ae7d43c2c1ece8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:23.812+00:00",
+  "response_received_utc": "2026-11-27T21:54:26.934+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:23.812+00:00",
+  "latency_seconds": 3.122,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:23.812+00:00",
+    "received_utc": "2026-11-27T21:54:26.934+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.122,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "225983ab-b52e-4d84-9b83-2739285f96f6",
+   "object": "chat.completion",
+   "created": 1795816463,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"“Description”被直译为“描述”，在此语境下（房源列表的标题标签）更宜译为“描述”或“说明”作标题处理，但直接译为“描述”尚可接受；主要问题在于“listing”译为“列表”不够准确，在房源/商品语境下应为“房源信息/商品页面”，且“scroll to the bottom of the listing”意为滚动到信息页底部，译文“列表底部”略生硬但基本可理解，整体语义基本传达但存在术语误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"任务为普通说明文字翻译，译文基本完成了信息传递，但对“listing”这一电商/房源领域术语处理欠专业，未充分适配任务背景中的领域知识。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为通用操作指引，无特殊文化习语，译文符合中文表达规范，“滚动到……底部以获取更多图片”自然通顺，跨文化适应良好。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在操作指引语境下基本可理解，但“列表”一词在中文房源/电商语境中不够地道，未能充分锚定目标领域的专业表达，前后一致性尚可。\"}, \"overall_score\": 3.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 305,
+    "total_tokens": 846,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 541
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"“Description”被直译为“描述”，在此语境下（房源列表的标题标签）更宜译为“描述”或“说明”作标题处理，但直接译为“描述”尚可接受；主要问题在于“listing”译为“列表”不够准确，在房源/商品语境下应为“房源信息/商品页面”，且“scroll to the bottom of the listing”意为滚动到信息页底部，译文“列表底部”略生硬但基本可理解，整体语义基本传达但存在术语误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"任务为普通说明文字翻译，译文基本完成了信息传递，但对“listing”这一电商/房源领域术语处理欠专业，未充分适配任务背景中的领域知识。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为通用操作指引，无特殊文化习语，译文符合中文表达规范，“滚动到……底部以获取更多图片”自然通顺，跨文化适应良好。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在操作指引语境下基本可理解，但“列表”一词在中文房源/电商语境中不够地道，未能充分锚定目标领域的专业表达，前后一致性尚可。\"}, \"overall_score\": 3.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"“Description”被直译为“描述”，在此语境下（房源列表的标题标签）更宜译为“描述”或“说明”作标题处理，但直接译为“描述”尚可接受；主要问题在于“listing”译为“列表”不够准确，在房源/商品语境下应为“房源信息/商品页面”，且“scroll to the bottom of the listing”意为滚动到信息页底部，译文“列表底部”略生硬但基本可理解，整体语义基本传达但存在术语误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"任务为普通说明文字翻译，译文基本完成了信息传递，但对“listing”这一电商/房源领域术语处理欠专业，未充分适配任务背景中的领域知识。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句为通用操作指引，无特殊文化习语，译文符合中文表达规范，“滚动到……底部以获取更多图片”自然通顺，跨文化适应良好。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在操作指引语境下基本可理解，但“列表”一词在中文房源/电商语境中不够地道，未能充分锚定目标领域的专业表达，前后一致性尚可。\"}, \"overall_score\": 3.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001761,
+ "api_key_env_var": "LLM_API_KEY"
+}

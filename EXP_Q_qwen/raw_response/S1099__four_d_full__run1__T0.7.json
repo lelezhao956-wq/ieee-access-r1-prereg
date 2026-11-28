@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1099",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f693a7ff353208b2b622dfc9c73efd5e74fc93e90fda3b76c7af7fd7a5c54ae2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4d6f221b7afc9ea987ed1035f3c09f1c523a3d4fa6aaf48958e8af808a09e99f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:23.777+00:00",
+  "response_received_utc": "2026-11-27T21:49:37.845+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:23.777+00:00",
+  "latency_seconds": 14.068,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:23.777+00:00",
+    "received_utc": "2026-11-27T21:49:37.845+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.068,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'好不容易看中的房子'误译为'It is not easy to see the house'（应为'finally found a house he liked after great effort'）；'临门一脚'直译为'a foot in the door'（该英文习语意为'initial opportunity'，与'final decisive step'完全相反）；'房款也准备好了'译为'the house payment is also ready'语法别扭且语义模糊（应为'the balance of the purchase price is ready'或'second payment is arranged'）；'卖方却不卖了'译为'the seller does not sell'不合英语时态与语境（应为'the seller backs out'或'refuses to proceed'），且全句缺乏因果逻辑连接，导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'好不容易'（conveys effort + rarity）、'临门一脚'（sports metaphor for final critical action）、'定金'（earnest money, not generic 'deposit'）均未准确处理；语法层面主谓不一致、时态混乱、冠词缺失（e.g., 'the deposit is paid' lacks article context）、'it is almost...'结构无法承载原文的强烈情绪张力；整体结构松散，未再现原文紧凑递进的叙事节奏。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'临门一脚'被错误映射为'a foot in the door'，造成严重文化错位——前者源自足球，喻指最后一击、功败垂成前的决定性时刻；后者是美式职场习语，指入门机会，语义与情感完全相悖；未采用更贴切的跨文化等效表达如'the final hurdle'或'at the eleventh hour'，也未加注说明，导致目标读者完全误解事件性质。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配房地产交易专业语境：'定金'应译为'earnest money deposit'以区别于普通'deposit'；'房款'需明确为'purchase price balance'或'balance payment'；'签合同'在交易语境中宜为'execute the sales contract'而非泛泛的'sign the contract'；整体风格偏口语化且不专业，不符合英美房产法律文本惯例，亦未体现中文原文隐含的契约失信与维权困境的严肃性。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816164,
+   "id": "chatcmpl-bfd9c9c9-8601-937c-a8c5-84513e4af9e7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 576,
+    "prompt_tokens": 767,
+    "total_tokens": 1343
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'好不容易看中的房子'误译为'It is not easy to see the house'（应为'finally found a house he liked after great effort'）；'临门一脚'直译为'a foot in the door'（该英文习语意为'initial opportunity'，与'final decisive step'完全相反）；'房款也准备好了'译为'the house payment is also ready'语法别扭且语义模糊（应为'the balance of the purchase price is ready'或'second payment is arranged'）；'卖方却不卖了'译为'the seller does not sell'不合英语时态与语境（应为'the seller backs out'或'refuses to proceed'），且全句缺乏因果逻辑连接，导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'好不容易'（conveys effort + rarity）、'临门一脚'（sports metaphor for final critical action）、'定金'（earnest money, not generic 'deposit'）均未准确处理；语法层面主谓不一致、时态混乱、冠词缺失（e.g., 'the deposit is paid' lacks article context）、'it is almost...'结构无法承载原文的强烈情绪张力；整体结构松散，未再现原文紧凑递进的叙事节奏。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'临门一脚'被错误映射为'a foot in the door'，造成严重文化错位——前者源自足球，喻指最后一击、功败垂成前的决定性时刻；后者是美式职场习语，指入门机会，语义与情感完全相悖；未采用更贴切的跨文化等效表达如'the final hurdle'或'at the eleventh hour'，也未加注说明，导致目标读者完全误解事件性质。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配房地产交易专业语境：'定金'应译为'earnest money deposit'以区别于普通'deposit'；'房款'需明确为'purchase price balance'或'balance payment'；'签合同'在交易语境中宜为'execute the sales contract'而非泛泛的'sign the contract'；整体风格偏口语化且不专业，不符合英美房产法律文本惯例，亦未体现中文原文隐含的契约失信与维权困境的严肃性。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'好不容易看中的房子'误译为'It is not easy to see the house'（应为'finally found a house he liked after great effort'）；'临门一脚'直译为'a foot in the door'（该英文习语意为'initial opportunity'，与'final decisive step'完全相反）；'房款也准备好了'译为'the house payment is also ready'语法别扭且语义模糊（应为'the balance of the purchase price is ready'或'second payment is arranged'）；'卖方却不卖了'译为'the seller does not sell'不合英语时态与语境（应为'the seller backs out'或'refuses to proceed'），且全句缺乏因果逻辑连接，导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'好不容易'（conveys effort + rarity）、'临门一脚'（sports metaphor for final critical action）、'定金'（earnest money, not generic 'deposit'）均未准确处理；语法层面主谓不一致、时态混乱、冠词缺失（e.g., 'the deposit is paid' lacks article context）、'it is almost...'结构无法承载原文的强烈情绪张力；整体结构松散，未再现原文紧凑递进的叙事节奏。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'临门一脚'被错误映射为'a foot in the door'，造成严重文化错位——前者源自足球，喻指最后一击、功败垂成前的决定性时刻；后者是美式职场习语，指入门机会，语义与情感完全相悖；未采用更贴切的跨文化等效表达如'the final hurdle'或'at the eleventh hour'，也未加注说明，导致目标读者完全误解事件性质。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配房地产交易专业语境：'定金'应译为'earnest money deposit'以区别于普通'deposit'；'房款'需明确为'purchase price balance'或'balance payment'；'签合同'在交易语境中宜为'execute the sales contract'而非泛泛的'sign the contract'；整体风格偏口语化且不专业，不符合英美房产法律文本惯例，亦未体现中文原文隐含的契约失信与维权困境的严肃性。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017656,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

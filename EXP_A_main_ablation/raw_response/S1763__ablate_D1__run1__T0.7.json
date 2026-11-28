@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1763",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "eb2867953a53e5b69594032d13fba917503f671f86879758e095c5eabb319d1e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ff098fe3189ce7f724a920ca5a75a3658d4311032caf93aab495304fcb19c64d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:59.114+00:00",
+  "response_received_utc": "2026-11-27T21:55:00.903+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:59.114+00:00",
+  "latency_seconds": 1.789,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:59.114+00:00",
+    "received_utc": "2026-11-27T21:55:00.903+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.789,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9784bf30-f93d-4a54-b204-19f245fa384c",
+   "object": "chat.completion",
+   "created": 1795816499,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"时间表达'5:9'在英语中不自然，易被误读为5:09或5:90，未准确传达源文'5点9分'的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键时间术语'5点9分'译法不当，准确性受损，未按步骤有效评估。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"时间表达的文化规范未调整，英语惯用'5:09'，译文不符合目标文化表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话语境，但时间格式不符合英语语境规范，影响理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 191,
+    "total_tokens": 745,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 170
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"时间表达'5:9'在英语中不自然，易被误读为5:09或5:90，未准确传达源文'5点9分'的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键时间术语'5点9分'译法不当，准确性受损，未按步骤有效评估。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"时间表达的文化规范未调整，英语惯用'5:09'，译文不符合目标文化表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话语境，但时间格式不符合英语语境规范，影响理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"时间表达'5:9'在英语中不自然，易被误读为5:09或5:90，未准确传达源文'5点9分'的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键时间术语'5点9分'译法不当，准确性受损，未按步骤有效评估。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"时间表达的文化规范未调整，英语惯用'5:09'，译文不符合目标文化表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常对话语境，但时间格式不符合英语语境规范，影响理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00094168,
+ "api_key_env_var": "LLM_API_KEY"
+}

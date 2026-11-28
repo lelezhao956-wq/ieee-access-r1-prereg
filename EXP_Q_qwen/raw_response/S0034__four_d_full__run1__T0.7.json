@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0034",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "638f9b55063d4f311737def4bb25fcf100fe87e55a80cd8c8287d430218c3cb1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d5127ac1aa9c0784718404e8e31c2b10f77b70bc981920f54952a4979b6325d0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:57.194+00:00",
+  "response_received_utc": "2026-11-27T21:34:08.196+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:57.194+00:00",
+  "latency_seconds": 11.003,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:57.194+00:00",
+    "received_utc": "2026-11-27T21:34:08.196+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.003,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义错误：'meme-crypto'误译为'迷因密码'（应为'迷因币'或'模因加密货币'）；'eye-watering'直译为'令人垂涎'（语义相反，应为'令人咋舌/震惊'）；'crypto'统一误译为'密码'（应为'加密货币'）；'12th biggest crypto by valuation'错译为'估值第12大密码'（逻辑混乱，'biggest by valuation'指市值排名，非'估值大小'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失误（Shiba Inu→柴犬✓但未加注释，meme-crypto→迷因密码✗，crypto→密码✗）；语法结构导致核心信息扭曲（如将市值排名表述为'估值第12大'，违反中文财经表达惯例）；未按步骤分层检查，错误集中暴露在准确性层面\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'eye-watering'的文化映射完全失败（英语中表震惊/夸张，中文'垂涎'表渴望，语义对立）；未适配中文加密货币圈通用术语（如'迷因币''SHIB''市值'等已形成稳定译法），强行字面翻译造成文化认知断裂\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重偏离金融科技领域规范：'crypto'作为行业标准缩略词必须译为'加密货币'而非'密码'；'market cap'译为'市值'是唯一合规译法，'眼花缭乱的200亿美元'缺乏专业克制；未提供'Shiba Inu'即SHIB代币的背景锚定，损害读者专业理解\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815238,
+   "id": "chatcmpl-cad1a391-51a9-939e-b060-e00a12c7604f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 434,
+    "prompt_tokens": 784,
+    "total_tokens": 1218
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义错误：'meme-crypto'误译为'迷因密码'（应为'迷因币'或'模因加密货币'）；'eye-watering'直译为'令人垂涎'（语义相反，应为'令人咋舌/震惊'）；'crypto'统一误译为'密码'（应为'加密货币'）；'12th biggest crypto by valuation'错译为'估值第12大密码'（逻辑混乱，'biggest by valuation'指市值排名，非'估值大小'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失误（Shiba Inu→柴犬✓但未加注释，meme-crypto→迷因密码✗，crypto→密码✗）；语法结构导致核心信息扭曲（如将市值排名表述为'估值第12大'，违反中文财经表达惯例）；未按步骤分层检查，错误集中暴露在准确性层面\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'eye-watering'的文化映射完全失败（英语中表震惊/夸张，中文'垂涎'表渴望，语义对立）；未适配中文加密货币圈通用术语（如'迷因币''SHIB''市值'等已形成稳定译法），强行字面翻译造成文化认知断裂\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重偏离金融科技领域规范：'crypto'作为行业标准缩略词必须译为'加密货币'而非'密码'；'market cap'译为'市值'是唯一合规译法，'眼花缭乱的200亿美元'缺乏专业克制；未提供'Shiba Inu'即SHIB代币的背景锚定，损害读者专业理解\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义错误：'meme-crypto'误译为'迷因密码'（应为'迷因币'或'模因加密货币'）；'eye-watering'直译为'令人垂涎'（语义相反，应为'令人咋舌/震惊'）；'crypto'统一误译为'密码'（应为'加密货币'）；'12th biggest crypto by valuation'错译为'估值第12大密码'（逻辑混乱，'biggest by valuation'指市值排名，非'估值大小'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理全盘失误（Shiba Inu→柴犬✓但未加注释，meme-crypto→迷因密码✗，crypto→密码✗）；语法结构导致核心信息扭曲（如将市值排名表述为'估值第12大'，违反中文财经表达惯例）；未按步骤分层检查，错误集中暴露在准确性层面\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'eye-watering'的文化映射完全失败（英语中表震惊/夸张，中文'垂涎'表渴望，语义对立）；未适配中文加密货币圈通用术语（如'迷因币''SHIB''市值'等已形成稳定译法），强行字面翻译造成文化认知断裂\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重偏离金融科技领域规范：'crypto'作为行业标准缩略词必须译为'加密货币'而非'密码'；'market cap'译为'市值'是唯一合规译法，'眼花缭乱的200亿美元'缺乏专业克制；未提供'Shiba Inu'即SHIB代币的背景锚定，损害读者专业理解\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014952,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

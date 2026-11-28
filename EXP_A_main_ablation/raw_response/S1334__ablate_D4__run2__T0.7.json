@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1334",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4274955b7d0489157991e62789e10aa6293aeed39f27785c65c9bd5f165da6e3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8dbb26676cac4b4b2d438f8687bcd573d352f83a4f1192bb3ea85e21c2cf6c67",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:09.694+00:00",
+  "response_received_utc": "2026-11-27T21:46:13.211+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:09.694+00:00",
+  "latency_seconds": 3.517,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:09.694+00:00",
+    "received_utc": "2026-11-27T21:46:13.211+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.517,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3d812e6c-a6e9-4494-90fa-d6c297bc3612",
+   "object": "chat.completion",
+   "created": 1795815969,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处语义错误：'买笔记本觉得还行'误译为'It's really good to buy a notebook'（丢失'觉得还行'的保留语气），'屁股上的红'直译为'the red on the ass'（应为'back/lid'，'ass'粗俗且指代错误），'整体都比期待值高出很多'译为'the whole is much higher than the expected value'（'whole'指代不清，'expected value'为统计术语误用），'女生也挺适合的'译为'girls are also very suitable'（语法残缺且语义模糊）；'性价比很高'译为'cost-effective'基本可接受但略简化。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'屁股'应译为'back/lid'而非'ass'；'期待值'不应译为统计术语'expected value'；'还行'的弱化语气完全丢失；'整体'指整体外观/表现，译为'the whole'造成指代歧义；语法上'It's really good to buy a notebook'结构改变原意，'girls are also very suitable'缺少宾语补足，句子碎片化严重。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'屁股上的红'指笔记本A面/顶盖的红色装饰，直译'ass'在目标文化中粗俗且指代错误，未做恰当文化调整；'女生也挺适合的'暗示产品适合女性用户，译为'girls are also very suitable'生硬且未传达'适合女生使用'的消费语境；整体未考虑英语产品评价的表达规范。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 381,
+    "total_tokens": 1024,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 643
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处语义错误：'买笔记本觉得还行'误译为'It's really good to buy a notebook'（丢失'觉得还行'的保留语气），'屁股上的红'直译为'the red on the ass'（应为'back/lid'，'ass'粗俗且指代错误），'整体都比期待值高出很多'译为'the whole is much higher than the expected value'（'whole'指代不清，'expected value'为统计术语误用），'女生也挺适合的'译为'girls are also very suitable'（语法残缺且语义模糊）；'性价比很高'译为'cost-effective'基本可接受但略简化。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'屁股'应译为'back/lid'而非'ass'；'期待值'不应译为统计术语'expected value'；'还行'的弱化语气完全丢失；'整体'指整体外观/表现，译为'the whole'造成指代歧义；语法上'It's really good to buy a notebook'结构改变原意，'girls are also very suitable'缺少宾语补足，句子碎片化严重。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'屁股上的红'指笔记本A面/顶盖的红色装饰，直译'ass'在目标文化中粗俗且指代错误，未做恰当文化调整；'女生也挺适合的'暗示产品适合女性用户，译为'girls are also very suitable'生硬且未传达'适合女生使用'的消费语境；整体未考虑英语产品评价的表达规范。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处语义错误：'买笔记本觉得还行'误译为'It's really good to buy a notebook'（丢失'觉得还行'的保留语气），'屁股上的红'直译为'the red on the ass'（应为'back/lid'，'ass'粗俗且指代错误），'整体都比期待值高出很多'译为'the whole is much higher than the expected value'（'whole'指代不清，'expected value'为统计术语误用），'女生也挺适合的'译为'girls are also very suitable'（语法残缺且语义模糊）；'性价比很高'译为'cost-effective'基本可接受但略简化。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'屁股'应译为'back/lid'而非'ass'；'期待值'不应译为统计术语'expected value'；'还行'的弱化语气完全丢失；'整体'指整体外观/表现，译为'the whole'造成指代歧义；语法上'It's really good to buy a notebook'结构改变原意，'girls are also very suitable'缺少宾语补足，句子碎片化严重。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'屁股上的红'指笔记本A面/顶盖的红色装饰，直译'ass'在目标文化中粗俗且指代错误，未做恰当文化调整；'女生也挺适合的'暗示产品适合女性用户，译为'girls are also very suitable'生硬且未传达'适合女生使用'的消费语境；整体未考虑英语产品评价的表达规范。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002167,
+ "api_key_env_var": "LLM_API_KEY"
+}

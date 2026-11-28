@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1224",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "38d7f9373e51205ec57844ab46b48efc9529630c45ba15bf9e9948b93c9c4951"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "14a6efe4307289df9e89408f146175454ff525938ccb668a85aa4a29c0d32777",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:18.023+00:00",
+  "response_received_utc": "2026-11-27T21:39:19.613+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:18.023+00:00",
+  "latency_seconds": 1.59,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:18.023+00:00",
+    "received_utc": "2026-11-27T21:39:19.613+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.59,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bb406580-3e05-4de5-b494-8087b76ce857",
+   "object": "chat.completion",
+   "created": 1795815558,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'精选高粱生态酿造'被误译为'is selected from the ecological brewing of sorghum'，逻辑关系错误；'香味协调'译为'the fragrance is coordinated'不自然；'出酒陈化'译为'the wine is aged'基本达意但'出酒'信息丢失；整体隐含的酿造工艺连贯性未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'入窖发酵'译为'fermented in the cellar'尚可，但'生态酿造'处理不当；译文语法结构松散，并列分句造成语义歧义，未能清晰传达源文的工艺逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体上译文试图传达白酒的酿造特点，但'生态酿造''出酒陈化'等文化专有概念映射生硬，读者难以理解其工艺内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配白酒专业领域的表达习惯，术语使用不准确，缺乏必要的背景信息，目标读者难以准确理解源文细节。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 282,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 560
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'精选高粱生态酿造'被误译为'is selected from the ecological brewing of sorghum'，逻辑关系错误；'香味协调'译为'the fragrance is coordinated'不自然；'出酒陈化'译为'the wine is aged'基本达意但'出酒'信息丢失；整体隐含的酿造工艺连贯性未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'入窖发酵'译为'fermented in the cellar'尚可，但'生态酿造'处理不当；译文语法结构松散，并列分句造成语义歧义，未能清晰传达源文的工艺逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体上译文试图传达白酒的酿造特点，但'生态酿造''出酒陈化'等文化专有概念映射生硬，读者难以理解其工艺内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配白酒专业领域的表达习惯，术语使用不准确，缺乏必要的背景信息，目标读者难以准确理解源文细节。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'精选高粱生态酿造'被误译为'is selected from the ecological brewing of sorghum'，逻辑关系错误；'香味协调'译为'the fragrance is coordinated'不自然；'出酒陈化'译为'the wine is aged'基本达意但'出酒'信息丢失；整体隐含的酿造工艺连贯性未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'入窖发酵'译为'fermented in the cellar'尚可，但'生态酿造'处理不当；译文语法结构松散，并列分句造成语义歧义，未能清晰传达源文的工艺逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体上译文试图传达白酒的酿造特点，但'生态酿造''出酒陈化'等文化专有概念映射生硬，读者难以理解其工艺内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配白酒专业领域的表达习惯，术语使用不准确，缺乏必要的背景信息，目标读者难以准确理解源文细节。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169056,
+ "api_key_env_var": "LLM_API_KEY"
+}

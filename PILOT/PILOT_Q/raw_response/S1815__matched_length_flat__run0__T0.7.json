@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S1815",
+ "condition": "matched_length_flat",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "189437d945ec2217070cb4535791e16266fa28a03ac0eae43e06594908e95f47"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c41c227650d78f5e042133e1285fa13107482ddda36ba63ce7207217ee1b6dc4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:16.682+00:00",
+  "response_received_utc": "2026-11-27T21:24:26.532+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:16.682+00:00",
+  "latency_seconds": 9.85,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:16.682+00:00",
+    "received_utc": "2026-11-27T21:24:26.532+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.85,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'breathing is no longer'和'heartbeat is no longer'语法错误且语义不清；'you sting in the person'完全误译'掐人中'（正确应为'pressing the renzhong acupoint'或'pinching the philtrum'），且'has no effect'未准确传达'没有任何作用'的绝对否定语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由关键医学概念——'心脏骤停'需译为'cardiac arrest'（虽此项正确），但后续呼吸/心跳状态表达混乱，'掐人中'作为中医急救术语未被识别为需专业转述的提示点，导致错误直译为'sting'。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'人中'是中医特有穴位概念，需解释性翻译（如'GV26 acupoint'或'philtrum'加简要说明），而'sting in the person'既无文化对应又产生负面歧义（暗示刺伤），彻底丧失原文化语境与医疗常识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离临床急救语境：原文为严肃医学科普，强调无效干预，译文用非标准英语、荒诞动词'sting'及残缺句式，削弱可信度，无法支撑读者在真实急救场景中理解风险与正确响应。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814658,
+   "id": "chatcmpl-4e6e8a77-6d1a-9afa-a78c-4e5609d0920f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 366,
+    "prompt_tokens": 700,
+    "total_tokens": 1066
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'breathing is no longer'和'heartbeat is no longer'语法错误且语义不清；'you sting in the person'完全误译'掐人中'（正确应为'pressing the renzhong acupoint'或'pinching the philtrum'），且'has no effect'未准确传达'没有任何作用'的绝对否定语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由关键医学概念——'心脏骤停'需译为'cardiac arrest'（虽此项正确），但后续呼吸/心跳状态表达混乱，'掐人中'作为中医急救术语未被识别为需专业转述的提示点，导致错误直译为'sting'。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'人中'是中医特有穴位概念，需解释性翻译（如'GV26 acupoint'或'philtrum'加简要说明），而'sting in the person'既无文化对应又产生负面歧义（暗示刺伤），彻底丧失原文化语境与医疗常识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离临床急救语境：原文为严肃医学科普，强调无效干预，译文用非标准英语、荒诞动词'sting'及残缺句式，削弱可信度，无法支撑读者在真实急救场景中理解风险与正确响应。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'breathing is no longer'和'heartbeat is no longer'语法错误且语义不清；'you sting in the person'完全误译'掐人中'（正确应为'pressing the renzhong acupoint'或'pinching the philtrum'），且'has no effect'未准确传达'没有任何作用'的绝对否定语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由关键医学概念——'心脏骤停'需译为'cardiac arrest'（虽此项正确），但后续呼吸/心跳状态表达混乱，'掐人中'作为中医急救术语未被识别为需专业转述的提示点，导致错误直译为'sting'。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'人中'是中医特有穴位概念，需解释性翻译（如'GV26 acupoint'或'philtrum'加简要说明），而'sting in the person'既无文化对应又产生负面歧义（暗示刺伤），彻底丧失原文化语境与医疗常识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"脱离临床急救语境：原文为严肃医学科普，强调无效干预，译文用非标准英语、荒诞动词'sting'及残缺句式，削弱可信度，无法支撑读者在真实急救场景中理解风险与正确响应。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001292,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

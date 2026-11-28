@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1343",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d77cc5a3f6984e78de52bf7512333e93a1f1952fb5fdcaeb1d1752ad9e546491"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3ba603abb42f8269126bd4c4bf2472bed31dff13eee371816640743c4c988e3e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:26.328+00:00",
+  "response_received_utc": "2026-11-27T22:36:36.003+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:26.328+00:00",
+  "latency_seconds": 9.677,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:26.328+00:00",
+    "received_utc": "2026-11-27T22:36:36.003+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.677,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'full of discount' 不符合英语习惯表达，应为 'offering discounts'；'with the amount reduced immediately' 生硬直译，未能准确传达‘达额立减’这一促销机制；'snap up' 虽有抢购之意，但与中文语境中‘欢迎抢购’的礼貌号召语气不完全匹配。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出源文为促销文案类型，并尝试传递核心信息（折扣、立减、优惠、抢购），但关键术语处理不当导致信息路由失真，如未将‘满减’正确映射为 threshold-based discount 或 spend-and-save 结构。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文电商促销话术强调简洁有力、节奏感强且带亲切感（如‘欢迎’），而译文用词生硬（'The store is full of discount'）、语法混乱（'with the amount reduced immediately'），缺乏英语母语促销文案常见的自然感、可信度和行动号召力，文化适配严重不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台真实语境：英文零售场景中不会说 'full of discount'，'snap up' 多用于稀缺性极强的商品（如限量款），而原文泛指常规促销活动；未体现‘店内’（in-store）与可能并存的线上渠道区分，也未适配目标用户对促销机制的预期理解方式。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818987,
+   "id": "chatcmpl-6c6df2ef-0e04-9a98-a3eb-7df62d95b3f2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 690,
+    "total_tokens": 1067
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'full of discount' 不符合英语习惯表达，应为 'offering discounts'；'with the amount reduced immediately' 生硬直译，未能准确传达‘达额立减’这一促销机制；'snap up' 虽有抢购之意，但与中文语境中‘欢迎抢购’的礼貌号召语气不完全匹配。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出源文为促销文案类型，并尝试传递核心信息（折扣、立减、优惠、抢购），但关键术语处理不当导致信息路由失真，如未将‘满减’正确映射为 threshold-based discount 或 spend-and-save 结构。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文电商促销话术强调简洁有力、节奏感强且带亲切感（如‘欢迎’），而译文用词生硬（'The store is full of discount'）、语法混乱（'with the amount reduced immediately'），缺乏英语母语促销文案常见的自然感、可信度和行动号召力，文化适配严重不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台真实语境：英文零售场景中不会说 'full of discount'，'snap up' 多用于稀缺性极强的商品（如限量款），而原文泛指常规促销活动；未体现‘店内’（in-store）与可能并存的线上渠道区分，也未适配目标用户对促销机制的预期理解方式。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差：'full of discount' 不符合英语习惯表达，应为 'offering discounts'；'with the amount reduced immediately' 生硬直译，未能准确传达‘达额立减’这一促销机制；'snap up' 虽有抢购之意，但与中文语境中‘欢迎抢购’的礼貌号召语气不完全匹配。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出源文为促销文案类型，并尝试传递核心信息（折扣、立减、优惠、抢购），但关键术语处理不当导致信息路由失真，如未将‘满减’正确映射为 threshold-based discount 或 spend-and-save 结构。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文电商促销话术强调简洁有力、节奏感强且带亲切感（如‘欢迎’），而译文用词生硬（'The store is full of discount'）、语法混乱（'with the amount reduced immediately'），缺乏英语母语促销文案常见的自然感、可信度和行动号召力，文化适配严重不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台真实语境：英文零售场景中不会说 'full of discount'，'snap up' 多用于稀缺性极强的商品（如限量款），而原文泛指常规促销活动；未体现‘店内’（in-store）与可能并存的线上渠道区分，也未适配目标用户对促销机制的预期理解方式。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001306,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

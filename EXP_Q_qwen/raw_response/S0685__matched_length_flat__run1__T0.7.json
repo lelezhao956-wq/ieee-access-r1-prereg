@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0685",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bdb372b5f001197b4ebfb370a46efa6d4565dc472febd619f2876bc63522d654"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4747c9da21d95a98980dec2fe7a8e51c7f2f04b17649628d22dc73b401886ff2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:40.003+00:00",
+  "response_received_utc": "2026-11-27T21:35:49.615+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:40.003+00:00",
+  "latency_seconds": 9.613,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:40.003+00:00",
+    "received_utc": "2026-11-27T21:35:49.615+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.613,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'Terms of Sale'错误地处理为《销售条款》的同位语或修饰成分，导致语义结构错乱；源文意为'最高赔偿金额为1000美元（依据）《销售条款》'，而译文读起来像'1000美元的《销售条款》'，严重曲解了限定关系和法律文本的逻辑归属。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由关键信息单元：'The maximum compensation level on this service is $1000'是主命题，'Terms of Sale'是其依据性元信息（即赔偿标准出处），但译文将其黏连为定中结构，破坏了原句的信息主次与功能分工。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文法律/商务语境中‘赔偿金额’与‘销售条款’的关联通常需显性介词（如‘依据’‘详见’‘见’）或标点分隔，译文缺失此类文化适配手段，但使用书名号《》标注文件名符合中文惯例，故部分合格。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在合同、服务协议等正式语境中，'Terms of Sale'作为独立法律文件名称应与主句保持清晰的引用关系（如‘依《销售条款》规定，最高赔偿金额为1000美元’），译文混淆二者语法层级，脱离真实使用场景的表达规范。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815341,
+   "id": "chatcmpl-38a3b721-fd19-90d3-a76a-a1f54a354d87",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 375,
+    "prompt_tokens": 684,
+    "total_tokens": 1059
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'Terms of Sale'错误地处理为《销售条款》的同位语或修饰成分，导致语义结构错乱；源文意为'最高赔偿金额为1000美元（依据）《销售条款》'，而译文读起来像'1000美元的《销售条款》'，严重曲解了限定关系和法律文本的逻辑归属。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由关键信息单元：'The maximum compensation level on this service is $1000'是主命题，'Terms of Sale'是其依据性元信息（即赔偿标准出处），但译文将其黏连为定中结构，破坏了原句的信息主次与功能分工。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文法律/商务语境中‘赔偿金额’与‘销售条款’的关联通常需显性介词（如‘依据’‘详见’‘见’）或标点分隔，译文缺失此类文化适配手段，但使用书名号《》标注文件名符合中文惯例，故部分合格。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在合同、服务协议等正式语境中，'Terms of Sale'作为独立法律文件名称应与主句保持清晰的引用关系（如‘依《销售条款》规定，最高赔偿金额为1000美元’），译文混淆二者语法层级，脱离真实使用场景的表达规范。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'Terms of Sale'错误地处理为《销售条款》的同位语或修饰成分，导致语义结构错乱；源文意为'最高赔偿金额为1000美元（依据）《销售条款》'，而译文读起来像'1000美元的《销售条款》'，严重曲解了限定关系和法律文本的逻辑归属。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由关键信息单元：'The maximum compensation level on this service is $1000'是主命题，'Terms of Sale'是其依据性元信息（即赔偿标准出处），但译文将其黏连为定中结构，破坏了原句的信息主次与功能分工。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文法律/商务语境中‘赔偿金额’与‘销售条款’的关联通常需显性介词（如‘依据’‘详见’‘见’）或标点分隔，译文缺失此类文化适配手段，但使用书名号《》标注文件名符合中文惯例，故部分合格。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在合同、服务协议等正式语境中，'Terms of Sale'作为独立法律文件名称应与主句保持清晰的引用关系（如‘依《销售条款》规定，最高赔偿金额为1000美元’），译文混淆二者语法层级，脱离真实使用场景的表达规范。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012972,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

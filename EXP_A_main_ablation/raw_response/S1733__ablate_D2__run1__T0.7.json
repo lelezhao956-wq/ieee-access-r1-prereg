@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1733",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cb2cae3343525ec8722ebd7ae36a3978290bc08675957cafcad04c1cf74a9115"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7d76bc97118c8f64e15880562675d607654cc942615bc94e40027d1935aa3626",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:58.177+00:00",
+  "response_received_utc": "2026-11-27T21:37:00.103+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:58.177+00:00",
+  "latency_seconds": 1.926,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:58.177+00:00",
+    "received_utc": "2026-11-27T21:37:00.103+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.926,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ef3eefe2-aa48-46a1-90df-703e4e156b6b",
+   "object": "chat.completion",
+   "created": 1795815418,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“用一段时间再追评”误译为“it will take a while to review again”，丢失了“使用一段时间后追加评论”的语义，且“追评”被错误理解为再次审核。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体任务类型识别基本正确，但未处理“追评”这一电商特定表达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将中文电商常见的“追评”映射为英文对应表达（如“follow-up review”），导致目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配产品评价的语境，“review again”在英文中易被误解为重新审核，而非追加评论。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 206,
+    "total_tokens": 747,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 541
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“用一段时间再追评”误译为“it will take a while to review again”，丢失了“使用一段时间后追加评论”的语义，且“追评”被错误理解为再次审核。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体任务类型识别基本正确，但未处理“追评”这一电商特定表达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将中文电商常见的“追评”映射为英文对应表达（如“follow-up review”），导致目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配产品评价的语境，“review again”在英文中易被误解为重新审核，而非追加评论。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“用一段时间再追评”误译为“it will take a while to review again”，丢失了“使用一段时间后追加评论”的语义，且“追评”被错误理解为再次审核。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体任务类型识别基本正确，但未处理“追评”这一电商特定表达。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将中文电商常见的“追评”映射为英文对应表达（如“follow-up review”），导致目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配产品评价的语境，“review again”在英文中易被误解为重新审核，而非追加评论。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001365,
+ "api_key_env_var": "LLM_API_KEY"
+}

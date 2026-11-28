@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "B",
+ "provider": "deepseek",
+ "item_id": "S1620",
+ "condition": "four_d_full",
+ "run": 3,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "780ae78b2320d17aa7bb0c94d5af8e78acc60716e40d99109314427121d7655d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d89551ecc8caffc98098b444275663f9d969092c166bf95cd484c09c26acd80",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:55:32.228+00:00",
+  "response_received_utc": "2026-11-27T22:55:34.243+00:00",
+  "first_request_sent_utc": "2026-11-27T22:55:32.228+00:00",
+  "latency_seconds": 2.015,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:55:32.228+00:00",
+    "received_utc": "2026-11-27T22:55:34.243+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.015,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fda7d52a-1450-46c0-8456-5be0f11eb9cf",
+   "object": "chat.completion",
+   "created": 1795820132,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达主要信息，但存在关键术语误译（如“红牌”应为Johnnie Walker Red Label而非Red brand）、文化专有项处理不当（“新奇士”误作Sinkis，应为Sunkist），且“国内”译为the country缺乏上下文指代，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语识别与译法不当（红牌、新奇士），语法结构基本正确但表达生硬，准确性因误译和语义丢失受损，整体一致性尚可但专业度不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专有项（红牌威士忌、新奇士）未采用目标文化公认译名，未做恰当文化适应，导致目标读者难以准确理解品牌与文化内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配酒饮行业的专业术语规范，品牌名翻译不符合市场惯例，缺乏必要的背景信息帮助目标读者理解“国内”所指及品牌文化。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 288,
+    "total_tokens": 980,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 180
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达主要信息，但存在关键术语误译（如“红牌”应为Johnnie Walker Red Label而非Red brand）、文化专有项处理不当（“新奇士”误作Sinkis，应为Sunkist），且“国内”译为the country缺乏上下文指代，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语识别与译法不当（红牌、新奇士），语法结构基本正确但表达生硬，准确性因误译和语义丢失受损，整体一致性尚可但专业度不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专有项（红牌威士忌、新奇士）未采用目标文化公认译名，未做恰当文化适应，导致目标读者难以准确理解品牌与文化内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配酒饮行业的专业术语规范，品牌名翻译不符合市场惯例，缺乏必要的背景信息帮助目标读者理解“国内”所指及品牌文化。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达主要信息，但存在关键术语误译（如“红牌”应为Johnnie Walker Red Label而非Red brand）、文化专有项处理不当（“新奇士”误作Sinkis，应为Sunkist），且“国内”译为the country缺乏上下文指代，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语识别与译法不当（红牌、新奇士），语法结构基本正确但表达生硬，准确性因误译和语义丢失受损，整体一致性尚可但专业度不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专有项（红牌威士忌、新奇士）未采用目标文化公认译名，未做恰当文化适应，导致目标读者难以准确理解品牌与文化内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配酒饮行业的专业术语规范，品牌名翻译不符合市场惯例，缺乏必要的背景信息帮助目标读者理解“国内”所指及品牌文化。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134224,
+ "api_key_env_var": "LLM_API_KEY"
+}

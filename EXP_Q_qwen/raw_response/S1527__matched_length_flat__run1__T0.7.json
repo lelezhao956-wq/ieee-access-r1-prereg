@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1527",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "42535e999b61553857b76b365392f7d72c59dd7af1405a046e773597b37c7a1d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4216a4cda9067a63021b2bab41c19cadf0f07c25d2f9f543a96c53ca9ca34b71",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:06.019+00:00",
+  "response_received_utc": "2026-11-27T22:05:16.143+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:06.019+00:00",
+  "latency_seconds": 10.124,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:06.019+00:00",
+    "received_utc": "2026-11-27T22:05:16.143+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.124,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，即‘我的食品会出现安全卫生问题’，但‘safety and health issues’略显宽泛，中文‘安全卫生’特指食品安全与卫生（food safety and hygiene），而英文未明确限定于食品领域，存在轻微范畴漂移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实响应源文陈述性语气与主谓结构，准确识别并映射了主语（我的食品）、谓语（会出现）和宾语（安全卫生问题），无添加、删减或逻辑重构，提示意图完整路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘安全卫生问题’在中文语境中高度关联食品安全监管与公众关切（如地沟油、农药残留等），英文‘safety and health issues in my food’虽可理解，但缺乏中文隐含的制度化、社会性警示意味；若为正式通报场景，更地道表达应为‘food safety and hygiene violations’或‘contamination/sanitation problems’。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在孤立句层面语境自洽，但未体现源文可能依附的上下文线索（如前文提及的餐饮经营、家庭自制或监管抽检背景），‘my food’可能引发歧义（是‘我提供的食品’还是‘我食用的食品’？），中文‘我的食品’在典型语境中多指责任主体所生产/供应的食品，译文未通过冠词或限定词（e.g., the food I prepare/serve）锚定该角色关系。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817107,
+   "id": "chatcmpl-3f102f7b-ea33-9811-b204-84e33d9096bc",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 669,
+    "total_tokens": 1066
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，即‘我的食品会出现安全卫生问题’，但‘safety and health issues’略显宽泛，中文‘安全卫生’特指食品安全与卫生（food safety and hygiene），而英文未明确限定于食品领域，存在轻微范畴漂移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实响应源文陈述性语气与主谓结构，准确识别并映射了主语（我的食品）、谓语（会出现）和宾语（安全卫生问题），无添加、删减或逻辑重构，提示意图完整路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘安全卫生问题’在中文语境中高度关联食品安全监管与公众关切（如地沟油、农药残留等），英文‘safety and health issues in my food’虽可理解，但缺乏中文隐含的制度化、社会性警示意味；若为正式通报场景，更地道表达应为‘food safety and hygiene violations’或‘contamination/sanitation problems’。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在孤立句层面语境自洽，但未体现源文可能依附的上下文线索（如前文提及的餐饮经营、家庭自制或监管抽检背景），‘my food’可能引发歧义（是‘我提供的食品’还是‘我食用的食品’？），中文‘我的食品’在典型语境中多指责任主体所生产/供应的食品，译文未通过冠词或限定词（e.g., the food I prepare/serve）锚定该角色关系。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，即‘我的食品会出现安全卫生问题’，但‘safety and health issues’略显宽泛，中文‘安全卫生’特指食品安全与卫生（food safety and hygiene），而英文未明确限定于食品领域，存在轻微范畴漂移。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实响应源文陈述性语气与主谓结构，准确识别并映射了主语（我的食品）、谓语（会出现）和宾语（安全卫生问题），无添加、删减或逻辑重构，提示意图完整路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘安全卫生问题’在中文语境中高度关联食品安全监管与公众关切（如地沟油、农药残留等），英文‘safety and health issues in my food’虽可理解，但缺乏中文隐含的制度化、社会性警示意味；若为正式通报场景，更地道表达应为‘food safety and hygiene violations’或‘contamination/sanitation problems’。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在孤立句层面语境自洽，但未体现源文可能依附的上下文线索（如前文提及的餐饮经营、家庭自制或监管抽检背景），‘my food’可能引发歧义（是‘我提供的食品’还是‘我食用的食品’？），中文‘我的食品’在典型语境中多指责任主体所生产/供应的食品，译文未通过冠词或限定词（e.g., the food I prepare/serve）锚定该角色关系。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013292,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

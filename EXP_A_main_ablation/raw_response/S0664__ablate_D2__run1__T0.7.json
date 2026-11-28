@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0664",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "579340548c92b40b56b19066bd8809c07f65ae10b1ce6995a7954e04f39eceaf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2237826755dc68df73db1e13f4115bed49f44a065b414503b577d5c04e13a3c7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:38:57.069+00:00",
+  "response_received_utc": "2026-11-27T22:38:58.386+00:00",
+  "first_request_sent_utc": "2026-11-27T22:38:57.069+00:00",
+  "latency_seconds": 1.317,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:38:57.069+00:00",
+    "received_utc": "2026-11-27T22:38:58.386+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.317,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "42899812-4780-4471-b1b6-0de8b55d5e38",
+   "object": "chat.completion",
+   "created": 1795819137,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将'go through'误译为'通过'，'carts'未明确为购物车，'cold'误译为'冷的'，'produce'误译为'生产的东西'，导致语义严重偏离，信息丢失和误译严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在指令中明确列出，但根据任务要求，可能涉及对提示的遵循；译文完全未体现对步骤指令的准确传达，且存在严重误译，故评分低。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别源文化中'carts'（超市购物车）和'produce'（农产品）的特定含义，译文不符合目标文化表达习惯，造成理解困难。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配超市购物或任务步骤的语境，专业术语处理错误，缺乏背景信息，无法满足目标语言在专业领域的语境要求。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 543,
+    "completion_tokens": 253,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 543
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将'go through'误译为'通过'，'carts'未明确为购物车，'cold'误译为'冷的'，'produce'误译为'生产的东西'，导致语义严重偏离，信息丢失和误译严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在指令中明确列出，但根据任务要求，可能涉及对提示的遵循；译文完全未体现对步骤指令的准确传达，且存在严重误译，故评分低。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别源文化中'carts'（超市购物车）和'produce'（农产品）的特定含义，译文不符合目标文化表达习惯，造成理解困难。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配超市购物或任务步骤的语境，专业术语处理错误，缺乏背景信息，无法满足目标语言在专业领域的语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将'go through'误译为'通过'，'carts'未明确为购物车，'cold'误译为'冷的'，'produce'误译为'生产的东西'，导致语义严重偏离，信息丢失和误译严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在指令中明确列出，但根据任务要求，可能涉及对提示的遵循；译文完全未体现对步骤指令的准确传达，且存在严重误译，故评分低。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别源文化中'carts'（超市购物车）和'produce'（农产品）的特定含义，译文不符合目标文化表达习惯，造成理解困难。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配超市购物或任务步骤的语境，专业术语处理错误，缺乏背景信息，无法满足目标语言在专业领域的语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001555,
+ "api_key_env_var": "LLM_API_KEY"
+}

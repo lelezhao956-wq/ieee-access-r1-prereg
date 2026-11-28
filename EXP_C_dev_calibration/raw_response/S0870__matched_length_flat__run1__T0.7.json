@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S0870",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "15707c5cbace5019a15a1ec34cb03d3c4edcecb693f2a3a7d8929cf32634fc50"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1697db3feb0fec6de8e11a331ba1bdf4305e6c7d635425c3b06b6ddd263b073c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:32.214+00:00",
+  "response_received_utc": "2026-11-27T22:22:33.422+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:32.214+00:00",
+  "latency_seconds": 1.207,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:32.214+00:00",
+    "received_utc": "2026-11-27T22:22:33.422+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.207,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f5fdf481-f45b-47b6-9c6c-a5756964c554",
+   "object": "chat.completion",
+   "created": 1795818152,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文的否定疑问句误译为陈述句，导致原句的疑问和否定含义丢失，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了原文的词汇含义，但句式结构改变导致语气和意图未能准确路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句无明显文化专有项，译文在文化映射方面未出现明显问题。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将疑问句处理为陈述句，破坏了原文的对话语境和反问语气，语境锚定不佳。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 633,
+    "completion_tokens": 177,
+    "total_tokens": 810,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 633
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文的否定疑问句误译为陈述句，导致原句的疑问和否定含义丢失，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了原文的词汇含义，但句式结构改变导致语气和意图未能准确路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句无明显文化专有项，译文在文化映射方面未出现明显问题。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将疑问句处理为陈述句，破坏了原文的对话语境和反问语气，语境锚定不佳。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文的否定疑问句误译为陈述句，导致原句的疑问和否定含义丢失，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了原文的词汇含义，但句式结构改变导致语气和意图未能准确路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"该句无明显文化专有项，译文在文化映射方面未出现明显问题。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将疑问句处理为陈述句，破坏了原文的对话语境和反问语气，语境锚定不佳。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001341,
+ "api_key_env_var": "LLM_API_KEY"
+}

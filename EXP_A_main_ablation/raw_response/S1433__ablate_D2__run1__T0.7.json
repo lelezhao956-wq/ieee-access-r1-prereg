@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1433",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f90e0517049bcf33198903b983d092f1f281c66b9cf99d1eb98229afcaa410d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d179d26134917495dd206c1d500bc62b876e6e9bbdc0bffa0f854d57196d6d39",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:13.272+00:00",
+  "response_received_utc": "2026-11-27T23:01:16.013+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:13.272+00:00",
+  "latency_seconds": 2.741,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:13.272+00:00",
+    "received_utc": "2026-11-27T23:01:16.013+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.741,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bfe47f4a-d364-4431-895b-ca4941c97e36",
+   "object": "chat.completion",
+   "created": 1795820473,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文标题与正文错误合并，导致语义混乱；'美三航母集结中国周边最强大武器罕见访问关岛'被误译为'Three US aircraft carriers assemble the most powerful weapons around China Rare visit to Guam'，丢失'最强大武器'的主语关系，造成严重歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循翻译指令，但未区分标题与正文，且对'多维亲中共媒体'的翻译生硬（'Multi-dimensional pro-Chinese Communist Party media'），未能恰当处理媒体名称的文化内涵。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'多维亲中共媒体'直译为'Multi-dimensional pro-Chinese Communist Party media'，既未音译'多维'也未解释其政治立场，目标文化读者难以理解；'敌手'译为'enemies'语气过重，不符合新闻语体。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻标题与正文的文体差异，标题结构破碎，专业术语（如'武器库中最强大的武器之一'）处理尚可但整体语境连贯性差，缺乏必要的背景信息补充。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 297,
+    "total_tokens": 977,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 552
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文标题与正文错误合并，导致语义混乱；'美三航母集结中国周边最强大武器罕见访问关岛'被误译为'Three US aircraft carriers assemble the most powerful weapons around China Rare visit to Guam'，丢失'最强大武器'的主语关系，造成严重歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循翻译指令，但未区分标题与正文，且对'多维亲中共媒体'的翻译生硬（'Multi-dimensional pro-Chinese Communist Party media'），未能恰当处理媒体名称的文化内涵。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'多维亲中共媒体'直译为'Multi-dimensional pro-Chinese Communist Party media'，既未音译'多维'也未解释其政治立场，目标文化读者难以理解；'敌手'译为'enemies'语气过重，不符合新闻语体。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻标题与正文的文体差异，标题结构破碎，专业术语（如'武器库中最强大的武器之一'）处理尚可但整体语境连贯性差，缺乏必要的背景信息补充。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文标题与正文错误合并，导致语义混乱；'美三航母集结中国周边最强大武器罕见访问关岛'被误译为'Three US aircraft carriers assemble the most powerful weapons around China Rare visit to Guam'，丢失'最强大武器'的主语关系，造成严重歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本遵循翻译指令，但未区分标题与正文，且对'多维亲中共媒体'的翻译生硬（'Multi-dimensional pro-Chinese Communist Party media'），未能恰当处理媒体名称的文化内涵。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'多维亲中共媒体'直译为'Multi-dimensional pro-Chinese Communist Party media'，既未音译'多维'也未解释其政治立场，目标文化读者难以理解；'敌手'译为'enemies'语气过重，不符合新闻语体。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配新闻标题与正文的文体差异，标题结构破碎，专业术语（如'武器库中最强大的武器之一'）处理尚可但整体语境连贯性差，缺乏必要的背景信息补充。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00174256,
+ "api_key_env_var": "LLM_API_KEY"
+}

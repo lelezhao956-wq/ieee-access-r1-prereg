@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1321",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "772d4b6dc13087b15a6d3383d41ba0efa74075d94a46630a381d2ab2e217faa6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c76f25581e7b4dc491b33411251ab4d4265416e6bb77cbd52a22d7b437aacdf4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:08.803+00:00",
+  "response_received_utc": "2026-11-27T21:32:16.699+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:08.803+00:00",
+  "latency_seconds": 7.896,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:08.803+00:00",
+    "received_utc": "2026-11-27T21:32:16.699+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.896,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘小孩’直译为‘a kid’，造成严重语义错误（应为‘给孩子用的’或‘供孩子使用的’），且‘软件己装’误译为被动语态‘was installed’未体现主体，整体语义严重偏离源文本意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由源文中‘买了小孩做3D渲染用的’这一典型中式表达的真实指涉（即‘为孩子购买用于3D渲染的电脑’），导致核心实体错配，信息结构完全坍塌。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文里‘小孩’在此语境下是受益者而非工具或使用者主体，英语中‘I bought a kid’触发强烈文化违和与伦理歧义，完全未映射中文家长代际消费语境下的隐含关系。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品评价语境，将用户评论转化为荒诞叙事，丧失了原始场景（电商评论）中关于电脑性能、软件兼容性及儿童适用性的实际交际目的与可信度。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815129,
+   "id": "chatcmpl-686bc401-a392-9706-82da-336a0a6273ea",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 295,
+    "prompt_tokens": 725,
+    "total_tokens": 1020
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘小孩’直译为‘a kid’，造成严重语义错误（应为‘给孩子用的’或‘供孩子使用的’），且‘软件己装’误译为被动语态‘was installed’未体现主体，整体语义严重偏离源文本意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由源文中‘买了小孩做3D渲染用的’这一典型中式表达的真实指涉（即‘为孩子购买用于3D渲染的电脑’），导致核心实体错配，信息结构完全坍塌。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文里‘小孩’在此语境下是受益者而非工具或使用者主体，英语中‘I bought a kid’触发强烈文化违和与伦理歧义，完全未映射中文家长代际消费语境下的隐含关系。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品评价语境，将用户评论转化为荒诞叙事，丧失了原始场景（电商评论）中关于电脑性能、软件兼容性及儿童适用性的实际交际目的与可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘小孩’直译为‘a kid’，造成严重语义错误（应为‘给孩子用的’或‘供孩子使用的’），且‘软件己装’误译为被动语态‘was installed’未体现主体，整体语义严重偏离源文本意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并路由源文中‘买了小孩做3D渲染用的’这一典型中式表达的真实指涉（即‘为孩子购买用于3D渲染的电脑’），导致核心实体错配，信息结构完全坍塌。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文里‘小孩’在此语境下是受益者而非工具或使用者主体，英语中‘I bought a kid’触发强烈文化违和与伦理歧义，完全未映射中文家长代际消费语境下的隐含关系。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离产品评价语境，将用户评论转化为荒诞叙事，丧失了原始场景（电商评论）中关于电脑性能、软件兼容性及儿童适用性的实际交际目的与可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00117,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

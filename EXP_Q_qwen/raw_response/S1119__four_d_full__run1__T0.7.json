@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1119",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a57840b90cc5ddb6ed112133e8aaeb64c59dd20654d5a14e1acb751f452d241e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2d0fb01b591c6a233ac92176335cb51be9eb7dd8ea5ef3e37f2575ea3cebe08f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:03.064+00:00",
+  "response_received_utc": "2026-11-27T21:53:13.962+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:03.064+00:00",
+  "latency_seconds": 10.899,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:03.064+00:00",
+    "received_utc": "2026-11-27T21:53:13.962+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.899,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'这个费用何来？'被直译为'what does this cost?'，丢失反问、质疑和归因逻辑；'几千万甚至是几个亿'误译为'hundreds of billions'，数值夸大百万倍；'你想那么多的厂家'结构误析为'you think so many manufacturers'，实为'你考虑过那么多厂家……吗？'，主谓关系与语气完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'几千万/几个亿'（应译为tens of millions/yuan to hundreds of millions/yuan）未加单位且数值荒谬；语法上将中文话题句'还有……'处理为英语并列连词'And'导致逻辑断裂；整体结构未能还原源文的质询语用功能，准确性与一致性均严重失衡。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别'广告费几千万/亿'在中国语境中特指人民币且隐含对营销过度的批判态度；英语读者需理解'billions'在美英通常指10^9，而中文'亿'是10^8，'几个亿'≈$100M–$500M，但译文'hundreds of billions'（≈$100B+）触发文化认知冲突，属未做量级适配的文化误映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业/财经语境：缺失货币单位（CNY）、混淆数量级、丢失反问修辞功能，导致专业读者无法准确评估成本规模或作者质疑立场；语言风格既非正式报告亦非口语化解释，语境锚定完全失效。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816384,
+   "id": "chatcmpl-c91d5284-d714-9283-8c15-addbbaa57bfb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 427,
+    "prompt_tokens": 724,
+    "total_tokens": 1151
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'这个费用何来？'被直译为'what does this cost?'，丢失反问、质疑和归因逻辑；'几千万甚至是几个亿'误译为'hundreds of billions'，数值夸大百万倍；'你想那么多的厂家'结构误析为'you think so many manufacturers'，实为'你考虑过那么多厂家……吗？'，主谓关系与语气完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'几千万/几个亿'（应译为tens of millions/yuan to hundreds of millions/yuan）未加单位且数值荒谬；语法上将中文话题句'还有……'处理为英语并列连词'And'导致逻辑断裂；整体结构未能还原源文的质询语用功能，准确性与一致性均严重失衡。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别'广告费几千万/亿'在中国语境中特指人民币且隐含对营销过度的批判态度；英语读者需理解'billions'在美英通常指10^9，而中文'亿'是10^8，'几个亿'≈$100M–$500M，但译文'hundreds of billions'（≈$100B+）触发文化认知冲突，属未做量级适配的文化误映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业/财经语境：缺失货币单位（CNY）、混淆数量级、丢失反问修辞功能，导致专业读者无法准确评估成本规模或作者质疑立场；语言风格既非正式报告亦非口语化解释，语境锚定完全失效。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'这个费用何来？'被直译为'what does this cost?'，丢失反问、质疑和归因逻辑；'几千万甚至是几个亿'误译为'hundreds of billions'，数值夸大百万倍；'你想那么多的厂家'结构误析为'you think so many manufacturers'，实为'你考虑过那么多厂家……吗？'，主谓关系与语气完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'几千万/几个亿'（应译为tens of millions/yuan to hundreds of millions/yuan）未加单位且数值荒谬；语法上将中文话题句'还有……'处理为英语并列连词'And'导致逻辑断裂；整体结构未能还原源文的质询语用功能，准确性与一致性均严重失衡。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别'广告费几千万/亿'在中国语境中特指人民币且隐含对营销过度的批判态度；英语读者需理解'billions'在美英通常指10^9，而中文'亿'是10^8，'几个亿'≈$100M–$500M，但译文'hundreds of billions'（≈$100B+）触发文化认知冲突，属未做量级适配的文化误映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业/财经语境：缺失货币单位（CNY）、混淆数量级、丢失反问修辞功能，导致专业读者无法准确评估成本规模或作者质疑立场；语言风格既非正式报告亦非口语化解释，语境锚定完全失效。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014332,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

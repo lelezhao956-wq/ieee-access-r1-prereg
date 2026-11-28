@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1366",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "aece2add079a7ee147fdb95b14afdce316639e1f65d80525cc3c0a0a15bd5abb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7dfac9f8cdc281b43bb7b625ba2a02e29a7ce570066993d909823048fc36358e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:58.585+00:00",
+  "response_received_utc": "2026-11-27T22:06:00.158+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:58.585+00:00",
+  "latency_seconds": 1.573,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:58.585+00:00",
+    "received_utc": "2026-11-27T22:06:00.158+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.573,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0a445cc1-cb90-4b66-aad9-197fd3b46b7c",
+   "object": "chat.completion",
+   "created": 1795817158,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了“此品”这一商品指代信息，误将“古着”译为“a vintage”（应为“vintage clothing”），且“百度‘vintage’或‘古着’词条”被简化为仅搜索“vintage”，丢失了“古着”词条选项。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“古着”翻译不准确，未体现其作为服装类别的含义；译文存在冠词重复的语法错误（“a a vintage”），且未完整传达源文的两项搜索建议。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“百度”保留为“Baidu”，并建议搜索“vintage”，基本适配目标文化，但未解释“古着”与“vintage”的文化关联，且未提供“古着”词条对应的英文概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未明确“此品”为商品，术语“vintage”单独使用易产生歧义，未满足二手服装领域的专业表达要求，且背景信息不足。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 288,
+    "total_tokens": 859,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了“此品”这一商品指代信息，误将“古着”译为“a vintage”（应为“vintage clothing”），且“百度‘vintage’或‘古着’词条”被简化为仅搜索“vintage”，丢失了“古着”词条选项。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“古着”翻译不准确，未体现其作为服装类别的含义；译文存在冠词重复的语法错误（“a a vintage”），且未完整传达源文的两项搜索建议。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“百度”保留为“Baidu”，并建议搜索“vintage”，基本适配目标文化，但未解释“古着”与“vintage”的文化关联，且未提供“古着”词条对应的英文概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未明确“此品”为商品，术语“vintage”单独使用易产生歧义，未满足二手服装领域的专业表达要求，且背景信息不足。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了“此品”这一商品指代信息，误将“古着”译为“a vintage”（应为“vintage clothing”），且“百度‘vintage’或‘古着’词条”被简化为仅搜索“vintage”，丢失了“古着”词条选项。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“古着”翻译不准确，未体现其作为服装类别的含义；译文存在冠词重复的语法错误（“a a vintage”），且未完整传达源文的两项搜索建议。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“百度”保留为“Baidu”，并建议搜索“vintage”，基本适配目标文化，但未解释“古着”与“vintage”的文化关联，且未提供“古着”词条对应的英文概念。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未明确“此品”为商品，术语“vintage”单独使用易产生歧义，未满足二手服装领域的专业表达要求，且背景信息不足。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134668,
+ "api_key_env_var": "LLM_API_KEY"
+}

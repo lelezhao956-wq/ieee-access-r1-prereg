@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1206",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "29ee49174c0976593f23bf2c7384268416fc4510a93f512111e11ea01564e8a6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d31122da7b5676e1b27beacb80b2d9a17ee1b6ae3959e05be26a2fe9b70b75d0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:24.671+00:00",
+  "response_received_utc": "2026-11-27T22:08:26.286+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:24.671+00:00",
+  "latency_seconds": 1.615,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:24.671+00:00",
+    "received_utc": "2026-11-27T22:08:26.286+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.615,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c3dcaa55-39c4-46d1-9f2d-b6b6d1da9287",
+   "object": "chat.completion",
+   "created": 1795817304,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文的意思是“第一次购买古着的人请百度相关词条”，而译文将“第一次购买古着的人”处理成了目的状语的宾语，并且错误地重复了“vintage”词条，导致语义关系发生偏移。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文包含两个并列的搜索词“vintage”或“古着”，译文却将两者都处理成“vintage”，丢失了“古着”这一检索引导，提示信息不完整。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了“百度”这一中文互联网检索文化参照，但将“古着”这一中文对应词替换为英文“vintage”，削弱了面向中文读者的文化适配。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“此品为古着”译为“This product is a vintage”，并让“first time purchasers”充当目的状语，句法关系错乱，未能准确锚定源文的提醒语境。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 257,
+    "total_tokens": 924,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 667
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文的意思是“第一次购买古着的人请百度相关词条”，而译文将“第一次购买古着的人”处理成了目的状语的宾语，并且错误地重复了“vintage”词条，导致语义关系发生偏移。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文包含两个并列的搜索词“vintage”或“古着”，译文却将两者都处理成“vintage”，丢失了“古着”这一检索引导，提示信息不完整。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了“百度”这一中文互联网检索文化参照，但将“古着”这一中文对应词替换为英文“vintage”，削弱了面向中文读者的文化适配。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“此品为古着”译为“This product is a vintage”，并让“first time purchasers”充当目的状语，句法关系错乱，未能准确锚定源文的提醒语境。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文的意思是“第一次购买古着的人请百度相关词条”，而译文将“第一次购买古着的人”处理成了目的状语的宾语，并且错误地重复了“vintage”词条，导致语义关系发生偏移。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文包含两个并列的搜索词“vintage”或“古着”，译文却将两者都处理成“vintage”，丢失了“古着”这一检索引导，提示信息不完整。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文保留了“百度”这一中文互联网检索文化参照，但将“古着”这一中文对应词替换为英文“vintage”，削弱了面向中文读者的文化适配。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“此品为古着”译为“This product is a vintage”，并让“first time purchasers”充当目的状语，句法关系错乱，未能准确锚定源文的提醒语境。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001695,
+ "api_key_env_var": "LLM_API_KEY"
+}

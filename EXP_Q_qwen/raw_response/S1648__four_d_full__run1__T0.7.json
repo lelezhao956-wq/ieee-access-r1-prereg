@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1648",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "47727bf232d0299c01a26b37c3ba7eca446c94c3ced410e6994e091fdd84b619"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d5ae921961aa99f867453a5c452276aa8b236855ddc9f1f30ecdcbbe12dac32e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:51.434+00:00",
+  "response_received_utc": "2026-11-27T21:32:01.575+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:51.434+00:00",
+  "latency_seconds": 10.14,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:51.434+00:00",
+    "received_utc": "2026-11-27T21:32:01.575+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.14,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'居然之家'被直译为'Actually House'，完全丢失品牌名及文化含义；'负一负二'语法错误且语义混乱（应为'B1/B2'或'basement levels B1 and B2'）；'停车的地方'译为'parking places'不地道；'白天停车免费'结构松散，未体现政策性承诺语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全数误译（'居然之家'→'Actually House'属音义双失）；语法结构混乱（如'the negative one and the negative two are all parking places'违反英语楼层命名惯例与主谓一致）；段落逻辑断裂，未区分楼层功能层级；未按提示分阶段处理，基础语法错误未修正即进入准确性评估。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'居然之家'是知名中国家居连锁品牌，译作'Actually House'不仅音义皆错，更彻底抹除其商业文化身份；英语母语者无法识别该名称，亦无对应文化锚点；未采用通用译法（如'Juyi Home'或加注说明），暴露零跨文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业地产导视语境，缺乏行业通用表达（如'P1/P2 parking', 'ground floor', 'B1/B2'）；目标语言风格不符合英语公共场所标示规范（应简洁、术语标准化、动词精简）；未提供任何背景说明以弥补文化空缺，导致信息不可用。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815112,
+   "id": "chatcmpl-4d2aca81-5ed8-925a-90d7-1d3c4871fe1c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 746,
+    "total_tokens": 1144
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'居然之家'被直译为'Actually House'，完全丢失品牌名及文化含义；'负一负二'语法错误且语义混乱（应为'B1/B2'或'basement levels B1 and B2'）；'停车的地方'译为'parking places'不地道；'白天停车免费'结构松散，未体现政策性承诺语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全数误译（'居然之家'→'Actually House'属音义双失）；语法结构混乱（如'the negative one and the negative two are all parking places'违反英语楼层命名惯例与主谓一致）；段落逻辑断裂，未区分楼层功能层级；未按提示分阶段处理，基础语法错误未修正即进入准确性评估。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'居然之家'是知名中国家居连锁品牌，译作'Actually House'不仅音义皆错，更彻底抹除其商业文化身份；英语母语者无法识别该名称，亦无对应文化锚点；未采用通用译法（如'Juyi Home'或加注说明），暴露零跨文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业地产导视语境，缺乏行业通用表达（如'P1/P2 parking', 'ground floor', 'B1/B2'）；目标语言风格不符合英语公共场所标示规范（应简洁、术语标准化、动词精简）；未提供任何背景说明以弥补文化空缺，导致信息不可用。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'居然之家'被直译为'Actually House'，完全丢失品牌名及文化含义；'负一负二'语法错误且语义混乱（应为'B1/B2'或'basement levels B1 and B2'）；'停车的地方'译为'parking places'不地道；'白天停车免费'结构松散，未体现政策性承诺语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全数误译（'居然之家'→'Actually House'属音义双失）；语法结构混乱（如'the negative one and the negative two are all parking places'违反英语楼层命名惯例与主谓一致）；段落逻辑断裂，未区分楼层功能层级；未按提示分阶段处理，基础语法错误未修正即进入准确性评估。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'居然之家'是知名中国家居连锁品牌，译作'Actually House'不仅音义皆错，更彻底抹除其商业文化身份；英语母语者无法识别该名称，亦无对应文化锚点；未采用通用译法（如'Juyi Home'或加注说明），暴露零跨文化适配意识。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业地产导视语境，缺乏行业通用表达（如'P1/P2 parking', 'ground floor', 'B1/B2'）；目标语言风格不符合英语公共场所标示规范（应简洁、术语标准化、动词精简）；未提供任何背景说明以弥补文化空缺，导致信息不可用。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013928,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

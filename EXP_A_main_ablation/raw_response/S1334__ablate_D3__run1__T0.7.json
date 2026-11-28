@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1334",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ba7393df945c5453fc32dc987ca3de2bcfb3be55143e847415866dc2fc732af6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "09e935a21b573122b7d8392f94319af8a8eddeb3b87b55269680cd4aa28e7f8d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:10.916+00:00",
+  "response_received_utc": "2026-11-27T21:46:13.521+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:10.916+00:00",
+  "latency_seconds": 2.605,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:10.916+00:00",
+    "received_utc": "2026-11-27T21:46:13.521+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.605,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1bd6f1c8-b645-4272-8133-6794e4bdc625",
+   "object": "chat.completion",
+   "created": 1795815971,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'buy a notebook' 未传达'觉得还行'的犹豫语气，'used for design' 丢失'主要'，'better than imagined' 误译'比想象中好看'，'the red on the ass' 误译'屁股上的红'（指笔记本转轴处红色），'the whole is much higher than the expected value' 语义不清，'girls are also very suitable' 生硬且丢失'女生也挺适合的'的评价语气。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'笔记本' 译为 'notebook' 易误解为纸质笔记本而非笔记本电脑；'屁股上的红' 直译为 'the red on the ass' 不雅且不准确；'性价比很高' 译为 'cost-effective' 尚可但未体现'很高'；'比想象中要好看' 误译为 'better than imagined'；整体结构松散，未按评估步骤系统检查。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化语言风格：'屁股上的红' 直译造成粗俗感，应意译为 'the red accent on the hinge'；'女生也挺适合的' 译为 'girls are also very suitable' 生硬且未本地化；'葡萄酒的颜色' 译为 'wine color' 尚可但未体现'非常好看'的强调；整体缺乏对中文口语化评价的恰当转换。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配产品评价的语境：'notebook' 在英语中通常指纸质笔记本，造成领域混淆；'ass' 在正式产品评价中不恰当；'the whole is much higher than the expected value' 表达不自然，未提供足够背景帮助读者理解'整体都比期待值高出很多'；未满足目标语言在消费评价中的自然表达要求。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 647,
+    "completion_tokens": 485,
+    "total_tokens": 1132,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 135
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'buy a notebook' 未传达'觉得还行'的犹豫语气，'used for design' 丢失'主要'，'better than imagined' 误译'比想象中好看'，'the red on the ass' 误译'屁股上的红'（指笔记本转轴处红色），'the whole is much higher than the expected value' 语义不清，'girls are also very suitable' 生硬且丢失'女生也挺适合的'的评价语气。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'笔记本' 译为 'notebook' 易误解为纸质笔记本而非笔记本电脑；'屁股上的红' 直译为 'the red on the ass' 不雅且不准确；'性价比很高' 译为 'cost-effective' 尚可但未体现'很高'；'比想象中要好看' 误译为 'better than imagined'；整体结构松散，未按评估步骤系统检查。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化语言风格：'屁股上的红' 直译造成粗俗感，应意译为 'the red accent on the hinge'；'女生也挺适合的' 译为 'girls are also very suitable' 生硬且未本地化；'葡萄酒的颜色' 译为 'wine color' 尚可但未体现'非常好看'的强调；整体缺乏对中文口语化评价的恰当转换。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配产品评价的语境：'notebook' 在英语中通常指纸质笔记本，造成领域混淆；'ass' 在正式产品评价中不恰当；'the whole is much higher than the expected value' 表达不自然，未提供足够背景帮助读者理解'整体都比期待值高出很多'；未满足目标语言在消费评价中的自然表达要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏：'buy a notebook' 未传达'觉得还行'的犹豫语气，'used for design' 丢失'主要'，'better than imagined' 误译'比想象中好看'，'the red on the ass' 误译'屁股上的红'（指笔记本转轴处红色），'the whole is much higher than the expected value' 语义不清，'girls are also very suitable' 生硬且丢失'女生也挺适合的'的评价语气。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'笔记本' 译为 'notebook' 易误解为纸质笔记本而非笔记本电脑；'屁股上的红' 直译为 'the red on the ass' 不雅且不准确；'性价比很高' 译为 'cost-effective' 尚可但未体现'很高'；'比想象中要好看' 误译为 'better than imagined'；整体结构松散，未按评估步骤系统检查。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化语言风格：'屁股上的红' 直译造成粗俗感，应意译为 'the red accent on the hinge'；'女生也挺适合的' 译为 'girls are also very suitable' 生硬且未本地化；'葡萄酒的颜色' 译为 'wine color' 尚可但未体现'非常好看'的强调；整体缺乏对中文口语化评价的恰当转换。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配产品评价的语境：'notebook' 在英语中通常指纸质笔记本，造成领域混淆；'ass' 在正式产品评价中不恰当；'the whole is much higher than the expected value' 表达不自然，未提供足够背景帮助读者理解'整体都比期待值高出很多'；未满足目标语言在消费评价中的自然表达要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00208524,
+ "api_key_env_var": "LLM_API_KEY"
+}

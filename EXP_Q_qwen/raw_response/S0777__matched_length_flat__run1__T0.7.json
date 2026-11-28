@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0777",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91327ede20fec512f55fe7e4b7fab8656e1cd5a2f397cfc442027163f3c682d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d64da97b6cbc0d25159e6d2cc85245a548ef2c701bec5f46dc0bb4498dd03b41",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:51.555+00:00",
+  "response_received_utc": "2026-11-27T22:05:00.112+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:51.555+00:00",
+  "latency_seconds": 8.557,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:51.555+00:00",
+    "received_utc": "2026-11-27T22:05:00.112+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.557,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'pushed for debunked claims' 错译为 '推动揭穿……指控'，实际源文意为‘推动那些已被证伪的选举欺诈指控’，语义完全相反；'debunked claims' 是指被驳斥/证伪的主张，而非‘揭穿指控’这一动作。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了主干成分（特朗普支持者、亚利桑那州、选民欺诈），但核心动宾关系严重倒置，导致指令性语义（'pushed for' 表支持行为）被误转为反向行为（揭穿），提示意图未被准确路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Trump supporter’‘Arizona’‘voter fraud’等专有名词和政治语境在中文中均有对应稳定表述，无文化错位或不当归化，仅因语义错误间接影响文化可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在选举争议语境下，‘debunked claims’具有明确的负面评价含义（指被权威事实核查否定的虚假主张），而译文将其重构为正面纠错行为（‘揭穿’），彻底脱离原文所处的事实核查与政治误导语境。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817092,
+   "id": "chatcmpl-6b12abcf-1c13-9c11-ad4f-48f62080d755",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 683,
+    "total_tokens": 1010
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'pushed for debunked claims' 错译为 '推动揭穿……指控'，实际源文意为‘推动那些已被证伪的选举欺诈指控’，语义完全相反；'debunked claims' 是指被驳斥/证伪的主张，而非‘揭穿指控’这一动作。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了主干成分（特朗普支持者、亚利桑那州、选民欺诈），但核心动宾关系严重倒置，导致指令性语义（'pushed for' 表支持行为）被误转为反向行为（揭穿），提示意图未被准确路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Trump supporter’‘Arizona’‘voter fraud’等专有名词和政治语境在中文中均有对应稳定表述，无文化错位或不当归化，仅因语义错误间接影响文化可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在选举争议语境下，‘debunked claims’具有明确的负面评价含义（指被权威事实核查否定的虚假主张），而译文将其重构为正面纠错行为（‘揭穿’），彻底脱离原文所处的事实核查与政治误导语境。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'pushed for debunked claims' 错译为 '推动揭穿……指控'，实际源文意为‘推动那些已被证伪的选举欺诈指控’，语义完全相反；'debunked claims' 是指被驳斥/证伪的主张，而非‘揭穿指控’这一动作。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了主干成分（特朗普支持者、亚利桑那州、选民欺诈），但核心动宾关系严重倒置，导致指令性语义（'pushed for' 表支持行为）被误转为反向行为（揭穿），提示意图未被准确路由。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Trump supporter’‘Arizona’‘voter fraud’等专有名词和政治语境在中文中均有对应稳定表述，无文化错位或不当归化，仅因语义错误间接影响文化可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在选举争议语境下，‘debunked claims’具有明确的负面评价含义（指被权威事实核查否定的虚假主张），而译文将其重构为正面纠错行为（‘揭穿’），彻底脱离原文所处的事实核查与政治误导语境。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012004,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

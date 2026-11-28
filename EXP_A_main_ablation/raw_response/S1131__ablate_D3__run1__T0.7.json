@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1131",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "83f5533b3b96b503073410f36fc6c4560c1914c08e82b19f43736e2700442c12"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "18b9f1ea6ec3253144c808eccdb8638cc91bb5ff227c84cf3bc95037b1420f64",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:56.721+00:00",
+  "response_received_utc": "2026-11-27T22:42:58.408+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:56.721+00:00",
+  "latency_seconds": 1.687,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:56.721+00:00",
+    "received_utc": "2026-11-27T22:42:58.408+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.687,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f1b99d90-6d63-4b86-87ef-739541eee33b",
+   "object": "chat.completion",
+   "created": 1795819376,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误：将源文中的0.71万吨误译为0.71 million tons（即71万吨），且遗漏了消息来源“记者从青海省农业农村厅获悉”和电头“新华社西宁12月11日电（记者骆晓飞、张宏祥）”，导致关键信息丢失和事实失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“裸鲤”译为naked carp基本恰当，但数字单位处理错误（万吨误为million tons），语法结构未造成歧义，但准确性严重不足，且未按步骤保留源文信息层次。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配专业领域语境，但文化背景信息（如新华社电头、记者署名）完全缺失，影响目标读者对新闻来源和权威性的理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配新闻专业领域，但未提供足够背景信息（如保护初期阶段的具体含义），且数字错误导致专业语境下的可信度降低。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 290,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 510
+    },
+    "prompt_cache_hit_tokens": 510,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误：将源文中的0.71万吨误译为0.71 million tons（即71万吨），且遗漏了消息来源“记者从青海省农业农村厅获悉”和电头“新华社西宁12月11日电（记者骆晓飞、张宏祥）”，导致关键信息丢失和事实失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“裸鲤”译为naked carp基本恰当，但数字单位处理错误（万吨误为million tons），语法结构未造成歧义，但准确性严重不足，且未按步骤保留源文信息层次。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配专业领域语境，但文化背景信息（如新华社电头、记者署名）完全缺失，影响目标读者对新闻来源和权威性的理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配新闻专业领域，但未提供足够背景信息（如保护初期阶段的具体含义），且数字错误导致专业语境下的可信度降低。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误：将源文中的0.71万吨误译为0.71 million tons（即71万吨），且遗漏了消息来源“记者从青海省农业农村厅获悉”和电头“新华社西宁12月11日电（记者骆晓飞、张宏祥）”，导致关键信息丢失和事实失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“裸鲤”译为naked carp基本恰当，但数字单位处理错误（万吨误为million tons），语法结构未造成歧义，但准确性严重不足，且未按步骤保留源文信息层次。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配专业领域语境，但文化背景信息（如新华社电头、记者署名）完全缺失，影响目标读者对新闻来源和权威性的理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配新闻专业领域，但未提供足够背景信息（如保护初期阶段的具体含义），且数字错误导致专业语境下的可信度降低。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013042,
+ "api_key_env_var": "LLM_API_KEY"
+}

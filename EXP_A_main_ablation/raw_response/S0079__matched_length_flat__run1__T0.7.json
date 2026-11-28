@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0079",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8135a5183160116f0fc107bca3c38d737ab591bfdb2f2e70ff8f1beb5c84f5f8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "119d6dc7be9065843f63fdaea49131e5dac2e52d9c035239126789e840bc7894",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:49:03.349+00:00",
+  "response_received_utc": "2026-11-27T22:49:05.120+00:00",
+  "first_request_sent_utc": "2026-11-27T22:49:03.349+00:00",
+  "latency_seconds": 1.771,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:49:03.349+00:00",
+    "received_utc": "2026-11-27T22:49:05.120+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.771,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "84b05e9c-f7da-4a11-a296-e8b113308bee",
+   "object": "chat.completion",
+   "created": 1795819743,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文保留了源文大意，但关键短语“syphon money”未翻译且“remit”的引号处理不自然，导致部分语义丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本对应源文的指令性内容，但“syphon money”未处理影响信息完整性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"税务扣除和汇回的概念在中文语境中可理解，无明显文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在语境上部分连贯，但未翻译的英文短语和引号使用破坏了整体流畅性。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 699,
+    "completion_tokens": 183,
+    "total_tokens": 882,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 187
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文保留了源文大意，但关键短语“syphon money”未翻译且“remit”的引号处理不自然，导致部分语义丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本对应源文的指令性内容，但“syphon money”未处理影响信息完整性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"税务扣除和汇回的概念在中文语境中可理解，无明显文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在语境上部分连贯，但未翻译的英文短语和引号使用破坏了整体流畅性。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文保留了源文大意，但关键短语“syphon money”未翻译且“remit”的引号处理不自然，导致部分语义丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本对应源文的指令性内容，但“syphon money”未处理影响信息完整性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"税务扣除和汇回的概念在中文语境中可理解，无明显文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在语境上部分连贯，但未翻译的英文短语和引号使用破坏了整体流畅性。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00092924,
+ "api_key_env_var": "LLM_API_KEY"
+}

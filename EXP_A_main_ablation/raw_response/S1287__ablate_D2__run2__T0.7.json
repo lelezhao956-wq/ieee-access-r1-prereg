@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1287",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "48da2ad8f7984e692b715fd75fec0a57fdb58c33345ce84c47e535fecb910841"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6c9e97e828215c4227dac72d953fdbf39bcb5fcdaac2a960d74460d6d057e6ce",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:58.146+00:00",
+  "response_received_utc": "2026-11-27T22:43:00.299+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:58.146+00:00",
+  "latency_seconds": 2.153,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:58.146+00:00",
+    "received_utc": "2026-11-27T22:43:00.299+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.153,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "25e5cfc6-2ed2-442e-8ae1-8db7309a4d9a",
+   "object": "chat.completion",
+   "created": 1795819378,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'which are suitable for' 的先行词被误指为 'fireballs'（火流星），而源文是流星雨整体适合目视和天文摄影初学者；'rich colors' 等特征被并列后失去与流星雨的所属关系，导致语义歧义和归因错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但'which'从句的指代错误造成关键语义扭曲，影响读者对'适合初学者'这一核心信息的准确理解。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显的文化习语或冲突，'Geminid meteor shower'、'astrophotography beginners'等表达符合目标文化规范，无需特殊文化调整。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语（Geminid meteor shower, meteoroids, fireballs）使用基本正确，但语法结构导致指代歧义，不符合学术或专业领域对精确性的语境要求。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 267,
+    "total_tokens": 857,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 206
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'which are suitable for' 的先行词被误指为 'fireballs'（火流星），而源文是流星雨整体适合目视和天文摄影初学者；'rich colors' 等特征被并列后失去与流星雨的所属关系，导致语义歧义和归因错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但'which'从句的指代错误造成关键语义扭曲，影响读者对'适合初学者'这一核心信息的准确理解。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显的文化习语或冲突，'Geminid meteor shower'、'astrophotography beginners'等表达符合目标文化规范，无需特殊文化调整。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语（Geminid meteor shower, meteoroids, fireballs）使用基本正确，但语法结构导致指代歧义，不符合学术或专业领域对精确性的语境要求。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'which are suitable for' 的先行词被误指为 'fireballs'（火流星），而源文是流星雨整体适合目视和天文摄影初学者；'rich colors' 等特征被并列后失去与流星雨的所属关系，导致语义歧义和归因错误。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但'which'从句的指代错误造成关键语义扭曲，影响读者对'适合初学者'这一核心信息的准确理解。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文未涉及明显的文化习语或冲突，'Geminid meteor shower'、'astrophotography beginners'等表达符合目标文化规范，无需特殊文化调整。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语（Geminid meteor shower, meteoroids, fireballs）使用基本正确，但语法结构导致指代歧义，不符合学术或专业领域对精确性的语境要求。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00128168,
+ "api_key_env_var": "LLM_API_KEY"
+}

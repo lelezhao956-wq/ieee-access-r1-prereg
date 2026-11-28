@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1202",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6eb551a364007e5ca889a94820b7b6e456a47ee1ec6410c7d9417f815feba582"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2913b7059bb96f6d5b67409d3208e3d7aecab3995347099ca49938f908bbba2b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:27.573+00:00",
+  "response_received_utc": "2026-11-27T22:20:41.628+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:27.573+00:00",
+  "latency_seconds": 14.052,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:27.573+00:00",
+    "received_utc": "2026-11-27T22:20:41.628+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.052,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘送餐迟了’被简化为‘Delayed meals’，丢失主语和动作主体）；误译明显（‘cold after it is dry and hard’语法错误且逻辑混乱，将因果关系倒置并错误并列）；未传达‘完全没办法吃’的强烈负面评价语气；‘干又硬’被直译为‘dry and hard’但未体现食物因变凉而质地恶化的因果链；英语语法结构导致歧义，如‘cold after it is dry and hard’无法对应源文时间与因果顺序。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送餐迟了’译为‘Delayed meals’不恰当（应为‘The delivery was late’或‘Food arrived late’）；整体含义严重失准，未传达抱怨语境和因果递进关系（凉→干硬→无法食用）；错误类型集中于语法性误译和语义链断裂；段落结构松散无逻辑连接，未反映源文三步递进式因果结构；语法错误（主谓不一致、连词缺失、悬垂修饰）优先暴露，准确性全面失败，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用英语母语者投诉常用表达（如‘The food arrived stone cold’或‘was completely inedible’），缺乏文化适配；‘no way to eat’属中式英语直译，不符合英语服务反馈语境惯用语；未调整为符合西方外卖评价文化中强调具体体验（温度、质地、可食性）与责任归属（delivery delay → food quality loss）的表达规范；目标文化对模糊主语容忍度低，而译文未明确主语导致归责不清，影响文化可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖服务投诉这一典型任务背景，缺乏行业常用术语（如‘delivery time’, ‘food quality compromised’, ‘inedible’）；语言风格生硬直译，不符合英语消费者反馈应有的简洁、具象、情绪适度的本地化表达；处理‘凉了后又干又硬’这一复合语境时前后不一致（未统一用过去时或完成态体现时序）；未提供任何隐含背景（如热食预期、即时消费惯例）支撑理解；不满足专业客户反馈文本在清晰性、责任指向和行动导向上的语境要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818028,
+   "id": "chatcmpl-62fb0fc0-6654-9d61-b278-a37550368e92",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 576,
+    "prompt_tokens": 721,
+    "total_tokens": 1297
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘送餐迟了’被简化为‘Delayed meals’，丢失主语和动作主体）；误译明显（‘cold after it is dry and hard’语法错误且逻辑混乱，将因果关系倒置并错误并列）；未传达‘完全没办法吃’的强烈负面评价语气；‘干又硬’被直译为‘dry and hard’但未体现食物因变凉而质地恶化的因果链；英语语法结构导致歧义，如‘cold after it is dry and hard’无法对应源文时间与因果顺序。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送餐迟了’译为‘Delayed meals’不恰当（应为‘The delivery was late’或‘Food arrived late’）；整体含义严重失准，未传达抱怨语境和因果递进关系（凉→干硬→无法食用）；错误类型集中于语法性误译和语义链断裂；段落结构松散无逻辑连接，未反映源文三步递进式因果结构；语法错误（主谓不一致、连词缺失、悬垂修饰）优先暴露，准确性全面失败，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用英语母语者投诉常用表达（如‘The food arrived stone cold’或‘was completely inedible’），缺乏文化适配；‘no way to eat’属中式英语直译，不符合英语服务反馈语境惯用语；未调整为符合西方外卖评价文化中强调具体体验（温度、质地、可食性）与责任归属（delivery delay → food quality loss）的表达规范；目标文化对模糊主语容忍度低，而译文未明确主语导致归责不清，影响文化可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖服务投诉这一典型任务背景，缺乏行业常用术语（如‘delivery time’, ‘food quality compromised’, ‘inedible’）；语言风格生硬直译，不符合英语消费者反馈应有的简洁、具象、情绪适度的本地化表达；处理‘凉了后又干又硬’这一复合语境时前后不一致（未统一用过去时或完成态体现时序）；未提供任何隐含背景（如热食预期、即时消费惯例）支撑理解；不满足专业客户反馈文本在清晰性、责任指向和行动导向上的语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘送餐迟了’被简化为‘Delayed meals’，丢失主语和动作主体）；误译明显（‘cold after it is dry and hard’语法错误且逻辑混乱，将因果关系倒置并错误并列）；未传达‘完全没办法吃’的强烈负面评价语气；‘干又硬’被直译为‘dry and hard’但未体现食物因变凉而质地恶化的因果链；英语语法结构导致歧义，如‘cold after it is dry and hard’无法对应源文时间与因果顺序。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘送餐迟了’译为‘Delayed meals’不恰当（应为‘The delivery was late’或‘Food arrived late’）；整体含义严重失准，未传达抱怨语境和因果递进关系（凉→干硬→无法食用）；错误类型集中于语法性误译和语义链断裂；段落结构松散无逻辑连接，未反映源文三步递进式因果结构；语法错误（主谓不一致、连词缺失、悬垂修饰）优先暴露，准确性全面失败，整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用英语母语者投诉常用表达（如‘The food arrived stone cold’或‘was completely inedible’），缺乏文化适配；‘no way to eat’属中式英语直译，不符合英语服务反馈语境惯用语；未调整为符合西方外卖评价文化中强调具体体验（温度、质地、可食性）与责任归属（delivery delay → food quality loss）的表达规范；目标文化对模糊主语容忍度低，而译文未明确主语导致归责不清，影响文化可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖服务投诉这一典型任务背景，缺乏行业常用术语（如‘delivery time’, ‘food quality compromised’, ‘inedible’）；语言风格生硬直译，不符合英语消费者反馈应有的简洁、具象、情绪适度的本地化表达；处理‘凉了后又干又硬’这一复合语境时前后不一致（未统一用过去时或完成态体现时序）；未提供任何隐含背景（如热食预期、即时消费惯例）支撑理解；不满足专业客户反馈文本在清晰性、责任指向和行动导向上的语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017288,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1070",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a435b65f7d08dde35c7e74346bab9f95b844f9fffa352d8e1e0d636950c174c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fe3087c0beca8ef8bbeaddcda2de5b58bca186c1d9eef1fdca0a9dbae9c801a5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:04.039+00:00",
+  "response_received_utc": "2026-11-27T21:37:13.116+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:04.039+00:00",
+  "latency_seconds": 9.077,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:04.039+00:00",
+    "received_utc": "2026-11-27T21:37:13.116+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.077,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心语义（整盒口水鸡是生肉、不可食用、请求退款），但‘口水鸡’作为特定中式冷菜名称被直译为‘chicken’，丢失关键文化指称，且‘can not eat, can be refunded’缺乏语法连接和情态准确性，应体现请求/疑问语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（提出退款诉求），句式结构对应源文的因果逻辑（因生肉故不可食，故问能否退款），但未显化‘口水鸡’的菜品属性及消费者合理预期，提示意图传递稍弱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘口水鸡’是具有鲜明中国文化负载的凉拌熟食菜品，译为‘chicken’彻底抹除其烹饪方式（冷吃、红油调味）、食用状态（熟制）和文化语境，易导致目标语读者误以为是未经处理的生禽肉，造成严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定电商/外卖消费场景下‘整盒是生肉’的异常性——口水鸡本应是即食熟食，此状况属严重品控问题；英语表达未体现说话人的惊讶、不满或维权立场，语境张力不足。\"},\n  \"overall_score\": 3.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815425,
+   "id": "chatcmpl-3e0eebec-b291-9a76-a603-a0b0836f1f8f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 683,
+    "total_tokens": 1031
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心语义（整盒口水鸡是生肉、不可食用、请求退款），但‘口水鸡’作为特定中式冷菜名称被直译为‘chicken’，丢失关键文化指称，且‘can not eat, can be refunded’缺乏语法连接和情态准确性，应体现请求/疑问语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（提出退款诉求），句式结构对应源文的因果逻辑（因生肉故不可食，故问能否退款），但未显化‘口水鸡’的菜品属性及消费者合理预期，提示意图传递稍弱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘口水鸡’是具有鲜明中国文化负载的凉拌熟食菜品，译为‘chicken’彻底抹除其烹饪方式（冷吃、红油调味）、食用状态（熟制）和文化语境，易导致目标语读者误以为是未经处理的生禽肉，造成严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定电商/外卖消费场景下‘整盒是生肉’的异常性——口水鸡本应是即食熟食，此状况属严重品控问题；英语表达未体现说话人的惊讶、不满或维权立场，语境张力不足。\"},\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心语义（整盒口水鸡是生肉、不可食用、请求退款），但‘口水鸡’作为特定中式冷菜名称被直译为‘chicken’，丢失关键文化指称，且‘can not eat, can be refunded’缺乏语法连接和情态准确性，应体现请求/疑问语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文的交际意图（提出退款诉求），句式结构对应源文的因果逻辑（因生肉故不可食，故问能否退款），但未显化‘口水鸡’的菜品属性及消费者合理预期，提示意图传递稍弱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘口水鸡’是具有鲜明中国文化负载的凉拌熟食菜品，译为‘chicken’彻底抹除其烹饪方式（冷吃、红油调味）、食用状态（熟制）和文化语境，易导致目标语读者误以为是未经处理的生禽肉，造成严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定电商/外卖消费场景下‘整盒是生肉’的异常性——口水鸡本应是即食熟食，此状况属严重品控问题；英语表达未体现说话人的惊讶、不满或维权立场，语境张力不足。\"},\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012424,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1225",
+ "condition": "filler_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "69c2d6576680df066ddb618c7de3f554b79053bc912103ca3ef05260d2b18e7a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2796bdf2580f2c663d0e7faece10b116924116e65ea5ad5f114d7d9f704970bd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:14.330+00:00",
+  "response_received_utc": "2026-11-27T22:00:16.794+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:14.330+00:00",
+  "latency_seconds": 2.464,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:14.330+00:00",
+    "received_utc": "2026-11-27T22:00:16.794+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.464,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8f19eedc-24d9-4808-9824-a43aaa23e21e",
+   "object": "chat.completion",
+   "created": 1795816814,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全误解了源文语义关系，将'有#PRS_ORG#作证'误译为'I have #PRS_ORG# to testify'，且'做好没人去拿'与'冤枉我变自取'的因果/条件关系被彻底扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语#PRS_ORG#格式不一致（空格问题），且核心动词'作证''冤枉''自取'的译法均不准确，存在严重误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未识别中文里'作证'与'冤枉'的司法/道德文化内涵，也未对'自取'的习语含义做任何文化适应处理，直译导致歧义。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景，句子结构破碎，逻辑关系混乱，无法帮助目标读者理解源文细节。\"},\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 256,
+    "total_tokens": 945,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全误解了源文语义关系，将'有#PRS_ORG#作证'误译为'I have #PRS_ORG# to testify'，且'做好没人去拿'与'冤枉我变自取'的因果/条件关系被彻底扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语#PRS_ORG#格式不一致（空格问题），且核心动词'作证''冤枉''自取'的译法均不准确，存在严重误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未识别中文里'作证'与'冤枉'的司法/道德文化内涵，也未对'自取'的习语含义做任何文化适应处理，直译导致歧义。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景，句子结构破碎，逻辑关系混乱，无法帮助目标读者理解源文细节。\"},\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全误解了源文语义关系，将'有#PRS_ORG#作证'误译为'I have #PRS_ORG# to testify'，且'做好没人去拿'与'冤枉我变自取'的因果/条件关系被彻底扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语#PRS_ORG#格式不一致（空格问题），且核心动词'作证''冤枉''自取'的译法均不准确，存在严重误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未识别中文里'作证'与'冤枉'的司法/道德文化内涵，也未对'自取'的习语含义做任何文化适应处理，直译导致歧义。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景，句子结构破碎，逻辑关系混乱，无法帮助目标读者理解源文细节。\"},\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00121124,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0090",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c989a5580eef75c09168c886e7a0e17ef3a5b362dbadb0ce9cd2ad1c736ef8b1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0655935f1fe390335ac88a79a3e289ecb9d80553c8ef68a06c767cd25ed88505",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:21.892+00:00",
+  "response_received_utc": "2026-11-27T22:09:30.636+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:21.892+00:00",
+  "latency_seconds": 8.744,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:21.892+00:00",
+    "received_utc": "2026-11-27T22:09:30.636+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.744,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将'bug'直译为'虫子'不够专业（应译为'漏洞'），且'malefactors'译为'恶性因素'属严重误译（正确应为'恶意行为者'或'攻击者'），导致关键主体指代模糊。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点：时间（星期五早上、12小时内）、事件（漏洞披露与武器化）、定义性解释（‘完全武器化’的含义），无遗漏、无添加，逻辑结构与原文严格对应。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Fully weaponised'在网络安全语境中是固定术语，中文惯用'已具备实战攻击能力'或'已被武器化'，而直译'完全武器化'虽可理解但生硬；'bug'译作'虫子'明显违背中文技术社区惯例（通用译法为'漏洞'），文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于网络安全新闻语境中基本成立，但'恶性因素'一词脱离该领域常规表述（应为'攻击者''黑客'或'恶意行为者'），削弱了专业语境下的可信度与指代明确性。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817362,
+   "id": "chatcmpl-6e9f7cf5-1e8d-972b-85c8-286979a5bb57",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 729,
+    "total_tokens": 1065
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将'bug'直译为'虫子'不够专业（应译为'漏洞'），且'malefactors'译为'恶性因素'属严重误译（正确应为'恶意行为者'或'攻击者'），导致关键主体指代模糊。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点：时间（星期五早上、12小时内）、事件（漏洞披露与武器化）、定义性解释（‘完全武器化’的含义），无遗漏、无添加，逻辑结构与原文严格对应。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Fully weaponised'在网络安全语境中是固定术语，中文惯用'已具备实战攻击能力'或'已被武器化'，而直译'完全武器化'虽可理解但生硬；'bug'译作'虫子'明显违背中文技术社区惯例（通用译法为'漏洞'），文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于网络安全新闻语境中基本成立，但'恶性因素'一词脱离该领域常规表述（应为'攻击者''黑客'或'恶意行为者'），削弱了专业语境下的可信度与指代明确性。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将'bug'直译为'虫子'不够专业（应译为'漏洞'），且'malefactors'译为'恶性因素'属严重误译（正确应为'恶意行为者'或'攻击者'），导致关键主体指代模糊。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点：时间（星期五早上、12小时内）、事件（漏洞披露与武器化）、定义性解释（‘完全武器化’的含义），无遗漏、无添加，逻辑结构与原文严格对应。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Fully weaponised'在网络安全语境中是固定术语，中文惯用'已具备实战攻击能力'或'已被武器化'，而直译'完全武器化'虽可理解但生硬；'bug'译作'虫子'明显违背中文技术社区惯例（通用译法为'漏洞'），文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于网络安全新闻语境中基本成立，但'恶性因素'一词脱离该领域常规表述（应为'攻击者''黑客'或'恶意行为者'），削弱了专业语境下的可信度与指代明确性。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012552,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

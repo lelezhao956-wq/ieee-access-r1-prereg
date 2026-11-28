@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1296",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c7c5e12440d7b4faa45393d93f96cb452a4e09204c2d55bdffd21aeefbf78fe5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "47e3905fcd5b7ed2d6916b812b1ea2f221a66d6651ce54ea331be79cdd0e7aba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:22.323+00:00",
+  "response_received_utc": "2026-11-27T22:24:31.403+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:22.323+00:00",
+  "latency_seconds": 9.081,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:22.323+00:00",
+    "received_utc": "2026-11-27T22:24:31.403+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.081,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的肯定态度和核心信息（香港可查序列号、品质OK），但‘**上查的到’被生硬直译为‘* * check’，语法错误且丢失‘在…上’（即香港官网/数据库）的介词结构，语义模糊化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确解析源文口语化重复‘不错不错’的强调与缓和语气，简化为‘Not bad’弱化了积极程度；‘**’作为占位符本应映射为明确平台（如‘Hong Kong official website’），却保留星号并前置空格，暴露提示处理失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘香港’直接译为‘Hong Kong’符合惯例，但中文口语中隐含的‘官方渠道可信’文化预设（查序列号=验真伪）未在英文中显化，‘should be OK’过于笼统，缺乏本地化表达如‘genuinely verified’所承载的信任语义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商/售后客服等典型语境，未体现‘查序列号’行为的目的性（如防伪、保修验证），也未适配英语母语者对‘quality should be OK’这种模糊判断的疑虑，导致可信度与实用性下降。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818263,
+   "id": "chatcmpl-a432fd23-38b7-9f54-b2e7-304ff3b3ca03",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 689,
+    "total_tokens": 1041
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的肯定态度和核心信息（香港可查序列号、品质OK），但‘**上查的到’被生硬直译为‘* * check’，语法错误且丢失‘在…上’（即香港官网/数据库）的介词结构，语义模糊化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确解析源文口语化重复‘不错不错’的强调与缓和语气，简化为‘Not bad’弱化了积极程度；‘**’作为占位符本应映射为明确平台（如‘Hong Kong official website’），却保留星号并前置空格，暴露提示处理失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘香港’直接译为‘Hong Kong’符合惯例，但中文口语中隐含的‘官方渠道可信’文化预设（查序列号=验真伪）未在英文中显化，‘should be OK’过于笼统，缺乏本地化表达如‘genuinely verified’所承载的信任语义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商/售后客服等典型语境，未体现‘查序列号’行为的目的性（如防伪、保修验证），也未适配英语母语者对‘quality should be OK’这种模糊判断的疑虑，导致可信度与实用性下降。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的肯定态度和核心信息（香港可查序列号、品质OK），但‘**上查的到’被生硬直译为‘* * check’，语法错误且丢失‘在…上’（即香港官网/数据库）的介词结构，语义模糊化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确解析源文口语化重复‘不错不错’的强调与缓和语气，简化为‘Not bad’弱化了积极程度；‘**’作为占位符本应映射为明确平台（如‘Hong Kong official website’），却保留星号并前置空格，暴露提示处理失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘香港’直接译为‘Hong Kong’符合惯例，但中文口语中隐含的‘官方渠道可信’文化预设（查序列号=验真伪）未在英文中显化，‘should be OK’过于笼统，缺乏本地化表达如‘genuinely verified’所承载的信任语义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商/售后客服等典型语境，未体现‘查序列号’行为的目的性（如防伪、保修验证），也未适配英语母语者对‘quality should be OK’这种模糊判断的疑虑，导致可信度与实用性下降。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012552,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

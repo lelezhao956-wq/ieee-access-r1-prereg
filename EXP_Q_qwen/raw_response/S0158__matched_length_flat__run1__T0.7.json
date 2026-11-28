@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0158",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "af54c2aec87cc001517ef3a0cca498d150025fd48135c2f8a35f051d27ff610e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bc4c1d66ed26b04d360742d1736f93887f3d4069a0a22c784e8bae49984a7681",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:38.370+00:00",
+  "response_received_utc": "2026-11-27T22:32:46.710+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:38.370+00:00",
+  "latency_seconds": 8.341,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:38.370+00:00",
+    "received_utc": "2026-11-27T22:32:46.710+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.341,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文语义：‘Checking here again’译为‘再次检查这里’，‘the rider accidentally marked the order as delivered’对应‘骑手不小心将订单标记为已交付’，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构和功能导向（陈述事实+归因错误），但‘I can see here that…’中‘here’重复出现两次略显冗余，中文‘在这里……在这里’稍欠简洁，影响指令性语境下的信息聚焦度。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’译为‘骑手’符合中文外卖/物流行业通用称谓，‘标记为已交付’是平台操作界面的标准表述，术语自然贴合目标语文化语境，无生硬直译或文化错位。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定在客服/运营后台核查场景中，‘再次检查’‘可以看到’‘不小心标记’等措辞完全契合问题排查语境，时态、视角（第一人称观察者）和语用功能（说明异常原因）均与源文严丝合缝。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818759,
+   "id": "chatcmpl-5dd73c0a-252a-9462-8cc9-81546710ac60",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 685,
+    "total_tokens": 1003
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文语义：‘Checking here again’译为‘再次检查这里’，‘the rider accidentally marked the order as delivered’对应‘骑手不小心将订单标记为已交付’，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构和功能导向（陈述事实+归因错误），但‘I can see here that…’中‘here’重复出现两次略显冗余，中文‘在这里……在这里’稍欠简洁，影响指令性语境下的信息聚焦度。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’译为‘骑手’符合中文外卖/物流行业通用称谓，‘标记为已交付’是平台操作界面的标准表述，术语自然贴合目标语文化语境，无生硬直译或文化错位。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定在客服/运营后台核查场景中，‘再次检查’‘可以看到’‘不小心标记’等措辞完全契合问题排查语境，时态、视角（第一人称观察者）和语用功能（说明异常原因）均与源文严丝合缝。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文语义：‘Checking here again’译为‘再次检查这里’，‘the rider accidentally marked the order as delivered’对应‘骑手不小心将订单标记为已交付’，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构和功能导向（陈述事实+归因错误），但‘I can see here that…’中‘here’重复出现两次略显冗余，中文‘在这里……在这里’稍欠简洁，影响指令性语境下的信息聚焦度。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’译为‘骑手’符合中文外卖/物流行业通用称谓，‘标记为已交付’是平台操作界面的标准表述，术语自然贴合目标语文化语境，无生硬直译或文化错位。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定在客服/运营后台核查场景中，‘再次检查’‘可以看到’‘不小心标记’等措辞完全契合问题排查语境，时态、视角（第一人称观察者）和语用功能（说明异常原因）均与源文严丝合缝。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001184,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

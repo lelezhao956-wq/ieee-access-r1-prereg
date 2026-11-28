@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1366",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6e5e54ff5752da29e6837c42a848330e5709a09df97bed83c9f68592945de7d7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b3befa5873060ba9d9ae480fce47b4cf780c66f6b14326e428c88d9f92676292",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:57.437+00:00",
+  "response_received_utc": "2026-11-27T22:06:00.207+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:57.437+00:00",
+  "latency_seconds": 2.769,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:57.437+00:00",
+    "received_utc": "2026-11-27T22:06:00.207+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.769,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a2250cc3-b4f1-40e5-b274-d8dee4d32f85",
+   "object": "chat.completion",
+   "created": 1795817157,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了核心意思，但存在冠词重复错误（a a vintage）、'此品'未明确译出、'第一次购买古着者'简化为'if you've never bought any vintage'略失精确，且'百度词条'译为'search the entry'不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文适配了向英语读者解释古着概念的任务背景，但'百度'作为中文搜索平台未加文化注释，可能对不熟悉百度的读者造成理解障碍。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将'百度词条'映射为'search the entry in Baidu'保留了文化专有项，但未对目标文化读者做进一步解释，跨文化适应稍显不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在古着销售语境下基本可理解，但语法错误（a a）和表达生硬（search the entry）影响了专业性和流畅度，背景信息提供不够充分。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 268,
+    "total_tokens": 835,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 183
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了核心意思，但存在冠词重复错误（a a vintage）、'此品'未明确译出、'第一次购买古着者'简化为'if you've never bought any vintage'略失精确，且'百度词条'译为'search the entry'不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文适配了向英语读者解释古着概念的任务背景，但'百度'作为中文搜索平台未加文化注释，可能对不熟悉百度的读者造成理解障碍。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将'百度词条'映射为'search the entry in Baidu'保留了文化专有项，但未对目标文化读者做进一步解释，跨文化适应稍显不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在古着销售语境下基本可理解，但语法错误（a a）和表达生硬（search the entry）影响了专业性和流畅度，背景信息提供不够充分。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了核心意思，但存在冠词重复错误（a a vintage）、'此品'未明确译出、'第一次购买古着者'简化为'if you've never bought any vintage'略失精确，且'百度词条'译为'search the entry'不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文适配了向英语读者解释古着概念的任务背景，但'百度'作为中文搜索平台未加文化注释，可能对不熟悉百度的读者造成理解障碍。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将'百度词条'映射为'search the entry in Baidu'保留了文化专有项，但未对目标文化读者做进一步解释，跨文化适应稍显不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在古着销售语境下基本可理解，但语法错误（a a）和表达生硬（search the entry）影响了专业性和流畅度，背景信息提供不够充分。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00126268,
+ "api_key_env_var": "LLM_API_KEY"
+}

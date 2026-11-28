@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0054",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8588cbb76c995e8a1aad2f2e474cd516bbfd0c3262b09696a762643430b36d52"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "18cbc225ff038bfa232ed5de998f945e9739e02d42ed2063bf35568190635962",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:06:14.112+00:00",
+  "response_received_utc": "2026-11-27T23:06:16.449+00:00",
+  "first_request_sent_utc": "2026-11-27T23:06:14.112+00:00",
+  "latency_seconds": 2.338,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:06:14.112+00:00",
+    "received_utc": "2026-11-27T23:06:16.449+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.338,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0b541abd-2d69-4452-a0fc-46123839d62b",
+   "object": "chat.completion",
+   "created": 1795820774,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误和遗漏，如'comic book perfection'误译为'漫画书的完美'，'view the comics in person'误译为'观看漫画'，丢失了'亲自'和'漫画书'的复数含义，且'it would probably be best'结构处理不当导致语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'comic book perfection'和'CGC guaranteed results'翻译不准确，'comic book'应译为'漫画书'而非'漫画'，'in person'未体现，语法结构混乱，整体准确性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言表达习惯，如'漫画书的完美'生硬直译，'CGC'未加说明，'view the comics in person'未本地化为'亲自查看漫画'，文化语境传达不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配专业领域（漫画收藏）的语境要求，'CGC guaranteed results'未提供背景信息，术语处理不一致，读者难以理解源文细节。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 309,
+    "total_tokens": 887,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 194
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误和遗漏，如'comic book perfection'误译为'漫画书的完美'，'view the comics in person'误译为'观看漫画'，丢失了'亲自'和'漫画书'的复数含义，且'it would probably be best'结构处理不当导致语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'comic book perfection'和'CGC guaranteed results'翻译不准确，'comic book'应译为'漫画书'而非'漫画'，'in person'未体现，语法结构混乱，整体准确性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言表达习惯，如'漫画书的完美'生硬直译，'CGC'未加说明，'view the comics in person'未本地化为'亲自查看漫画'，文化语境传达不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配专业领域（漫画收藏）的语境要求，'CGC guaranteed results'未提供背景信息，术语处理不一致，读者难以理解源文细节。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误和遗漏，如'comic book perfection'误译为'漫画书的完美'，'view the comics in person'误译为'观看漫画'，丢失了'亲自'和'漫画书'的复数含义，且'it would probably be best'结构处理不当导致语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'comic book perfection'和'CGC guaranteed results'翻译不准确，'comic book'应译为'漫画书'而非'漫画'，'in person'未体现，语法结构混乱，整体准确性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言表达习惯，如'漫画书的完美'生硬直译，'CGC'未加说明，'view the comics in person'未本地化为'亲自查看漫画'，文化语境传达不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配专业领域（漫画收藏）的语境要求，'CGC guaranteed results'未提供背景信息，术语处理不一致，读者难以理解源文细节。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00143768,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0162",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "35ac84e4210f38811dada88f5f73c9e6d27556c7f61b45e605cdcd28ca92f9b1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e383b652374dd5d16ae16d2348ba909a0a1284435950ebe52589bffb2629fd24",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:55.081+00:00",
+  "response_received_utc": "2026-11-27T22:22:06.471+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:55.081+00:00",
+  "latency_seconds": 11.39,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:55.081+00:00",
+    "received_utc": "2026-11-27T22:22:06.471+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.39,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘利用节能和隐私’严重误译：源文‘Tap Energy saving and privacy’中‘Tap’是动词，意为‘启用、开启、调用’（如UI中点击开关），而非‘利用’；且‘Energy saving and privacy’是并列名词短语，指两项功能/设置项，译文未体现其作为可操作选项的交互属性，也未处理‘tap’的祈使/指令语义，造成核心动作与对象关系完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Tap’被错误译为‘利用’（应为‘开启’‘启用’或‘点按’），‘Energy saving and privacy’未作术语化处理（应译为‘节能模式’和‘隐私设置’等具象功能名）；语法上将动宾结构误译为动宾+并列主语结构，导致指令性消失；整体未传达UI按钮/开关的交互语境。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文科技界面惯用‘开启’‘启用’‘点按’表达tap动作，‘节能’需补全为‘节能模式’才符合本土化术语习惯；当前译文虽无明显文化禁忌，但未适配中国用户对系统设置项的命名认知（如‘隐私设置’而非抽象‘隐私’），文化映射停留在字面层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自移动应用/操作系统UI界面（如iOS/Android设置页），需遵循人机交互本地化规范：动词须为单音节强动作词（如‘开启’）、名词须为用户可识别的功能实体（如‘节能模式’‘隐私保护’）；当前译文既不符合技术文档语境，也不满足界面文本简洁性、指令性、可操作性三大要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818116,
+   "id": "chatcmpl-c609838f-0637-955a-b4b6-dc3daf00398b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 454,
+    "prompt_tokens": 687,
+    "total_tokens": 1141
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘利用节能和隐私’严重误译：源文‘Tap Energy saving and privacy’中‘Tap’是动词，意为‘启用、开启、调用’（如UI中点击开关），而非‘利用’；且‘Energy saving and privacy’是并列名词短语，指两项功能/设置项，译文未体现其作为可操作选项的交互属性，也未处理‘tap’的祈使/指令语义，造成核心动作与对象关系完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Tap’被错误译为‘利用’（应为‘开启’‘启用’或‘点按’），‘Energy saving and privacy’未作术语化处理（应译为‘节能模式’和‘隐私设置’等具象功能名）；语法上将动宾结构误译为动宾+并列主语结构，导致指令性消失；整体未传达UI按钮/开关的交互语境。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文科技界面惯用‘开启’‘启用’‘点按’表达tap动作，‘节能’需补全为‘节能模式’才符合本土化术语习惯；当前译文虽无明显文化禁忌，但未适配中国用户对系统设置项的命名认知（如‘隐私设置’而非抽象‘隐私’），文化映射停留在字面层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自移动应用/操作系统UI界面（如iOS/Android设置页），需遵循人机交互本地化规范：动词须为单音节强动作词（如‘开启’）、名词须为用户可识别的功能实体（如‘节能模式’‘隐私保护’）；当前译文既不符合技术文档语境，也不满足界面文本简洁性、指令性、可操作性三大要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘利用节能和隐私’严重误译：源文‘Tap Energy saving and privacy’中‘Tap’是动词，意为‘启用、开启、调用’（如UI中点击开关），而非‘利用’；且‘Energy saving and privacy’是并列名词短语，指两项功能/设置项，译文未体现其作为可操作选项的交互属性，也未处理‘tap’的祈使/指令语义，造成核心动作与对象关系完全错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Tap’被错误译为‘利用’（应为‘开启’‘启用’或‘点按’），‘Energy saving and privacy’未作术语化处理（应译为‘节能模式’和‘隐私设置’等具象功能名）；语法上将动宾结构误译为动宾+并列主语结构，导致指令性消失；整体未传达UI按钮/开关的交互语境。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文科技界面惯用‘开启’‘启用’‘点按’表达tap动作，‘节能’需补全为‘节能模式’才符合本土化术语习惯；当前译文虽无明显文化禁忌，但未适配中国用户对系统设置项的命名认知（如‘隐私设置’而非抽象‘隐私’），文化映射停留在字面层。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自移动应用/操作系统UI界面（如iOS/Android设置页），需遵循人机交互本地化规范：动词须为单音节强动作词（如‘开启’）、名词须为用户可识别的功能实体（如‘节能模式’‘隐私保护’）；当前译文既不符合技术文档语境，也不满足界面文本简洁性、指令性、可操作性三大要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014576,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

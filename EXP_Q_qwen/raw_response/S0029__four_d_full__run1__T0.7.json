@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0029",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d11ef9f2494e77b5f36d3bcc5d68ab8c2f43aae62c716b7823d68101a2497238"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8230762c304b5dff18828f0a6e27f234990f686d835db31f872a067fe849011f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:12:42.199+00:00",
+  "response_received_utc": "2026-11-27T22:12:56.286+00:00",
+  "first_request_sent_utc": "2026-11-27T22:12:42.199+00:00",
+  "latency_seconds": 14.087,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:12:42.199+00:00",
+    "received_utc": "2026-11-27T22:12:56.286+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.087,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'shuttlebays' 和 'shuttlecraft' 作为《星际迷航》特有术语未译为通用中文译名（‘穿梭机停机舱’/‘穿梭机’），直译为‘shuttlebays’和‘shuttlecraft’属零翻译，造成语义断裂；‘studio set’译为‘工作室套装’错误，应为‘布景’或‘摄影棚布景’；‘full-size’重复直译未体现其在影视制作中指‘等比例实体布景’的专业含义，且‘容纳……套装’搭配荒谬（布景不能‘容纳布景’），应为‘供……停放/部署’。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当；语法层面主谓宾关系被扭曲（原句中‘were represented by… that could house…’是被动+定语从句结构，译文强行拆解为并列短句，导致逻辑主语错位；‘that could house full-size shuttlecraft sets’被误译为‘可以容纳全尺寸的shuttlecraft套装’，动词‘house’在此语境中意为‘供……停放/部署’而非字面‘容纳’，且‘shuttlecraft sets’实指实体穿梭机模型/道具，非‘套装’；段落结构虽忠于原文顺序但因术语与动词误译而彻底丧失专业指涉。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略《星际迷航》IP在中文科幻圈的既有译名规范（如‘shuttlebay’通译‘穿梭机停机舱’，‘shuttlecraft’译‘穿梭机’），未做任何文化适配；将影视工业术语‘studio set’直译为‘工作室套装’暴露对目标文化中影视制作常识的缺失；无任何本地化策略（如加注、意译或行业惯用语转换），导致译文对中文读者毫无可理解性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离影视美术/科幻制作专业语境：‘studio set’必须译为‘实景布景’或‘摄影棚布景’以区别于数字资产；‘full-size shuttlecraft’指按真实比例建造的物理道具，需强调其工程属性而非字面尺寸；未体现该句描述的是《星际迷航》经典布景设计史实，缺乏领域知识支撑。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817563,
+   "id": "chatcmpl-a9bd6bc0-3001-9abe-af9c-b2cb8ee25ee1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 579,
+    "prompt_tokens": 722,
+    "total_tokens": 1301
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'shuttlebays' 和 'shuttlecraft' 作为《星际迷航》特有术语未译为通用中文译名（‘穿梭机停机舱’/‘穿梭机’），直译为‘shuttlebays’和‘shuttlecraft’属零翻译，造成语义断裂；‘studio set’译为‘工作室套装’错误，应为‘布景’或‘摄影棚布景’；‘full-size’重复直译未体现其在影视制作中指‘等比例实体布景’的专业含义，且‘容纳……套装’搭配荒谬（布景不能‘容纳布景’），应为‘供……停放/部署’。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当；语法层面主谓宾关系被扭曲（原句中‘were represented by… that could house…’是被动+定语从句结构，译文强行拆解为并列短句，导致逻辑主语错位；‘that could house full-size shuttlecraft sets’被误译为‘可以容纳全尺寸的shuttlecraft套装’，动词‘house’在此语境中意为‘供……停放/部署’而非字面‘容纳’，且‘shuttlecraft sets’实指实体穿梭机模型/道具，非‘套装’；段落结构虽忠于原文顺序但因术语与动词误译而彻底丧失专业指涉。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略《星际迷航》IP在中文科幻圈的既有译名规范（如‘shuttlebay’通译‘穿梭机停机舱’，‘shuttlecraft’译‘穿梭机’），未做任何文化适配；将影视工业术语‘studio set’直译为‘工作室套装’暴露对目标文化中影视制作常识的缺失；无任何本地化策略（如加注、意译或行业惯用语转换），导致译文对中文读者毫无可理解性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离影视美术/科幻制作专业语境：‘studio set’必须译为‘实景布景’或‘摄影棚布景’以区别于数字资产；‘full-size shuttlecraft’指按真实比例建造的物理道具，需强调其工程属性而非字面尺寸；未体现该句描述的是《星际迷航》经典布景设计史实，缺乏领域知识支撑。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'shuttlebays' 和 'shuttlecraft' 作为《星际迷航》特有术语未译为通用中文译名（‘穿梭机停机舱’/‘穿梭机’），直译为‘shuttlebays’和‘shuttlecraft’属零翻译，造成语义断裂；‘studio set’译为‘工作室套装’错误，应为‘布景’或‘摄影棚布景’；‘full-size’重复直译未体现其在影视制作中指‘等比例实体布景’的专业含义，且‘容纳……套装’搭配荒谬（布景不能‘容纳布景’），应为‘供……停放/部署’。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部处理失当；语法层面主谓宾关系被扭曲（原句中‘were represented by… that could house…’是被动+定语从句结构，译文强行拆解为并列短句，导致逻辑主语错位；‘that could house full-size shuttlecraft sets’被误译为‘可以容纳全尺寸的shuttlecraft套装’，动词‘house’在此语境中意为‘供……停放/部署’而非字面‘容纳’，且‘shuttlecraft sets’实指实体穿梭机模型/道具，非‘套装’；段落结构虽忠于原文顺序但因术语与动词误译而彻底丧失专业指涉。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略《星际迷航》IP在中文科幻圈的既有译名规范（如‘shuttlebay’通译‘穿梭机停机舱’，‘shuttlecraft’译‘穿梭机’），未做任何文化适配；将影视工业术语‘studio set’直译为‘工作室套装’暴露对目标文化中影视制作常识的缺失；无任何本地化策略（如加注、意译或行业惯用语转换），导致译文对中文读者毫无可理解性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离影视美术/科幻制作专业语境：‘studio set’必须译为‘实景布景’或‘摄影棚布景’以区别于数字资产；‘full-size shuttlecraft’指按真实比例建造的物理道具，需强调其工程属性而非字面尺寸；未体现该句描述的是《星际迷航》经典布景设计史实，缺乏领域知识支撑。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017356,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

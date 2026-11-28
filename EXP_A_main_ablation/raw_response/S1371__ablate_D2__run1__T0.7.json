@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1371",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "97dd61779581b416eabb32a58c499ea5359be3e77b5fc58a7563de602ba7dd60"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4408254aa47c619b762a60d65b7b24f3ed1a67281726381b2c9379b1c7cdaa0e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:19.109+00:00",
+  "response_received_utc": "2026-11-27T23:01:21.798+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:19.109+00:00",
+  "latency_seconds": 2.689,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:19.109+00:00",
+    "received_utc": "2026-11-27T23:01:21.798+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.689,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0de4d002-2e93-4412-a31b-9801f89f091a",
+   "object": "chat.completion",
+   "created": 1795820479,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误：将“集结在中国周边”误译为“assembled the most powerful weapons around China”，混淆了主语和动作；将“多维亲中共媒体多维报道”误译为“multidimensional pro communist media multidimensional reports”，完全丢失原意；且“rarely visited”与“罕见访问”语义相反。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译指令，但未处理文化负载词（如“亲中共”“多维”），且语法结构造成歧义，部分违背了准确传达的潜在要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对“亲中共媒体”“多维”等文化政治术语进行适当映射，直译导致目标读者无法理解，且“Indian Pacific”不符合目标文化惯用表达“Indo-Pacific”。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻语境，专业术语（如“印太”）翻译不准确，且“多维”被误译为“multidimensional”，导致背景信息缺失，影响读者理解。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 298,
+    "total_tokens": 993,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 183
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误：将“集结在中国周边”误译为“assembled the most powerful weapons around China”，混淆了主语和动作；将“多维亲中共媒体多维报道”误译为“multidimensional pro communist media multidimensional reports”，完全丢失原意；且“rarely visited”与“罕见访问”语义相反。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译指令，但未处理文化负载词（如“亲中共”“多维”），且语法结构造成歧义，部分违背了准确传达的潜在要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对“亲中共媒体”“多维”等文化政治术语进行适当映射，直译导致目标读者无法理解，且“Indian Pacific”不符合目标文化惯用表达“Indo-Pacific”。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻语境，专业术语（如“印太”）翻译不准确，且“多维”被误译为“multidimensional”，导致背景信息缺失，影响读者理解。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义错误：将“集结在中国周边”误译为“assembled the most powerful weapons around China”，混淆了主语和动作；将“多维亲中共媒体多维报道”误译为“multidimensional pro communist media multidimensional reports”，完全丢失原意；且“rarely visited”与“罕见访问”语义相反。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译指令，但未处理文化负载词（如“亲中共”“多维”），且语法结构造成歧义，部分违背了准确传达的潜在要求。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对“亲中共媒体”“多维”等文化政治术语进行适当映射，直译导致目标读者无法理解，且“Indian Pacific”不符合目标文化惯用表达“Indo-Pacific”。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配新闻语境，专业术语（如“印太”）翻译不准确，且“多维”被误译为“multidimensional”，导致背景信息缺失，影响读者理解。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138524,
+ "api_key_env_var": "LLM_API_KEY"
+}

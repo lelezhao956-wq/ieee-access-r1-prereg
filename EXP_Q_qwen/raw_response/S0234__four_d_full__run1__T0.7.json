@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0234",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91383cf44ccdc46d846887581e94e841c9c3eb79e54cb7103815a30497a577b9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "13e7d25708a5fd1303e5a83b8c7bb3027caa17cb46e4e37af49cb673263bf741",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:40.650+00:00",
+  "response_received_utc": "2026-11-27T21:55:50.851+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:40.650+00:00",
+  "latency_seconds": 10.201,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:40.650+00:00",
+    "received_utc": "2026-11-27T21:55:50.851+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.201,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（讽刺性重复/逻辑悖论）错解为字面动作，'没有挡住的方式'完全无据；'trailer'误译为'预告片'（应为'活动房/拖车屋'），且未处理源文关键的语义悖论与反讽语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'trailer'（此处指可移动居住拖车，非影视预告片）译错；'in the way that I didn't leave in the way' 被强行拆解为无意义中文短语，语法结构崩塌，未识别该结构是故意冗余、自我消解的口语讽刺，导致准确性与结构清晰度双重失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'trailer' 在美国文化中常指低收入者或流动人口居住的拖车屋，承载特定社会语境，译作‘预告片’彻底剥离文化锚点；中文缺乏对应修辞习惯，但未通过注释、改写或加引号等方式标记其荒诞逻辑，也未适配中文读者对口语悖论的理解预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配文学/叙事语境中对人物心理与语言风格的刻画需求——原文通过矛盾修辞凸显说话者的偏执与失控，译文却呈现为语病式混乱，既不符合中文小说语言规范，也未能服务人物塑造这一深层语境目标。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816541,
+   "id": "chatcmpl-a86f96c5-ca04-9ee6-ac35-c391caa3e1e2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 401,
+    "prompt_tokens": 725,
+    "total_tokens": 1126
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（讽刺性重复/逻辑悖论）错解为字面动作，'没有挡住的方式'完全无据；'trailer'误译为'预告片'（应为'活动房/拖车屋'），且未处理源文关键的语义悖论与反讽语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'trailer'（此处指可移动居住拖车，非影视预告片）译错；'in the way that I didn't leave in the way' 被强行拆解为无意义中文短语，语法结构崩塌，未识别该结构是故意冗余、自我消解的口语讽刺，导致准确性与结构清晰度双重失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'trailer' 在美国文化中常指低收入者或流动人口居住的拖车屋，承载特定社会语境，译作‘预告片’彻底剥离文化锚点；中文缺乏对应修辞习惯，但未通过注释、改写或加引号等方式标记其荒诞逻辑，也未适配中文读者对口语悖论的理解预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配文学/叙事语境中对人物心理与语言风格的刻画需求——原文通过矛盾修辞凸显说话者的偏执与失控，译文却呈现为语病式混乱，既不符合中文小说语言规范，也未能服务人物塑造这一深层语境目标。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（讽刺性重复/逻辑悖论）错解为字面动作，'没有挡住的方式'完全无据；'trailer'误译为'预告片'（应为'活动房/拖车屋'），且未处理源文关键的语义悖论与反讽语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'trailer'（此处指可移动居住拖车，非影视预告片）译错；'in the way that I didn't leave in the way' 被强行拆解为无意义中文短语，语法结构崩塌，未识别该结构是故意冗余、自我消解的口语讽刺，导致准确性与结构清晰度双重失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'trailer' 在美国文化中常指低收入者或流动人口居住的拖车屋，承载特定社会语境，译作‘预告片’彻底剥离文化锚点；中文缺乏对应修辞习惯，但未通过注释、改写或加引号等方式标记其荒诞逻辑，也未适配中文读者对口语悖论的理解预期。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配文学/叙事语境中对人物心理与语言风格的刻画需求——原文通过矛盾修辞凸显说话者的偏执与失控，译文却呈现为语病式混乱，既不符合中文小说语言规范，也未能服务人物塑造这一深层语境目标。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001382,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

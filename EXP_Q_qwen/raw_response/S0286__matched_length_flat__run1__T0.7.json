@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0286",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "870e5b887745c471ce7dfe64a720c9a2831bc770a76f544a5dcd52df2ff450c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7fa409abac63223090f5f9e9d31c266ab05530b51f63e1f2d7e04cfab78fd12c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:07:02.466+00:00",
+  "response_received_utc": "2026-11-27T22:07:11.268+00:00",
+  "first_request_sent_utc": "2026-11-27T22:07:02.466+00:00",
+  "latency_seconds": 8.802,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:07:02.466+00:00",
+    "received_utc": "2026-11-27T22:07:11.268+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.802,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘perform into your eReader’错误理解为‘实现你的电子书’，完全曲解原意；正确含义应是‘在你的电子阅读器上执行/操作这几个步骤’，‘perform into’属明显误译，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文为面向用户的口语化操作指引（‘I’ll share… okay?’），译文虽保留了‘好吗？’的语气词，但核心动词‘分享步骤’的对象和动作逻辑错位（‘实现电子书’不合指令逻辑），导致用户无法据此完成实际操作，提示功能失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘eReader’译为‘电子书’虽不精准（应为‘电子阅读器’），但在中文日常语境中存在宽泛混用现象，未引发文化排斥或冒犯，属于可接受的适应性处理；其余表达符合中文口语习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文语境为技术指导场景（向用户说明后续操作步骤），译文‘实现你的电子书’完全脱离该语境，既不符合人机交互常规表述（应为‘在电子阅读器上执行’或‘将步骤应用到您的电子阅读器’），也破坏了操作指引的可执行性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817223,
+   "id": "chatcmpl-d224d5fc-ba20-9972-a3b9-633087612519",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 677,
+    "total_tokens": 1013
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘perform into your eReader’错误理解为‘实现你的电子书’，完全曲解原意；正确含义应是‘在你的电子阅读器上执行/操作这几个步骤’，‘perform into’属明显误译，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文为面向用户的口语化操作指引（‘I’ll share… okay?’），译文虽保留了‘好吗？’的语气词，但核心动词‘分享步骤’的对象和动作逻辑错位（‘实现电子书’不合指令逻辑），导致用户无法据此完成实际操作，提示功能失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘eReader’译为‘电子书’虽不精准（应为‘电子阅读器’），但在中文日常语境中存在宽泛混用现象，未引发文化排斥或冒犯，属于可接受的适应性处理；其余表达符合中文口语习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文语境为技术指导场景（向用户说明后续操作步骤），译文‘实现你的电子书’完全脱离该语境，既不符合人机交互常规表述（应为‘在电子阅读器上执行’或‘将步骤应用到您的电子阅读器’），也破坏了操作指引的可执行性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘perform into your eReader’错误理解为‘实现你的电子书’，完全曲解原意；正确含义应是‘在你的电子阅读器上执行/操作这几个步骤’，‘perform into’属明显误译，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文为面向用户的口语化操作指引（‘I’ll share… okay?’），译文虽保留了‘好吗？’的语气词，但核心动词‘分享步骤’的对象和动作逻辑错位（‘实现电子书’不合指令逻辑），导致用户无法据此完成实际操作，提示功能失效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘eReader’译为‘电子书’虽不精准（应为‘电子阅读器’），但在中文日常语境中存在宽泛混用现象，未引发文化排斥或冒犯，属于可接受的适应性处理；其余表达符合中文口语习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文语境为技术指导场景（向用户说明后续操作步骤），译文‘实现你的电子书’完全脱离该语境，既不符合人机交互常规表述（应为‘在电子阅读器上执行’或‘将步骤应用到您的电子阅读器’），也破坏了操作指引的可执行性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012136,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0672",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "937cad8611ec9d56997ff1aaae6e68036cc9581a8cb53cec4ffbb485e59584cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dc9d731f36ec74a3d9fd61b93075d88497c32052a5dd06ff1cf5aac51696a9ed",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:20.749+00:00",
+  "response_received_utc": "2026-11-27T21:52:22.518+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:20.749+00:00",
+  "latency_seconds": 1.769,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:20.749+00:00",
+    "received_utc": "2026-11-27T21:52:22.518+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.769,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "faa1d9bb-8d06-48fe-8656-807beafc6dce",
+   "object": "chat.completion",
+   "created": 1795816340,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中'have your order from us'意为'让您收到我们的订单/货品'，而译文'收到我们的订单'将'order'误解为订单单据本身，语义方向偏差，且'because'的因果关系在孤立句子中显得突兀。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'order'应译为'订单（货品）'而非'订单'单据，译文未准确传达'从我们这里获得您所订购之物'的含义，属于误译。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该句无显著文化习语，译文符合中文表达规范，但'收到订单'在中文语境中易被理解为收到订单文件，跨文化语义指向不够清晰。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现原文'from us'所强调的从卖方处获得货品的语境，孤立看因果关系和指代均不够明确，适配性不足。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 545,
+    "completion_tokens": 248,
+    "total_tokens": 793,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 545
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中'have your order from us'意为'让您收到我们的订单/货品'，而译文'收到我们的订单'将'order'误解为订单单据本身，语义方向偏差，且'because'的因果关系在孤立句子中显得突兀。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'order'应译为'订单（货品）'而非'订单'单据，译文未准确传达'从我们这里获得您所订购之物'的含义，属于误译。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该句无显著文化习语，译文符合中文表达规范，但'收到订单'在中文语境中易被理解为收到订单文件，跨文化语义指向不够清晰。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现原文'from us'所强调的从卖方处获得货品的语境，孤立看因果关系和指代均不够明确，适配性不足。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中'have your order from us'意为'让您收到我们的订单/货品'，而译文'收到我们的订单'将'order'误解为订单单据本身，语义方向偏差，且'because'的因果关系在孤立句子中显得突兀。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'order'应译为'订单（货品）'而非'订单'单据，译文未准确传达'从我们这里获得您所订购之物'的含义，属于误译。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"该句无显著文化习语，译文符合中文表达规范，但'收到订单'在中文语境中易被理解为收到订单文件，跨文化语义指向不够清晰。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现原文'from us'所强调的从卖方处获得货品的语境，孤立看因果关系和指代均不够明确，适配性不足。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001537,
+ "api_key_env_var": "LLM_API_KEY"
+}

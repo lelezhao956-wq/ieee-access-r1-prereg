@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1356",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ffb337ce5caaa957b89ddb9eb514f18cd35bd2bf17d8e1be9a8f533fdbf494cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d3c55fca0715a10cba28628eb8fd3480d685487e8d1582f026a8cae4ee461cad",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:45.594+00:00",
+  "response_received_utc": "2026-11-27T21:57:53.396+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:45.594+00:00",
+  "latency_seconds": 7.802,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:45.594+00:00",
+    "received_utc": "2026-11-27T21:57:53.396+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.802,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘送餐专员’译为‘food service officer’语义偏移：‘officer’隐含行政/职权身份，而原文指代一线配送人员（delivery person/rider/agent），核心语义未准确传递。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文完整覆盖源文疑问结构（How can I...?）和核心动词‘contact’，功能对等性良好，仅宾语称谓存在精度偏差，不影响指令意图识别。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Food service officer' 是典型官僚化/ institutionalized 表达（常见于医院、军队或正式餐饮管理场景），与中文‘送餐专员’所映射的O2O外卖平台语境（如Meituan rider, DoorDash driver）文化认知严重错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在即时外卖服务语境中，用户预期联系的是骑手（rider/driver）或客服专员（delivery support agent），而非具有管理职能的‘officer’；该译法脱离真实使用场景，导致行动指引失效。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816666,
+   "id": "chatcmpl-eaf188db-70e4-9473-aaf1-27e9e85354a6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 668,
+    "total_tokens": 961
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘送餐专员’译为‘food service officer’语义偏移：‘officer’隐含行政/职权身份，而原文指代一线配送人员（delivery person/rider/agent），核心语义未准确传递。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文完整覆盖源文疑问结构（How can I...?）和核心动词‘contact’，功能对等性良好，仅宾语称谓存在精度偏差，不影响指令意图识别。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Food service officer' 是典型官僚化/ institutionalized 表达（常见于医院、军队或正式餐饮管理场景），与中文‘送餐专员’所映射的O2O外卖平台语境（如Meituan rider, DoorDash driver）文化认知严重错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在即时外卖服务语境中，用户预期联系的是骑手（rider/driver）或客服专员（delivery support agent），而非具有管理职能的‘officer’；该译法脱离真实使用场景，导致行动指引失效。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘送餐专员’译为‘food service officer’语义偏移：‘officer’隐含行政/职权身份，而原文指代一线配送人员（delivery person/rider/agent），核心语义未准确传递。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文完整覆盖源文疑问结构（How can I...?）和核心动词‘contact’，功能对等性良好，仅宾语称谓存在精度偏差，不影响指令意图识别。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Food service officer' 是典型官僚化/ institutionalized 表达（常见于医院、军队或正式餐饮管理场景），与中文‘送餐专员’所映射的O2O外卖平台语境（如Meituan rider, DoorDash driver）文化认知严重错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在即时外卖服务语境中，用户预期联系的是骑手（rider/driver）或客服专员（delivery support agent），而非具有管理职能的‘officer’；该译法脱离真实使用场景，导致行动指引失效。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011204,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

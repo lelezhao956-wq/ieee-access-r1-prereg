@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1187",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "990f0b42bb398e2663c7513f77547ec3f1cb64e7c50dcf5235e750aca5399812"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e0fbdbc6a16dd12c457775ae06b9406248e4017fdbde36f9ab4dcffe051b19c9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:14.416+00:00",
+  "response_received_utc": "2026-11-27T21:47:16.542+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:14.416+00:00",
+  "latency_seconds": 2.126,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:14.416+00:00",
+    "received_utc": "2026-11-27T21:47:16.542+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.126,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "dfb44079-4e03-47e6-9d71-61e4177da4bb",
+   "object": "chat.completion",
+   "created": 1795816034,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在语义遗漏，如“谁使用”未译出，“自愿公开”被误译为“voluntariness, publicity”，且“一人一岗”原则的隐含意义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"评估维度基本覆盖，但部分维度（如语义归因中的一词多义处理）未充分体现，整体结构尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"对中文政策习语（如“按需设岗”）进行了直译，但未考虑目标文化背景，部分表达（如“voluntariness, publicity”）可能造成理解困难。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政策文本的专业领域，但术语处理不够准确（如“total quantity control”），且未提供足够背景信息帮助读者理解源文细节。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 254,
+    "total_tokens": 904,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 138
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在语义遗漏，如“谁使用”未译出，“自愿公开”被误译为“voluntariness, publicity”，且“一人一岗”原则的隐含意义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"评估维度基本覆盖，但部分维度（如语义归因中的一词多义处理）未充分体现，整体结构尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"对中文政策习语（如“按需设岗”）进行了直译，但未考虑目标文化背景，部分表达（如“voluntariness, publicity”）可能造成理解困难。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政策文本的专业领域，但术语处理不够准确（如“total quantity control”），且未提供足够背景信息帮助读者理解源文细节。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在语义遗漏，如“谁使用”未译出，“自愿公开”被误译为“voluntariness, publicity”，且“一人一岗”原则的隐含意义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"评估维度基本覆盖，但部分维度（如语义归因中的一词多义处理）未充分体现，整体结构尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"对中文政策习语（如“按需设岗”）进行了直译，但未考虑目标文化背景，部分表达（如“voluntariness, publicity”）可能造成理解困难。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政策文本的专业领域，但术语处理不够准确（如“total quantity control”），且未提供足够背景信息帮助读者理解源文细节。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116424,
+ "api_key_env_var": "LLM_API_KEY"
+}

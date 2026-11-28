@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1626",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c5196f2af9d2c89615d02458545c6814c955190909ba7e2debecd9b6de053381"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c8297a3c159dcdf1c92bac722609d49dd9d316cdb80bf92d980493989c65682e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:46.555+00:00",
+  "response_received_utc": "2026-11-27T21:36:47.999+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:46.555+00:00",
+  "latency_seconds": 1.444,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:46.555+00:00",
+    "received_utc": "2026-11-27T21:36:47.999+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.444,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "899cff5b-b2ce-45ed-8dbe-aa6f48dddb7f",
+   "object": "chat.completion",
+   "created": 1795815406,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“采完绿茶采红茶、黑茶”误译为“after harvesting green tea, black tea and black tea”，丢失了“黑茶”的独立信息且重复黑茶，并将“一年四季”误译为“in the fourth quarter of the year”，造成严重语义偏差。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行语义归因、文化映射和语境锚定的结构化分析，仅输出单一维度且分析简略。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别“黑茶”作为茶类术语的文化专指性，也未对“一年四季”这一文化习语进行恰当转换，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“黑茶”误译，且“直线上升”直译为“rises in a straight line”不符合英语行业表达习惯，语境适配性差。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 247,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 202
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“采完绿茶采红茶、黑茶”误译为“after harvesting green tea, black tea and black tea”，丢失了“黑茶”的独立信息且重复黑茶，并将“一年四季”误译为“in the fourth quarter of the year”，造成严重语义偏差。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行语义归因、文化映射和语境锚定的结构化分析，仅输出单一维度且分析简略。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别“黑茶”作为茶类术语的文化专指性，也未对“一年四季”这一文化习语进行恰当转换，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“黑茶”误译，且“直线上升”直译为“rises in a straight line”不符合英语行业表达习惯，语境适配性差。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“采完绿茶采红茶、黑茶”误译为“after harvesting green tea, black tea and black tea”，丢失了“黑茶”的独立信息且重复黑茶，并将“一年四季”误译为“in the fourth quarter of the year”，造成严重语义偏差。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示要求进行语义归因、文化映射和语境锚定的结构化分析，仅输出单一维度且分析简略。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别“黑茶”作为茶类术语的文化专指性，也未对“一年四季”这一文化习语进行恰当转换，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“黑茶”误译，且“直线上升”直译为“rises in a straight line”不符合英语行业表达习惯，语境适配性差。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00119768,
+ "api_key_env_var": "LLM_API_KEY"
+}

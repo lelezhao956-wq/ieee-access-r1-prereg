@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0297",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0c2cf8abb1522ffc0dad93e564f6899e521b3b88b4ae9b3ba05c36a2ac611fa8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "65e6e67b07a2d55f8cc49cdc76735129ae99ea38308a8e418ca0c7f551deca8d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:48.701+00:00",
+  "response_received_utc": "2026-11-27T22:04:51.806+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:48.701+00:00",
+  "latency_seconds": 3.106,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:48.701+00:00",
+    "received_utc": "2026-11-27T22:04:51.806+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.106,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "69480217-d0cc-4abd-b74d-cb0d353415ac",
+   "object": "chat.completion",
+   "created": 1795817088,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'its online infrastructure'错误地归为'company'（应为Cloudflare）的设施，造成语义归属错误；'I'd be hard-pressed to think of a company that's not at risk'译为'我很难想到一家没有风险的公司'基本达意，但'at risk'译为'没有风险'丢失了'面临风险'的主动含义，且引语中说话人身份关系因归属错误而模糊。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'chief security officer'译为'首席安全官'恰当，'malicious actors'译为'恶意行为者'可接受；但'its'指代错误导致核心语义偏差，属于准确性层面的误译，段落结构虽完整但归属关系混乱削弱了信息传达。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文专业语境，术语和引语格式符合中文新闻/技术报道习惯，无明显文化障碍，但'hard-pressed'的强调语气在中文中略被弱化。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文提供了Cloudflare及其安全官的必要背景，专业领域术语基本到位，但'its'归属错误使读者可能误以为保护网站的是该公司而非Cloudflare，影响语境一致性。\"}, \"overall_score\": 3.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 315,
+    "total_tokens": 905,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 206
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'its online infrastructure'错误地归为'company'（应为Cloudflare）的设施，造成语义归属错误；'I'd be hard-pressed to think of a company that's not at risk'译为'我很难想到一家没有风险的公司'基本达意，但'at risk'译为'没有风险'丢失了'面临风险'的主动含义，且引语中说话人身份关系因归属错误而模糊。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'chief security officer'译为'首席安全官'恰当，'malicious actors'译为'恶意行为者'可接受；但'its'指代错误导致核心语义偏差，属于准确性层面的误译，段落结构虽完整但归属关系混乱削弱了信息传达。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文专业语境，术语和引语格式符合中文新闻/技术报道习惯，无明显文化障碍，但'hard-pressed'的强调语气在中文中略被弱化。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文提供了Cloudflare及其安全官的必要背景，专业领域术语基本到位，但'its'归属错误使读者可能误以为保护网站的是该公司而非Cloudflare，影响语境一致性。\"}, \"overall_score\": 3.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'its online infrastructure'错误地归为'company'（应为Cloudflare）的设施，造成语义归属错误；'I'd be hard-pressed to think of a company that's not at risk'译为'我很难想到一家没有风险的公司'基本达意，但'at risk'译为'没有风险'丢失了'面临风险'的主动含义，且引语中说话人身份关系因归属错误而模糊。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'chief security officer'译为'首席安全官'恰当，'malicious actors'译为'恶意行为者'可接受；但'its'指代错误导致核心语义偏差，属于准确性层面的误译，段落结构虽完整但归属关系混乱削弱了信息传达。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文专业语境，术语和引语格式符合中文新闻/技术报道习惯，无明显文化障碍，但'hard-pressed'的强调语气在中文中略被弱化。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文提供了Cloudflare及其安全官的必要背景，专业领域术语基本到位，但'its'归属错误使读者可能误以为保护网站的是该公司而非Cloudflare，影响语境一致性。\"}, \"overall_score\": 3.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00147368,
+ "api_key_env_var": "LLM_API_KEY"
+}

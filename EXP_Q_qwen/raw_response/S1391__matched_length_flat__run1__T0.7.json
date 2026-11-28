@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1391",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "698f579d5a020713a6aee8f5bef571b6d949dc43cbc553794a6019d1e8f5cf74"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8c5a760cd1d9fa23e0baac51846820eb5be2f5ae57be77a5b2a79e34c4245414",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:41.638+00:00",
+  "response_received_utc": "2026-11-27T21:29:49.688+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:41.638+00:00",
+  "latency_seconds": 8.05,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:41.638+00:00",
+    "received_utc": "2026-11-27T21:29:49.688+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.05,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了‘餐厅声称正在处理’的意思，但‘in process’过于笼统且不自然，未准确对应中文‘在处理中’所隐含的持续性、未完成性和责任归属（如客服常见话术），语义完整性不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实地响应了源文的核心命题（主体+状态），未添加、删减或转移焦点，句式结构与信息层级匹配度较高，仅在动词短语选择上存在优化空间。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘in process’在英语母语语境中极少单独用于描述服务响应状态；更自然的表达应为‘under review’、‘being handled’或‘we’re working on it’，当前译文缺乏对服务沟通场景中英语惯用委婉表达的文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定源文典型的客户服务语境（如投诉跟进、订单延迟等），‘always says’略带讽刺语气虽可感知，但‘it’s in process’脱离具体上下文后显得空洞，缺乏情境支撑力。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814982,
+   "id": "chatcmpl-5cf84765-7e35-9bde-bf81-90965ac1fe02",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 667,
+    "total_tokens": 970
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了‘餐厅声称正在处理’的意思，但‘in process’过于笼统且不自然，未准确对应中文‘在处理中’所隐含的持续性、未完成性和责任归属（如客服常见话术），语义完整性不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实地响应了源文的核心命题（主体+状态），未添加、删减或转移焦点，句式结构与信息层级匹配度较高，仅在动词短语选择上存在优化空间。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘in process’在英语母语语境中极少单独用于描述服务响应状态；更自然的表达应为‘under review’、‘being handled’或‘we’re working on it’，当前译文缺乏对服务沟通场景中英语惯用委婉表达的文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定源文典型的客户服务语境（如投诉跟进、订单延迟等），‘always says’略带讽刺语气虽可感知，但‘it’s in process’脱离具体上下文后显得空洞，缺乏情境支撑力。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了‘餐厅声称正在处理’的意思，但‘in process’过于笼统且不自然，未准确对应中文‘在处理中’所隐含的持续性、未完成性和责任归属（如客服常见话术），语义完整性不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实地响应了源文的核心命题（主体+状态），未添加、删减或转移焦点，句式结构与信息层级匹配度较高，仅在动词短语选择上存在优化空间。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘in process’在英语母语语境中极少单独用于描述服务响应状态；更自然的表达应为‘under review’、‘being handled’或‘we’re working on it’，当前译文缺乏对服务沟通场景中英语惯用委婉表达的文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定源文典型的客户服务语境（如投诉跟进、订单延迟等），‘always says’略带讽刺语气虽可感知，但‘it’s in process’脱离具体上下文后显得空洞，缺乏情境支撑力。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011396,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

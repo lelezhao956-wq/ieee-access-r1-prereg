@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1725",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "94d768033e03112d3399888468d1cfe2c4cac5ea7208e9ab16932e9ceaee5f52"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1a3dfaf7e4664effd61804b76ad352de1dd1d4bab40643621c82538993d28bd0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:31.288+00:00",
+  "response_received_utc": "2026-11-27T22:18:32.762+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:31.288+00:00",
+  "latency_seconds": 1.474,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:31.288+00:00",
+    "received_utc": "2026-11-27T22:18:32.762+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.474,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "253ce510-ad97-40bf-91b9-8e722b17d60e",
+   "object": "chat.completion",
+   "created": 1795817911,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重误译：'小编为大家带来'被错误译为'I bring you'（应表达'we present'），'哪款好'被误译为'which is good?'，丢失'对表'（couple watch set）和'哪款好'的比较含义，整体语义完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未处理源文中的专业术语'机械对表'（mechanical couple watch set），误译为'mechanical pair of watches'，领域知识缺失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'小编为大家带来'是中文媒体常见表达，译文'I bring you'生硬直译，不符合英语表达规范，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配导购类文本的语境，缺乏专业性和可读性，无法帮助目标读者理解源文意图。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 541,
+    "completion_tokens": 241,
+    "total_tokens": 782,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 157
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重误译：'小编为大家带来'被错误译为'I bring you'（应表达'we present'），'哪款好'被误译为'which is good?'，丢失'对表'（couple watch set）和'哪款好'的比较含义，整体语义完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未处理源文中的专业术语'机械对表'（mechanical couple watch set），误译为'mechanical pair of watches'，领域知识缺失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'小编为大家带来'是中文媒体常见表达，译文'I bring you'生硬直译，不符合英语表达规范，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配导购类文本的语境，缺乏专业性和可读性，无法帮助目标读者理解源文意图。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重误译：'小编为大家带来'被错误译为'I bring you'（应表达'we present'），'哪款好'被误译为'which is good?'，丢失'对表'（couple watch set）和'哪款好'的比较含义，整体语义完全扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未处理源文中的专业术语'机械对表'（mechanical couple watch set），误译为'mechanical pair of watches'，领域知识缺失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'小编为大家带来'是中文媒体常见表达，译文'I bring you'生硬直译，不符合英语表达规范，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配导购类文本的语境，缺乏专业性和可读性，无法帮助目标读者理解源文意图。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00112868,
+ "api_key_env_var": "LLM_API_KEY"
+}

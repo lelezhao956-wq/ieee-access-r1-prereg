@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1587",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2804df73456c15ded2b7839cdd8f74114e89347f710f3822c7aeb0372cdef0e1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8dbda990c75084d044b177483a3119ae4f830370449f828b8001b44bd63d98f6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:40.638+00:00",
+  "response_received_utc": "2026-11-27T23:09:42.487+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:40.638+00:00",
+  "latency_seconds": 1.849,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:40.638+00:00",
+    "received_utc": "2026-11-27T23:09:42.487+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.849,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "12e36607-0280-4500-8b65-105d9b380099",
+   "object": "chat.completion",
+   "created": 1795820980,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文内容，但将'面对高利贷'译为'In the face of loan sharks'略有偏差（loan sharks指放高利贷者而非高利贷本身），且'是否有难处'译为'if there were any difficulties'稍显泛化，未完全体现'难处'在语境中的具体含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'高利贷'译法不够准确，'loan sharks'指人而非借贷行为；译文准确度尚可但存在上述语义偏差；错误类型主要为术语误译和轻微语义泛化；段落结构清楚传达了源文意思；语法正确，准确性有瑕疵，整体一致性尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'loan sharks'是英语中对应'放高利贷者'的常见文化习语，但源文'高利贷'更侧重借贷关系本身，译法未完全对应；译文考虑了目标文化背景，但跨文化适应不够精准，表达规范基本符合。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但'高利贷'作为专业/社会术语译法不够精准；语言风格基本适配；前后一致；背景信息足够；但未完全满足术语精确性的语境要求。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 659,
+    "completion_tokens": 349,
+    "total_tokens": 1008,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 531
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文内容，但将'面对高利贷'译为'In the face of loan sharks'略有偏差（loan sharks指放高利贷者而非高利贷本身），且'是否有难处'译为'if there were any difficulties'稍显泛化，未完全体现'难处'在语境中的具体含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'高利贷'译法不够准确，'loan sharks'指人而非借贷行为；译文准确度尚可但存在上述语义偏差；错误类型主要为术语误译和轻微语义泛化；段落结构清楚传达了源文意思；语法正确，准确性有瑕疵，整体一致性尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'loan sharks'是英语中对应'放高利贷者'的常见文化习语，但源文'高利贷'更侧重借贷关系本身，译法未完全对应；译文考虑了目标文化背景，但跨文化适应不够精准，表达规范基本符合。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但'高利贷'作为专业/社会术语译法不够精准；语言风格基本适配；前后一致；背景信息足够；但未完全满足术语精确性的语境要求。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文内容，但将'面对高利贷'译为'In the face of loan sharks'略有偏差（loan sharks指放高利贷者而非高利贷本身），且'是否有难处'译为'if there were any difficulties'稍显泛化，未完全体现'难处'在语境中的具体含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'高利贷'译法不够准确，'loan sharks'指人而非借贷行为；译文准确度尚可但存在上述语义偏差；错误类型主要为术语误译和轻微语义泛化；段落结构清楚传达了源文意思；语法正确，准确性有瑕疵，整体一致性尚可。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'loan sharks'是英语中对应'放高利贷者'的常见文化习语，但源文'高利贷'更侧重借贷关系本身，译法未完全对应；译文考虑了目标文化背景，但跨文化适应不够精准，表达规范基本符合。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般语境，但'高利贷'作为专业/社会术语译法不够精准；语言风格基本适配；前后一致；背景信息足够；但未完全满足术语精确性的语境要求。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00192956,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0205",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ffe60e2697f9449e2b211e27716ef22835bf5930ee8d22765e3ec277ce87b19d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b8ffcacc79300a085c3a3350c9567074369630b421aef3a3bd08915ce712ee6a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:56:51.099+00:00",
+  "response_received_utc": "2026-11-27T22:56:53.205+00:00",
+  "first_request_sent_utc": "2026-11-27T22:56:51.099+00:00",
+  "latency_seconds": 2.106,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:56:51.099+00:00",
+    "received_utc": "2026-11-27T22:56:53.205+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.106,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ded4f49f-fe46-451c-9e86-05d5dcb1937d",
+   "object": "chat.completion",
+   "created": 1795820211,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'which plenty of customers say to be polite'（很多顾客说'你好'是为了礼貌）误解为'很多顾客都说这很有礼貌'（顾客评价说'你好'有礼貌），改变了动作主体和语义关系。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'to be polite'的目的状语被误处理为评价性谓语，且未识别出'which'指代的是'说hello'这一行为而非'你好'本身，导致准确性维度出现明显误译。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'hello'译为'你好'符合目标文化问候语规范，跨文化适应基本恰当，但未体现源文中'说hello只是出于礼貌'的社交语境细微差别。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"日常对话语境基本适配，但译文将顾客作为评价主体而非行为主体，与源文'顾客出于礼貌说你好'的语境不一致，影响读者对原文细节的理解。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 558,
+    "completion_tokens": 256,
+    "total_tokens": 814,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 558
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'which plenty of customers say to be polite'（很多顾客说'你好'是为了礼貌）误解为'很多顾客都说这很有礼貌'（顾客评价说'你好'有礼貌），改变了动作主体和语义关系。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'to be polite'的目的状语被误处理为评价性谓语，且未识别出'which'指代的是'说hello'这一行为而非'你好'本身，导致准确性维度出现明显误译。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'hello'译为'你好'符合目标文化问候语规范，跨文化适应基本恰当，但未体现源文中'说hello只是出于礼貌'的社交语境细微差别。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"日常对话语境基本适配，但译文将顾客作为评价主体而非行为主体，与源文'顾客出于礼貌说你好'的语境不一致，影响读者对原文细节的理解。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'which plenty of customers say to be polite'（很多顾客说'你好'是为了礼貌）误解为'很多顾客都说这很有礼貌'（顾客评价说'你好'有礼貌），改变了动作主体和语义关系。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'to be polite'的目的状语被误处理为评价性谓语，且未识别出'which'指代的是'说hello'这一行为而非'你好'本身，导致准确性维度出现明显误译。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'hello'译为'你好'符合目标文化问候语规范，跨文化适应基本恰当，但未体现源文中'说hello只是出于礼貌'的社交语境细微差别。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"日常对话语境基本适配，但译文将顾客作为评价主体而非行为主体，与源文'顾客出于礼貌说你好'的语境不一致，影响读者对原文细节的理解。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001582,
+ "api_key_env_var": "LLM_API_KEY"
+}

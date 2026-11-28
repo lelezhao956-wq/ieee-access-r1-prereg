@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0397",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "af79d85efe1dd67a209860da01916fb81c60ef0290a3246e0732aa3b18c84a7b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "781d67bdd547b419ef839de8b061d85fcf68dd3217fc7ac00d1281cec877c30c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:33:29.398+00:00",
+  "response_received_utc": "2026-11-27T22:33:38.663+00:00",
+  "first_request_sent_utc": "2026-11-27T22:33:29.398+00:00",
+  "latency_seconds": 9.265,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:33:29.398+00:00",
+    "received_utc": "2026-11-27T22:33:38.663+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.265,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'very nearly three in a row' 错误译为 '已经是连续三次了'，丢失了 'very nearly'（几乎、差一点）的关键语义，属严重语义遗漏；'three in a row' 本指‘连续三次’，但加 'very nearly' 后应为‘差点就连续三次’或‘几乎达成三连’，而非已然实现。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语 'three in a row' 译为‘连续三次’恰当，但未处理程度副词 'very nearly'；语法结构无误，准确性受损源于语义归因失误；段落简洁，但核心情态意义未传递，整体逻辑链条断裂。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文中‘差点就……了’‘几乎……’是自然表达不确定接近性的惯用结构，无需文化补偿；译文虽错误，但若修正为‘差点就连续三次了’则完全符合中文新闻口语习惯与文化表达规范，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"作为媒体气象播报语境，需兼顾准确性与口语化；‘非常接近连续三次’略显书面，而‘差点就连续三次了’更贴合STV天气主持人的即时、略带感叹的语体风格；当前译文过度确定化，削弱了原句的悬念与报道张力。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818810,
+   "id": "chatcmpl-cea17355-b1ed-9d5b-8ddb-f09ae54cd062",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 712,
+    "total_tokens": 1068
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'very nearly three in a row' 错误译为 '已经是连续三次了'，丢失了 'very nearly'（几乎、差一点）的关键语义，属严重语义遗漏；'three in a row' 本指‘连续三次’，但加 'very nearly' 后应为‘差点就连续三次’或‘几乎达成三连’，而非已然实现。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语 'three in a row' 译为‘连续三次’恰当，但未处理程度副词 'very nearly'；语法结构无误，准确性受损源于语义归因失误；段落简洁，但核心情态意义未传递，整体逻辑链条断裂。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文中‘差点就……了’‘几乎……’是自然表达不确定接近性的惯用结构，无需文化补偿；译文虽错误，但若修正为‘差点就连续三次了’则完全符合中文新闻口语习惯与文化表达规范，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"作为媒体气象播报语境，需兼顾准确性与口语化；‘非常接近连续三次’略显书面，而‘差点就连续三次了’更贴合STV天气主持人的即时、略带感叹的语体风格；当前译文过度确定化，削弱了原句的悬念与报道张力。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'very nearly three in a row' 错误译为 '已经是连续三次了'，丢失了 'very nearly'（几乎、差一点）的关键语义，属严重语义遗漏；'three in a row' 本指‘连续三次’，但加 'very nearly' 后应为‘差点就连续三次’或‘几乎达成三连’，而非已然实现。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语 'three in a row' 译为‘连续三次’恰当，但未处理程度副词 'very nearly'；语法结构无误，准确性受损源于语义归因失误；段落简洁，但核心情态意义未传递，整体逻辑链条断裂。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文中‘差点就……了’‘几乎……’是自然表达不确定接近性的惯用结构，无需文化补偿；译文虽错误，但若修正为‘差点就连续三次了’则完全符合中文新闻口语习惯与文化表达规范，无文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"作为媒体气象播报语境，需兼顾准确性与口语化；‘非常接近连续三次’略显书面，而‘差点就连续三次了’更贴合STV天气主持人的即时、略带感叹的语体风格；当前译文过度确定化，削弱了原句的悬念与报道张力。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012816,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

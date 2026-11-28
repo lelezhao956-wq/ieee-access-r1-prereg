@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1562",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b0865f86307b111c2e91300898b92b74669224c6ebd75c6cb75756c876b1d71d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1a60b8c55eb8721116aec281cfffff98ab34b8d4c83eaed1875888111f894157",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:51.947+00:00",
+  "response_received_utc": "2026-11-27T22:10:54.611+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:51.947+00:00",
+  "latency_seconds": 2.664,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:51.947+00:00",
+    "received_utc": "2026-11-27T22:10:54.611+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.664,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "dec640fa-a13f-4077-a857-6101e3601afa",
+   "object": "chat.completion",
+   "created": 1795817452,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的核心语义，但“积极推动作用”译为“positive role”略弱化了“推动”的力度，且“国家医药发展战略”译为“national medicine development strategy”基本达意，但“医药”涵盖medicine/pharmaceutical，此处可能窄化为medicine，存在细微语义损失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如“中医药”译为“traditional Chinese medicine”恰当，“澳门和大湾区”译为“Macao and the Greater Bay Area”准确；但“积极推动作用”与“positive role”存在语义强度差异，且“使命感”译为“sense of mission”可接受，整体传达准确但略有弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文适配目标文化语境，使用国际通用的“traditional Chinese medicine”和“Greater Bay Area”，无需额外文化背景说明，专业领域表达符合英语学术风格。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配专业领域背景，术语处理基本一致，但“medicine development strategy”可能让目标读者联想到医学而非医药产业，略欠精准；整体满足学术语境要求。\"},\n  \"overall_score\": 4.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 291,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 445
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的核心语义，但“积极推动作用”译为“positive role”略弱化了“推动”的力度，且“国家医药发展战略”译为“national medicine development strategy”基本达意，但“医药”涵盖medicine/pharmaceutical，此处可能窄化为medicine，存在细微语义损失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如“中医药”译为“traditional Chinese medicine”恰当，“澳门和大湾区”译为“Macao and the Greater Bay Area”准确；但“积极推动作用”与“positive role”存在语义强度差异，且“使命感”译为“sense of mission”可接受，整体传达准确但略有弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文适配目标文化语境，使用国际通用的“traditional Chinese medicine”和“Greater Bay Area”，无需额外文化背景说明，专业领域表达符合英语学术风格。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配专业领域背景，术语处理基本一致，但“medicine development strategy”可能让目标读者联想到医学而非医药产业，略欠精准；整体满足学术语境要求。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的核心语义，但“积极推动作用”译为“positive role”略弱化了“推动”的力度，且“国家医药发展战略”译为“national medicine development strategy”基本达意，但“医药”涵盖medicine/pharmaceutical，此处可能窄化为medicine，存在细微语义损失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如“中医药”译为“traditional Chinese medicine”恰当，“澳门和大湾区”译为“Macao and the Greater Bay Area”准确；但“积极推动作用”与“positive role”存在语义强度差异，且“使命感”译为“sense of mission”可接受，整体传达准确但略有弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文适配目标文化语境，使用国际通用的“traditional Chinese medicine”和“Greater Bay Area”，无需额外文化背景说明，专业领域表达符合英语学术风格。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配专业领域背景，术语处理基本一致，但“medicine development strategy”可能让目标读者联想到医学而非医药产业，略欠精准；整体满足学术语境要求。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00161156,
+ "api_key_env_var": "LLM_API_KEY"
+}

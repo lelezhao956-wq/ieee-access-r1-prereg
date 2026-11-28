@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1313",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c49bfd394a62e2c1e36d56731b241e93e3a35cb7a309cda6dca7032fbf7bbed3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "656c273a407161b948021190a4b617d35aeec12aa65b54360076a445dc2459ca",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:39.720+00:00",
+  "response_received_utc": "2026-11-27T21:48:41.151+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:39.720+00:00",
+  "latency_seconds": 1.431,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:39.720+00:00",
+    "received_utc": "2026-11-27T21:48:41.151+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.431,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d12af922-1618-41d7-be03-d0b84a8c11c2",
+   "object": "chat.completion",
+   "created": 1795816119,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处误译：'国行'误为'National Bank'，'物廉价美'直译为'price is cheap and beautiful'，且'机器性能的话等使用一段时间后再做评价'被错误条件化翻译，导致语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本识别了需评估的维度，但未明确处理文化映射与语境锚定的关联，且JSON中误加了prompt_routing字段而非要求的维度。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化习语：'国行'（中国国内版本）和'物廉价美'（性价比高）均被字面直译，造成目标文化读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配产品评价语境，'National Bank'和'cheap and beautiful'在目标语言中显得突兀且不专业，缺乏对科技产品评测背景的考虑。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 253,
+    "total_tokens": 865,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 612
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处误译：'国行'误为'National Bank'，'物廉价美'直译为'price is cheap and beautiful'，且'机器性能的话等使用一段时间后再做评价'被错误条件化翻译，导致语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本识别了需评估的维度，但未明确处理文化映射与语境锚定的关联，且JSON中误加了prompt_routing字段而非要求的维度。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化习语：'国行'（中国国内版本）和'物廉价美'（性价比高）均被字面直译，造成目标文化读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配产品评价语境，'National Bank'和'cheap and beautiful'在目标语言中显得突兀且不专业，缺乏对科技产品评测背景的考虑。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处误译：'国行'误为'National Bank'，'物廉价美'直译为'price is cheap and beautiful'，且'机器性能的话等使用一段时间后再做评价'被错误条件化翻译，导致语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本识别了需评估的维度，但未明确处理文化映射与语境锚定的关联，且JSON中误加了prompt_routing字段而非要求的维度。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化习语：'国行'（中国国内版本）和'物廉价美'（性价比高）均被字面直译，造成目标文化读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配产品评价语境，'National Bank'和'cheap and beautiful'在目标语言中显得突兀且不专业，缺乏对科技产品评测背景的考虑。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001624,
+ "api_key_env_var": "LLM_API_KEY"
+}

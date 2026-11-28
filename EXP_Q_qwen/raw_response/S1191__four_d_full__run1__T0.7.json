@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1191",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5d1459a427ab3fddda76ddaa5fcb368949d49c63f28b93f4eb5990a3160ff6d2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5ac82fe176317e9db789e00b214485601fb7d22f14110dc6f0e9a18b7bafbc9e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:25.281+00:00",
+  "response_received_utc": "2026-11-27T22:30:34.693+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:25.281+00:00",
+  "latency_seconds": 9.412,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:25.281+00:00",
+    "received_utc": "2026-11-27T22:30:34.693+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.412,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义重复（'Junior High School Students Enrolled in Junior High School'）、误译（'compresses the proportion' 应为 'reduces the quota' 或 'cuts the percentage'），且遗漏'特长生'（special-talent students）这一核心概念，完全曲解政策对象；'2016年初中入学'被错误拆解为时间状语修饰动词，导致逻辑混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'特长生'未译出，'压缩比例'直译失当；语法结构冗余且产生歧义（重复'Junior High School'），准确性崩塌；段落结构虽保留标题格式但语义失效，整体一致性为负向。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未处理中国基础教育特有的‘特长生招生’制度，该政策对应西方无直接等效概念，需加注或意译（如 'students admitted through special-talent admissions'），但译文零文化适配；'Xinhua Net' 符合国际媒体署名惯例，属合理文化映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离中国教育政策语境，'compresses the proportion' 不符合英文教育政策文本惯用表达（应为 'reduces the quota for special-talent admissions'）；未体现官方新闻标题简洁、准确、具政策导向的风格，专业领域适配度极低。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818626,
+   "id": "chatcmpl-f32e49aa-bc56-98f7-b756-e8a5af38c982",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 727,
+    "total_tokens": 1095
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义重复（'Junior High School Students Enrolled in Junior High School'）、误译（'compresses the proportion' 应为 'reduces the quota' 或 'cuts the percentage'），且遗漏'特长生'（special-talent students）这一核心概念，完全曲解政策对象；'2016年初中入学'被错误拆解为时间状语修饰动词，导致逻辑混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'特长生'未译出，'压缩比例'直译失当；语法结构冗余且产生歧义（重复'Junior High School'），准确性崩塌；段落结构虽保留标题格式但语义失效，整体一致性为负向。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未处理中国基础教育特有的‘特长生招生’制度，该政策对应西方无直接等效概念，需加注或意译（如 'students admitted through special-talent admissions'），但译文零文化适配；'Xinhua Net' 符合国际媒体署名惯例，属合理文化映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离中国教育政策语境，'compresses the proportion' 不符合英文教育政策文本惯用表达（应为 'reduces the quota for special-talent admissions'）；未体现官方新闻标题简洁、准确、具政策导向的风格，专业领域适配度极低。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义重复（'Junior High School Students Enrolled in Junior High School'）、误译（'compresses the proportion' 应为 'reduces the quota' 或 'cuts the percentage'），且遗漏'特长生'（special-talent students）这一核心概念，完全曲解政策对象；'2016年初中入学'被错误拆解为时间状语修饰动词，导致逻辑混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'特长生'未译出，'压缩比例'直译失当；语法结构冗余且产生歧义（重复'Junior High School'），准确性崩塌；段落结构虽保留标题格式但语义失效，整体一致性为负向。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未处理中国基础教育特有的‘特长生招生’制度，该政策对应西方无直接等效概念，需加注或意译（如 'students admitted through special-talent admissions'），但译文零文化适配；'Xinhua Net' 符合国际媒体署名惯例，属合理文化映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离中国教育政策语境，'compresses the proportion' 不符合英文教育政策文本惯用表达（应为 'reduces the quota for special-talent admissions'）；未体现官方新闻标题简洁、准确、具政策导向的风格，专业领域适配度极低。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013176,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

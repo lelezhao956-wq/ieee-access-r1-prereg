@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1032",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e894f7ff6c5b65f255be4550ae8a70586b212b12879ef39645dc970f9fb86ed3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c86f0491a8a2d81a5a56380983840b5e14fe887cb2c3db958da63e64b828f497",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:00.300+00:00",
+  "response_received_utc": "2026-11-27T22:11:01.548+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:00.300+00:00",
+  "latency_seconds": 1.248,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:00.300+00:00",
+    "received_utc": "2026-11-27T22:11:01.548+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.248,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b4da6f98-9d4c-47f8-8b2b-774fe4d1bdfb",
+   "object": "chat.completion",
+   "created": 1795817460,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏和误译，如“重要指示批示精神”简化为“important instructions”，“捍卫”误译为“guarding”，“两个确立”未展开，“思想自觉、政治自觉、行动自觉”译为“consciousness”系列不准确，整体传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“两个确立”“两个维护”译法不当或未充分解释，结构基本对应但语义准确性差，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"政治文化专有术语“两个确立”“两个维护”未作解释性翻译，目标文化读者难以理解，跨文化适应不足。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 190,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 422
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏和误译，如“重要指示批示精神”简化为“important instructions”，“捍卫”误译为“guarding”，“两个确立”未展开，“思想自觉、政治自觉、行动自觉”译为“consciousness”系列不准确，整体传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“两个确立”“两个维护”译法不当或未充分解释，结构基本对应但语义准确性差，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"政治文化专有术语“两个确立”“两个维护”未作解释性翻译，目标文化读者难以理解，跨文化适应不足。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏和误译，如“重要指示批示精神”简化为“important instructions”，“捍卫”误译为“guarding”，“两个确立”未展开，“思想自觉、政治自觉、行动自觉”译为“consciousness”系列不准确，整体传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“两个确立”“两个维护”译法不当或未充分解释，结构基本对应但语义准确性差，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"政治文化专有术语“两个确立”“两个维护”未作解释性翻译，目标文化读者难以理解，跨文化适应不足。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118712,
+ "api_key_env_var": "LLM_API_KEY"
+}

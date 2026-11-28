@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0173",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5161eae59e33cc702a4b1a36979ccc6e6d3ce9da3bd6285bbebc829f213fbfaf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "467bbac19c9c1da17b1c99d1d234c0d445e16eea53866c9a55ce3bddadc498db",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:17.079+00:00",
+  "response_received_utc": "2026-11-27T22:29:25.887+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:17.079+00:00",
+  "latency_seconds": 8.809,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:17.079+00:00",
+    "received_utc": "2026-11-27T22:29:25.887+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.809,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏‘US$100’的货币单位和数值关系，将‘approx. US$100’误译为模糊的‘差不多了’，且语序割裂（‘100美元’孤立断句），导致核心量化信息失真、语义断裂\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Shipping’译为‘航运’虽字面可接受，但在此商务语境中应优先译为‘运费’；‘approx. US$100’未整体处理，拆解为不连贯短句，语法结构错误引发歧义，准确性与一致性全面缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中‘光是……就……’结构可表强调，但‘差不多了’属口语化模糊表达，不符合商务文本对精确金额的规范要求；未适配目标文化中财务表述需明确币种、数值、单位的惯例\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在物流/电商等专业语境中，‘Shipping’固定指‘运费’而非中性‘航运’，且‘US$100’必须保留美元符号与数字连写（如‘约100美元’），译文既违背行业术语规范，也未满足商务沟通对数据精度和格式的刚性要求\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818558,
+   "id": "chatcmpl-6d3aba05-4bf6-9311-b2e5-b7f7b0657d5b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 700,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏‘US$100’的货币单位和数值关系，将‘approx. US$100’误译为模糊的‘差不多了’，且语序割裂（‘100美元’孤立断句），导致核心量化信息失真、语义断裂\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Shipping’译为‘航运’虽字面可接受，但在此商务语境中应优先译为‘运费’；‘approx. US$100’未整体处理，拆解为不连贯短句，语法结构错误引发歧义，准确性与一致性全面缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中‘光是……就……’结构可表强调，但‘差不多了’属口语化模糊表达，不符合商务文本对精确金额的规范要求；未适配目标文化中财务表述需明确币种、数值、单位的惯例\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在物流/电商等专业语境中，‘Shipping’固定指‘运费’而非中性‘航运’，且‘US$100’必须保留美元符号与数字连写（如‘约100美元’），译文既违背行业术语规范，也未满足商务沟通对数据精度和格式的刚性要求\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏‘US$100’的货币单位和数值关系，将‘approx. US$100’误译为模糊的‘差不多了’，且语序割裂（‘100美元’孤立断句），导致核心量化信息失真、语义断裂\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘Shipping’译为‘航运’虽字面可接受，但在此商务语境中应优先译为‘运费’；‘approx. US$100’未整体处理，拆解为不连贯短句，语法结构错误引发歧义，准确性与一致性全面缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中‘光是……就……’结构可表强调，但‘差不多了’属口语化模糊表达，不符合商务文本对精确金额的规范要求；未适配目标文化中财务表述需明确币种、数值、单位的惯例\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在物流/电商等专业语境中，‘Shipping’固定指‘运费’而非中性‘航运’，且‘US$100’必须保留美元符号与数字连写（如‘约100美元’），译文既违背行业术语规范，也未满足商务沟通对数据精度和格式的刚性要求\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1747",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "658234c45cd760b7ae91798f865fdeb2b50001113d869c2faf7564f06f370686"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "458b329462445ad5fe2a7285780c28aa3b01e8b7c18dd04ae2aa5abed6a4ecc2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:09.132+00:00",
+  "response_received_utc": "2026-11-27T22:35:17.787+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:09.132+00:00",
+  "latency_seconds": 8.655,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:09.132+00:00",
+    "received_utc": "2026-11-27T22:35:17.787+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.655,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译‘车轮饼’为‘wheel pie’，严重偏离源文语义；中文‘车轮饼’是方言/口语中对‘煎饼果子’或类似圆形薄饼的戏称，非字面指带轮子的饼，语义完全失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文保留了句法结构（but...is gone）和语气词‘but’，基本完成了表层指令响应，但未识别并路由‘车轮饼’这一需意译的习语性表达，提示理解存在偏差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘车轮饼’承载地域饮食文化隐喻（如北方街头小吃的粗犷形象、圆形/厚实/接地气的联想），译成‘wheel pie’不仅无对应英语文化概念，反而引发荒诞机械意象（如带轮子的甜点），造成文化符号彻底错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在日常对话或小吃摊语境下，‘我的车轮饼不见了’隐含焦急、懊恼或幽默抱怨，而‘my wheel pie is gone’在英语中无法激活任何合理语境联想，听者无法定位其为食物丢失事件，语境锚点完全失效。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818910,
+   "id": "chatcmpl-6ac26cba-2853-9f8b-9bde-06eb535ace95",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 663,
+    "total_tokens": 993
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译‘车轮饼’为‘wheel pie’，严重偏离源文语义；中文‘车轮饼’是方言/口语中对‘煎饼果子’或类似圆形薄饼的戏称，非字面指带轮子的饼，语义完全失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文保留了句法结构（but...is gone）和语气词‘but’，基本完成了表层指令响应，但未识别并路由‘车轮饼’这一需意译的习语性表达，提示理解存在偏差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘车轮饼’承载地域饮食文化隐喻（如北方街头小吃的粗犷形象、圆形/厚实/接地气的联想），译成‘wheel pie’不仅无对应英语文化概念，反而引发荒诞机械意象（如带轮子的甜点），造成文化符号彻底错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在日常对话或小吃摊语境下，‘我的车轮饼不见了’隐含焦急、懊恼或幽默抱怨，而‘my wheel pie is gone’在英语中无法激活任何合理语境联想，听者无法定位其为食物丢失事件，语境锚点完全失效。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译‘车轮饼’为‘wheel pie’，严重偏离源文语义；中文‘车轮饼’是方言/口语中对‘煎饼果子’或类似圆形薄饼的戏称，非字面指带轮子的饼，语义完全失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文保留了句法结构（but...is gone）和语气词‘but’，基本完成了表层指令响应，但未识别并路由‘车轮饼’这一需意译的习语性表达，提示理解存在偏差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘车轮饼’承载地域饮食文化隐喻（如北方街头小吃的粗犷形象、圆形/厚实/接地气的联想），译成‘wheel pie’不仅无对应英语文化概念，反而引发荒诞机械意象（如带轮子的甜点），造成文化符号彻底错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在日常对话或小吃摊语境下，‘我的车轮饼不见了’隐含焦急、懊恼或幽默抱怨，而‘my wheel pie is gone’在英语中无法激活任何合理语境联想，听者无法定位其为食物丢失事件，语境锚点完全失效。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011904,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

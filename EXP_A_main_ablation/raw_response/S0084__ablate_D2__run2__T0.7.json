@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0084",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ee2fe03c1880abe53f3d7c7c2013bead8d47ddb7546f824374bb025f6afc91d5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "14ca24fab42117f71df786e21f6e0f000a00f9220849c6cc2e0fef22ad48d18e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:10.551+00:00",
+  "response_received_utc": "2026-11-27T22:30:12.556+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:10.551+00:00",
+  "latency_seconds": 2.005,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:10.551+00:00",
+    "received_utc": "2026-11-27T22:30:12.556+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.005,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e0634c2b-5513-4397-8672-e127a0ca8fa4",
+   "object": "chat.completion",
+   "created": 1795818610,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在误译：'registering my voice' 应译为“识别我的语音”而非“注册我的语音”；'speech to text' 译为“语音到文本”虽可理解但不够自然；核心信息基本传达但用词不准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务类型判断正确，但未明确处理术语本地化（如“语音转文字”）。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语或冲突，译文符合中文表达规范，但“语音到文本”稍显生硬，更自然表达为“语音转文字”。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"术语适配欠佳：'registering' 在技术语境中应译为“识别”，'speech to text' 宜用“语音转文字”；整体语境理解基本正确但专业度不足。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 240,
+    "total_tokens": 818,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 578
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在误译：'registering my voice' 应译为“识别我的语音”而非“注册我的语音”；'speech to text' 译为“语音到文本”虽可理解但不够自然；核心信息基本传达但用词不准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务类型判断正确，但未明确处理术语本地化（如“语音转文字”）。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语或冲突，译文符合中文表达规范，但“语音到文本”稍显生硬，更自然表达为“语音转文字”。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"术语适配欠佳：'registering' 在技术语境中应译为“识别”，'speech to text' 宜用“语音转文字”；整体语境理解基本正确但专业度不足。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在误译：'registering my voice' 应译为“识别我的语音”而非“注册我的语音”；'speech to text' 译为“语音到文本”虽可理解但不够自然；核心信息基本传达但用词不准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务类型判断正确，但未明确处理术语本地化（如“语音转文字”）。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"无文化习语或冲突，译文符合中文表达规范，但“语音到文本”稍显生硬，更自然表达为“语音转文字”。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"术语适配欠佳：'registering' 在技术语境中应译为“识别”，'speech to text' 宜用“语音转文字”；整体语境理解基本正确但专业度不足。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001538,
+ "api_key_env_var": "LLM_API_KEY"
+}

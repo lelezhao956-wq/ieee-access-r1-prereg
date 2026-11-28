@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1372",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "17a55ba94355df21c0b7b2cc875b1ba19253e30683215ce9bb3ac7a36c954e9c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b56466288e83374b4874e8c61d729440693b6be166a11e9d01e744ded5025b21",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:00.106+00:00",
+  "response_received_utc": "2026-11-27T22:47:01.780+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:00.106+00:00",
+  "latency_seconds": 1.674,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:00.106+00:00",
+    "received_utc": "2026-11-27T22:47:01.780+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.674,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5ab43f09-0a4f-4a21-b674-92d6de87873f",
+   "object": "chat.completion",
+   "created": 1795819620,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传递了主要信息，但括号内数字和描述存在严重语义丢失和误译，如“800个拓展知识1000篇权威美文2000句经典语录”被直译且数字粘连，丢失量词和结构，且“正版书”重复翻译为[genuine book]两次，末尾括号不匹配，语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“美文”译为“beautiful”不够准确，“权威”译法可接受但整体括号内信息处理混乱，未按错误类型清晰区分，结构不清导致语义模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及明显文化习语冲突，但“正版书”译为genuine book符合目标文化表达，整体跨文化适应尚可，但缺乏对中文营销式表达的调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配图书标题的营销语境，括号内数字和描述堆砌且不通顺，专业术语处理生硬，未能提供足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 294,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传递了主要信息，但括号内数字和描述存在严重语义丢失和误译，如“800个拓展知识1000篇权威美文2000句经典语录”被直译且数字粘连，丢失量词和结构，且“正版书”重复翻译为[genuine book]两次，末尾括号不匹配，语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“美文”译为“beautiful”不够准确，“权威”译法可接受但整体括号内信息处理混乱，未按错误类型清晰区分，结构不清导致语义模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及明显文化习语冲突，但“正版书”译为genuine book符合目标文化表达，整体跨文化适应尚可，但缺乏对中文营销式表达的调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配图书标题的营销语境，括号内数字和描述堆砌且不通顺，专业术语处理生硬，未能提供足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传递了主要信息，但括号内数字和描述存在严重语义丢失和误译，如“800个拓展知识1000篇权威美文2000句经典语录”被直译且数字粘连，丢失量词和结构，且“正版书”重复翻译为[genuine book]两次，末尾括号不匹配，语义传达不完整。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“美文”译为“beautiful”不够准确，“权威”译法可接受但整体括号内信息处理混乱，未按错误类型清晰区分，结构不清导致语义模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及明显文化习语冲突，但“正版书”译为genuine book符合目标文化表达，整体跨文化适应尚可，但缺乏对中文营销式表达的调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配图书标题的营销语境，括号内数字和描述堆砌且不通顺，专业术语处理生硬，未能提供足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00136824,
+ "api_key_env_var": "LLM_API_KEY"
+}

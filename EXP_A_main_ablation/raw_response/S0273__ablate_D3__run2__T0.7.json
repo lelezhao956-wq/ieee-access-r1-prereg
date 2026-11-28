@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0273",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "052a51b3880859dff64999fccc5a3c4535be41147a038e94292f4a9eba76bd8f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d9beb68c4ed3eaa6192f60f1a5e08ba662e72790200addadf950fd4ab2599893",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:17.069+00:00",
+  "response_received_utc": "2026-11-27T21:43:18.962+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:17.069+00:00",
+  "latency_seconds": 1.893,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:17.069+00:00",
+    "received_utc": "2026-11-27T21:43:18.962+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.893,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "99096bb9-f1fd-4f45-b8c6-4313e7b87578",
+   "object": "chat.completion",
+   "created": 1795815797,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文'which plenty of customers say to be polite'意为'许多顾客说这句话是为了礼貌'，译文'很多顾客都说这是礼貌的'改变了语义：将'顾客说它以示礼貌'变为'顾客评论这是礼貌的'，且'to be polite'的目的含义丢失，存在语义偏移。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键短语'to be polite'被误处理为判断句'是礼貌的'，而非目的状语'为了礼貌'；译文基本传达'他说你好'但未准确传达顾客说此话的动机，错误类型属语义偏移而非完全误译。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'hello'译为'你好'符合目标文化习惯，本地化处理得当，无文化冲突，但未体现'顾客说你好以示礼貌'这一社交语境细节。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话语境，语言风格自然，但'which'指代'说你好'这一行为的关系从句在译文中被处理为独立评价句，背景信息传递略有不足。\"}, \"overall_score\": 3.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 277,
+    "total_tokens": 827,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 422
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文'which plenty of customers say to be polite'意为'许多顾客说这句话是为了礼貌'，译文'很多顾客都说这是礼貌的'改变了语义：将'顾客说它以示礼貌'变为'顾客评论这是礼貌的'，且'to be polite'的目的含义丢失，存在语义偏移。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键短语'to be polite'被误处理为判断句'是礼貌的'，而非目的状语'为了礼貌'；译文基本传达'他说你好'但未准确传达顾客说此话的动机，错误类型属语义偏移而非完全误译。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'hello'译为'你好'符合目标文化习惯，本地化处理得当，无文化冲突，但未体现'顾客说你好以示礼貌'这一社交语境细节。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话语境，语言风格自然，但'which'指代'说你好'这一行为的关系从句在译文中被处理为独立评价句，背景信息传递略有不足。\"}, \"overall_score\": 3.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文'which plenty of customers say to be polite'意为'许多顾客说这句话是为了礼貌'，译文'很多顾客都说这是礼貌的'改变了语义：将'顾客说它以示礼貌'变为'顾客评论这是礼貌的'，且'to be polite'的目的含义丢失，存在语义偏移。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键短语'to be polite'被误处理为判断句'是礼貌的'，而非目的状语'为了礼貌'；译文基本传达'他说你好'但未准确传达顾客说此话的动机，错误类型属语义偏移而非完全误译。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'hello'译为'你好'符合目标文化习惯，本地化处理得当，无文化冲突，但未体现'顾客说你好以示礼貌'这一社交语境细节。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配日常对话语境，语言风格自然，但'which'指代'说你好'这一行为的关系从句在译文中被处理为独立评价句，背景信息传递略有不足。\"}, \"overall_score\": 3.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00153256,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0667",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a3421ae90f1d7e57a9fd44cf8163e9c7db64e838548a7ea72cd7b4c149a07a83"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "89478d324eb02f90d655452f8869c9ae003def8e430970ce53bbaf5ea4fff99e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:19.048+00:00",
+  "response_received_utc": "2026-11-27T22:32:28.378+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:19.048+00:00",
+  "latency_seconds": 9.331,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:19.048+00:00",
+    "received_utc": "2026-11-27T22:32:28.378+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.33,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘He's given credibility to transphobia’错误理解为主谓宾关系，误译为‘他对跨性别恐惧症具有可信度’，实则源文意为‘他赋予了跨性别恐惧症以可信度/正当性’，主语是施动者，‘credibility’是被赋予的对象，语义归因方向完全颠倒。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出核心成分（he→他，transphobia→跨性别恐惧症），但未能正确解析‘give credibility to X’这一固定搭配的及物性与施受关系，导致动词‘given’的语义角色错配，属中等程度的句法-语义路由偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘transphobia’译为‘跨性别恐惧症’符合中文LGBTQ+领域通用译法，文化概念映射准确；但未体现该短语在社会批判语境中的价值负载（如隐含的道德谴责），弱化了源文的批判锋芒，文化内涵传递不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文典型出现于政治或媒体批评语境，强调某人通过言论/行为助长歧视性观念；译文‘具有可信度’呈现为静态属性描述，彻底剥离了行为动因、社会影响和评价立场，完全脱离原语境的批判性锚点。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818740,
+   "id": "chatcmpl-10e57c50-ae1a-90a9-b5c7-d6402b12fd9f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 667,
+    "total_tokens": 1030
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘He's given credibility to transphobia’错误理解为主谓宾关系，误译为‘他对跨性别恐惧症具有可信度’，实则源文意为‘他赋予了跨性别恐惧症以可信度/正当性’，主语是施动者，‘credibility’是被赋予的对象，语义归因方向完全颠倒。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出核心成分（he→他，transphobia→跨性别恐惧症），但未能正确解析‘give credibility to X’这一固定搭配的及物性与施受关系，导致动词‘given’的语义角色错配，属中等程度的句法-语义路由偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘transphobia’译为‘跨性别恐惧症’符合中文LGBTQ+领域通用译法，文化概念映射准确；但未体现该短语在社会批判语境中的价值负载（如隐含的道德谴责），弱化了源文的批判锋芒，文化内涵传递不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文典型出现于政治或媒体批评语境，强调某人通过言论/行为助长歧视性观念；译文‘具有可信度’呈现为静态属性描述，彻底剥离了行为动因、社会影响和评价立场，完全脱离原语境的批判性锚点。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘He's given credibility to transphobia’错误理解为主谓宾关系，误译为‘他对跨性别恐惧症具有可信度’，实则源文意为‘他赋予了跨性别恐惧症以可信度/正当性’，主语是施动者，‘credibility’是被赋予的对象，语义归因方向完全颠倒。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本识别出核心成分（he→他，transphobia→跨性别恐惧症），但未能正确解析‘give credibility to X’这一固定搭配的及物性与施受关系，导致动词‘given’的语义角色错配，属中等程度的句法-语义路由偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘transphobia’译为‘跨性别恐惧症’符合中文LGBTQ+领域通用译法，文化概念映射准确；但未体现该短语在社会批判语境中的价值负载（如隐含的道德谴责），弱化了源文的批判锋芒，文化内涵传递不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文典型出现于政治或媒体批评语境，强调某人通过言论/行为助长歧视性观念；译文‘具有可信度’呈现为静态属性描述，彻底剥离了行为动因、社会影响和评价立场，完全脱离原语境的批判性锚点。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012596,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

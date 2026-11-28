@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0132",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "be3fd79a8e85356e59b4309c4b62846ea5637661a0cd288bfa329d3d6724e8c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "97f5f61e945e78cec9ab7b33e6c605ef766b4520c74e5a9f1c65ee6d589290c1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:33.259+00:00",
+  "response_received_utc": "2026-11-27T21:32:34.932+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:33.259+00:00",
+  "latency_seconds": 1.673,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:33.259+00:00",
+    "received_utc": "2026-11-27T21:32:34.932+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.673,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "971fcdb8-113c-4ee4-8ad0-5bfc4764657a",
+   "object": "chat.completion",
+   "created": 1795815153,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了核心语义，但遗漏了“and such”的附加信息，且“military dude”译为“职业军人”稍显正式，未完全体现原文口语化语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务要求为结构化评估，输出格式正确，但未在JSON中显式体现“prompt_routing”维度与语义归因的独立结构，略有混淆。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“scouts battalion”译为“童子军营”可能误导为青少年组织，未考虑军事语境下的文化差异，且未对“dude”的口语色彩做文化适应。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在军事语境下基本适配，但“scouts battalion”作为特定术语缺乏背景说明，可能影响目标读者理解。\"},\n  \"overall_score\": 3.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 231,
+    "total_tokens": 801,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 570
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了核心语义，但遗漏了“and such”的附加信息，且“military dude”译为“职业军人”稍显正式，未完全体现原文口语化语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务要求为结构化评估，输出格式正确，但未在JSON中显式体现“prompt_routing”维度与语义归因的独立结构，略有混淆。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“scouts battalion”译为“童子军营”可能误导为青少年组织，未考虑军事语境下的文化差异，且未对“dude”的口语色彩做文化适应。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在军事语境下基本适配，但“scouts battalion”作为特定术语缺乏背景说明，可能影响目标读者理解。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了核心语义，但遗漏了“and such”的附加信息，且“military dude”译为“职业军人”稍显正式，未完全体现原文口语化语气。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务要求为结构化评估，输出格式正确，但未在JSON中显式体现“prompt_routing”维度与语义归因的独立结构，略有混淆。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“scouts battalion”译为“童子军营”可能误导为青少年组织，未考虑军事语境下的文化差异，且未对“dude”的口语色彩做文化适应。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在军事语境下基本适配，但“scouts battalion”作为特定术语缺乏背景说明，可能影响目标读者理解。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001494,
+ "api_key_env_var": "LLM_API_KEY"
+}

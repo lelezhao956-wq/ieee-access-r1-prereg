@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1024",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9e2a36261e484d34ccff75e057af7ad01a34df231cbd692ac115b7d81bfafbbb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c21953b43b6946f92197f90a9284544b260de0f15ef47cf594391d06843a9c69",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:11.987+00:00",
+  "response_received_utc": "2026-11-27T22:20:21.110+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:11.987+00:00",
+  "latency_seconds": 9.122,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:11.987+00:00",
+    "received_utc": "2026-11-27T22:20:21.110+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.122,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（主语‘我’被误译为‘My #NAME #’，且‘打电话跟你们的staff说明了’被错误处理为不完整、无谓语动词的碎片结构‘explained’缺乏宾语和时态，句法断裂导致语义无法成立。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面完全失败：‘My #NAME #’是生硬直译且空格错误；‘explained’孤立无依，未体现‘打电话说明’这一复合动作（call + explain），动词时态、及物性、介词结构全部缺失；准确性为零；整体结构与源文毫无对应。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行任何文化适配；中文‘staff’泛指工作人员，在英语中需依据语境确定是否用‘staff’, ‘team’, ‘representatives’等，但此处连基本可读性都未达到，遑论文化调适；‘#NAME#’占位符未经本地化处理，不符合英文商务通信惯例。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不满足专业通信语境要求：缺少主语一致性（‘I’→‘My #NAME #’）、动词短语完整性（‘called and explained’）、礼貌格式（如‘I have contacted your staff to explain…’）及任务背景所需的清晰责任归属。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818013,
+   "id": "chatcmpl-23e2487a-b9f2-95ba-b249-ec6183592128",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 700,
+    "total_tokens": 1053
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（主语‘我’被误译为‘My #NAME #’，且‘打电话跟你们的staff说明了’被错误处理为不完整、无谓语动词的碎片结构‘explained’缺乏宾语和时态，句法断裂导致语义无法成立。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面完全失败：‘My #NAME #’是生硬直译且空格错误；‘explained’孤立无依，未体现‘打电话说明’这一复合动作（call + explain），动词时态、及物性、介词结构全部缺失；准确性为零；整体结构与源文毫无对应。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行任何文化适配；中文‘staff’泛指工作人员，在英语中需依据语境确定是否用‘staff’, ‘team’, ‘representatives’等，但此处连基本可读性都未达到，遑论文化调适；‘#NAME#’占位符未经本地化处理，不符合英文商务通信惯例。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不满足专业通信语境要求：缺少主语一致性（‘I’→‘My #NAME #’）、动词短语完整性（‘called and explained’）、礼貌格式（如‘I have contacted your staff to explain…’）及任务背景所需的清晰责任归属。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（主语‘我’被误译为‘My #NAME #’，且‘打电话跟你们的staff说明了’被错误处理为不完整、无谓语动词的碎片结构‘explained’缺乏宾语和时态，句法断裂导致语义无法成立。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面完全失败：‘My #NAME #’是生硬直译且空格错误；‘explained’孤立无依，未体现‘打电话说明’这一复合动作（call + explain），动词时态、及物性、介词结构全部缺失；准确性为零；整体结构与源文毫无对应。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行任何文化适配；中文‘staff’泛指工作人员，在英语中需依据语境确定是否用‘staff’, ‘team’, ‘representatives’等，但此处连基本可读性都未达到，遑论文化调适；‘#NAME#’占位符未经本地化处理，不符合英文商务通信惯例。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全不满足专业通信语境要求：缺少主语一致性（‘I’→‘My #NAME #’）、动词短语完整性（‘called and explained’）、礼貌格式（如‘I have contacted your staff to explain…’）及任务背景所需的清晰责任归属。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001266,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

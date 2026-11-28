@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1625",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "42c17e5bbe3cd583365d18cb4dade8c81684eeee7686202ef9a5a47d537df852"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "88989472f42b81b099a2b90e3b923c1fdc9467fad1bda41b493ce1b7a167ee08",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:32.819+00:00",
+  "response_received_utc": "2026-11-27T22:32:35.237+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:32.819+00:00",
+  "latency_seconds": 2.418,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:32.819+00:00",
+    "received_utc": "2026-11-27T22:32:35.237+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.418,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ee7e8d48-8430-4ce6-9c03-228de8a2d4f7",
+   "object": "chat.completion",
+   "created": 1795818753,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如“想考的证书”中的“想考”未体现）、误译（“考其他证书”译为“test for other certifications”不准确，“diving license”应为“diving certification”，“go for the test”指代模糊），且“潜水急救证”译为“diving first aid certificate”可能造成歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未体现“prompt routing”维度，但作为评估维度，译文在语义和语境上基本可理解，然表达不够自然准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将“小红书”直接音译为“Xiaohongshu”，未加解释，目标文化读者可能不理解；整体表达符合英语规范但略显生硬。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了个人叙述的语境，但术语处理不够专业（如“diving license”与“certification”混用），且未提供足够背景信息帮助理解“小红书”等文化要素。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 301,
+    "total_tokens": 925,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 240
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如“想考的证书”中的“想考”未体现）、误译（“考其他证书”译为“test for other certifications”不准确，“diving license”应为“diving certification”，“go for the test”指代模糊），且“潜水急救证”译为“diving first aid certificate”可能造成歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未体现“prompt routing”维度，但作为评估维度，译文在语义和语境上基本可理解，然表达不够自然准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将“小红书”直接音译为“Xiaohongshu”，未加解释，目标文化读者可能不理解；整体表达符合英语规范但略显生硬。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了个人叙述的语境，但术语处理不够专业（如“diving license”与“certification”混用），且未提供足够背景信息帮助理解“小红书”等文化要素。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如“想考的证书”中的“想考”未体现）、误译（“考其他证书”译为“test for other certifications”不准确，“diving license”应为“diving certification”，“go for the test”指代模糊），且“潜水急救证”译为“diving first aid certificate”可能造成歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未体现“prompt routing”维度，但作为评估维度，译文在语义和语境上基本可理解，然表达不够自然准确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将“小红书”直接音译为“Xiaohongshu”，未加解释，目标文化读者可能不理解；整体表达符合英语规范但略显生硬。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了个人叙述的语境，但术语处理不够专业（如“diving license”与“certification”混用），且未提供足够背景信息帮助理解“小红书”等文化要素。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145168,
+ "api_key_env_var": "LLM_API_KEY"
+}

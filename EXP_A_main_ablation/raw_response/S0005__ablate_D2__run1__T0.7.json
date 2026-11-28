@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0005",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2ef2f7217bb8cc205bd02f48b5fbdd4b567fc2af8d40c373d5e35a3e354265a4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "83691d9857c12fcbfdeb9abe7893b56a4982ba3ea72bc28b7b361c7d4225e98e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:30.370+00:00",
+  "response_received_utc": "2026-11-27T22:17:31.795+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:30.370+00:00",
+  "latency_seconds": 1.424,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:30.370+00:00",
+    "received_utc": "2026-11-27T22:17:31.795+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.424,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b728f43d-30b2-4e1f-98da-c53ad4863df0",
+   "object": "chat.completion",
+   "created": 1795817850,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在关键误译和语义遗漏，如“reduced”误译为“减少了”而非“降价”，“article”误译为“文章”而非“商品”，且“这很可能不会是文章的价格”结构生硬造成歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但译文基本对应了源文的请求意图，即无法确认价格。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文无显著文化习语，译文基本直译，但“冬季销售”和“文章”的译法不符合中文商业语境表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译错误（article→文章），且句子结构不符合中文表达习惯，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 212,
+    "total_tokens": 814,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 602
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在关键误译和语义遗漏，如“reduced”误译为“减少了”而非“降价”，“article”误译为“文章”而非“商品”，且“这很可能不会是文章的价格”结构生硬造成歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但译文基本对应了源文的请求意图，即无法确认价格。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文无显著文化习语，译文基本直译，但“冬季销售”和“文章”的译法不符合中文商业语境表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译错误（article→文章），且句子结构不符合中文表达习惯，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在关键误译和语义遗漏，如“reduced”误译为“减少了”而非“降价”，“article”误译为“文章”而非“商品”，且“这很可能不会是文章的价格”结构生硬造成歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但译文基本对应了源文的请求意图，即无法确认价格。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文无显著文化习语，译文基本直译，但“冬季销售”和“文章”的译法不符合中文商业语境表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译错误（article→文章），且句子结构不符合中文表达习惯，背景信息传达不足。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0635",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8ae17a88aa366d7c90c4f5a2ca3eea73bc03acd6b73069e40f7ef5642a6eba8a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f63423c091763adcbc45a991b17422bcf38d9e85b6d56b86dfb1e9c97429ff0a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:56.379+00:00",
+  "response_received_utc": "2026-11-27T22:36:07.225+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:56.379+00:00",
+  "latency_seconds": 10.846,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:56.379+00:00",
+    "received_utc": "2026-11-27T22:36:07.225+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.846,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘was taken by the rider as he goes’存在严重误译：‘taken’在此语境中应为‘received/accepted（接收命令）’而非字面‘接受’；‘as he goes’是进行时态的动态描述，译作‘在去的时候’生硬且丢失了动作同步性（即‘边行进边接令’），且未体现命令下达与执行的即时性关联。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘order’译为‘命令’尚可，但‘was taken’处理为‘接受了’属典型被动语态误译（英语被动强调动作承受，中文需依语境转化为主动或中性表达）；‘as he goes’未识别为现在分词表伴随状态，误作时间状语；语法结构导致语义重心偏移，整体未传达源文‘指令随行即达’的战术语义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无显著文化习语，但‘rider’在军事/历史语境中常特指信使骑手（如美国西部邮递骑手或古代传令兵），译为泛称‘骑手’弱化了职业身份与任务紧迫性；中文未采用‘信使’‘传令兵’等更契合源文化功能的对应词，属文化映射不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配军事、历史或物流等可能的任务背景——‘order’在指挥链中多指‘作战指令’或‘调度单’，‘rider’暗示高时效性传递场景，而‘接受了命令’平淡中性，缺乏领域应有的权威性、即时性与动作连贯性，不符合专业语境要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818957,
+   "id": "chatcmpl-41623b1e-bd8c-98ba-8fc7-7e2795dd3380",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 433,
+    "prompt_tokens": 700,
+    "total_tokens": 1133
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘was taken by the rider as he goes’存在严重误译：‘taken’在此语境中应为‘received/accepted（接收命令）’而非字面‘接受’；‘as he goes’是进行时态的动态描述，译作‘在去的时候’生硬且丢失了动作同步性（即‘边行进边接令’），且未体现命令下达与执行的即时性关联。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘order’译为‘命令’尚可，但‘was taken’处理为‘接受了’属典型被动语态误译（英语被动强调动作承受，中文需依语境转化为主动或中性表达）；‘as he goes’未识别为现在分词表伴随状态，误作时间状语；语法结构导致语义重心偏移，整体未传达源文‘指令随行即达’的战术语义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无显著文化习语，但‘rider’在军事/历史语境中常特指信使骑手（如美国西部邮递骑手或古代传令兵），译为泛称‘骑手’弱化了职业身份与任务紧迫性；中文未采用‘信使’‘传令兵’等更契合源文化功能的对应词，属文化映射不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配军事、历史或物流等可能的任务背景——‘order’在指挥链中多指‘作战指令’或‘调度单’，‘rider’暗示高时效性传递场景，而‘接受了命令’平淡中性，缺乏领域应有的权威性、即时性与动作连贯性，不符合专业语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"‘was taken by the rider as he goes’存在严重误译：‘taken’在此语境中应为‘received/accepted（接收命令）’而非字面‘接受’；‘as he goes’是进行时态的动态描述，译作‘在去的时候’生硬且丢失了动作同步性（即‘边行进边接令’），且未体现命令下达与执行的即时性关联。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘order’译为‘命令’尚可，但‘was taken’处理为‘接受了’属典型被动语态误译（英语被动强调动作承受，中文需依语境转化为主动或中性表达）；‘as he goes’未识别为现在分词表伴随状态，误作时间状语；语法结构导致语义重心偏移，整体未传达源文‘指令随行即达’的战术语义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无显著文化习语，但‘rider’在军事/历史语境中常特指信使骑手（如美国西部邮递骑手或古代传令兵），译为泛称‘骑手’弱化了职业身份与任务紧迫性；中文未采用‘信使’‘传令兵’等更契合源文化功能的对应词，属文化映射不充分。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配军事、历史或物流等可能的任务背景——‘order’在指挥链中多指‘作战指令’或‘调度单’，‘rider’暗示高时效性传递场景，而‘接受了命令’平淡中性，缺乏领域应有的权威性、即时性与动作连贯性，不符合专业语境要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001426,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

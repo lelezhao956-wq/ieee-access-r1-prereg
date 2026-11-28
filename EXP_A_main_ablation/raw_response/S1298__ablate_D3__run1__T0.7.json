@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1298",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c64b66a07776f9b0c6c3141718fbf94176de7c9dc4954888ac198a8216633606"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d01f89a95d623fe24828921eb8a00393ddc17f4b44005af402c73b0950a1d20",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:25.107+00:00",
+  "response_received_utc": "2026-11-27T22:37:26.801+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:25.107+00:00",
+  "latency_seconds": 1.694,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:25.107+00:00",
+    "received_utc": "2026-11-27T22:37:26.801+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.694,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "10719135-50bd-4a97-aebe-f2544bff378b",
+   "object": "chat.completion",
+   "created": 1795819045,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文语义，但'补送来的东西'译为'Everything he sent'丢失了'补送'（补发/额外发送）的语义成分，且'肯定都凉了'的强调语气'肯定'未明确体现。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'立即取消'译为'Cancel immediately'恰当，整体含义准确，主要问题在于'补送'一词的语义丢失和语气强调的弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标语言风格，'凉了'译为'cold'在字面意义上正确，但中文口语中'凉了'隐含'错过时机/失效'的引申义未在译文中体现，不过在此语境下字面理解也合理。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，'#PRS_ORG#'占位符保留完整，专业术语处理得当，但'补送'的语境细节未充分传达，可能影响读者对事件完整性的理解。\"},\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 277,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文语义，但'补送来的东西'译为'Everything he sent'丢失了'补送'（补发/额外发送）的语义成分，且'肯定都凉了'的强调语气'肯定'未明确体现。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'立即取消'译为'Cancel immediately'恰当，整体含义准确，主要问题在于'补送'一词的语义丢失和语气强调的弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标语言风格，'凉了'译为'cold'在字面意义上正确，但中文口语中'凉了'隐含'错过时机/失效'的引申义未在译文中体现，不过在此语境下字面理解也合理。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，'#PRS_ORG#'占位符保留完整，专业术语处理得当，但'补送'的语境细节未充分传达，可能影响读者对事件完整性的理解。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文语义，但'补送来的东西'译为'Everything he sent'丢失了'补送'（补发/额外发送）的语义成分，且'肯定都凉了'的强调语气'肯定'未明确体现。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'立即取消'译为'Cancel immediately'恰当，整体含义准确，主要问题在于'补送'一词的语义丢失和语气强调的弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标语言风格，'凉了'译为'cold'在字面意义上正确，但中文口语中'凉了'隐含'错过时机/失效'的引申义未在译文中体现，不过在此语境下字面理解也合理。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，'#PRS_ORG#'占位符保留完整，专业术语处理得当，但'补送'的语境细节未充分传达，可能影响读者对事件完整性的理解。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00128768,
+ "api_key_env_var": "LLM_API_KEY"
+}

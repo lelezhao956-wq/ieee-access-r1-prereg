@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1673",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d0e98352b6d33fd80dc4ae20e259d1651fde502010fb5a482db8ca745f57daa1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "071dedf4187a5c6f208228dc9be4f5e045273851c738403ad8b98583b352ae1a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:59.944+00:00",
+  "response_received_utc": "2026-11-27T21:59:09.257+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:59.944+00:00",
+  "latency_seconds": 9.313,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:59.944+00:00",
+    "received_utc": "2026-11-27T21:59:09.257+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.313,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心语义：'碟飞系列'被直译为'Flying series'（正确应为'De Ville'），'情侣一对表'错误拆解为'couple a pair of watches'（冗余且语法错误），未体现'男表+女表配套销售'的逻辑关系，型号分隔符'/'被保留但上下文未说明其含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循电商产品标题的常规结构（品牌-系列-材质-机芯-性别-用途-型号），词序混乱（如'steel belt automatic mechanical male watch'不符合英语修饰顺序），关键属性层级缺失（未区分主产品与配套产品）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留了'OMEGA'品牌大写和瑞士产地信息，但'碟飞'作为De Ville系列在中国市场的专有译名被完全忽略，导致文化专有名词失真；'情侣表'的跨文化概念未转化为英语惯用表达（如'his-and-hers set'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商搜索场景：未采用目标市场（英语用户）常用的关键词组合（如'men's and women's matching watch set'），型号格式未适配国际惯例（应空格或连字符分隔），'automatic mechanical'与'quartz'并列造成技术矛盾感。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816740,
+   "id": "chatcmpl-d21437f7-af30-9e6b-b21b-1ba8e65d2186",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 767,
+    "total_tokens": 1125
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心语义：'碟飞系列'被直译为'Flying series'（正确应为'De Ville'），'情侣一对表'错误拆解为'couple a pair of watches'（冗余且语法错误），未体现'男表+女表配套销售'的逻辑关系，型号分隔符'/'被保留但上下文未说明其含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循电商产品标题的常规结构（品牌-系列-材质-机芯-性别-用途-型号），词序混乱（如'steel belt automatic mechanical male watch'不符合英语修饰顺序），关键属性层级缺失（未区分主产品与配套产品）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留了'OMEGA'品牌大写和瑞士产地信息，但'碟飞'作为De Ville系列在中国市场的专有译名被完全忽略，导致文化专有名词失真；'情侣表'的跨文化概念未转化为英语惯用表达（如'his-and-hers set'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商搜索场景：未采用目标市场（英语用户）常用的关键词组合（如'men's and women's matching watch set'），型号格式未适配国际惯例（应空格或连字符分隔），'automatic mechanical'与'quartz'并列造成技术矛盾感。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心语义：'碟飞系列'被直译为'Flying series'（正确应为'De Ville'），'情侣一对表'错误拆解为'couple a pair of watches'（冗余且语法错误），未体现'男表+女表配套销售'的逻辑关系，型号分隔符'/'被保留但上下文未说明其含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循电商产品标题的常规结构（品牌-系列-材质-机芯-性别-用途-型号），词序混乱（如'steel belt automatic mechanical male watch'不符合英语修饰顺序），关键属性层级缺失（未区分主产品与配套产品）。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留了'OMEGA'品牌大写和瑞士产地信息，但'碟飞'作为De Ville系列在中国市场的专有译名被完全忽略，导致文化专有名词失真；'情侣表'的跨文化概念未转化为英语惯用表达（如'his-and-hers set'）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商搜索场景：未采用目标市场（英语用户）常用的关键词组合（如'men's and women's matching watch set'），型号格式未适配国际惯例（应空格或连字符分隔），'automatic mechanical'与'quartz'并列造成技术矛盾感。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013296,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0356",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c18baf4a56768b56ce93b5ae1a2f33bcc22d5d18fe06586c2cad5b86f870af2d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e86538a13c94d92b97ddf7fcd635ef3a0de2b4683e2357e7fa0342d7525571a7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:42.839+00:00",
+  "response_received_utc": "2026-11-27T21:34:45.692+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:42.839+00:00",
+  "latency_seconds": 2.854,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:42.839+00:00",
+    "received_utc": "2026-11-27T21:34:45.692+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.854,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "adf5fbea-141c-4f3f-8e27-e1b5a14e2879",
+   "object": "chat.completion",
+   "created": 1795815282,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义弱化：'warned against unnecessary travel' 译为'警告不必要的旅行'，中文表达生硬且未明确传达'警告不要进行不必要的旅行'的劝诫含义；'Much of western Serbia'译为'塞尔维亚西部大部分地区'基本准确，但'没有电'较'without electricity'略显口语化，整体无明显信息遗漏或严重误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'conserve power'译为'节约用电'恰当，'authorities'译为'当局'符合新闻语体；但'警告不必要的旅行'语法结构造成语义歧义（可理解为'警告旅行本身'而非'警告不要旅行'），未达到准确传达源文含义的要求。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文新闻语体，'当局''呼吁''节约用电'等表达符合本地语言风格，未涉及复杂文化要素，前后一致。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配新闻任务背景，术语处理基本符合领域要求，但'警告不必要的旅行'在专业新闻语境中表达不够规范，建议改为'警告民众避免不必要出行'以提升语境适配度。\"}, \"overall_score\": 3.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 312,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 436
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义弱化：'warned against unnecessary travel' 译为'警告不必要的旅行'，中文表达生硬且未明确传达'警告不要进行不必要的旅行'的劝诫含义；'Much of western Serbia'译为'塞尔维亚西部大部分地区'基本准确，但'没有电'较'without electricity'略显口语化，整体无明显信息遗漏或严重误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'conserve power'译为'节约用电'恰当，'authorities'译为'当局'符合新闻语体；但'警告不必要的旅行'语法结构造成语义歧义（可理解为'警告旅行本身'而非'警告不要旅行'），未达到准确传达源文含义的要求。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文新闻语体，'当局''呼吁''节约用电'等表达符合本地语言风格，未涉及复杂文化要素，前后一致。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配新闻任务背景，术语处理基本符合领域要求，但'警告不必要的旅行'在专业新闻语境中表达不够规范，建议改为'警告民众避免不必要出行'以提升语境适配度。\"}, \"overall_score\": 3.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义弱化：'warned against unnecessary travel' 译为'警告不必要的旅行'，中文表达生硬且未明确传达'警告不要进行不必要的旅行'的劝诫含义；'Much of western Serbia'译为'塞尔维亚西部大部分地区'基本准确，但'没有电'较'without electricity'略显口语化，整体无明显信息遗漏或严重误译。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'conserve power'译为'节约用电'恰当，'authorities'译为'当局'符合新闻语体；但'警告不必要的旅行'语法结构造成语义歧义（可理解为'警告旅行本身'而非'警告不要旅行'），未达到准确传达源文含义的要求。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配中文新闻语体，'当局''呼吁''节约用电'等表达符合本地语言风格，未涉及复杂文化要素，前后一致。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配新闻任务背景，术语处理基本符合领域要求，但'警告不必要的旅行'在专业新闻语境中表达不够规范，建议改为'警告民众避免不必要出行'以提升语境适配度。\"}, \"overall_score\": 3.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168656,
+ "api_key_env_var": "LLM_API_KEY"
+}

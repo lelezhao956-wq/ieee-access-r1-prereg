@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1083",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b1cafabe7721e3e33e387d1e532e5e65550620461671c406fd7a912c59464030"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dc865af1bb72ff7a880aa4c0dba0445d2ec2a82a435e41cc48db37a20b1ed3d1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:19.444+00:00",
+  "response_received_utc": "2026-11-27T21:47:28.908+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:19.444+00:00",
+  "latency_seconds": 9.464,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:19.444+00:00",
+    "received_utc": "2026-11-27T21:47:28.908+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.464,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的责备语气和核心语义（无法送达+抱怨未早告知），但'You can't send it'过度字面化，隐含主语模糊（‘你’是否真有发送能力？），且‘tell it sooner’搭配生硬，英语中更自然说‘tell me sooner’或‘say so earlier’，语义精准度不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并映射了源文的两个核心命题（能力缺失与时间责备），句式结构对应清晰（主谓+why问句），未添加或遗漏关键信息，提示意图路由基本完整。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文原句是典型口语化、情绪化抱怨，含隐含关系（如熟人/服务场景中的期待落差），而英语译文‘why not tell it sooner?’不符合母语者自然表达习惯，缺乏语用适切性（如应使用‘Why didn’t you say so sooner?’或‘Why wasn’t this mentioned earlier?’），文化语用惯例映射严重失当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定具体语境（如快递、外卖或文件传递等常见场景），导致‘send it’指代空泛；且未体现中文原句隐含的失望/急躁语境特征，语境特异性弱，仅实现基础层面的情境可解性。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816040,
+   "id": "chatcmpl-743321ac-58a5-9d0e-ab3b-e05b37fe3a6e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 367,
+    "prompt_tokens": 671,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的责备语气和核心语义（无法送达+抱怨未早告知），但'You can't send it'过度字面化，隐含主语模糊（‘你’是否真有发送能力？），且‘tell it sooner’搭配生硬，英语中更自然说‘tell me sooner’或‘say so earlier’，语义精准度不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并映射了源文的两个核心命题（能力缺失与时间责备），句式结构对应清晰（主谓+why问句），未添加或遗漏关键信息，提示意图路由基本完整。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文原句是典型口语化、情绪化抱怨，含隐含关系（如熟人/服务场景中的期待落差），而英语译文‘why not tell it sooner?’不符合母语者自然表达习惯，缺乏语用适切性（如应使用‘Why didn’t you say so sooner?’或‘Why wasn’t this mentioned earlier?’），文化语用惯例映射严重失当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定具体语境（如快递、外卖或文件传递等常见场景），导致‘send it’指代空泛；且未体现中文原句隐含的失望/急躁语境特征，语境特异性弱，仅实现基础层面的情境可解性。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的责备语气和核心语义（无法送达+抱怨未早告知），但'You can't send it'过度字面化，隐含主语模糊（‘你’是否真有发送能力？），且‘tell it sooner’搭配生硬，英语中更自然说‘tell me sooner’或‘say so earlier’，语义精准度不足。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并映射了源文的两个核心命题（能力缺失与时间责备），句式结构对应清晰（主谓+why问句），未添加或遗漏关键信息，提示意图路由基本完整。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文原句是典型口语化、情绪化抱怨，含隐含关系（如熟人/服务场景中的期待落差），而英语译文‘why not tell it sooner?’不符合母语者自然表达习惯，缺乏语用适切性（如应使用‘Why didn’t you say so sooner?’或‘Why wasn’t this mentioned earlier?’），文化语用惯例映射严重失当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定具体语境（如快递、外卖或文件传递等常见场景），导致‘send it’指代空泛；且未体现中文原句隐含的失望/急躁语境特征，语境特异性弱，仅实现基础层面的情境可解性。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012708,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

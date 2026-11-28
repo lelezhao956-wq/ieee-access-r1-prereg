@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1657",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a14f93e3394812be30ff5970096aa4cd012a55187154620dadcc46d5e7540212"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d6ca070aa6585cf4aeaaf941ed26d328577d0ec3ebb6f1955e91d59a9cdf961c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:32.808+00:00",
+  "response_received_utc": "2026-11-27T21:47:34.628+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:32.808+00:00",
+  "latency_seconds": 1.82,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:32.808+00:00",
+    "received_utc": "2026-11-27T21:47:34.628+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.82,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "94c7ff40-fe8b-499d-9bdb-fc63a6aafab0",
+   "object": "chat.completion",
+   "created": 1795816052,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译（卫生巾→toilet towel，卫生棉条→sanitary cotton pad），语义结构混乱（'starting within a few days until the end of 24 hours of bleeding'难以理解），'防止流到衣服椅子上'中'衣服'丢失，且'chairs'单复数不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'卫生巾'和'卫生棉条'译法不恰当，译文语法结构造成语义歧义，'防止流到衣服椅子上'的'衣服'丢失，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化的语言风格，'toilet towel'在英语中易误解为毛巾，'sanitary cotton pad'非标准表达，缺乏对月经产品术语的本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域（女性卫生）术语使用不当，语法错误影响理解，未提供足够背景信息，整体不适合专业语境。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 267,
+    "total_tokens": 863,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 468
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译（卫生巾→toilet towel，卫生棉条→sanitary cotton pad），语义结构混乱（'starting within a few days until the end of 24 hours of bleeding'难以理解），'防止流到衣服椅子上'中'衣服'丢失，且'chairs'单复数不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'卫生巾'和'卫生棉条'译法不恰当，译文语法结构造成语义歧义，'防止流到衣服椅子上'的'衣服'丢失，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化的语言风格，'toilet towel'在英语中易误解为毛巾，'sanitary cotton pad'非标准表达，缺乏对月经产品术语的本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域（女性卫生）术语使用不当，语法错误影响理解，未提供足够背景信息，整体不适合专业语境。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译（卫生巾→toilet towel，卫生棉条→sanitary cotton pad），语义结构混乱（'starting within a few days until the end of 24 hours of bleeding'难以理解），'防止流到衣服椅子上'中'衣服'丢失，且'chairs'单复数不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'卫生巾'和'卫生棉条'译法不恰当，译文语法结构造成语义歧义，'防止流到衣服椅子上'的'衣服'丢失，整体准确性差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未适配目标文化的语言风格，'toilet towel'在英语中易误解为毛巾，'sanitary cotton pad'非标准表达，缺乏对月经产品术语的本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域（女性卫生）术语使用不当，语法错误影响理解，未提供足够背景信息，整体不适合专业语境。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00153856,
+ "api_key_env_var": "LLM_API_KEY"
+}

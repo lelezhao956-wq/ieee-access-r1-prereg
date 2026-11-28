@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1185",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "168d1debbae30b27cfd70862651cc09aec187ff266bdf4726f3b77d95b9e4a45"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "156a32dbdefbb885419707c3d1959a56a30b9c3cc35ef15570bab9981698b1ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:09.206+00:00",
+  "response_received_utc": "2026-11-27T22:37:25.253+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:09.206+00:00",
+  "latency_seconds": 16.047,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:09.206+00:00",
+    "received_utc": "2026-11-27T22:37:25.253+00:00",
+    "http_status": 200,
+    "latency_seconds": 16.047,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'足够没名气'被直译为'not famous enough'，实则意指'因知名度低而性价比高'；'不香吗？'直译为'is not fragrant?'完全失义，应译为 rhetorical 'isn't that a great deal?'；'500、600'和'200块'未标注货币单位（CNY），且'千元拍'译为'a thousand yuan racket'生硬，应为'¥1,000 racket'或'high-end racket worth ¥1,000'；'拥有...享受'结构误译，'enjoyment'无法准确传达'获得同等使用体验'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'二手好一点的球拍'译为'better used racket'勉强可接受，但'prince、或者邓禄普的'中'或者'处理为'or'正确，却遗漏并列逻辑衔接；语法层面多处错误：'a similar price, buy...'缺主语/连词，导致非谓语滥用；'new rackets 500, 600 is very good'主谓不一致、数词无单位、标点混乱；段落结构松散，未还原原文因果+反问递进逻辑；语法错误直接损害准确性，反馈未分阶段体现。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'不香吗？'是中文网络流行反问修辞（≈'难道不划算/不诱人吗？'），直译'is not fragrant?'构成严重文化误读，暴露对目标语（英语）缺乏语用意识；'prince'未大写为'Prince'（品牌名），'邓禄普'译作'Dunlop'虽为通用译名，但未加注说明其为英国品牌（中国消费者熟知其日资背景），未适配英语读者对品牌认知差异；整体未做跨文化调适，将中式促销话术未经转化直输，违反英语消费文案简洁、理性、具象的规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配体育用品消费语境：专业球拍领域强调型号、科技、击球感等，译文仅谈价格与品牌，缺失'好球拍'所隐含的性能维度（如平衡点、甜区、碳纤维等级）；未按英语市场习惯补充必要背景（如Dunlop在日本市场的主流地位、Prince在美网的历史关联）；语言风格偏口语但用词不地道（如'fragrant'），既不符专业导购文本，也不符社交媒体种草语境；未提供任何背景信息帮助英语读者理解'200元买千元体验'在中国二手机械/运动器材市场的合理性。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795819030,
+   "id": "chatcmpl-3a3bf239-6ce8-92f6-a799-e2bab6bc5c2a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 668,
+    "prompt_tokens": 821,
+    "total_tokens": 1489
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'足够没名气'被直译为'not famous enough'，实则意指'因知名度低而性价比高'；'不香吗？'直译为'is not fragrant?'完全失义，应译为 rhetorical 'isn't that a great deal?'；'500、600'和'200块'未标注货币单位（CNY），且'千元拍'译为'a thousand yuan racket'生硬，应为'¥1,000 racket'或'high-end racket worth ¥1,000'；'拥有...享受'结构误译，'enjoyment'无法准确传达'获得同等使用体验'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'二手好一点的球拍'译为'better used racket'勉强可接受，但'prince、或者邓禄普的'中'或者'处理为'or'正确，却遗漏并列逻辑衔接；语法层面多处错误：'a similar price, buy...'缺主语/连词，导致非谓语滥用；'new rackets 500, 600 is very good'主谓不一致、数词无单位、标点混乱；段落结构松散，未还原原文因果+反问递进逻辑；语法错误直接损害准确性，反馈未分阶段体现。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'不香吗？'是中文网络流行反问修辞（≈'难道不划算/不诱人吗？'），直译'is not fragrant?'构成严重文化误读，暴露对目标语（英语）缺乏语用意识；'prince'未大写为'Prince'（品牌名），'邓禄普'译作'Dunlop'虽为通用译名，但未加注说明其为英国品牌（中国消费者熟知其日资背景），未适配英语读者对品牌认知差异；整体未做跨文化调适，将中式促销话术未经转化直输，违反英语消费文案简洁、理性、具象的规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配体育用品消费语境：专业球拍领域强调型号、科技、击球感等，译文仅谈价格与品牌，缺失'好球拍'所隐含的性能维度（如平衡点、甜区、碳纤维等级）；未按英语市场习惯补充必要背景（如Dunlop在日本市场的主流地位、Prince在美网的历史关联）；语言风格偏口语但用词不地道（如'fragrant'），既不符专业导购文本，也不符社交媒体种草语境；未提供任何背景信息帮助英语读者理解'200元买千元体验'在中国二手机械/运动器材市场的合理性。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'足够没名气'被直译为'not famous enough'，实则意指'因知名度低而性价比高'；'不香吗？'直译为'is not fragrant?'完全失义，应译为 rhetorical 'isn't that a great deal?'；'500、600'和'200块'未标注货币单位（CNY），且'千元拍'译为'a thousand yuan racket'生硬，应为'¥1,000 racket'或'high-end racket worth ¥1,000'；'拥有...享受'结构误译，'enjoyment'无法准确传达'获得同等使用体验'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'二手好一点的球拍'译为'better used racket'勉强可接受，但'prince、或者邓禄普的'中'或者'处理为'or'正确，却遗漏并列逻辑衔接；语法层面多处错误：'a similar price, buy...'缺主语/连词，导致非谓语滥用；'new rackets 500, 600 is very good'主谓不一致、数词无单位、标点混乱；段落结构松散，未还原原文因果+反问递进逻辑；语法错误直接损害准确性，反馈未分阶段体现。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'不香吗？'是中文网络流行反问修辞（≈'难道不划算/不诱人吗？'），直译'is not fragrant?'构成严重文化误读，暴露对目标语（英语）缺乏语用意识；'prince'未大写为'Prince'（品牌名），'邓禄普'译作'Dunlop'虽为通用译名，但未加注说明其为英国品牌（中国消费者熟知其日资背景），未适配英语读者对品牌认知差异；整体未做跨文化调适，将中式促销话术未经转化直输，违反英语消费文案简洁、理性、具象的规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配体育用品消费语境：专业球拍领域强调型号、科技、击球感等，译文仅谈价格与品牌，缺失'好球拍'所隐含的性能维度（如平衡点、甜区、碳纤维等级）；未按英语市场习惯补充必要背景（如Dunlop在日本市场的主流地位、Prince在美网的历史关联）；语言风格偏口语但用词不地道（如'fragrant'），既不符专业导购文本，也不符社交媒体种草语境；未提供任何背景信息帮助英语读者理解'200元买千元体验'在中国二手机械/运动器材市场的合理性。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0019928,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

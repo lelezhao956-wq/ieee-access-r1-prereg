@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1294",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e60241251f344bbd607f0bcecceae97a5932650ba45ac4c6fdfa8f8b4f3ce39a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "194a93eebc361e44954596c72f92d8d44bb532e958c4aaa388900b5364b2a1f6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:46.876+00:00",
+  "response_received_utc": "2026-11-27T21:31:48.741+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:46.876+00:00",
+  "latency_seconds": 1.865,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:46.876+00:00",
+    "received_utc": "2026-11-27T21:31:48.741+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.865,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b10d3509-b14f-41e0-866a-4814135bff4f",
+   "object": "chat.completion",
+   "created": 1795815107,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的中文店名“金夫人婚纱摄影(南街店)”误当作英语源文处理，遗漏了“南街店”的“店”字（仅译为South Street），且“暂时还没有分店”被译为“has no branch yet”，丢失了“暂时”的时态含义，整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“金夫人”译法不当，未识别为中文品牌名；“南街店”漏译“店”字；译文未准确传达源文含义，存在语义丢失和误译，段落结构虽简单但信息不完整。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“金夫人”作为中文婚纱摄影品牌名，直译为Mrs. Jin不符合品牌翻译惯例，未考虑目标文化背景；“南街店”的文化地标含义未恰当调整，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配商业店铺信息的专业语境，“南街店”漏译“店”字导致地址信息不完整，“暂时还没有分店”的时态和商业含义未准确传达，缺乏足够的背景信息。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 640,
+    "completion_tokens": 298,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 640
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的中文店名“金夫人婚纱摄影(南街店)”误当作英语源文处理，遗漏了“南街店”的“店”字（仅译为South Street），且“暂时还没有分店”被译为“has no branch yet”，丢失了“暂时”的时态含义，整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“金夫人”译法不当，未识别为中文品牌名；“南街店”漏译“店”字；译文未准确传达源文含义，存在语义丢失和误译，段落结构虽简单但信息不完整。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“金夫人”作为中文婚纱摄影品牌名，直译为Mrs. Jin不符合品牌翻译惯例，未考虑目标文化背景；“南街店”的文化地标含义未恰当调整，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配商业店铺信息的专业语境，“南街店”漏译“店”字导致地址信息不完整，“暂时还没有分店”的时态和商业含义未准确传达，缺乏足够的背景信息。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中的中文店名“金夫人婚纱摄影(南街店)”误当作英语源文处理，遗漏了“南街店”的“店”字（仅译为South Street），且“暂时还没有分店”被译为“has no branch yet”，丢失了“暂时”的时态含义，整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“金夫人”译法不当，未识别为中文品牌名；“南街店”漏译“店”字；译文未准确传达源文含义，存在语义丢失和误译，段落结构虽简单但信息不完整。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“金夫人”作为中文婚纱摄影品牌名，直译为Mrs. Jin不符合品牌翻译惯例，未考虑目标文化背景；“南街店”的文化地标含义未恰当调整，跨文化适应不足。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配商业店铺信息的专业语境，“南街店”漏译“店”字导致地址信息不完整，“暂时还没有分店”的时态和商业含义未准确传达，缺乏足够的背景信息。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001832,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S1948",
+ "condition": "four_d_full",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3043c7d6ccbf928c0396f9d2c349548469f88d229d6de428cfaf73e8c7d848b6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cd41d897ea367ad8c78ef79374b02c21e73c69e42094c2a457406768df30ac88",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:36.912+00:00",
+  "response_received_utc": "2026-11-27T21:24:47.282+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:36.912+00:00",
+  "latency_seconds": 10.37,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:36.912+00:00",
+    "received_utc": "2026-11-27T21:24:47.282+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.37,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的疑问语气和核心意图（请求取消），但将条件句‘我如果想取消？’简化为直陈式疑问‘Can I cancel it?’, 遗失了原句中隐含的试探性、礼貌性及意愿前置的语义层次；‘Is it okay?’作为补问略显冗余且语义重心偏移，未精准对应‘可以吗？’在中文中对许可/可行性的单一聚焦。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文语法正确、结构清晰；关键术语‘取消’译为‘cancel’恰当，‘可以吗？’被合理拆解为功能对等的两个自然英语疑问句；虽有语义精密度损失，但整体准确传达核心交际意图，段落（单句）结构简洁有效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中用连续疑问句（Can I…? Is it okay?）表达委婉请求符合目标文化习惯，体现了对英语礼貌策略（hedging）的适应；但中文原句‘我如果想取消？’带有明显的假设性与低承诺度，更贴近英语‘What if I wanted to cancel?’或‘Would it be possible to cancel?’，当前译法弱化了该文化负载的语用分寸感。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配通用服务场景（如订单、预约），语言风格自然、口语化，符合英语母语者日常交互预期；虽未显式标注领域（如电商/客服），但‘cancel it’在多数数字服务语境中无歧义，背景适配度良好。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814677,
+   "id": "chatcmpl-8d23eb1d-4169-99d5-b408-74f3777e44a9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 410,
+    "prompt_tokens": 693,
+    "total_tokens": 1103
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的疑问语气和核心意图（请求取消），但将条件句‘我如果想取消？’简化为直陈式疑问‘Can I cancel it?’, 遗失了原句中隐含的试探性、礼貌性及意愿前置的语义层次；‘Is it okay?’作为补问略显冗余且语义重心偏移，未精准对应‘可以吗？’在中文中对许可/可行性的单一聚焦。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文语法正确、结构清晰；关键术语‘取消’译为‘cancel’恰当，‘可以吗？’被合理拆解为功能对等的两个自然英语疑问句；虽有语义精密度损失，但整体准确传达核心交际意图，段落（单句）结构简洁有效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中用连续疑问句（Can I…? Is it okay?）表达委婉请求符合目标文化习惯，体现了对英语礼貌策略（hedging）的适应；但中文原句‘我如果想取消？’带有明显的假设性与低承诺度，更贴近英语‘What if I wanted to cancel?’或‘Would it be possible to cancel?’，当前译法弱化了该文化负载的语用分寸感。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配通用服务场景（如订单、预约），语言风格自然、口语化，符合英语母语者日常交互预期；虽未显式标注领域（如电商/客服），但‘cancel it’在多数数字服务语境中无歧义，背景适配度良好。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的疑问语气和核心意图（请求取消），但将条件句‘我如果想取消？’简化为直陈式疑问‘Can I cancel it?’, 遗失了原句中隐含的试探性、礼貌性及意愿前置的语义层次；‘Is it okay?’作为补问略显冗余且语义重心偏移，未精准对应‘可以吗？’在中文中对许可/可行性的单一聚焦。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文语法正确、结构清晰；关键术语‘取消’译为‘cancel’恰当，‘可以吗？’被合理拆解为功能对等的两个自然英语疑问句；虽有语义精密度损失，但整体准确传达核心交际意图，段落（单句）结构简洁有效。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语中用连续疑问句（Can I…? Is it okay?）表达委婉请求符合目标文化习惯，体现了对英语礼貌策略（hedging）的适应；但中文原句‘我如果想取消？’带有明显的假设性与低承诺度，更贴近英语‘What if I wanted to cancel?’或‘Would it be possible to cancel?’，当前译法弱化了该文化负载的语用分寸感。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配通用服务场景（如订单、预约），语言风格自然、口语化，符合英语母语者日常交互预期；虽未显式标注领域（如电商/客服），但‘cancel it’在多数数字服务语境中无歧义，背景适配度良好。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013744,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

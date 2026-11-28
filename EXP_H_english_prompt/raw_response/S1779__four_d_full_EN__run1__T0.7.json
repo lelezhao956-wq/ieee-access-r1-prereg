@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1779",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f80480fcf3b22c9e9ede39ec00d3be33131de4e2a01d97a62ba05a006f1dc019"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "315289f5186a45061683e8bc25f19edd7b5ff0c64ec73754fc3ca09b24aa5e08",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:44.765+00:00",
+  "response_received_utc": "2026-11-27T22:48:47.190+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:44.765+00:00",
+  "latency_seconds": 2.425,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:44.765+00:00",
+    "received_utc": "2026-11-27T22:48:47.190+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.425,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4f1bdac3-4093-457f-8e41-4fffbf6abdc8",
+   "object": "chat.completion",
+   "created": 1795819724,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"The translation omits the referent of '此范围' (this range), which is never specified in the source, leaving the English reader without the intended limit; '漏液' is rendered as generic 'leakage' rather than 'liquid leakage,' and the causal link is weakened.\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"Key terms like '溶液粘稠度' and '漏液' are handled acceptably, but the core instruction about a range is left vague, and the translation does not resolve the ambiguity of what 'this range' refers to.\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"The translation appropriately converts the Chinese imperative '请结合...考虑' into a natural English instruction and avoids literal cultural idioms, though it does not clarify the technical context for target readers.\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"The translation fits a general technical register but fails to supply the missing contextual detail about the range, which is critical for a professional instruction, and 'leakage' is less precise than 'liquid leakage' in this domain.\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 293,
+    "total_tokens": 1032,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 739
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"The translation omits the referent of '此范围' (this range), which is never specified in the source, leaving the English reader without the intended limit; '漏液' is rendered as generic 'leakage' rather than 'liquid leakage,' and the causal link is weakened.\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"Key terms like '溶液粘稠度' and '漏液' are handled acceptably, but the core instruction about a range is left vague, and the translation does not resolve the ambiguity of what 'this range' refers to.\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"The translation appropriately converts the Chinese imperative '请结合...考虑' into a natural English instruction and avoids literal cultural idioms, though it does not clarify the technical context for target readers.\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"The translation fits a general technical register but fails to supply the missing contextual detail about the range, which is critical for a professional instruction, and 'leakage' is less precise than 'liquid leakage' in this domain.\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"The translation omits the referent of '此范围' (this range), which is never specified in the source, leaving the English reader without the intended limit; '漏液' is rendered as generic 'leakage' rather than 'liquid leakage,' and the causal link is weakened.\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"Key terms like '溶液粘稠度' and '漏液' are handled acceptably, but the core instruction about a range is left vague, and the translation does not resolve the ambiguity of what 'this range' refers to.\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"The translation appropriately converts the Chinese imperative '请结合...考虑' into a natural English instruction and avoids literal cultural idioms, though it does not clarify the technical context for target readers.\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"The translation fits a general technical register but fails to supply the missing contextual detail about the range, which is critical for a professional instruction, and 'leakage' is less precise than 'liquid leakage' in this domain.\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001911,
+ "api_key_env_var": "LLM_API_KEY"
+}

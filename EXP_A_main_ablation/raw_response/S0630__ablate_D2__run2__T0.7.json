@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0630",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "12831b9a7153af26188d9e3d35a1e697cfac868573b90d2610128bb580e02a01"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a92dd8019d2c53dc27757cdc0e49885b947f514081798dcb4421fe22cf3f6438",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:07:23.358+00:00",
+  "response_received_utc": "2026-11-27T23:07:26.278+00:00",
+  "first_request_sent_utc": "2026-11-27T23:07:23.358+00:00",
+  "latency_seconds": 2.92,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:07:23.358+00:00",
+    "received_utc": "2026-11-27T23:07:26.278+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.92,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "13743e45-7af9-4c61-816c-8ed5799cc41f",
+   "object": "chat.completion",
+   "created": 1795820843,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了核心信息，但'uphill travel passes'译为'上山旅行通行证'不够准确，且'participated in an orientation on how and where to access backcountry skiing through the resort's property'的翻译不够精确，丢失了'orientation'的指导性含义和'access'的进入方式，但整体无重大遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在指令中明确定义，根据上下文推测可能涉及任务适配性，译文整体符合翻译任务要求，但术语处理不够专业。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文对文化专有项如人名和术语进行了处理，保留了'Frank DeBerry'并音译，'ski patrol'译为'滑雪巡逻队'符合中文表达，但'backcountry skiing'译为'野外滑雪'虽可接受但不够精准，整体跨文化适应良好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了滑雪领域的语境，但部分术语如'uphill travel passes'和'orientation'的翻译不够专业，未能完全满足专业领域的语境要求。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 640,
+    "completion_tokens": 312,
+    "total_tokens": 952,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 512
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了核心信息，但'uphill travel passes'译为'上山旅行通行证'不够准确，且'participated in an orientation on how and where to access backcountry skiing through the resort's property'的翻译不够精确，丢失了'orientation'的指导性含义和'access'的进入方式，但整体无重大遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在指令中明确定义，根据上下文推测可能涉及任务适配性，译文整体符合翻译任务要求，但术语处理不够专业。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文对文化专有项如人名和术语进行了处理，保留了'Frank DeBerry'并音译，'ski patrol'译为'滑雪巡逻队'符合中文表达，但'backcountry skiing'译为'野外滑雪'虽可接受但不够精准，整体跨文化适应良好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了滑雪领域的语境，但部分术语如'uphill travel passes'和'orientation'的翻译不够专业，未能完全满足专业领域的语境要求。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了核心信息，但'uphill travel passes'译为'上山旅行通行证'不够准确，且'participated in an orientation on how and where to access backcountry skiing through the resort's property'的翻译不够精确，丢失了'orientation'的指导性含义和'access'的进入方式，但整体无重大遗漏。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在指令中明确定义，根据上下文推测可能涉及任务适配性，译文整体符合翻译任务要求，但术语处理不够专业。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文对文化专有项如人名和术语进行了处理，保留了'Frank DeBerry'并音译，'ski patrol'译为'滑雪巡逻队'符合中文表达，但'backcountry skiing'译为'野外滑雪'虽可接受但不够精准，整体跨文化适应良好。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了滑雪领域的语境，但部分术语如'uphill travel passes'和'orientation'的翻译不够专业，未能完全满足专业领域的语境要求。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00176256,
+ "api_key_env_var": "LLM_API_KEY"
+}

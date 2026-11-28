@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1210",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ba905d91c30998fc6f26eb954b020936597106895121c851e4fbd34060bba3f6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b357a3005bb3abc548d92d6c7df8dabde6d62837cd1851674391539176a1da1f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:15.699+00:00",
+  "response_received_utc": "2026-11-27T21:49:24.373+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:15.699+00:00",
+  "latency_seconds": 8.674,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:15.699+00:00",
+    "received_utc": "2026-11-27T21:49:24.373+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.674,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误，如将‘高铁居然之家’直译为‘high-speed rail actually home’，完全误解专有名词‘居然之家’（a well-known home furnishing retail chain），且‘就上大众点评’被错误译为‘you will be on The Dianping’，语法和逻辑均失当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确反映源文的功能性指令意图（提供商户信息、引导用户使用平台），关键动词‘提供’‘找…就上…’被弱化或扭曲，信息层级与号召力严重流失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未能处理中文本地化商业品牌‘居然之家’的文化专属性，未采用其官方英文名‘Easyhome’或行业通用译法，生硬字面翻译造成文化不可识别；‘大众点评’首字母大写错误（The Dianping）且冠词冗余，违背品牌命名惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离本地生活服务平台的实际语境，未体现‘乌鲁木齐家居卖场频道’的地域+垂直领域属性，‘高铁居然之家’被误读为空间关系（高铁旁的店）而非品牌名+门店定位，导致地理与商业语境双重错位。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816156,
+   "id": "chatcmpl-2c907f2a-bdee-9758-b249-96e02b2e0310",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 732,
+    "total_tokens": 1065
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误，如将‘高铁居然之家’直译为‘high-speed rail actually home’，完全误解专有名词‘居然之家’（a well-known home furnishing retail chain），且‘就上大众点评’被错误译为‘you will be on The Dianping’，语法和逻辑均失当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确反映源文的功能性指令意图（提供商户信息、引导用户使用平台），关键动词‘提供’‘找…就上…’被弱化或扭曲，信息层级与号召力严重流失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未能处理中文本地化商业品牌‘居然之家’的文化专属性，未采用其官方英文名‘Easyhome’或行业通用译法，生硬字面翻译造成文化不可识别；‘大众点评’首字母大写错误（The Dianping）且冠词冗余，违背品牌命名惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离本地生活服务平台的实际语境，未体现‘乌鲁木齐家居卖场频道’的地域+垂直领域属性，‘高铁居然之家’被误读为空间关系（高铁旁的店）而非品牌名+门店定位，导致地理与商业语境双重错位。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误，如将‘高铁居然之家’直译为‘high-speed rail actually home’，完全误解专有名词‘居然之家’（a well-known home furnishing retail chain），且‘就上大众点评’被错误译为‘you will be on The Dianping’，语法和逻辑均失当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确反映源文的功能性指令意图（提供商户信息、引导用户使用平台），关键动词‘提供’‘找…就上…’被弱化或扭曲，信息层级与号召力严重流失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未能处理中文本地化商业品牌‘居然之家’的文化专属性，未采用其官方英文名‘Easyhome’或行业通用译法，生硬字面翻译造成文化不可识别；‘大众点评’首字母大写错误（The Dianping）且冠词冗余，违背品牌命名惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离本地生活服务平台的实际语境，未体现‘乌鲁木齐家居卖场频道’的地域+垂直领域属性，‘高铁居然之家’被误读为空间关系（高铁旁的店）而非品牌名+门店定位，导致地理与商业语境双重错位。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012516,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

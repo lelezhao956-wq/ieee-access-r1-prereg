@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1376",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6dded0436702de0a4897a8997a1a75eeafd03a5bcc446809b87b170985410850"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fda531e0d0756a8eccd4dbc76a94e57caa89a576a9c6a0ef1e444c66e006c080",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:04.157+00:00",
+  "response_received_utc": "2026-11-27T21:32:14.317+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:04.157+00:00",
+  "latency_seconds": 10.159,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:04.157+00:00",
+    "received_utc": "2026-11-27T21:32:14.317+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.159,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文所有语义成分：'微流控芯片上盖板'→'the upper cover of the microfluidic chip'，'PC材质'→'made of PC material'，'请勿通入'→'do not introduce'（符合技术文档祈使语气），'与PC发生化学反应的溶剂'→'solvents that may react chemically with the PC'（'may'合理体现条件性警告，'chemically'准确限定反应类型，无遗漏或误译）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语（microfluidic chip, upper cover, PC material, solvents, chemically react）译法专业且一致；含义传达精准；无误译或丢失；句式结构（因果复合句）清晰对应源文逻辑关系；语法正确，准确性高，整体一致性强\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用国际通用的科技英语安全警示规范（如'do not introduce'而非更生硬的'prohibit introduction'），符合英美工程/生物医学设备说明书惯例；无文化习语，但'PC'作为通用材料缩写（polycarbonate）在目标文化中无需解释，处理恰当\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完全适配微流控器件技术文档语境，术语符合ISO/IEC标准文献用法（如'upper cover'而非'lid'或'cap'以强调结构功能），动词'introduce'精准对应流体操作场景，警告语气克制而明确，满足GMP/ISO 13485等医疗器械文档语言要求\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815125,
+   "id": "chatcmpl-60a7d3ed-de61-9560-89b3-443602908dbf",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 402,
+    "prompt_tokens": 729,
+    "total_tokens": 1131
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文所有语义成分：'微流控芯片上盖板'→'the upper cover of the microfluidic chip'，'PC材质'→'made of PC material'，'请勿通入'→'do not introduce'（符合技术文档祈使语气），'与PC发生化学反应的溶剂'→'solvents that may react chemically with the PC'（'may'合理体现条件性警告，'chemically'准确限定反应类型，无遗漏或误译）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语（microfluidic chip, upper cover, PC material, solvents, chemically react）译法专业且一致；含义传达精准；无误译或丢失；句式结构（因果复合句）清晰对应源文逻辑关系；语法正确，准确性高，整体一致性强\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用国际通用的科技英语安全警示规范（如'do not introduce'而非更生硬的'prohibit introduction'），符合英美工程/生物医学设备说明书惯例；无文化习语，但'PC'作为通用材料缩写（polycarbonate）在目标文化中无需解释，处理恰当\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完全适配微流控器件技术文档语境，术语符合ISO/IEC标准文献用法（如'upper cover'而非'lid'或'cap'以强调结构功能），动词'introduce'精准对应流体操作场景，警告语气克制而明确，满足GMP/ISO 13485等医疗器械文档语言要求\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留了源文所有语义成分：'微流控芯片上盖板'→'the upper cover of the microfluidic chip'，'PC材质'→'made of PC material'，'请勿通入'→'do not introduce'（符合技术文档祈使语气），'与PC发生化学反应的溶剂'→'solvents that may react chemically with the PC'（'may'合理体现条件性警告，'chemically'准确限定反应类型，无遗漏或误译）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语（microfluidic chip, upper cover, PC material, solvents, chemically react）译法专业且一致；含义传达精准；无误译或丢失；句式结构（因果复合句）清晰对应源文逻辑关系；语法正确，准确性高，整体一致性强\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用国际通用的科技英语安全警示规范（如'do not introduce'而非更生硬的'prohibit introduction'），符合英美工程/生物医学设备说明书惯例；无文化习语，但'PC'作为通用材料缩写（polycarbonate）在目标文化中无需解释，处理恰当\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"完全适配微流控器件技术文档语境，术语符合ISO/IEC标准文献用法（如'upper cover'而非'lid'或'cap'以强调结构功能），动词'introduce'精准对应流体操作场景，警告语气克制而明确，满足GMP/ISO 13485等医疗器械文档语言要求\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

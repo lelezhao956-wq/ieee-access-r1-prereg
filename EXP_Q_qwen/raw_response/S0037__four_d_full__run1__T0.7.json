@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0037",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "75eb9a72770dab5da416f1135d41e23db2c48a98f440eef66dbd6f6923900bea"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a09a3bdf31153335f4c2262333a9da2b448d55754fdfd299566ac192cce44cc6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:21.919+00:00",
+  "response_received_utc": "2026-11-27T21:44:37.849+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:21.919+00:00",
+  "latency_seconds": 15.931,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:21.919+00:00",
+    "received_utc": "2026-11-27T21:44:37.849+00:00",
+    "http_status": 200,
+    "latency_seconds": 15.931,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'morbidly obese'译为'病态肥胖'虽字面可接受但未体现临床术语的规范性；'have lost all this weight'被错译为'已经减轻了所有这些体重'，语法混乱且'all this weight'指代不明；'deter some people'译为'阻止一些人'生硬失当，应为'令某些人却步/望而却步'；'put...right at the forefront'直译'放在最前沿'完全脱离语境，实指'主动坦诚披露'；'bothered/deterred approximately no one'译为'几乎没有人'语义模糊，漏译'bothered/deterred'的双重情感维度及'approximately'的语气限定。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'morbidly obese'（应译为'病理性肥胖'或'重度肥胖'）、'excess skin'（应译为'松弛赘皮'而非'多余的皮肤'）、'at the very least'（漏译为'至少'但未体现让步语气强度）处理失当；全句逻辑主干断裂，'I assumed that... but despite...'的让步转折关系被中文句式淹没；语法层面存在动词时态错乱（'have lost'误作过去完成，实为现在完成）、并列结构崩解（'the fact that I was..., have lost..., and now have...'中时态混杂未调和），导致准确性与一致性双重失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对英语个人叙事中常见的自嘲、祛魅化表达（如将身体状况坦率作为社交筛选条件）进行文化适配，'because I don't want it to be a secret'直译'因为我不想让它成为一个秘密'保留英文思维痕迹，中文更宜转化为'我不愿遮掩此事'或'我选择坦然示人'以契合汉语隐私观与表达分寸；'morbidly obese'若直译易引发歧义，需加注或采用国内医学指南常用表述'III度肥胖'，但译文未做任何文化调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配健康传播领域的专业语境：'excess skin'在减重术后语境中特指'术后皮肤松弛'，需体现临床后果而非字面意义；'deterred'在此处承载社会接纳度评估功能，应译为'却步'或'心存顾虑'而非'阻止'；整段属第一人称反思性叙述，要求译文保持口语化真挚感，但现有译文充斥欧化句式与术语硬译，严重偏离中文健康科普/患者叙事的语体规范。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815862,
+   "id": "chatcmpl-74d3ba0c-444b-9976-a773-51e75eb81e5c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 659,
+    "prompt_tokens": 806,
+    "total_tokens": 1465
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'morbidly obese'译为'病态肥胖'虽字面可接受但未体现临床术语的规范性；'have lost all this weight'被错译为'已经减轻了所有这些体重'，语法混乱且'all this weight'指代不明；'deter some people'译为'阻止一些人'生硬失当，应为'令某些人却步/望而却步'；'put...right at the forefront'直译'放在最前沿'完全脱离语境，实指'主动坦诚披露'；'bothered/deterred approximately no one'译为'几乎没有人'语义模糊，漏译'bothered/deterred'的双重情感维度及'approximately'的语气限定。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'morbidly obese'（应译为'病理性肥胖'或'重度肥胖'）、'excess skin'（应译为'松弛赘皮'而非'多余的皮肤'）、'at the very least'（漏译为'至少'但未体现让步语气强度）处理失当；全句逻辑主干断裂，'I assumed that... but despite...'的让步转折关系被中文句式淹没；语法层面存在动词时态错乱（'have lost'误作过去完成，实为现在完成）、并列结构崩解（'the fact that I was..., have lost..., and now have...'中时态混杂未调和），导致准确性与一致性双重失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对英语个人叙事中常见的自嘲、祛魅化表达（如将身体状况坦率作为社交筛选条件）进行文化适配，'because I don't want it to be a secret'直译'因为我不想让它成为一个秘密'保留英文思维痕迹，中文更宜转化为'我不愿遮掩此事'或'我选择坦然示人'以契合汉语隐私观与表达分寸；'morbidly obese'若直译易引发歧义，需加注或采用国内医学指南常用表述'III度肥胖'，但译文未做任何文化调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配健康传播领域的专业语境：'excess skin'在减重术后语境中特指'术后皮肤松弛'，需体现临床后果而非字面意义；'deterred'在此处承载社会接纳度评估功能，应译为'却步'或'心存顾虑'而非'阻止'；整段属第一人称反思性叙述，要求译文保持口语化真挚感，但现有译文充斥欧化句式与术语硬译，严重偏离中文健康科普/患者叙事的语体规范。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处严重语义遗漏与误译：'morbidly obese'译为'病态肥胖'虽字面可接受但未体现临床术语的规范性；'have lost all this weight'被错译为'已经减轻了所有这些体重'，语法混乱且'all this weight'指代不明；'deter some people'译为'阻止一些人'生硬失当，应为'令某些人却步/望而却步'；'put...right at the forefront'直译'放在最前沿'完全脱离语境，实指'主动坦诚披露'；'bothered/deterred approximately no one'译为'几乎没有人'语义模糊，漏译'bothered/deterred'的双重情感维度及'approximately'的语气限定。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'morbidly obese'（应译为'病理性肥胖'或'重度肥胖'）、'excess skin'（应译为'松弛赘皮'而非'多余的皮肤'）、'at the very least'（漏译为'至少'但未体现让步语气强度）处理失当；全句逻辑主干断裂，'I assumed that... but despite...'的让步转折关系被中文句式淹没；语法层面存在动词时态错乱（'have lost'误作过去完成，实为现在完成）、并列结构崩解（'the fact that I was..., have lost..., and now have...'中时态混杂未调和），导致准确性与一致性双重失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未对英语个人叙事中常见的自嘲、祛魅化表达（如将身体状况坦率作为社交筛选条件）进行文化适配，'because I don't want it to be a secret'直译'因为我不想让它成为一个秘密'保留英文思维痕迹，中文更宜转化为'我不愿遮掩此事'或'我选择坦然示人'以契合汉语隐私观与表达分寸；'morbidly obese'若直译易引发歧义，需加注或采用国内医学指南常用表述'III度肥胖'，但译文未做任何文化调适。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配健康传播领域的专业语境：'excess skin'在减重术后语境中特指'术后皮肤松弛'，需体现临床后果而非字面意义；'deterred'在此处承载社会接纳度评估功能，应译为'却步'或'心存顾虑'而非'阻止'；整段属第一人称反思性叙述，要求译文保持口语化真挚感，但现有译文充斥欧化句式与术语硬译，严重偏离中文健康科普/患者叙事的语体规范。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0019628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

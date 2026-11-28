@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1278",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0832d3eb595b6aea87dbbb31895b084935f089f66e8df93dbffe9a4f808fe805"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d9aee66820273606be130f963b25bd1489be4779c2187b9b31cf0aa3fef434aa",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:33.452+00:00",
+  "response_received_utc": "2026-11-27T22:18:35.102+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:33.452+00:00",
+  "latency_seconds": 1.65,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:33.452+00:00",
+    "received_utc": "2026-11-27T22:18:35.102+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.65,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8b0c2652-e7a2-42c3-93af-e47c27620e61",
+   "object": "chat.completion",
+   "created": 1795817913,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如“拍了两身衣服”误译为“shot two clothes”（应为“took photos of two outfits”），“比较喜欢图片这一套”误译为“rather like the picture this set”（应为“I prefer the one in the picture”），且“整体来讲还不错”的隐含满意程度未准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"该维度未在评估要求中定义，且译文与提示路由无关。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对中文口语化表达（如“这一套”）进行文化适应，直译导致目标读者难以理解，且未考虑英语表达习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配摄影评论的语境，专业术语（如“效果”）处理生硬，整体语言风格不符合目标语言的评价习惯。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 259,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 556
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如“拍了两身衣服”误译为“shot two clothes”（应为“took photos of two outfits”），“比较喜欢图片这一套”误译为“rather like the picture this set”（应为“I prefer the one in the picture”），且“整体来讲还不错”的隐含满意程度未准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"该维度未在评估要求中定义，且译文与提示路由无关。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对中文口语化表达（如“这一套”）进行文化适应，直译导致目标读者难以理解，且未考虑英语表达习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配摄影评论的语境，专业术语（如“效果”）处理生硬，整体语言风格不符合目标语言的评价习惯。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如“拍了两身衣服”误译为“shot two clothes”（应为“took photos of two outfits”），“比较喜欢图片这一套”误译为“rather like the picture this set”（应为“I prefer the one in the picture”），且“整体来讲还不错”的隐含满意程度未准确传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"该维度未在评估要求中定义，且译文与提示路由无关。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对中文口语化表达（如“这一套”）进行文化适应，直译导致目标读者难以理解，且未考虑英语表达习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配摄影评论的语境，专业术语（如“效果”）处理生硬，整体语言风格不符合目标语言的评价习惯。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001592,
+ "api_key_env_var": "LLM_API_KEY"
+}

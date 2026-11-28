@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0484",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "98643e0f559787fef8ce46e27e68c14c1cf138585aaf4731cdaa1cc92dde96be"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "04db86a5003920344268723d283473c52abfb15e2fc1d5c8bb81f2439b8c099c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:40.937+00:00",
+  "response_received_utc": "2026-11-27T22:29:43.433+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:40.937+00:00",
+  "latency_seconds": 2.496,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:40.937+00:00",
+    "received_utc": "2026-11-27T22:29:43.433+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.496,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "17a38a3b-f507-46fd-b7d9-acfbe5faf5c9",
+   "object": "chat.completion",
+   "created": 1795818581,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要信息，但'customs charges'译为'海关费用'可能不够精确（'charges'更接近'收费'而非'费用'），且源文中'custom clearance time'的'time'译为'时间'虽可接受，但'清关时间'在中文中可能被误解为'清关所需时长'而非'清关所需时间点'，存在轻微歧义；整体无明显语义遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语'customs charges'、'custom clearance time'、'delivery time'的译法基本恰当，但'customs charges'译为'海关费用'稍显模糊；译文准确传达源文含义，无重大误译或语义丢失；段落结构清晰，与源文逻辑一致。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文符合目标语言（中文）的表达习惯，未涉及复杂文化要素，专业术语处理得当，无需额外背景信息即可理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配商务/物流领域的专业语境，术语使用符合行业惯例（如'清关时间'、'交货时间'），语言风格正式且一致，满足专业领域要求。\"\n  },\n  \"overall_score\": 4.4\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 339,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 570
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要信息，但'customs charges'译为'海关费用'可能不够精确（'charges'更接近'收费'而非'费用'），且源文中'custom clearance time'的'time'译为'时间'虽可接受，但'清关时间'在中文中可能被误解为'清关所需时长'而非'清关所需时间点'，存在轻微歧义；整体无明显语义遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语'customs charges'、'custom clearance time'、'delivery time'的译法基本恰当，但'customs charges'译为'海关费用'稍显模糊；译文准确传达源文含义，无重大误译或语义丢失；段落结构清晰，与源文逻辑一致。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文符合目标语言（中文）的表达习惯，未涉及复杂文化要素，专业术语处理得当，无需额外背景信息即可理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配商务/物流领域的专业语境，术语使用符合行业惯例（如'清关时间'、'交货时间'），语言风格正式且一致，满足专业领域要求。\"\n  },\n  \"overall_score\": 4.4\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要信息，但'customs charges'译为'海关费用'可能不够精确（'charges'更接近'收费'而非'费用'），且源文中'custom clearance time'的'time'译为'时间'虽可接受，但'清关时间'在中文中可能被误解为'清关所需时长'而非'清关所需时间点'，存在轻微歧义；整体无明显语义遗漏或误译。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语'customs charges'、'custom clearance time'、'delivery time'的译法基本恰当，但'customs charges'译为'海关费用'稍显模糊；译文准确传达源文含义，无重大误译或语义丢失；段落结构清晰，与源文逻辑一致。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文符合目标语言（中文）的表达习惯，未涉及复杂文化要素，专业术语处理得当，无需额外背景信息即可理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配商务/物流领域的专业语境，术语使用符合行业惯例（如'清关时间'、'交货时间'），语言风格正式且一致，满足专业领域要求。\"\n  },\n  \"overall_score\": 4.4\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001926,
+ "api_key_env_var": "LLM_API_KEY"
+}

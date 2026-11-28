@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1529",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "26f1ff4fe1aedc5e9a87e1fd85981d825d8e0863dfe185d0f73bb97d3474d1ab"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "53a3df019cc458e97142ac0cf558ee21900180f931499d727ca69c4d13182338",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:38.527+00:00",
+  "response_received_utc": "2026-11-27T21:55:39.992+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:38.527+00:00",
+  "latency_seconds": 1.464,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:38.527+00:00",
+    "received_utc": "2026-11-27T21:55:39.992+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.464,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7fe5833d-73ca-4da7-bc28-cabf1c2e3e67",
+   "object": "chat.completion",
+   "created": 1795816538,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文遗漏了“特意”（deliberately）这一关键语义成分，且“寻觅”译为“was looking for”弱化了主动寻觅的意图，导致源文强调的特意行为丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了评估指令的结构，但未在语义归因中充分体现对遗漏成分的识别，整体响应尚可但不够精确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“有灵魂有态度”直译为“with a soul and attitude”在目标文化中可理解，但“attitude”一词在英语中可能带有负面含义（如敌意），未做文化调适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般社交语境，但未体现“特意”所蕴含的主动选择背景，且缺乏对“态度”一词在目标文化中可能歧义的说明。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 263,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 542
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文遗漏了“特意”（deliberately）这一关键语义成分，且“寻觅”译为“was looking for”弱化了主动寻觅的意图，导致源文强调的特意行为丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了评估指令的结构，但未在语义归因中充分体现对遗漏成分的识别，整体响应尚可但不够精确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“有灵魂有态度”直译为“with a soul and attitude”在目标文化中可理解，但“attitude”一词在英语中可能带有负面含义（如敌意），未做文化调适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般社交语境，但未体现“特意”所蕴含的主动选择背景，且缺乏对“态度”一词在目标文化中可能歧义的说明。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文遗漏了“特意”（deliberately）这一关键语义成分，且“寻觅”译为“was looking for”弱化了主动寻觅的意图，导致源文强调的特意行为丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了评估指令的结构，但未在语义归因中充分体现对遗漏成分的识别，整体响应尚可但不够精确。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“有灵魂有态度”直译为“with a soul and attitude”在目标文化中可理解，但“attitude”一词在英语中可能带有负面含义（如敌意），未做文化调适。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般社交语境，但未体现“特意”所蕴含的主动选择背景，且缺乏对“态度”一词在目标文化中可能歧义的说明。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001594,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1214",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8fe03a9aa4d56869aeeb507ea0a3e99f2128836a072e43d22a72e28aa06a150f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0347c879f9c54fd12c92b7cb5aee653f6ef8abb47f9e03f36f386538e3e3e24a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:32.006+00:00",
+  "response_received_utc": "2026-11-27T22:05:42.586+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:32.006+00:00",
+  "latency_seconds": 10.581,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:32.006+00:00",
+    "received_utc": "2026-11-27T22:05:42.586+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.581,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心书名‘大玻璃升降机’为‘Great Glass Lifter’（正确应为‘Great Glass Elevator’），且将‘任溶溶译’直译为人名拼写错误‘Ren Rongrong’，未体现其作为权威译者的文化身份；‘三四五六’指年级而非数字，译作‘Three Four Five Six’完全丧失语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息模块结构（品牌、正版、书名、作者、续集、译者、年龄、品类、年级），但关键术语路由错误（如lifter→elevator、Ren Rongrong→Jen Yung-Yung或standardized ‘Ren Rongrong’ with note），影响信息准确传递。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文图书营销语境特有的文化负载项：‘诺拉图书’作为品牌未加说明或本地化适配；‘7-9-12岁’与‘三四五六’并置是中文教育体系特有表达，译文未映射到英语读者熟悉的‘Grades 3–6’或‘Ages 7–12’对应关系，也未解释年级/年龄双重标注的文化逻辑。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台商品标题的实际使用语境——英文读者无法识别‘Great Glass Lifter’为知名作品，缺少必要副标题说明（如‘Sequel to Charlie and the Chocolate Factory’）、标准书名大小写规范及权威译者署名惯例（应为‘Translated by Jen Yung-Yung’），导致搜索不可见、可信度低。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817133,
+   "id": "chatcmpl-549d4811-0fd4-9c7f-9fd9-941c15f01531",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 414,
+    "prompt_tokens": 739,
+    "total_tokens": 1153
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心书名‘大玻璃升降机’为‘Great Glass Lifter’（正确应为‘Great Glass Elevator’），且将‘任溶溶译’直译为人名拼写错误‘Ren Rongrong’，未体现其作为权威译者的文化身份；‘三四五六’指年级而非数字，译作‘Three Four Five Six’完全丧失语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息模块结构（品牌、正版、书名、作者、续集、译者、年龄、品类、年级），但关键术语路由错误（如lifter→elevator、Ren Rongrong→Jen Yung-Yung或standardized ‘Ren Rongrong’ with note），影响信息准确传递。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文图书营销语境特有的文化负载项：‘诺拉图书’作为品牌未加说明或本地化适配；‘7-9-12岁’与‘三四五六’并置是中文教育体系特有表达，译文未映射到英语读者熟悉的‘Grades 3–6’或‘Ages 7–12’对应关系，也未解释年级/年龄双重标注的文化逻辑。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台商品标题的实际使用语境——英文读者无法识别‘Great Glass Lifter’为知名作品，缺少必要副标题说明（如‘Sequel to Charlie and the Chocolate Factory’）、标准书名大小写规范及权威译者署名惯例（应为‘Translated by Jen Yung-Yung’），导致搜索不可见、可信度低。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心书名‘大玻璃升降机’为‘Great Glass Lifter’（正确应为‘Great Glass Elevator’），且将‘任溶溶译’直译为人名拼写错误‘Ren Rongrong’，未体现其作为权威译者的文化身份；‘三四五六’指年级而非数字，译作‘Three Four Five Six’完全丧失语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了源文的信息模块结构（品牌、正版、书名、作者、续集、译者、年龄、品类、年级），但关键术语路由错误（如lifter→elevator、Ren Rongrong→Jen Yung-Yung或standardized ‘Ren Rongrong’ with note），影响信息准确传递。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文图书营销语境特有的文化负载项：‘诺拉图书’作为品牌未加说明或本地化适配；‘7-9-12岁’与‘三四五六’并置是中文教育体系特有表达，译文未映射到英语读者熟悉的‘Grades 3–6’或‘Ages 7–12’对应关系，也未解释年级/年龄双重标注的文化逻辑。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电商平台商品标题的实际使用语境——英文读者无法识别‘Great Glass Lifter’为知名作品，缺少必要副标题说明（如‘Sequel to Charlie and the Chocolate Factory’）、标准书名大小写规范及权威译者署名惯例（应为‘Translated by Jen Yung-Yung’），导致搜索不可见、可信度低。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014192,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

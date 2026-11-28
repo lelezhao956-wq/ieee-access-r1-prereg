@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0127",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5e04f93843ce4b9df62a86e27af2cdcc904c0257b376e548a0cddc78312f11db"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8ec6db047a87da0d5d43619bdecf694c38466a21aa0827c388c9ccca80b39196",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:47.802+00:00",
+  "response_received_utc": "2026-11-27T22:34:56.880+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:47.802+00:00",
+  "latency_seconds": 9.078,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:47.802+00:00",
+    "received_utc": "2026-11-27T22:34:56.880+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.078,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'old-money society'误译为‘旧社会’，完全偏离原意；漏译‘as they newly encounter’的动态过程感；‘aspiring writer’弱化为‘有抱负的’而未体现‘正在努力成为作家’的职业发展语境）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘old-money society’被错误路由为政治历史概念‘旧社会’，未按文化专有项处理；语法结构将并列主语后的从句‘as they newly encounter...’压缩成名词性短语‘新近遇到的旧社会’，造成主谓逻辑断裂与语义畸变\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘old-money society’是美国镀金时代核心文化概念，指世代积累财富、强调血统与礼仪的精英阶层，译为‘旧社会’（中文特指1949年前半殖民地半封建社会）构成严重文化错位，未作任何注释或适应性转述，引发颠覆性误解\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离影视介绍文本的专业语境：未体现剧集类型（时代剧/社会剧）、人物关系张力（新锐女性闯入封闭阶层），也未适配中文观众对‘Gilded Age’题材的已有认知框架，语言风格僵硬失当\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818888,
+   "id": "chatcmpl-54533fcc-662c-955b-bfb6-479c0b24ff88",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 775,
+    "total_tokens": 1126
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'old-money society'误译为‘旧社会’，完全偏离原意；漏译‘as they newly encounter’的动态过程感；‘aspiring writer’弱化为‘有抱负的’而未体现‘正在努力成为作家’的职业发展语境）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘old-money society’被错误路由为政治历史概念‘旧社会’，未按文化专有项处理；语法结构将并列主语后的从句‘as they newly encounter...’压缩成名词性短语‘新近遇到的旧社会’，造成主谓逻辑断裂与语义畸变\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘old-money society’是美国镀金时代核心文化概念，指世代积累财富、强调血统与礼仪的精英阶层，译为‘旧社会’（中文特指1949年前半殖民地半封建社会）构成严重文化错位，未作任何注释或适应性转述，引发颠覆性误解\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离影视介绍文本的专业语境：未体现剧集类型（时代剧/社会剧）、人物关系张力（新锐女性闯入封闭阶层），也未适配中文观众对‘Gilded Age’题材的已有认知框架，语言风格僵硬失当\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'old-money society'误译为‘旧社会’，完全偏离原意；漏译‘as they newly encounter’的动态过程感；‘aspiring writer’弱化为‘有抱负的’而未体现‘正在努力成为作家’的职业发展语境）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘old-money society’被错误路由为政治历史概念‘旧社会’，未按文化专有项处理；语法结构将并列主语后的从句‘as they newly encounter...’压缩成名词性短语‘新近遇到的旧社会’，造成主谓逻辑断裂与语义畸变\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘old-money society’是美国镀金时代核心文化概念，指世代积累财富、强调血统与礼仪的精英阶层，译为‘旧社会’（中文特指1949年前半殖民地半封建社会）构成严重文化错位，未作任何注释或适应性转述，引发颠覆性误解\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离影视介绍文本的专业语境：未体现剧集类型（时代剧/社会剧）、人物关系张力（新锐女性闯入封闭阶层），也未适配中文观众对‘Gilded Age’题材的已有认知框架，语言风格僵硬失当\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001322,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

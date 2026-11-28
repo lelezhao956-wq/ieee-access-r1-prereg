@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0196",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "abe15bac27837b1d1c12b6a81361944180c3cfc0cdf1a8444b2dad7746308760"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1af35a341fea4c69779389f05e561f905a779fa572d22999600bb0e5f04f3a4f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:53:08.792+00:00",
+  "response_received_utc": "2026-11-27T22:53:10.151+00:00",
+  "first_request_sent_utc": "2026-11-27T22:53:08.792+00:00",
+  "latency_seconds": 1.358,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:53:08.792+00:00",
+    "received_utc": "2026-11-27T22:53:10.151+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.358,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1c4af2bd-482e-4922-a4e9-345af14787f1",
+   "object": "chat.completion",
+   "created": 1795819988,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“pack”误译为“包装”，且“measure”在语境中可能指“措施”或“度量”，但“包含在包装中”丢失了原文“pack”可能指“成套资料/文件包”的核心信息，语义遗漏严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按任务要求处理评估维度，输出格式虽符合JSON但内容未针对提示中的维度进行结构化评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别“pack”在商务/法律语境中的文化特定含义（文件包、资料包），直译为“包装”不符合目标语言表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配专业语境，“pack”在专业领域常指成套文件或资料包，此处译为“包装”造成语境错位。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 230,
+    "total_tokens": 760,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 530
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“pack”误译为“包装”，且“measure”在语境中可能指“措施”或“度量”，但“包含在包装中”丢失了原文“pack”可能指“成套资料/文件包”的核心信息，语义遗漏严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按任务要求处理评估维度，输出格式虽符合JSON但内容未针对提示中的维度进行结构化评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别“pack”在商务/法律语境中的文化特定含义（文件包、资料包），直译为“包装”不符合目标语言表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配专业语境，“pack”在专业领域常指成套文件或资料包，此处译为“包装”造成语境错位。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“pack”误译为“包装”，且“measure”在语境中可能指“措施”或“度量”，但“包含在包装中”丢失了原文“pack”可能指“成套资料/文件包”的核心信息，语义遗漏严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按任务要求处理评估维度，输出格式虽符合JSON但内容未针对提示中的维度进行结构化评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别“pack”在商务/法律语境中的文化特定含义（文件包、资料包），直译为“包装”不符合目标语言表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配专业语境，“pack”在专业领域常指成套文件或资料包，此处译为“包装”造成语境错位。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00145,
+ "api_key_env_var": "LLM_API_KEY"
+}

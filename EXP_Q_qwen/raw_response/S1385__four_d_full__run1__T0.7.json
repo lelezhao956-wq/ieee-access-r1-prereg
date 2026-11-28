@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1385",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a672702df593d881ed4f969d40fcc771ba7083e06517efaf2c832a2b11df44fb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7fb1c9a466cec239b4bdeb23861ea2bc0e3d7083df6c0261ff6a5238ccca5cfa",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:52.462+00:00",
+  "response_received_utc": "2026-11-27T22:10:04.361+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:52.462+00:00",
+  "latency_seconds": 11.899,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:52.462+00:00",
+    "received_utc": "2026-11-27T22:10:04.361+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.899,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘他们说什么都不知道’误译为‘they don't know what to say’（不知该说什么），而源文实际表达的是‘他们对情况一无所知/什么都不清楚’，属严重语义错位；‘那边是订餐热线’虽基本正确，但‘那边’未体现指代模糊性或语境距离感，且未传达原文略带无奈/讽刺的语用色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘订餐热线’译为‘food ordering hotline’勉强可接受，但‘他们说什么都不知道’被错误归因为言语表达障碍而非认知/信息缺失；语法上虽无硬性错误，但‘and they don't know what to say’与前句逻辑连接生硬，未能还原原文并列因果隐含关系（因是热线，故回答者无知）；整体结构松散，丢失源文紧凑讥讽语气。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘订餐热线’在英语中更惯用‘takeout/delivery order hotline’或‘food delivery line’，‘food ordering hotline’略显生造；‘they don't know what to say’是英语常见表达，但将‘什么都不知道’窄化为言语表达困境，忽视中文里该短语在服务场景中常暗指‘无权/无能力/无信息回应’的文化预设，未适配英语服务语境中更自然的‘they have no idea’或‘they’re completely unaware’。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配客户服务或电话支持场景的专业语境——源文隐含对热线服务低效的抱怨，应传递质疑或无奈语气，而译文平淡中性；未体现中文口语中‘那边…他们…’所携带的距离感与推诿感，目标语言风格偏字面、缺乏语境锚定，无法唤起英语母语者对‘unhelpful customer service’的预期共鸣。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817393,
+   "id": "chatcmpl-897c8386-06e2-937a-9711-8d3854448035",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 480,
+    "prompt_tokens": 703,
+    "total_tokens": 1183
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘他们说什么都不知道’误译为‘they don't know what to say’（不知该说什么），而源文实际表达的是‘他们对情况一无所知/什么都不清楚’，属严重语义错位；‘那边是订餐热线’虽基本正确，但‘那边’未体现指代模糊性或语境距离感，且未传达原文略带无奈/讽刺的语用色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘订餐热线’译为‘food ordering hotline’勉强可接受，但‘他们说什么都不知道’被错误归因为言语表达障碍而非认知/信息缺失；语法上虽无硬性错误，但‘and they don't know what to say’与前句逻辑连接生硬，未能还原原文并列因果隐含关系（因是热线，故回答者无知）；整体结构松散，丢失源文紧凑讥讽语气。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘订餐热线’在英语中更惯用‘takeout/delivery order hotline’或‘food delivery line’，‘food ordering hotline’略显生造；‘they don't know what to say’是英语常见表达，但将‘什么都不知道’窄化为言语表达困境，忽视中文里该短语在服务场景中常暗指‘无权/无能力/无信息回应’的文化预设，未适配英语服务语境中更自然的‘they have no idea’或‘they’re completely unaware’。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配客户服务或电话支持场景的专业语境——源文隐含对热线服务低效的抱怨，应传递质疑或无奈语气，而译文平淡中性；未体现中文口语中‘那边…他们…’所携带的距离感与推诿感，目标语言风格偏字面、缺乏语境锚定，无法唤起英语母语者对‘unhelpful customer service’的预期共鸣。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘他们说什么都不知道’误译为‘they don't know what to say’（不知该说什么），而源文实际表达的是‘他们对情况一无所知/什么都不清楚’，属严重语义错位；‘那边是订餐热线’虽基本正确，但‘那边’未体现指代模糊性或语境距离感，且未传达原文略带无奈/讽刺的语用色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘订餐热线’译为‘food ordering hotline’勉强可接受，但‘他们说什么都不知道’被错误归因为言语表达障碍而非认知/信息缺失；语法上虽无硬性错误，但‘and they don't know what to say’与前句逻辑连接生硬，未能还原原文并列因果隐含关系（因是热线，故回答者无知）；整体结构松散，丢失源文紧凑讥讽语气。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘订餐热线’在英语中更惯用‘takeout/delivery order hotline’或‘food delivery line’，‘food ordering hotline’略显生造；‘they don't know what to say’是英语常见表达，但将‘什么都不知道’窄化为言语表达困境，忽视中文里该短语在服务场景中常暗指‘无权/无能力/无信息回应’的文化预设，未适配英语服务语境中更自然的‘they have no idea’或‘they’re completely unaware’。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配客户服务或电话支持场景的专业语境——源文隐含对热线服务低效的抱怨，应传递质疑或无奈语气，而译文平淡中性；未体现中文口语中‘那边…他们…’所携带的距离感与推诿感，目标语言风格偏字面、缺乏语境锚定，无法唤起英语母语者对‘unhelpful customer service’的预期共鸣。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015224,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

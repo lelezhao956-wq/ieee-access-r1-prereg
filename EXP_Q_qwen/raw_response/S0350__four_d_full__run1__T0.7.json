@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0350",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "334ca3d786c28253145a49739a2753014a8f4b5da6f326767254fee73d355337"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "063a45059b31b5d6c1f428c811663ccc4f2fce0f3e50d861d07b83bcec2aea6a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:07.244+00:00",
+  "response_received_utc": "2026-11-27T21:48:16.365+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:07.244+00:00",
+  "latency_seconds": 9.12,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:07.244+00:00",
+    "received_utc": "2026-11-27T21:48:16.365+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.12,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本保留源文语义，但未处理Reddit社区命名惯例——'r/Military'是子版块（subreddit）标识，直译为'嘿r/军事！'易被误读为‘r’是字母而非平台前缀，存在轻微语义归因模糊；'Hey'语气恰当，无遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'r/Military'作为专有社区名，译文采用音形兼顾的直译加斜杠形式，符合中文网络语境对Reddit子版块的常见指代习惯（如'r/China','r/AskHistorians'常译作'r/中国''r/历史问答'），语法正确、结构清晰、阶段反馈可闭环。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显式传达Reddit平台文化：中文用户可能不熟悉'r/'前缀的约定俗成含义，缺乏必要文化适配（如加注'Reddit军事子版块'或括号说明），导致目标文化读者需额外知识才能准确理解，属于文化映射不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配网络社区交流语境，风格简洁口语化，符合中文社交媒体问候语习惯；虽未扩展说明平台背景，但在非正式标题/招呼语场景中属可接受省略，整体语境锚定合理。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816088,
+   "id": "chatcmpl-db32d8c2-d5f9-9de1-b2d8-01d1fe5be2f0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 686,
+    "total_tokens": 1037
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本保留源文语义，但未处理Reddit社区命名惯例——'r/Military'是子版块（subreddit）标识，直译为'嘿r/军事！'易被误读为‘r’是字母而非平台前缀，存在轻微语义归因模糊；'Hey'语气恰当，无遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'r/Military'作为专有社区名，译文采用音形兼顾的直译加斜杠形式，符合中文网络语境对Reddit子版块的常见指代习惯（如'r/China','r/AskHistorians'常译作'r/中国''r/历史问答'），语法正确、结构清晰、阶段反馈可闭环。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显式传达Reddit平台文化：中文用户可能不熟悉'r/'前缀的约定俗成含义，缺乏必要文化适配（如加注'Reddit军事子版块'或括号说明），导致目标文化读者需额外知识才能准确理解，属于文化映射不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配网络社区交流语境，风格简洁口语化，符合中文社交媒体问候语习惯；虽未扩展说明平台背景，但在非正式标题/招呼语场景中属可接受省略，整体语境锚定合理。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本保留源文语义，但未处理Reddit社区命名惯例——'r/Military'是子版块（subreddit）标识，直译为'嘿r/军事！'易被误读为‘r’是字母而非平台前缀，存在轻微语义归因模糊；'Hey'语气恰当，无遗漏或误译。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语'r/Military'作为专有社区名，译文采用音形兼顾的直译加斜杠形式，符合中文网络语境对Reddit子版块的常见指代习惯（如'r/China','r/AskHistorians'常译作'r/中国''r/历史问答'），语法正确、结构清晰、阶段反馈可闭环。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显式传达Reddit平台文化：中文用户可能不熟悉'r/'前缀的约定俗成含义，缺乏必要文化适配（如加注'Reddit军事子版块'或括号说明），导致目标文化读者需额外知识才能准确理解，属于文化映射不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配网络社区交流语境，风格简洁口语化，符合中文社交媒体问候语习惯；虽未扩展说明平台背景，但在非正式标题/招呼语场景中属可接受省略，整体语境锚定合理。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012508,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

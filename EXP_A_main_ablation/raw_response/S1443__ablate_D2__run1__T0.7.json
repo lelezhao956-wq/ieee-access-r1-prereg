@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1443",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c770b867ffef32afeb0363a0b14b808de68772d034c01906a361586673f6ff9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74fcee89e0bbafcf608ea775e196852a7124f93e133d841e44118fe47ec876dc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:21.788+00:00",
+  "response_received_utc": "2026-11-27T22:04:23.153+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:21.788+00:00",
+  "latency_seconds": 1.366,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:21.788+00:00",
+    "received_utc": "2026-11-27T22:04:23.153+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.366,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2a9a3bad-822c-44b2-af74-b52e261502e7",
+   "object": "chat.completion",
+   "created": 1795817061,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'拉不到完成呀'的'拉不到'（无法拉到/无法达到）错误直译为'pull it to'，且'完成呀'的'呀'语气词丢失，整体语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文为口语化、不完整表达，未做任何语义补全或调整，直接字面翻译导致语义不通。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未处理中文口语表达'拉不到'的文化含义（可能指拉不到人/资源），译文未做任何跨文化适应，目标读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景或语言风格，'pull it to completed'在英语中不自然且无意义，完全脱离语境。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 230,
+    "total_tokens": 759,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 529
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'拉不到完成呀'的'拉不到'（无法拉到/无法达到）错误直译为'pull it to'，且'完成呀'的'呀'语气词丢失，整体语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文为口语化、不完整表达，未做任何语义补全或调整，直接字面翻译导致语义不通。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未处理中文口语表达'拉不到'的文化含义（可能指拉不到人/资源），译文未做任何跨文化适应，目标读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景或语言风格，'pull it to completed'在英语中不自然且无意义，完全脱离语境。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'拉不到完成呀'的'拉不到'（无法拉到/无法达到）错误直译为'pull it to'，且'完成呀'的'呀'语气词丢失，整体语义完全错误。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文为口语化、不完整表达，未做任何语义补全或调整，直接字面翻译导致语义不通。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未处理中文口语表达'拉不到'的文化含义（可能指拉不到人/资源），译文未做任何跨文化适应，目标读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景或语言风格，'pull it to completed'在英语中不自然且无意义，完全脱离语境。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001449,
+ "api_key_env_var": "LLM_API_KEY"
+}

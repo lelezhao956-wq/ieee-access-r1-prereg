@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1298",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dfb646bca461fe8e6ee0afc2c491998adda7f73f69f7e7d1fbb950affaa38d72"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "56a79ecb7a1667f4f16440b0bc693f1e6975a6168edb4deba3c5c6fa7cfecd0b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:52.456+00:00",
+  "response_received_utc": "2026-11-27T21:52:02.359+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:52.456+00:00",
+  "latency_seconds": 9.903,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:52.456+00:00",
+    "received_utc": "2026-11-27T21:52:02.359+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.903,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的因果逻辑和紧迫性：'立即取消'对应'Cancel immediately'，'补送来的东西肯定都凉了'被合理转化为'Everything he #PRS_ORG# sent must be cold'，其中'must be cold'恰当地体现了'肯定都凉了'的推断语气和结果状态。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并保留了占位符#PRS_ORG#，未误译或遗漏，且语法结构清晰分隔两句话，符合中文原句的祈使+解释逻辑；但源文‘他#PRS_ORG#补送来的东西’中‘补送’隐含‘弥补先前缺失/延迟’之意，译文未显化‘resend’或‘replacement’等补偿性语义，略有信息弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘东西凉了’在中文里常隐喻食物变冷、服务/时效失效，英语用‘must be cold’可被理解为字面温度，虽稍失口语化隐喻色彩，但在日常语境中属可接受直译；未引入文化不适配表达，也未过度归化，整体自然得体。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定在即时服务/外卖/物流等时效敏感场景中，'Cancel immediately'与'must be cold'形成强因果关联，准确复现原文的焦虑感与现实约束（如餐食保温、配送时效），语境一致性高。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816313,
+   "id": "chatcmpl-e4832b9d-c28a-9312-b13b-f6610c8af004",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 383,
+    "prompt_tokens": 682,
+    "total_tokens": 1065
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的因果逻辑和紧迫性：'立即取消'对应'Cancel immediately'，'补送来的东西肯定都凉了'被合理转化为'Everything he #PRS_ORG# sent must be cold'，其中'must be cold'恰当地体现了'肯定都凉了'的推断语气和结果状态。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并保留了占位符#PRS_ORG#，未误译或遗漏，且语法结构清晰分隔两句话，符合中文原句的祈使+解释逻辑；但源文‘他#PRS_ORG#补送来的东西’中‘补送’隐含‘弥补先前缺失/延迟’之意，译文未显化‘resend’或‘replacement’等补偿性语义，略有信息弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘东西凉了’在中文里常隐喻食物变冷、服务/时效失效，英语用‘must be cold’可被理解为字面温度，虽稍失口语化隐喻色彩，但在日常语境中属可接受直译；未引入文化不适配表达，也未过度归化，整体自然得体。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定在即时服务/外卖/物流等时效敏感场景中，'Cancel immediately'与'must be cold'形成强因果关联，准确复现原文的焦虑感与现实约束（如餐食保温、配送时效），语境一致性高。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的因果逻辑和紧迫性：'立即取消'对应'Cancel immediately'，'补送来的东西肯定都凉了'被合理转化为'Everything he #PRS_ORG# sent must be cold'，其中'must be cold'恰当地体现了'肯定都凉了'的推断语气和结果状态。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并保留了占位符#PRS_ORG#，未误译或遗漏，且语法结构清晰分隔两句话，符合中文原句的祈使+解释逻辑；但源文‘他#PRS_ORG#补送来的东西’中‘补送’隐含‘弥补先前缺失/延迟’之意，译文未显化‘resend’或‘replacement’等补偿性语义，略有信息弱化。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘东西凉了’在中文里常隐喻食物变冷、服务/时效失效，英语用‘must be cold’可被理解为字面温度，虽稍失口语化隐喻色彩，但在日常语境中属可接受直译；未引入文化不适配表达，也未过度归化，整体自然得体。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定在即时服务/外卖/物流等时效敏感场景中，'Cancel immediately'与'must be cold'形成强因果关联，准确复现原文的焦虑感与现实约束（如餐食保温、配送时效），语境一致性高。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013116,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

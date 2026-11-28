@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1710",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5ca5c96cd0e5f2f404f499750fff388af1740fd265645b15916a6e0d07569b53"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e674ea42355a6a68bc643c85386de31ea3915e06c4bd33d91b1547645f11fe44",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:11.512+00:00",
+  "response_received_utc": "2026-11-27T21:43:21.599+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:11.512+00:00",
+  "latency_seconds": 10.087,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:11.512+00:00",
+    "received_utc": "2026-11-27T21:43:21.599+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.087,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'water green integrated service area'语序混乱且概念错误，应为'green integrated waterborne service area'或类似专业表达；'pollutant reception'为生硬直译，规范术语应为'pollutant reception and disposal services'；'Yangtze River ships'错误归因主体，原文指服务区对船舶的服务能力提升，非船舶自身能力提升，造成语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'水上绿色综合服务区'译为'water green integrated service area'未体现'水上（水运/航运）'的专业属性；第二句主语错置导致逻辑关系断裂；语法结构虽表面完整，但准确性与一致性缺失，段落逻辑未清晰复现源文因果关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文避免使用中国文化专有习语，采用中性技术表述，符合国际航运政策文本惯例；虽未显性调整文化负载项，但通过去语境化处理规避了潜在文化冲突，基本适配目标读者（国际海事从业者）的认知框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏领域适配性：'green shipping'在IMO及长江经济带政策语境中特指低碳、零排放、生态友好型航运系统，需体现全生命周期治理；'pollutant reception'未反映中国长江船舶污染物‘接收—转运—处置—监管’闭环管理体系，术语失准且弱化政策深度；未体现‘全覆盖’所隐含的行政统筹与基础设施网络化内涵。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815792,
+   "id": "chatcmpl-b83b09a9-139d-957d-aaca-7f1335f5469e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 392,
+    "prompt_tokens": 748,
+    "total_tokens": 1140
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'water green integrated service area'语序混乱且概念错误，应为'green integrated waterborne service area'或类似专业表达；'pollutant reception'为生硬直译，规范术语应为'pollutant reception and disposal services'；'Yangtze River ships'错误归因主体，原文指服务区对船舶的服务能力提升，非船舶自身能力提升，造成语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'水上绿色综合服务区'译为'water green integrated service area'未体现'水上（水运/航运）'的专业属性；第二句主语错置导致逻辑关系断裂；语法结构虽表面完整，但准确性与一致性缺失，段落逻辑未清晰复现源文因果关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文避免使用中国文化专有习语，采用中性技术表述，符合国际航运政策文本惯例；虽未显性调整文化负载项，但通过去语境化处理规避了潜在文化冲突，基本适配目标读者（国际海事从业者）的认知框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏领域适配性：'green shipping'在IMO及长江经济带政策语境中特指低碳、零排放、生态友好型航运系统，需体现全生命周期治理；'pollutant reception'未反映中国长江船舶污染物‘接收—转运—处置—监管’闭环管理体系，术语失准且弱化政策深度；未体现‘全覆盖’所隐含的行政统筹与基础设施网络化内涵。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'water green integrated service area'语序混乱且概念错误，应为'green integrated waterborne service area'或类似专业表达；'pollutant reception'为生硬直译，规范术语应为'pollutant reception and disposal services'；'Yangtze River ships'错误归因主体，原文指服务区对船舶的服务能力提升，非船舶自身能力提升，造成语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'水上绿色综合服务区'译为'water green integrated service area'未体现'水上（水运/航运）'的专业属性；第二句主语错置导致逻辑关系断裂；语法结构虽表面完整，但准确性与一致性缺失，段落逻辑未清晰复现源文因果关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文避免使用中国文化专有习语，采用中性技术表述，符合国际航运政策文本惯例；虽未显性调整文化负载项，但通过去语境化处理规避了潜在文化冲突，基本适配目标读者（国际海事从业者）的认知框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏领域适配性：'green shipping'在IMO及长江经济带政策语境中特指低碳、零排放、生态友好型航运系统，需体现全生命周期治理；'pollutant reception'未反映中国长江船舶污染物‘接收—转运—处置—监管’闭环管理体系，术语失准且弱化政策深度；未体现‘全覆盖’所隐含的行政统筹与基础设施网络化内涵。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013824,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

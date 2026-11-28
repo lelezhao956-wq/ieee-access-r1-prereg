@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0300",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c5225a38f9fb51488657429563c6cc71b4088778121183ea07d28fff280db2c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "01b8a1ca9522c600bd6002da541a185d0a081db862004268db1a5bab7da53663",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:39.161+00:00",
+  "response_received_utc": "2026-11-27T22:11:48.270+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:39.161+00:00",
+  "latency_seconds": 9.109,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:39.161+00:00",
+    "received_utc": "2026-11-27T22:11:48.270+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.109,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘in my view’被误译为‘在我这里可以看到’，属语义归因偏差；‘the rider accidentally marked the order as delivered’中‘accidentally’准确译出，但‘marked...as delivered’宜译为‘标记为‘已送达’’而非‘已送货’（后者偏物流操作术语，与平台常用状态不符）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘rider’‘marked as delivered’译法基本恰当；准确性整体良好，但‘here’重复翻译（‘这里’出现三次）导致冗余；语法无硬伤，但句式略显口语堆砌，影响专业一致性\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘骑手’是本地化标准译法（对应外卖/跑腿平台语境），‘已送达’虽未采用，但‘已送货’在中文电商语境中可接受；无文化习语冲突，表达符合中文客服沟通规范\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配O2O订单管理场景，但‘已送货’不如行业通用术语‘已送达’精准（如美团、饿了么均用‘已送达’）；语气贴近中文客服口吻，但‘您的订单’添加所有格属过度本地化，源文并无明确指称对象，易引发用户归属疑惑\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817500,
+   "id": "chatcmpl-0cd06380-4b9e-9042-8d57-d25feef50d9a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 713,
+    "total_tokens": 1061
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘in my view’被误译为‘在我这里可以看到’，属语义归因偏差；‘the rider accidentally marked the order as delivered’中‘accidentally’准确译出，但‘marked...as delivered’宜译为‘标记为‘已送达’’而非‘已送货’（后者偏物流操作术语，与平台常用状态不符）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘rider’‘marked as delivered’译法基本恰当；准确性整体良好，但‘here’重复翻译（‘这里’出现三次）导致冗余；语法无硬伤，但句式略显口语堆砌，影响专业一致性\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘骑手’是本地化标准译法（对应外卖/跑腿平台语境），‘已送达’虽未采用，但‘已送货’在中文电商语境中可接受；无文化习语冲突，表达符合中文客服沟通规范\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配O2O订单管理场景，但‘已送货’不如行业通用术语‘已送达’精准（如美团、饿了么均用‘已送达’）；语气贴近中文客服口吻，但‘您的订单’添加所有格属过度本地化，源文并无明确指称对象，易引发用户归属疑惑\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘in my view’被误译为‘在我这里可以看到’，属语义归因偏差；‘the rider accidentally marked the order as delivered’中‘accidentally’准确译出，但‘marked...as delivered’宜译为‘标记为‘已送达’’而非‘已送货’（后者偏物流操作术语，与平台常用状态不符）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘rider’‘marked as delivered’译法基本恰当；准确性整体良好，但‘here’重复翻译（‘这里’出现三次）导致冗余；语法无硬伤，但句式略显口语堆砌，影响专业一致性\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘骑手’是本地化标准译法（对应外卖/跑腿平台语境），‘已送达’虽未采用，但‘已送货’在中文电商语境中可接受；无文化习语冲突，表达符合中文客服沟通规范\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配O2O订单管理场景，但‘已送货’不如行业通用术语‘已送达’精准（如美团、饿了么均用‘已送达’）；语气贴近中文客服口吻，但‘您的订单’添加所有格属过度本地化，源文并无明确指称对象，易引发用户归属疑惑\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012664,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

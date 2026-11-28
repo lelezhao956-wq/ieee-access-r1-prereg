@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1056",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "75b001563e41f2a1ec945878db99ca590480c4af5a1ff86d808a58f5671faa5c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ce38029058880126dbe35985b61c52b656cd6b6f57afadce25c6e733b18e6583",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:00.861+00:00",
+  "response_received_utc": "2026-11-27T21:37:11.192+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:00.861+00:00",
+  "latency_seconds": 10.331,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:00.861+00:00",
+    "received_utc": "2026-11-27T21:37:11.192+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.331,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘白木耳’未译为标准学名Tremella fuciformis，‘补脑、提神、美容、嫩肤’被直译为tonifying brain, refreshing mind, cosmetic, rejuvenating skin，其中cosmetic为形容词误作名词，rejuvenating skin不准确；‘阴虚火旺不受参茸等温热滋补’被严重误译为‘without warmth and nourishing such as ginseng matsutake’，逻辑混乱且术语错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘白木耳’‘参茸’‘阴虚火旺’译法失当；段落结构虽保留源文三段式，但语法混乱（如并列动词堆砌无连接词、tropism to...不符合英语医学表达习惯）、准确性差，整体一致性崩塌\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对TCM概念进行目标文化适配：未采用WHO/ICD或NIH认可的术语体系（如Yin deficiency with effulgent fire应译为Yin deficiency with deficient heat or false heat），‘参茸’直译ginseng matsutake属文化错配（rong指antler velvet，非matsutake），cosmetic/nourishing skin等表述违背英语医学文本规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配中医药专业语境：缺乏学名、药性归经的标准英文表述（如‘性平’应译as neutral in nature而非flat nature），未遵循FDA/EMA草药文件或《中药英译指南》惯例，学术可信度极低\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815421,
+   "id": "chatcmpl-798b1fe1-3041-9f09-af7f-2720a36af30d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 409,
+    "prompt_tokens": 934,
+    "total_tokens": 1343
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘白木耳’未译为标准学名Tremella fuciformis，‘补脑、提神、美容、嫩肤’被直译为tonifying brain, refreshing mind, cosmetic, rejuvenating skin，其中cosmetic为形容词误作名词，rejuvenating skin不准确；‘阴虚火旺不受参茸等温热滋补’被严重误译为‘without warmth and nourishing such as ginseng matsutake’，逻辑混乱且术语错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘白木耳’‘参茸’‘阴虚火旺’译法失当；段落结构虽保留源文三段式，但语法混乱（如并列动词堆砌无连接词、tropism to...不符合英语医学表达习惯）、准确性差，整体一致性崩塌\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对TCM概念进行目标文化适配：未采用WHO/ICD或NIH认可的术语体系（如Yin deficiency with effulgent fire应译为Yin deficiency with deficient heat or false heat），‘参茸’直译ginseng matsutake属文化错配（rong指antler velvet，非matsutake），cosmetic/nourishing skin等表述违背英语医学文本规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配中医药专业语境：缺乏学名、药性归经的标准英文表述（如‘性平’应译as neutral in nature而非flat nature），未遵循FDA/EMA草药文件或《中药英译指南》惯例，学术可信度极低\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘白木耳’未译为标准学名Tremella fuciformis，‘补脑、提神、美容、嫩肤’被直译为tonifying brain, refreshing mind, cosmetic, rejuvenating skin，其中cosmetic为形容词误作名词，rejuvenating skin不准确；‘阴虚火旺不受参茸等温热滋补’被严重误译为‘without warmth and nourishing such as ginseng matsutake’，逻辑混乱且术语错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘白木耳’‘参茸’‘阴虚火旺’译法失当；段落结构虽保留源文三段式，但语法混乱（如并列动词堆砌无连接词、tropism to...不符合英语医学表达习惯）、准确性差，整体一致性崩塌\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对TCM概念进行目标文化适配：未采用WHO/ICD或NIH认可的术语体系（如Yin deficiency with effulgent fire应译为Yin deficiency with deficient heat or false heat），‘参茸’直译ginseng matsutake属文化错配（rong指antler velvet，非matsutake），cosmetic/nourishing skin等表述违背英语医学文本规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配中医药专业语境：缺乏学名、药性归经的标准英文表述（如‘性平’应译as neutral in nature而非flat nature），未遵循FDA/EMA草药文件或《中药英译指南》惯例，学术可信度极低\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015652,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

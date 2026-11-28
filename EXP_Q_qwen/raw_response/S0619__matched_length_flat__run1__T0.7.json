@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0619",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2330d80be0a845258ecc1aef884de8f651e30986a3ebb74afed1e26718d987cf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "38cb1dbd77416a4154cd21f8e2bf27c9035134575fd62030de5c12f2f8c68fbd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:30.801+00:00",
+  "response_received_utc": "2026-11-27T21:49:39.873+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:30.801+00:00",
+  "latency_seconds": 9.072,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:30.801+00:00",
+    "received_utc": "2026-11-27T21:49:39.873+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.072,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心语义（企业-D号有三个 shuttlebays），但将 'shuttlebays' 误译为‘班车舱’，严重偏离原意（应为‘穿梭机舱’或‘航天飞机机库’），且星号格式混乱导致专有名词辨识度下降。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现原文中斜体和加粗的排版标记意图（*The Next Generation* 和 Enterprise-D 是标志性专有名词，需明确突出），星号使用随意、不一致，削弱了术语层级与提示结构，未能有效路由读者对关键实体的认知。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Shuttlebay’是《星际迷航》系列高度特化的科幻技术术语，中文圈普遍接受译法为‘穿梭机舱’或‘穿梭机库’；‘班车舱’是日常交通词汇，完全错置文化语境，引发严重认知错位，丧失科幻设定的专业性与IP辨识度。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出这是《星际迷航：下一代》的设定，保留了基本作品名和舰船名框架，但术语失准与格式混乱削弱了在科幻粉丝语境中的可信度与沉浸感，上下文锚定处于勉强可识别但明显失真的状态。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816171,
+   "id": "chatcmpl-834ea0e9-a309-9dae-88e2-3920d6ba7370",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 696,
+    "total_tokens": 1044
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心语义（企业-D号有三个 shuttlebays），但将 'shuttlebays' 误译为‘班车舱’，严重偏离原意（应为‘穿梭机舱’或‘航天飞机机库’），且星号格式混乱导致专有名词辨识度下降。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现原文中斜体和加粗的排版标记意图（*The Next Generation* 和 Enterprise-D 是标志性专有名词，需明确突出），星号使用随意、不一致，削弱了术语层级与提示结构，未能有效路由读者对关键实体的认知。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Shuttlebay’是《星际迷航》系列高度特化的科幻技术术语，中文圈普遍接受译法为‘穿梭机舱’或‘穿梭机库’；‘班车舱’是日常交通词汇，完全错置文化语境，引发严重认知错位，丧失科幻设定的专业性与IP辨识度。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出这是《星际迷航：下一代》的设定，保留了基本作品名和舰船名框架，但术语失准与格式混乱削弱了在科幻粉丝语境中的可信度与沉浸感，上下文锚定处于勉强可识别但明显失真的状态。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心语义（企业-D号有三个 shuttlebays），但将 'shuttlebays' 误译为‘班车舱’，严重偏离原意（应为‘穿梭机舱’或‘航天飞机机库’），且星号格式混乱导致专有名词辨识度下降。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未体现原文中斜体和加粗的排版标记意图（*The Next Generation* 和 Enterprise-D 是标志性专有名词，需明确突出），星号使用随意、不一致，削弱了术语层级与提示结构，未能有效路由读者对关键实体的认知。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘Shuttlebay’是《星际迷航》系列高度特化的科幻技术术语，中文圈普遍接受译法为‘穿梭机舱’或‘穿梭机库’；‘班车舱’是日常交通词汇，完全错置文化语境，引发严重认知错位，丧失科幻设定的专业性与IP辨识度。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出这是《星际迷航：下一代》的设定，保留了基本作品名和舰船名框架，但术语失准与格式混乱削弱了在科幻粉丝语境中的可信度与沉浸感，上下文锚定处于勉强可识别但明显失真的状态。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012528,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

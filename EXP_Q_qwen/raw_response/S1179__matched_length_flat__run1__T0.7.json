@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1179",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3266f5b83509887ff255b60457ca8d458b1788d62ea477c0b3ed7c05ddc4e20d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3f7fbfaafa6cb53211dc61fc5f85856843493945fa230a07188fe503627db8df",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:04.526+00:00",
+  "response_received_utc": "2026-11-27T21:51:13.900+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:04.526+00:00",
+  "latency_seconds": 9.374,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:04.526+00:00",
+    "received_utc": "2026-11-27T21:51:13.900+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.374,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘较温和的疾病’译为‘a mild disease’弱化了‘较’所隐含的比较级含义（应体现与此前毒株或预期严重程度的对比），且机构名称翻译存在术语不规范问题（如‘African Institute of health’缺少冠词和大小写错误，应为‘African Institute for Health’或标准名称）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，主语、引述动词、引用来源、直接引语等要素完整对应，无添加、删减或错位，句式转换自然符合英语表达习惯\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"机构名称未使用国际通用标准译名（如南非实际存在的‘Africa Health Research Institute’或‘KwaZulu-Natal Research Institute for Tuberculosis and HIV’等可能指涉对象），且‘国家传染病研究所’直译为‘National Institute of infectious diseases’未按英语惯例处理为‘National Institute of Infectious Diseases’（专有名词首字母大写），属跨文化术语适配瑕疵\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在公共卫生语境下整体得体，但‘at present’略显口语化，不如‘Currently’正式；引号内小写‘at present’违反英文直接引语首词大写规范，影响专业文本可信度\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816265,
+   "id": "chatcmpl-2a1ed019-edc1-92a4-9f1a-430556d004fd",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 738,
+    "total_tokens": 1101
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘较温和的疾病’译为‘a mild disease’弱化了‘较’所隐含的比较级含义（应体现与此前毒株或预期严重程度的对比），且机构名称翻译存在术语不规范问题（如‘African Institute of health’缺少冠词和大小写错误，应为‘African Institute for Health’或标准名称）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，主语、引述动词、引用来源、直接引语等要素完整对应，无添加、删减或错位，句式转换自然符合英语表达习惯\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"机构名称未使用国际通用标准译名（如南非实际存在的‘Africa Health Research Institute’或‘KwaZulu-Natal Research Institute for Tuberculosis and HIV’等可能指涉对象），且‘国家传染病研究所’直译为‘National Institute of infectious diseases’未按英语惯例处理为‘National Institute of Infectious Diseases’（专有名词首字母大写），属跨文化术语适配瑕疵\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在公共卫生语境下整体得体，但‘at present’略显口语化，不如‘Currently’正式；引号内小写‘at present’违反英文直接引语首词大写规范，影响专业文本可信度\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘较温和的疾病’译为‘a mild disease’弱化了‘较’所隐含的比较级含义（应体现与此前毒株或预期严重程度的对比），且机构名称翻译存在术语不规范问题（如‘African Institute of health’缺少冠词和大小写错误，应为‘African Institute for Health’或标准名称）\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，主语、引述动词、引用来源、直接引语等要素完整对应，无添加、删减或错位，句式转换自然符合英语表达习惯\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"机构名称未使用国际通用标准译名（如南非实际存在的‘Africa Health Research Institute’或‘KwaZulu-Natal Research Institute for Tuberculosis and HIV’等可能指涉对象），且‘国家传染病研究所’直译为‘National Institute of infectious diseases’未按英语惯例处理为‘National Institute of Infectious Diseases’（专有名词首字母大写），属跨文化术语适配瑕疵\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文在公共卫生语境下整体得体，但‘at present’略显口语化，不如‘Currently’正式；引号内小写‘at present’违反英文直接引语首词大写规范，影响专业文本可信度\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013164,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

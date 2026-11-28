@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1127",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f3de9ee544a5c0401c77397fe3540541059834274b87da8335c94f817fdf8344"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1d7ab16d8094d40aa1ac323b233328fe68330bfcf8abe6945a2fdda2bf8305c5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:22.000+00:00",
+  "response_received_utc": "2026-11-27T23:09:24.163+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:22.000+00:00",
+  "latency_seconds": 2.163,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:22.000+00:00",
+    "received_utc": "2026-11-27T23:09:24.163+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.163,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cbef6f7a-44f5-412a-a00c-b59a1609a61d",
+   "object": "chat.completion",
+   "created": 1795820962,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义遗漏（如“冲榜”“盘踞”“冲向新战场”），误译“bluff shape”（应为“cliff shape”），且“artificial heating”等直译未准确传达比喻义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“孤峰状”“锯齿状”“断崖状”译法生硬且“断崖状”误译，语法结构（如“to ensure the topic ranks on the top ones”）造成歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化隐喻（如“热搜”“冲榜”“战场”）直译后失去原意，未考虑目标文化对网络热词的理解，表达不符合英语习惯。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 212,
+    "total_tokens": 861,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 137
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义遗漏（如“冲榜”“盘踞”“冲向新战场”），误译“bluff shape”（应为“cliff shape”），且“artificial heating”等直译未准确传达比喻义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“孤峰状”“锯齿状”“断崖状”译法生硬且“断崖状”误译，语法结构（如“to ensure the topic ranks on the top ones”）造成歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化隐喻（如“热搜”“冲榜”“战场”）直译后失去原意，未考虑目标文化对网络热词的理解，表达不符合英语习惯。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义遗漏（如“冲榜”“盘踞”“冲向新战场”），误译“bluff shape”（应为“cliff shape”），且“artificial heating”等直译未准确传达比喻义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“孤峰状”“锯齿状”“断崖状”译法生硬且“断崖状”误译，语法结构（如“to ensure the topic ranks on the top ones”）造成歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化隐喻（如“热搜”“冲榜”“战场”）直译后失去原意，未考虑目标文化对网络热词的理解，表达不符合英语习惯。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00099524,
+ "api_key_env_var": "LLM_API_KEY"
+}

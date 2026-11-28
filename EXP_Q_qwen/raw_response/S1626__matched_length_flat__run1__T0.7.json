@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1626",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "feb5c42304867177c942faa2c061f0440d0cee375cc17a3800897f169cd45611"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "59c2fa9bfc7141a10f9c3106582b836fa785dde2b7f9c35bf3afab8797974dab",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:03.988+00:00",
+  "response_received_utc": "2026-11-27T21:57:13.572+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:03.988+00:00",
+  "latency_seconds": 9.584,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:03.988+00:00",
+    "received_utc": "2026-11-27T21:57:13.572+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.584,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'采完绿茶采红茶、黑茶'被误译为按顺序采摘三种茶（且重复‘black tea’），而原文指全年分季采摘不同茶类；‘一年四季有收入’被窄化为‘第四季度’，‘直线上升’直译失当，未传达产值持续显著增长的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确响应源文核心信息流——专家观点→多茶类轮作模式→全年持续增收→产值显著提升；关键逻辑链断裂，时间维度（四季→第四季度）、因果关系（轮作→增收→增值）均被扭曲，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留‘tea farmers’‘tea garden’等基本文化实体，但将中国茶产业中‘绿茶/红茶/黑茶’季节性轮采的生产实践简化为机械排序，且误植‘fourth quarter’这一西方财年概念，削弱了本土农业时序文化的准确传递。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中国茶区实际生产语境：茶园并非仅在Q4产收，而是春采绿茶、夏秋制红茶、冬制黑茶，实现全年劳作与收益；‘straight line rise’缺乏经济语境支撑，应为‘steady/sustained increase’或‘sharply increases’更符合产业报道惯例。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816624,
+   "id": "chatcmpl-89c275d3-ba9d-9210-8ea8-9a4a00f8d321",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 720,
+    "total_tokens": 1088
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'采完绿茶采红茶、黑茶'被误译为按顺序采摘三种茶（且重复‘black tea’），而原文指全年分季采摘不同茶类；‘一年四季有收入’被窄化为‘第四季度’，‘直线上升’直译失当，未传达产值持续显著增长的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确响应源文核心信息流——专家观点→多茶类轮作模式→全年持续增收→产值显著提升；关键逻辑链断裂，时间维度（四季→第四季度）、因果关系（轮作→增收→增值）均被扭曲，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留‘tea farmers’‘tea garden’等基本文化实体，但将中国茶产业中‘绿茶/红茶/黑茶’季节性轮采的生产实践简化为机械排序，且误植‘fourth quarter’这一西方财年概念，削弱了本土农业时序文化的准确传递。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中国茶区实际生产语境：茶园并非仅在Q4产收，而是春采绿茶、夏秋制红茶、冬制黑茶，实现全年劳作与收益；‘straight line rise’缺乏经济语境支撑，应为‘steady/sustained increase’或‘sharply increases’更符合产业报道惯例。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'采完绿茶采红茶、黑茶'被误译为按顺序采摘三种茶（且重复‘black tea’），而原文指全年分季采摘不同茶类；‘一年四季有收入’被窄化为‘第四季度’，‘直线上升’直译失当，未传达产值持续显著增长的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确响应源文核心信息流——专家观点→多茶类轮作模式→全年持续增收→产值显著提升；关键逻辑链断裂，时间维度（四季→第四季度）、因果关系（轮作→增收→增值）均被扭曲，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽保留‘tea farmers’‘tea garden’等基本文化实体，但将中国茶产业中‘绿茶/红茶/黑茶’季节性轮采的生产实践简化为机械排序，且误植‘fourth quarter’这一西方财年概念，削弱了本土农业时序文化的准确传递。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离中国茶区实际生产语境：茶园并非仅在Q4产收，而是春采绿茶、夏秋制红茶、冬制黑茶，实现全年劳作与收益；‘straight line rise’缺乏经济语境支撑，应为‘steady/sustained increase’或‘sharply increases’更符合产业报道惯例。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001312,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

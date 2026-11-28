@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0086",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a5cf75ee1f777bf4a18dbf1eeefb20f18240231c35eea5246c0322128cf8d8cb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bc3a8dd3fd622a8157cf6f79d39714fd99146ff88cecfcbad3e11f498e7598c6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:43.310+00:00",
+  "response_received_utc": "2026-11-27T22:18:52.475+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:43.310+00:00",
+  "latency_seconds": 9.165,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:43.310+00:00",
+    "received_utc": "2026-11-27T22:18:52.475+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.165,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘Mt. Rainier Gondola’未规范译为‘雷尼尔山缆车’（缺失‘山’字易致歧义），且‘因为风达到……’略显生硬，宜作‘因风速达……’更符合中文因果表达习惯。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑顺序一致，主次关系（‘除了……外’+‘当天早些时候……’）清晰对应，仅连接词‘因为’稍欠凝练，未影响信息路由准确性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"地名‘Mt. Rainier’采用通用中文译名‘雷尼尔山’（虽译文中误加句点，属排版瑕疵而非文化误读），单位换算（100 mph → 161 km/h）准确，符合中文读者认知惯例，无文化错置或冗余本地化。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在滑雪度假村运营语境中准确，‘滑坡’‘缆车’‘风速’等术语使用得当；但‘关闭发生滑坡的地区’略显宽泛，源文‘the area where the slide occurred’更强调特定滑坡事发区域，中文可优化为‘滑坡发生区域’以强化现场感。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817924,
+   "id": "chatcmpl-f8406ec0-0017-9816-88aa-6f9022e0b035",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 739,
+    "total_tokens": 1093
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘Mt. Rainier Gondola’未规范译为‘雷尼尔山缆车’（缺失‘山’字易致歧义），且‘因为风达到……’略显生硬，宜作‘因风速达……’更符合中文因果表达习惯。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑顺序一致，主次关系（‘除了……外’+‘当天早些时候……’）清晰对应，仅连接词‘因为’稍欠凝练，未影响信息路由准确性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"地名‘Mt. Rainier’采用通用中文译名‘雷尼尔山’（虽译文中误加句点，属排版瑕疵而非文化误读），单位换算（100 mph → 161 km/h）准确，符合中文读者认知惯例，无文化错置或冗余本地化。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在滑雪度假村运营语境中准确，‘滑坡’‘缆车’‘风速’等术语使用得当；但‘关闭发生滑坡的地区’略显宽泛，源文‘the area where the slide occurred’更强调特定滑坡事发区域，中文可优化为‘滑坡发生区域’以强化现场感。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘Mt. Rainier Gondola’未规范译为‘雷尼尔山缆车’（缺失‘山’字易致歧义），且‘因为风达到……’略显生硬，宜作‘因风速达……’更符合中文因果表达习惯。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构与源文逻辑顺序一致，主次关系（‘除了……外’+‘当天早些时候……’）清晰对应，仅连接词‘因为’稍欠凝练，未影响信息路由准确性。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"地名‘Mt. Rainier’采用通用中文译名‘雷尼尔山’（虽译文中误加句点，属排版瑕疵而非文化误读），单位换算（100 mph → 161 km/h）准确，符合中文读者认知惯例，无文化错置或冗余本地化。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在滑雪度假村运营语境中准确，‘滑坡’‘缆车’‘风速’等术语使用得当；但‘关闭发生滑坡的地区’略显宽泛，源文‘the area where the slide occurred’更强调特定滑坡事发区域，中文可优化为‘滑坡发生区域’以强化现场感。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012992,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

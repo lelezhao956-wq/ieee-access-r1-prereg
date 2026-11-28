@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1162",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d45aaf0bbae632145400f41147ff1ffbcef9b0559b5ed8bd469e6624ab2dfa85"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "66ca0c3a2679d3b9868604768ca1d32f9e190257d979d15812af525b67ba1ac3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:37.723+00:00",
+  "response_received_utc": "2026-11-27T22:36:39.001+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:37.723+00:00",
+  "latency_seconds": 1.278,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:37.723+00:00",
+    "received_utc": "2026-11-27T22:36:39.001+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.278,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "367e0d93-f84b-4dd6-8ffd-dd73c62db8c3",
+   "object": "chat.completion",
+   "created": 1795818997,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation omits the discourse marker '好的' (OK) and the restrictive focus '只' (only), and renders '只怕' as 'I am afraid', which loses the sense of 'I'm only worried that'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms '好的' and '只' are untranslated or dropped, and the error is one of omission and weakened modality rather than outright mistranslation.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The literal rendering 'I am afraid' is acceptable in English but does not fully capture the Chinese expression of mild worry introduced by '只怕'.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation fits a conversational context but loses the speaker's initial agreement and the nuance of 'only worried', reducing contextual fidelity.\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 714,
+    "completion_tokens": 224,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 714
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation omits the discourse marker '好的' (OK) and the restrictive focus '只' (only), and renders '只怕' as 'I am afraid', which loses the sense of 'I'm only worried that'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms '好的' and '只' are untranslated or dropped, and the error is one of omission and weakened modality rather than outright mistranslation.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The literal rendering 'I am afraid' is acceptable in English but does not fully capture the Chinese expression of mild worry introduced by '只怕'.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation fits a conversational context but loses the speaker's initial agreement and the nuance of 'only worried', reducing contextual fidelity.\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation omits the discourse marker '好的' (OK) and the restrictive focus '只' (only), and renders '只怕' as 'I am afraid', which loses the sense of 'I'm only worried that'.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms '好的' and '只' are untranslated or dropped, and the error is one of omission and weakened modality rather than outright mistranslation.\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"The literal rendering 'I am afraid' is acceptable in English but does not fully capture the Chinese expression of mild worry introduced by '只怕'.\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"The translation fits a conversational context but loses the speaker's initial agreement and the nuance of 'only worried', reducing contextual fidelity.\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00161,
+ "api_key_env_var": "LLM_API_KEY"
+}

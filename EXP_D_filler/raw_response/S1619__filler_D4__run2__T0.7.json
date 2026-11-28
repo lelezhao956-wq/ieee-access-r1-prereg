@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1619",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1425ed6b3ce1657e4a787c3da443fefa61d886c4846db3fa5283bbff3230c532"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e84de2eb7727de1fbfc70de29d8d019cc4a6d0f1b9f7cb0f4bce5a608f4de772",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:31.390+00:00",
+  "response_received_utc": "2026-11-27T21:53:34.331+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:31.390+00:00",
+  "latency_seconds": 2.941,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:31.390+00:00",
+    "received_utc": "2026-11-27T21:53:34.331+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.94,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "057b5629-ab07-4158-9e9d-0241f29cfabe",
+   "object": "chat.completion",
+   "created": 1795816411,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义遗漏：源文“所在市（地、州、盟）及所在直辖市”中的“及”表示并列关系，译文“the cities ... and the municipalities where they are located”中的“where they are located”可能被误解为修饰municipalities，造成逻辑歧义；此外“flags”（旗）和“alliances”（盟）的译法可能使目标读者难以理解其行政含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“口岸城市”“县（市、区、旗）”“市（地、州、盟）”“直辖市”等译法基本对应，但“flags”和“alliances”作为行政单位直译不够恰当；译文准确度尚可，但“make announcements”主语不一致造成语法结构歧义，影响语义清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文对“直辖市”采用“municipalities directly under the Central Government”是合理的文化补偿，但“flags”（旗）和“alliances”（盟）直译未考虑目标文化背景，可能造成理解障碍；整体跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读全文后，译文整体结构基本对应源文，但后半句“The specific limits are determined by... and make announcements”存在语法主语不一致，影响整体连贯性和准确性。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 763,
+    "completion_tokens": 354,
+    "total_tokens": 1117,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 251
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义遗漏：源文“所在市（地、州、盟）及所在直辖市”中的“及”表示并列关系，译文“the cities ... and the municipalities where they are located”中的“where they are located”可能被误解为修饰municipalities，造成逻辑歧义；此外“flags”（旗）和“alliances”（盟）的译法可能使目标读者难以理解其行政含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“口岸城市”“县（市、区、旗）”“市（地、州、盟）”“直辖市”等译法基本对应，但“flags”和“alliances”作为行政单位直译不够恰当；译文准确度尚可，但“make announcements”主语不一致造成语法结构歧义，影响语义清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文对“直辖市”采用“municipalities directly under the Central Government”是合理的文化补偿，但“flags”（旗）和“alliances”（盟）直译未考虑目标文化背景，可能造成理解障碍；整体跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读全文后，译文整体结构基本对应源文，但后半句“The specific limits are determined by... and make announcements”存在语法主语不一致，影响整体连贯性和准确性。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义遗漏：源文“所在市（地、州、盟）及所在直辖市”中的“及”表示并列关系，译文“the cities ... and the municipalities where they are located”中的“where they are located”可能被误解为修饰municipalities，造成逻辑歧义；此外“flags”（旗）和“alliances”（盟）的译法可能使目标读者难以理解其行政含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“口岸城市”“县（市、区、旗）”“市（地、州、盟）”“直辖市”等译法基本对应，但“flags”和“alliances”作为行政单位直译不够恰当；译文准确度尚可，但“make announcements”主语不一致造成语法结构歧义，影响语义清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文对“直辖市”采用“municipalities directly under the Central Government”是合理的文化补偿，但“flags”（旗）和“alliances”（盟）直译未考虑目标文化背景，可能造成理解障碍；整体跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"通读全文后，译文整体结构基本对应源文，但后半句“The specific limits are determined by... and make announcements”存在语法主语不一致，影响整体连贯性和准确性。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00167724,
+ "api_key_env_var": "LLM_API_KEY"
+}

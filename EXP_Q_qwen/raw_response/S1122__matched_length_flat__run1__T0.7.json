@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1122",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "90609c4cc35da491e18dacd11af97a109f6667ef90bd659a5855ae94fca43fc4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d79e78ff7cb6ce0e46ebdcb1ffbc2dd40729055153be37a626af7887c352f07a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:35.112+00:00",
+  "response_received_utc": "2026-11-27T22:14:45.319+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:35.112+00:00",
+  "latency_seconds": 10.206,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:35.112+00:00",
+    "received_utc": "2026-11-27T22:14:45.319+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.206,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息（5%全区比例、380人总数、10%到校比例），但存在关键语义偏差：'special students'易被理解为有残疾的学生，而中文‘特长生’特指在艺术、体育等某方面有突出才能并通过专门测试录取的学生；此外‘to school ratio’表述不准确，应为‘per-school allocation’或‘school-level quota’，且句法松散导致逻辑关系模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业教育政策文本的常见表达惯例，如将‘小学升初中特长生入学比例’直译为‘elementary school to junior high school special students enrollment ratio’，冗长且术语失当；未识别并激活‘特长生’在国际教育语境中的标准译法（e.g., ‘students admitted via talent-based admissions’），提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英教育体制关键差异：中国‘特长生招生’是特定升学通道，而英语世界无直接对应制度；译文用‘special students’触发西方特殊教育联想（如SPED），造成严重文化误读，未能通过加注、改写或术语本地化实现有效跨文化映射。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出这是北京东城区教育政策文本，保留了‘Dongcheng District’和数字指标，但在政策语境中缺失关键限定——如‘admissions via talent-based criteria’应明确其选拔性质及与常规招生的并行关系，上下文锚定不够精准。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817676,
+   "id": "chatcmpl-c4427e17-a67b-9870-b577-ef09eb27028e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 404,
+    "prompt_tokens": 766,
+    "total_tokens": 1170
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息（5%全区比例、380人总数、10%到校比例），但存在关键语义偏差：'special students'易被理解为有残疾的学生，而中文‘特长生’特指在艺术、体育等某方面有突出才能并通过专门测试录取的学生；此外‘to school ratio’表述不准确，应为‘per-school allocation’或‘school-level quota’，且句法松散导致逻辑关系模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业教育政策文本的常见表达惯例，如将‘小学升初中特长生入学比例’直译为‘elementary school to junior high school special students enrollment ratio’，冗长且术语失当；未识别并激活‘特长生’在国际教育语境中的标准译法（e.g., ‘students admitted via talent-based admissions’），提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英教育体制关键差异：中国‘特长生招生’是特定升学通道，而英语世界无直接对应制度；译文用‘special students’触发西方特殊教育联想（如SPED），造成严重文化误读，未能通过加注、改写或术语本地化实现有效跨文化映射。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出这是北京东城区教育政策文本，保留了‘Dongcheng District’和数字指标，但在政策语境中缺失关键限定——如‘admissions via talent-based criteria’应明确其选拔性质及与常规招生的并行关系，上下文锚定不够精准。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息（5%全区比例、380人总数、10%到校比例），但存在关键语义偏差：'special students'易被理解为有残疾的学生，而中文‘特长生’特指在艺术、体育等某方面有突出才能并通过专门测试录取的学生；此外‘to school ratio’表述不准确，应为‘per-school allocation’或‘school-level quota’，且句法松散导致逻辑关系模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循专业教育政策文本的常见表达惯例，如将‘小学升初中特长生入学比例’直译为‘elementary school to junior high school special students enrollment ratio’，冗长且术语失当；未识别并激活‘特长生’在国际教育语境中的标准译法（e.g., ‘students admitted via talent-based admissions’），提示路由失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中英教育体制关键差异：中国‘特长生招生’是特定升学通道，而英语世界无直接对应制度；译文用‘special students’触发西方特殊教育联想（如SPED），造成严重文化误读，未能通过加注、改写或术语本地化实现有效跨文化映射。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出这是北京东城区教育政策文本，保留了‘Dongcheng District’和数字指标，但在政策语境中缺失关键限定——如‘admissions via talent-based criteria’应明确其选拔性质及与常规招生的并行关系，上下文锚定不够精准。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014208,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

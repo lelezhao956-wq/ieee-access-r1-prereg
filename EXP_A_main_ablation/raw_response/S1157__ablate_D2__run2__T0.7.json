@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1157",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "80dbc1984b60105caee27f513b4b78b2eb0e267e61463534ee59cef2480d5946"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "663cf57ac9293b6c7a8d68ed3f966b66805fa22e4fb68ff3af8be5cf0eb898ed",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:14.742+00:00",
+  "response_received_utc": "2026-11-27T22:57:16.360+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:14.742+00:00",
+  "latency_seconds": 1.618,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:14.742+00:00",
+    "received_utc": "2026-11-27T22:57:16.360+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.618,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "af7e9c56-54c1-4df1-ad84-8848af0a5d6c",
+   "object": "chat.completion",
+   "created": 1795820234,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'孙艺风'误译为'Sun Yongfeng'，'李兰娟'误译为'Li Lanjing'，'宣读赞辞时表示'误译为'praised...when he read, said'，且'李氏人工肝系统'被泛化为'artificial liver system'，丢失了'李氏'这一关键信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了翻译指令，但未在语义归因、文化映射等维度上做出显性处理，整体质量受语义错误影响。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将'赞辞'处理为'praised'，虽意图传达赞扬，但未体现'宣读赞辞'这一文化仪式感；'人工肝事业'译为'artificial liver business'，'business'一词在目标文化中易产生歧义，不够正式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域术语上不够准确，如'重型肝炎肝衰竭'译为'severe hepatitis liver failure'，缺乏专业术语的精确性；'李氏人工肝系统'未保留专有名称，且整体语言风格不符合学术或专业语境的要求。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 312,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 238
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'孙艺风'误译为'Sun Yongfeng'，'李兰娟'误译为'Li Lanjing'，'宣读赞辞时表示'误译为'praised...when he read, said'，且'李氏人工肝系统'被泛化为'artificial liver system'，丢失了'李氏'这一关键信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了翻译指令，但未在语义归因、文化映射等维度上做出显性处理，整体质量受语义错误影响。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将'赞辞'处理为'praised'，虽意图传达赞扬，但未体现'宣读赞辞'这一文化仪式感；'人工肝事业'译为'artificial liver business'，'business'一词在目标文化中易产生歧义，不够正式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域术语上不够准确，如'重型肝炎肝衰竭'译为'severe hepatitis liver failure'，缺乏专业术语的精确性；'李氏人工肝系统'未保留专有名称，且整体语言风格不符合学术或专业语境的要求。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'孙艺风'误译为'Sun Yongfeng'，'李兰娟'误译为'Li Lanjing'，'宣读赞辞时表示'误译为'praised...when he read, said'，且'李氏人工肝系统'被泛化为'artificial liver system'，丢失了'李氏'这一关键信息。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了翻译指令，但未在语义归因、文化映射等维度上做出显性处理，整体质量受语义错误影响。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将'赞辞'处理为'praised'，虽意图传达赞扬，但未体现'宣读赞辞'这一文化仪式感；'人工肝事业'译为'artificial liver business'，'business'一词在目标文化中易产生歧义，不够正式。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业领域术语上不够准确，如'重型肝炎肝衰竭'译为'severe hepatitis liver failure'，缺乏专业术语的精确性；'李氏人工肝系统'未保留专有名称，且整体语言风格不符合学术或专业语境的要求。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149368,
+ "api_key_env_var": "LLM_API_KEY"
+}

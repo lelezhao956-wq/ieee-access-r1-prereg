@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1026",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "19ed40d732b281a511af03b717b23441ccee5ba47ea04ade9a10f67508efdf69"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9992bf20135e6e65fc042d326a3947ca8982b64e4bb56ba6af2c1bd76b3dccfc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:51.808+00:00",
+  "response_received_utc": "2026-11-27T22:04:53.269+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:51.808+00:00",
+  "latency_seconds": 1.461,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:51.808+00:00",
+    "received_utc": "2026-11-27T22:04:53.269+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.461,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8b02c3a6-4905-4ba9-a686-a9718be96f4c",
+   "object": "chat.completion",
+   "created": 1795817092,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在大量语义遗漏和误译，如'六个一批'内容严重缺失、'一生一策'误译为'one-life-one policy'、'不少于5个'误译为'no less than 500%'、'困难家庭毕业生'和'100%实现帮扶'等关键信息丢失或扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按提示要求进行机器翻译质量评估，而是直接输出翻译文本，完全偏离了任务指令。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化习语'六个一批'和'一生一策'被生硬直译或误译，未考虑目标文化背景，导致文化信息传递失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配专业领域语境，术语翻译不准确，且未提供足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 1\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 763,
+    "completion_tokens": 237,
+    "total_tokens": 1000,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 251
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在大量语义遗漏和误译，如'六个一批'内容严重缺失、'一生一策'误译为'one-life-one policy'、'不少于5个'误译为'no less than 500%'、'困难家庭毕业生'和'100%实现帮扶'等关键信息丢失或扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按提示要求进行机器翻译质量评估，而是直接输出翻译文本，完全偏离了任务指令。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化习语'六个一批'和'一生一策'被生硬直译或误译，未考虑目标文化背景，导致文化信息传递失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配专业领域语境，术语翻译不准确，且未提供足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 1\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在大量语义遗漏和误译，如'六个一批'内容严重缺失、'一生一策'误译为'one-life-one policy'、'不少于5个'误译为'no less than 500%'、'困难家庭毕业生'和'100%实现帮扶'等关键信息丢失或扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按提示要求进行机器翻译质量评估，而是直接输出翻译文本，完全偏离了任务指令。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化习语'六个一批'和'一生一策'被生硬直译或误译，未考虑目标文化背景，导致文化信息传递失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配专业领域语境，术语翻译不准确，且未提供足够背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 1\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00120924,
+ "api_key_env_var": "LLM_API_KEY"
+}

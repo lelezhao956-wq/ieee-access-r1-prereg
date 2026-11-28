@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0206",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a76efcf8f54ef411b9d28b59b534911259fde0a29d29096c9cbed9bb583f9643"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "35a2ed65c647f035360caee728d1e567191c42d07552d630e4060e01b391d4b9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:30.109+00:00",
+  "response_received_utc": "2026-11-27T21:47:37.107+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:30.109+00:00",
+  "latency_seconds": 6.998,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:30.109+00:00",
+    "received_utc": "2026-11-27T21:47:37.107+00:00",
+    "http_status": 200,
+    "latency_seconds": 6.998,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文逻辑关系，将‘病毒感染前必须安装激活诺顿’错误译为‘安装激活诺顿后才能感染病毒’，因果与时间顺序完全颠倒，语义归因彻底失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的核心条件性指令（prior to infection），反而生成了荒谬的、违背常识的因果暗示，提示路由严重失准。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Norton subscription’译为‘诺顿订购’虽略显生硬（更常见为‘诺顿订阅服务’），但专有名词处理基本可接受，未引发文化误解或本地化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离安全软件使用的真实语境——防病毒软件须预先部署以防止感染，而译文暗示安装激活是病毒感染的前提，严重违背技术常识和用户预期语境。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816051,
+   "id": "chatcmpl-4e0979c2-baba-9645-aabc-45d2562464eb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 688,
+    "total_tokens": 945
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文逻辑关系，将‘病毒感染前必须安装激活诺顿’错误译为‘安装激活诺顿后才能感染病毒’，因果与时间顺序完全颠倒，语义归因彻底失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的核心条件性指令（prior to infection），反而生成了荒谬的、违背常识的因果暗示，提示路由严重失准。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Norton subscription’译为‘诺顿订购’虽略显生硬（更常见为‘诺顿订阅服务’），但专有名词处理基本可接受，未引发文化误解或本地化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离安全软件使用的真实语境——防病毒软件须预先部署以防止感染，而译文暗示安装激活是病毒感染的前提，严重违背技术常识和用户预期语境。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文逻辑关系，将‘病毒感染前必须安装激活诺顿’错误译为‘安装激活诺顿后才能感染病毒’，因果与时间顺序完全颠倒，语义归因彻底失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的核心条件性指令（prior to infection），反而生成了荒谬的、违背常识的因果暗示，提示路由严重失准。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘Norton subscription’译为‘诺顿订购’虽略显生硬（更常见为‘诺顿订阅服务’），但专有名词处理基本可接受，未引发文化误解或本地化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离安全软件使用的真实语境——防病毒软件须预先部署以防止感染，而译文暗示安装激活是病毒感染的前提，严重违背技术常识和用户预期语境。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010644,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

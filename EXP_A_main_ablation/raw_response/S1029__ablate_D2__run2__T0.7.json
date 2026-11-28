@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1029",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5307dbe09ecf035b7ad8bac0b3e387b692d718c8bd54d32abe97eac83d72fb8c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2179c6c6e385c78750784f8db43160c471834419948fa2644af763b7055d4541",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:10:47.138+00:00",
+  "response_received_utc": "2026-11-27T23:10:49.045+00:00",
+  "first_request_sent_utc": "2026-11-27T23:10:47.138+00:00",
+  "latency_seconds": 1.907,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:10:47.138+00:00",
+    "received_utc": "2026-11-27T23:10:49.045+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.907,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d72341d1-ba38-4cbb-b72d-dcdd3b9f32c4",
+   "object": "chat.completion",
+   "created": 1795821047,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'美亚裔'被误译为'American-American'，'常春藤'被误译为'frequently-Jitsu'，'名校'被误译为'famous school'，丢失'投诉'的正式含义，整体语义几乎不可识别。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未遵循翻译任务要求，输出为无意义的逐词硬译，未进行任何语义或文化转换。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化专有项（常春藤联盟、亚裔美国人），导致目标文化读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"新闻标题的正式语体被破坏，专业术语（常春藤名校、招生歧视）未正确翻译，缺乏背景信息适配。\"},\n  \"overall_score\": 1\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 222,
+    "total_tokens": 781,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 175
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'美亚裔'被误译为'American-American'，'常春藤'被误译为'frequently-Jitsu'，'名校'被误译为'famous school'，丢失'投诉'的正式含义，整体语义几乎不可识别。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未遵循翻译任务要求，输出为无意义的逐词硬译，未进行任何语义或文化转换。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化专有项（常春藤联盟、亚裔美国人），导致目标文化读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"新闻标题的正式语体被破坏，专业术语（常春藤名校、招生歧视）未正确翻译，缺乏背景信息适配。\"},\n  \"overall_score\": 1\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'美亚裔'被误译为'American-American'，'常春藤'被误译为'frequently-Jitsu'，'名校'被误译为'famous school'，丢失'投诉'的正式含义，整体语义几乎不可识别。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未遵循翻译任务要求，输出为无意义的逐词硬译，未进行任何语义或文化转换。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化专有项（常春藤联盟、亚裔美国人），导致目标文化读者无法理解。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"新闻标题的正式语体被破坏，专业术语（常春藤名校、招生歧视）未正确翻译，缺乏背景信息适配。\"},\n  \"overall_score\": 1\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00107068,
+ "api_key_env_var": "LLM_API_KEY"
+}

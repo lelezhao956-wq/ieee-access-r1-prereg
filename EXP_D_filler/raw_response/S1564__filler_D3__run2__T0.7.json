@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1564",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "24d9cf053d3b9fcf01e7471d373bde6b0d420877b84b6270d7a15e144443396a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2bd7320f2251ec3d9f387634867218b30bde3e31f4569b7c773ea96f1fcea9be",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:07:27.046+00:00",
+  "response_received_utc": "2026-11-27T22:07:29.164+00:00",
+  "first_request_sent_utc": "2026-11-27T22:07:27.046+00:00",
+  "latency_seconds": 2.117,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:07:27.046+00:00",
+    "received_utc": "2026-11-27T22:07:29.164+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.117,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "83ad1271-7b0b-475c-8d20-49f2023ff2bf",
+   "object": "chat.completion",
+   "created": 1795817247,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义遗漏：'占比'（proportion/share）未明确译出，'销量占比'与'出货量'的并列关系在译文中被合并为'have been increasing in global shipments and sales'，导致'占比'这一信息丢失；'80英寸及以上总体电视销量'译为'the total TV sales of 80 inches and above'基本准确，但'总体'的强调意味有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'激光电视'译为'laser TVs'恰当，'出货量'译为'shipments'、'销量'译为'sales'基本合理；但'占比'未在译文中体现，造成准确性上的主要缺陷，且'have been increasing in global shipments and sales'结构略显生硬，未能清晰区分'出货量增加'与'销量占比增加'两个并列信息。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"源文为客观行业数据陈述，无特殊文化背景要素，译文整体上能传达原文信息，未出现文化误读，故文化映射方面基本无问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配电视行业语境，术语使用基本专业，但'占比'信息的缺失影响了数据陈述的精确性，在专业语境下可能造成读者对'销量占比'这一关键指标的误解。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 368,
+    "total_tokens": 1046,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 550
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义遗漏：'占比'（proportion/share）未明确译出，'销量占比'与'出货量'的并列关系在译文中被合并为'have been increasing in global shipments and sales'，导致'占比'这一信息丢失；'80英寸及以上总体电视销量'译为'the total TV sales of 80 inches and above'基本准确，但'总体'的强调意味有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'激光电视'译为'laser TVs'恰当，'出货量'译为'shipments'、'销量'译为'sales'基本合理；但'占比'未在译文中体现，造成准确性上的主要缺陷，且'have been increasing in global shipments and sales'结构略显生硬，未能清晰区分'出货量增加'与'销量占比增加'两个并列信息。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"源文为客观行业数据陈述，无特殊文化背景要素，译文整体上能传达原文信息，未出现文化误读，故文化映射方面基本无问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配电视行业语境，术语使用基本专业，但'占比'信息的缺失影响了数据陈述的精确性，在专业语境下可能造成读者对'销量占比'这一关键指标的误解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义遗漏：'占比'（proportion/share）未明确译出，'销量占比'与'出货量'的并列关系在译文中被合并为'have been increasing in global shipments and sales'，导致'占比'这一信息丢失；'80英寸及以上总体电视销量'译为'the total TV sales of 80 inches and above'基本准确，但'总体'的强调意味有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'激光电视'译为'laser TVs'恰当，'出货量'译为'shipments'、'销量'译为'sales'基本合理；但'占比'未在译文中体现，造成准确性上的主要缺陷，且'have been increasing in global shipments and sales'结构略显生硬，未能清晰区分'出货量增加'与'销量占比增加'两个并列信息。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"源文为客观行业数据陈述，无特殊文化背景要素，译文整体上能传达原文信息，未出现文化误读，故文化映射方面基本无问题。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配电视行业语境，术语使用基本专业，但'占比'信息的缺失影响了数据陈述的精确性，在专业语境下可能造成读者对'销量占比'这一关键指标的误解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00202456,
+ "api_key_env_var": "LLM_API_KEY"
+}

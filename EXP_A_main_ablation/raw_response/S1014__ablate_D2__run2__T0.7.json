@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1014",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1d625e4790e57068cbc1b2f3d0d9a0a485315ec49e9a10a78e2482a0f7306911"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7ba36b8674638eec6b43c7d417d6a68fd0f9a670715541b5315fbe4ff4ff401f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:12.854+00:00",
+  "response_received_utc": "2026-11-27T22:42:14.296+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:12.854+00:00",
+  "latency_seconds": 1.442,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:12.854+00:00",
+    "received_utc": "2026-11-27T22:42:14.296+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.442,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "07a862c8-31b7-4603-858f-8a9cfad4f333",
+   "object": "chat.completion",
+   "created": 1795819333,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义遗漏，如将'青海湖主要入湖河流河道'误译为'Qinghai Lakes mainly into the lake river riverway'，'裸鲤'误译为'naked'，且'持续加大保护力度'的主语和逻辑关系混乱，导致语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本能识别源文为生态保护措施描述，但未能准确区分措施与结果的关系，部分短语处理不当。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对'人工增殖放流'、'过鱼通道'等专业术语的翻译生硬且不准确，未考虑目标文化中对应的专业表达，影响了跨文化理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业领域（生态保护）的术语使用和句式结构不符合目标语言的学术规范，如'fish passageway'应为'fish passage'，整体表达不够专业。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 278,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 228
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义遗漏，如将'青海湖主要入湖河流河道'误译为'Qinghai Lakes mainly into the lake river riverway'，'裸鲤'误译为'naked'，且'持续加大保护力度'的主语和逻辑关系混乱，导致语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本能识别源文为生态保护措施描述，但未能准确区分措施与结果的关系，部分短语处理不当。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对'人工增殖放流'、'过鱼通道'等专业术语的翻译生硬且不准确，未考虑目标文化中对应的专业表达，影响了跨文化理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业领域（生态保护）的术语使用和句式结构不符合目标语言的学术规范，如'fish passageway'应为'fish passage'，整体表达不够专业。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义遗漏，如将'青海湖主要入湖河流河道'误译为'Qinghai Lakes mainly into the lake river riverway'，'裸鲤'误译为'naked'，且'持续加大保护力度'的主语和逻辑关系混乱，导致语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本能识别源文为生态保护措施描述，但未能准确区分措施与结果的关系，部分短语处理不当。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对'人工增殖放流'、'过鱼通道'等专业术语的翻译生硬且不准确，未考虑目标文化中对应的专业表达，影响了跨文化理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业领域（生态保护）的术语使用和句式结构不符合目标语言的学术规范，如'fish passageway'应为'fish passage'，整体表达不够专业。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134768,
+ "api_key_env_var": "LLM_API_KEY"
+}

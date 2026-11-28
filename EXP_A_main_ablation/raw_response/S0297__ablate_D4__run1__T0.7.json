@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0297",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c8be737e79b415bf55ea3bd2fa4ef48c89c510d630ba6dfb4f7c918288dfdb0d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7df6ffd78cd7467b00920514cf7c44dd66de487a65c534bad60b22c6f13e3bb4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:48.465+00:00",
+  "response_received_utc": "2026-11-27T22:04:50.324+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:48.465+00:00",
+  "latency_seconds": 1.86,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:48.465+00:00",
+    "received_utc": "2026-11-27T22:04:50.324+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.86,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0f4a47b9-ef58-4908-94a5-88c66e45c981",
+   "object": "chat.completion",
+   "created": 1795817088,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在明显语义错误：将修饰Cloudflare的定语从句误译为修饰'公司'，导致'它的在线基础设施'指代错误，且'我很难想到一家没有风险的公司'与源文'I'd be hard-pressed to think of a company that's not at risk'的否定逻辑不符，源文意为'很难想到一家没有风险的公司'，译文表达为'很难想到一家没有风险的公司'，但结合后文'它的在线基础设施'指代错误，造成语义混乱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'chief security officer'译为'首席安全官'恰当，但定语从句'whose online infrastructure protects websites from malicious actors'修饰Cloudflare，译文误将其作为'公司'的修饰语，导致语义归因错误，且'protects websites from malicious actors'译为'保护网站免受恶意行为者的攻击'基本准确，但整体结构造成歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合目标文化表达规范，'我很难想到'是自然的中文表达，但'hard-pressed'的紧迫感略有弱化，且'恶意行为者'是直译，中文更常用'恶意攻击者'或'恶意行为者'也可接受，无明显文化冲突。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 332,
+    "total_tokens": 918,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 330
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在明显语义错误：将修饰Cloudflare的定语从句误译为修饰'公司'，导致'它的在线基础设施'指代错误，且'我很难想到一家没有风险的公司'与源文'I'd be hard-pressed to think of a company that's not at risk'的否定逻辑不符，源文意为'很难想到一家没有风险的公司'，译文表达为'很难想到一家没有风险的公司'，但结合后文'它的在线基础设施'指代错误，造成语义混乱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'chief security officer'译为'首席安全官'恰当，但定语从句'whose online infrastructure protects websites from malicious actors'修饰Cloudflare，译文误将其作为'公司'的修饰语，导致语义归因错误，且'protects websites from malicious actors'译为'保护网站免受恶意行为者的攻击'基本准确，但整体结构造成歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合目标文化表达规范，'我很难想到'是自然的中文表达，但'hard-pressed'的紧迫感略有弱化，且'恶意行为者'是直译，中文更常用'恶意攻击者'或'恶意行为者'也可接受，无明显文化冲突。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在明显语义错误：将修饰Cloudflare的定语从句误译为修饰'公司'，导致'它的在线基础设施'指代错误，且'我很难想到一家没有风险的公司'与源文'I'd be hard-pressed to think of a company that's not at risk'的否定逻辑不符，源文意为'很难想到一家没有风险的公司'，译文表达为'很难想到一家没有风险的公司'，但结合后文'它的在线基础设施'指代错误，造成语义混乱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'chief security officer'译为'首席安全官'恰当，但定语从句'whose online infrastructure protects websites from malicious actors'修饰Cloudflare，译文误将其作为'公司'的修饰语，导致语义归因错误，且'protects websites from malicious actors'译为'保护网站免受恶意行为者的攻击'基本准确，但整体结构造成歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合目标文化表达规范，'我很难想到'是自然的中文表达，但'hard-pressed'的紧迫感略有弱化，且'恶意行为者'是直译，中文更常用'恶意攻击者'或'恶意行为者'也可接受，无明显文化冲突。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00166312,
+ "api_key_env_var": "LLM_API_KEY"
+}

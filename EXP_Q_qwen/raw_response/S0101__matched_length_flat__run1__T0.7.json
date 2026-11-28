@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0101",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "867f6646d8561ece1deeffee4ae33f804a4f934b9e7a95970317083487019fdd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bad77ae2b60385447b8aff5cf9f1af3c5841e3c0a5e7afc67ac9f005badd333c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:06.472+00:00",
+  "response_received_utc": "2026-11-27T22:22:15.201+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:06.472+00:00",
+  "latency_seconds": 8.729,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:06.472+00:00",
+    "received_utc": "2026-11-27T22:22:15.201+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.729,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'Brexit' 错误地译为 '英国退出欧盟领导下'，属严重语义扭曲；'European legal action' 误译为 '欧洲将采取法律行动'，主语错置（应为法国/巴黎而非欧洲），且 'no breakthrough' 译为 '如果没有突破' 模糊生硬，未准确传达谈判僵局语境。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构和逻辑顺序，时间、主体、条件、后果等要素位置对应合理，仅在关键术语处理上出现偏差，整体路由意图清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文使用中文读者可理解的政治表述（如‘欧盟’‘伦敦’‘巴黎’），对 Brexit 采用加引号意译（虽不准确但可识别），未引入本土无关文化意象，符合国际政治新闻的跨文化传递惯例。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定 Brexit 后英法渔业争端的具体语境——‘licenses to French fishing boats’ 是指在英国海域作业权许可，而非泛泛的‘发放许可证’；‘European legal action’ 实指法国向欧盟法院起诉英国，译文模糊主语与法律主体，削弱事件真实性和紧迫感。\"},\n  \"overall_score\": 3.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818127,
+   "id": "chatcmpl-a1836773-345c-9a31-890b-ca83d115c6b4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 334,
+    "prompt_tokens": 721,
+    "total_tokens": 1055
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'Brexit' 错误地译为 '英国退出欧盟领导下'，属严重语义扭曲；'European legal action' 误译为 '欧洲将采取法律行动'，主语错置（应为法国/巴黎而非欧洲），且 'no breakthrough' 译为 '如果没有突破' 模糊生硬，未准确传达谈判僵局语境。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构和逻辑顺序，时间、主体、条件、后果等要素位置对应合理，仅在关键术语处理上出现偏差，整体路由意图清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文使用中文读者可理解的政治表述（如‘欧盟’‘伦敦’‘巴黎’），对 Brexit 采用加引号意译（虽不准确但可识别），未引入本土无关文化意象，符合国际政治新闻的跨文化传递惯例。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定 Brexit 后英法渔业争端的具体语境——‘licenses to French fishing boats’ 是指在英国海域作业权许可，而非泛泛的‘发放许可证’；‘European legal action’ 实指法国向欧盟法院起诉英国，译文模糊主语与法律主体，削弱事件真实性和紧迫感。\"},\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'Brexit' 错误地译为 '英国退出欧盟领导下'，属严重语义扭曲；'European legal action' 误译为 '欧洲将采取法律行动'，主语错置（应为法国/巴黎而非欧洲），且 'no breakthrough' 译为 '如果没有突破' 模糊生硬，未准确传达谈判僵局语境。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文基本遵循源文信息结构和逻辑顺序，时间、主体、条件、后果等要素位置对应合理，仅在关键术语处理上出现偏差，整体路由意图清晰。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文使用中文读者可理解的政治表述（如‘欧盟’‘伦敦’‘巴黎’），对 Brexit 采用加引号意译（虽不准确但可识别），未引入本土无关文化意象，符合国际政治新闻的跨文化传递惯例。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定 Brexit 后英法渔业争端的具体语境——‘licenses to French fishing boats’ 是指在英国海域作业权许可，而非泛泛的‘发放许可证’；‘European legal action’ 实指法国向欧盟法院起诉英国，译文模糊主语与法律主体，削弱事件真实性和紧迫感。\"},\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012448,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

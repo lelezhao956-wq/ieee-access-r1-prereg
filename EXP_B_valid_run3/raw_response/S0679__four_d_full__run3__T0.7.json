@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "B",
+ "provider": "deepseek",
+ "item_id": "S0679",
+ "condition": "four_d_full",
+ "run": 3,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "74f99dc3c805d704b341613f1b82acbdff62972e2a4ce2f008167eb436399ecf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2b2e3a2b4553d7f2ad089ed594f105c5e92fa31d276dbb8294badbcec227a8b6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:46.749+00:00",
+  "response_received_utc": "2026-11-27T21:34:49.733+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:46.749+00:00",
+  "latency_seconds": 2.984,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:46.749+00:00",
+    "received_utc": "2026-11-27T21:34:49.733+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.984,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0745be1f-a8c7-4c80-82a8-27d07b3dbe70",
+   "object": "chat.completion",
+   "created": 1795815286,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的嵌套引号结构（\\\"Specifically 2.10 \\\"\\\"Over\\\"\\\"\\\"）在译文中被压缩为“特别是2.10‘超过’”，丢失了“Over”作为独立引号术语的层次信息，且“超过”未能准确对应“Over”在特定语境下可能指代“结束/以上/覆盖”等多义项，存在语义遗漏与误译风险。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“Over”被直译为“超过”，未根据上下文判断其可能含义（如章节标题、状态标记等），且译文未保留源文的多层引号结构，导致信息层次混乱。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未涉及显著文化习语，但“超过”在中文中通常表示数量比较，与源文可能作为标签或术语的“Over”存在语用差异，跨文化表达规范适配不足。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未提供任何背景信息或术语解释，无法适配专业领域（如文档编号、标签系统）的语境要求，且引号层级丢失导致上下文锚定失败。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 294,
+    "total_tokens": 924,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的嵌套引号结构（\\\"Specifically 2.10 \\\"\\\"Over\\\"\\\"\\\"）在译文中被压缩为“特别是2.10‘超过’”，丢失了“Over”作为独立引号术语的层次信息，且“超过”未能准确对应“Over”在特定语境下可能指代“结束/以上/覆盖”等多义项，存在语义遗漏与误译风险。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“Over”被直译为“超过”，未根据上下文判断其可能含义（如章节标题、状态标记等），且译文未保留源文的多层引号结构，导致信息层次混乱。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未涉及显著文化习语，但“超过”在中文中通常表示数量比较，与源文可能作为标签或术语的“Over”存在语用差异，跨文化表达规范适配不足。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未提供任何背景信息或术语解释，无法适配专业领域（如文档编号、标签系统）的语境要求，且引号层级丢失导致上下文锚定失败。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的嵌套引号结构（\\\"Specifically 2.10 \\\"\\\"Over\\\"\\\"\\\"）在译文中被压缩为“特别是2.10‘超过’”，丢失了“Over”作为独立引号术语的层次信息，且“超过”未能准确对应“Over”在特定语境下可能指代“结束/以上/覆盖”等多义项，存在语义遗漏与误译风险。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语“Over”被直译为“超过”，未根据上下文判断其可能含义（如章节标题、状态标记等），且译文未保留源文的多层引号结构，导致信息层次混乱。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未涉及显著文化习语，但“超过”在中文中通常表示数量比较，与源文可能作为标签或术语的“Over”存在语用差异，跨文化表达规范适配不足。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未提供任何背景信息或术语解释，无法适配专业领域（如文档编号、标签系统）的语境要求，且引号层级丢失导致上下文锚定失败。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142968,
+ "api_key_env_var": "LLM_API_KEY"
+}

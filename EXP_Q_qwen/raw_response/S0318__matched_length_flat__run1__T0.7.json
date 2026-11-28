@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0318",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c4f3115e5a0350f5b267d6eea2721655fc581aac25220382ec45a97751aeba50"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0e184c1764c62c4223ec51b25350b198d5abe87bfcef0d5f5f1a04d094e6c46f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:08.500+00:00",
+  "response_received_utc": "2026-11-27T22:05:17.843+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:08.500+00:00",
+  "latency_seconds": 9.344,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:08.500+00:00",
+    "received_utc": "2026-11-27T22:05:17.843+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.344,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'It doesn't look like there are any future plans' → '看起来没有任何未来……的计划'，'to manufacture the single sections' → '制造单节'，'regrettably' → '令人遗憾的是'，语序自然、逻辑完整，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与焦点分布，'regrettably'作为情感状语前置处理得当，主干'没有未来制造单节的计划'完整对应原句否定性推测语气（doesn't look like），未发生信息偏移或焦点错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘令人遗憾的是’是英语regrettably在中文中标准、得体的情感对应表达，符合中文书面语惯用语序与情感强度；‘单节’作为工程/制造领域术语（如地铁车厢单节、管道单段）在中文技术语境中自然通用，无需文化适配调整。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定于源文所隐含的技术/工业语境（manufacture, single sections），用词精准（‘制造’而非‘生产’更契合正式工程语境，‘单节’明确指向可分离的模块化单元），语气克制客观，与原文专业、略带惋惜的陈述风格完全一致。\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817109,
+   "id": "chatcmpl-f885fe5a-d050-9e13-a32b-e02930c12ae3",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 681,
+    "total_tokens": 1043
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'It doesn't look like there are any future plans' → '看起来没有任何未来……的计划'，'to manufacture the single sections' → '制造单节'，'regrettably' → '令人遗憾的是'，语序自然、逻辑完整，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与焦点分布，'regrettably'作为情感状语前置处理得当，主干'没有未来制造单节的计划'完整对应原句否定性推测语气（doesn't look like），未发生信息偏移或焦点错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘令人遗憾的是’是英语regrettably在中文中标准、得体的情感对应表达，符合中文书面语惯用语序与情感强度；‘单节’作为工程/制造领域术语（如地铁车厢单节、管道单段）在中文技术语境中自然通用，无需文化适配调整。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定于源文所隐含的技术/工业语境（manufacture, single sections），用词精准（‘制造’而非‘生产’更契合正式工程语境，‘单节’明确指向可分离的模块化单元），语气克制客观，与原文专业、略带惋惜的陈述风格完全一致。\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'It doesn't look like there are any future plans' → '看起来没有任何未来……的计划'，'to manufacture the single sections' → '制造单节'，'regrettably' → '令人遗憾的是'，语序自然、逻辑完整，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与焦点分布，'regrettably'作为情感状语前置处理得当，主干'没有未来制造单节的计划'完整对应原句否定性推测语气（doesn't look like），未发生信息偏移或焦点错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘令人遗憾的是’是英语regrettably在中文中标准、得体的情感对应表达，符合中文书面语惯用语序与情感强度；‘单节’作为工程/制造领域术语（如地铁车厢单节、管道单段）在中文技术语境中自然通用，无需文化适配调整。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文充分锚定于源文所隐含的技术/工业语境（manufacture, single sections），用词精准（‘制造’而非‘生产’更契合正式工程语境，‘单节’明确指向可分离的模块化单元），语气克制客观，与原文专业、略带惋惜的陈述风格完全一致。\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012688,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

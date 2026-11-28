@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0605",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6fe6a31ec4e1fb486014db6c4ffabe4c1434cf0648ee9ef98591d0e644df174b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "917e3de2245ff1d668a7a3087f82f0a73c6ddb7b83ec8468991ec48b47a417db",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:12.775+00:00",
+  "response_received_utc": "2026-11-27T21:31:22.469+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:12.775+00:00",
+  "latency_seconds": 9.695,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:12.775+00:00",
+    "received_utc": "2026-11-27T21:31:22.469+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.695,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文逻辑：源文要求试穿时‘不要化妆或使用发胶/香水等可能污染/损坏衣物的产品’，而译文误译为‘未穿戴化妆品……时请注意’，将否定条件错翻为肯定状态，且‘奶油’（应为‘霜剂/膏状物’）等术语错误，语义完全倒置。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别源文的指令性语境和主谓结构，将祈使句‘Please be careful when...’错误处理为条件状语从句嵌套，导致动作主体模糊、责任归属混乱，未能正确路由‘提醒—规避风险’这一核心提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文零售场景中‘试衣须卸妆’属常见提示，但译文用词如‘发制品’（易误解为假发而非发胶）、‘奶油’（完全偏离‘creams’在护肤/美护语境中的常规对应词‘乳霜/膏剂’）削弱了文化可理解性，部分术语未适配目标语消费语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离服装零售的实际使用场景——源文明确针对‘试穿衣物’这一行为设定防护边界，而译文‘未穿戴化妆品时请注意’制造逻辑悖论（不化妆何需注意？），完全丧失对物理接触风险（沾染、腐蚀、留印）的因果锚定。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815073,
+   "id": "chatcmpl-1052105c-dc7c-90b4-ac89-b41a596a91e5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 714,
+    "total_tokens": 1092
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文逻辑：源文要求试穿时‘不要化妆或使用发胶/香水等可能污染/损坏衣物的产品’，而译文误译为‘未穿戴化妆品……时请注意’，将否定条件错翻为肯定状态，且‘奶油’（应为‘霜剂/膏状物’）等术语错误，语义完全倒置。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别源文的指令性语境和主谓结构，将祈使句‘Please be careful when...’错误处理为条件状语从句嵌套，导致动作主体模糊、责任归属混乱，未能正确路由‘提醒—规避风险’这一核心提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文零售场景中‘试衣须卸妆’属常见提示，但译文用词如‘发制品’（易误解为假发而非发胶）、‘奶油’（完全偏离‘creams’在护肤/美护语境中的常规对应词‘乳霜/膏剂’）削弱了文化可理解性，部分术语未适配目标语消费语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离服装零售的实际使用场景——源文明确针对‘试穿衣物’这一行为设定防护边界，而译文‘未穿戴化妆品时请注意’制造逻辑悖论（不化妆何需注意？），完全丧失对物理接触风险（沾染、腐蚀、留印）的因果锚定。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文逻辑：源文要求试穿时‘不要化妆或使用发胶/香水等可能污染/损坏衣物的产品’，而译文误译为‘未穿戴化妆品……时请注意’，将否定条件错翻为肯定状态，且‘奶油’（应为‘霜剂/膏状物’）等术语错误，语义完全倒置。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别源文的指令性语境和主谓结构，将祈使句‘Please be careful when...’错误处理为条件状语从句嵌套，导致动作主体模糊、责任归属混乱，未能正确路由‘提醒—规避风险’这一核心提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文零售场景中‘试衣须卸妆’属常见提示，但译文用词如‘发制品’（易误解为假发而非发胶）、‘奶油’（完全偏离‘creams’在护肤/美护语境中的常规对应词‘乳霜/膏剂’）削弱了文化可理解性，部分术语未适配目标语消费语境。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离服装零售的实际使用场景——源文明确针对‘试穿衣物’这一行为设定防护边界，而译文‘未穿戴化妆品时请注意’制造逻辑悖论（不化妆何需注意？），完全丧失对物理接触风险（沾染、腐蚀、留印）的因果锚定。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013272,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

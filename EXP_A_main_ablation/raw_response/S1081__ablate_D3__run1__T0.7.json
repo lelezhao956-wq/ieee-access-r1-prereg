@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1081",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "07bdb9b4ae991bd23b461d48949293d40a5a468eb46e0a52ef4ae6ae484ce3de"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "700ea43768865e69445251633a1a39a036c125caeb0315a9f03fcc63a0e83967",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:24.185+00:00",
+  "response_received_utc": "2026-11-27T22:30:26.089+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:24.185+00:00",
+  "latency_seconds": 1.904,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:24.185+00:00",
+    "received_utc": "2026-11-27T22:30:26.089+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.904,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c520cb19-1997-4b2f-9eb7-b13b140a2d84",
+   "object": "chat.completion",
+   "created": 1795818624,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误：标题结构混乱且重复'文章'；'冲击金牌'误译为'Impact Gold Medals'（应为'compete for gold medals'）；'搬砖'直译'moving bricks'未传达隐喻；'背锅'直译'carrying back pots'完全无法理解；'不在话下'译为'not to mention'语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'冲击金牌'、'搬砖'、'背锅'等文化负载词和隐喻均未恰当转化；语法结构混乱（标题重复），造成语义歧义；整体传达准确度低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"文化隐喻完全直译，未做任何本地化或解释：'搬砖'、'背锅'等中文网络用语在译文中成为不可理解的表达，目标读者无法理解其幽默或引申含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言文化风格，直译导致文化隔阂；专业领域（项目管理）术语基本正确，但文化细节处理失败，缺乏必要背景信息帮助理解。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 666,
+    "completion_tokens": 322,
+    "total_tokens": 988,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 410
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误：标题结构混乱且重复'文章'；'冲击金牌'误译为'Impact Gold Medals'（应为'compete for gold medals'）；'搬砖'直译'moving bricks'未传达隐喻；'背锅'直译'carrying back pots'完全无法理解；'不在话下'译为'not to mention'语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'冲击金牌'、'搬砖'、'背锅'等文化负载词和隐喻均未恰当转化；语法结构混乱（标题重复），造成语义歧义；整体传达准确度低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"文化隐喻完全直译，未做任何本地化或解释：'搬砖'、'背锅'等中文网络用语在译文中成为不可理解的表达，目标读者无法理解其幽默或引申含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言文化风格，直译导致文化隔阂；专业领域（项目管理）术语基本正确，但文化细节处理失败，缺乏必要背景信息帮助理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误：标题结构混乱且重复'文章'；'冲击金牌'误译为'Impact Gold Medals'（应为'compete for gold medals'）；'搬砖'直译'moving bricks'未传达隐喻；'背锅'直译'carrying back pots'完全无法理解；'不在话下'译为'not to mention'语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'冲击金牌'、'搬砖'、'背锅'等文化负载词和隐喻均未恰当转化；语法结构混乱（标题重复），造成语义歧义；整体传达准确度低。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"文化隐喻完全直译，未做任何本地化或解释：'搬砖'、'背锅'等中文网络用语在译文中成为不可理解的表达，目标读者无法理解其幽默或引申含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言文化风格，直译导致文化隔阂；专业领域（项目管理）术语基本正确，但文化细节处理失败，缺乏必要背景信息帮助理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00170312,
+ "api_key_env_var": "LLM_API_KEY"
+}

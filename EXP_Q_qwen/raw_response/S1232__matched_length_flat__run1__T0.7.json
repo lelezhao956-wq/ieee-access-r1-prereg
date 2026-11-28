@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1232",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c35e8777c589ae9ee719a3464fc7dc74d28de0780ddcf20328a56156da2fbbf5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7fae9c08a182850ffec9a548011a34d7c882168eda94ef826765c2324a9d779c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:10:11.931+00:00",
+  "response_received_utc": "2026-11-27T22:10:21.360+00:00",
+  "first_request_sent_utc": "2026-11-27T22:10:11.931+00:00",
+  "latency_seconds": 9.429,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:10:11.931+00:00",
+    "received_utc": "2026-11-27T22:10:21.360+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.428,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心概念：'克系小说'（Cthulhu Mythos）错译为不存在的'gram novel'，'小马哥'（香港影星马斯晨/或更可能指《英雄本色》小马哥周润发角色）被模糊处理为无文化锚点的'Ma'，'风衣'漏洞比喻完全失焦，语义连贯性崩溃。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文中的关键修辞结构——'难以名状'（Lovecraftian 'indescribable'）与'漏洞多'构成矛盾张力，却机械直译为并列短句，丧失原文讽刺性隐喻逻辑。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'克系'作为特定西方恐怖文化术语彻底消失，'小马哥'这一华语影迷熟知的经典银幕形象被降维为无背景的'Ma'，风衣细节失去《英雄本色》符号意义，文化专有项零映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离影片批评语境：'痛苦'指向观感不适而非物理痛感，'造物'特指克苏鲁式不可知存在，但译文将二者泛化为普通'creation'和'painful thing'，语境信息严重流失。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817412,
+   "id": "chatcmpl-3861e692-f5e1-919b-951f-a032020d0861",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 724,
+    "total_tokens": 1075
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心概念：'克系小说'（Cthulhu Mythos）错译为不存在的'gram novel'，'小马哥'（香港影星马斯晨/或更可能指《英雄本色》小马哥周润发角色）被模糊处理为无文化锚点的'Ma'，'风衣'漏洞比喻完全失焦，语义连贯性崩溃。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文中的关键修辞结构——'难以名状'（Lovecraftian 'indescribable'）与'漏洞多'构成矛盾张力，却机械直译为并列短句，丧失原文讽刺性隐喻逻辑。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'克系'作为特定西方恐怖文化术语彻底消失，'小马哥'这一华语影迷熟知的经典银幕形象被降维为无背景的'Ma'，风衣细节失去《英雄本色》符号意义，文化专有项零映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离影片批评语境：'痛苦'指向观感不适而非物理痛感，'造物'特指克苏鲁式不可知存在，但译文将二者泛化为普通'creation'和'painful thing'，语境信息严重流失。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心概念：'克系小说'（Cthulhu Mythos）错译为不存在的'gram novel'，'小马哥'（香港影星马斯晨/或更可能指《英雄本色》小马哥周润发角色）被模糊处理为无文化锚点的'Ma'，'风衣'漏洞比喻完全失焦，语义连贯性崩溃。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文中的关键修辞结构——'难以名状'（Lovecraftian 'indescribable'）与'漏洞多'构成矛盾张力，却机械直译为并列短句，丧失原文讽刺性隐喻逻辑。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'克系'作为特定西方恐怖文化术语彻底消失，'小马哥'这一华语影迷熟知的经典银幕形象被降维为无背景的'Ma'，风衣细节失去《英雄本色》符号意义，文化专有项零映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离影片批评语境：'痛苦'指向观感不适而非物理痛感，'造物'特指克苏鲁式不可知存在，但译文将二者泛化为普通'creation'和'painful thing'，语境信息严重流失。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012812,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

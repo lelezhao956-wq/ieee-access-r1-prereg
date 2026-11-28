@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1080",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "aec599d5aefd7d5e499c7945e5a58abf325f42e3bff78499ef6d2c834aee64f5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5b57f6feee04fe92ddce8f254660f96ad0269c058050d198db14ed66a4ab2593",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:49.878+00:00",
+  "response_received_utc": "2026-11-27T21:59:58.215+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:49.878+00:00",
+  "latency_seconds": 8.337,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:49.878+00:00",
+    "received_utc": "2026-11-27T21:59:58.215+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.337,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘I haven’t seen the rider’错误将‘餐厅说没见到骑手’归因为说话人（‘I’）视角，造成语义归因错位；源文主语是餐厅，译文应为‘the restaurant hasn’t seen the rider’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘骑手’译为‘rider’恰当（本地化常用译法），‘订单已准备好’译为‘the order is ready’准确；但主语混淆属误译类错误，段落结构清晰，语法层面无重大错误，仅一处逻辑主语不一致\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’在英语外卖语境（如DoorDash/Uber Eats）中是标准术语，符合目标文化表达规范；未使用生硬直译（如‘delivery person’），也未引入无关文化习语，跨文化适配自然且无冲突\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全适配O2O外卖场景语境，语言简洁、口语化、符合用户投诉/咨询类文本风格；无需额外背景即可被英语母语用户准确理解，专业领域适配度高\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816790,
+   "id": "chatcmpl-4333f52d-4f49-96b2-83a9-5728d2d11156",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 733,
+    "total_tokens": 1050
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘I haven’t seen the rider’错误将‘餐厅说没见到骑手’归因为说话人（‘I’）视角，造成语义归因错位；源文主语是餐厅，译文应为‘the restaurant hasn’t seen the rider’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘骑手’译为‘rider’恰当（本地化常用译法），‘订单已准备好’译为‘the order is ready’准确；但主语混淆属误译类错误，段落结构清晰，语法层面无重大错误，仅一处逻辑主语不一致\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’在英语外卖语境（如DoorDash/Uber Eats）中是标准术语，符合目标文化表达规范；未使用生硬直译（如‘delivery person’），也未引入无关文化习语，跨文化适配自然且无冲突\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全适配O2O外卖场景语境，语言简洁、口语化、符合用户投诉/咨询类文本风格；无需额外背景即可被英语母语用户准确理解，专业领域适配度高\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘I haven’t seen the rider’错误将‘餐厅说没见到骑手’归因为说话人（‘I’）视角，造成语义归因错位；源文主语是餐厅，译文应为‘the restaurant hasn’t seen the rider’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘骑手’译为‘rider’恰当（本地化常用译法），‘订单已准备好’译为‘the order is ready’准确；但主语混淆属误译类错误，段落结构清晰，语法层面无重大错误，仅一处逻辑主语不一致\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’在英语外卖语境（如DoorDash/Uber Eats）中是标准术语，符合目标文化表达规范；未使用生硬直译（如‘delivery person’），也未引入无关文化习语，跨文化适配自然且无冲突\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全适配O2O外卖场景语境，语言简洁、口语化、符合用户投诉/咨询类文本风格；无需额外背景即可被英语母语用户准确理解，专业领域适配度高\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012204,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

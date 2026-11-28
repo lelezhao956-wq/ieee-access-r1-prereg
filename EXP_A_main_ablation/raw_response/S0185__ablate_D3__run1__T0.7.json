@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0185",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "be5de244c958962099107aaa7f6c3ba36774bcb78d93e80ec397885935d35b66"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d08837495fb0bf6dc3c8261ae367f947c2e107afa8f7ef7b9f504be237667876",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:11:50.181+00:00",
+  "response_received_utc": "2026-11-27T23:11:52.846+00:00",
+  "first_request_sent_utc": "2026-11-27T23:11:50.181+00:00",
+  "latency_seconds": 2.665,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:11:50.181+00:00",
+    "received_utc": "2026-11-27T23:11:52.846+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.665,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5d3208db-defa-498f-8b62-f8743c52cb58",
+   "object": "chat.completion",
+   "created": 1795821110,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“measure”在政策/法规语境中应译为“措施”或“举措”，但“措施”在中文中更常对应“measure”作“举措”解，此处译法基本可接受；然而“pack”译为“包装”过于字面化，在政策文件语境中通常指“一揽子计划/文件包”，译文丢失了该语境义，造成语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“measure”和“pack”的语境义均未恰当处理，译文虽语法通顺，但整体传达的是字面义而非源文在政策语境下的实际含义，属于术语误译导致的语义偏差。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文符合中文基本表达习惯，无明显文化冲突，但“包装中包含了一个措施”在中文政策语境中读来生硬不自然，未适配目标语言在专业领域的表达风格。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未识别源文可能属于政策/法规文本的领域背景，“pack”与“measure”均按日常义直译，缺乏专业语境锚定，难以满足专业领域的语境要求。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 533,
+    "completion_tokens": 297,
+    "total_tokens": 830,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 149
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“measure”在政策/法规语境中应译为“措施”或“举措”，但“措施”在中文中更常对应“measure”作“举措”解，此处译法基本可接受；然而“pack”译为“包装”过于字面化，在政策文件语境中通常指“一揽子计划/文件包”，译文丢失了该语境义，造成语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“measure”和“pack”的语境义均未恰当处理，译文虽语法通顺，但整体传达的是字面义而非源文在政策语境下的实际含义，属于术语误译导致的语义偏差。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文符合中文基本表达习惯，无明显文化冲突，但“包装中包含了一个措施”在中文政策语境中读来生硬不自然，未适配目标语言在专业领域的表达风格。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未识别源文可能属于政策/法规文本的领域背景，“pack”与“measure”均按日常义直译，缺乏专业语境锚定，难以满足专业领域的语境要求。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“measure”在政策/法规语境中应译为“措施”或“举措”，但“措施”在中文中更常对应“measure”作“举措”解，此处译法基本可接受；然而“pack”译为“包装”过于字面化，在政策文件语境中通常指“一揽子计划/文件包”，译文丢失了该语境义，造成语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“measure”和“pack”的语境义均未恰当处理，译文虽语法通顺，但整体传达的是字面义而非源文在政策语境下的实际含义，属于术语误译导致的语义偏差。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文符合中文基本表达习惯，无明显文化冲突，但“包装中包含了一个措施”在中文政策语境中读来生硬不自然，未适配目标语言在专业领域的表达风格。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未识别源文可能属于政策/法规文本的领域背景，“pack”与“measure”均按日常义直译，缺乏专业语境锚定，难以满足专业领域的语境要求。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134468,
+ "api_key_env_var": "LLM_API_KEY"
+}

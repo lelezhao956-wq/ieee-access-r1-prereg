@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1698",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "deec4fd03bb2192309319186efb8f4734d91d642dc7a1a01be91ba744222b657"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ff140a9dc751069f273781d98361b2d801808582adafcce4b4422056d5514664",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:26:47.612+00:00",
+  "response_received_utc": "2026-11-27T22:26:59.047+00:00",
+  "first_request_sent_utc": "2026-11-27T22:26:47.612+00:00",
+  "latency_seconds": 11.436,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:26:47.612+00:00",
+    "received_utc": "2026-11-27T22:26:59.047+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.436,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Omiquelon'为明显拼写错误（应为'Omicron'）；'10日'被模糊译为'on the 10th'，未指明月份和年份，导致时间信息丢失；'首次报告该国两例'结构误译为'first reported two cases... in the country'，冗余且弱化了'首次在本国发现'的新闻焦点；'奥密克戎毒株感染病例'中'毒株'与'感染病例'逻辑关系混乱，应为'cases of Omicron variant infection'而非'infection with the... strain'（语义倒置）。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'奥密克戎'译错；时间表达不完整；语法上虽无主谓宾硬性错误，但'on the 10th'缺乏上下文引发歧义，动词'first reported'位置不当削弱'首次'的强调功能；整体结构未能清晰映射源文'毛里求斯+时间+事件+性质'四要素递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语新闻惯例中'first reported'符合目标文化对疫情通报的正式表达，'Omicron variant'是国际通用术语，虽译文拼写错误，但意图遵循专业文化规范；未添加冗余解释，符合英语读者对全球公共卫生事件的认知背景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不符合公共卫生/新闻报道领域规范：'Omicron strain'属不准确表述（WHO及主流媒体统一用'variant'而非'strain'）；缺少必要时间锚点（如'October 10'或'date unspecified'），违反疫情通报需明确时效性的专业要求；句式平淡，未体现源文作为突发公共卫生事件简报的紧急性与权威性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818408,
+   "id": "chatcmpl-69eefb54-d6cb-9e57-9def-ad0fd271f2c9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 453,
+    "prompt_tokens": 724,
+    "total_tokens": 1177
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Omiquelon'为明显拼写错误（应为'Omicron'）；'10日'被模糊译为'on the 10th'，未指明月份和年份，导致时间信息丢失；'首次报告该国两例'结构误译为'first reported two cases... in the country'，冗余且弱化了'首次在本国发现'的新闻焦点；'奥密克戎毒株感染病例'中'毒株'与'感染病例'逻辑关系混乱，应为'cases of Omicron variant infection'而非'infection with the... strain'（语义倒置）。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'奥密克戎'译错；时间表达不完整；语法上虽无主谓宾硬性错误，但'on the 10th'缺乏上下文引发歧义，动词'first reported'位置不当削弱'首次'的强调功能；整体结构未能清晰映射源文'毛里求斯+时间+事件+性质'四要素递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语新闻惯例中'first reported'符合目标文化对疫情通报的正式表达，'Omicron variant'是国际通用术语，虽译文拼写错误，但意图遵循专业文化规范；未添加冗余解释，符合英语读者对全球公共卫生事件的认知背景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不符合公共卫生/新闻报道领域规范：'Omicron strain'属不准确表述（WHO及主流媒体统一用'variant'而非'strain'）；缺少必要时间锚点（如'October 10'或'date unspecified'），违反疫情通报需明确时效性的专业要求；句式平淡，未体现源文作为突发公共卫生事件简报的紧急性与权威性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Omiquelon'为明显拼写错误（应为'Omicron'）；'10日'被模糊译为'on the 10th'，未指明月份和年份，导致时间信息丢失；'首次报告该国两例'结构误译为'first reported two cases... in the country'，冗余且弱化了'首次在本国发现'的新闻焦点；'奥密克戎毒株感染病例'中'毒株'与'感染病例'逻辑关系混乱，应为'cases of Omicron variant infection'而非'infection with the... strain'（语义倒置）。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'奥密克戎'译错；时间表达不完整；语法上虽无主谓宾硬性错误，但'on the 10th'缺乏上下文引发歧义，动词'first reported'位置不当削弱'首次'的强调功能；整体结构未能清晰映射源文'毛里求斯+时间+事件+性质'四要素递进逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英语新闻惯例中'first reported'符合目标文化对疫情通报的正式表达，'Omicron variant'是国际通用术语，虽译文拼写错误，但意图遵循专业文化规范；未添加冗余解释，符合英语读者对全球公共卫生事件的认知背景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不符合公共卫生/新闻报道领域规范：'Omicron strain'属不准确表述（WHO及主流媒体统一用'variant'而非'strain'）；缺少必要时间锚点（如'October 10'或'date unspecified'），违反疫情通报需明确时效性的专业要求；句式平淡，未体现源文作为突发公共卫生事件简报的紧急性与权威性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014852,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

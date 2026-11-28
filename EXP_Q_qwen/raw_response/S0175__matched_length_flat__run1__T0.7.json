@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0175",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "035bf4c59b7b54c8d57039b2653e7f787b3dcde1a6a622718d1fb9af09921c90"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f99976723314a993abd6fac816971795e22e1b3aa1980038a40082ed57ee4d15",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:10.951+00:00",
+  "response_received_utc": "2026-11-27T22:23:19.749+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:10.951+00:00",
+  "latency_seconds": 8.798,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:10.951+00:00",
+    "received_utc": "2026-11-27T22:23:19.749+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.798,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义，'leaving the trailer in the way that I didn't leave in the way' 是刻意矛盾修辞（讽刺性重复），意在凸显对方无理指责的荒谬性，而译文‘以我没有碍事的方式’完全丢失逻辑悖论和反讽意味，且'碍事'属无中生有。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别并准确传递源文的核心修辞结构（自相矛盾的指控），将本应保留的语义张力简化为语义不通的中式表达，提示意图（呈现荒诞指责）未被有效路由到目标语言表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文虽无完全对应英语矛盾修辞的习惯表达，但可用‘我根本就没那样离开拖车，你却偏说我那样离开了’等重构方式传达荒诞性；当前译文未做适配性转化，仅字面硬译导致文化可理解性降低。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离对话语境中权力关系与情绪张力，'斥责我以我没有碍事的方式离开'语义断裂、逻辑混乱，无法让中文读者推断出说话人正遭受无理、循环、自我指涉式的指责这一关键情境。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818191,
+   "id": "chatcmpl-518f1798-025e-92dc-a2f8-5e4f498add14",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 700,
+    "total_tokens": 1036
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义，'leaving the trailer in the way that I didn't leave in the way' 是刻意矛盾修辞（讽刺性重复），意在凸显对方无理指责的荒谬性，而译文‘以我没有碍事的方式’完全丢失逻辑悖论和反讽意味，且'碍事'属无中生有。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别并准确传递源文的核心修辞结构（自相矛盾的指控），将本应保留的语义张力简化为语义不通的中式表达，提示意图（呈现荒诞指责）未被有效路由到目标语言表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文虽无完全对应英语矛盾修辞的习惯表达，但可用‘我根本就没那样离开拖车，你却偏说我那样离开了’等重构方式传达荒诞性；当前译文未做适配性转化，仅字面硬译导致文化可理解性降低。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离对话语境中权力关系与情绪张力，'斥责我以我没有碍事的方式离开'语义断裂、逻辑混乱，无法让中文读者推断出说话人正遭受无理、循环、自我指涉式的指责这一关键情境。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义，'leaving the trailer in the way that I didn't leave in the way' 是刻意矛盾修辞（讽刺性重复），意在凸显对方无理指责的荒谬性，而译文‘以我没有碍事的方式’完全丢失逻辑悖论和反讽意味，且'碍事'属无中生有。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别并准确传递源文的核心修辞结构（自相矛盾的指控），将本应保留的语义张力简化为语义不通的中式表达，提示意图（呈现荒诞指责）未被有效路由到目标语言表达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文虽无完全对应英语矛盾修辞的习惯表达，但可用‘我根本就没那样离开拖车，你却偏说我那样离开了’等重构方式传达荒诞性；当前译文未做适配性转化，仅字面硬译导致文化可理解性降低。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离对话语境中权力关系与情绪张力，'斥责我以我没有碍事的方式离开'语义断裂、逻辑混乱，无法让中文读者推断出说话人正遭受无理、循环、自我指涉式的指责这一关键情境。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001232,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

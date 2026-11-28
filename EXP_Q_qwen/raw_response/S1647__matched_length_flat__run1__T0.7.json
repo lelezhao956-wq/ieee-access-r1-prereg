@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1647",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "02a3c28ae85e1ebb2618b49148d7ea2d6b379a9ecda22296c9f61f9021bdd911"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2975f8d2aa522ab5b4217640afda2c6270fa0cf2f04a51ef6cc64f046e2f8693",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:29.439+00:00",
+  "response_received_utc": "2026-11-27T22:34:39.548+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:29.439+00:00",
+  "latency_seconds": 10.109,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:29.439+00:00",
+    "received_utc": "2026-11-27T22:34:39.548+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.109,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'骨头可以'被直译为'Bone can'（语法错误且语义不明），实际应为'带骨的可以'或'骨头部分可以接受'；'叫餐厅另外包起运送'被简化为'let the restaurant package transport'，缺失'另行打包'和'配送/运送'的准确动词及宾语，关键动作和逻辑关系丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的指令性语用功能——这是一条对服务方（餐厅）提出的具体操作要求，应使用祈使句或礼貌请求结构（如'Please have the restaurant separately package and deliver...'），而译文'let the restaurant...'语法不当且语气模糊，未完成任务型指令的有效路由。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中'包起运送'隐含外卖场景下对食物分装卫生与物流便利性的本地化期待，英语需体现'separately packaged for delivery'等符合目标语餐饮服务惯例的表达；译文虽尝试对应，但用词（'package transport'）生硬、不符合英语母语者点餐用语习惯，文化适配度有限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖点餐或堂食外带语境，'另外包起'暗示需与主餐分离处理，'运送'指向配送环节；译文完全脱离该场景框架，未体现'separate packaging for takeout/delivery'等关键语境锚点，导致接收方无法准确执行操作。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818870,
+   "id": "chatcmpl-432bb997-f018-9055-95b7-c5befdad7bb6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 396,
+    "prompt_tokens": 668,
+    "total_tokens": 1064
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'骨头可以'被直译为'Bone can'（语法错误且语义不明），实际应为'带骨的可以'或'骨头部分可以接受'；'叫餐厅另外包起运送'被简化为'let the restaurant package transport'，缺失'另行打包'和'配送/运送'的准确动词及宾语，关键动作和逻辑关系丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的指令性语用功能——这是一条对服务方（餐厅）提出的具体操作要求，应使用祈使句或礼貌请求结构（如'Please have the restaurant separately package and deliver...'），而译文'let the restaurant...'语法不当且语气模糊，未完成任务型指令的有效路由。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中'包起运送'隐含外卖场景下对食物分装卫生与物流便利性的本地化期待，英语需体现'separately packaged for delivery'等符合目标语餐饮服务惯例的表达；译文虽尝试对应，但用词（'package transport'）生硬、不符合英语母语者点餐用语习惯，文化适配度有限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖点餐或堂食外带语境，'另外包起'暗示需与主餐分离处理，'运送'指向配送环节；译文完全脱离该场景框架，未体现'separate packaging for takeout/delivery'等关键语境锚点，导致接收方无法准确执行操作。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'骨头可以'被直译为'Bone can'（语法错误且语义不明），实际应为'带骨的可以'或'骨头部分可以接受'；'叫餐厅另外包起运送'被简化为'let the restaurant package transport'，缺失'另行打包'和'配送/运送'的准确动词及宾语，关键动作和逻辑关系丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文的指令性语用功能——这是一条对服务方（餐厅）提出的具体操作要求，应使用祈使句或礼貌请求结构（如'Please have the restaurant separately package and deliver...'），而译文'let the restaurant...'语法不当且语气模糊，未完成任务型指令的有效路由。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文中'包起运送'隐含外卖场景下对食物分装卫生与物流便利性的本地化期待，英语需体现'separately packaged for delivery'等符合目标语餐饮服务惯例的表达；译文虽尝试对应，但用词（'package transport'）生硬、不符合英语母语者点餐用语习惯，文化适配度有限。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自外卖点餐或堂食外带语境，'另外包起'暗示需与主餐分离处理，'运送'指向配送环节；译文完全脱离该场景框架，未体现'separate packaging for takeout/delivery'等关键语境锚点，导致接收方无法准确执行操作。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013264,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1276",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0e406831f8e136163cfa9d427c03e3627c218d3a4e29daa972cf23d6f44c5680"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "50adf3b5816cfbdeb7d09d1cedbf7e9022ab002fa0fad59c2a3d22c5133141d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:26.820+00:00",
+  "response_received_utc": "2026-11-27T22:35:28.517+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:26.820+00:00",
+  "latency_seconds": 1.697,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:26.820+00:00",
+    "received_utc": "2026-11-27T22:35:28.517+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.697,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "30882657-8954-47c7-b118-574c6de9d811",
+   "object": "chat.completion",
+   "created": 1795818926,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语法错误和语义歧义：'Pfizer covid-19 vaccine will be vaccinated for children' 将疫苗作为接种动作的主语，逻辑不通；'Ministry of health' 大小写不规范；'covid-19' 应大写为 COVID-19；但核心信息（塞尔维亚卫生部10日宣布为5-11岁儿童接种辉瑞疫苗）基本传达，无重大信息遗漏。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在用户请求中定义，无法评估。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'塞卫生部'译为'The Serbian Ministry of health'基本准确，塞尔维亚文化背景无需特殊调整；但'Ministry of health'大小写不符合英语规范，'covid-19'应大写，整体表达符合目标文化规范但细节有瑕疵。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配新闻背景，专业术语'Pfizer covid-19 vaccine'基本正确但大小写不规范；'children aged 5 to 11 in the country'表达冗余且'will be vaccinated for children'语法结构造成专业语境下的不严谨，未完全满足目标语言在新闻/专业领域的语境要求。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 572,
+    "completion_tokens": 304,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 188
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语法错误和语义歧义：'Pfizer covid-19 vaccine will be vaccinated for children' 将疫苗作为接种动作的主语，逻辑不通；'Ministry of health' 大小写不规范；'covid-19' 应大写为 COVID-19；但核心信息（塞尔维亚卫生部10日宣布为5-11岁儿童接种辉瑞疫苗）基本传达，无重大信息遗漏。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在用户请求中定义，无法评估。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'塞卫生部'译为'The Serbian Ministry of health'基本准确，塞尔维亚文化背景无需特殊调整；但'Ministry of health'大小写不符合英语规范，'covid-19'应大写，整体表达符合目标文化规范但细节有瑕疵。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配新闻背景，专业术语'Pfizer covid-19 vaccine'基本正确但大小写不规范；'children aged 5 to 11 in the country'表达冗余且'will be vaccinated for children'语法结构造成专业语境下的不严谨，未完全满足目标语言在新闻/专业领域的语境要求。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语法错误和语义歧义：'Pfizer covid-19 vaccine will be vaccinated for children' 将疫苗作为接种动作的主语，逻辑不通；'Ministry of health' 大小写不规范；'covid-19' 应大写为 COVID-19；但核心信息（塞尔维亚卫生部10日宣布为5-11岁儿童接种辉瑞疫苗）基本传达，无重大信息遗漏。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在用户请求中定义，无法评估。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'塞卫生部'译为'The Serbian Ministry of health'基本准确，塞尔维亚文化背景无需特殊调整；但'Ministry of health'大小写不符合英语规范，'covid-19'应大写，整体表达符合目标文化规范但细节有瑕疵。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配新闻背景，专业术语'Pfizer covid-19 vaccine'基本正确但大小写不规范；'children aged 5 to 11 in the country'表达冗余且'will be vaccinated for children'语法结构造成专业语境下的不严谨，未完全满足目标语言在新闻/专业领域的语境要求。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00141168,
+ "api_key_env_var": "LLM_API_KEY"
+}

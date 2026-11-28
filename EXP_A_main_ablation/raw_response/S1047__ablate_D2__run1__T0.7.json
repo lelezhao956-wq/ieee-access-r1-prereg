@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1047",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a7430bd94bb2584aa03e72c56439638f7f6676144207dbfa44d29cf364fd6db5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d541ea2f14df00cac6539cff83025ed7dc67c24ee4c1937230a5bb04d2e31ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:27.345+00:00",
+  "response_received_utc": "2026-11-27T22:25:29.184+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:27.345+00:00",
+  "latency_seconds": 1.84,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:27.345+00:00",
+    "received_utc": "2026-11-27T22:25:29.184+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.84,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "73b2cd71-0768-4c39-ab30-2206811a2df4",
+   "object": "chat.completion",
+   "created": 1795818327,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但“迅速冲榜热搜”译为“quickly rushes to the hot search list”存在搭配不当和语义偏差，“加热”直译为“heating”未体现“人为炒作”的隐含意义，且“集体撤离”译为“collective withdrawal”略显生硬。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构对应源文，但“Lone Peak”等译法未充分体现中文比喻的意象，且“Jagged”作为形容词单独使用不够自然，影响了信息传递的流畅性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将“孤峰状”“锯齿状”“断崖状”直译，未考虑目标文化读者可能缺乏对中国热搜生态和这些比喻的认知，文化适应不足，且“hot search list”虽为常见译法，但整体文化映射较弱。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了网络热搜话题的语境，但术语处理如“heating”不够专业，且未提供足够背景信息帮助目标读者理解“人为加热”等概念，语境锚定一般。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 296,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 518
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但“迅速冲榜热搜”译为“quickly rushes to the hot search list”存在搭配不当和语义偏差，“加热”直译为“heating”未体现“人为炒作”的隐含意义，且“集体撤离”译为“collective withdrawal”略显生硬。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构对应源文，但“Lone Peak”等译法未充分体现中文比喻的意象，且“Jagged”作为形容词单独使用不够自然，影响了信息传递的流畅性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将“孤峰状”“锯齿状”“断崖状”直译，未考虑目标文化读者可能缺乏对中国热搜生态和这些比喻的认知，文化适应不足，且“hot search list”虽为常见译法，但整体文化映射较弱。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了网络热搜话题的语境，但术语处理如“heating”不够专业，且未提供足够背景信息帮助目标读者理解“人为加热”等概念，语境锚定一般。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但“迅速冲榜热搜”译为“quickly rushes to the hot search list”存在搭配不当和语义偏差，“加热”直译为“heating”未体现“人为炒作”的隐含意义，且“集体撤离”译为“collective withdrawal”略显生硬。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体结构对应源文，但“Lone Peak”等译法未充分体现中文比喻的意象，且“Jagged”作为形容词单独使用不够自然，影响了信息传递的流畅性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文将“孤峰状”“锯齿状”“断崖状”直译，未考虑目标文化读者可能缺乏对中国热搜生态和这些比喻的认知，文化适应不足，且“hot search list”虽为常见译法，但整体文化映射较弱。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配了网络热搜话题的语境，但术语处理如“heating”不够专业，且未提供足够背景信息帮助目标读者理解“人为加热”等概念，语境锚定一般。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00170456,
+ "api_key_env_var": "LLM_API_KEY"
+}

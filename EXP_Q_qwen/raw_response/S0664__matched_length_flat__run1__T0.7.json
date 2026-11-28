@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0664",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7940ddd00c56d4a54b06d1104b1634394f8ce234b6861e0925e886e76bcb3d7c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "12fb4c758bcc5d64bd291fe428c46b80d79ee401aa6887999dd04dfcad729956",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:02.327+00:00",
+  "response_received_utc": "2026-11-27T22:13:09.793+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:02.327+00:00",
+  "latency_seconds": 7.466,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:02.327+00:00",
+    "received_utc": "2026-11-27T22:13:09.793+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.466,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'cold and produce'直译为'冷的和生产的东西'，严重偏离原意；'produce'在此语境中指'生鲜农产品'，而非动词'生产'，属核心语义误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了指令性结构（'第五步：...'）和动作框架（'寻找...'），但关键宾语成分错误导致指令不可执行，路由逻辑部分失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中'produce'作为不可数名词特指超市/零售场景下的果蔬等生鲜食品，中文需映射为'生鲜'或'果蔬'，直译为'生产的东西'完全丢失文化语用内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在购物场景下，'carts'指购物车，'cold and produce'应理解为冷藏区商品与生鲜区商品，译文未锚定到超市动线或品类分区这一真实语境，导致操作指引失效。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817583,
+   "id": "chatcmpl-81509b04-6c01-9820-af02-3c0624e07af1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 678,
+    "total_tokens": 951
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'cold and produce'直译为'冷的和生产的东西'，严重偏离原意；'produce'在此语境中指'生鲜农产品'，而非动词'生产'，属核心语义误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了指令性结构（'第五步：...'）和动作框架（'寻找...'），但关键宾语成分错误导致指令不可执行，路由逻辑部分失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中'produce'作为不可数名词特指超市/零售场景下的果蔬等生鲜食品，中文需映射为'生鲜'或'果蔬'，直译为'生产的东西'完全丢失文化语用内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在购物场景下，'carts'指购物车，'cold and produce'应理解为冷藏区商品与生鲜区商品，译文未锚定到超市动线或品类分区这一真实语境，导致操作指引失效。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'cold and produce'直译为'冷的和生产的东西'，严重偏离原意；'produce'在此语境中指'生鲜农产品'，而非动词'生产'，属核心语义误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本保留了指令性结构（'第五步：...'）和动作框架（'寻找...'），但关键宾语成分错误导致指令不可执行，路由逻辑部分失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中'produce'作为不可数名词特指超市/零售场景下的果蔬等生鲜食品，中文需映射为'生鲜'或'果蔬'，直译为'生产的东西'完全丢失文化语用内涵。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在购物场景下，'carts'指购物车，'cold and produce'应理解为冷藏区商品与生鲜区商品，译文未锚定到超市动线或品类分区这一真实语境，导致操作指引失效。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010884,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

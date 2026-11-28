@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1317",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "83e3f46eb9ede8194759561a73c00fd43c75d50b85f036abee4dd276d08b4117"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4eaa0498fbea07834a713136b9d4999fa27aaa9ef80e0340e9784aa16cb982d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:41:56.083+00:00",
+  "response_received_utc": "2026-11-27T22:41:58.502+00:00",
+  "first_request_sent_utc": "2026-11-27T22:41:56.083+00:00",
+  "latency_seconds": 2.419,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:41:56.083+00:00",
+    "received_utc": "2026-11-27T22:41:58.502+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.419,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5621ba47-2d5e-4d1b-bd83-32dff01a1144",
+   "object": "chat.completion",
+   "created": 1795819316,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“以旺旺签名为准”误译为“is subject to Wangwang's signature”，丢失了“旺旺”作为通讯工具（阿里旺旺）的指代，且“签名”在中文语境中实际指“聊天记录中的确认信息”，而非字面签名，导致核心语义错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译指令，但未对“旺旺”这一文化专有项进行必要处理，导致输出不符合目标语读者的理解习惯。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"“旺旺”是中文电商文化中的特定通讯工具，译文直接音译为“Wangwang”且未加解释，目标文化读者无法理解其指代，跨文化适应完全缺失。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配电商物流领域的专业语境，“旺旺签名”应理解为通过旺旺聊天确认的签名或记录，译文却处理为个人签名，且未提供任何背景信息帮助理解。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 291,
+    "total_tokens": 831,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“以旺旺签名为准”误译为“is subject to Wangwang's signature”，丢失了“旺旺”作为通讯工具（阿里旺旺）的指代，且“签名”在中文语境中实际指“聊天记录中的确认信息”，而非字面签名，导致核心语义错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译指令，但未对“旺旺”这一文化专有项进行必要处理，导致输出不符合目标语读者的理解习惯。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"“旺旺”是中文电商文化中的特定通讯工具，译文直接音译为“Wangwang”且未加解释，目标文化读者无法理解其指代，跨文化适应完全缺失。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配电商物流领域的专业语境，“旺旺签名”应理解为通过旺旺聊天确认的签名或记录，译文却处理为个人签名，且未提供任何背景信息帮助理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“以旺旺签名为准”误译为“is subject to Wangwang's signature”，丢失了“旺旺”作为通讯工具（阿里旺旺）的指代，且“签名”在中文语境中实际指“聊天记录中的确认信息”，而非字面签名，导致核心语义错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了直译指令，但未对“旺旺”这一文化专有项进行必要处理，导致输出不符合目标语读者的理解习惯。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"“旺旺”是中文电商文化中的特定通讯工具，译文直接音译为“Wangwang”且未加解释，目标文化读者无法理解其指代，跨文化适应完全缺失。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配电商物流领域的专业语境，“旺旺签名”应理解为通过旺旺聊天确认的签名或记录，译文却处理为个人签名，且未提供任何背景信息帮助理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00132768,
+ "api_key_env_var": "LLM_API_KEY"
+}

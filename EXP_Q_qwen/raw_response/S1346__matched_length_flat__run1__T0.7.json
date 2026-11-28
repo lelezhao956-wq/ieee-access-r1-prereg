@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1346",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0a502ca75548c0316271b747b97ac37af01818e2f6047a1b61c4504ee7f1fa30"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c884a6abc34bc3503be362f0693e3699539cf6aaaa664f89233b0f4d3aa52b3f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:44.225+00:00",
+  "response_received_utc": "2026-11-27T22:28:54.550+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:44.225+00:00",
+  "latency_seconds": 10.325,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:44.225+00:00",
+    "received_utc": "2026-11-27T22:28:54.550+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.325,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义：主语‘我自己’对应‘I can...myself’，‘出去买饭吃’自然译为‘go out to buy food’，‘用不着在这儿#PRS_ORG#等’完整转达为‘so I don't need to be here #PRS_ORG# etc’，逻辑关系（因果）和情态（无需）均精准对应。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并保留了占位符#PRS_ORG#，且未擅自解释或删除；但尾部‘etc’属过度推断——源文‘等’在此语境中是口语化收束语气词（≈‘waiting around’或‘lingering’），非列举未尽，用‘etc’易引发‘还有其他机构’的歧义，提示路由稍欠严谨。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文口语中‘等’作句末语气词表不耐烦/不屑，译文虽未直译‘wait’，但‘don’t need to be here...etc’通过语序、情态动词和语境自然传递了同样的情绪与语用功能，符合英语母语者表达类似态度的惯用方式。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文基本锚定在日常口语对话场景，但‘etc’削弱了语境特异性；更地道的处理可为‘...be here waiting for #PRS_ORG#’或‘...hang around here for #PRS_ORG#’，以强化‘被动等待’这一隐含情境，当前译法略显泛化。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818525,
+   "id": "chatcmpl-158858e2-5d77-923b-bf89-d5ff553efb54",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 409,
+    "prompt_tokens": 692,
+    "total_tokens": 1101
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义：主语‘我自己’对应‘I can...myself’，‘出去买饭吃’自然译为‘go out to buy food’，‘用不着在这儿#PRS_ORG#等’完整转达为‘so I don't need to be here #PRS_ORG# etc’，逻辑关系（因果）和情态（无需）均精准对应。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并保留了占位符#PRS_ORG#，且未擅自解释或删除；但尾部‘etc’属过度推断——源文‘等’在此语境中是口语化收束语气词（≈‘waiting around’或‘lingering’），非列举未尽，用‘etc’易引发‘还有其他机构’的歧义，提示路由稍欠严谨。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文口语中‘等’作句末语气词表不耐烦/不屑，译文虽未直译‘wait’，但‘don’t need to be here...etc’通过语序、情态动词和语境自然传递了同样的情绪与语用功能，符合英语母语者表达类似态度的惯用方式。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文基本锚定在日常口语对话场景，但‘etc’削弱了语境特异性；更地道的处理可为‘...be here waiting for #PRS_ORG#’或‘...hang around here for #PRS_ORG#’，以强化‘被动等待’这一隐含情境，当前译法略显泛化。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义：主语‘我自己’对应‘I can...myself’，‘出去买饭吃’自然译为‘go out to buy food’，‘用不着在这儿#PRS_ORG#等’完整转达为‘so I don't need to be here #PRS_ORG# etc’，逻辑关系（因果）和情态（无需）均精准对应。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并保留了占位符#PRS_ORG#，且未擅自解释或删除；但尾部‘etc’属过度推断——源文‘等’在此语境中是口语化收束语气词（≈‘waiting around’或‘lingering’），非列举未尽，用‘etc’易引发‘还有其他机构’的歧义，提示路由稍欠严谨。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文口语中‘等’作句末语气词表不耐烦/不屑，译文虽未直译‘wait’，但‘don’t need to be here...etc’通过语序、情态动词和语境自然传递了同样的情绪与语用功能，符合英语母语者表达类似态度的惯用方式。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文基本锚定在日常口语对话场景，但‘etc’削弱了语境特异性；更地道的处理可为‘...be here waiting for #PRS_ORG#’或‘...hang around here for #PRS_ORG#’，以强化‘被动等待’这一隐含情境，当前译法略显泛化。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013716,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

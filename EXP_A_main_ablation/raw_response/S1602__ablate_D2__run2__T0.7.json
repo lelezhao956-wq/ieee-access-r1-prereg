@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1602",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e1ada5957a7abc43cc2905ffcb9f0c98bb3e87b0faf2ab61c05e0ae79d9a08d3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "91f2aa86f6abfa415374a63210f8ae55a42cf69c292a92757bb969a133092c85",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:03.043+00:00",
+  "response_received_utc": "2026-11-27T22:52:05.107+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:03.043+00:00",
+  "latency_seconds": 2.064,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:03.043+00:00",
+    "received_utc": "2026-11-27T22:52:05.107+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.064,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "071a7394-bd61-4f7d-b379-ba6fd0a6f921",
+   "object": "chat.completion",
+   "created": 1795819923,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将几乎所有中文人名错误音译或替换（如陈凯先→Chen Keqiang、中村修二→Zhuang Liu、李兰娟→Li Liu Yuan等），造成严重信息丢失和误译，仅学位类型基本正确。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按源文准确对应人物与学位，多个姓名完全错误，语义归因严重失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"学位体系（教育博士、理学博士、工商管理博士）的跨文化转换基本正确，但人名文化专名处理完全失败，未保留原名或标准译名。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"学术荣誉语境下学位名称适配，但人名错误导致整体语境信息不可靠，无法满足专业领域要求。\"},\n  \"overall_score\": 1.4\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 226,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 673
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将几乎所有中文人名错误音译或替换（如陈凯先→Chen Keqiang、中村修二→Zhuang Liu、李兰娟→Li Liu Yuan等），造成严重信息丢失和误译，仅学位类型基本正确。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按源文准确对应人物与学位，多个姓名完全错误，语义归因严重失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"学位体系（教育博士、理学博士、工商管理博士）的跨文化转换基本正确，但人名文化专名处理完全失败，未保留原名或标准译名。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"学术荣誉语境下学位名称适配，但人名错误导致整体语境信息不可靠，无法满足专业领域要求。\"},\n  \"overall_score\": 1.4\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将几乎所有中文人名错误音译或替换（如陈凯先→Chen Keqiang、中村修二→Zhuang Liu、李兰娟→Li Liu Yuan等），造成严重信息丢失和误译，仅学位类型基本正确。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按源文准确对应人物与学位，多个姓名完全错误，语义归因严重失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"学位体系（教育博士、理学博士、工商管理博士）的跨文化转换基本正确，但人名文化专名处理完全失败，未保留原名或标准译名。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"学术荣誉语境下学位名称适配，但人名错误导致整体语境信息不可靠，无法满足专业领域要求。\"},\n  \"overall_score\": 1.4\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001577,
+ "api_key_env_var": "LLM_API_KEY"
+}

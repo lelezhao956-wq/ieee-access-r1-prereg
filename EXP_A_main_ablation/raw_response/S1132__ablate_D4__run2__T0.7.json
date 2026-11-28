@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1132",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ba52180c5e2401b2c6f8992b34ffd4ea583036ef4f0a148cb173e05169d3b544"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a79c17fac5a650f4723b1fc855c20ff82943c0f6544f27561fe2da9bcc139315",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:22.135+00:00",
+  "response_received_utc": "2026-11-27T22:13:23.499+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:22.135+00:00",
+  "latency_seconds": 1.364,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:22.135+00:00",
+    "received_utc": "2026-11-27T22:13:23.499+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.364,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b24a42ae-bb1c-4d80-9c10-61a5a8491ee8",
+   "object": "chat.completion",
+   "created": 1795817602,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译关键术语：将“反贼”（叛徒/异见者）误译为“anti-drug”（禁毒），将“五毛”（网络评论员）误译为“blasphemes”（亵渎），将“左癫”（极左疯子）误译为“left fist”（左拳），将“右狗”（右翼狗）误译为“right dog”（右狗），导致语义完全丢失且隐含意义未传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语译法均不恰当，译文未能准确传达源文含义，存在多处误译和语义丢失，段落结构虽保留但意思完全扭曲。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"文化习语“五毛”“反贼”“左癫”“右狗”均被字面或错误翻译，未考虑目标文化背景，跨文化适应失败，译文不符合目标文化表达规范。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 582,
+    "completion_tokens": 253,
+    "total_tokens": 835,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 326
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译关键术语：将“反贼”（叛徒/异见者）误译为“anti-drug”（禁毒），将“五毛”（网络评论员）误译为“blasphemes”（亵渎），将“左癫”（极左疯子）误译为“left fist”（左拳），将“右狗”（右翼狗）误译为“right dog”（右狗），导致语义完全丢失且隐含意义未传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语译法均不恰当，译文未能准确传达源文含义，存在多处误译和语义丢失，段落结构虽保留但意思完全扭曲。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"文化习语“五毛”“反贼”“左癫”“右狗”均被字面或错误翻译，未考虑目标文化背景，跨文化适应失败，译文不符合目标文化表达规范。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译关键术语：将“反贼”（叛徒/异见者）误译为“anti-drug”（禁毒），将“五毛”（网络评论员）误译为“blasphemes”（亵渎），将“左癫”（极左疯子）误译为“left fist”（左拳），将“右狗”（右翼狗）误译为“right dog”（右狗），导致语义完全丢失且隐含意义未传达。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语译法均不恰当，译文未能准确传达源文含义，存在多处误译和语义丢失，段落结构虽保留但意思完全扭曲。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"文化习语“五毛”“反贼”“左癫”“右狗”均被字面或错误翻译，未考虑目标文化背景，跨文化适应失败，译文不符合目标文化表达规范。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134312,
+ "api_key_env_var": "LLM_API_KEY"
+}

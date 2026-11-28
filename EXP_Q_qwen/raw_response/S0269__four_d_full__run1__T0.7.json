@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0269",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9da3ccfb33a5e62480e22cab5d6f15be17375fe02f52bcf58ee1f081deaf908e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bf73faa5b8ba1abb57ee7ef658f186fcdd568bd99c30d579b57462ed80cf7a4a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:12.998+00:00",
+  "response_received_utc": "2026-11-27T22:11:21.829+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:12.998+00:00",
+  "latency_seconds": 8.832,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:12.998+00:00",
+    "received_utc": "2026-11-27T22:11:21.829+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.832,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 '50 years' 错译为 '50 岁后'（年龄），而源文指任职年限（50年）；'Iowa Santa' 被直译为'爱荷华州圣诞老人'，未体现其作为当地长期扮演圣诞老人的真人身份，造成核心语义严重偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'Santa' 应译为'圣诞老人扮演者'或'当地圣诞老人'以明确指人而非神话角色；'after 50 years' 语法结构被错误解析为年龄状语，导致准确性崩塌；段落结构虽简洁但完全掩盖原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Santa' 在美国文化中常指社区活动中由真人长期扮演的节日形象，中文需显化‘扮演者’身份以避免神秘化误解；译文未做此文化适配，但‘圣诞老人’一词在中文语境中尚可理解，故未完全失效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"新闻标题语境要求准确、简洁、无歧义；译文违背基本新闻翻译规范，将服务年限误作生理年龄，且未适配中文读者对‘地方性节日人物’的认知习惯，缺乏必要语境锚定。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817473,
+   "id": "chatcmpl-b0e3be8a-6afb-96f7-842c-e3b611cf91e9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 703,
+    "total_tokens": 1041
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 '50 years' 错译为 '50 岁后'（年龄），而源文指任职年限（50年）；'Iowa Santa' 被直译为'爱荷华州圣诞老人'，未体现其作为当地长期扮演圣诞老人的真人身份，造成核心语义严重偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'Santa' 应译为'圣诞老人扮演者'或'当地圣诞老人'以明确指人而非神话角色；'after 50 years' 语法结构被错误解析为年龄状语，导致准确性崩塌；段落结构虽简洁但完全掩盖原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Santa' 在美国文化中常指社区活动中由真人长期扮演的节日形象，中文需显化‘扮演者’身份以避免神秘化误解；译文未做此文化适配，但‘圣诞老人’一词在中文语境中尚可理解，故未完全失效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"新闻标题语境要求准确、简洁、无歧义；译文违背基本新闻翻译规范，将服务年限误作生理年龄，且未适配中文读者对‘地方性节日人物’的认知习惯，缺乏必要语境锚定。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 '50 years' 错译为 '50 岁后'（年龄），而源文指任职年限（50年）；'Iowa Santa' 被直译为'爱荷华州圣诞老人'，未体现其作为当地长期扮演圣诞老人的真人身份，造成核心语义严重偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'Santa' 应译为'圣诞老人扮演者'或'当地圣诞老人'以明确指人而非神话角色；'after 50 years' 语法结构被错误解析为年龄状语，导致准确性崩塌；段落结构虽简洁但完全掩盖原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Santa' 在美国文化中常指社区活动中由真人长期扮演的节日形象，中文需显化‘扮演者’身份以避免神秘化误解；译文未做此文化适配，但‘圣诞老人’一词在中文语境中尚可理解，故未完全失效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"新闻标题语境要求准确、简洁、无歧义；译文违背基本新闻翻译规范，将服务年限误作生理年龄，且未适配中文读者对‘地方性节日人物’的认知习惯，缺乏必要语境锚定。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012384,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

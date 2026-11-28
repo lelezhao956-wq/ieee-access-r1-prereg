@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1167",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9e84c74b98ea9071f7693504bea862fe7706ec990f1aa44295556ec84d8668b2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "42ae1b09ef735b7bea289f89f979999bca8c2b9a4e5bdcff2faf6f22e84babe9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:29.646+00:00",
+  "response_received_utc": "2026-11-27T22:19:44.389+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:29.646+00:00",
+  "latency_seconds": 14.743,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:29.646+00:00",
+    "received_utc": "2026-11-27T22:19:44.389+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.743,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘全新’误作‘[New]’未体现‘全新未拆封’的电商语境含义）、误译（‘黑书’直译为‘black book’但实际指‘以黑色为视觉主题/封面的书’，非idiomatic ‘black book’；‘博洛尼亚获入选’错译为被动语态且主谓颠倒，应为‘selected for the Bologna Children’s Book Fair’；‘新阅读基础目录’系专有项目名，未加引号或规范译法；‘接力出版社’译为‘Relay Publishing House’虽字面对应，但官方英文名为‘Jielǐ Publishing House’或‘Realy Publishing’，且‘Genuine Edition’生硬，应为‘Authorized Edition’或‘Original Edition’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理混乱：‘黑书’未作文化适配解释，‘博洛尼亚’未识别为‘Bologna Children’s Book Fair’专有名词，‘3到6岁’译为‘3 to 6 years old children's’违反英语名词所有格习惯（应为‘children aged 3–6’）；语法结构松散，堆砌名词短语无核心谓语，导致逻辑断裂；未按步骤分层处理，错误类型混杂未归类\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文图书营销语境的文化映射：‘全新’在电商标题中特指‘sealed, unused’，而‘[New]’仅表‘recently published’；‘黑书’是出版设计概念（black-themed picture book），却被等同于英语贬义习语‘black book’（记录过错的册子），构成严重文化误读；未对‘新阅读基础目录’（中国早期阅读推广项目）作目标文化适配说明，也未采用国际通行表述如‘China’s Early Literacy Recommended List’\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配图书行业专业语境：绘本类目应使用‘picture book’但需明确为‘early childhood picture book’；‘精装’译为‘hardcover’正确，但未与‘illustration’错误并列（‘illustration’是名词，不能修饰book作定语，应为‘illustrated’）；整体风格不符合英语图书电商平台标题规范（缺乏冠词、介词、合理限定结构，如缺失‘A’ before ‘black book’，错用‘was selected’过去时而非现在完成或被动静态描述）\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817970,
+   "id": "chatcmpl-45d7cd6a-ab5b-94db-8155-8e6396e82082",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 607,
+    "prompt_tokens": 760,
+    "total_tokens": 1367
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘全新’误作‘[New]’未体现‘全新未拆封’的电商语境含义）、误译（‘黑书’直译为‘black book’但实际指‘以黑色为视觉主题/封面的书’，非idiomatic ‘black book’；‘博洛尼亚获入选’错译为被动语态且主谓颠倒，应为‘selected for the Bologna Children’s Book Fair’；‘新阅读基础目录’系专有项目名，未加引号或规范译法；‘接力出版社’译为‘Relay Publishing House’虽字面对应，但官方英文名为‘Jielǐ Publishing House’或‘Realy Publishing’，且‘Genuine Edition’生硬，应为‘Authorized Edition’或‘Original Edition’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理混乱：‘黑书’未作文化适配解释，‘博洛尼亚’未识别为‘Bologna Children’s Book Fair’专有名词，‘3到6岁’译为‘3 to 6 years old children's’违反英语名词所有格习惯（应为‘children aged 3–6’）；语法结构松散，堆砌名词短语无核心谓语，导致逻辑断裂；未按步骤分层处理，错误类型混杂未归类\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文图书营销语境的文化映射：‘全新’在电商标题中特指‘sealed, unused’，而‘[New]’仅表‘recently published’；‘黑书’是出版设计概念（black-themed picture book），却被等同于英语贬义习语‘black book’（记录过错的册子），构成严重文化误读；未对‘新阅读基础目录’（中国早期阅读推广项目）作目标文化适配说明，也未采用国际通行表述如‘China’s Early Literacy Recommended List’\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配图书行业专业语境：绘本类目应使用‘picture book’但需明确为‘early childhood picture book’；‘精装’译为‘hardcover’正确，但未与‘illustration’错误并列（‘illustration’是名词，不能修饰book作定语，应为‘illustrated’）；整体风格不符合英语图书电商平台标题规范（缺乏冠词、介词、合理限定结构，如缺失‘A’ before ‘black book’，错用‘was selected’过去时而非现在完成或被动静态描述）\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘全新’误作‘[New]’未体现‘全新未拆封’的电商语境含义）、误译（‘黑书’直译为‘black book’但实际指‘以黑色为视觉主题/封面的书’，非idiomatic ‘black book’；‘博洛尼亚获入选’错译为被动语态且主谓颠倒，应为‘selected for the Bologna Children’s Book Fair’；‘新阅读基础目录’系专有项目名，未加引号或规范译法；‘接力出版社’译为‘Relay Publishing House’虽字面对应，但官方英文名为‘Jielǐ Publishing House’或‘Realy Publishing’，且‘Genuine Edition’生硬，应为‘Authorized Edition’或‘Original Edition’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理混乱：‘黑书’未作文化适配解释，‘博洛尼亚’未识别为‘Bologna Children’s Book Fair’专有名词，‘3到6岁’译为‘3 to 6 years old children's’违反英语名词所有格习惯（应为‘children aged 3–6’）；语法结构松散，堆砌名词短语无核心谓语，导致逻辑断裂；未按步骤分层处理，错误类型混杂未归类\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文图书营销语境的文化映射：‘全新’在电商标题中特指‘sealed, unused’，而‘[New]’仅表‘recently published’；‘黑书’是出版设计概念（black-themed picture book），却被等同于英语贬义习语‘black book’（记录过错的册子），构成严重文化误读；未对‘新阅读基础目录’（中国早期阅读推广项目）作目标文化适配说明，也未采用国际通行表述如‘China’s Early Literacy Recommended List’\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配图书行业专业语境：绘本类目应使用‘picture book’但需明确为‘early childhood picture book’；‘精装’译为‘hardcover’正确，但未与‘illustration’错误并列（‘illustration’是名词，不能修饰book作定语，应为‘illustrated’）；整体风格不符合英语图书电商平台标题规范（缺乏冠词、介词、合理限定结构，如缺失‘A’ before ‘black book’，错用‘was selected’过去时而非现在完成或被动静态描述）\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001822,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

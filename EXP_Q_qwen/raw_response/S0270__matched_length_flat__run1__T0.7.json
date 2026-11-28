@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0270",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "aab754c945793fefadae25354afd490987e6a372ebb1bbf0e57d066337ebb3eb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9736eadf94449190fd583d997599abc6885593d3d27799d201ef811a77b81f9a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:34.251+00:00",
+  "response_received_utc": "2026-11-27T22:20:42.452+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:34.251+00:00",
+  "latency_seconds": 8.2,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:34.251+00:00",
+    "received_utc": "2026-11-27T22:20:42.452+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.2,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘有一个美好的休息您的一天’严重违背英语原意，语序混乱、动词误用（‘have a rest’被生硬拆解为‘有一个...休息’），且‘rest of your day’被错误理解为‘休息您的一天’，完全丢失‘剩余时光’的语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为祝福语的交际功能，未能将祈使/祝愿结构（Have...!）转化为自然中文祝福表达（如‘祝您…’或‘愿您…’），反而生成语法错误的字面直译，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Happy New Year!’对应‘新年快乐！’正确，符合中文节庆表达习惯；但前半句生硬翻译破坏了整体节日问候的得体性与亲切感，文化适配仅局部成立。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文是典型日常友好告别+节日祝福语境，需简洁温暖、符合中文口语惯习；译文却呈现机械欧化句式，脱离真实交际场景，无法在邮件、短信或口头对话中自然使用。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818035,
+   "id": "chatcmpl-4456afd9-3c95-93dc-9cf7-c77e10a07917",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 671,
+    "total_tokens": 982
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘有一个美好的休息您的一天’严重违背英语原意，语序混乱、动词误用（‘have a rest’被生硬拆解为‘有一个...休息’），且‘rest of your day’被错误理解为‘休息您的一天’，完全丢失‘剩余时光’的语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为祝福语的交际功能，未能将祈使/祝愿结构（Have...!）转化为自然中文祝福表达（如‘祝您…’或‘愿您…’），反而生成语法错误的字面直译，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Happy New Year!’对应‘新年快乐！’正确，符合中文节庆表达习惯；但前半句生硬翻译破坏了整体节日问候的得体性与亲切感，文化适配仅局部成立。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文是典型日常友好告别+节日祝福语境，需简洁温暖、符合中文口语惯习；译文却呈现机械欧化句式，脱离真实交际场景，无法在邮件、短信或口头对话中自然使用。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘有一个美好的休息您的一天’严重违背英语原意，语序混乱、动词误用（‘have a rest’被生硬拆解为‘有一个...休息’），且‘rest of your day’被错误理解为‘休息您的一天’，完全丢失‘剩余时光’的语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为祝福语的交际功能，未能将祈使/祝愿结构（Have...!）转化为自然中文祝福表达（如‘祝您…’或‘愿您…’），反而生成语法错误的字面直译，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Happy New Year!’对应‘新年快乐！’正确，符合中文节庆表达习惯；但前半句生硬翻译破坏了整体节日问候的得体性与亲切感，文化适配仅局部成立。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文是典型日常友好告别+节日祝福语境，需简洁温暖、符合中文口语惯习；译文却呈现机械欧化句式，脱离真实交际场景，无法在邮件、短信或口头对话中自然使用。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011588,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

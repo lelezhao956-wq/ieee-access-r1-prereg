@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1762",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "de7c7034eca8e94d407ef0fcdf95cd9781087d174a5448f850257f8317b87c8e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "797a5f9e99394dbe1582ffc2cdd0fc48b949c894c458630079783809816395ae",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:14.113+00:00",
+  "response_received_utc": "2026-11-27T22:03:23.642+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:14.113+00:00",
+  "latency_seconds": 9.529,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:14.113+00:00",
+    "received_utc": "2026-11-27T22:03:23.642+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.529,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：在身体健康的前提下，之后会规律性地每月来一次；'After that'对应'之后'，'regularly once a month'对应'比较规律地每个月来一次'，'on the premise of good health'虽略显书面但语义等价于'身体健康的前提下'。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的信息结构和逻辑顺序，但'After that'略显模糊（未明确指代前文何种事件），而源文中'之后'隐含上下文衔接，译文未通过代词或更具体表述实现最佳提示连贯性，属轻度信息锚定弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达健康前提下的周期性行为时均使用条件状语结构，无文化特异性概念（如中医术语、礼俗隐喻等），译文采用通用、自然的英语表达，符合目标语读者认知习惯，无文化失当或冗余。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文保留了源文的语境依赖特征（如'之后'需依赖前文），但未显化上下文线索（如未补充主语或参照事件），对孤立阅读的英语读者可能造成轻微指代不明；不过'once a month'和'good health'的常规搭配仍确保基本语境可解。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816995,
+   "id": "chatcmpl-371f52fe-fcdc-928c-a1b2-47be80b914d1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 677,
+    "total_tokens": 1035
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：在身体健康的前提下，之后会规律性地每月来一次；'After that'对应'之后'，'regularly once a month'对应'比较规律地每个月来一次'，'on the premise of good health'虽略显书面但语义等价于'身体健康的前提下'。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的信息结构和逻辑顺序，但'After that'略显模糊（未明确指代前文何种事件），而源文中'之后'隐含上下文衔接，译文未通过代词或更具体表述实现最佳提示连贯性，属轻度信息锚定弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达健康前提下的周期性行为时均使用条件状语结构，无文化特异性概念（如中医术语、礼俗隐喻等），译文采用通用、自然的英语表达，符合目标语读者认知习惯，无文化失当或冗余。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文保留了源文的语境依赖特征（如'之后'需依赖前文），但未显化上下文线索（如未补充主语或参照事件），对孤立阅读的英语读者可能造成轻微指代不明；不过'once a month'和'good health'的常规搭配仍确保基本语境可解。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的核心语义：在身体健康的前提下，之后会规律性地每月来一次；'After that'对应'之后'，'regularly once a month'对应'比较规律地每个月来一次'，'on the premise of good health'虽略显书面但语义等价于'身体健康的前提下'。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的信息结构和逻辑顺序，但'After that'略显模糊（未明确指代前文何种事件），而源文中'之后'隐含上下文衔接，译文未通过代词或更具体表述实现最佳提示连贯性，属轻度信息锚定弱化。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达健康前提下的周期性行为时均使用条件状语结构，无文化特异性概念（如中医术语、礼俗隐喻等），译文采用通用、自然的英语表达，符合目标语读者认知习惯，无文化失当或冗余。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文保留了源文的语境依赖特征（如'之后'需依赖前文），但未显化上下文线索（如未补充主语或参照事件），对孤立阅读的英语读者可能造成轻微指代不明；不过'once a month'和'good health'的常规搭配仍确保基本语境可解。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012576,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

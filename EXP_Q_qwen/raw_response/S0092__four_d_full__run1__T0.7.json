@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0092",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3969568f985df162122ffa2b158ba6939c6ec8f70adf63ad4bf2473b1812d126"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cc3614d4b9d2ace71844137f4965bed03897ea8bc18dc0ecd187e51157cd235a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:23.345+00:00",
+  "response_received_utc": "2026-11-27T22:02:33.765+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:23.345+00:00",
+  "latency_seconds": 10.421,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:23.345+00:00",
+    "received_utc": "2026-11-27T22:02:33.765+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.421,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'traps 5'被错译为'陷阱5人死亡'，'traps'应为'困住5人'，且'陷阱'是名词误作动词，造成语义完全扭曲；未体现'traps 5'与'kills 1'的并列动态事件关系，隐含的紧急救援语境丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'avalanche'译为'雪崩'正确，但'traps'误译为'陷阱'属基础词汇误判；语法结构错误导致主谓宾混乱（'陷阱5人死亡'无合法汉语动宾搭配），段落结构未传达原文简洁新闻标题体裁特征。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文新闻标题惯用'致X死、Y人被困'结构，译文未采用该规范表达；'滑雪胜地'符合中国文化对'ski resort'的常规译法，但整体未适配中文读者对突发灾害报道的语序期待和危机信息优先级认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻专业语境：标题需精确、无歧义、符合中文媒体灾难报道惯例（如'被困'而非'陷阱'）；缺乏对'Washington state'作为美国州名的必要本地化处理（应加'美国'前缀以避免与中国 Washington 市混淆），也未体现英文标题中数字前置、动词简练的核心风格。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816944,
+   "id": "chatcmpl-87a4c6b5-abbd-97db-a4f7-f4ae57a6a233",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 708,
+    "total_tokens": 1082
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'traps 5'被错译为'陷阱5人死亡'，'traps'应为'困住5人'，且'陷阱'是名词误作动词，造成语义完全扭曲；未体现'traps 5'与'kills 1'的并列动态事件关系，隐含的紧急救援语境丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'avalanche'译为'雪崩'正确，但'traps'误译为'陷阱'属基础词汇误判；语法结构错误导致主谓宾混乱（'陷阱5人死亡'无合法汉语动宾搭配），段落结构未传达原文简洁新闻标题体裁特征。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文新闻标题惯用'致X死、Y人被困'结构，译文未采用该规范表达；'滑雪胜地'符合中国文化对'ski resort'的常规译法，但整体未适配中文读者对突发灾害报道的语序期待和危机信息优先级认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻专业语境：标题需精确、无歧义、符合中文媒体灾难报道惯例（如'被困'而非'陷阱'）；缺乏对'Washington state'作为美国州名的必要本地化处理（应加'美国'前缀以避免与中国 Washington 市混淆），也未体现英文标题中数字前置、动词简练的核心风格。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'traps 5'被错译为'陷阱5人死亡'，'traps'应为'困住5人'，且'陷阱'是名词误作动词，造成语义完全扭曲；未体现'traps 5'与'kills 1'的并列动态事件关系，隐含的紧急救援语境丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'avalanche'译为'雪崩'正确，但'traps'误译为'陷阱'属基础词汇误判；语法结构错误导致主谓宾混乱（'陷阱5人死亡'无合法汉语动宾搭配），段落结构未传达原文简洁新闻标题体裁特征。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文新闻标题惯用'致X死、Y人被困'结构，译文未采用该规范表达；'滑雪胜地'符合中国文化对'ski resort'的常规译法，但整体未适配中文读者对突发灾害报道的语序期待和危机信息优先级认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻专业语境：标题需精确、无歧义、符合中文媒体灾难报道惯例（如'被困'而非'陷阱'）；缺乏对'Washington state'作为美国州名的必要本地化处理（应加'美国'前缀以避免与中国 Washington 市混淆），也未体现英文标题中数字前置、动词简练的核心风格。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013144,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

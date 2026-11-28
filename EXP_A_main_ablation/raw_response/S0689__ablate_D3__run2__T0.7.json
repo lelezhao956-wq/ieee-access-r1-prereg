@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0689",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a071ae95a07bccea05591bffa1ec8e8aaa0139c806938bf09751ad84a4122c34"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "065f025df96c888dae99f3a20d51780328a450770a06c3fab529023e6799ed59",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:02.926+00:00",
+  "response_received_utc": "2026-11-27T21:36:04.686+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:02.926+00:00",
+  "latency_seconds": 1.76,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:02.926+00:00",
+    "received_utc": "2026-11-27T21:36:04.686+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.76,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6eeacbf0-7a68-4ef5-85e6-ab4cd443607d",
+   "object": "chat.completion",
+   "created": 1795815363,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“this has been done for you”直译为“这是为你做的”，误译了源文“已为你完成(联系仓库)”的完成时态和指代关系，造成语义错误和歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“this has been done for you”处理不当，未识别其回指“联系仓库”且表完成，导致准确性反馈中核心误译未纠正。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文语言风格中性，无明显文化冲突，但“这是为你做的”在中文里略显生硬，未完全适配商务沟通习惯。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"仓库联系属通用商务语境，译文基本可理解，但误译削弱了“已代为完成”这一关键背景信息的传递。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 576,
+    "completion_tokens": 222,
+    "total_tokens": 798,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 192
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“this has been done for you”直译为“这是为你做的”，误译了源文“已为你完成(联系仓库)”的完成时态和指代关系，造成语义错误和歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“this has been done for you”处理不当，未识别其回指“联系仓库”且表完成，导致准确性反馈中核心误译未纠正。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文语言风格中性，无明显文化冲突，但“这是为你做的”在中文里略显生硬，未完全适配商务沟通习惯。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"仓库联系属通用商务语境，译文基本可理解，但误译削弱了“已代为完成”这一关键背景信息的传递。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“this has been done for you”直译为“这是为你做的”，误译了源文“已为你完成(联系仓库)”的完成时态和指代关系，造成语义错误和歧义。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语“this has been done for you”处理不当，未识别其回指“联系仓库”且表完成，导致准确性反馈中核心误译未纠正。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文语言风格中性，无明显文化冲突，但“这是为你做的”在中文里略显生硬，未完全适配商务沟通习惯。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"仓库联系属通用商务语境，译文基本可理解，但误译削弱了“已代为完成”这一关键背景信息的传递。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00108768,
+ "api_key_env_var": "LLM_API_KEY"
+}

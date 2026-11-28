@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0013",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8abee3be1236a5bba36ee76308d385edd1b3b204b9ad1c304d793fb591cf8933"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6493b1f2af444b32b8100d2e5758650530ebfc77ad0a541566ae2e2cf8bb29ae",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:59.167+00:00",
+  "response_received_utc": "2026-11-27T21:32:00.864+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:59.167+00:00",
+  "latency_seconds": 1.698,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:59.167+00:00",
+    "received_utc": "2026-11-27T21:32:00.864+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.697,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3c35c541-3cc9-4b36-bc95-9a7bbf44bc75",
+   "object": "chat.completion",
+   "created": 1795815119,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重曲解源文，将'items'误译为'项目'，'as long as they are received back'误译为'只要他们收到'，丢失了'未被篡改'与'原始包装'的并列条件关系，整体语义几乎不可理解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按评估要求进行结构化分析，仅输出一个含无关字段的JSON对象，且未对文化映射等维度提供理由。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未处理任何文化习语或表达，且中文表达不符合目标文化规范，如'30天退款政策的项目'生硬且歧义。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配电商退款政策的专业语境，术语'项目'使用错误，条件逻辑混乱，无法为读者提供准确背景信息。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 235,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重曲解源文，将'items'误译为'项目'，'as long as they are received back'误译为'只要他们收到'，丢失了'未被篡改'与'原始包装'的并列条件关系，整体语义几乎不可理解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按评估要求进行结构化分析，仅输出一个含无关字段的JSON对象，且未对文化映射等维度提供理由。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未处理任何文化习语或表达，且中文表达不符合目标文化规范，如'30天退款政策的项目'生硬且歧义。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配电商退款政策的专业语境，术语'项目'使用错误，条件逻辑混乱，无法为读者提供准确背景信息。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重曲解源文，将'items'误译为'项目'，'as long as they are received back'误译为'只要他们收到'，丢失了'未被篡改'与'原始包装'的并列条件关系，整体语义几乎不可理解。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按评估要求进行结构化分析，仅输出一个含无关字段的JSON对象，且未对文化映射等维度提供理由。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未处理任何文化习语或表达，且中文表达不符合目标文化规范，如'30天退款政策的项目'生硬且歧义。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配电商退款政策的专业语境，术语'项目'使用错误，条件逻辑混乱，无法为读者提供准确背景信息。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00114368,
+ "api_key_env_var": "LLM_API_KEY"
+}

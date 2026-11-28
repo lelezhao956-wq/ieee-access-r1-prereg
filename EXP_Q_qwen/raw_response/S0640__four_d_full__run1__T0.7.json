@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0640",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "419bcb58877581c2394e872567ed0bae6266df3a9ec6affe408217d498a5acaa"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "400bf31aa9befc89e0b6e6193b6c5d5f13fba3720dcc6e56009cf012e09d2ec4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:14.046+00:00",
+  "response_received_utc": "2026-11-27T22:36:22.761+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:14.046+00:00",
+  "latency_seconds": 8.716,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:14.046+00:00",
+    "received_utc": "2026-11-27T22:36:22.761+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.716,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'once it has been placed already' 被直译为‘一旦它已经被放置’，完全曲解源文意指‘订单一经提交/确认’；‘placed’在此语境中指订单提交，而非物理放置地址，属典型一词多义误判，且造成逻辑荒谬（地址不会被‘放置’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘placed’未按语境译为‘提交（订单）’，导致核心含义坍塌；语法上强行保留英文时间状语结构‘一旦…已经…’，违反中文表达习惯并引发歧义；整体结构未能重构为符合中文客服语体的自然因果句式\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未使用中式客套习语，但‘我很抱歉’尚属得体；问题在于未适配中文客户服务场景中‘无法修改’需搭配明确责任归属与替代方案提示的文化期待，仅字面翻译削弱了专业可信度\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/物流领域专业语境，‘placed’必须译为‘订单已提交’或‘订单已确认’；中文读者无法从‘地址被放置’推断出订单生命周期阶段，缺乏必要领域知识锚定\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818975,
+   "id": "chatcmpl-194b5b80-53f2-980e-8ba6-f287d3a701b6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 335,
+    "prompt_tokens": 706,
+    "total_tokens": 1041
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'once it has been placed already' 被直译为‘一旦它已经被放置’，完全曲解源文意指‘订单一经提交/确认’；‘placed’在此语境中指订单提交，而非物理放置地址，属典型一词多义误判，且造成逻辑荒谬（地址不会被‘放置’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘placed’未按语境译为‘提交（订单）’，导致核心含义坍塌；语法上强行保留英文时间状语结构‘一旦…已经…’，违反中文表达习惯并引发歧义；整体结构未能重构为符合中文客服语体的自然因果句式\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未使用中式客套习语，但‘我很抱歉’尚属得体；问题在于未适配中文客户服务场景中‘无法修改’需搭配明确责任归属与替代方案提示的文化期待，仅字面翻译削弱了专业可信度\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/物流领域专业语境，‘placed’必须译为‘订单已提交’或‘订单已确认’；中文读者无法从‘地址被放置’推断出订单生命周期阶段，缺乏必要领域知识锚定\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义误译：'once it has been placed already' 被直译为‘一旦它已经被放置’，完全曲解源文意指‘订单一经提交/确认’；‘placed’在此语境中指订单提交，而非物理放置地址，属典型一词多义误判，且造成逻辑荒谬（地址不会被‘放置’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘placed’未按语境译为‘提交（订单）’，导致核心含义坍塌；语法上强行保留英文时间状语结构‘一旦…已经…’，违反中文表达习惯并引发歧义；整体结构未能重构为符合中文客服语体的自然因果句式\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未使用中式客套习语，但‘我很抱歉’尚属得体；问题在于未适配中文客户服务场景中‘无法修改’需搭配明确责任归属与替代方案提示的文化期待，仅字面翻译削弱了专业可信度\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/物流领域专业语境，‘placed’必须译为‘订单已提交’或‘订单已确认’；中文读者无法从‘地址被放置’推断出订单生命周期阶段，缺乏必要领域知识锚定\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012348,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0008",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fe7cb122efe9ecf9debac75a0d99950c129ab4454ed2da587a4bf94e4c999ac3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6d2fe93b90c64cb955dbfa99255fd2c75f6c24eff890ea36a78dd48e7bc14d55",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:06.641+00:00",
+  "response_received_utc": "2026-11-27T22:11:18.189+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:06.641+00:00",
+  "latency_seconds": 11.548,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:06.641+00:00",
+    "received_utc": "2026-11-27T22:11:18.189+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.548,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在两处关键语义偏差：'The Best of Both Worlds, Part II' 书名误译为 'The Best of Both World'（漏掉 's' 且大小写不规范），且'from inside the shuttle' 被错误理解为‘从航天飞机内部可以看到发射’（暗示观察者在舱内目睹自身发射，逻辑悖论），实为‘镜头视角源自舱内’，即摄影机位于 shuttle 内部拍摄发射过程。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'shuttlebay' 译为‘穿梭舱’不够准确（应为‘主穿梭机库’或‘主航天飞机机库’），'launch a shuttle' 被直译为‘发射航天飞机’虽可懂但未体现《星际迷航》中 shuttle 的非火箭式水平起飞特性；句法上将复合分句拆解为两个独立句，削弱了源文‘but’所强调的视角反差逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"书名保留英文原名并加中文引号符合中文科幻粉丝圈惯例；‘Worf and Data’未音译为‘沃夫和数据’而直接使用英文名，贴合国内《星际迷航》受众认知习惯，属恰当文化适配；未强行本土化为‘乌尔夫与戴塔’等音译，避免陌生感，体现了对目标亚文化群体的尊重。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未体现《星际迷航》专业语境中 'shuttlebay' 是舰载固定机库设施、'shuttle' 指可重复使用的小型轨道/大气层内飞行器，而非‘航天飞机’（后者特指NASA航天飞机系统，易引发技术联想混淆）；缺乏对‘镜头视角’这一影视叙事概念的显性传达，影响科幻剧集分析类文本的专业性。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817467,
+   "id": "chatcmpl-fcac3a93-10c9-9ab2-b5fb-816e1193eb9c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 465,
+    "prompt_tokens": 752,
+    "total_tokens": 1217
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在两处关键语义偏差：'The Best of Both Worlds, Part II' 书名误译为 'The Best of Both World'（漏掉 's' 且大小写不规范），且'from inside the shuttle' 被错误理解为‘从航天飞机内部可以看到发射’（暗示观察者在舱内目睹自身发射，逻辑悖论），实为‘镜头视角源自舱内’，即摄影机位于 shuttle 内部拍摄发射过程。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'shuttlebay' 译为‘穿梭舱’不够准确（应为‘主穿梭机库’或‘主航天飞机机库’），'launch a shuttle' 被直译为‘发射航天飞机’虽可懂但未体现《星际迷航》中 shuttle 的非火箭式水平起飞特性；句法上将复合分句拆解为两个独立句，削弱了源文‘but’所强调的视角反差逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"书名保留英文原名并加中文引号符合中文科幻粉丝圈惯例；‘Worf and Data’未音译为‘沃夫和数据’而直接使用英文名，贴合国内《星际迷航》受众认知习惯，属恰当文化适配；未强行本土化为‘乌尔夫与戴塔’等音译，避免陌生感，体现了对目标亚文化群体的尊重。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未体现《星际迷航》专业语境中 'shuttlebay' 是舰载固定机库设施、'shuttle' 指可重复使用的小型轨道/大气层内飞行器，而非‘航天飞机’（后者特指NASA航天飞机系统，易引发技术联想混淆）；缺乏对‘镜头视角’这一影视叙事概念的显性传达，影响科幻剧集分析类文本的专业性。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在两处关键语义偏差：'The Best of Both Worlds, Part II' 书名误译为 'The Best of Both World'（漏掉 's' 且大小写不规范），且'from inside the shuttle' 被错误理解为‘从航天飞机内部可以看到发射’（暗示观察者在舱内目睹自身发射，逻辑悖论），实为‘镜头视角源自舱内’，即摄影机位于 shuttle 内部拍摄发射过程。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'shuttlebay' 译为‘穿梭舱’不够准确（应为‘主穿梭机库’或‘主航天飞机机库’），'launch a shuttle' 被直译为‘发射航天飞机’虽可懂但未体现《星际迷航》中 shuttle 的非火箭式水平起飞特性；句法上将复合分句拆解为两个独立句，削弱了源文‘but’所强调的视角反差逻辑。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"书名保留英文原名并加中文引号符合中文科幻粉丝圈惯例；‘Worf and Data’未音译为‘沃夫和数据’而直接使用英文名，贴合国内《星际迷航》受众认知习惯，属恰当文化适配；未强行本土化为‘乌尔夫与戴塔’等音译，避免陌生感，体现了对目标亚文化群体的尊重。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未体现《星际迷航》专业语境中 'shuttlebay' 是舰载固定机库设施、'shuttle' 指可重复使用的小型轨道/大气层内飞行器，而非‘航天飞机’（后者特指NASA航天飞机系统，易引发技术联想混淆）；缺乏对‘镜头视角’这一影视叙事概念的显性传达，影响科幻剧集分析类文本的专业性。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015316,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

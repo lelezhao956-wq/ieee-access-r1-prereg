@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0043",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4857387853a40ccdac86bf27254c0a641e2b2b153b16edc2af442984db38f7db"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e6b54b64c89a85ff1d95b5155778de66035bcc60ca9850d49f6076b4b6afe4ce",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:19.489+00:00",
+  "response_received_utc": "2026-11-27T22:35:21.498+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:19.489+00:00",
+  "latency_seconds": 2.009,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:19.489+00:00",
+    "received_utc": "2026-11-27T22:35:21.498+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.009,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e1b6dae0-1fde-4e14-b51f-0d9f5c261c27",
+   "object": "chat.completion",
+   "created": 1795818919,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重误译核心动词：将'ditches'（丢弃）误译为'挖出来'，'socket set'（套筒工具组）误译为'插座'，'diving them off'（驾车逃离）完全误译为'跳进去'，且遗漏'yanked his pants up'的伴随状态关系，语义大量丢失和扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按源文叙事逻辑组织信息，将'把手推车挖出来'与'把插座放在里面'错误拼接，造成动作序列和因果关系混乱，无法有效引导读者理解事件流程。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'getaway vehicle'译为'逃生车'带有灾难逃生文化色彩，不符合犯罪语境中'接应车辆/逃跑用车'的惯用表达，'infamous accomplice'译为'臭名昭著的同伙'虽可接受但整体文化语境错位。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配犯罪叙事语境：'socket set'作为工具术语被误译为'插座'，'diving them off'的驾车逃离含义完全丢失，且'把手推车挖出来'与'丢弃手推车'的语境逻辑相悖，专业性和语境一致性均严重不足。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 589,
+    "completion_tokens": 327,
+    "total_tokens": 916,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 589
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重误译核心动词：将'ditches'（丢弃）误译为'挖出来'，'socket set'（套筒工具组）误译为'插座'，'diving them off'（驾车逃离）完全误译为'跳进去'，且遗漏'yanked his pants up'的伴随状态关系，语义大量丢失和扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按源文叙事逻辑组织信息，将'把手推车挖出来'与'把插座放在里面'错误拼接，造成动作序列和因果关系混乱，无法有效引导读者理解事件流程。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'getaway vehicle'译为'逃生车'带有灾难逃生文化色彩，不符合犯罪语境中'接应车辆/逃跑用车'的惯用表达，'infamous accomplice'译为'臭名昭著的同伙'虽可接受但整体文化语境错位。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配犯罪叙事语境：'socket set'作为工具术语被误译为'插座'，'diving them off'的驾车逃离含义完全丢失，且'把手推车挖出来'与'丢弃手推车'的语境逻辑相悖，专业性和语境一致性均严重不足。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文严重误译核心动词：将'ditches'（丢弃）误译为'挖出来'，'socket set'（套筒工具组）误译为'插座'，'diving them off'（驾车逃离）完全误译为'跳进去'，且遗漏'yanked his pants up'的伴随状态关系，语义大量丢失和扭曲。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未按源文叙事逻辑组织信息，将'把手推车挖出来'与'把插座放在里面'错误拼接，造成动作序列和因果关系混乱，无法有效引导读者理解事件流程。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'getaway vehicle'译为'逃生车'带有灾难逃生文化色彩，不符合犯罪语境中'接应车辆/逃跑用车'的惯用表达，'infamous accomplice'译为'臭名昭著的同伙'虽可接受但整体文化语境错位。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配犯罪叙事语境：'socket set'作为工具术语被误译为'插座'，'diving them off'的驾车逃离含义完全丢失，且'把手推车挖出来'与'丢弃手推车'的语境逻辑相悖，专业性和语境一致性均严重不足。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001897,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0223",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dd5228455c5a0019e9071dfd5a9ab974ffe06ce295c9d60f4e9c384b341c4beb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7e39513d3398a4e711ca0ab6b87938dbf5494424232468b2c5acc7193d2622f7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:33:58.594+00:00",
+  "response_received_utc": "2026-11-27T22:34:05.931+00:00",
+  "first_request_sent_utc": "2026-11-27T22:33:58.594+00:00",
+  "latency_seconds": 7.338,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:33:58.594+00:00",
+    "received_utc": "2026-11-27T22:34:05.931+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.338,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'blades'错误理解为'刀片式服务器'（IT术语），而源文语境中'one pack of blades'明显指剃须刀片等物理刀片，属严重语义错译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为产品宣传短语的功能定位（强调开箱即用/便捷性），反而引入无关技术概念，导致信息焦点完全偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Ready to Use'在中文消费语境中常译为'即开即用'或'开箱即用'更自然，但'一包刀片式服务器即可使用'因术语误植造成文化不适，削弱可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏基本语境线索（如产品类别、包装图示或前文提示）仍应识别'blades'在日常消费品中高频指剃须刀片，译文脱离真实使用场景，锚定失败。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818839,
+   "id": "chatcmpl-eb81569c-1dda-9e74-b044-42ab1adaeb92",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 667,
+    "total_tokens": 937
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'blades'错误理解为'刀片式服务器'（IT术语），而源文语境中'one pack of blades'明显指剃须刀片等物理刀片，属严重语义错译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为产品宣传短语的功能定位（强调开箱即用/便捷性），反而引入无关技术概念，导致信息焦点完全偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Ready to Use'在中文消费语境中常译为'即开即用'或'开箱即用'更自然，但'一包刀片式服务器即可使用'因术语误植造成文化不适，削弱可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏基本语境线索（如产品类别、包装图示或前文提示）仍应识别'blades'在日常消费品中高频指剃须刀片，译文脱离真实使用场景，锚定失败。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'blades'错误理解为'刀片式服务器'（IT术语），而源文语境中'one pack of blades'明显指剃须刀片等物理刀片，属严重语义错译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别源文作为产品宣传短语的功能定位（强调开箱即用/便捷性），反而引入无关技术概念，导致信息焦点完全偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Ready to Use'在中文消费语境中常译为'即开即用'或'开箱即用'更自然，但'一包刀片式服务器即可使用'因术语误植造成文化不适，削弱可信度。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏基本语境线索（如产品类别、包装图示或前文提示）仍应识别'blades'在日常消费品中高频指剃须刀片，译文脱离真实使用场景，锚定失败。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010736,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

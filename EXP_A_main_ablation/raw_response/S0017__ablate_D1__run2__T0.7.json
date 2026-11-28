@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0017",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6fa65e0ad82cd7388c3e3cdd6c0acef45a218a45492694eb9cb71652eec10596"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ef33ef90b7c00d6d2a7118e8f6b1eac674463a01682091c66ab58f3a89f32706",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:02.452+00:00",
+  "response_received_utc": "2026-11-27T21:35:04.189+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:02.452+00:00",
+  "latency_seconds": 1.736,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:02.452+00:00",
+    "received_utc": "2026-11-27T21:35:04.189+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.736,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "19031a52-3f45-4afa-8d5b-b2822eb3a1d8",
+   "object": "chat.completion",
+   "created": 1795815302,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文粗俗习语“shit on me”和“take their shit”直译为“在我身上拉屎”和“接受他们的屎”，虽保留了字面意思，但严重偏离了中文表达习惯，造成语义生硬和误读，未能准确传达“欺辱”和“忍气吞声”的引申义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“complexes”译为“情结”基本恰当，但“shit on me”和“take their shit”的直译导致语义丢失和误译，且未按错误类型有效处理，整体准确性和结构传达较差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文完全直译英语粗俗习语，未考虑中文文化中对应的表达方式（如“欺负”“忍气吞声”），导致跨文化适应失败，不符合目标文化的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中文口语语境，直译的粗俗表达在中文中显得怪异且不自然，缺乏必要的背景调整，难以帮助读者理解源文的情绪和细节。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 292,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 598
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文粗俗习语“shit on me”和“take their shit”直译为“在我身上拉屎”和“接受他们的屎”，虽保留了字面意思，但严重偏离了中文表达习惯，造成语义生硬和误读，未能准确传达“欺辱”和“忍气吞声”的引申义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“complexes”译为“情结”基本恰当，但“shit on me”和“take their shit”的直译导致语义丢失和误译，且未按错误类型有效处理，整体准确性和结构传达较差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文完全直译英语粗俗习语，未考虑中文文化中对应的表达方式（如“欺负”“忍气吞声”），导致跨文化适应失败，不符合目标文化的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中文口语语境，直译的粗俗表达在中文中显得怪异且不自然，缺乏必要的背景调整，难以帮助读者理解源文的情绪和细节。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文粗俗习语“shit on me”和“take their shit”直译为“在我身上拉屎”和“接受他们的屎”，虽保留了字面意思，但严重偏离了中文表达习惯，造成语义生硬和误读，未能准确传达“欺辱”和“忍气吞声”的引申义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“complexes”译为“情结”基本恰当，但“shit on me”和“take their shit”的直译导致语义丢失和误译，且未按错误类型有效处理，整体准确性和结构传达较差。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文完全直译英语粗俗习语，未考虑中文文化中对应的表达方式（如“欺负”“忍气吞声”），导致跨文化适应失败，不符合目标文化的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中文口语语境，直译的粗俗表达在中文中显得怪异且不自然，缺乏必要的背景调整，难以帮助读者理解源文的情绪和细节。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001766,
+ "api_key_env_var": "LLM_API_KEY"
+}

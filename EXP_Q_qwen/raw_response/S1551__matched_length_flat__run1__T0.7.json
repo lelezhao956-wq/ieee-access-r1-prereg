@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1551",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a3202f4e0ef4796b5d62eff5ad7983f016d5c53ecaa50f211aa7865b86c78eea"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "db3a719652074f2a0ede5122516b266a2b7fa9a3a8793ddcba037f559a647426",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:07.059+00:00",
+  "response_received_utc": "2026-11-27T22:08:16.938+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:07.059+00:00",
+  "latency_seconds": 9.879,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:07.059+00:00",
+    "received_utc": "2026-11-27T22:08:16.938+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.879,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心语义，但‘abduction search’误将‘寻拐’（寻找被拐儿童的行动）理解为‘针对绑架行为的搜查’，且‘one step away from his parents’字面化过度，弱化了‘距离家长更远’所隐含的紧迫性与空间/情感双重疏离；‘case detection’也不如‘case resolution’或‘investigation’准确对应‘案件侦破’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构和逻辑递进关系（时间延迟→孩子远离→难度增加），三重因果链条完整保留，无添加、删减或逻辑错位，指令理解与执行精准。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘寻拐行动’是中国语境下具有特定社会动员内涵的执法/公益行动，译为‘abduction search’丢失了‘主动寻回被拐儿童’的伦理重心和公共协作色彩；‘increase by one point’机械套用中文‘一分’的量化修辞，在英语中缺乏自然度和严肃性，易引发歧义。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于打拐执法或公益寻人语境中基本可理解，但‘his parents’隐含性别假设（源文‘家长’中性），且未体现中文原句隐含的呼吁性、紧迫性语气（如缺少‘every minute counts’类惯用表达），语境适配尚可但感染力不足。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817288,
+   "id": "chatcmpl-c17cb1c3-73c1-9235-8a3d-526db35dd524",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 382,
+    "prompt_tokens": 708,
+    "total_tokens": 1090
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心语义，但‘abduction search’误将‘寻拐’（寻找被拐儿童的行动）理解为‘针对绑架行为的搜查’，且‘one step away from his parents’字面化过度，弱化了‘距离家长更远’所隐含的紧迫性与空间/情感双重疏离；‘case detection’也不如‘case resolution’或‘investigation’准确对应‘案件侦破’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构和逻辑递进关系（时间延迟→孩子远离→难度增加），三重因果链条完整保留，无添加、删减或逻辑错位，指令理解与执行精准。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘寻拐行动’是中国语境下具有特定社会动员内涵的执法/公益行动，译为‘abduction search’丢失了‘主动寻回被拐儿童’的伦理重心和公共协作色彩；‘increase by one point’机械套用中文‘一分’的量化修辞，在英语中缺乏自然度和严肃性，易引发歧义。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于打拐执法或公益寻人语境中基本可理解，但‘his parents’隐含性别假设（源文‘家长’中性），且未体现中文原句隐含的呼吁性、紧迫性语气（如缺少‘every minute counts’类惯用表达），语境适配尚可但感染力不足。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的核心语义，但‘abduction search’误将‘寻拐’（寻找被拐儿童的行动）理解为‘针对绑架行为的搜查’，且‘one step away from his parents’字面化过度，弱化了‘距离家长更远’所隐含的紧迫性与空间/情感双重疏离；‘case detection’也不如‘case resolution’或‘investigation’准确对应‘案件侦破’。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构和逻辑递进关系（时间延迟→孩子远离→难度增加），三重因果链条完整保留，无添加、删减或逻辑错位，指令理解与执行精准。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘寻拐行动’是中国语境下具有特定社会动员内涵的执法/公益行动，译为‘abduction search’丢失了‘主动寻回被拐儿童’的伦理重心和公共协作色彩；‘increase by one point’机械套用中文‘一分’的量化修辞，在英语中缺乏自然度和严肃性，易引发歧义。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于打拐执法或公益寻人语境中基本可理解，但‘his parents’隐含性别假设（源文‘家长’中性），且未体现中文原句隐含的呼吁性、紧迫性语气（如缺少‘every minute counts’类惯用表达），语境适配尚可但感染力不足。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013304,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

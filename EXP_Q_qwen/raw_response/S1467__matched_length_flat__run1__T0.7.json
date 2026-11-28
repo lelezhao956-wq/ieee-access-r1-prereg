@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1467",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "29fbad0f541e8cad0486a20ef45c0081235bc3f711aabda1c3987cf47dc4afec"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9afb8df4cb336879e59b452aad71906c9fa286f11bff0170d9fc2d9b40e7d0c1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:08.584+00:00",
+  "response_received_utc": "2026-11-27T21:59:18.698+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:08.584+00:00",
+  "latency_seconds": 10.115,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:08.584+00:00",
+    "received_utc": "2026-11-27T21:59:18.698+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.114,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差和语法错误，如‘in the pricing time’生硬直译、‘bag pricing’未准确传达‘袋装产品定价’含义、‘generate very low profits’弱化了原文‘利润很低，或者说没有利润’的递进强调，结尾‘rely on what to survive it?’结构混乱且冗余，丧失原文反问力度与逻辑连贯性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并响应源文的论证逻辑链（定价过高→消费者难接受→利润微薄或为零→企业生存危机），将因果关系表达为松散并列，且关键逻辑连接词（‘这就意味着’‘那……呢？’）未被恰当转化为英语逻辑标记，导致推理路径断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未出现明显文化误读（如专有概念错译），但将中文口语化反问句‘那厂家靠什么去生存呢？’直译为生硬拗口的‘rely on what to survive it?’，丢失了中文原句隐含的行业现实焦虑与修辞张力，在目标语中缺乏同等商业语境下的自然表达惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离商业分析语境，未体现‘厂家’‘袋装定价’‘消费者接受度’‘利润可持续性’等要素在供应链与市场策略中的真实关联；语法错误（如主谓不一致、冗余代词it）进一步削弱文本作为专业商业论述的可信度与语境适配性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816749,
+   "id": "chatcmpl-0c8f731a-b817-9349-be54-85bbe7815457",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 397,
+    "prompt_tokens": 736,
+    "total_tokens": 1133
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差和语法错误，如‘in the pricing time’生硬直译、‘bag pricing’未准确传达‘袋装产品定价’含义、‘generate very low profits’弱化了原文‘利润很低，或者说没有利润’的递进强调，结尾‘rely on what to survive it?’结构混乱且冗余，丧失原文反问力度与逻辑连贯性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并响应源文的论证逻辑链（定价过高→消费者难接受→利润微薄或为零→企业生存危机），将因果关系表达为松散并列，且关键逻辑连接词（‘这就意味着’‘那……呢？’）未被恰当转化为英语逻辑标记，导致推理路径断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未出现明显文化误读（如专有概念错译），但将中文口语化反问句‘那厂家靠什么去生存呢？’直译为生硬拗口的‘rely on what to survive it?’，丢失了中文原句隐含的行业现实焦虑与修辞张力，在目标语中缺乏同等商业语境下的自然表达惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离商业分析语境，未体现‘厂家’‘袋装定价’‘消费者接受度’‘利润可持续性’等要素在供应链与市场策略中的真实关联；语法错误（如主谓不一致、冗余代词it）进一步削弱文本作为专业商业论述的可信度与语境适配性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义偏差和语法错误，如‘in the pricing time’生硬直译、‘bag pricing’未准确传达‘袋装产品定价’含义、‘generate very low profits’弱化了原文‘利润很低，或者说没有利润’的递进强调，结尾‘rely on what to survive it?’结构混乱且冗余，丧失原文反问力度与逻辑连贯性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并响应源文的论证逻辑链（定价过高→消费者难接受→利润微薄或为零→企业生存危机），将因果关系表达为松散并列，且关键逻辑连接词（‘这就意味着’‘那……呢？’）未被恰当转化为英语逻辑标记，导致推理路径断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未出现明显文化误读（如专有概念错译），但将中文口语化反问句‘那厂家靠什么去生存呢？’直译为生硬拗口的‘rely on what to survive it?’，丢失了中文原句隐含的行业现实焦虑与修辞张力，在目标语中缺乏同等商业语境下的自然表达惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离商业分析语境，未体现‘厂家’‘袋装定价’‘消费者接受度’‘利润可持续性’等要素在供应链与市场策略中的真实关联；语法错误（如主谓不一致、冗余代词it）进一步削弱文本作为专业商业论述的可信度与语境适配性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013828,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0193",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9e465eb7b7fdbd584812083acfa405ca4a46a2a77a0545a29cf68c621e20202"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1e7c50781782e3fbf812933ffe498e7dba4f30fc7bb1e6cb122e530c04d308ad",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:36.878+00:00",
+  "response_received_utc": "2026-11-27T22:37:39.923+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:36.878+00:00",
+  "latency_seconds": 3.045,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:36.878+00:00",
+    "received_utc": "2026-11-27T22:37:39.923+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.045,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3d94597e-61d3-41a6-9f3f-3cdc3722abc3",
+   "object": "chat.completion",
+   "created": 1795819057,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了原文信息，但将'quietly breath a sigh of relief'译为'悄悄地松一口气'略显生硬，且'no pictures of these scenes have been leaked - yet'译为'这些场景的照片还没有被泄露--还没有'存在语义重复和结构问题，原文的'no...yet'强调'尚未'，译文用'还没有...还没有'冗余且不自然。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'Ministers'译为'部长们'恰当，但'quietly breath a sigh of relief'未体现'quietly'的修饰关系（应为'悄悄地松一口气'或'暗自松一口气'），且'leaked'译为'泄露'正确，但整体表达不够流畅，语法上'还没有被泄露--还没有'结构重复，造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的语言风格，'松一口气'是自然的中文表达，但'悄悄地'修饰'松一口气'稍显别扭，更地道说法是'暗自松一口气'，整体文化映射较好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配政治新闻语境，但'这些场景的照片'指代不够清晰，原文'these scenes'可能指前文提到的场景，译文未提供足够背景信息，且'--还没有'的强调方式不符合中文新闻文体习惯。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 347,
+    "total_tokens": 903,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 172
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了原文信息，但将'quietly breath a sigh of relief'译为'悄悄地松一口气'略显生硬，且'no pictures of these scenes have been leaked - yet'译为'这些场景的照片还没有被泄露--还没有'存在语义重复和结构问题，原文的'no...yet'强调'尚未'，译文用'还没有...还没有'冗余且不自然。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'Ministers'译为'部长们'恰当，但'quietly breath a sigh of relief'未体现'quietly'的修饰关系（应为'悄悄地松一口气'或'暗自松一口气'），且'leaked'译为'泄露'正确，但整体表达不够流畅，语法上'还没有被泄露--还没有'结构重复，造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的语言风格，'松一口气'是自然的中文表达，但'悄悄地'修饰'松一口气'稍显别扭，更地道说法是'暗自松一口气'，整体文化映射较好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配政治新闻语境，但'这些场景的照片'指代不够清晰，原文'these scenes'可能指前文提到的场景，译文未提供足够背景信息，且'--还没有'的强调方式不符合中文新闻文体习惯。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了原文信息，但将'quietly breath a sigh of relief'译为'悄悄地松一口气'略显生硬，且'no pictures of these scenes have been leaked - yet'译为'这些场景的照片还没有被泄露--还没有'存在语义重复和结构问题，原文的'no...yet'强调'尚未'，译文用'还没有...还没有'冗余且不自然。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'Ministers'译为'部长们'恰当，但'quietly breath a sigh of relief'未体现'quietly'的修饰关系（应为'悄悄地松一口气'或'暗自松一口气'），且'leaked'译为'泄露'正确，但整体表达不够流畅，语法上'还没有被泄露--还没有'结构重复，造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的语言风格，'松一口气'是自然的中文表达，但'悄悄地'修饰'松一口气'稍显别扭，更地道说法是'暗自松一口气'，整体文化映射较好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配政治新闻语境，但'这些场景的照片'指代不够清晰，原文'these scenes'可能指前文提到的场景，译文未提供足够背景信息，且'--还没有'的强调方式不符合中文新闻文体习惯。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156768,
+ "api_key_env_var": "LLM_API_KEY"
+}

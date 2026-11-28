@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1142",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "40919484d66ae14101a98dce0b6052949ecea7044abb4564e28138a4dfe40192"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3af66ae4cccbb85411c2e89be057fb176eb5a81db5949845f82efff812ee89c0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:35.231+00:00",
+  "response_received_utc": "2026-11-27T22:22:37.348+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:35.231+00:00",
+  "latency_seconds": 2.117,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:35.231+00:00",
+    "received_utc": "2026-11-27T22:22:37.348+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.117,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "04c94768-65f5-49fb-9797-16d0be138a06",
+   "object": "chat.completion",
+   "created": 1795818155,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义歧义（如“硕士研究生考试大纲辅导教材复习资料入学考试”被机械连译，导致“入学考试”与“硕士研究生考试”关系不清）和部分信息丢失（如“考研真题详解”中的“考研”未明确体现为“研究生入学考试”），且“Notes and Examination Questions Detailed Explanation”结构易被误解为“笔记和试题的详细解释”。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“叶子南”音译正确，“高级英汉翻译理论与实践”译法恰当，但“考研真题详解”处理不够准确，“考研”未明确对应“研究生入学考试”；译文按源文顺序直译，但短语堆叠导致结构不清，未能清晰传达各成分间的逻辑关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能适配目标学术语境，“考研真题”等中国教育文化特有概念未作解释或本地化处理，直译后目标读者难以理解其具体含义，且“Entrance Examination”与“Master's Examination”关系模糊，缺乏必要的背景信息。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未满足学术出版语境要求，术语堆砌且缺乏逻辑连接，读起来像关键词罗列而非自然标题，专业术语如“考研真题详解”的翻译不符合英语学术表达习惯，整体可读性差。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 370,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 206
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义歧义（如“硕士研究生考试大纲辅导教材复习资料入学考试”被机械连译，导致“入学考试”与“硕士研究生考试”关系不清）和部分信息丢失（如“考研真题详解”中的“考研”未明确体现为“研究生入学考试”），且“Notes and Examination Questions Detailed Explanation”结构易被误解为“笔记和试题的详细解释”。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“叶子南”音译正确，“高级英汉翻译理论与实践”译法恰当，但“考研真题详解”处理不够准确，“考研”未明确对应“研究生入学考试”；译文按源文顺序直译，但短语堆叠导致结构不清，未能清晰传达各成分间的逻辑关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能适配目标学术语境，“考研真题”等中国教育文化特有概念未作解释或本地化处理，直译后目标读者难以理解其具体含义，且“Entrance Examination”与“Master's Examination”关系模糊，缺乏必要的背景信息。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未满足学术出版语境要求，术语堆砌且缺乏逻辑连接，读起来像关键词罗列而非自然标题，专业术语如“考研真题详解”的翻译不符合英语学术表达习惯，整体可读性差。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义歧义（如“硕士研究生考试大纲辅导教材复习资料入学考试”被机械连译，导致“入学考试”与“硕士研究生考试”关系不清）和部分信息丢失（如“考研真题详解”中的“考研”未明确体现为“研究生入学考试”），且“Notes and Examination Questions Detailed Explanation”结构易被误解为“笔记和试题的详细解释”。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“叶子南”音译正确，“高级英汉翻译理论与实践”译法恰当，但“考研真题详解”处理不够准确，“考研”未明确对应“研究生入学考试”；译文按源文顺序直译，但短语堆叠导致结构不清，未能清晰传达各成分间的逻辑关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能适配目标学术语境，“考研真题”等中国教育文化特有概念未作解释或本地化处理，直译后目标读者难以理解其具体含义，且“Entrance Examination”与“Master's Examination”关系模糊，缺乏必要的背景信息。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未满足学术出版语境要求，术语堆砌且缺乏逻辑连接，读起来像关键词罗列而非自然标题，专业术语如“考研真题详解”的翻译不符合英语学术表达习惯，整体可读性差。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169368,
+ "api_key_env_var": "LLM_API_KEY"
+}

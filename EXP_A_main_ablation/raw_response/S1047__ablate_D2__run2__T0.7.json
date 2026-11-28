@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1047",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a7430bd94bb2584aa03e72c56439638f7f6676144207dbfa44d29cf364fd6db5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d541ea2f14df00cac6539cff83025ed7dc67c24ee4c1937230a5bb04d2e31ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:27.393+00:00",
+  "response_received_utc": "2026-11-27T22:25:29.989+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:27.393+00:00",
+  "latency_seconds": 2.596,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:27.393+00:00",
+    "received_utc": "2026-11-27T22:25:29.989+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.596,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fdac2618-51ee-49d5-a08c-8b50fb5c163b",
+   "object": "chat.completion",
+   "created": 1795818327,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本直译但存在语义损失：'人为加热'译为'artificial heating'生硬且未传达'人为制造热度'的隐含意义；'冲榜热搜'译为'rush to the hot search list'丢失'冲榜'的竞争性含义；'盘踞'译为'entrenched'尚可但'周期性加热'的比喻未充分体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文按源文结构顺序处理，但未针对目标读者调整信息组织，'hot search list'等术语需目标读者具备中国社交媒体背景知识才能理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'热搜'直译为'hot search list'未加解释，目标文化读者可能不熟悉中国社交媒体语境；'孤峰状''锯齿状''断崖状'的比喻直译但缺乏文化背景说明，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息解释'热搜'操作模式，专业术语处理生硬，目标语言学术或专业语境适配性较弱。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 281,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 518
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本直译但存在语义损失：'人为加热'译为'artificial heating'生硬且未传达'人为制造热度'的隐含意义；'冲榜热搜'译为'rush to the hot search list'丢失'冲榜'的竞争性含义；'盘踞'译为'entrenched'尚可但'周期性加热'的比喻未充分体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文按源文结构顺序处理，但未针对目标读者调整信息组织，'hot search list'等术语需目标读者具备中国社交媒体背景知识才能理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'热搜'直译为'hot search list'未加解释，目标文化读者可能不熟悉中国社交媒体语境；'孤峰状''锯齿状''断崖状'的比喻直译但缺乏文化背景说明，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息解释'热搜'操作模式，专业术语处理生硬，目标语言学术或专业语境适配性较弱。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本直译但存在语义损失：'人为加热'译为'artificial heating'生硬且未传达'人为制造热度'的隐含意义；'冲榜热搜'译为'rush to the hot search list'丢失'冲榜'的竞争性含义；'盘踞'译为'entrenched'尚可但'周期性加热'的比喻未充分体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文按源文结构顺序处理，但未针对目标读者调整信息组织，'hot search list'等术语需目标读者具备中国社交媒体背景知识才能理解。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'热搜'直译为'hot search list'未加解释，目标文化读者可能不熟悉中国社交媒体语境；'孤峰状''锯齿状''断崖状'的比喻直译但缺乏文化背景说明，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息解释'热搜'操作模式，专业术语处理生硬，目标语言学术或专业语境适配性较弱。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00164456,
+ "api_key_env_var": "LLM_API_KEY"
+}

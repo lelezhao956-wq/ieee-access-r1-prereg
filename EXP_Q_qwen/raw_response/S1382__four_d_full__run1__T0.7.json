@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1382",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c0635557c3d29772920fad2704c64b128d00a3925694b47f2bebb6bfe9a0a14c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "352c276068b459eb57435f18d3fdd01f2d761dae9c3e9c34966ddb88cf8887d5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:33.445+00:00",
+  "response_received_utc": "2026-11-27T22:00:43.708+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:33.445+00:00",
+  "latency_seconds": 10.263,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:33.445+00:00",
+    "received_utc": "2026-11-27T22:00:43.708+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.263,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Related customized products'语义模糊且不符合中文'相关定制产品'的指涉逻辑；'please inquire about the store!'错误将'询店家'译为'询问店铺'，动宾关系颠倒，应为'inquire with the store owner'或'contact the seller'；遗漏了'详询'中'详细咨询'的强调语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'定制产品'译为'customized products'勉强可接受但偏生硬（更自然为'custom-made'或'bespoke'），'店家'错译为'the store'属核心误译；语法上'inquire about the store'构成严重语义歧义（意为'打听该店铺的情况'而非'向店主咨询'）；整体结构未能传达原文简洁有力的促销语体。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语市场商业语境：中文'详询店家！'是典型电商/零售场景下的行动号召（CTA），英语应采用祈使句+自然动词如'Contact us for details!'或'Ask the seller for more info!'；直译'inquire about the store'不仅不符合英语商业表达规范，还可能引发文化误解（暗示店铺可疑需调查）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商营销语境：目标场景为商品页面提示语，需符合英语电商平台惯用短句式、高转化率CTA风格；译文冗长、语法错误、语用失当，完全无法实现引导用户咨询的原始功能。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816834,
+   "id": "chatcmpl-8446430b-a698-91a9-ab6a-a27c0080607f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 696,
+    "total_tokens": 1099
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Related customized products'语义模糊且不符合中文'相关定制产品'的指涉逻辑；'please inquire about the store!'错误将'询店家'译为'询问店铺'，动宾关系颠倒，应为'inquire with the store owner'或'contact the seller'；遗漏了'详询'中'详细咨询'的强调语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'定制产品'译为'customized products'勉强可接受但偏生硬（更自然为'custom-made'或'bespoke'），'店家'错译为'the store'属核心误译；语法上'inquire about the store'构成严重语义歧义（意为'打听该店铺的情况'而非'向店主咨询'）；整体结构未能传达原文简洁有力的促销语体。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语市场商业语境：中文'详询店家！'是典型电商/零售场景下的行动号召（CTA），英语应采用祈使句+自然动词如'Contact us for details!'或'Ask the seller for more info!'；直译'inquire about the store'不仅不符合英语商业表达规范，还可能引发文化误解（暗示店铺可疑需调查）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商营销语境：目标场景为商品页面提示语，需符合英语电商平台惯用短句式、高转化率CTA风格；译文冗长、语法错误、语用失当，完全无法实现引导用户咨询的原始功能。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Related customized products'语义模糊且不符合中文'相关定制产品'的指涉逻辑；'please inquire about the store!'错误将'询店家'译为'询问店铺'，动宾关系颠倒，应为'inquire with the store owner'或'contact the seller'；遗漏了'详询'中'详细咨询'的强调语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'定制产品'译为'customized products'勉强可接受但偏生硬（更自然为'custom-made'或'bespoke'），'店家'错译为'the store'属核心误译；语法上'inquire about the store'构成严重语义歧义（意为'打听该店铺的情况'而非'向店主咨询'）；整体结构未能传达原文简洁有力的促销语体。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语市场商业语境：中文'详询店家！'是典型电商/零售场景下的行动号召（CTA），英语应采用祈使句+自然动词如'Contact us for details!'或'Ask the seller for more info!'；直译'inquire about the store'不仅不符合英语商业表达规范，还可能引发文化误解（暗示店铺可疑需调查）。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商营销语境：目标场景为商品页面提示语，需符合英语电商平台惯用短句式、高转化率CTA风格；译文冗长、语法错误、语用失当，完全无法实现引导用户咨询的原始功能。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

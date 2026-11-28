@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0735",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8a823d359aa51959ba149a2c2ac7c16544c181a6b5035813dbfc826d6b9a0692"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d700bcdfc46115eb69e9992c8be4cdec7df214d7b81253c5647a90b35d3b13d8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:08.131+00:00",
+  "response_received_utc": "2026-11-27T22:23:17.223+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:08.131+00:00",
+  "latency_seconds": 9.092,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:08.131+00:00",
+    "received_utc": "2026-11-27T22:23:17.223+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.092,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义核心：'We include' → '我们包含'，'a protection promise' → '保护承诺'，'only Norton can make' → '只有Norton才能做出的'，逻辑关系与限定范围完全对应，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实反映源文的广告宣传语体与强调结构，但英文原句中'only Norton can make'作为后置定语具有突出品牌排他性的修辞张力，中文'只有Norton才能做出的'略显平实，未完全激活同等程度的品牌权威感，故扣1分。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘Norton’作为国际知名安全软件品牌，在中文市场长期以音译名‘诺顿’使用，但此处保留英文名‘Norton’符合中国科技/安全领域广告中普遍接受的品牌原名呈现惯例（如Intel、Adobe），无需本地化改写，文化适配自然得体。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"该句明显出自杀毒软件产品宣传语境，强调独家承诺；译文‘保护承诺’精准对应网络安全领域的术语习惯（如‘隐私保护承诺’‘安全承诺’），‘只有……才能’结构清晰锚定其在竞品中的差异化定位，语境契合度高。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818189,
+   "id": "chatcmpl-2a2bf09b-43e0-91f9-ac16-03f17880e9e5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 670,
+    "total_tokens": 1021
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义核心：'We include' → '我们包含'，'a protection promise' → '保护承诺'，'only Norton can make' → '只有Norton才能做出的'，逻辑关系与限定范围完全对应，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实反映源文的广告宣传语体与强调结构，但英文原句中'only Norton can make'作为后置定语具有突出品牌排他性的修辞张力，中文'只有Norton才能做出的'略显平实，未完全激活同等程度的品牌权威感，故扣1分。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘Norton’作为国际知名安全软件品牌，在中文市场长期以音译名‘诺顿’使用，但此处保留英文名‘Norton’符合中国科技/安全领域广告中普遍接受的品牌原名呈现惯例（如Intel、Adobe），无需本地化改写，文化适配自然得体。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"该句明显出自杀毒软件产品宣传语境，强调独家承诺；译文‘保护承诺’精准对应网络安全领域的术语习惯（如‘隐私保护承诺’‘安全承诺’），‘只有……才能’结构清晰锚定其在竞品中的差异化定位，语境契合度高。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义核心：'We include' → '我们包含'，'a protection promise' → '保护承诺'，'only Norton can make' → '只有Norton才能做出的'，逻辑关系与限定范围完全对应，无增译、漏译或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实反映源文的广告宣传语体与强调结构，但英文原句中'only Norton can make'作为后置定语具有突出品牌排他性的修辞张力，中文'只有Norton才能做出的'略显平实，未完全激活同等程度的品牌权威感，故扣1分。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘Norton’作为国际知名安全软件品牌，在中文市场长期以音译名‘诺顿’使用，但此处保留英文名‘Norton’符合中国科技/安全领域广告中普遍接受的品牌原名呈现惯例（如Intel、Adobe），无需本地化改写，文化适配自然得体。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"该句明显出自杀毒软件产品宣传语境，强调独家承诺；译文‘保护承诺’精准对应网络安全领域的术语习惯（如‘隐私保护承诺’‘安全承诺’），‘只有……才能’结构清晰锚定其在竞品中的差异化定位，语境契合度高。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001238,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

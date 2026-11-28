@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0137",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7308c947244362b091cae2ceb7cb03524c339b4dca5144c70d79a2c09238346a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "845278c5868b8877c83841be72c721e99cddc4737c0033d5edb31a0b8b1b090d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:33.911+00:00",
+  "response_received_utc": "2026-11-27T21:54:43.140+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:33.911+00:00",
+  "latency_seconds": 9.228,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:33.911+00:00",
+    "received_utc": "2026-11-27T21:54:43.140+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.228,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'sign out and sign in back'被误译为‘签署并从您的电子阅读器返回登录’，完全混淆了‘退出登录（sign out）’和‘重新登录（sign in）’的动作顺序与逻辑；‘now’位置错误导致语序生硬，且‘签署’是sign的字面误译，应为‘退出’和‘重新登录’。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令性功能严重失效：源文是清晰的故障排除步骤（先sign out，再sign in），译文却变成语义混乱、动作矛盾的表述（‘签署’+‘返回登录’），用户无法据此执行正确操作，交互意图彻底断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽‘电子阅读器’符合中文技术语境，但‘sign out/sign in’作为全球数字产品通用术语，应采用业界共识译法‘退出登录/重新登录’而非生造表达；‘签署’属典型文化错配，易引发法律/身份认证歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未锚定在数字设备故障恢复这一典型用户场景中：译文缺失‘问题—操作—目标’的逻辑链，‘现在’时间副词孤立前置，‘返回登录’违反中文IT界面惯用语序（应为‘重新登录’），上下文可操作性归零。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816474,
+   "id": "chatcmpl-a96d5238-8aff-9956-9007-41438adc3697",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 686,
+    "total_tokens": 1045
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'sign out and sign in back'被误译为‘签署并从您的电子阅读器返回登录’，完全混淆了‘退出登录（sign out）’和‘重新登录（sign in）’的动作顺序与逻辑；‘now’位置错误导致语序生硬，且‘签署’是sign的字面误译，应为‘退出’和‘重新登录’。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令性功能严重失效：源文是清晰的故障排除步骤（先sign out，再sign in），译文却变成语义混乱、动作矛盾的表述（‘签署’+‘返回登录’），用户无法据此执行正确操作，交互意图彻底断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽‘电子阅读器’符合中文技术语境，但‘sign out/sign in’作为全球数字产品通用术语，应采用业界共识译法‘退出登录/重新登录’而非生造表达；‘签署’属典型文化错配，易引发法律/身份认证歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未锚定在数字设备故障恢复这一典型用户场景中：译文缺失‘问题—操作—目标’的逻辑链，‘现在’时间副词孤立前置，‘返回登录’违反中文IT界面惯用语序（应为‘重新登录’），上下文可操作性归零。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'sign out and sign in back'被误译为‘签署并从您的电子阅读器返回登录’，完全混淆了‘退出登录（sign out）’和‘重新登录（sign in）’的动作顺序与逻辑；‘now’位置错误导致语序生硬，且‘签署’是sign的字面误译，应为‘退出’和‘重新登录’。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"指令性功能严重失效：源文是清晰的故障排除步骤（先sign out，再sign in），译文却变成语义混乱、动作矛盾的表述（‘签署’+‘返回登录’），用户无法据此执行正确操作，交互意图彻底断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽‘电子阅读器’符合中文技术语境，但‘sign out/sign in’作为全球数字产品通用术语，应采用业界共识译法‘退出登录/重新登录’而非生造表达；‘签署’属典型文化错配，易引发法律/身份认证歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未锚定在数字设备故障恢复这一典型用户场景中：译文缺失‘问题—操作—目标’的逻辑链，‘现在’时间副词孤立前置，‘返回登录’违反中文IT界面惯用语序（应为‘重新登录’），上下文可操作性归零。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012668,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

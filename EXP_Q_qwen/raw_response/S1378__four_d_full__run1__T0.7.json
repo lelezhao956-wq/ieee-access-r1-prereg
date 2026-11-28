@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1378",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b563fc010b18c6ff04ef2b1d0b9c559c42acae72deb8f4d1657d24f99c6acb23"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "52b9400ddb51513de6736932f43ed0c3e989e7d33b2d644e206bde986b222a9e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:03.597+00:00",
+  "response_received_utc": "2026-11-27T21:53:14.905+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:03.597+00:00",
+  "latency_seconds": 11.308,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:03.597+00:00",
+    "received_utc": "2026-11-27T21:53:14.905+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.308,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘我们发现的情况’被错误拆解为‘the situation found’，主谓倒置且缺失动作主体）、误译（‘We are about 10:00’完全错误，应为‘We discovered it around 10:00 a.m.’）、语法结构导致歧义（‘when the crowd has been a lot of onlookers’时态、冠词、量词全错），且未传达‘围观群众已经不少了’所隐含的现场紧迫性与事态已发酵的语义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面错误密集（系动词滥用、时态混乱、介词缺失、名词单复数与冠词误用）；准确性极差，关键信息（时间、主体、动作、状态）全部错位；段落结构未还原源文因果—时序逻辑（‘巡逻时发现→群众已聚集’），整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别中文警务/公共安全语境下‘巡逻’‘发现情况’‘围观群众’等术语的制度化表达惯例（如‘on patrol’‘observed the incident’‘a growing crowd had gathered’），直译导致文化不可读；英语中无对应‘We are about 10:00’此类表达，暴露对目标语时间表述规范的无知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配执法报告或新闻简报等专业语境所需简洁、客观、时序清晰的语体；未采用英语公务文本惯用的过去时主动语态与标准时间格式（e.g., ‘at approximately 10:00 a.m. on the 23rd’），也未适配目标文化对公共安全事件描述的严谨性要求。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816384,
+   "id": "chatcmpl-51f4c9aa-cd63-9cc2-b5ed-ad4c2a2eb212",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 449,
+    "prompt_tokens": 739,
+    "total_tokens": 1188
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘我们发现的情况’被错误拆解为‘the situation found’，主谓倒置且缺失动作主体）、误译（‘We are about 10:00’完全错误，应为‘We discovered it around 10:00 a.m.’）、语法结构导致歧义（‘when the crowd has been a lot of onlookers’时态、冠词、量词全错），且未传达‘围观群众已经不少了’所隐含的现场紧迫性与事态已发酵的语义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面错误密集（系动词滥用、时态混乱、介词缺失、名词单复数与冠词误用）；准确性极差，关键信息（时间、主体、动作、状态）全部错位；段落结构未还原源文因果—时序逻辑（‘巡逻时发现→群众已聚集’），整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别中文警务/公共安全语境下‘巡逻’‘发现情况’‘围观群众’等术语的制度化表达惯例（如‘on patrol’‘observed the incident’‘a growing crowd had gathered’），直译导致文化不可读；英语中无对应‘We are about 10:00’此类表达，暴露对目标语时间表述规范的无知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配执法报告或新闻简报等专业语境所需简洁、客观、时序清晰的语体；未采用英语公务文本惯用的过去时主动语态与标准时间格式（e.g., ‘at approximately 10:00 a.m. on the 23rd’），也未适配目标文化对公共安全事件描述的严谨性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘我们发现的情况’被错误拆解为‘the situation found’，主谓倒置且缺失动作主体）、误译（‘We are about 10:00’完全错误，应为‘We discovered it around 10:00 a.m.’）、语法结构导致歧义（‘when the crowd has been a lot of onlookers’时态、冠词、量词全错），且未传达‘围观群众已经不少了’所隐含的现场紧迫性与事态已发酵的语义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"语法层面错误密集（系动词滥用、时态混乱、介词缺失、名词单复数与冠词误用）；准确性极差，关键信息（时间、主体、动作、状态）全部错位；段落结构未还原源文因果—时序逻辑（‘巡逻时发现→群众已聚集’），整体一致性为零。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别中文警务/公共安全语境下‘巡逻’‘发现情况’‘围观群众’等术语的制度化表达惯例（如‘on patrol’‘observed the incident’‘a growing crowd had gathered’），直译导致文化不可读；英语中无对应‘We are about 10:00’此类表达，暴露对目标语时间表述规范的无知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配执法报告或新闻简报等专业语境所需简洁、客观、时序清晰的语体；未采用英语公务文本惯用的过去时主动语态与标准时间格式（e.g., ‘at approximately 10:00 a.m. on the 23rd’），也未适配目标文化对公共安全事件描述的严谨性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014892,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

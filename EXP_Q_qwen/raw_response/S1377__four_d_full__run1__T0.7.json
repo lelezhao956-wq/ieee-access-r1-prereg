@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1377",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1d1813d4e0aa5124d2314d3f2046e8ba6949b98393532a553aaf8fedb42a11a1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "98312ac5691cbb1adb647a93212bc7be73e3b87be21e576fedea37cdb435aa4a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:56.075+00:00",
+  "response_received_utc": "2026-11-27T21:40:08.506+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:56.075+00:00",
+  "latency_seconds": 12.431,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:56.075+00:00",
+    "received_utc": "2026-11-27T21:40:08.506+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.431,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'光害'直译为'light damage'（错误，应为'light pollution'）；'面向东北方向的视野开阔之处'被误拆为'wide field of vision facing northeast'（语法混乱且语义失真，应为'a location with an unobstructed view toward the northeast'）；'耐心地等到月亮落下后，目视观测即可'被生硬拼接，丢失‘即可’所含的简洁指令语气和条件完成意味。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'光害'（→ 'light pollution'）、'月亮落下'（→ 'moonset'，专业天文术语）处理不当；译文基本传达主干含义但结构松散、逻辑衔接弱；误译与语义丢失交织，段落未清晰再现源文‘否定城市→推荐地点→具体选址条件→操作步骤’的递进逻辑；语法先行分析暴露主谓不一致（'to choose... and then patiently wait...' 结构错位），准确性受损，整体一致性中等偏下。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘光害’作为中文天文科普固定术语对应英语‘light pollution’这一文化映射惯例；'目视观测'译为'visually observe'虽字面可通，但天文学语境中更自然表达是'naked-eye observation'，体现目标文化对观测方式的专业区分；译文未适配英语科普文本惯用的简洁祈使/指导性风格（如用'Choose...'而非'but to choose...'），文化适应性不足但无严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配天文观测专业语境：'light damage'完全违背领域术语规范；'moon sets'应为不可数名词'at moonset'或动词短语'during moonset'；'visually observe'模糊了‘裸眼’这一关键方法限定；未体现中文原句隐含的观测时机敏感性（月落后的暗天空窗口期），缺乏必要领域知识锚定。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815597,
+   "id": "chatcmpl-939396b4-ed8f-9df7-aab7-3cfa76055781",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 505,
+    "prompt_tokens": 769,
+    "total_tokens": 1274
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'光害'直译为'light damage'（错误，应为'light pollution'）；'面向东北方向的视野开阔之处'被误拆为'wide field of vision facing northeast'（语法混乱且语义失真，应为'a location with an unobstructed view toward the northeast'）；'耐心地等到月亮落下后，目视观测即可'被生硬拼接，丢失‘即可’所含的简洁指令语气和条件完成意味。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'光害'（→ 'light pollution'）、'月亮落下'（→ 'moonset'，专业天文术语）处理不当；译文基本传达主干含义但结构松散、逻辑衔接弱；误译与语义丢失交织，段落未清晰再现源文‘否定城市→推荐地点→具体选址条件→操作步骤’的递进逻辑；语法先行分析暴露主谓不一致（'to choose... and then patiently wait...' 结构错位），准确性受损，整体一致性中等偏下。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘光害’作为中文天文科普固定术语对应英语‘light pollution’这一文化映射惯例；'目视观测'译为'visually observe'虽字面可通，但天文学语境中更自然表达是'naked-eye observation'，体现目标文化对观测方式的专业区分；译文未适配英语科普文本惯用的简洁祈使/指导性风格（如用'Choose...'而非'but to choose...'），文化适应性不足但无严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配天文观测专业语境：'light damage'完全违背领域术语规范；'moon sets'应为不可数名词'at moonset'或动词短语'during moonset'；'visually observe'模糊了‘裸眼’这一关键方法限定；未体现中文原句隐含的观测时机敏感性（月落后的暗天空窗口期），缺乏必要领域知识锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义误译：'光害'直译为'light damage'（错误，应为'light pollution'）；'面向东北方向的视野开阔之处'被误拆为'wide field of vision facing northeast'（语法混乱且语义失真，应为'a location with an unobstructed view toward the northeast'）；'耐心地等到月亮落下后，目视观测即可'被生硬拼接，丢失‘即可’所含的简洁指令语气和条件完成意味。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'光害'（→ 'light pollution'）、'月亮落下'（→ 'moonset'，专业天文术语）处理不当；译文基本传达主干含义但结构松散、逻辑衔接弱；误译与语义丢失交织，段落未清晰再现源文‘否定城市→推荐地点→具体选址条件→操作步骤’的递进逻辑；语法先行分析暴露主谓不一致（'to choose... and then patiently wait...' 结构错位），准确性受损，整体一致性中等偏下。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未识别‘光害’作为中文天文科普固定术语对应英语‘light pollution’这一文化映射惯例；'目视观测'译为'visually observe'虽字面可通，但天文学语境中更自然表达是'naked-eye observation'，体现目标文化对观测方式的专业区分；译文未适配英语科普文本惯用的简洁祈使/指导性风格（如用'Choose...'而非'but to choose...'），文化适应性不足但无严重冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配天文观测专业语境：'light damage'完全违背领域术语规范；'moon sets'应为不可数名词'at moonset'或动词短语'during moonset'；'visually observe'模糊了‘裸眼’这一关键方法限定；未体现中文原句隐含的观测时机敏感性（月落后的暗天空窗口期），缺乏必要领域知识锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016252,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

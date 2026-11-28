@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1149",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ca900d6ffe65afc55d1f6158fa1dba61d746686ba65bcd3ef90e073d93adf23b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "faba5525ad3a9c260796940ceb19070b0d2448a9c582f66c9ef229cf7e8f7605",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:21.395+00:00",
+  "response_received_utc": "2026-11-27T22:27:30.881+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:21.395+00:00",
+  "latency_seconds": 9.486,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:21.395+00:00",
+    "received_utc": "2026-11-27T22:27:30.881+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.486,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文完全误译：'compensation' 被错译为 'pay me'，丢失法律/合同语境下‘赔偿、补偿’的正式含义；'Is that going to pay me?' 语法不当且语义荒谬（主语不能‘支付’人），未传达源文中隐含的权利主张和正式诉求语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'compensation' 译为 'pay me' 属严重误译；语法结构错误导致语义歧义（无施事主体、动词及物性错配）；未识别'give me compensation'的被动/义务性隐含逻辑；段落虽仅一句，但结构失效，无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射中英法律文化差异：中文‘给我compensation’隐含对责任方的正式索赔语用，而英语须明确主语（e.g., 'Will you provide compensation?'）；'pay me' 是日常口语化表达，削弱严肃性，违反英语法律/商务语境的规范表达惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配可能的法律或劳动纠纷语境，缺失专业术语准确处理（如应译为 'compensation' 而非动词化表达）；风格不匹配目标文化对权利主张的正式表达预期（需主语+情态动词+名词化补偿概念）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818442,
+   "id": "chatcmpl-56a44e39-ab19-9a16-a112-ff4970897761",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 365,
+    "prompt_tokens": 690,
+    "total_tokens": 1055
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文完全误译：'compensation' 被错译为 'pay me'，丢失法律/合同语境下‘赔偿、补偿’的正式含义；'Is that going to pay me?' 语法不当且语义荒谬（主语不能‘支付’人），未传达源文中隐含的权利主张和正式诉求语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'compensation' 译为 'pay me' 属严重误译；语法结构错误导致语义歧义（无施事主体、动词及物性错配）；未识别'give me compensation'的被动/义务性隐含逻辑；段落虽仅一句，但结构失效，无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射中英法律文化差异：中文‘给我compensation’隐含对责任方的正式索赔语用，而英语须明确主语（e.g., 'Will you provide compensation?'）；'pay me' 是日常口语化表达，削弱严肃性，违反英语法律/商务语境的规范表达惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配可能的法律或劳动纠纷语境，缺失专业术语准确处理（如应译为 'compensation' 而非动词化表达）；风格不匹配目标文化对权利主张的正式表达预期（需主语+情态动词+名词化补偿概念）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文完全误译：'compensation' 被错译为 'pay me'，丢失法律/合同语境下‘赔偿、补偿’的正式含义；'Is that going to pay me?' 语法不当且语义荒谬（主语不能‘支付’人），未传达源文中隐含的权利主张和正式诉求语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'compensation' 译为 'pay me' 属严重误译；语法结构错误导致语义歧义（无施事主体、动词及物性错配）；未识别'give me compensation'的被动/义务性隐含逻辑；段落虽仅一句，但结构失效，无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射中英法律文化差异：中文‘给我compensation’隐含对责任方的正式索赔语用，而英语须明确主语（e.g., 'Will you provide compensation?'）；'pay me' 是日常口语化表达，削弱严肃性，违反英语法律/商务语境的规范表达惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配可能的法律或劳动纠纷语境，缺失专业术语准确处理（如应译为 'compensation' 而非动词化表达）；风格不匹配目标文化对权利主张的正式表达预期（需主语+情态动词+名词化补偿概念）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001282,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

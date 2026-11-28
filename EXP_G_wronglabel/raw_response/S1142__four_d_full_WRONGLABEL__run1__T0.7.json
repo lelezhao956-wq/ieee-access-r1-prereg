@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1142",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a0b6100c2b3841c8593534d9a8067707b925f96727aed4c0a9271f22444a9298"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b7253ab065a2714d7c3892cd6197fd70d66be736a26847bbb5834bdc745505be",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:34.926+00:00",
+  "response_received_utc": "2026-11-27T22:22:36.741+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:34.926+00:00",
+  "latency_seconds": 1.814,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:34.926+00:00",
+    "received_utc": "2026-11-27T22:22:36.741+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.814,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d047735b-7517-4a1c-90d2-d622ba5ae7f9",
+   "object": "chat.completion",
+   "created": 1795818155,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将中文书名和材料类型逐字直译，造成严重语义错位：'笔记'译为Notes可接受，但'考研真题详解'译为Examination Questions Detailed Explanation丢失'真题'（past exam papers）和'详解'的出版语境，'入学考试'孤立置于句末，语义归属混乱。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'考研'（postgraduate entrance exam）、'真题'（past exam papers）、'大纲辅导教材'（syllabus-aligned tutorial textbook）均未恰当处理，译文按中文语序机械拼接，未按英语学术出版规范重组信息。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将中国考研文化中的'考研真题''大纲辅导教材'等概念映射为目标文化可理解的表达，如'past exam papers with detailed solutions'和'syllabus-based tutorial materials'，导致目标读者难以理解材料性质。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语学术出版语境，书名与材料类型堆砌无层次，'Entrance Examination'悬于句末，不符合英语书目或资料描述的语篇规范。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 293,
+    "total_tokens": 974,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 681
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将中文书名和材料类型逐字直译，造成严重语义错位：'笔记'译为Notes可接受，但'考研真题详解'译为Examination Questions Detailed Explanation丢失'真题'（past exam papers）和'详解'的出版语境，'入学考试'孤立置于句末，语义归属混乱。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'考研'（postgraduate entrance exam）、'真题'（past exam papers）、'大纲辅导教材'（syllabus-aligned tutorial textbook）均未恰当处理，译文按中文语序机械拼接，未按英语学术出版规范重组信息。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将中国考研文化中的'考研真题''大纲辅导教材'等概念映射为目标文化可理解的表达，如'past exam papers with detailed solutions'和'syllabus-based tutorial materials'，导致目标读者难以理解材料性质。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语学术出版语境，书名与材料类型堆砌无层次，'Entrance Examination'悬于句末，不符合英语书目或资料描述的语篇规范。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将中文书名和材料类型逐字直译，造成严重语义错位：'笔记'译为Notes可接受，但'考研真题详解'译为Examination Questions Detailed Explanation丢失'真题'（past exam papers）和'详解'的出版语境，'入学考试'孤立置于句末，语义归属混乱。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'考研'（postgraduate entrance exam）、'真题'（past exam papers）、'大纲辅导教材'（syllabus-aligned tutorial textbook）均未恰当处理，译文按中文语序机械拼接，未按英语学术出版规范重组信息。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未将中国考研文化中的'考研真题''大纲辅导教材'等概念映射为目标文化可理解的表达，如'past exam papers with detailed solutions'和'syllabus-based tutorial materials'，导致目标读者难以理解材料性质。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配英语学术出版语境，书名与材料类型堆砌无层次，'Entrance Examination'悬于句末，不符合英语书目或资料描述的语篇规范。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001853,
+ "api_key_env_var": "LLM_API_KEY"
+}

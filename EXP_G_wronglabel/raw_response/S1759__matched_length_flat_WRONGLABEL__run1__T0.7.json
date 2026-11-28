@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1759",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "17d7fa4d7202b1c09d3e5bed0ad52024cb6b044cf1e79cc17f4ea973836a1f0e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3efc952f84219c01994ffe396c658dbc7a409e9b3254f2dec91eb6ea1cea18f6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:07.211+00:00",
+  "response_received_utc": "2026-11-27T23:01:08.738+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:07.211+00:00",
+  "latency_seconds": 1.527,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:07.211+00:00",
+    "received_utc": "2026-11-27T23:01:08.738+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.527,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "292a04a8-29fe-49e7-bbbc-0890bd059113",
+   "object": "chat.completion",
+   "created": 1795820467,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全用英文输出，而源文是英文、预期译文为中文，且未翻译任何内容，语义归因完全错误。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循翻译指令，直接复制源文英文，提示路由完全失效。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未进行任何语言转换，无法体现文化映射，且输出语言与目标语言不符。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文与中文目标语境完全脱节，直接照搬英文源文，未建立任何语境锚定。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 725,
+    "completion_tokens": 172,
+    "total_tokens": 897,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 725
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全用英文输出，而源文是英文、预期译文为中文，且未翻译任何内容，语义归因完全错误。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循翻译指令，直接复制源文英文，提示路由完全失效。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未进行任何语言转换，无法体现文化映射，且输出语言与目标语言不符。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文与中文目标语境完全脱节，直接照搬英文源文，未建立任何语境锚定。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全用英文输出，而源文是英文、预期译文为中文，且未翻译任何内容，语义归因完全错误。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未遵循翻译指令，直接复制源文英文，提示路由完全失效。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未进行任何语言转换，无法体现文化映射，且输出语言与目标语言不符。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文与中文目标语境完全脱节，直接照搬英文源文，未建立任何语境锚定。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001413,
+ "api_key_env_var": "LLM_API_KEY"
+}

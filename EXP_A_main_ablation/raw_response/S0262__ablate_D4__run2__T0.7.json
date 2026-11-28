@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0262",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c9ac0579f696e3da16365caae9e669267ee843e467ac6f8746d456a4ac6757ac"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "811f5d6b5f02e963dfcca289c59cefb31223e10cfc508f5142cc22a65a43d330",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:47.097+00:00",
+  "response_received_utc": "2026-11-27T22:35:48.643+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:47.097+00:00",
+  "latency_seconds": 1.546,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:47.097+00:00",
+    "received_utc": "2026-11-27T22:35:48.643+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.546,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0bdb0f7b-61a5-4ef5-9b75-321b3cccdc7b",
+   "object": "chat.completion",
+   "created": 1795818947,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文末尾的'went'误作'去了'并入名词短语，导致核心语义混乱，'confirmed reservation'被错误附加动作，整体信息严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'confirmed reservation'译法基本可接受，但'went'的句法角色完全误判，造成误译和语义丢失，语法上中文结构生硬且歧义明显。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"预约概念在目标文化中常见，但译文未做任何必要调整，'确认的预约去了'不符合中文表达规范，跨文化可读性差。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 177,
+    "total_tokens": 706,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 401
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文末尾的'went'误作'去了'并入名词短语，导致核心语义混乱，'confirmed reservation'被错误附加动作，整体信息严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'confirmed reservation'译法基本可接受，但'went'的句法角色完全误判，造成误译和语义丢失，语法上中文结构生硬且歧义明显。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"预约概念在目标文化中常见，但译文未做任何必要调整，'确认的预约去了'不符合中文表达规范，跨文化可读性差。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文末尾的'went'误作'去了'并入名词短语，导致核心语义混乱，'confirmed reservation'被错误附加动作，整体信息严重失真。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'confirmed reservation'译法基本可接受，但'went'的句法角色完全误判，造成误译和语义丢失，语法上中文结构生硬且歧义明显。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"预约概念在目标文化中常见，但译文未做任何必要调整，'确认的预约去了'不符合中文表达规范，跨文化可读性差。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00111156,
+ "api_key_env_var": "LLM_API_KEY"
+}

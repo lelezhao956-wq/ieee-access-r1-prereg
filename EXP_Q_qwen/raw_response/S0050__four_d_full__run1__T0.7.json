@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0050",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7b3f9ce87f27d6c18d1def32d1ea3fd715aad3a0998f17c17a30dceb8bc4db9c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e7e0ff5e3058d7a2eec763589fed8ac7354ec58bed1faf2751497c3e8c8c6ec3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:25.714+00:00",
+  "response_received_utc": "2026-11-27T21:40:36.275+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:25.714+00:00",
+  "latency_seconds": 10.561,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:25.714+00:00",
+    "received_utc": "2026-11-27T21:40:36.275+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.561,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘morbidly obese’译为‘病态肥胖’欠准确，应强调临床定义；‘deterred approximately no one’被错译为‘大致困扰/吓倒了……没有人’，逻辑颠倒且语法破碎；‘at the very least’未体现；‘right at the forefront’直译生硬，丢失强调意图）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当（如‘morbidly obese’‘excess skin’‘frontier’等未结合医学语境与修辞功能准确转化；句法结构混乱导致主谓宾错位，‘它已经大致困扰/吓倒了根据我的经验，没有人’完全违背中文表达逻辑；段落未还原源文的让步—转折—反讽递进关系）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘病态肥胖’在中文医疗语境中可接受但略显字面，未采用更自然的‘病理性肥胖’或加注说明；‘不想让它成为秘密’传达文化态度尚可，但‘放在最前沿’未映射为中文惯用表达如‘主动坦诚提及’或‘开诚布公说明’，跨文化自我披露的语用分量未充分传递\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配健康叙事类文本的专业性与共情语域，缺乏对减肥后皮肤松弛这一医学现象的语境锚定（如未提示其常见于减重超100磅者），也未调和中英文在身体叙事中隐私观与坦诚度的文化差异，导致读者难以理解说话人预期的反应落差\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815626,
+   "id": "chatcmpl-2a5746f1-b6ca-9b28-b7ec-9e7be4c1a7ce",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 416,
+    "prompt_tokens": 811,
+    "total_tokens": 1227
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘morbidly obese’译为‘病态肥胖’欠准确，应强调临床定义；‘deterred approximately no one’被错译为‘大致困扰/吓倒了……没有人’，逻辑颠倒且语法破碎；‘at the very least’未体现；‘right at the forefront’直译生硬，丢失强调意图）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当（如‘morbidly obese’‘excess skin’‘frontier’等未结合医学语境与修辞功能准确转化；句法结构混乱导致主谓宾错位，‘它已经大致困扰/吓倒了根据我的经验，没有人’完全违背中文表达逻辑；段落未还原源文的让步—转折—反讽递进关系）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘病态肥胖’在中文医疗语境中可接受但略显字面，未采用更自然的‘病理性肥胖’或加注说明；‘不想让它成为秘密’传达文化态度尚可，但‘放在最前沿’未映射为中文惯用表达如‘主动坦诚提及’或‘开诚布公说明’，跨文化自我披露的语用分量未充分传递\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配健康叙事类文本的专业性与共情语域，缺乏对减肥后皮肤松弛这一医学现象的语境锚定（如未提示其常见于减重超100磅者），也未调和中英文在身体叙事中隐私观与坦诚度的文化差异，导致读者难以理解说话人预期的反应落差\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘morbidly obese’译为‘病态肥胖’欠准确，应强调临床定义；‘deterred approximately no one’被错译为‘大致困扰/吓倒了……没有人’，逻辑颠倒且语法破碎；‘at the very least’未体现；‘right at the forefront’直译生硬，丢失强调意图）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理失当（如‘morbidly obese’‘excess skin’‘frontier’等未结合医学语境与修辞功能准确转化；句法结构混乱导致主谓宾错位，‘它已经大致困扰/吓倒了根据我的经验，没有人’完全违背中文表达逻辑；段落未还原源文的让步—转折—反讽递进关系）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘病态肥胖’在中文医疗语境中可接受但略显字面，未采用更自然的‘病理性肥胖’或加注说明；‘不想让它成为秘密’传达文化态度尚可，但‘放在最前沿’未映射为中文惯用表达如‘主动坦诚提及’或‘开诚布公说明’，跨文化自我披露的语用分量未充分传递\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配健康叙事类文本的专业性与共情语域，缺乏对减肥后皮肤松弛这一医学现象的语境锚定（如未提示其常见于减重超100磅者），也未调和中英文在身体叙事中隐私观与坦诚度的文化差异，导致读者难以理解说话人预期的反应落差\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014808,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1429",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b21c817935158496f8c7f1a3a932012ec69ee02231fc1347d526d57d419b7ddf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "2d6722d7ce6b692edd799c9f5b9f97e7f665e69f8f7b27efb99eb53d1a4caa43",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:59.813+00:00",
+  "response_received_utc": "2026-11-27T22:00:12.052+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:59.813+00:00",
+  "latency_seconds": 12.238,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:59.813+00:00",
+    "received_utc": "2026-11-27T22:00:12.052+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.238,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'foundry wafers' 是生造搭配，正确术语应为 'wafer foundry services' 或 'semiconductor foundry operations'；'looked down on' 语义过重且未体现原文中‘看不起’的行业偏见语境；'but now they also have to start' 错误添加转折连词和情态强制感，源文‘却也要开始’含讽刺性反讽，非字面‘不得不’；主谓逻辑断裂导致语义归因失效。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘晶圆制造服务’误译为 'wafer manufacturing services'（可接受但非最优，应为 'wafer foundry services'）；‘晶圆代工’被错译为 'foundry wafers'（名词误作动宾结构，完全丧失动作含义）；语法结构混乱导致主干不清（无主句、悬垂修饰），段落结构未能传达原文因果+反讽的紧凑逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未处理中文科技报道中特有的‘巨头’‘看不起’所承载的产业话语权变迁隐喻；英语读者无法从 'giants who looked down on...' 感知到半导体行业对IDM模式与代工模式的历史路线之争；虽避免直译文化负载词，但未通过术语选择（如用 'legacy IDM giants'）或微调措辞（如 'disparaged' 替代 'looked down on'）完成有效文化转码。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符半导体专业语境：'foundry wafers' 不是标准术语，正确表达应为 'enter the foundry business' 或 'launch wafer foundry services'；未适配英文科技媒体惯用的简洁被动/名词化风格（如 'have moved into wafer fabrication'）；缺乏对目标读者（国际半导体从业者）必要的领域共识锚定，导致专业可信度崩塌。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816800,
+   "id": "chatcmpl-46049f9f-01a9-90e0-bc77-ed72b54032fd",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 490,
+    "prompt_tokens": 726,
+    "total_tokens": 1216
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'foundry wafers' 是生造搭配，正确术语应为 'wafer foundry services' 或 'semiconductor foundry operations'；'looked down on' 语义过重且未体现原文中‘看不起’的行业偏见语境；'but now they also have to start' 错误添加转折连词和情态强制感，源文‘却也要开始’含讽刺性反讽，非字面‘不得不’；主谓逻辑断裂导致语义归因失效。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘晶圆制造服务’误译为 'wafer manufacturing services'（可接受但非最优，应为 'wafer foundry services'）；‘晶圆代工’被错译为 'foundry wafers'（名词误作动宾结构，完全丧失动作含义）；语法结构混乱导致主干不清（无主句、悬垂修饰），段落结构未能传达原文因果+反讽的紧凑逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未处理中文科技报道中特有的‘巨头’‘看不起’所承载的产业话语权变迁隐喻；英语读者无法从 'giants who looked down on...' 感知到半导体行业对IDM模式与代工模式的历史路线之争；虽避免直译文化负载词，但未通过术语选择（如用 'legacy IDM giants'）或微调措辞（如 'disparaged' 替代 'looked down on'）完成有效文化转码。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符半导体专业语境：'foundry wafers' 不是标准术语，正确表达应为 'enter the foundry business' 或 'launch wafer foundry services'；未适配英文科技媒体惯用的简洁被动/名词化风格（如 'have moved into wafer fabrication'）；缺乏对目标读者（国际半导体从业者）必要的领域共识锚定，导致专业可信度崩塌。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'foundry wafers' 是生造搭配，正确术语应为 'wafer foundry services' 或 'semiconductor foundry operations'；'looked down on' 语义过重且未体现原文中‘看不起’的行业偏见语境；'but now they also have to start' 错误添加转折连词和情态强制感，源文‘却也要开始’含讽刺性反讽，非字面‘不得不’；主谓逻辑断裂导致语义归因失效。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘晶圆制造服务’误译为 'wafer manufacturing services'（可接受但非最优，应为 'wafer foundry services'）；‘晶圆代工’被错译为 'foundry wafers'（名词误作动宾结构，完全丧失动作含义）；语法结构混乱导致主干不清（无主句、悬垂修饰），段落结构未能传达原文因果+反讽的紧凑逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未处理中文科技报道中特有的‘巨头’‘看不起’所承载的产业话语权变迁隐喻；英语读者无法从 'giants who looked down on...' 感知到半导体行业对IDM模式与代工模式的历史路线之争；虽避免直译文化负载词，但未通过术语选择（如用 'legacy IDM giants'）或微调措辞（如 'disparaged' 替代 'looked down on'）完成有效文化转码。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符半导体专业语境：'foundry wafers' 不是标准术语，正确表达应为 'enter the foundry business' 或 'launch wafer foundry services'；未适配英文科技媒体惯用的简洁被动/名词化风格（如 'have moved into wafer fabrication'）；缺乏对目标读者（国际半导体从业者）必要的领域共识锚定，导致专业可信度崩塌。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015608,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

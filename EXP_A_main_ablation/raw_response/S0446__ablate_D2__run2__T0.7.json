@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0446",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "196312e20b2f2fe979273d0c1373c85f616aa70573889d72621556eef71f394d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d0f13eda21b0d0e0070138fb0e8ff7def8d7ef6f2bacbde85447a046e8826741",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:11.555+00:00",
+  "response_received_utc": "2026-11-27T22:01:14.087+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:11.555+00:00",
+  "latency_seconds": 2.532,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:11.555+00:00",
+    "received_utc": "2026-11-27T22:01:14.087+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.532,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a500f186-820b-40f0-8d22-e4a0ac94907c",
+   "object": "chat.completion",
+   "created": 1795816871,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"原文'Device information'是名词短语，译文'设备信息'准确；但'Tap'在此语境中应理解为'轻点/点按'（触屏操作），译为'点击'虽可接受但不够精确，且原文为祈使句，译文缺少动作主体，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文简洁地传达了操作指令，适合UI场景，但'点击'与'轻点'的细微差别在触屏语境中可能影响操作提示的准确性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文UI中'点击'是常见操作动词，符合目标文化表达习惯，未涉及文化冲突或特殊习语，本地化适应良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般UI任务背景，但'点击'在触屏设备语境下不如'轻点'精确，专业术语处理基本到位，但缺乏对操作方式的明确区分。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 259,
+    "total_tokens": 783,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 524
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"原文'Device information'是名词短语，译文'设备信息'准确；但'Tap'在此语境中应理解为'轻点/点按'（触屏操作），译为'点击'虽可接受但不够精确，且原文为祈使句，译文缺少动作主体，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文简洁地传达了操作指令，适合UI场景，但'点击'与'轻点'的细微差别在触屏语境中可能影响操作提示的准确性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文UI中'点击'是常见操作动词，符合目标文化表达习惯，未涉及文化冲突或特殊习语，本地化适应良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般UI任务背景，但'点击'在触屏设备语境下不如'轻点'精确，专业术语处理基本到位，但缺乏对操作方式的明确区分。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"原文'Device information'是名词短语，译文'设备信息'准确；但'Tap'在此语境中应理解为'轻点/点按'（触屏操作），译为'点击'虽可接受但不够精确，且原文为祈使句，译文缺少动作主体，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文简洁地传达了操作指令，适合UI场景，但'点击'与'轻点'的细微差别在触屏语境中可能影响操作提示的准确性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文UI中'点击'是常见操作动词，符合目标文化表达习惯，未涉及文化冲突或特殊习语，本地化适应良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般UI任务背景，但'点击'在触屏设备语境下不如'轻点'精确，专业术语处理基本到位，但缺乏对操作方式的明确区分。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156,
+ "api_key_env_var": "LLM_API_KEY"
+}

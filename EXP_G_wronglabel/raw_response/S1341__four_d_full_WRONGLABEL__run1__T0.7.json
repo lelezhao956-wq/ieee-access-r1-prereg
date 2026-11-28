@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1341",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "697ba2e3b07950dd6de969b39e83f8948b126439f6781c15a8bf46ff36200c84"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b25dbd024f6153658a7410cd1d0e95373f63e17a55aa7dd98e379ce08d6f6ac8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:39:30.068+00:00",
+  "response_received_utc": "2026-11-27T22:39:32.271+00:00",
+  "first_request_sent_utc": "2026-11-27T22:39:30.068+00:00",
+  "latency_seconds": 2.203,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:39:30.068+00:00",
+    "received_utc": "2026-11-27T22:39:32.271+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.203,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ee0d06fd-04a3-40a4-a108-f7fca019c7b4",
+   "object": "chat.completion",
+   "created": 1795819170,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将中文源文当作英文来翻译，输出英文而非中文，并且完全误解了源文含义（'一个虾饺订单只有一个？' 被译成 'There is only one shrimp dumpling order?'，丢失了'一个虾饺订单只有一个'的语义结构）。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示路由执行：关键术语'虾饺'未被正确识别为中文词汇并译成目标语言，译文方向错误，反馈完全偏离源文意图。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'虾饺'是粤式点心文化词，译文未做任何文化映射或目标文化适配，反而将其当作英文原文处理，文化转换完全失败。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景，既未将中文译为目标语言，也未保留原文语境，整体输出与源文语境完全脱节。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 240,
+    "total_tokens": 866,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 626
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将中文源文当作英文来翻译，输出英文而非中文，并且完全误解了源文含义（'一个虾饺订单只有一个？' 被译成 'There is only one shrimp dumpling order?'，丢失了'一个虾饺订单只有一个'的语义结构）。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示路由执行：关键术语'虾饺'未被正确识别为中文词汇并译成目标语言，译文方向错误，反馈完全偏离源文意图。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'虾饺'是粤式点心文化词，译文未做任何文化映射或目标文化适配，反而将其当作英文原文处理，文化转换完全失败。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景，既未将中文译为目标语言，也未保留原文语境，整体输出与源文语境完全脱节。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将中文源文当作英文来翻译，输出英文而非中文，并且完全误解了源文含义（'一个虾饺订单只有一个？' 被译成 'There is only one shrimp dumpling order?'，丢失了'一个虾饺订单只有一个'的语义结构）。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按提示路由执行：关键术语'虾饺'未被正确识别为中文词汇并译成目标语言，译文方向错误，反馈完全偏离源文意图。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'虾饺'是粤式点心文化词，译文未做任何文化映射或目标文化适配，反而将其当作英文原文处理，文化转换完全失败。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配任何任务背景，既未将中文译为目标语言，也未保留原文语境，整体输出与源文语境完全脱节。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001586,
+ "api_key_env_var": "LLM_API_KEY"
+}

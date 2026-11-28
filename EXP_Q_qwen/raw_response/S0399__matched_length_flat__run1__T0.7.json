@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0399",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b493ba9acd9e7a6c3032558d981ba4eeb9f64befc333af7820c980c365c1159b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9a1065526cdddf1f122ee0cd421f9721d066a22ea5785b972ac0385b6d7950e8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:48.955+00:00",
+  "response_received_utc": "2026-11-27T21:55:59.836+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:48.955+00:00",
+  "latency_seconds": 10.881,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:48.955+00:00",
+    "received_utc": "2026-11-27T21:55:59.836+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.881,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文所有语义要素：'I also checked my iPad'→'我还检查了我的iPad'，'AM is only using 15GBs for documents and data on it'→'AM只使用15GB的文档和数据'（'GBs'复数形式在中文中无需体现，'on it'隐含于上下文），'but that still is not acceptable'→'但这仍然是不可接受的'，逻辑连接词、程度副词（still）、情感评价（not acceptable）均精准对应。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与表达顺序，未发生信息前置、后置、合并或拆分等重组操作，主谓宾框架、并列关系及转折逻辑完全镜像源文，符合直译优先且自然流畅的提示路由要求。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语'IPad'和'GB'在中文科技语境中直接沿用无须本地化，'documents and data'译为'文档和数据'符合中文用户对iOS存储分类的普遍认知，'not acceptable'译为'不可接受'恰当传递原意中的强烈否定态度，无文化错位或过度归化。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在技术语境（iOS设备存储管理）中保持高度一致性，'AM'作为专有名词保留不译合理（可能指应用名或用户缩写），量词'15GB'单位使用符合中文规范（'GB'不译，'15GB'而非'15个GB'），'文档和数据'精准对应iOS设置中'Documents & Data'标准译法，整体符合真实使用场景。\"},\n  \"overall_score\": 5.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816549,
+   "id": "chatcmpl-15aacd07-ce64-95bf-b19e-6745d65839ac",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 430,
+    "prompt_tokens": 703,
+    "total_tokens": 1133
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文所有语义要素：'I also checked my iPad'→'我还检查了我的iPad'，'AM is only using 15GBs for documents and data on it'→'AM只使用15GB的文档和数据'（'GBs'复数形式在中文中无需体现，'on it'隐含于上下文），'but that still is not acceptable'→'但这仍然是不可接受的'，逻辑连接词、程度副词（still）、情感评价（not acceptable）均精准对应。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与表达顺序，未发生信息前置、后置、合并或拆分等重组操作，主谓宾框架、并列关系及转折逻辑完全镜像源文，符合直译优先且自然流畅的提示路由要求。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语'IPad'和'GB'在中文科技语境中直接沿用无须本地化，'documents and data'译为'文档和数据'符合中文用户对iOS存储分类的普遍认知，'not acceptable'译为'不可接受'恰当传递原意中的强烈否定态度，无文化错位或过度归化。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在技术语境（iOS设备存储管理）中保持高度一致性，'AM'作为专有名词保留不译合理（可能指应用名或用户缩写），量词'15GB'单位使用符合中文规范（'GB'不译，'15GB'而非'15个GB'），'文档和数据'精准对应iOS设置中'Documents & Data'标准译法，整体符合真实使用场景。\"},\n  \"overall_score\": 5.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文所有语义要素：'I also checked my iPad'→'我还检查了我的iPad'，'AM is only using 15GBs for documents and data on it'→'AM只使用15GB的文档和数据'（'GBs'复数形式在中文中无需体现，'on it'隐含于上下文），'but that still is not acceptable'→'但这仍然是不可接受的'，逻辑连接词、程度副词（still）、情感评价（not acceptable）均精准对应。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与表达顺序，未发生信息前置、后置、合并或拆分等重组操作，主谓宾框架、并列关系及转折逻辑完全镜像源文，符合直译优先且自然流畅的提示路由要求。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语'IPad'和'GB'在中文科技语境中直接沿用无须本地化，'documents and data'译为'文档和数据'符合中文用户对iOS存储分类的普遍认知，'not acceptable'译为'不可接受'恰当传递原意中的强烈否定态度，无文化错位或过度归化。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文在技术语境（iOS设备存储管理）中保持高度一致性，'AM'作为专有名词保留不译合理（可能指应用名或用户缩写），量词'15GB'单位使用符合中文规范（'GB'不译，'15GB'而非'15个GB'），'文档和数据'精准对应iOS设置中'Documents & Data'标准译法，整体符合真实使用场景。\"},\n  \"overall_score\": 5.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 5.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014224,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

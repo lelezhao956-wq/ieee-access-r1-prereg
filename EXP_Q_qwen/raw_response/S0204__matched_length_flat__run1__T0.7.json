@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0204",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "461c5636fdc508a35179384bb9f85521ecc1f4f37ae29b92bd49f97c3ced8aea"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6fc7042f63d08b915f1dbe3424ce2bcac614a029f50fe9f34b3f0de30eae1776",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:50.069+00:00",
+  "response_received_utc": "2026-11-27T21:53:59.706+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:50.069+00:00",
+  "latency_seconds": 9.637,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:50.069+00:00",
+    "received_utc": "2026-11-27T21:53:59.706+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.637,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的字面结构，但关键语义严重失真：'fell'被直译为‘倒下’，实际指政治失败/下台；'could do no ills'是反讽修辞（意为‘被奉为完美无瑕’），却被弱化为中性甚至正面的‘也不会有什么坏处’，丧失原句尖锐的批判与讽刺力度。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的句式结构和信息顺序，主谓宾逻辑清晰，疑问引导+对比结构得以保留，未出现信息错置或逻辑重组问题。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘golden boy’直译为‘金童’虽在中文有对应习语，但缺乏美国政治语境中特指被极度宠信、被免于问责的意识形态宠儿的文化负载；‘fell’未转化为中文政治话语中惯用的‘下台’‘垮台’‘黯然辞职’等具象化表达，导致文化意象断裂。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文出自对美国政治人物的讽刺性评论（很可能源自媒体或政论文本），隐含水门事件、伊朗人质危机等历史语境，以及里根时代被保守派神化的现象；译文未通过注释、措辞强化或语序调整等方式锚定该批判性语境，使读者难以识别其反讽立场与历史所指。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816431,
+   "id": "chatcmpl-350751d7-7fe2-9439-899a-1b11c06a76c9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 689,
+    "total_tokens": 1065
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的字面结构，但关键语义严重失真：'fell'被直译为‘倒下’，实际指政治失败/下台；'could do no ills'是反讽修辞（意为‘被奉为完美无瑕’），却被弱化为中性甚至正面的‘也不会有什么坏处’，丧失原句尖锐的批判与讽刺力度。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的句式结构和信息顺序，主谓宾逻辑清晰，疑问引导+对比结构得以保留，未出现信息错置或逻辑重组问题。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘golden boy’直译为‘金童’虽在中文有对应习语，但缺乏美国政治语境中特指被极度宠信、被免于问责的意识形态宠儿的文化负载；‘fell’未转化为中文政治话语中惯用的‘下台’‘垮台’‘黯然辞职’等具象化表达，导致文化意象断裂。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文出自对美国政治人物的讽刺性评论（很可能源自媒体或政论文本），隐含水门事件、伊朗人质危机等历史语境，以及里根时代被保守派神化的现象；译文未通过注释、措辞强化或语序调整等方式锚定该批判性语境，使读者难以识别其反讽立场与历史所指。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的字面结构，但关键语义严重失真：'fell'被直译为‘倒下’，实际指政治失败/下台；'could do no ills'是反讽修辞（意为‘被奉为完美无瑕’），却被弱化为中性甚至正面的‘也不会有什么坏处’，丧失原句尖锐的批判与讽刺力度。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的句式结构和信息顺序，主谓宾逻辑清晰，疑问引导+对比结构得以保留，未出现信息错置或逻辑重组问题。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘golden boy’直译为‘金童’虽在中文有对应习语，但缺乏美国政治语境中特指被极度宠信、被免于问责的意识形态宠儿的文化负载；‘fell’未转化为中文政治话语中惯用的‘下台’‘垮台’‘黯然辞职’等具象化表达，导致文化意象断裂。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文出自对美国政治人物的讽刺性评论（很可能源自媒体或政论文本），隐含水门事件、伊朗人质危机等历史语境，以及里根时代被保守派神化的现象；译文未通过注释、措辞强化或语序调整等方式锚定该批判性语境，使读者难以识别其反讽立场与历史所指。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013032,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

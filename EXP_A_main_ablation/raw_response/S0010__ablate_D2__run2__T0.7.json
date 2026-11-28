@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0010",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cd6856025c3510d856db684e79847240a25bc383affe6368c439037898ed44d5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0cbc91ec802bb2ea9f42d9c11f578692bd2a73c2b33b5f40fdc4ea15361ab1be",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:54.093+00:00",
+  "response_received_utc": "2026-11-27T22:19:55.755+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:54.093+00:00",
+  "latency_seconds": 1.662,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:54.093+00:00",
+    "received_utc": "2026-11-27T22:19:55.755+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.662,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c2b7e9d1-dbcc-4c7e-b173-6360ef2110be",
+   "object": "chat.completion",
+   "created": 1795817994,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在明显误译：'in defiance of their absentees' 译为'无视缺席的情况'不够准确，'received a dramatic boost' 译为'得到了极大的提升'语气过强，且'his shoulder had caught Kilcoyne's neck' 译为'他的肩膀已经抓住了 Kilcoyne 的脖子'中 'caught' 误译为'抓住'，应为'碰到/撞到'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构清晰，但部分表达如'为每一个球而战'略显生硬，'无视缺席的情况'不够自然，语法结构未造成严重歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"体育术语如'红牌'、'裁判'翻译准确，但'absentees'译为'缺席的情况'未体现'缺阵球员'的特定含义，文化背景调整基本到位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配体育新闻语境，但'胜利前景得到了极大的提升'语气过强，'肩膀已经抓住了'不符合体育报道的常用表达，背景信息提供不足。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 297,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 228
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在明显误译：'in defiance of their absentees' 译为'无视缺席的情况'不够准确，'received a dramatic boost' 译为'得到了极大的提升'语气过强，且'his shoulder had caught Kilcoyne's neck' 译为'他的肩膀已经抓住了 Kilcoyne 的脖子'中 'caught' 误译为'抓住'，应为'碰到/撞到'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构清晰，但部分表达如'为每一个球而战'略显生硬，'无视缺席的情况'不够自然，语法结构未造成严重歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"体育术语如'红牌'、'裁判'翻译准确，但'absentees'译为'缺席的情况'未体现'缺阵球员'的特定含义，文化背景调整基本到位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配体育新闻语境，但'胜利前景得到了极大的提升'语气过强，'肩膀已经抓住了'不符合体育报道的常用表达，背景信息提供不足。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在明显误译：'in defiance of their absentees' 译为'无视缺席的情况'不够准确，'received a dramatic boost' 译为'得到了极大的提升'语气过强，且'his shoulder had caught Kilcoyne's neck' 译为'他的肩膀已经抓住了 Kilcoyne 的脖子'中 'caught' 误译为'抓住'，应为'碰到/撞到'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构清晰，但部分表达如'为每一个球而战'略显生硬，'无视缺席的情况'不够自然，语法结构未造成严重歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"体育术语如'红牌'、'裁判'翻译准确，但'absentees'译为'缺席的情况'未体现'缺阵球员'的特定含义，文化背景调整基本到位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配体育新闻语境，但'胜利前景得到了极大的提升'语气过强，'肩膀已经抓住了'不符合体育报道的常用表达，背景信息提供不足。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142368,
+ "api_key_env_var": "LLM_API_KEY"
+}

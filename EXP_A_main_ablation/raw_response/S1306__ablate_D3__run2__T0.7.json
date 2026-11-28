@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1306",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "645989bd38041d3ef8bc1d8e40af783b8fc22136a3aff4b6a486dcb85288565c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3abc7e82e464c4cb709b91473b7a738bb87b163ee38693657fdee558759ee01b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:21.671+00:00",
+  "response_received_utc": "2026-11-27T22:44:23.855+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:21.671+00:00",
+  "latency_seconds": 2.184,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:21.671+00:00",
+    "received_utc": "2026-11-27T22:44:23.855+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.184,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3a59e51c-2efc-4bc4-8406-07e5336d42ef",
+   "object": "chat.completion",
+   "created": 1795819461,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文在时态和逻辑连接上存在误译，如将“想着”简单译为“want”，并用“until”错误表达“到7点还没吃上”，造成语义偏差和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“叫餐”译为“order food”尚可，但整体句法结构导致逻辑关系不清，且未准确传达源文的转折与结果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化语言风格，但表达不够自然，如“haven't eaten it until 7 o'clock”不符合英语习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文提供了基本背景信息，但未能清晰传达源文的时间对比和隐含的抱怨语气，影响读者理解。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 241,
+    "total_tokens": 807,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文在时态和逻辑连接上存在误译，如将“想着”简单译为“want”，并用“until”错误表达“到7点还没吃上”，造成语义偏差和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“叫餐”译为“order food”尚可，但整体句法结构导致逻辑关系不清，且未准确传达源文的转折与结果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化语言风格，但表达不够自然，如“haven't eaten it until 7 o'clock”不符合英语习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文提供了基本背景信息，但未能清晰传达源文的时间对比和隐含的抱怨语气，影响读者理解。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文在时态和逻辑连接上存在误译，如将“想着”简单译为“want”，并用“until”错误表达“到7点还没吃上”，造成语义偏差和歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“叫餐”译为“order food”尚可，但整体句法结构导致逻辑关系不清，且未准确传达源文的转折与结果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化语言风格，但表达不够自然，如“haven't eaten it until 7 o'clock”不符合英语习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文提供了基本背景信息，但未能清晰传达源文的时间对比和隐含的抱怨语气，影响读者理解。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00115368,
+ "api_key_env_var": "LLM_API_KEY"
+}

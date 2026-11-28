@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1414",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ed07476368d6621e35f1a01a57b737861506f1905f3e297e5cce445f06a11756"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4b8bd35ed3da5b9cc00b1879bd6b842601177e57fd587ccaf36a17e147683155",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:56.942+00:00",
+  "response_received_utc": "2026-11-27T22:08:58.922+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:56.942+00:00",
+  "latency_seconds": 1.98,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:56.942+00:00",
+    "received_utc": "2026-11-27T22:08:58.922+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.98,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7fbf0287-8b60-49ec-a0cb-4c0c995bcb38",
+   "object": "chat.completion",
+   "created": 1795817337,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'承保线下产品'被译为'to underwrite offline products'，语义错误，原文意为帮助客户投保线下产品，而非自己承保；'保费每个人节约'被误译为'helping each person save premium'，遗漏'保费'作为节约对象，且'premium'应作'premiums'；'我自己就帮助过'的强调语气基本保留，但整体语义失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"通读后整体印象：译文传达了帮助客户节省保费的大意，但关键动作'承保'和'保费'的处理造成局部语义偏差，影响整体准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'互联网客户'直译为'Internet customers'在目标文化中可理解，但'承保线下产品'的保险行业文化背景未恰当映射，'underwrite'在英语保险语境中指承保人行为，易引起误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配保险专业语境，'underwrite offline products'不符合行业表达习惯，且'premium'单复数及搭配不当，缺乏足够的背景信息让目标读者理解'承保线下产品'的实际含义。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 670,
+    "completion_tokens": 313,
+    "total_tokens": 983,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 286
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'承保线下产品'被译为'to underwrite offline products'，语义错误，原文意为帮助客户投保线下产品，而非自己承保；'保费每个人节约'被误译为'helping each person save premium'，遗漏'保费'作为节约对象，且'premium'应作'premiums'；'我自己就帮助过'的强调语气基本保留，但整体语义失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"通读后整体印象：译文传达了帮助客户节省保费的大意，但关键动作'承保'和'保费'的处理造成局部语义偏差，影响整体准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'互联网客户'直译为'Internet customers'在目标文化中可理解，但'承保线下产品'的保险行业文化背景未恰当映射，'underwrite'在英语保险语境中指承保人行为，易引起误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配保险专业语境，'underwrite offline products'不符合行业表达习惯，且'premium'单复数及搭配不当，缺乏足够的背景信息让目标读者理解'承保线下产品'的实际含义。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'承保线下产品'被译为'to underwrite offline products'，语义错误，原文意为帮助客户投保线下产品，而非自己承保；'保费每个人节约'被误译为'helping each person save premium'，遗漏'保费'作为节约对象，且'premium'应作'premiums'；'我自己就帮助过'的强调语气基本保留，但整体语义失真。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"通读后整体印象：译文传达了帮助客户节省保费的大意，但关键动作'承保'和'保费'的处理造成局部语义偏差，影响整体准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'互联网客户'直译为'Internet customers'在目标文化中可理解，但'承保线下产品'的保险行业文化背景未恰当映射，'underwrite'在英语保险语境中指承保人行为，易引起误解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配保险专业语境，'underwrite offline products'不符合行业表达习惯，且'premium'单复数及搭配不当，缺乏足够的背景信息让目标读者理解'承保线下产品'的实际含义。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00154568,
+ "api_key_env_var": "LLM_API_KEY"
+}

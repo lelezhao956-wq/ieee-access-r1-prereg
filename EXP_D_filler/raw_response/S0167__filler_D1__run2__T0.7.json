@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0167",
+ "condition": "filler_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f9ff00afb91f5fffdbb1a7b682766b89e50f099fe3af6a2d2665b0b6a972cf1f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0583b4bfa9c585b73d6e0dc9863954deaa4ae54c8e52aedcc79f492140ff50da",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:41.937+00:00",
+  "response_received_utc": "2026-11-27T22:32:43.340+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:41.937+00:00",
+  "latency_seconds": 1.403,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:41.937+00:00",
+    "received_utc": "2026-11-27T22:32:43.340+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.403,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b8ee809b-2f88-427f-978b-ee2370e69faa",
+   "object": "chat.completion",
+   "created": 1795818762,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中顾客说'hello'是为了礼貌这一目的关系，错误归因为'很多顾客都说这是礼貌'，改变了语义指向，属于明显误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键结构'to be polite'（表目的）被误译为'这是礼貌'（表判断），导致准确性错误，且整体一致性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'hello'译为'你好'在目标文化中自然对应，但'礼貌'的表达未考虑中文习惯说'出于礼貌'，跨文化适应尚可但有改进空间。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确锚定源文中顾客行为的目的语境，'这是礼貌'在中文里指代不明，缺乏足够的语境信息支持读者理解。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 655,
+    "completion_tokens": 224,
+    "total_tokens": 879,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 655
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中顾客说'hello'是为了礼貌这一目的关系，错误归因为'很多顾客都说这是礼貌'，改变了语义指向，属于明显误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键结构'to be polite'（表目的）被误译为'这是礼貌'（表判断），导致准确性错误，且整体一致性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'hello'译为'你好'在目标文化中自然对应，但'礼貌'的表达未考虑中文习惯说'出于礼貌'，跨文化适应尚可但有改进空间。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确锚定源文中顾客行为的目的语境，'这是礼貌'在中文里指代不明，缺乏足够的语境信息支持读者理解。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文中顾客说'hello'是为了礼貌这一目的关系，错误归因为'很多顾客都说这是礼貌'，改变了语义指向，属于明显误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键结构'to be polite'（表目的）被误译为'这是礼貌'（表判断），导致准确性错误，且整体一致性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'hello'译为'你好'在目标文化中自然对应，但'礼貌'的表达未考虑中文习惯说'出于礼貌'，跨文化适应尚可但有改进空间。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确锚定源文中顾客行为的目的语境，'这是礼貌'在中文里指代不明，缺乏足够的语境信息支持读者理解。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001551,
+ "api_key_env_var": "LLM_API_KEY"
+}

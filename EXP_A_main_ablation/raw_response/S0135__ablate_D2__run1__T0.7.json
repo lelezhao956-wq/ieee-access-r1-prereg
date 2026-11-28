@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0135",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "51389bcf9723599ff8a414f6ca38d4eadd9b51b8594a80aa8034ea7624276823"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bc3e3e7a747f078f6cf297a1f8b6704eb291ae7b5b20a181a87f08392ffd27fc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:43:17.499+00:00",
+  "response_received_utc": "2026-11-27T22:43:19.944+00:00",
+  "first_request_sent_utc": "2026-11-27T22:43:17.499+00:00",
+  "latency_seconds": 2.445,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:43:17.499+00:00",
+    "received_utc": "2026-11-27T22:43:19.944+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.445,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f4efee32-3ffd-429c-a266-80d1f8c9c142",
+   "object": "chat.completion",
+   "created": 1795819397,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'rider'误译为'乘客'（应为'骑手'），且'Checking here again'和'I can see here'重复译为'再次查看此处'和'我可以在此处看到'，造成冗余，但核心信息'不小心标记已送达'基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体评估框架基本适用，但需注意源文为配送场景，术语'骑手'与'乘客'的区分是关键。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文表达'已送达'符合目标文化习惯，但'rider'译为'乘客'未考虑配送文化背景，造成文化映射偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在配送语境中，'rider'应译为'骑手'而非'乘客'，译文未适配专业领域术语，导致语境锚定不足。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 241,
+    "total_tokens": 793,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'rider'误译为'乘客'（应为'骑手'），且'Checking here again'和'I can see here'重复译为'再次查看此处'和'我可以在此处看到'，造成冗余，但核心信息'不小心标记已送达'基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体评估框架基本适用，但需注意源文为配送场景，术语'骑手'与'乘客'的区分是关键。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文表达'已送达'符合目标文化习惯，但'rider'译为'乘客'未考虑配送文化背景，造成文化映射偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在配送语境中，'rider'应译为'骑手'而非'乘客'，译文未适配专业领域术语，导致语境锚定不足。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'rider'误译为'乘客'（应为'骑手'），且'Checking here again'和'I can see here'重复译为'再次查看此处'和'我可以在此处看到'，造成冗余，但核心信息'不小心标记已送达'基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体评估框架基本适用，但需注意源文为配送场景，术语'骑手'与'乘客'的区分是关键。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中文表达'已送达'符合目标文化习惯，但'rider'译为'乘客'未考虑配送文化背景，造成文化映射偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在配送语境中，'rider'应译为'骑手'而非'乘客'，译文未适配专业领域术语，导致语境锚定不足。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00113968,
+ "api_key_env_var": "LLM_API_KEY"
+}

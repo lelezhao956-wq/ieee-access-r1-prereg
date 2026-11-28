@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0274",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b3d06a410d39fcb805f02a8e36e23a2a1231be059f6c12a6d70417f3b720d514"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9fd29db03310495c70f35ed1df578a54f1556d1eb9d92eee95577f11d4b68b54",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:55.391+00:00",
+  "response_received_utc": "2026-11-27T21:32:03.824+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:55.391+00:00",
+  "latency_seconds": 8.434,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:55.391+00:00",
+    "received_utc": "2026-11-27T21:32:03.824+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.434,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将\\\"which plenty of customers say to be polite\\\"误译为\\\"很多客户都说这是有礼貌的\\\"，混淆了逻辑主语——原文指客户说'hello'这一行为本身是出于礼貌，而非客户在评价'hello'这个说法有礼貌；译文产生了归因偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和表达意图，未添加、删减或错置任何成分，句式转换自然，符合中文表达习惯，完整保留了原句的陈述焦点与限定关系。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"“你好”作为中文中对应英语“hello”的标准礼貌用语，文化适配精准；中文读者能毫无障碍地理解该表达在服务场景中的礼貌功能，无文化冗余或错位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文合理锚定在客户服务语境中，但弱化了原文隐含的说话者视角（即说话人观察到客户主动使用'hello'以示礼貌），译文“很多客户都说这是有礼貌的”易被理解为客户的主观评论，偏离了原文客观描述客户行为动机的语境功能。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815116,
+   "id": "chatcmpl-b2efe61a-98bc-98e0-9577-c74f5892baed",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 681,
+    "total_tokens": 1000
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将\\\"which plenty of customers say to be polite\\\"误译为\\\"很多客户都说这是有礼貌的\\\"，混淆了逻辑主语——原文指客户说'hello'这一行为本身是出于礼貌，而非客户在评价'hello'这个说法有礼貌；译文产生了归因偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和表达意图，未添加、删减或错置任何成分，句式转换自然，符合中文表达习惯，完整保留了原句的陈述焦点与限定关系。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"“你好”作为中文中对应英语“hello”的标准礼貌用语，文化适配精准；中文读者能毫无障碍地理解该表达在服务场景中的礼貌功能，无文化冗余或错位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文合理锚定在客户服务语境中，但弱化了原文隐含的说话者视角（即说话人观察到客户主动使用'hello'以示礼貌），译文“很多客户都说这是有礼貌的”易被理解为客户的主观评论，偏离了原文客观描述客户行为动机的语境功能。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但将\\\"which plenty of customers say to be polite\\\"误译为\\\"很多客户都说这是有礼貌的\\\"，混淆了逻辑主语——原文指客户说'hello'这一行为本身是出于礼貌，而非客户在评价'hello'这个说法有礼貌；译文产生了归因偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和表达意图，未添加、删减或错置任何成分，句式转换自然，符合中文表达习惯，完整保留了原句的陈述焦点与限定关系。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"“你好”作为中文中对应英语“hello”的标准礼貌用语，文化适配精准；中文读者能毫无障碍地理解该表达在服务场景中的礼貌功能，无文化冗余或错位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文合理锚定在客户服务语境中，但弱化了原文隐含的说话者视角（即说话人观察到客户主动使用'hello'以示礼貌），译文“很多客户都说这是有礼貌的”易被理解为客户的主观评论，偏离了原文客观描述客户行为动机的语境功能。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011828,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

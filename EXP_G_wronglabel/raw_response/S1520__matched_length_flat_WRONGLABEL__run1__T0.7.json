@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1520",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e3ddecc38bfd9f2ce204412530b888ea66d3be1a6468298843a2375a26449df3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6a8b09813aacedd7888e1a2a2a85f3e584c0a711e7d400d02ccdf7b64293fed8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:44.577+00:00",
+  "response_received_utc": "2026-11-27T21:37:46.466+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:44.577+00:00",
+  "latency_seconds": 1.889,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:44.577+00:00",
+    "received_utc": "2026-11-27T21:37:46.466+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.889,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2078548c-eea2-4763-a04f-65c8dccc7f87",
+   "object": "chat.completion",
+   "created": 1795815464,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了原文的要点，但存在多处语义偏差，如'大气'误译为'atmosphere'，'清晰'误译为'can be clear'，'比较有质感'误译为'more texture'，且未体现'外观材质'与'外观大气'的关联。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文结构松散，未清晰区分'外观材质'、'显示效果'、'轻薄程度'三个评价维度，且'thin and light degree'表达生硬，影响信息传递。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将'大气'直译为'atmosphere'，完全丢失中文语境下'大气'所蕴含的'grand'或'impressive'的文化内涵，导致文化意象错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确锚定原文的语境，如'越重的东西感觉越好'译为'the heavier things feel better'，虽字面正确但未体现原文对产品质感的评价意图。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 273,
+    "total_tokens": 953,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 680
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了原文的要点，但存在多处语义偏差，如'大气'误译为'atmosphere'，'清晰'误译为'can be clear'，'比较有质感'误译为'more texture'，且未体现'外观材质'与'外观大气'的关联。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文结构松散，未清晰区分'外观材质'、'显示效果'、'轻薄程度'三个评价维度，且'thin and light degree'表达生硬，影响信息传递。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将'大气'直译为'atmosphere'，完全丢失中文语境下'大气'所蕴含的'grand'或'impressive'的文化内涵，导致文化意象错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确锚定原文的语境，如'越重的东西感觉越好'译为'the heavier things feel better'，虽字面正确但未体现原文对产品质感的评价意图。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了原文的要点，但存在多处语义偏差，如'大气'误译为'atmosphere'，'清晰'误译为'can be clear'，'比较有质感'误译为'more texture'，且未体现'外观材质'与'外观大气'的关联。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文结构松散，未清晰区分'外观材质'、'显示效果'、'轻薄程度'三个评价维度，且'thin and light degree'表达生硬，影响信息传递。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将'大气'直译为'atmosphere'，完全丢失中文语境下'大气'所蕴含的'grand'或'impressive'的文化内涵，导致文化意象错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能准确锚定原文的语境，如'越重的东西感觉越好'译为'the heavier things feel better'，虽字面正确但未体现原文对产品质感的评价意图。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001772,
+ "api_key_env_var": "LLM_API_KEY"
+}

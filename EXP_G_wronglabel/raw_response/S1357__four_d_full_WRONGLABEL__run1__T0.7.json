@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1357",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6a5e19f0ec392e3b16e85061619d47e72667c9967b58f33839f920d81bb09e13"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "32982ddbc1af38c06b1ae8498719e1fe78829b6a611ace88b5ba4051fab1f493",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:07.468+00:00",
+  "response_received_utc": "2026-11-27T21:49:09.390+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:07.468+00:00",
+  "latency_seconds": 1.922,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:07.468+00:00",
+    "received_utc": "2026-11-27T21:49:09.390+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.922,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2107dea6-7276-4477-94f4-495ece8b77ba",
+   "object": "chat.completion",
+   "created": 1795816147,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文中的中文片段“我#NAME#打电话跟你们的staff 说明了”当作英语源文来翻译，导致“我”“你们的”“说明了”等中文语义成分被遗漏，且把“staff”译为“them”丢失了“员工”的词汇意义，整体语义传递不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"未能识别源文实为中文夹杂英文占位符的混合文本，关键术语“staff”译法不当（应为“员工”而非“them”），且源文中“我”“你们的”“说明了”等成分在译文中缺失，反馈未按语法、准确性、一致性分阶段组织。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语需要映射，“打电话说明”属通用表达，但将“staff”泛化为“them”未体现职场称呼的语用规范，跨文化适应处理较为粗糙。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配源文作为中文混合文本的语境，“#NAME#”占位符被直接丢弃且未作任何处理说明，也未保留“staff”这一职场术语，背景信息缺失，难以满足专业语境要求。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 301,
+    "total_tokens": 931,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 630
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文中的中文片段“我#NAME#打电话跟你们的staff 说明了”当作英语源文来翻译，导致“我”“你们的”“说明了”等中文语义成分被遗漏，且把“staff”译为“them”丢失了“员工”的词汇意义，整体语义传递不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"未能识别源文实为中文夹杂英文占位符的混合文本，关键术语“staff”译法不当（应为“员工”而非“them”），且源文中“我”“你们的”“说明了”等成分在译文中缺失，反馈未按语法、准确性、一致性分阶段组织。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语需要映射，“打电话说明”属通用表达，但将“staff”泛化为“them”未体现职场称呼的语用规范，跨文化适应处理较为粗糙。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配源文作为中文混合文本的语境，“#NAME#”占位符被直接丢弃且未作任何处理说明，也未保留“staff”这一职场术语，背景信息缺失，难以满足专业语境要求。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将源文中的中文片段“我#NAME#打电话跟你们的staff 说明了”当作英语源文来翻译，导致“我”“你们的”“说明了”等中文语义成分被遗漏，且把“staff”译为“them”丢失了“员工”的词汇意义，整体语义传递不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"未能识别源文实为中文夹杂英文占位符的混合文本，关键术语“staff”译法不当（应为“员工”而非“them”），且源文中“我”“你们的”“说明了”等成分在译文中缺失，反馈未按语法、准确性、一致性分阶段组织。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语需要映射，“打电话说明”属通用表达，但将“staff”泛化为“them”未体现职场称呼的语用规范，跨文化适应处理较为粗糙。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配源文作为中文混合文本的语境，“#NAME#”占位符被直接丢弃且未作任何处理说明，也未保留“staff”这一职场术语，背景信息缺失，难以满足专业语境要求。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001834,
+ "api_key_env_var": "LLM_API_KEY"
+}

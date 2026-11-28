@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1680",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a8262a3e7b7791ae9507783420aa00e429b69454c36af09c13843f27f324b58f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ed4b43fb77b278a518cb7a4d66decb1c1042752b1d417f369bb7d9753dd1be3e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:13.283+00:00",
+  "response_received_utc": "2026-11-27T22:08:25.129+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:13.283+00:00",
+  "latency_seconds": 11.846,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:13.283+00:00",
+    "received_utc": "2026-11-27T22:08:25.129+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.846,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'After the police were identified by the public security department' 完全误译源文主谓逻辑（警方是执行鉴定的主体，而非被鉴定对象）；'not under control' 错译‘不属管制范畴’，应为 'not classified as controlled items' 或 'not subject to regulation'；核心法律概念‘管制’被彻底扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘治安部门’译为 'public security department' 基本可接受，但主干结构完全颠倒——源文是‘警方经…鉴定’（警方主动实施鉴定），译文却变成被动式‘police were identified’，导致施事/受事关系反转；语法错误引发根本性准确性崩溃，段落结构无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中国‘治安部门’与西方‘public security’在职能和法律语境中的差异，但回避了直译‘public order department’等更生硬表达；‘controlled items’作为法律术语在英语司法语境中存在，但‘not under control’属日常用语，造成专业文化失配；整体未体现对目标文化法律文本惯例（如regulatory classification）的适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配执法/法律语境：源文属正式警务通报，需精准传达行政监管分类结论，而译文使用模糊口语化短语‘not under control’，违背法律英语要求的术语精确性、被动语态规范（应为‘were determined not to be...’）及主语一致性（警方作为鉴定主体必须显性体现）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817294,
+   "id": "chatcmpl-741e4f5a-59ae-9ea5-9777-8057e3f6102a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 421,
+    "prompt_tokens": 712,
+    "total_tokens": 1133
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'After the police were identified by the public security department' 完全误译源文主谓逻辑（警方是执行鉴定的主体，而非被鉴定对象）；'not under control' 错译‘不属管制范畴’，应为 'not classified as controlled items' 或 'not subject to regulation'；核心法律概念‘管制’被彻底扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘治安部门’译为 'public security department' 基本可接受，但主干结构完全颠倒——源文是‘警方经…鉴定’（警方主动实施鉴定），译文却变成被动式‘police were identified’，导致施事/受事关系反转；语法错误引发根本性准确性崩溃，段落结构无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中国‘治安部门’与西方‘public security’在职能和法律语境中的差异，但回避了直译‘public order department’等更生硬表达；‘controlled items’作为法律术语在英语司法语境中存在，但‘not under control’属日常用语，造成专业文化失配；整体未体现对目标文化法律文本惯例（如regulatory classification）的适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配执法/法律语境：源文属正式警务通报，需精准传达行政监管分类结论，而译文使用模糊口语化短语‘not under control’，违背法律英语要求的术语精确性、被动语态规范（应为‘were determined not to be...’）及主语一致性（警方作为鉴定主体必须显性体现）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'After the police were identified by the public security department' 完全误译源文主谓逻辑（警方是执行鉴定的主体，而非被鉴定对象）；'not under control' 错译‘不属管制范畴’，应为 'not classified as controlled items' 或 'not subject to regulation'；核心法律概念‘管制’被彻底扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘治安部门’译为 'public security department' 基本可接受，但主干结构完全颠倒——源文是‘警方经…鉴定’（警方主动实施鉴定），译文却变成被动式‘police were identified’，导致施事/受事关系反转；语法错误引发根本性准确性崩溃，段落结构无法传达原意。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中国‘治安部门’与西方‘public security’在职能和法律语境中的差异，但回避了直译‘public order department’等更生硬表达；‘controlled items’作为法律术语在英语司法语境中存在，但‘not under control’属日常用语，造成专业文化失配；整体未体现对目标文化法律文本惯例（如regulatory classification）的适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配执法/法律语境：源文属正式警务通报，需精准传达行政监管分类结论，而译文使用模糊口语化短语‘not under control’，违背法律英语要求的术语精确性、被动语态规范（应为‘were determined not to be...’）及主语一致性（警方作为鉴定主体必须显性体现）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014116,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

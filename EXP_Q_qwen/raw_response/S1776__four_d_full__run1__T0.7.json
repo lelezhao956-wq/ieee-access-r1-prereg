@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1776",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6e517695a0164d6be42ed1e6a0ef02150f14c754d5ef10a98df5c09e6dd89131"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bb3421ff4697dc8243cbab4e4977e29563a586efc2c5f8bdcb937ce1c453d3cd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:02.903+00:00",
+  "response_received_utc": "2026-11-27T22:23:12.051+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:02.903+00:00",
+  "latency_seconds": 9.148,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:02.903+00:00",
+    "received_utc": "2026-11-27T22:23:12.051+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.148,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在误译（'olive fruits'应为'olives'，'different standards'错误对应'不同标准'，实指品质/风味等级而非技术标准；'will produce'隐含必然因果，弱化了源文'就会出产'的经验性推断语气）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'橄榄果'（应译olives而非olive fruits）、'产区'（correctly as regions）、'品种'（correctly as varieties）基本准确；句式结构清晰，但第二句逻辑主语与谓语搭配稍显生硬，影响准确性层次递进\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"类比'葡萄酿葡萄酒'在英语文化中可接受（grapes for winemaking），但未优化为更地道的'just like grapes used in winemaking'；'standards'易被英语读者理解为ISO/quality-control标准，未能映射中文里‘不同档次/风格’的文化认知，属轻微文化失配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在食品科学/橄榄油产业语境中，'olive fruits'属不专业表述（行业通用术语为'olives'），'different standards of olive oil'不符合国际橄榄理事会（IOC）或欧盟对橄榄油分级的表述惯例（应为grades such as extra virgin, virgin, lampante等），缺乏领域适配性\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818183,
+   "id": "chatcmpl-5f57b4d1-d594-99aa-8331-7aba9ee9a96e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 355,
+    "prompt_tokens": 739,
+    "total_tokens": 1094
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在误译（'olive fruits'应为'olives'，'different standards'错误对应'不同标准'，实指品质/风味等级而非技术标准；'will produce'隐含必然因果，弱化了源文'就会出产'的经验性推断语气）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'橄榄果'（应译olives而非olive fruits）、'产区'（correctly as regions）、'品种'（correctly as varieties）基本准确；句式结构清晰，但第二句逻辑主语与谓语搭配稍显生硬，影响准确性层次递进\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"类比'葡萄酿葡萄酒'在英语文化中可接受（grapes for winemaking），但未优化为更地道的'just like grapes used in winemaking'；'standards'易被英语读者理解为ISO/quality-control标准，未能映射中文里‘不同档次/风格’的文化认知，属轻微文化失配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在食品科学/橄榄油产业语境中，'olive fruits'属不专业表述（行业通用术语为'olives'），'different standards of olive oil'不符合国际橄榄理事会（IOC）或欧盟对橄榄油分级的表述惯例（应为grades such as extra virgin, virgin, lampante等），缺乏领域适配性\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在误译（'olive fruits'应为'olives'，'different standards'错误对应'不同标准'，实指品质/风味等级而非技术标准；'will produce'隐含必然因果，弱化了源文'就会出产'的经验性推断语气）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'橄榄果'（应译olives而非olive fruits）、'产区'（correctly as regions）、'品种'（correctly as varieties）基本准确；句式结构清晰，但第二句逻辑主语与谓语搭配稍显生硬，影响准确性层次递进\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"类比'葡萄酿葡萄酒'在英语文化中可接受（grapes for winemaking），但未优化为更地道的'just like grapes used in winemaking'；'standards'易被英语读者理解为ISO/quality-control标准，未能映射中文里‘不同档次/风格’的文化认知，属轻微文化失配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在食品科学/橄榄油产业语境中，'olive fruits'属不专业表述（行业通用术语为'olives'），'different standards of olive oil'不符合国际橄榄理事会（IOC）或欧盟对橄榄油分级的表述惯例（应为grades such as extra virgin, virgin, lampante等），缺乏领域适配性\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013012,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

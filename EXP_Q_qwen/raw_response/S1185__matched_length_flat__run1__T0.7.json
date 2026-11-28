@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1185",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8901c7e75c271842b68bf3f39ee2b70ad8f13d67560d1eb0ca2eee303edb9706"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d7e37c1c7783fdee1ff5dce2bfc007b98d2593295db994033e23fb4e4dc939a4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:07.928+00:00",
+  "response_received_utc": "2026-11-27T22:37:18.814+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:07.928+00:00",
+  "latency_seconds": 10.886,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:07.928+00:00",
+    "received_utc": "2026-11-27T22:37:18.814+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.886,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'not famous enough'曲解了‘没名气’的褒义语境（实为讽刺性自嘲，指因小众而性价比高）；'will not sell at a price'完全误译‘卖不上价钱’（应为‘卖不出高价’）；‘is not fragrant’直译网络用语‘不香吗’，失去反问强调与口语感染力；数值单位缺失‘yuan’未统一处理，且逻辑衔接生硬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文中隐含的劝说意图、消费建议属性及轻松调侃语气，将反讽性评价（‘足够没名气’）处理为字面贬义，削弱了原文作为球拍选购攻略的专业性与亲和力，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘不香吗’作为中文网络流行反问句式，承载强烈情感共鸣与当代消费文化语境，译文直译‘is not fragrant’彻底丧失文化语用功能；‘千元拍’‘二手200块’等价格对比所体现的国内高性价比消费心理未被适配为英语读者可理解的价值主张表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离体育用品消费语境：未将‘prince/邓禄普’识别为国际知名品牌（Dunlop实为英老牌，Prince为美系主流），错误强化其‘没名气’；未锚定‘二手球拍选购’这一核心场景，导致建议可信度崩塌；价格表述模糊（500/600/200无单位且未说明货币/地区，易引发歧义）。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795819028,
+   "id": "chatcmpl-b1f3dc42-ad56-9ef0-9da1-47875b1b8236",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 432,
+    "prompt_tokens": 794,
+    "total_tokens": 1226
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'not famous enough'曲解了‘没名气’的褒义语境（实为讽刺性自嘲，指因小众而性价比高）；'will not sell at a price'完全误译‘卖不上价钱’（应为‘卖不出高价’）；‘is not fragrant’直译网络用语‘不香吗’，失去反问强调与口语感染力；数值单位缺失‘yuan’未统一处理，且逻辑衔接生硬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文中隐含的劝说意图、消费建议属性及轻松调侃语气，将反讽性评价（‘足够没名气’）处理为字面贬义，削弱了原文作为球拍选购攻略的专业性与亲和力，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘不香吗’作为中文网络流行反问句式，承载强烈情感共鸣与当代消费文化语境，译文直译‘is not fragrant’彻底丧失文化语用功能；‘千元拍’‘二手200块’等价格对比所体现的国内高性价比消费心理未被适配为英语读者可理解的价值主张表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离体育用品消费语境：未将‘prince/邓禄普’识别为国际知名品牌（Dunlop实为英老牌，Prince为美系主流），错误强化其‘没名气’；未锚定‘二手球拍选购’这一核心场景，导致建议可信度崩塌；价格表述模糊（500/600/200无单位且未说明货币/地区，易引发歧义）。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'not famous enough'曲解了‘没名气’的褒义语境（实为讽刺性自嘲，指因小众而性价比高）；'will not sell at a price'完全误译‘卖不上价钱’（应为‘卖不出高价’）；‘is not fragrant’直译网络用语‘不香吗’，失去反问强调与口语感染力；数值单位缺失‘yuan’未统一处理，且逻辑衔接生硬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文中隐含的劝说意图、消费建议属性及轻松调侃语气，将反讽性评价（‘足够没名气’）处理为字面贬义，削弱了原文作为球拍选购攻略的专业性与亲和力，提示意图路由失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘不香吗’作为中文网络流行反问句式，承载强烈情感共鸣与当代消费文化语境，译文直译‘is not fragrant’彻底丧失文化语用功能；‘千元拍’‘二手200块’等价格对比所体现的国内高性价比消费心理未被适配为英语读者可理解的价值主张表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离体育用品消费语境：未将‘prince/邓禄普’识别为国际知名品牌（Dunlop实为英老牌，Prince为美系主流），错误强化其‘没名气’；未锚定‘二手球拍选购’这一核心场景，导致建议可信度崩塌；价格表述模糊（500/600/200无单位且未说明货币/地区，易引发歧义）。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014992,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

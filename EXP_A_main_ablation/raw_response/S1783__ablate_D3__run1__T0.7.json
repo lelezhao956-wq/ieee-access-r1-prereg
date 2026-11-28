@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1783",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d5e7e3a382248aa7b2d810179a05f8b51d1e930671700e804b9a94e24f8028c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "769727568129c2c3ef57693df8fd75481b40b7fd2eb3ba3e5957aedcad878d62",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:34.676+00:00",
+  "response_received_utc": "2026-11-27T21:57:36.305+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:34.676+00:00",
+  "latency_seconds": 1.629,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:34.676+00:00",
+    "received_utc": "2026-11-27T21:57:36.305+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.629,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5bd34015-bc8c-408e-a7d3-c2149efc6f03",
+   "object": "chat.completion",
+   "created": 1795816654,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在关键术语误译（如“明德济世”译为“benefitting the mankind and assisting in nation governance”丢失“明德”的道德内涵，“修齐治平”完全未译），且“unique mission”单复数不当造成轻微语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：核心文化负载词“明德济世，修齐治平”的翻译严重简化且遗漏“修齐治平”，未能准确传达源文含义，属于重大语义丢失和误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化的语言风格，将“修齐治平”完全省略，且“明德济世”的翻译未能体现儒家文化内涵，缺乏必要的背景信息帮助读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在学术语境下术语处理不专业，文化负载词翻译不一致且信息缺失，未能满足专业领域对准确性和完整性的要求。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 293,
+    "total_tokens": 968,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 163
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在关键术语误译（如“明德济世”译为“benefitting the mankind and assisting in nation governance”丢失“明德”的道德内涵，“修齐治平”完全未译），且“unique mission”单复数不当造成轻微语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：核心文化负载词“明德济世，修齐治平”的翻译严重简化且遗漏“修齐治平”，未能准确传达源文含义，属于重大语义丢失和误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化的语言风格，将“修齐治平”完全省略，且“明德济世”的翻译未能体现儒家文化内涵，缺乏必要的背景信息帮助读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在学术语境下术语处理不专业，文化负载词翻译不一致且信息缺失，未能满足专业领域对准确性和完整性的要求。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在关键术语误译（如“明德济世”译为“benefitting the mankind and assisting in nation governance”丢失“明德”的道德内涵，“修齐治平”完全未译），且“unique mission”单复数不当造成轻微语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：核心文化负载词“明德济世，修齐治平”的翻译严重简化且遗漏“修齐治平”，未能准确传达源文含义，属于重大语义丢失和误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化的语言风格，将“修齐治平”完全省略，且“明德济世”的翻译未能体现儒家文化内涵，缺乏必要的背景信息帮助读者理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在学术语境下术语处理不专业，文化负载词翻译不一致且信息缺失，未能满足专业领域对准确性和完整性的要求。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134524,
+ "api_key_env_var": "LLM_API_KEY"
+}

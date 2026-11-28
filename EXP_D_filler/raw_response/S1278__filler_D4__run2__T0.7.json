@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1278",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cb3524ac25e5ac66695bec16b53eb7ceb5a4ddbeb86fb0e1306514c71ae98b42"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7e0e1e66bbed2daf674efc806f7ea3afe8b220fdb5f530e4c2dc2844e8190508",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:35.103+00:00",
+  "response_received_utc": "2026-11-27T22:18:36.929+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:35.103+00:00",
+  "latency_seconds": 1.826,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:35.103+00:00",
+    "received_utc": "2026-11-27T22:18:36.929+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.826,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f9af27e5-30e6-4295-b306-dcac778fdeac",
+   "object": "chat.completion",
+   "created": 1795817915,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“两身衣服”仅译为“two clothes”，未体现“两套”的含义）和误译（“图片这一套”译为“the picture this set”，结构混乱，指代不清），且“整体来讲还不错比较喜欢”的情感程度有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“效果”译为“effect”虽可接受但不够自然，“拍了两身衣服”译法生硬，语法结构多处不符合英语习惯（如“overall is good”），造成语义模糊和可读性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对中文口语化表达（如“还不错”“比较喜欢”“图片这一套”）进行目标文化适配，直译导致英语读者难以理解，且未考虑英语中描述服装照片的惯用表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"通读全文后，译文大致能让人猜到源文是在评价照片效果和服装，但局部表达生硬、指代不清，影响整体连贯性和自然度。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 310,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 401
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“两身衣服”仅译为“two clothes”，未体现“两套”的含义）和误译（“图片这一套”译为“the picture this set”，结构混乱，指代不清），且“整体来讲还不错比较喜欢”的情感程度有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“效果”译为“effect”虽可接受但不够自然，“拍了两身衣服”译法生硬，语法结构多处不符合英语习惯（如“overall is good”），造成语义模糊和可读性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对中文口语化表达（如“还不错”“比较喜欢”“图片这一套”）进行目标文化适配，直译导致英语读者难以理解，且未考虑英语中描述服装照片的惯用表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"通读全文后，译文大致能让人猜到源文是在评价照片效果和服装，但局部表达生硬、指代不清，影响整体连贯性和自然度。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“两身衣服”仅译为“two clothes”，未体现“两套”的含义）和误译（“图片这一套”译为“the picture this set”，结构混乱，指代不清），且“整体来讲还不错比较喜欢”的情感程度有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“效果”译为“effect”虽可接受但不够自然，“拍了两身衣服”译法生硬，语法结构多处不符合英语习惯（如“overall is good”），造成语义模糊和可读性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对中文口语化表达（如“还不错”“比较喜欢”“图片这一套”）进行目标文化适配，直译导致英语读者难以理解，且未考虑英语中描述服装照片的惯用表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"通读全文后，译文大致能让人猜到源文是在评价照片效果和服装，但局部表达生硬、指代不清，影响整体连贯性和自然度。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00164612,
+ "api_key_env_var": "LLM_API_KEY"
+}

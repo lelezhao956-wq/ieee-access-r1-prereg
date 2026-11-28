@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1225",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "32131eabde53c997d0b0b2036b58678339500c600e21362dd10638ea7de87258"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "dd6e8255d399267c9a9e38dac38fdd90b367824e9a2ae78a05aa403223616d17",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:14.086+00:00",
+  "response_received_utc": "2026-11-27T22:00:16.481+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:14.086+00:00",
+  "latency_seconds": 2.395,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:14.086+00:00",
+    "received_utc": "2026-11-27T22:00:16.481+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.395,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2c93ebaa-7e89-4395-9df1-8922489c4f02",
+   "object": "chat.completion",
+   "created": 1795816814,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文关键语义，如“做好没人去拿”被错误译为“no one will get it when I do it well”，且“冤枉我变自取”完全错误地处理为“wrong, I will take it myself”，导致信息丢失和曲解。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语#PRS_ORG#翻译不一致（有空格），且整体句法结构混乱，未能准确传达源文含义，错误类型包括误译和语义丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未考虑中文表达的文化背景，如“做好没人去拿”的隐含意义被直译且错误，跨文化适应失败。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 211,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 324
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文关键语义，如“做好没人去拿”被错误译为“no one will get it when I do it well”，且“冤枉我变自取”完全错误地处理为“wrong, I will take it myself”，导致信息丢失和曲解。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语#PRS_ORG#翻译不一致（有空格），且整体句法结构混乱，未能准确传达源文含义，错误类型包括误译和语义丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未考虑中文表达的文化背景，如“做好没人去拿”的隐含意义被直译且错误，跨文化适应失败。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译源文关键语义，如“做好没人去拿”被错误译为“no one will get it when I do it well”，且“冤枉我变自取”完全错误地处理为“wrong, I will take it myself”，导致信息丢失和曲解。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语#PRS_ORG#翻译不一致（有空格），且整体句法结构混乱，未能准确传达源文含义，错误类型包括误译和语义丢失。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"译文未考虑中文表达的文化背景，如“做好没人去拿”的隐含意义被直译且错误，跨文化适应失败。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00117312,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1006",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "280ed932c413adae7d64a82a1cc9b79259ee097fa2b1e5cd2ae6d5ad5996f288"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7b807d4f2f4b0d2071e1cfebe760628ba233684f33083ea3e96ff21c8c78a227",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:01:46.004+00:00",
+  "response_received_utc": "2026-11-27T23:01:47.699+00:00",
+  "first_request_sent_utc": "2026-11-27T23:01:46.004+00:00",
+  "latency_seconds": 1.694,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:01:46.004+00:00",
+    "received_utc": "2026-11-27T23:01:47.699+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.694,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1cd4d3a2-1f20-4163-8698-0dc12559fc47",
+   "object": "chat.completion",
+   "created": 1795820506,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重误译：'支雲餐厅'误译为'dining table'和'small cloud restaurant'，'同事'误译为'colleagues'，'再此相遇'误译为'meeting you again'，且'小雲'被错误拆解，语义丢失严重。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了投诉回复的结构，但关键信息传达错误，导致语义偏离，整体路由尚可但效果不佳。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"餐厅名称和自称'小雲'的文化含义完全丢失，译文未考虑中文餐饮服务中的亲切自称习惯，不符合目标文化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮客服的专业语境，术语处理错误（如'对接沟通'译为'strictly controlled'），缺乏背景信息帮助理解，整体语境锚定失败。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 246,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重误译：'支雲餐厅'误译为'dining table'和'small cloud restaurant'，'同事'误译为'colleagues'，'再此相遇'误译为'meeting you again'，且'小雲'被错误拆解，语义丢失严重。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了投诉回复的结构，但关键信息传达错误，导致语义偏离，整体路由尚可但效果不佳。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"餐厅名称和自称'小雲'的文化含义完全丢失，译文未考虑中文餐饮服务中的亲切自称习惯，不符合目标文化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮客服的专业语境，术语处理错误（如'对接沟通'译为'strictly controlled'），缺乏背景信息帮助理解，整体语境锚定失败。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重误译：'支雲餐厅'误译为'dining table'和'small cloud restaurant'，'同事'误译为'colleagues'，'再此相遇'误译为'meeting you again'，且'小雲'被错误拆解，语义丢失严重。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了投诉回复的结构，但关键信息传达错误，导致语义偏离，整体路由尚可但效果不佳。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"餐厅名称和自称'小雲'的文化含义完全丢失，译文未考虑中文餐饮服务中的亲切自称习惯，不符合目标文化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配餐饮客服的专业语境，术语处理错误（如'对接沟通'译为'strictly controlled'），缺乏背景信息帮助理解，整体语境锚定失败。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00124468,
+ "api_key_env_var": "LLM_API_KEY"
+}

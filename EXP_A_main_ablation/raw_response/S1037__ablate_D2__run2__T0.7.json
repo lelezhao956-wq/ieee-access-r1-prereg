@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1037",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8ba3c0e9dda3dc89ecd3ab31465dc7ba8b9aaff7d520bac37eaba60497da3267"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a967dd9d1daea7391266b5d6d642395b7927c3edb8a7a0b6196891c0338d08cc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:50.530+00:00",
+  "response_received_utc": "2026-11-27T22:42:52.768+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:50.530+00:00",
+  "latency_seconds": 2.238,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:50.530+00:00",
+    "received_utc": "2026-11-27T22:42:52.768+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.238,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d1607f92-e6c5-48b0-a87e-4fb70b8968c9",
+   "object": "chat.completion",
+   "created": 1795819370,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显误译：'itotically'为无意义生造词（应为step by step），'skills of students to position'语法错误且语义不清（应为job skills），'counterpart employment rate'生硬直译，'integrated education'尚可但整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"提示结构要求包含prompt_routing维度，但该维度在任务说明中未定义，无法评估，故给最低分。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'从点到面'译为'from point to face'基本可理解但不符合英语惯用表达（应为from point to area/from pilot to scale），'对口就业率'的直译未考虑目标文化表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（'一体化育人'译为'integrated education'丢失育人含义），'itotically'等错误影响专业语境可信度，整体未达到学术/专业英语的规范要求。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 617,
+    "completion_tokens": 264,
+    "total_tokens": 881,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 233
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显误译：'itotically'为无意义生造词（应为step by step），'skills of students to position'语法错误且语义不清（应为job skills），'counterpart employment rate'生硬直译，'integrated education'尚可但整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"提示结构要求包含prompt_routing维度，但该维度在任务说明中未定义，无法评估，故给最低分。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'从点到面'译为'from point to face'基本可理解但不符合英语惯用表达（应为from point to area/from pilot to scale），'对口就业率'的直译未考虑目标文化表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（'一体化育人'译为'integrated education'丢失育人含义），'itotically'等错误影响专业语境可信度，整体未达到学术/专业英语的规范要求。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显误译：'itotically'为无意义生造词（应为step by step），'skills of students to position'语法错误且语义不清（应为job skills），'counterpart employment rate'生硬直译，'integrated education'尚可但整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"提示结构要求包含prompt_routing维度，但该维度在任务说明中未定义，无法评估，故给最低分。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'从点到面'译为'from point to face'基本可理解但不符合英语惯用表达（应为from point to area/from pilot to scale），'对口就业率'的直译未考虑目标文化表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（'一体化育人'译为'integrated education'丢失育人含义），'itotically'等错误影响专业语境可信度，整体未达到学术/专业英语的规范要求。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00129668,
+ "api_key_env_var": "LLM_API_KEY"
+}

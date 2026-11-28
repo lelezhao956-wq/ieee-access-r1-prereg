@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1315",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "16739f0bedf6a4d446f205d5c6a2a773b0c0fea77f18695275d4ef9b05fe008a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "03b0acddb4e97b3d6ed3b8494373fe7b3a7b377e96641fc2ad7c37f0ec0ed3a0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:23.449+00:00",
+  "response_received_utc": "2026-11-27T21:48:33.139+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:23.449+00:00",
+  "latency_seconds": 9.69,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:23.449+00:00",
+    "received_utc": "2026-11-27T21:48:33.139+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.69,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义冗余（'for delivery'不必要重复）和动词时态误用（'I said I want'混淆过去引述与当前意愿），且'knock on the door'字面直译未能准确传达中文‘敲门送货’这一服务动作惯例，应为‘knock to deliver’或更自然的‘knock before delivering’\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘敲门送货’被机械拆解为‘knock on the door for delivery’，语法上主谓宾结构混乱，准确性不足；未区分‘said’引导的宾语从句应使用过去时态（wanted）或情态动词（would knock），整体结构未能清晰复现源文简洁指令性语义\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英文中‘knock on the door’属中性表达，虽无直接文化习语冲突，但译文未适配英语母语者对快递/配送场景的惯常表述（如‘I’ll knock before delivering’或‘I’ll knock to let you know it’s here’），略显生硬但未造成文化误解\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配日常物流服务语境——母语英语者在配送场景中更倾向使用主动、简洁、以动作为中心的表达（如‘I’ll knock when I deliver’），而当前译文偏重字面对应，缺乏服务沟通应有的清晰性与自然语用适配\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816104,
+   "id": "chatcmpl-1c3ad200-1dc9-925a-a01b-c4e0294da5f8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 694,
+    "total_tokens": 1072
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义冗余（'for delivery'不必要重复）和动词时态误用（'I said I want'混淆过去引述与当前意愿），且'knock on the door'字面直译未能准确传达中文‘敲门送货’这一服务动作惯例，应为‘knock to deliver’或更自然的‘knock before delivering’\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘敲门送货’被机械拆解为‘knock on the door for delivery’，语法上主谓宾结构混乱，准确性不足；未区分‘said’引导的宾语从句应使用过去时态（wanted）或情态动词（would knock），整体结构未能清晰复现源文简洁指令性语义\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英文中‘knock on the door’属中性表达，虽无直接文化习语冲突，但译文未适配英语母语者对快递/配送场景的惯常表述（如‘I’ll knock before delivering’或‘I’ll knock to let you know it’s here’），略显生硬但未造成文化误解\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配日常物流服务语境——母语英语者在配送场景中更倾向使用主动、简洁、以动作为中心的表达（如‘I’ll knock when I deliver’），而当前译文偏重字面对应，缺乏服务沟通应有的清晰性与自然语用适配\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义冗余（'for delivery'不必要重复）和动词时态误用（'I said I want'混淆过去引述与当前意愿），且'knock on the door'字面直译未能准确传达中文‘敲门送货’这一服务动作惯例，应为‘knock to deliver’或更自然的‘knock before delivering’\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘敲门送货’被机械拆解为‘knock on the door for delivery’，语法上主谓宾结构混乱，准确性不足；未区分‘said’引导的宾语从句应使用过去时态（wanted）或情态动词（would knock），整体结构未能清晰复现源文简洁指令性语义\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"英文中‘knock on the door’属中性表达，虽无直接文化习语冲突，但译文未适配英语母语者对快递/配送场景的惯常表述（如‘I’ll knock before delivering’或‘I’ll knock to let you know it’s here’），略显生硬但未造成文化误解\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配日常物流服务语境——母语英语者在配送场景中更倾向使用主动、简洁、以动作为中心的表达（如‘I’ll knock when I deliver’），而当前译文偏重字面对应，缺乏服务沟通应有的清晰性与自然语用适配\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013112,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

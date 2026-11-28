@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1662",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9bd216148b69e3d8f4ddca4543adcc1b2f48f76256945096e1cd348dbf55a75a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ef06d029235de42bce3a3cd0cb1080799fce1199d98421381c2902eee6a5d0ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:22.103+00:00",
+  "response_received_utc": "2026-11-27T21:34:31.584+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:22.103+00:00",
+  "latency_seconds": 9.481,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:22.103+00:00",
+    "received_utc": "2026-11-27T21:34:31.584+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.481,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义（询问是否由同一骑手配送），但‘give it to me’略显生硬，更自然的表达应为‘deliver it to me’或‘bring it to me’；感叹号强化了语气，虽未在源文中明确出现，但中文问句隐含一定惊讶/确认意图，属合理增补。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文精准匹配源文的疑问功能与信息焦点（‘同一位骑手’→‘the same rider’，‘给我送’→‘give it to me’），语法结构清晰对应，无冗余、无遗漏，有效完成指令性翻译任务。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语外卖语境中（如Uber Eats, DoorDash）已被广泛接受指代外卖配送员，虽字面偏重‘骑行者’，但已形成跨文化语用共识；‘give it to me’稍显口语化直白，本土化表达更常用‘deliver it’或‘drop it off’，但不构成文化误读。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全锚定在外卖配送这一典型语境中，‘rider’明确指向平台骑手而非泛指骑马者或自行车手，疑问语气和代词‘it’自然承接前文所指订单物品，上下文可推性与源文一致。\"},\n  \"overall_score\": 4.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815263,
+   "id": "chatcmpl-f0befab1-1d17-9e40-b798-e4990c256191",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 367,
+    "prompt_tokens": 667,
+    "total_tokens": 1034
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义（询问是否由同一骑手配送），但‘give it to me’略显生硬，更自然的表达应为‘deliver it to me’或‘bring it to me’；感叹号强化了语气，虽未在源文中明确出现，但中文问句隐含一定惊讶/确认意图，属合理增补。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文精准匹配源文的疑问功能与信息焦点（‘同一位骑手’→‘the same rider’，‘给我送’→‘give it to me’），语法结构清晰对应，无冗余、无遗漏，有效完成指令性翻译任务。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语外卖语境中（如Uber Eats, DoorDash）已被广泛接受指代外卖配送员，虽字面偏重‘骑行者’，但已形成跨文化语用共识；‘give it to me’稍显口语化直白，本土化表达更常用‘deliver it’或‘drop it off’，但不构成文化误读。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全锚定在外卖配送这一典型语境中，‘rider’明确指向平台骑手而非泛指骑马者或自行车手，疑问语气和代词‘it’自然承接前文所指订单物品，上下文可推性与源文一致。\"},\n  \"overall_score\": 4.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义（询问是否由同一骑手配送），但‘give it to me’略显生硬，更自然的表达应为‘deliver it to me’或‘bring it to me’；感叹号强化了语气，虽未在源文中明确出现，但中文问句隐含一定惊讶/确认意图，属合理增补。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文精准匹配源文的疑问功能与信息焦点（‘同一位骑手’→‘the same rider’，‘给我送’→‘give it to me’），语法结构清晰对应，无冗余、无遗漏，有效完成指令性翻译任务。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语外卖语境中（如Uber Eats, DoorDash）已被广泛接受指代外卖配送员，虽字面偏重‘骑行者’，但已形成跨文化语用共识；‘give it to me’稍显口语化直白，本土化表达更常用‘deliver it’或‘drop it off’，但不构成文化误读。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文完全锚定在外卖配送这一典型语境中，‘rider’明确指向平台骑手而非泛指骑马者或自行车手，疑问语气和代词‘it’自然承接前文所指订单物品，上下文可推性与源文一致。\"},\n  \"overall_score\": 4.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012676,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

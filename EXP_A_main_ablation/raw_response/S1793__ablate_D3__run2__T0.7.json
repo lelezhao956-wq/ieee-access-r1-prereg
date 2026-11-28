@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1793",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c4eeb981972746461b2ed3ca778a22704cfe0a8ec31d509165542bffefcdda8a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1be549f024c47443a5ed9bcac4617ff387fd9cb9e5a81645a37eccf32c63c036",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:16.984+00:00",
+  "response_received_utc": "2026-11-27T21:35:18.743+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:16.984+00:00",
+  "latency_seconds": 1.759,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:16.984+00:00",
+    "received_utc": "2026-11-27T21:35:18.743+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.759,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "72c76104-96d4-46da-853a-ef3b3a10ac5b",
+   "object": "chat.completion",
+   "created": 1795815317,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在语义弱化：'生产特制防伪纸的中国厂家'译为'manufacturers of the security paper in China'丢失了'特制'和'防伪'中的'特制'含义，且'受疫情影响'译为'are influenced by the epidemic'不够准确，'导致延迟运抵我国'译为'leading to delay in delivery to our country'丢失了'运抵'的动态过程感。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'防伪纸'译为'security paper'基本恰当，但'特制'未译出；整体语义传达较准确，主要问题是'特制'信息丢失和'影响'一词的弱化；段落结构清晰，语法基本正确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配专业语境，'security paper'是行业术语，但'特制'的文化隐含（定制化生产）未充分体现；目标语言风格正式，符合学术/专业要求。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，专业术语处理基本得当，但'特制'的缺失可能影响读者对产品特殊性的理解；整体语境一致性良好。\"},\n  \"overall_score\": 3.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 573,
+    "completion_tokens": 313,
+    "total_tokens": 886,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 445
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在语义弱化：'生产特制防伪纸的中国厂家'译为'manufacturers of the security paper in China'丢失了'特制'和'防伪'中的'特制'含义，且'受疫情影响'译为'are influenced by the epidemic'不够准确，'导致延迟运抵我国'译为'leading to delay in delivery to our country'丢失了'运抵'的动态过程感。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'防伪纸'译为'security paper'基本恰当，但'特制'未译出；整体语义传达较准确，主要问题是'特制'信息丢失和'影响'一词的弱化；段落结构清晰，语法基本正确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配专业语境，'security paper'是行业术语，但'特制'的文化隐含（定制化生产）未充分体现；目标语言风格正式，符合学术/专业要求。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，专业术语处理基本得当，但'特制'的缺失可能影响读者对产品特殊性的理解；整体语境一致性良好。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在语义弱化：'生产特制防伪纸的中国厂家'译为'manufacturers of the security paper in China'丢失了'特制'和'防伪'中的'特制'含义，且'受疫情影响'译为'are influenced by the epidemic'不够准确，'导致延迟运抵我国'译为'leading to delay in delivery to our country'丢失了'运抵'的动态过程感。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'防伪纸'译为'security paper'基本恰当，但'特制'未译出；整体语义传达较准确，主要问题是'特制'信息丢失和'影响'一词的弱化；段落结构清晰，语法基本正确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配专业语境，'security paper'是行业术语，但'特制'的文化隐含（定制化生产）未充分体现；目标语言风格正式，符合学术/专业要求。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，专业术语处理基本得当，但'特制'的缺失可能影响读者对产品特殊性的理解；整体语境一致性良好。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00169956,
+ "api_key_env_var": "LLM_API_KEY"
+}

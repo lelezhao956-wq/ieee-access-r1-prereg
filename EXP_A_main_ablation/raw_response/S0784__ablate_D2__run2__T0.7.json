@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0784",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "495fc9d2de6b752d6f90f2f79d46aa5b501378871643ff03c53dea13c99564f9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "25fb1eb1cbf3f2f9515c62b1e7b356a8ccebcd2a42c82b2eeac353041452149c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:43:39.358+00:00",
+  "response_received_utc": "2026-11-27T22:43:41.485+00:00",
+  "first_request_sent_utc": "2026-11-27T22:43:39.358+00:00",
+  "latency_seconds": 2.127,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:43:39.358+00:00",
+    "received_utc": "2026-11-27T22:43:41.485+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.127,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "65ad936d-4ca3-4465-92c1-505f5b692d14",
+   "object": "chat.completion",
+   "created": 1795819419,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心动作'修复'和'立即'均已传达，但'立即'（immediately）被译为'立即'并放入引号内，与'点击'结合成'点击立即修复'，语义基本准确，但'立即'作为时间副词在中文里通常修饰'修复'而非作为按钮标签的一部分，略有语义偏移，且'立即'的紧迫性在中文按钮语境中被弱化。\"}, \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文适配UI操作指令场景，'点击'对应'Tap'，'修复'对应'Repair'，但'立即修复'作为按钮文本在中文UI中更常见的是'立即修复'或'马上修复'，引号使用略显冗余，整体路由合理。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文UI本地化表达习惯，'点击'和'立即修复'均为目标文化中常见的操作提示，未涉及文化冲突，引号使用在中文UI中可接受但非必需。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配技术修复场景，术语'修复'准确对应'Repair'，'点击'对应'Tap'，整体语境一致，但'立即'的紧迫感在中文按钮语境中不如英文'now'强烈，略有语境弱化。\"}, \"overall_score\": 4.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 525,
+    "completion_tokens": 325,
+    "total_tokens": 850,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 525
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心动作'修复'和'立即'均已传达，但'立即'（immediately）被译为'立即'并放入引号内，与'点击'结合成'点击立即修复'，语义基本准确，但'立即'作为时间副词在中文里通常修饰'修复'而非作为按钮标签的一部分，略有语义偏移，且'立即'的紧迫性在中文按钮语境中被弱化。\"}, \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文适配UI操作指令场景，'点击'对应'Tap'，'修复'对应'Repair'，但'立即修复'作为按钮文本在中文UI中更常见的是'立即修复'或'马上修复'，引号使用略显冗余，整体路由合理。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文UI本地化表达习惯，'点击'和'立即修复'均为目标文化中常见的操作提示，未涉及文化冲突，引号使用在中文UI中可接受但非必需。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配技术修复场景，术语'修复'准确对应'Repair'，'点击'对应'Tap'，整体语境一致，但'立即'的紧迫感在中文按钮语境中不如英文'now'强烈，略有语境弱化。\"}, \"overall_score\": 4.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心动作'修复'和'立即'均已传达，但'立即'（immediately）被译为'立即'并放入引号内，与'点击'结合成'点击立即修复'，语义基本准确，但'立即'作为时间副词在中文里通常修饰'修复'而非作为按钮标签的一部分，略有语义偏移，且'立即'的紧迫性在中文按钮语境中被弱化。\"}, \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文适配UI操作指令场景，'点击'对应'Tap'，'修复'对应'Repair'，但'立即修复'作为按钮文本在中文UI中更常见的是'立即修复'或'马上修复'，引号使用略显冗余，整体路由合理。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文UI本地化表达习惯，'点击'和'立即修复'均为目标文化中常见的操作提示，未涉及文化冲突，引号使用在中文UI中可接受但非必需。\"}, \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配技术修复场景，术语'修复'准确对应'Repair'，'点击'对应'Tap'，整体语境一致，但'立即'的紧迫感在中文按钮语境中不如英文'now'强烈，略有语境弱化。\"}, \"overall_score\": 4.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001825,
+ "api_key_env_var": "LLM_API_KEY"
+}

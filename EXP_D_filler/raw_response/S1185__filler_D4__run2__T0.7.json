@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1185",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1701af1f2afba5111d0e8936386d41ca603f6ce569304c978fda0521212ab7dd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "11d1bb5abb7c3f15ba71b40d9f24c16cf1099b780633f35a4116d4a21a317689",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:02.529+00:00",
+  "response_received_utc": "2026-11-27T22:52:04.153+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:02.529+00:00",
+  "latency_seconds": 1.624,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:02.529+00:00",
+    "received_utc": "2026-11-27T22:52:04.153+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.624,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7f7ef69e-56f9-41ab-8125-87a4613b8ccc",
+   "object": "chat.completion",
+   "created": 1795819922,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'卖不上价钱'误译为'will not sell at a price'（应为'won't fetch a high price'），'不香吗'直译为'is not fragrant?'丢失了'难道不划算吗'的隐含意义，且'千元拍'未明确为'1000-yuan racket'。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'二手好一点的球拍'译法基本恰当，但'足够没名气'译为'not famous enough'语义偏差，整体准确传达不足，误译和语义丢失明显，段落结构松散。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"网络流行语'不香吗'直译为'is not fragrant?'完全未考虑目标文化，造成理解障碍，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读整体后，译文虽保留主要信息，但多处表达生硬且语义失真，影响原文推荐意图的传达。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 265,
+    "total_tokens": 1013,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 236
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'卖不上价钱'误译为'will not sell at a price'（应为'won't fetch a high price'），'不香吗'直译为'is not fragrant?'丢失了'难道不划算吗'的隐含意义，且'千元拍'未明确为'1000-yuan racket'。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'二手好一点的球拍'译法基本恰当，但'足够没名气'译为'not famous enough'语义偏差，整体准确传达不足，误译和语义丢失明显，段落结构松散。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"网络流行语'不香吗'直译为'is not fragrant?'完全未考虑目标文化，造成理解障碍，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读整体后，译文虽保留主要信息，但多处表达生硬且语义失真，影响原文推荐意图的传达。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'卖不上价钱'误译为'will not sell at a price'（应为'won't fetch a high price'），'不香吗'直译为'is not fragrant?'丢失了'难道不划算吗'的隐含意义，且'千元拍'未明确为'1000-yuan racket'。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'二手好一点的球拍'译法基本恰当，但'足够没名气'译为'not famous enough'语义偏差，整体准确传达不足，误译和语义丢失明显，段落结构松散。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"网络流行语'不香吗'直译为'is not fragrant?'完全未考虑目标文化，造成理解障碍，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读整体后，译文虽保留主要信息，但多处表达生硬且语义失真，影响原文推荐意图的传达。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130624,
+ "api_key_env_var": "LLM_API_KEY"
+}

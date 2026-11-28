@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0066",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "89742cb33c15248a087f43231d2a62c28506e9be9e4573243cc32c0e4803087a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f68ee7ec86a3d4993d44db43fcf7f0588dd93a9565576f804e6b8dff624c5f50",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:49.633+00:00",
+  "response_received_utc": "2026-11-27T21:52:00.066+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:49.633+00:00",
+  "latency_seconds": 10.433,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:49.633+00:00",
+    "received_utc": "2026-11-27T21:52:00.066+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.433,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义：'no further pieces' 指代上下文中的具体物品（非字面棋子），译为‘更多的棋子’虽直译但未造成歧义，且‘我会检查一下，看看我们什么时候会有更多的’完整对应‘I will check to see when we are expecting more’，时态、情态和逻辑关系均一致。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构与功能意图（通报现状+承诺跟进），但‘似乎’略带主观推测语气，而源文‘appears’更中性客观；‘会有更多的棋子’稍显口语化重复，可优化为‘何时能收到新货/新批次’等更贴合业务语境的表达，故扣1分。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘pieces’在此语境中极可能指工业零件、产品组件或物流货件，而非字面‘棋子’；中文直译‘棋子’易引发文化错觉（如围棋/国际象棋），缺乏领域适配性，未根据常见技术/供应链语境映射为‘零部件’‘货件’或‘批次’等更自然的中文术语。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实语境——源文明显出自供应链、制造或项目管理场景（‘pieces’指待交付部件），但‘棋子’一词完全脱离该专业语境，导致读者无法推断领域背景；缺乏对隐含参与者（如采购方、生产部门）和目的（备料/排产）的语境提示。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816310,
+   "id": "chatcmpl-757cd8d6-b1b7-97a0-b42d-f20a12f4887e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 411,
+    "prompt_tokens": 691,
+    "total_tokens": 1102
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义：'no further pieces' 指代上下文中的具体物品（非字面棋子），译为‘更多的棋子’虽直译但未造成歧义，且‘我会检查一下，看看我们什么时候会有更多的’完整对应‘I will check to see when we are expecting more’，时态、情态和逻辑关系均一致。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构与功能意图（通报现状+承诺跟进），但‘似乎’略带主观推测语气，而源文‘appears’更中性客观；‘会有更多的棋子’稍显口语化重复，可优化为‘何时能收到新货/新批次’等更贴合业务语境的表达，故扣1分。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘pieces’在此语境中极可能指工业零件、产品组件或物流货件，而非字面‘棋子’；中文直译‘棋子’易引发文化错觉（如围棋/国际象棋），缺乏领域适配性，未根据常见技术/供应链语境映射为‘零部件’‘货件’或‘批次’等更自然的中文术语。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实语境——源文明显出自供应链、制造或项目管理场景（‘pieces’指待交付部件），但‘棋子’一词完全脱离该专业语境，导致读者无法推断领域背景；缺乏对隐含参与者（如采购方、生产部门）和目的（备料/排产）的语境提示。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义：'no further pieces' 指代上下文中的具体物品（非字面棋子），译为‘更多的棋子’虽直译但未造成歧义，且‘我会检查一下，看看我们什么时候会有更多的’完整对应‘I will check to see when we are expecting more’，时态、情态和逻辑关系均一致。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构与功能意图（通报现状+承诺跟进），但‘似乎’略带主观推测语气，而源文‘appears’更中性客观；‘会有更多的棋子’稍显口语化重复，可优化为‘何时能收到新货/新批次’等更贴合业务语境的表达，故扣1分。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘pieces’在此语境中极可能指工业零件、产品组件或物流货件，而非字面‘棋子’；中文直译‘棋子’易引发文化错觉（如围棋/国际象棋），缺乏领域适配性，未根据常见技术/供应链语境映射为‘零部件’‘货件’或‘批次’等更自然的中文术语。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未锚定真实语境——源文明显出自供应链、制造或项目管理场景（‘pieces’指待交付部件），但‘棋子’一词完全脱离该专业语境，导致读者无法推断领域背景；缺乏对隐含参与者（如采购方、生产部门）和目的（备料/排产）的语境提示。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013748,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1357",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "eefce871189471e040637838fa6380fc347108b9a3d157a6f803c678ec59efef"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e77ee56d5d6ce3fb020dfe9dae2208b505630038bde807c347dbf7658d07917d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:10.388+00:00",
+  "response_received_utc": "2026-11-27T21:49:13.191+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:10.388+00:00",
+  "latency_seconds": 2.803,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:10.388+00:00",
+    "received_utc": "2026-11-27T21:49:13.191+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.803,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c103ae1c-1fda-48ab-b90a-dfb37c6be98c",
+   "object": "chat.completion",
+   "created": 1795816150,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文中的占位符#NAME#在译文中完全遗漏，属于信息丢失；'打电话跟staff说明'译为'called your staff and told them'基本准确，但'说明'（explain/clarify）弱化为'told'，且'your'对应'你们的'尚可，整体语义有缺损。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'staff'保留恰当，但#NAME#未处理、'说明'的释义强度不足，译文传达了主要动作但遗漏了关键指代成分，语法结构无歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合英语口语表达习惯，'called your staff and told them'自然地道，无明显文化适配问题，但'说明'的正式解释意味在口语化译文中有所流失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常沟通语境，但#NAME#作为需保留或替换的占位成分被直接丢弃，导致读者无法获知'我'与'#NAME#'的关系，背景信息不完整。\"}, \"overall_score\": 3.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 539,
+    "completion_tokens": 276,
+    "total_tokens": 815,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文中的占位符#NAME#在译文中完全遗漏，属于信息丢失；'打电话跟staff说明'译为'called your staff and told them'基本准确，但'说明'（explain/clarify）弱化为'told'，且'your'对应'你们的'尚可，整体语义有缺损。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'staff'保留恰当，但#NAME#未处理、'说明'的释义强度不足，译文传达了主要动作但遗漏了关键指代成分，语法结构无歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合英语口语表达习惯，'called your staff and told them'自然地道，无明显文化适配问题，但'说明'的正式解释意味在口语化译文中有所流失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常沟通语境，但#NAME#作为需保留或替换的占位成分被直接丢弃，导致读者无法获知'我'与'#NAME#'的关系，背景信息不完整。\"}, \"overall_score\": 3.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文中的占位符#NAME#在译文中完全遗漏，属于信息丢失；'打电话跟staff说明'译为'called your staff and told them'基本准确，但'说明'（explain/clarify）弱化为'told'，且'your'对应'你们的'尚可，整体语义有缺损。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'staff'保留恰当，但#NAME#未处理、'说明'的释义强度不足，译文传达了主要动作但遗漏了关键指代成分，语法结构无歧义。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合英语口语表达习惯，'called your staff and told them'自然地道，无明显文化适配问题，但'说明'的正式解释意味在口语化译文中有所流失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配日常沟通语境，但#NAME#作为需保留或替换的占位成分被直接丢弃，导致读者无法获知'我'与'#NAME#'的关系，背景信息不完整。\"}, \"overall_score\": 3.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00126668,
+ "api_key_env_var": "LLM_API_KEY"
+}

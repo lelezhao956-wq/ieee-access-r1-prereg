@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0716",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7794a21d7aef40d945464afc776e206b85ea8460c3b697dbf241216827996e02"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7335af59c6662bc79400016aed0fcbf8db186da5130ec2434ac769ba92cb4d1e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:06.381+00:00",
+  "response_received_utc": "2026-11-27T22:34:08.033+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:06.381+00:00",
+  "latency_seconds": 1.653,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:06.381+00:00",
+    "received_utc": "2026-11-27T22:34:08.033+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.653,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "280f28db-2da1-428c-8c97-bd88d35057e1",
+   "object": "chat.completion",
+   "created": 1795818846,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要信息，包括可选服务、额外费用、联邦快递全球快递和次日国际快递，但源文中的'global express'作为服务名称可能被译为'全球快递'，而'express'更强调'快捷'，此处略有语义损失；整体语义归因良好。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"该维度未在评估要求中明确列出，但根据整体任务，译文直接回应了源文信息，无路由问题。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将'FEDEX global express'译为'联邦快递全球快递'，符合中文对国际快递服务的常见表达，但'global express'作为品牌服务名称，直译可能不如保留英文或使用'全球特快'更贴切，文化映射基本恰当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配商务物流语境，术语'额外付费'、'次日国际快递'使用恰当，但'由联邦快递全球快递进行'稍显冗余，可更简洁，整体语境锚定良好。\"\n  },\n  \"overall_score\": 4.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 302,
+    "total_tokens": 853,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 167
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要信息，包括可选服务、额外费用、联邦快递全球快递和次日国际快递，但源文中的'global express'作为服务名称可能被译为'全球快递'，而'express'更强调'快捷'，此处略有语义损失；整体语义归因良好。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"该维度未在评估要求中明确列出，但根据整体任务，译文直接回应了源文信息，无路由问题。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将'FEDEX global express'译为'联邦快递全球快递'，符合中文对国际快递服务的常见表达，但'global express'作为品牌服务名称，直译可能不如保留英文或使用'全球特快'更贴切，文化映射基本恰当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配商务物流语境，术语'额外付费'、'次日国际快递'使用恰当，但'由联邦快递全球快递进行'稍显冗余，可更简洁，整体语境锚定良好。\"\n  },\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文准确传达了源文的主要信息，包括可选服务、额外费用、联邦快递全球快递和次日国际快递，但源文中的'global express'作为服务名称可能被译为'全球快递'，而'express'更强调'快捷'，此处略有语义损失；整体语义归因良好。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"该维度未在评估要求中明确列出，但根据整体任务，译文直接回应了源文信息，无路由问题。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将'FEDEX global express'译为'联邦快递全球快递'，符合中文对国际快递服务的常见表达，但'global express'作为品牌服务名称，直译可能不如保留英文或使用'全球特快'更贴切，文化映射基本恰当。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配商务物流语境，术语'额外付费'、'次日国际快递'使用恰当，但'由联邦快递全球快递进行'稍显冗余，可更简洁，整体语境锚定良好。\"\n  },\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138268,
+ "api_key_env_var": "LLM_API_KEY"
+}

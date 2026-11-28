@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0386",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "705baa94015b39d07ca7e359d6999b13d0e997dc377a27541b0f80a926e034d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "52bab993270aee69ded6c41be56e9a30844785136aa0511cbd255ed4ff6d0609",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:11.338+00:00",
+  "response_received_utc": "2026-11-27T22:03:23.007+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:11.338+00:00",
+  "latency_seconds": 11.669,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:11.338+00:00",
+    "received_utc": "2026-11-27T22:03:23.007+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.669,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'using the app'被错误归因于'订单地址'（译为'使用应用程序的订单地址'），实则应修饰'call'，即‘通过App打电话’；'once he is near to the address place on the order'结构混乱，'address place'属冗余直译，'on the order'误译为‘订单地址’而非‘订单所填地址’；整句因果逻辑（why）与指令动作（call）的关联被弱化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'riders'译为‘骑手’恰当，但'using the app'未正确路由至动词'call'，导致语法主干断裂；译文将状语从句误作定语修饰'地址'，违背源文动作时序逻辑；段落结构未体现‘原因→指令’的清晰提示关系，整体指令性削弱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘骑手’符合中文本地生活服务平台通用称谓，文化适配合理；但‘请打电话给他’在中文O2O语境中略显生硬，实际场景多用‘请拨打电话联系骑手’或‘请及时电话联系’以强化服务指令感，现有译法未充分调用目标文化中的服务话术规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台专业语境：'address place on the order'应译为‘订单预留地址’或‘订单收货地址’，而非字面‘订单地址’；‘please call the rider once he is near’是典型履约提醒，中文需体现时效性与主动性（如‘骑手即将到达时，请立即致电’），现有译文缺乏领域语境敏感性与用户操作引导力。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816992,
+   "id": "chatcmpl-a9eb1713-17c6-9a74-834c-ff967aa488fb",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 444,
+    "prompt_tokens": 714,
+    "total_tokens": 1158
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'using the app'被错误归因于'订单地址'（译为'使用应用程序的订单地址'），实则应修饰'call'，即‘通过App打电话’；'once he is near to the address place on the order'结构混乱，'address place'属冗余直译，'on the order'误译为‘订单地址’而非‘订单所填地址’；整句因果逻辑（why）与指令动作（call）的关联被弱化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'riders'译为‘骑手’恰当，但'using the app'未正确路由至动词'call'，导致语法主干断裂；译文将状语从句误作定语修饰'地址'，违背源文动作时序逻辑；段落结构未体现‘原因→指令’的清晰提示关系，整体指令性削弱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘骑手’符合中文本地生活服务平台通用称谓，文化适配合理；但‘请打电话给他’在中文O2O语境中略显生硬，实际场景多用‘请拨打电话联系骑手’或‘请及时电话联系’以强化服务指令感，现有译法未充分调用目标文化中的服务话术规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台专业语境：'address place on the order'应译为‘订单预留地址’或‘订单收货地址’，而非字面‘订单地址’；‘please call the rider once he is near’是典型履约提醒，中文需体现时效性与主动性（如‘骑手即将到达时，请立即致电’），现有译文缺乏领域语境敏感性与用户操作引导力。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'using the app'被错误归因于'订单地址'（译为'使用应用程序的订单地址'），实则应修饰'call'，即‘通过App打电话’；'once he is near to the address place on the order'结构混乱，'address place'属冗余直译，'on the order'误译为‘订单地址’而非‘订单所填地址’；整句因果逻辑（why）与指令动作（call）的关联被弱化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'riders'译为‘骑手’恰当，但'using the app'未正确路由至动词'call'，导致语法主干断裂；译文将状语从句误作定语修饰'地址'，违背源文动作时序逻辑；段落结构未体现‘原因→指令’的清晰提示关系，整体指令性削弱。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘骑手’符合中文本地生活服务平台通用称谓，文化适配合理；但‘请打电话给他’在中文O2O语境中略显生硬，实际场景多用‘请拨打电话联系骑手’或‘请及时电话联系’以强化服务指令感，现有译法未充分调用目标文化中的服务话术规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台专业语境：'address place on the order'应译为‘订单预留地址’或‘订单收货地址’，而非字面‘订单地址’；‘please call the rider once he is near’是典型履约提醒，中文需体现时效性与主动性（如‘骑手即将到达时，请立即致电’），现有译文缺乏领域语境敏感性与用户操作引导力。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014592,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

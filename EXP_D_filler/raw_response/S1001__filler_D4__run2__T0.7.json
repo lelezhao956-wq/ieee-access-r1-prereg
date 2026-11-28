@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1001",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7264cf3804aa11452a34e5815711e0d684372687b05cde270314b796483cb3d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0b42d62949102cfd13c3bd3cb1d6eae026700091fda15c4ae37a2daf29e711cf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:52.550+00:00",
+  "response_received_utc": "2026-11-27T22:47:54.339+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:52.550+00:00",
+  "latency_seconds": 1.789,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:52.550+00:00",
+    "received_utc": "2026-11-27T22:47:54.339+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.789,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9ee07129-7851-4294-9e9d-c8dce6a9182b",
+   "object": "chat.completion",
+   "created": 1795819672,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'冲榜热搜'误译为'improve the search'（应为climb the hot search list），'盘踞热搜榜单'误译为'takes the top spot'（应为dominate/occupy the list），'集体撤离'误译为'瞰 collectively'（完全错误），'人为加热'译法生硬，且漏译'迅速'等修饰成分。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'孤峰状'译'Solid Peak'可接受，'锯齿状'误拼为'Jawtooth'（应为Sawtooth），'断崖状'译'Cliff'可接受但缺乏一致性；'冲榜'、'盘踞'等核心动词误译，导致源文含义严重失真。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'热搜'（hot search list）是中国社交媒体特有概念，译文用'search list'未能充分传达文化内涵，但基本可理解；'冲榜'等网络用语的文化色彩在译文中丢失，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"整体通读后，译文未能准确传达源文关于热搜三种操纵模式的描述，多处关键信息错误或丢失，仅部分结构对应，整体连贯性和准确性较差。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 335,
+    "total_tokens": 1083,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 748
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'冲榜热搜'误译为'improve the search'（应为climb the hot search list），'盘踞热搜榜单'误译为'takes the top spot'（应为dominate/occupy the list），'集体撤离'误译为'瞰 collectively'（完全错误），'人为加热'译法生硬，且漏译'迅速'等修饰成分。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'孤峰状'译'Solid Peak'可接受，'锯齿状'误拼为'Jawtooth'（应为Sawtooth），'断崖状'译'Cliff'可接受但缺乏一致性；'冲榜'、'盘踞'等核心动词误译，导致源文含义严重失真。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'热搜'（hot search list）是中国社交媒体特有概念，译文用'search list'未能充分传达文化内涵，但基本可理解；'冲榜'等网络用语的文化色彩在译文中丢失，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"整体通读后，译文未能准确传达源文关于热搜三种操纵模式的描述，多处关键信息错误或丢失，仅部分结构对应，整体连贯性和准确性较差。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错误：'冲榜热搜'误译为'improve the search'（应为climb the hot search list），'盘踞热搜榜单'误译为'takes the top spot'（应为dominate/occupy the list），'集体撤离'误译为'瞰 collectively'（完全错误），'人为加热'译法生硬，且漏译'迅速'等修饰成分。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当：'孤峰状'译'Solid Peak'可接受，'锯齿状'误拼为'Jawtooth'（应为Sawtooth），'断崖状'译'Cliff'可接受但缺乏一致性；'冲榜'、'盘踞'等核心动词误译，导致源文含义严重失真。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'热搜'（hot search list）是中国社交媒体特有概念，译文用'search list'未能充分传达文化内涵，但基本可理解；'冲榜'等网络用语的文化色彩在译文中丢失，跨文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"整体通读后，译文未能准确传达源文关于热搜三种操纵模式的描述，多处关键信息错误或丢失，仅部分结构对应，整体连贯性和准确性较差。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002088,
+ "api_key_env_var": "LLM_API_KEY"
+}

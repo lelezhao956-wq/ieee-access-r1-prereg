@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1469",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "90d1c8554ceafadb183df55e62a742600f09e2420fb67fd0f55b7f04ab7261a7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c55fb18e4c7a71cdd1fcd1a12048474f301278c2c1ac2d9d0915d7c6cee55421",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:51.086+00:00",
+  "response_received_utc": "2026-11-27T21:37:54.295+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:51.086+00:00",
+  "latency_seconds": 3.209,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:51.086+00:00",
+    "received_utc": "2026-11-27T21:37:54.295+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.209,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "09cc1e18-41c3-4f88-9cd0-093697392e62",
+   "object": "chat.completion",
+   "created": 1795815471,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation omits 'currently' (目前), mistranslates '政务委员' as 'minister without portfolio' (should be 'political commissar' or 'minister without portfolio' is acceptable but contextually odd), renders '流亡' as 'was exiling' (incorrect aspect), and '民主人权活动人士' as 'activities about democracy and human rights' (loss of agent), with grammatical issues causing ambiguity.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms like '台湾政府代表' are translated but with inappropriate 'Government of Taiwan' (should be 'Taiwan government' or 'Taiwan authorities'), '政务委员' is questionable, and the overall meaning is distorted by errors in tense, aspect, and word choice.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation fails to account for the political sensitivity of '台湾政府' (often rendered as 'Taiwan authorities' in English to avoid implying sovereignty) and '流亡' (exile) is awkwardly expressed as 'was exiling', not conforming to target cultural norms.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the professional context: '政务委员' is better as 'minister without portfolio' but the phrase 'representative and the minister without portfolio of the Government of Taiwan' is clunky; 'engaged in activities about democracy and human rights' is vague and non-idiomatic; 'was exiling' is grammatically incorrect for the context.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 776,
+    "completion_tokens": 363,
+    "total_tokens": 1139,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 776
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation omits 'currently' (目前), mistranslates '政务委员' as 'minister without portfolio' (should be 'political commissar' or 'minister without portfolio' is acceptable but contextually odd), renders '流亡' as 'was exiling' (incorrect aspect), and '民主人权活动人士' as 'activities about democracy and human rights' (loss of agent), with grammatical issues causing ambiguity.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms like '台湾政府代表' are translated but with inappropriate 'Government of Taiwan' (should be 'Taiwan government' or 'Taiwan authorities'), '政务委员' is questionable, and the overall meaning is distorted by errors in tense, aspect, and word choice.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation fails to account for the political sensitivity of '台湾政府' (often rendered as 'Taiwan authorities' in English to avoid implying sovereignty) and '流亡' (exile) is awkwardly expressed as 'was exiling', not conforming to target cultural norms.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the professional context: '政务委员' is better as 'minister without portfolio' but the phrase 'representative and the minister without portfolio of the Government of Taiwan' is clunky; 'engaged in activities about democracy and human rights' is vague and non-idiomatic; 'was exiling' is grammatically incorrect for the context.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation omits 'currently' (目前), mistranslates '政务委员' as 'minister without portfolio' (should be 'political commissar' or 'minister without portfolio' is acceptable but contextually odd), renders '流亡' as 'was exiling' (incorrect aspect), and '民主人权活动人士' as 'activities about democracy and human rights' (loss of agent), with grammatical issues causing ambiguity.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms like '台湾政府代表' are translated but with inappropriate 'Government of Taiwan' (should be 'Taiwan government' or 'Taiwan authorities'), '政务委员' is questionable, and the overall meaning is distorted by errors in tense, aspect, and word choice.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation fails to account for the political sensitivity of '台湾政府' (often rendered as 'Taiwan authorities' in English to avoid implying sovereignty) and '流亡' (exile) is awkwardly expressed as 'was exiling', not conforming to target cultural norms.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the professional context: '政务委员' is better as 'minister without portfolio' but the phrase 'representative and the minister without portfolio of the Government of Taiwan' is clunky; 'engaged in activities about democracy and human rights' is vague and non-idiomatic; 'was exiling' is grammatically incorrect for the context.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002228,
+ "api_key_env_var": "LLM_API_KEY"
+}

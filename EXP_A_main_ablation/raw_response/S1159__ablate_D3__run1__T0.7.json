@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1159",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7a55386aab4ba8fe8343833f8d17a698706f56cb9818f474658526d7437d3a2b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9baa9906f8478af696efb62981878e0c0fc27a5ece682cbbd916fd613b4a7dd6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:06:20.197+00:00",
+  "response_received_utc": "2026-11-27T23:06:22.435+00:00",
+  "first_request_sent_utc": "2026-11-27T23:06:20.197+00:00",
+  "latency_seconds": 2.238,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:06:20.197+00:00",
+    "received_utc": "2026-11-27T23:06:22.435+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.238,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a43bde95-9e0e-4aed-a87a-4262542dc2e8",
+   "object": "chat.completion",
+   "created": 1795820780,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本保留了关键词汇，但存在严重语法错误和语义歧义，如“Bologna won the award”结构错误导致语义模糊，且“新阅读基础目录”误译为“new reading basic catalogue”丢失文化专有名词含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“黑书”直译为“black book”可能引发歧义，且整体句子结构破碎，未能按英语习惯重组信息，影响准确性传达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"博洛尼亚获奖、新阅读基础目录等文化背景信息处理生硬，缺乏目标文化读者所需的解释或本地化调整，导致理解困难。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配英语图书出版领域的专业表达习惯，如“正版”译为“Genuine Edition”不自然，整体不符合目标语言在出版领域的语境要求。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 266,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 470
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本保留了关键词汇，但存在严重语法错误和语义歧义，如“Bologna won the award”结构错误导致语义模糊，且“新阅读基础目录”误译为“new reading basic catalogue”丢失文化专有名词含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“黑书”直译为“black book”可能引发歧义，且整体句子结构破碎，未能按英语习惯重组信息，影响准确性传达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"博洛尼亚获奖、新阅读基础目录等文化背景信息处理生硬，缺乏目标文化读者所需的解释或本地化调整，导致理解困难。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配英语图书出版领域的专业表达习惯，如“正版”译为“Genuine Edition”不自然，整体不符合目标语言在出版领域的语境要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本保留了关键词汇，但存在严重语法错误和语义歧义，如“Bologna won the award”结构错误导致语义模糊，且“新阅读基础目录”误译为“new reading basic catalogue”丢失文化专有名词含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“黑书”直译为“black book”可能引发歧义，且整体句子结构破碎，未能按英语习惯重组信息，影响准确性传达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"博洛尼亚获奖、新阅读基础目录等文化背景信息处理生硬，缺乏目标文化读者所需的解释或本地化调整，导致理解困难。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配英语图书出版领域的专业表达习惯，如“正版”译为“Genuine Edition”不自然，整体不符合目标语言在出版领域的语境要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00153656,
+ "api_key_env_var": "LLM_API_KEY"
+}

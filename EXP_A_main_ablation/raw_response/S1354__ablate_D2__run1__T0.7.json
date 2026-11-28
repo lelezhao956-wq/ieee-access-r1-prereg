@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1354",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67285088034bdd396ad152f8a897cfa7e383f42b0648a4a096940bcb00beb6fe"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "312aa147384f89832bb030f44c1b977b83cb1397309b543bcb524cf12e80d8cd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:45.560+00:00",
+  "response_received_utc": "2026-11-27T22:01:48.639+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:45.560+00:00",
+  "latency_seconds": 3.079,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:45.560+00:00",
+    "received_utc": "2026-11-27T22:01:48.639+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.079,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bc113992-8da3-4ff0-b8d9-cbae21f6c553",
+   "object": "chat.completion",
+   "created": 1795816905,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要意思，但存在语义偏差：'不应该在公共场合说出来'的主语不明确，'忘恩负义不知好歹'仅译为'ungrateful'丢失'不知好歹'，'怎么好意思'误译为'how can you be so embarrassed'（应为'how do you have the nerve'），且'girls stand up'结构造成语义歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未明确适配特定任务背景或专业领域，但作为一般性社会评论翻译基本可读，术语处理无大问题，风格与源文的直接呼吁语气部分吻合。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'忘恩负义不知好歹'是中文文化习语，译文仅用'ungrateful'部分传达，未体现'不知好歹'的责备语气；'怎么好意思'的羞耻文化内涵被误译为'embarrassed'，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在目标文化的社会评论语境中基本可理解，但'girls stand up'和'how can you be so embarrassed'的表达不够地道，可能造成读者困惑，背景信息补充不足。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 671,
+    "completion_tokens": 329,
+    "total_tokens": 1000,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 159
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要意思，但存在语义偏差：'不应该在公共场合说出来'的主语不明确，'忘恩负义不知好歹'仅译为'ungrateful'丢失'不知好歹'，'怎么好意思'误译为'how can you be so embarrassed'（应为'how do you have the nerve'），且'girls stand up'结构造成语义歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未明确适配特定任务背景或专业领域，但作为一般性社会评论翻译基本可读，术语处理无大问题，风格与源文的直接呼吁语气部分吻合。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'忘恩负义不知好歹'是中文文化习语，译文仅用'ungrateful'部分传达，未体现'不知好歹'的责备语气；'怎么好意思'的羞耻文化内涵被误译为'embarrassed'，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在目标文化的社会评论语境中基本可理解，但'girls stand up'和'how can you be so embarrassed'的表达不够地道，可能造成读者困惑，背景信息补充不足。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要意思，但存在语义偏差：'不应该在公共场合说出来'的主语不明确，'忘恩负义不知好歹'仅译为'ungrateful'丢失'不知好歹'，'怎么好意思'误译为'how can you be so embarrassed'（应为'how do you have the nerve'），且'girls stand up'结构造成语义歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文未明确适配特定任务背景或专业领域，但作为一般性社会评论翻译基本可读，术语处理无大问题，风格与源文的直接呼吁语气部分吻合。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'忘恩负义不知好歹'是中文文化习语，译文仅用'ungrateful'部分传达，未体现'不知好歹'的责备语气；'怎么好意思'的羞耻文化内涵被误译为'embarrassed'，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在目标文化的社会评论语境中基本可理解，但'girls stand up'和'how can you be so embarrassed'的表达不够地道，可能造成读者困惑，背景信息补充不足。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00148524,
+ "api_key_env_var": "LLM_API_KEY"
+}

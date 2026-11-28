@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1524",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "66377c7841cbec0c8bfa9d6283d4e00f5911daa41e7bcf0a2d90c5e0fac40a97"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "51376d77ed18ea7023e2510478a087363bf194b53a49a86832864fc3217798af",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:05.146+00:00",
+  "response_received_utc": "2026-11-27T22:37:07.369+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:05.146+00:00",
+  "latency_seconds": 2.224,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:05.146+00:00",
+    "received_utc": "2026-11-27T22:37:07.369+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.224,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c9935165-4d79-4471-8951-0d7d3296f6d3",
+   "object": "chat.completion",
+   "created": 1795819025,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义歧义：'they started vaccinating the Pfizer COVID-19 vaccine' 语法上造成疫苗被接种的歧义，且'for the country'冗余，'children of 5 years old to 11 years old'表达不自然。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'辉瑞新冠疫苗'译为'Pfizer COVID-19 vaccine'恰当，'塞卫生部'译为'Ministry of Health of Cyprus'准确，但'接种'译为'vaccinating'造成搭配错误，整体准确性尚可但语法结构有缺陷。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将'塞'明确为'Cyprus'，符合目标文化认知，无文化习语冲突，表达基本符合英语规范，但'for the country'稍显冗余。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配新闻背景，专业术语'Pfizer COVID-19 vaccine'准确，但'vaccinating the vaccine'搭配不当，影响专业语境下的表达质量。\"},\n  \"overall_score\": 3.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 282,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 163
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义歧义：'they started vaccinating the Pfizer COVID-19 vaccine' 语法上造成疫苗被接种的歧义，且'for the country'冗余，'children of 5 years old to 11 years old'表达不自然。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'辉瑞新冠疫苗'译为'Pfizer COVID-19 vaccine'恰当，'塞卫生部'译为'Ministry of Health of Cyprus'准确，但'接种'译为'vaccinating'造成搭配错误，整体准确性尚可但语法结构有缺陷。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将'塞'明确为'Cyprus'，符合目标文化认知，无文化习语冲突，表达基本符合英语规范，但'for the country'稍显冗余。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配新闻背景，专业术语'Pfizer COVID-19 vaccine'准确，但'vaccinating the vaccine'搭配不当，影响专业语境下的表达质量。\"},\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但存在语义歧义：'they started vaccinating the Pfizer COVID-19 vaccine' 语法上造成疫苗被接种的歧义，且'for the country'冗余，'children of 5 years old to 11 years old'表达不自然。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'辉瑞新冠疫苗'译为'Pfizer COVID-19 vaccine'恰当，'塞卫生部'译为'Ministry of Health of Cyprus'准确，但'接种'译为'vaccinating'造成搭配错误，整体准确性尚可但语法结构有缺陷。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将'塞'明确为'Cyprus'，符合目标文化认知，无文化习语冲突，表达基本符合英语规范，但'for the country'稍显冗余。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配新闻背景，专业术语'Pfizer COVID-19 vaccine'准确，但'vaccinating the vaccine'搭配不当，影响专业语境下的表达质量。\"},\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130124,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0147",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8095636bed1f04bf45027e6b3ef920cd9d3b7eee83c3c0394bb62640e071fbd5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c4b61da106799c97f7353580121d2663ea25e682752094f9c225c8f277e88633",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:44.250+00:00",
+  "response_received_utc": "2026-11-27T21:43:53.906+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:44.250+00:00",
+  "latency_seconds": 9.656,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:44.250+00:00",
+    "received_utc": "2026-11-27T21:43:53.906+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.656,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'take credit for' 错误译为‘为……负责’，实为‘窃取/冒领功劳’，语义完全颠倒；‘very weirdly’生硬直译为‘非常奇怪地’，未传达说话人讽刺、困惑或不适的语用色彩；核心语义归因关系（他人不当主张功劳）严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'take credit for' 译为‘负责’属致命误译；语法上‘特别是有一个人’结构松散，未体现源文 'One person in particular has...' 的强调与完成态时序；整体未按步骤分阶段处理，导致准确性与结构清晰度双重失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘take credit for’在中文常对应‘抢功’‘揽功’或‘把功劳算在自己头上’，直译‘负责’既无文化对应也违背中文语用习惯；虽未使用方言或习语，但未做必要文化适配以传递英语中常见的反讽性指责语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配日常口语语境中隐含的抱怨、不满情绪，缺乏中文网络/社交语境下表达类似指控时常用的轻蔑语气（如‘居然’‘还敢’‘硬是’等）；风格平淡，未能还原源文第一人称叙事中的主观情感锚点。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815825,
+   "id": "chatcmpl-935f017b-4119-94a4-9f89-82f792aef763",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 709,
+    "total_tokens": 1077
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'take credit for' 错误译为‘为……负责’，实为‘窃取/冒领功劳’，语义完全颠倒；‘very weirdly’生硬直译为‘非常奇怪地’，未传达说话人讽刺、困惑或不适的语用色彩；核心语义归因关系（他人不当主张功劳）严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'take credit for' 译为‘负责’属致命误译；语法上‘特别是有一个人’结构松散，未体现源文 'One person in particular has...' 的强调与完成态时序；整体未按步骤分阶段处理，导致准确性与结构清晰度双重失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘take credit for’在中文常对应‘抢功’‘揽功’或‘把功劳算在自己头上’，直译‘负责’既无文化对应也违背中文语用习惯；虽未使用方言或习语，但未做必要文化适配以传递英语中常见的反讽性指责语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配日常口语语境中隐含的抱怨、不满情绪，缺乏中文网络/社交语境下表达类似指控时常用的轻蔑语气（如‘居然’‘还敢’‘硬是’等）；风格平淡，未能还原源文第一人称叙事中的主观情感锚点。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'take credit for' 错误译为‘为……负责’，实为‘窃取/冒领功劳’，语义完全颠倒；‘very weirdly’生硬直译为‘非常奇怪地’，未传达说话人讽刺、困惑或不适的语用色彩；核心语义归因关系（他人不当主张功劳）严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'take credit for' 译为‘负责’属致命误译；语法上‘特别是有一个人’结构松散，未体现源文 'One person in particular has...' 的强调与完成态时序；整体未按步骤分阶段处理，导致准确性与结构清晰度双重失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘take credit for’在中文常对应‘抢功’‘揽功’或‘把功劳算在自己头上’，直译‘负责’既无文化对应也违背中文语用习惯；虽未使用方言或习语，但未做必要文化适配以传递英语中常见的反讽性指责语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配日常口语语境中隐含的抱怨、不满情绪，缺乏中文网络/社交语境下表达类似指控时常用的轻蔑语气（如‘居然’‘还敢’‘硬是’等）；风格平淡，未能还原源文第一人称叙事中的主观情感锚点。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013032,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

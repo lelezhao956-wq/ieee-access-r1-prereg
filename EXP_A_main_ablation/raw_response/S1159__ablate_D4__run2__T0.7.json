@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1159",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caa2559dc890a689aa9c731dbf6c005ee4f54d9b8889c6b7cd3fd0e3cacb22cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "057f77d61b9f60895bac75b86fc9c11125968304d2a8db37d04d181c4d1e097f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:06:20.583+00:00",
+  "response_received_utc": "2026-11-27T23:06:22.194+00:00",
+  "first_request_sent_utc": "2026-11-27T23:06:20.583+00:00",
+  "latency_seconds": 1.612,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:06:20.583+00:00",
+    "received_utc": "2026-11-27T23:06:22.194+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.612,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f641382f-a94a-468f-8d01-749b0df7b67c",
+   "object": "chat.completion",
+   "created": 1795820780,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如将'一本关于颜色的黑书'译为'A black book about color'造成歧义（可能被理解为书是黑色的），'博洛尼亚获奖'误译为'Bologna won the award'（语义颠倒），'接力出版社正版'译为'Relay Publishing House Genuine Edition'生硬且不准确，整体语义传达较差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'博洛尼亚获奖'、'入选新阅读基础目录'、'正版'等翻译不准确或生硬，语法结构如'Bologna won the award'造成语义颠倒，译文未能准确传达源文含义，错误类型包括误译、语义丢失和结构混乱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对文化特定表达如'博洛尼亚获奖'（应指博洛尼亚童书展获奖）、'新阅读基础目录'（可能指新阅读研究所基础阅读书目）进行恰当调整，直译导致目标读者难以理解，跨文化适应不足。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 290,
+    "total_tokens": 884,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 338
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如将'一本关于颜色的黑书'译为'A black book about color'造成歧义（可能被理解为书是黑色的），'博洛尼亚获奖'误译为'Bologna won the award'（语义颠倒），'接力出版社正版'译为'Relay Publishing House Genuine Edition'生硬且不准确，整体语义传达较差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'博洛尼亚获奖'、'入选新阅读基础目录'、'正版'等翻译不准确或生硬，语法结构如'Bologna won the award'造成语义颠倒，译文未能准确传达源文含义，错误类型包括误译、语义丢失和结构混乱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对文化特定表达如'博洛尼亚获奖'（应指博洛尼亚童书展获奖）、'新阅读基础目录'（可能指新阅读研究所基础阅读书目）进行恰当调整，直译导致目标读者难以理解，跨文化适应不足。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如将'一本关于颜色的黑书'译为'A black book about color'造成歧义（可能被理解为书是黑色的），'博洛尼亚获奖'误译为'Bologna won the award'（语义颠倒），'接力出版社正版'译为'Relay Publishing House Genuine Edition'生硬且不准确，整体语义传达较差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如'博洛尼亚获奖'、'入选新阅读基础目录'、'正版'等翻译不准确或生硬，语法结构如'Bologna won the award'造成语义颠倒，译文未能准确传达源文含义，错误类型包括误译、语义丢失和结构混乱。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未对文化特定表达如'博洛尼亚获奖'（应指博洛尼亚童书展获奖）、'新阅读基础目录'（可能指新阅读研究所基础阅读书目）进行恰当调整，直译导致目标读者难以理解，跨文化适应不足。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00150312,
+ "api_key_env_var": "LLM_API_KEY"
+}

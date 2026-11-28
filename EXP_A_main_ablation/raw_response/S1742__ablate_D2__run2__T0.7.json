@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1742",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f75bb8d528bbf894bf52c1e511359762fa75bb410dfd43fdb75f26bb9310e558"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1b4a1e50e515c4e543d8cfc12b4c14a0ac03106e9ffd249a06f796e76cd1acd1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:03.933+00:00",
+  "response_received_utc": "2026-11-27T22:25:05.657+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:03.933+00:00",
+  "latency_seconds": 1.725,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:03.933+00:00",
+    "received_utc": "2026-11-27T22:25:05.657+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.725,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5255e872-0904-4717-8302-6f7d785fa8cf",
+   "object": "chat.completion",
+   "created": 1795818304,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“全美学自联（IFCSS）和明尼苏达中国民主基金会（MCDF）从事人道主义救助32年的历史”误译为“humanitarian aid between the IFCSS and the MCDF”，丢失了“全美学自联”的全称（All-American Chinese Students and Scholars Federation），且“从事”被扭曲为“between”，改变了原文两个组织各自从事人道主义救助的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"该维度未在提示中明确定义，但从语义归因要求看，译文未能准确传达“从事人道主义救助32年”这一核心信息，且“between”造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“陶业按”处理为“Taoye Press”虽可理解但不够规范，且未对“全美学自联”这一特定组织名称进行完整文化映射，不过基本保留了机构缩写。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业语境上存在缺陷，未能准确呈现两个组织各自32年的人道主义救助历史，且“between”误导读者以为救助发生在两组织之间，不符合原文背景。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 596,
+    "completion_tokens": 303,
+    "total_tokens": 899,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 468
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“全美学自联（IFCSS）和明尼苏达中国民主基金会（MCDF）从事人道主义救助32年的历史”误译为“humanitarian aid between the IFCSS and the MCDF”，丢失了“全美学自联”的全称（All-American Chinese Students and Scholars Federation），且“从事”被扭曲为“between”，改变了原文两个组织各自从事人道主义救助的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"该维度未在提示中明确定义，但从语义归因要求看，译文未能准确传达“从事人道主义救助32年”这一核心信息，且“between”造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“陶业按”处理为“Taoye Press”虽可理解但不够规范，且未对“全美学自联”这一特定组织名称进行完整文化映射，不过基本保留了机构缩写。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业语境上存在缺陷，未能准确呈现两个组织各自32年的人道主义救助历史，且“between”误导读者以为救助发生在两组织之间，不符合原文背景。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“全美学自联（IFCSS）和明尼苏达中国民主基金会（MCDF）从事人道主义救助32年的历史”误译为“humanitarian aid between the IFCSS and the MCDF”，丢失了“全美学自联”的全称（All-American Chinese Students and Scholars Federation），且“从事”被扭曲为“between”，改变了原文两个组织各自从事人道主义救助的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"该维度未在提示中明确定义，但从语义归因要求看，译文未能准确传达“从事人道主义救助32年”这一核心信息，且“between”造成语义歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文将“陶业按”处理为“Taoye Press”虽可理解但不够规范，且未对“全美学自联”这一特定组织名称进行完整文化映射，不过基本保留了机构缩写。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在专业语境上存在缺陷，未能准确呈现两个组织各自32年的人道主义救助历史，且“between”误导读者以为救助发生在两组织之间，不符合原文背景。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168256,
+ "api_key_env_var": "LLM_API_KEY"
+}

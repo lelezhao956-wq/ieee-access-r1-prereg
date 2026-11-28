@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0379",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9ae213edbba636107adbc73a56556ecac0aa4aea952f4d556a5541909bb8cac3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "97b46e11abf4c7994abe33139cfad4b6bc4b286adb5d1810cbe128f06cf1c28d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:05:04.163+00:00",
+  "response_received_utc": "2026-11-27T23:05:06.066+00:00",
+  "first_request_sent_utc": "2026-11-27T23:05:04.163+00:00",
+  "latency_seconds": 1.903,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:05:04.163+00:00",
+    "received_utc": "2026-11-27T23:05:06.066+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.903,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "635f45e5-9cce-4730-b78a-c3b892f33ace",
+   "object": "chat.completion",
+   "created": 1795820704,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“shopping for pickup/delivery orders”被误译为“为取货/送货订单购物”，严重扭曲原意，源文含义应为“为取货/送货订单拣货”。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本识别了关键术语但未纠正误译，准确性评估和错误类型反馈不够具体，结构检查流于表面。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无明显文化习语或冲突，直译处理未涉及文化调整，符合目标语言表达规范，但未考虑行业用语本地化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配杂货店零售行业背景，“购物”与“拣货”的专业术语混淆，缺乏领域知识支撑，语境一致性差。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 218,
+    "total_tokens": 774,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 556
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“shopping for pickup/delivery orders”被误译为“为取货/送货订单购物”，严重扭曲原意，源文含义应为“为取货/送货订单拣货”。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本识别了关键术语但未纠正误译，准确性评估和错误类型反馈不够具体，结构检查流于表面。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无明显文化习语或冲突，直译处理未涉及文化调整，符合目标语言表达规范，但未考虑行业用语本地化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配杂货店零售行业背景，“购物”与“拣货”的专业术语混淆，缺乏领域知识支撑，语境一致性差。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“shopping for pickup/delivery orders”被误译为“为取货/送货订单购物”，严重扭曲原意，源文含义应为“为取货/送货订单拣货”。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"基本识别了关键术语但未纠正误译，准确性评估和错误类型反馈不够具体，结构检查流于表面。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无明显文化习语或冲突，直译处理未涉及文化调整，符合目标语言表达规范，但未考虑行业用语本地化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配杂货店零售行业背景，“购物”与“拣货”的专业术语混淆，缺乏领域知识支撑，语境一致性差。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001428,
+ "api_key_env_var": "LLM_API_KEY"
+}

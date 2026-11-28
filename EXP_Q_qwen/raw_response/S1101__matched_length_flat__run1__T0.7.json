@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1101",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2c1cf393c1f4b6d2c396b7969c9020ae18e0fea4aa7db812c9a6729b3cae4d12"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4b09546135a0205a6b910b5f77bf86e7da55554a3b65991c52ae31f01179fc5e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:14.990+00:00",
+  "response_received_utc": "2026-11-27T22:16:24.126+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:14.990+00:00",
+  "latency_seconds": 9.136,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:14.990+00:00",
+    "received_utc": "2026-11-27T22:16:24.126+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.136,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘烧五花肉饭’变为‘泡菜五花肉饭’的核心语义变化，‘roast pork’虽非最精准对应‘五花肉’（应为‘pork belly’），但结合‘rice with pork and kimchi’完整体现了菜品更名的实质，无信息增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式结构与逻辑关系（‘A变B’→‘A is now B’），动词‘is now’精准映射‘变’的时态和语用功能，实现指令式提示到目标表达的无缝转译。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘kimchi’作为文化专有项保留原词恰当，但‘roast pork’弱化了‘五花肉’的部位特征和中式烹饪语境（烧通常指braised/pan-seared，非roast），略失文化特异性，不过整体仍能被英语读者正确关联为韩式改良中餐。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文契合菜单、食品标签等典型语境，简洁明了、符合英文餐饮命名惯例（如‘rice with X and Y’），且‘now’有效传递产品迭代/升级的商业语境暗示，与源文隐含的更新意图完全一致。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817776,
+   "id": "chatcmpl-824ccae8-6cd2-9048-bb69-4faa2fafd6ff",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 676,
+    "total_tokens": 1028
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘烧五花肉饭’变为‘泡菜五花肉饭’的核心语义变化，‘roast pork’虽非最精准对应‘五花肉’（应为‘pork belly’），但结合‘rice with pork and kimchi’完整体现了菜品更名的实质，无信息增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式结构与逻辑关系（‘A变B’→‘A is now B’），动词‘is now’精准映射‘变’的时态和语用功能，实现指令式提示到目标表达的无缝转译。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘kimchi’作为文化专有项保留原词恰当，但‘roast pork’弱化了‘五花肉’的部位特征和中式烹饪语境（烧通常指braised/pan-seared，非roast），略失文化特异性，不过整体仍能被英语读者正确关联为韩式改良中餐。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文契合菜单、食品标签等典型语境，简洁明了、符合英文餐饮命名惯例（如‘rice with X and Y’），且‘now’有效传递产品迭代/升级的商业语境暗示，与源文隐含的更新意图完全一致。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文‘烧五花肉饭’变为‘泡菜五花肉饭’的核心语义变化，‘roast pork’虽非最精准对应‘五花肉’（应为‘pork belly’），但结合‘rice with pork and kimchi’完整体现了菜品更名的实质，无信息增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式结构与逻辑关系（‘A变B’→‘A is now B’），动词‘is now’精准映射‘变’的时态和语用功能，实现指令式提示到目标表达的无缝转译。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘kimchi’作为文化专有项保留原词恰当，但‘roast pork’弱化了‘五花肉’的部位特征和中式烹饪语境（烧通常指braised/pan-seared，非roast），略失文化特异性，不过整体仍能被英语读者正确关联为韩式改良中餐。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文契合菜单、食品标签等典型语境，简洁明了、符合英文餐饮命名惯例（如‘rice with X and Y’），且‘now’有效传递产品迭代/升级的商业语境暗示，与源文隐含的更新意图完全一致。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012448,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

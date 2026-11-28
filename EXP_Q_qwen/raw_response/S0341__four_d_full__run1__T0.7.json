@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0341",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "76cbf4ebd392b3567887504a028b7510dcae6922ee1c52f96d9330949805e51d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "07d0fc3a7d0098f3dd5fea94c8c89fead6379222c29b3dab75975c3195e9529d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:14.160+00:00",
+  "response_received_utc": "2026-11-27T22:21:24.591+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:14.160+00:00",
+  "latency_seconds": 10.431,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:14.160+00:00",
+    "received_utc": "2026-11-27T22:21:24.591+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.431,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（未译出Sgt. Darren Moss的身份和引述关系），人名与职务错位（Darren Moss被孤立成句，破坏引述结构），且‘Silver Basin area’误译为‘银盆地区’（生硬直译，应为‘银盆区’或‘银盆地带’，更关键的是未体现其作为地理子区域的从属关系）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘Sgt.’完全遗漏，引述动词‘said’未前置处理导致主谓错置；段落结构割裂——将说话人信息孤立为末尾残句，违背中文新闻引述规范；语法层面主语混乱，准确性与一致性均严重受损\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Crystal Mountain’译为‘水晶山’符合中文惯用音意结合译法，但‘Silver Basin’未作文化适配（美西滑雪区常用名，宜加简注或采用通用译名如‘银盆谷’）；未处理英美新闻中警衔+姓名+部门的层级式信源呈现惯例，中文读者难以识别信息权威性来源\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻语境：中文突发事件报道要求信源身份前置（如‘皮尔斯县警长办公室警长达伦·莫斯表示’），译文将职务、姓名、部门关系解构，削弱可信度与专业性；地理距离单位虽保留双制式，但‘东南约85英里’语序不符合中文空间描述习惯（应‘位于西雅图东南方向约85英里处’）\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818075,
+   "id": "chatcmpl-8292286b-a65b-9a84-9f10-f3cd0fc73d9c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 778,
+    "total_tokens": 1190
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（未译出Sgt. Darren Moss的身份和引述关系），人名与职务错位（Darren Moss被孤立成句，破坏引述结构），且‘Silver Basin area’误译为‘银盆地区’（生硬直译，应为‘银盆区’或‘银盆地带’，更关键的是未体现其作为地理子区域的从属关系）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘Sgt.’完全遗漏，引述动词‘said’未前置处理导致主谓错置；段落结构割裂——将说话人信息孤立为末尾残句，违背中文新闻引述规范；语法层面主语混乱，准确性与一致性均严重受损\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Crystal Mountain’译为‘水晶山’符合中文惯用音意结合译法，但‘Silver Basin’未作文化适配（美西滑雪区常用名，宜加简注或采用通用译名如‘银盆谷’）；未处理英美新闻中警衔+姓名+部门的层级式信源呈现惯例，中文读者难以识别信息权威性来源\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻语境：中文突发事件报道要求信源身份前置（如‘皮尔斯县警长办公室警长达伦·莫斯表示’），译文将职务、姓名、部门关系解构，削弱可信度与专业性；地理距离单位虽保留双制式，但‘东南约85英里’语序不符合中文空间描述习惯（应‘位于西雅图东南方向约85英里处’）\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（未译出Sgt. Darren Moss的身份和引述关系），人名与职务错位（Darren Moss被孤立成句，破坏引述结构），且‘Silver Basin area’误译为‘银盆地区’（生硬直译，应为‘银盆区’或‘银盆地带’，更关键的是未体现其作为地理子区域的从属关系）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘Sgt.’完全遗漏，引述动词‘said’未前置处理导致主谓错置；段落结构割裂——将说话人信息孤立为末尾残句，违背中文新闻引述规范；语法层面主语混乱，准确性与一致性均严重受损\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Crystal Mountain’译为‘水晶山’符合中文惯用音意结合译法，但‘Silver Basin’未作文化适配（美西滑雪区常用名，宜加简注或采用通用译名如‘银盆谷’）；未处理英美新闻中警衔+姓名+部门的层级式信源呈现惯例，中文读者难以识别信息权威性来源\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻语境：中文突发事件报道要求信源身份前置（如‘皮尔斯县警长办公室警长达伦·莫斯表示’），译文将职务、姓名、部门关系解构，削弱可信度与专业性；地理距离单位虽保留双制式，但‘东南约85英里’语序不符合中文空间描述习惯（应‘位于西雅图东南方向约85英里处’）\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014464,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

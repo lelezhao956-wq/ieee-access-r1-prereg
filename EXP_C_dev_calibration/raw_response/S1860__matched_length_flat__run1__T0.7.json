@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S1860",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4c9b444e6c67c3a8b13ca5f78f8e239547ca21ef7d33b3e7112ea145d2506cff"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "46a55d87798d05ccec2ced75362314886520077cd743b60a9359157f11ff8967",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:10:44.661+00:00",
+  "response_received_utc": "2026-11-27T23:10:47.096+00:00",
+  "first_request_sent_utc": "2026-11-27T23:10:44.661+00:00",
+  "latency_seconds": 2.435,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:10:44.661+00:00",
+    "received_utc": "2026-11-27T23:10:47.096+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.435,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4307db18-a935-4b0c-9e3e-0a50e9955ae9",
+   "object": "chat.completion",
+   "created": 1795821044,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'要装到袋中'误解为袋子应被装进袋子，且'天气冷'被处理为独立句子但未准确传达因果关系，语义偏差较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文意图是请求多给袋子以便装食物，译文未体现'只给我拿一袋'的抱怨和'要装到袋中'的用途，指令传达失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本直译，无显著文化冲突，但'餐厅'译作restaurant在中文语境下可能指食堂或小餐馆，文化适配一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将'要装到袋中'的隐含主语（食物）错误关联到袋子本身，且'天气冷'与请求多给袋子的逻辑关系未在译文中体现，语境锚定较弱。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 246,
+    "total_tokens": 895,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 649
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'要装到袋中'误解为袋子应被装进袋子，且'天气冷'被处理为独立句子但未准确传达因果关系，语义偏差较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文意图是请求多给袋子以便装食物，译文未体现'只给我拿一袋'的抱怨和'要装到袋中'的用途，指令传达失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本直译，无显著文化冲突，但'餐厅'译作restaurant在中文语境下可能指食堂或小餐馆，文化适配一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将'要装到袋中'的隐含主语（食物）错误关联到袋子本身，且'天气冷'与请求多给袋子的逻辑关系未在译文中体现，语境锚定较弱。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'要装到袋中'误解为袋子应被装进袋子，且'天气冷'被处理为独立句子但未准确传达因果关系，语义偏差较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文意图是请求多给袋子以便装食物，译文未体现'只给我拿一袋'的抱怨和'要装到袋中'的用途，指令传达失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"基本直译，无显著文化冲突，但'餐厅'译作restaurant在中文语境下可能指食堂或小餐馆，文化适配一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将'要装到袋中'的隐含主语（食物）错误关联到袋子本身，且'天气冷'与请求多给袋子的逻辑关系未在译文中体现，语境锚定较弱。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001633,
+ "api_key_env_var": "LLM_API_KEY"
+}

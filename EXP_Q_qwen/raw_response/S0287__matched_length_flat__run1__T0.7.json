@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0287",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a76de22bd53a5f5ef8059cc4932a5ff04a1e4f0bff9ff543824f2cf43b2053a9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d4e448952e4b257a32865e6f5452e15e56c0c03df8833e5d56447b16b515ecc7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:50.986+00:00",
+  "response_received_utc": "2026-11-27T22:04:59.057+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:50.986+00:00",
+  "latency_seconds": 8.073,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:50.986+00:00",
+    "received_utc": "2026-11-27T22:04:59.057+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.073,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文指视频和照片未覆盖车底（即画面未拍到车底部），译文却错误理解为‘关于车底的’，语义指向完全相反，且丢失了‘didn't cover’这一关键否定关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确响应源文的核心信息结构——源文强调‘素材缺失特定区域（车底）’，而译文误将其重构为‘素材的主题是车底’，导致信息焦点偏移、逻辑关系错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句不涉及文化专有概念、习语、历史典故或地域性隐喻，中英文在‘车’‘视频’‘照片’等基础指称上完全对应，无文化转换障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始语境：在技术检查、事故调查或车辆检测等典型语境中，‘didn't cover the bottom’明确表达拍摄盲区或数据缺失，而‘关于车底的’暗示内容聚焦于车底，与上下文意图（如报告缺陷）严重冲突。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817091,
+   "id": "chatcmpl-fb82e55f-c282-9f0e-870f-9809fdddea6c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 678,
+    "total_tokens": 982
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文指视频和照片未覆盖车底（即画面未拍到车底部），译文却错误理解为‘关于车底的’，语义指向完全相反，且丢失了‘didn't cover’这一关键否定关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确响应源文的核心信息结构——源文强调‘素材缺失特定区域（车底）’，而译文误将其重构为‘素材的主题是车底’，导致信息焦点偏移、逻辑关系错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句不涉及文化专有概念、习语、历史典故或地域性隐喻，中英文在‘车’‘视频’‘照片’等基础指称上完全对应，无文化转换障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始语境：在技术检查、事故调查或车辆检测等典型语境中，‘didn't cover the bottom’明确表达拍摄盲区或数据缺失，而‘关于车底的’暗示内容聚焦于车底，与上下文意图（如报告缺陷）严重冲突。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文指视频和照片未覆盖车底（即画面未拍到车底部），译文却错误理解为‘关于车底的’，语义指向完全相反，且丢失了‘didn't cover’这一关键否定关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确响应源文的核心信息结构——源文强调‘素材缺失特定区域（车底）’，而译文误将其重构为‘素材的主题是车底’，导致信息焦点偏移、逻辑关系错置。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句不涉及文化专有概念、习语、历史典故或地域性隐喻，中英文在‘车’‘视频’‘照片’等基础指称上完全对应，无文化转换障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始语境：在技术检查、事故调查或车辆检测等典型语境中，‘didn't cover the bottom’明确表达拍摄盲区或数据缺失，而‘关于车底的’暗示内容聚焦于车底，与上下文意图（如报告缺陷）严重冲突。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011504,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

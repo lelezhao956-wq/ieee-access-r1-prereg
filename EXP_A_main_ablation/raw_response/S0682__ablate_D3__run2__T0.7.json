@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0682",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8958d6226a469d78f0d88d8bd44203fcd91329aca5ae65d4c47228324d897d2d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "438b8282b7585a0fc98b947d97f5aabc072a0b10ecc97e38922a4cc229c96927",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:59.174+00:00",
+  "response_received_utc": "2026-11-27T22:21:00.388+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:59.174+00:00",
+  "latency_seconds": 1.214,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:59.174+00:00",
+    "received_utc": "2026-11-27T22:21:00.388+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.214,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f9e3ff17-9f04-4356-805a-29713d70b4e8",
+   "object": "chat.completion",
+   "created": 1795818059,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'out of the way'意为'解决/处理完毕'，译文'出路'完全错误，导致原意丢失；'With that out of the way'的隐含意义未传达。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'out of the way'被误译为'出路'，语义完全偏离；译文未准确传达源文含义，错误类型为严重误译。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未适配目标文化语言风格，'有了这个出路'在中文中表达不自然且不符合口语习惯，未处理文化语境要素。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配任务背景，'出路'在上下文中无法提供足够背景信息，且不符合目标语言在口语或书面语境中的要求。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 227,
+    "total_tokens": 762,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 407
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'out of the way'意为'解决/处理完毕'，译文'出路'完全错误，导致原意丢失；'With that out of the way'的隐含意义未传达。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'out of the way'被误译为'出路'，语义完全偏离；译文未准确传达源文含义，错误类型为严重误译。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未适配目标文化语言风格，'有了这个出路'在中文中表达不自然且不符合口语习惯，未处理文化语境要素。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配任务背景，'出路'在上下文中无法提供足够背景信息，且不符合目标语言在口语或书面语境中的要求。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'out of the way'意为'解决/处理完毕'，译文'出路'完全错误，导致原意丢失；'With that out of the way'的隐含意义未传达。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'out of the way'被误译为'出路'，语义完全偏离；译文未准确传达源文含义，错误类型为严重误译。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未适配目标文化语言风格，'有了这个出路'在中文中表达不自然且不符合口语习惯，未处理文化语境要素。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配任务背景，'出路'在上下文中无法提供足够背景信息，且不符合目标语言在口语或书面语境中的要求。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00131756,
+ "api_key_env_var": "LLM_API_KEY"
+}

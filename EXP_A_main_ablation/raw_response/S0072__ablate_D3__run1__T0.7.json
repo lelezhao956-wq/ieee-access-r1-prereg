@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0072",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "00a042fcd739ef677f793660ad610a73b1a1f15cdf1ed54e05d677fbdf1e0505"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3eb8e3947e6f2dab6f3648b7458507b0adff0c7dcaa92dc3cb94ded1b61a10c8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:31.403+00:00",
+  "response_received_utc": "2026-11-27T21:43:32.997+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:31.403+00:00",
+  "latency_seconds": 1.594,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:31.403+00:00",
+    "received_utc": "2026-11-27T21:43:32.997+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.594,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6fe128df-2cd3-405c-8ddb-3cd84a7a0c6c",
+   "object": "chat.completion",
+   "created": 1795815811,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'we have the most support'（我们获得最多支持）误译为'我们最支持'，主客体颠倒，且完全遗漏'when it comes to all the things you might count'（就所有你可能考量的方面而言），语义严重丢失。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'the most support'被误读为主动支持而非被动获得支持，'count'的多义（考量/计算）处理错误，整体准确传达失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"地名'Texas'与'Washington'基本保留，但源文隐含的华盛顿作为政治支持基地的语境未传达，且译文引号使用混乱。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配源文政治语境，主客体倒置导致读者无法理解'华盛顿是获得支持最多之地'的原意，背景信息完全缺失。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 241,
+    "total_tokens": 804,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 435
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'we have the most support'（我们获得最多支持）误译为'我们最支持'，主客体颠倒，且完全遗漏'when it comes to all the things you might count'（就所有你可能考量的方面而言），语义严重丢失。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'the most support'被误读为主动支持而非被动获得支持，'count'的多义（考量/计算）处理错误，整体准确传达失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"地名'Texas'与'Washington'基本保留，但源文隐含的华盛顿作为政治支持基地的语境未传达，且译文引号使用混乱。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配源文政治语境，主客体倒置导致读者无法理解'华盛顿是获得支持最多之地'的原意，背景信息完全缺失。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文'we have the most support'（我们获得最多支持）误译为'我们最支持'，主客体颠倒，且完全遗漏'when it comes to all the things you might count'（就所有你可能考量的方面而言），语义严重丢失。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键短语'the most support'被误读为主动支持而非被动获得支持，'count'的多义（考量/计算）处理错误，整体准确传达失败。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"地名'Texas'与'Washington'基本保留，但源文隐含的华盛顿作为政治支持基地的语境未传达，且译文引号使用混乱。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配源文政治语境，主客体倒置导致读者无法理解'华盛顿是获得支持最多之地'的原意，背景信息完全缺失。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00140156,
+ "api_key_env_var": "LLM_API_KEY"
+}

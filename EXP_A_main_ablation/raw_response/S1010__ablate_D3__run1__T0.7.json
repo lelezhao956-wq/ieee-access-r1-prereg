@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1010",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7cc7843b325e167747b12c34174df22e42ad6b025d49c61e1dbac48d11bf0f12"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f5f956239127f6126c12bbb5e579b00d7c1a74d384cf7d0e0105c3f6b61e1669",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:49:26.220+00:00",
+  "response_received_utc": "2026-11-27T22:49:28.980+00:00",
+  "first_request_sent_utc": "2026-11-27T22:49:26.220+00:00",
+  "latency_seconds": 2.76,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:49:26.220+00:00",
+    "received_utc": "2026-11-27T22:49:28.980+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.76,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e0a61747-ecc0-4032-a05f-ff32c5675486",
+   "object": "chat.completion",
+   "created": 1795819766,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在明显误译和语义丢失：'campus cultural ability'生硬对应'校园文化能力'，'one A team of multi-skilled'结构混乱导致语义不清，'音体美'译为'music, sports and beauty'中'beauty'不如'fine arts/aesthetics'准确，末句主语切换造成逻辑断裂。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'音体美学科'、'一专多能'译法不当（'one A team of multi-skilled'为严重结构错误），'beauty'未体现'美术'含义，译文未准确传达'一专多能'的复合能力内涵，语法结构造成语义歧义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体适配教育培训领域的专业语境，但'音体美'这一中国教育体系特有概念未做恰当文化转换，'beauty'易被误解为美容而非美术，目标读者难以准确理解源文所指学科。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足学术/专业英语的语境要求，'one A team of multi-skilled'结构混乱、大小写错误，末句主谓逻辑断裂，专业术语处理不一致，缺乏对'一专多能'等概念的必要背景说明。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 329,
+    "total_tokens": 996,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 411
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在明显误译和语义丢失：'campus cultural ability'生硬对应'校园文化能力'，'one A team of multi-skilled'结构混乱导致语义不清，'音体美'译为'music, sports and beauty'中'beauty'不如'fine arts/aesthetics'准确，末句主语切换造成逻辑断裂。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'音体美学科'、'一专多能'译法不当（'one A team of multi-skilled'为严重结构错误），'beauty'未体现'美术'含义，译文未准确传达'一专多能'的复合能力内涵，语法结构造成语义歧义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体适配教育培训领域的专业语境，但'音体美'这一中国教育体系特有概念未做恰当文化转换，'beauty'易被误解为美容而非美术，目标读者难以准确理解源文所指学科。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足学术/专业英语的语境要求，'one A team of multi-skilled'结构混乱、大小写错误，末句主谓逻辑断裂，专业术语处理不一致，缺乏对'一专多能'等概念的必要背景说明。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达了主要信息，但存在明显误译和语义丢失：'campus cultural ability'生硬对应'校园文化能力'，'one A team of multi-skilled'结构混乱导致语义不清，'音体美'译为'music, sports and beauty'中'beauty'不如'fine arts/aesthetics'准确，末句主语切换造成逻辑断裂。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'音体美学科'、'一专多能'译法不当（'one A team of multi-skilled'为严重结构错误），'beauty'未体现'美术'含义，译文未准确传达'一专多能'的复合能力内涵，语法结构造成语义歧义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体适配教育培训领域的专业语境，但'音体美'这一中国教育体系特有概念未做恰当文化转换，'beauty'易被误解为美容而非美术，目标读者难以准确理解源文所指学科。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未满足学术/专业英语的语境要求，'one A team of multi-skilled'结构混乱、大小写错误，末句主谓逻辑断裂，专业术语处理不一致，缺乏对'一专多能'等概念的必要背景说明。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00173212,
+ "api_key_env_var": "LLM_API_KEY"
+}

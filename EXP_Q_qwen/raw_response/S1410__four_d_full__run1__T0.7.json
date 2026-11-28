@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1410",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2e52e449acd3c1063922a4c47bacb7b3818054563ad7cbd7de1ebad832cc6c17"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8738b9b2d740a805161cf3a95dbbe01a49cab0f1f70de55954bdc119918c249e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:32.218+00:00",
+  "response_received_utc": "2026-11-27T21:30:41.602+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:32.218+00:00",
+  "latency_seconds": 9.383,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:32.218+00:00",
+    "received_utc": "2026-11-27T21:30:41.602+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.383,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文 'How to do' 语法不完整、语义残缺，遗漏了宾语和情态/疑问结构，未传达源文‘面临困境时寻求解决方案’的隐含语用功能；'do' 无宾语，属严重语义丢失\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘怎么办’是典型汉语高频疑问短语，表求助/焦虑/决策困境，应译为 'What should I do?' 或 'What can I do?' 等完整疑问句；译文未通过语法修正（缺失主语、助动词、句末标点）实现准确表达，段落结构无意义（单短语），三阶段评估均失败\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘怎么办’承载中文语境中特有的集体主义式求助语用，常隐含责任归属、关系顾虑与情境依赖；'How to do' 不仅无对应英语习语映射（如 'What’s the best course of action?'），且违反英语疑问句基本规范，未适配目标文化对清晰主谓结构和语用得体性的要求\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离任何可能语境（日常对话、客服场景或紧急响应均不适用），既不符合口语自然度（缺少主语/助动词），也不满足专业领域（如医疗、法律）所需的明确性与责任指向，风格生硬且信息不可操作\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815033,
+   "id": "chatcmpl-a10efaa9-30c6-9716-8d3d-40304f5a6b9c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 364,
+    "prompt_tokens": 682,
+    "total_tokens": 1046
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文 'How to do' 语法不完整、语义残缺，遗漏了宾语和情态/疑问结构，未传达源文‘面临困境时寻求解决方案’的隐含语用功能；'do' 无宾语，属严重语义丢失\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘怎么办’是典型汉语高频疑问短语，表求助/焦虑/决策困境，应译为 'What should I do?' 或 'What can I do?' 等完整疑问句；译文未通过语法修正（缺失主语、助动词、句末标点）实现准确表达，段落结构无意义（单短语），三阶段评估均失败\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘怎么办’承载中文语境中特有的集体主义式求助语用，常隐含责任归属、关系顾虑与情境依赖；'How to do' 不仅无对应英语习语映射（如 'What’s the best course of action?'），且违反英语疑问句基本规范，未适配目标文化对清晰主谓结构和语用得体性的要求\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离任何可能语境（日常对话、客服场景或紧急响应均不适用），既不符合口语自然度（缺少主语/助动词），也不满足专业领域（如医疗、法律）所需的明确性与责任指向，风格生硬且信息不可操作\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文 'How to do' 语法不完整、语义残缺，遗漏了宾语和情态/疑问结构，未传达源文‘面临困境时寻求解决方案’的隐含语用功能；'do' 无宾语，属严重语义丢失\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘怎么办’是典型汉语高频疑问短语，表求助/焦虑/决策困境，应译为 'What should I do?' 或 'What can I do?' 等完整疑问句；译文未通过语法修正（缺失主语、助动词、句末标点）实现准确表达，段落结构无意义（单短语），三阶段评估均失败\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘怎么办’承载中文语境中特有的集体主义式求助语用，常隐含责任归属、关系顾虑与情境依赖；'How to do' 不仅无对应英语习语映射（如 'What’s the best course of action?'），且违反英语疑问句基本规范，未适配目标文化对清晰主谓结构和语用得体性的要求\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离任何可能语境（日常对话、客服场景或紧急响应均不适用），既不符合口语自然度（缺少主语/助动词），也不满足专业领域（如医疗、法律）所需的明确性与责任指向，风格生硬且信息不可操作\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012736,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

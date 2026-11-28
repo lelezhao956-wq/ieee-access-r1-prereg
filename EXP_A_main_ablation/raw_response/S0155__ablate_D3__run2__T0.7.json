@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0155",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d5c3870cf9bd278d7a575bd928ee2e90046f26bdf9bfee7252bc54061f7b0861"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c75e5d43d936acd074c404759c4c3abfc27b533e37a1d93137c8a5be594cf354",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:09.207+00:00",
+  "response_received_utc": "2026-11-27T22:40:10.858+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:09.207+00:00",
+  "latency_seconds": 1.651,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:09.207+00:00",
+    "received_utc": "2026-11-27T22:40:10.858+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.651,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3d5617f3-688f-4835-ae86-35c87e960833",
+   "object": "chat.completion",
+   "created": 1795819209,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将\\\"rental\\\"误译为\\\"租金\\\"，且\\\"a few days after I returned my rental\\\"被错误地理解为\\\"在我交还租金几天后\\\"，造成时间关系和语义的严重扭曲，同时\\\"supposedly required repainting\\\"的归因关系也表达不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语\\\"rental\\\"（租车）译法错误，导致核心语义偏差；\\\"returned my rental\\\"应为\\\"归还租来的车\\\"而非\\\"交还租金\\\"，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车纠纷的文化语境基本可传达，但\\\"rental\\\"误译为\\\"租金\\\"使读者难以理解这是租车还车场景，文化背景信息有所缺失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"租车索赔的日常语境大体保留，但关键术语误译削弱了专业/场景信息的准确传递，读者需自行推测背景。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 252,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 610
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将\\\"rental\\\"误译为\\\"租金\\\"，且\\\"a few days after I returned my rental\\\"被错误地理解为\\\"在我交还租金几天后\\\"，造成时间关系和语义的严重扭曲，同时\\\"supposedly required repainting\\\"的归因关系也表达不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语\\\"rental\\\"（租车）译法错误，导致核心语义偏差；\\\"returned my rental\\\"应为\\\"归还租来的车\\\"而非\\\"交还租金\\\"，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车纠纷的文化语境基本可传达，但\\\"rental\\\"误译为\\\"租金\\\"使读者难以理解这是租车还车场景，文化背景信息有所缺失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"租车索赔的日常语境大体保留，但关键术语误译削弱了专业/场景信息的准确传递，读者需自行推测背景。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将\\\"rental\\\"误译为\\\"租金\\\"，且\\\"a few days after I returned my rental\\\"被错误地理解为\\\"在我交还租金几天后\\\"，造成时间关系和语义的严重扭曲，同时\\\"supposedly required repainting\\\"的归因关系也表达不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语\\\"rental\\\"（租车）译法错误，导致核心语义偏差；\\\"returned my rental\\\"应为\\\"归还租来的车\\\"而非\\\"交还租金\\\"，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"租车纠纷的文化语境基本可传达，但\\\"rental\\\"误译为\\\"租金\\\"使读者难以理解这是租车还车场景，文化背景信息有所缺失。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"租车索赔的日常语境大体保留，但关键术语误译削弱了专业/场景信息的准确传递，读者需自行推测背景。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001618,
+ "api_key_env_var": "LLM_API_KEY"
+}

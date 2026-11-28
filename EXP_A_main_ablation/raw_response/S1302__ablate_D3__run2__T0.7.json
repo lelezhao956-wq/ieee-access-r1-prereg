@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1302",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f707ad8fd7aefaf99fb8534253f8b1ea9ca1f8e515482ff85d68aff15b47b9e0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6d457bd7fa82d77bf2370a52e8c96da4ae824b4fd3f9ff95c85b2f474771e009",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:11:36.594+00:00",
+  "response_received_utc": "2026-11-27T23:11:39.024+00:00",
+  "first_request_sent_utc": "2026-11-27T23:11:36.594+00:00",
+  "latency_seconds": 2.431,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:11:36.594+00:00",
+    "received_utc": "2026-11-27T23:11:39.024+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.431,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5526f906-7a1a-4f1d-8138-8c87f2d6d2f1",
+   "object": "chat.completion",
+   "created": 1795821096,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义遗漏和误译，如“考”字未译，“硕士研究生考试大纲辅导教材复习资料入学考试试题考”被错误合并为“examination of entrance examination questions”，且“叶子”作为人名误译为“Ye Zi”而非“Yezi”，整体信息丢失和扭曲严重。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“课后习题”译法不统一，“考”字完全遗漏，译文结构混乱，未能清晰传达源文的层次关系，反馈显示准确性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"人名“叶子”未按拼音规则处理，学术术语如“辅导教材”译法生硬，缺乏对中文考试文化背景的适配，目标读者难以理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配学术出版语境，术语翻译不专业，如“硕士研究生考试大纲”译法冗长且不准确，整体不符合目标语言学术规范。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 592,
+    "completion_tokens": 279,
+    "total_tokens": 871,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 464
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义遗漏和误译，如“考”字未译，“硕士研究生考试大纲辅导教材复习资料入学考试试题考”被错误合并为“examination of entrance examination questions”，且“叶子”作为人名误译为“Ye Zi”而非“Yezi”，整体信息丢失和扭曲严重。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“课后习题”译法不统一，“考”字完全遗漏，译文结构混乱，未能清晰传达源文的层次关系，反馈显示准确性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"人名“叶子”未按拼音规则处理，学术术语如“辅导教材”译法生硬，缺乏对中文考试文化背景的适配，目标读者难以理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配学术出版语境，术语翻译不专业，如“硕士研究生考试大纲”译法冗长且不准确，整体不符合目标语言学术规范。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在严重语义遗漏和误译，如“考”字未译，“硕士研究生考试大纲辅导教材复习资料入学考试试题考”被错误合并为“examination of entrance examination questions”，且“叶子”作为人名误译为“Ye Zi”而非“Yezi”，整体信息丢失和扭曲严重。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“课后习题”译法不统一，“考”字完全遗漏，译文结构混乱，未能清晰传达源文的层次关系，反馈显示准确性差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"人名“叶子”未按拼音规则处理，学术术语如“辅导教材”译法生硬，缺乏对中文考试文化背景的适配，目标读者难以理解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配学术出版语境，术语翻译不专业，如“硕士研究生考试大纲”译法冗长且不准确，整体不符合目标语言学术规范。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00158256,
+ "api_key_env_var": "LLM_API_KEY"
+}

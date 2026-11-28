@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1180",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "30f5110cacf8024196db15e513b491676b0d55da696139b6f543ec19ac79afc8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "106e94a3f50f92e694e200ef692176752999ca6f6c5a6968d701c4d71cbc05ee",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:29.494+00:00",
+  "response_received_utc": "2026-11-27T22:28:38.476+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:29.494+00:00",
+  "latency_seconds": 8.982,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:29.494+00:00",
+    "received_utc": "2026-11-27T22:28:38.476+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.982,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘申报’误译为'declaration'（应为'application'），且两次使用'announcement'分别对应‘公告’和‘公示’，造成关键语义混淆；‘公示’应译为'public display'或'public announcement'以区别于初始‘公告’，导致语义重叠与信息丢失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"术语标注与步骤逻辑基本清晰，语法结构完整，但‘declaration’和重复‘announcement’暴露了准确性缺陷；段落结构忠实反映源文顺序，整体步骤传达无遗漏，仅在词汇选择层面出现偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘公示’作为中国行政语境下具法律效力的公开程序，直译为'announcement'未能映射其制度性内涵（如 transparency requirement, stakeholder feedback period），未适配英语公务语境中常见的'public consultation'或'public notice'等规范表达，文化负载意义弱化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现招聘流程在公共部门/事业单位的专业惯例（如‘审核’通常指资格审查‘eligibility review’而非泛义‘review’，‘安排上岗’宜译为‘assignment to post’或‘formal onboarding’），术语标准化不足，不符英语国家HR或政府招聘文本的惯用语域。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818510,
+   "id": "chatcmpl-a776d66f-92a2-991b-a50c-a923a342873f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 730,
+    "total_tokens": 1076
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘申报’误译为'declaration'（应为'application'），且两次使用'announcement'分别对应‘公告’和‘公示’，造成关键语义混淆；‘公示’应译为'public display'或'public announcement'以区别于初始‘公告’，导致语义重叠与信息丢失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"术语标注与步骤逻辑基本清晰，语法结构完整，但‘declaration’和重复‘announcement’暴露了准确性缺陷；段落结构忠实反映源文顺序，整体步骤传达无遗漏，仅在词汇选择层面出现偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘公示’作为中国行政语境下具法律效力的公开程序，直译为'announcement'未能映射其制度性内涵（如 transparency requirement, stakeholder feedback period），未适配英语公务语境中常见的'public consultation'或'public notice'等规范表达，文化负载意义弱化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现招聘流程在公共部门/事业单位的专业惯例（如‘审核’通常指资格审查‘eligibility review’而非泛义‘review’，‘安排上岗’宜译为‘assignment to post’或‘formal onboarding’），术语标准化不足，不符英语国家HR或政府招聘文本的惯用语域。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘申报’误译为'declaration'（应为'application'），且两次使用'announcement'分别对应‘公告’和‘公示’，造成关键语义混淆；‘公示’应译为'public display'或'public announcement'以区别于初始‘公告’，导致语义重叠与信息丢失。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"术语标注与步骤逻辑基本清晰，语法结构完整，但‘declaration’和重复‘announcement’暴露了准确性缺陷；段落结构忠实反映源文顺序，整体步骤传达无遗漏，仅在词汇选择层面出现偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘公示’作为中国行政语境下具法律效力的公开程序，直译为'announcement'未能映射其制度性内涵（如 transparency requirement, stakeholder feedback period），未适配英语公务语境中常见的'public consultation'或'public notice'等规范表达，文化负载意义弱化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现招聘流程在公共部门/事业单位的专业惯例（如‘审核’通常指资格审查‘eligibility review’而非泛义‘review’，‘安排上岗’宜译为‘assignment to post’或‘formal onboarding’），术语标准化不足，不符英语国家HR或政府招聘文本的惯用语域。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001276,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

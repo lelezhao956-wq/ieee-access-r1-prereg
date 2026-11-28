@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1283",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6469921e3cb9825886f5e252e113f0a958b0cc4b5519addb63f1afefbd5ce5e7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6f95b4b5029f8e221d9d3675eebd52324b5a913290ccbd080fe35e3fc89ccd02",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:28:10.085+00:00",
+  "response_received_utc": "2026-11-27T21:28:12.530+00:00",
+  "first_request_sent_utc": "2026-11-27T21:28:10.085+00:00",
+  "latency_seconds": 2.445,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:28:10.085+00:00",
+    "received_utc": "2026-11-27T21:28:12.530+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.445,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a3dbef4c-04ad-4a26-aab0-180a5e45389d",
+   "object": "chat.completion",
+   "created": 1795814890,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但'多等20分钟都没有送到'被译为'if it hasn't been delivered in more than 20 minutes'，'more than'可能误解为'超过20分钟'，而源文强调'等了20分钟仍未送到'，语义略有偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'订单'译'order'、'送到'译'delivered'恰当，但'多等20分钟'的'多'（额外等待）未体现，且'more than 20 minutes'有歧义，准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无文化习语，表达符合目标文化规范，但'more than 20 minutes'的歧义在目标文化中可能引起理解偏差，跨文化适应基本良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般服务场景，但'more than 20 minutes'在专业语境中可能被理解为'超过20分钟'而非'等了20分钟'，语境一致性尚可但不够精确。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 561,
+    "completion_tokens": 284,
+    "total_tokens": 845,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 561
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但'多等20分钟都没有送到'被译为'if it hasn't been delivered in more than 20 minutes'，'more than'可能误解为'超过20分钟'，而源文强调'等了20分钟仍未送到'，语义略有偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'订单'译'order'、'送到'译'delivered'恰当，但'多等20分钟'的'多'（额外等待）未体现，且'more than 20 minutes'有歧义，准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无文化习语，表达符合目标文化规范，但'more than 20 minutes'的歧义在目标文化中可能引起理解偏差，跨文化适应基本良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般服务场景，但'more than 20 minutes'在专业语境中可能被理解为'超过20分钟'而非'等了20分钟'，语境一致性尚可但不够精确。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文意思，但'多等20分钟都没有送到'被译为'if it hasn't been delivered in more than 20 minutes'，'more than'可能误解为'超过20分钟'，而源文强调'等了20分钟仍未送到'，语义略有偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'订单'译'order'、'送到'译'delivered'恰当，但'多等20分钟'的'多'（额外等待）未体现，且'more than 20 minutes'有歧义，准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文无文化习语，表达符合目标文化规范，但'more than 20 minutes'的歧义在目标文化中可能引起理解偏差，跨文化适应基本良好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般服务场景，但'more than 20 minutes'在专业语境中可能被理解为'超过20分钟'而非'等了20分钟'，语境一致性尚可但不够精确。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001697,
+ "api_key_env_var": "LLM_API_KEY"
+}

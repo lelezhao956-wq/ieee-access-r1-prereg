@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1587",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6626a1a995fa7552349830213c12ba6eabfab348daa3e2218c2ebf22e23fdc5a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b9eab3f0537afdf35dbe147d29f09625f22713455335083e83b3169ab0ffa27c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:40.530+00:00",
+  "response_received_utc": "2026-11-27T23:09:42.762+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:40.530+00:00",
+  "latency_seconds": 2.232,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:40.530+00:00",
+    "received_utc": "2026-11-27T23:09:42.762+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.232,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b740394f-174a-4c12-876e-4d70bdf06a9a",
+   "object": "chat.completion",
+   "created": 1795820980,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达字面意思，但将“面对高利贷”译为“In the face of loan sharks”不够准确，源文指“面对高利贷（这种处境）”，译文易被理解为面对放高利贷的人，且“是否有难处”译为“if there were any difficulties”丢失了“难处”隐含的“苦衷/困境”意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“高利贷”译法不恰当，“难处”处理过于泛化，且“电影里警察还特地问了”的“还特地”强调语气未体现，但整体句子结构尚可理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“loan sharks”是英语中对应放高利贷者的常见习语，但源文“高利贷”更侧重借贷行为而非人，文化映射存在偏差；“难处”的文化隐含（不便明说的苦衷）未在译文中体现。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 269,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 436
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达字面意思，但将“面对高利贷”译为“In the face of loan sharks”不够准确，源文指“面对高利贷（这种处境）”，译文易被理解为面对放高利贷的人，且“是否有难处”译为“if there were any difficulties”丢失了“难处”隐含的“苦衷/困境”意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“高利贷”译法不恰当，“难处”处理过于泛化，且“电影里警察还特地问了”的“还特地”强调语气未体现，但整体句子结构尚可理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“loan sharks”是英语中对应放高利贷者的常见习语，但源文“高利贷”更侧重借贷行为而非人，文化映射存在偏差；“难处”的文化隐含（不便明说的苦衷）未在译文中体现。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达字面意思，但将“面对高利贷”译为“In the face of loan sharks”不够准确，源文指“面对高利贷（这种处境）”，译文易被理解为面对放高利贷的人，且“是否有难处”译为“if there were any difficulties”丢失了“难处”隐含的“苦衷/困境”意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语“高利贷”译法不恰当，“难处”处理过于泛化，且“电影里警察还特地问了”的“还特地”强调语气未体现，但整体句子结构尚可理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“loan sharks”是英语中对应放高利贷者的常见习语，但源文“高利贷”更侧重借贷行为而非人，文化映射存在偏差；“难处”的文化隐含（不便明说的苦衷）未在译文中体现。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151456,
+ "api_key_env_var": "LLM_API_KEY"
+}

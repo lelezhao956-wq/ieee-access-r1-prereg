@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1248",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6645ad16a6557926e77889d9a2c2855499c2b1ff3470288cb0d9f7dfa620cf23"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5661f2cf226ff50dd11350b54145de86bcd0263b34b98189d1993413462a66b5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:51:43.629+00:00",
+  "response_received_utc": "2026-11-27T22:51:45.146+00:00",
+  "first_request_sent_utc": "2026-11-27T22:51:43.629+00:00",
+  "latency_seconds": 1.517,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:51:43.629+00:00",
+    "received_utc": "2026-11-27T22:51:45.146+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.517,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fd86b014-b63a-46e2-8a75-2164e4ee11f3",
+   "object": "chat.completion",
+   "created": 1795819903,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译：'百忙之中都要检查'被错误译为'is busy to check'，丢失'无论多忙都要'的让步含义，且'出品'译为'products'不够准确，应为'output/quality'。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语'百忙之中'和'出品'处理不当，译文未准确传达源文含义，存在误译和语义丢失，段落结构虽简单但意思传达错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"中文习语'百忙之中'未恰当处理，译文直译导致文化内涵丢失，不符合目标语言表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文不适配任务背景，'出品'在店铺语境下应指产品质量或出品物，译为'products'不专业，且整体表达不符合英语习惯。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 632,
+    "completion_tokens": 259,
+    "total_tokens": 891,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 632
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译：'百忙之中都要检查'被错误译为'is busy to check'，丢失'无论多忙都要'的让步含义，且'出品'译为'products'不够准确，应为'output/quality'。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语'百忙之中'和'出品'处理不当，译文未准确传达源文含义，存在误译和语义丢失，段落结构虽简单但意思传达错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"中文习语'百忙之中'未恰当处理，译文直译导致文化内涵丢失，不符合目标语言表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文不适配任务背景，'出品'在店铺语境下应指产品质量或出品物，译为'products'不专业，且整体表达不符合英语习惯。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译：'百忙之中都要检查'被错误译为'is busy to check'，丢失'无论多忙都要'的让步含义，且'出品'译为'products'不够准确，应为'output/quality'。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语'百忙之中'和'出品'处理不当，译文未准确传达源文含义，存在误译和语义丢失，段落结构虽简单但意思传达错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"中文习语'百忙之中'未恰当处理，译文直译导致文化内涵丢失，不符合目标语言表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文不适配任务背景，'出品'在店铺语境下应指产品质量或出品物，译为'products'不专业，且整体表达不符合英语习惯。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001668,
+ "api_key_env_var": "LLM_API_KEY"
+}

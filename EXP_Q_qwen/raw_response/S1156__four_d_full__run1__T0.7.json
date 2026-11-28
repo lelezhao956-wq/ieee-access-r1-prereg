@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1156",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8c6cfbdb7fefa867a11eed05c55d060afe3c0deca45ada0dc0f49ca4d175207f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "75e8cd03a176ebea780cb36dbc0a4eef5bc9adcd58d4364b95319afed01733b7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:24.108+00:00",
+  "response_received_utc": "2026-11-27T22:20:33.036+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:24.108+00:00",
+  "latency_seconds": 8.926,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:24.108+00:00",
+    "received_utc": "2026-11-27T22:20:33.036+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.926,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'make up'在此语境下意为‘编造/虚构’，与源文‘补回（已遗漏或未输入的）优惠代码’完全不符；正确表达应为're-enter', 're-submit', or 'provide'；'It's enough to...'结构也弱化了指令性语气，丢失源文的操作导向性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘补回’被错误译为'make up'，属典型一词多义误判；语法结构虽完整但导致语义反转；整体未传达源文作为操作提示（如电商结账场景）的简洁指令性功能。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Make up the discount code'在英语母语者听感中易理解为‘杜撰一个优惠码’，构成文化认知冲突；虽英语中无直接对应习语，但目标文化要求明确、无歧义的操作动词，译文未适配电商场景下用户预期的专业表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电子商务场景的技术语境——该句极可能出现在购物车/结算页，需精准、低认知负荷的指令；'make up'引发安全疑虑（暗示欺诈可能性），违背UI文案应具备的可信性与引导性专业要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818025,
+   "id": "chatcmpl-8d38d218-d882-9ecb-8102-e90d99e9f251",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 692,
+    "total_tokens": 1037
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'make up'在此语境下意为‘编造/虚构’，与源文‘补回（已遗漏或未输入的）优惠代码’完全不符；正确表达应为're-enter', 're-submit', or 'provide'；'It's enough to...'结构也弱化了指令性语气，丢失源文的操作导向性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘补回’被错误译为'make up'，属典型一词多义误判；语法结构虽完整但导致语义反转；整体未传达源文作为操作提示（如电商结账场景）的简洁指令性功能。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Make up the discount code'在英语母语者听感中易理解为‘杜撰一个优惠码’，构成文化认知冲突；虽英语中无直接对应习语，但目标文化要求明确、无歧义的操作动词，译文未适配电商场景下用户预期的专业表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电子商务场景的技术语境——该句极可能出现在购物车/结算页，需精准、低认知负荷的指令；'make up'引发安全疑虑（暗示欺诈可能性），违背UI文案应具备的可信性与引导性专业要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'make up'在此语境下意为‘编造/虚构’，与源文‘补回（已遗漏或未输入的）优惠代码’完全不符；正确表达应为're-enter', 're-submit', or 'provide'；'It's enough to...'结构也弱化了指令性语气，丢失源文的操作导向性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘补回’被错误译为'make up'，属典型一词多义误判；语法结构虽完整但导致语义反转；整体未传达源文作为操作提示（如电商结账场景）的简洁指令性功能。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Make up the discount code'在英语母语者听感中易理解为‘杜撰一个优惠码’，构成文化认知冲突；虽英语中无直接对应习语，但目标文化要求明确、无歧义的操作动词，译文未适配电商场景下用户预期的专业表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电子商务场景的技术语境——该句极可能出现在购物车/结算页，需精准、低认知负荷的指令；'make up'引发安全疑虑（暗示欺诈可能性），违背UI文案应具备的可信性与引导性专业要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012436,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

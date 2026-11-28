@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1340",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6574dba016b646a089d94dd79c46e7175dd27dd8371520932037803c75ccbf89"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "34ee7594f4ef846ae4a6a16e17e7f489b46df819938f670ed4b613bd38281273",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:15.874+00:00",
+  "response_received_utc": "2026-11-27T22:37:18.750+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:15.874+00:00",
+  "latency_seconds": 2.876,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:15.874+00:00",
+    "received_utc": "2026-11-27T22:37:18.750+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.876,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a3153c76-6342-436b-a31c-6986519ead1e",
+   "object": "chat.completion",
+   "created": 1795819036,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文存在语义遗漏：源文'对中国的社会问题也是认真看待的'中'对中国是认真的'与'对社会问题认真看待'的并列关系被压缩为'takes China's social issues seriously'，丢失了'对中国是认真的'这一独立信息；'what he means'弱化了'他的说法'的具体指代。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'说法'译为'remarks'基本恰当，但'在意'译为'care about what he means'偏离原意（应为'attach importance to'或'take seriously'）；语法结构'because he is serious about China, and...'造成逻辑并列关系模糊，易被误读为'认真对待中国'而非'对中国是认真的'。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，'serious about China'和'takes social issues seriously'在英语中自然可解，未引入文化歧义，但未充分保留源文对'认真'一词的反复强调所体现的修辞力度。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般学术/评论语境，但'what he means'在专业表达中不够精确，且省略了'对中国是认真的'这一背景信息，可能影响读者对作者立场的完整理解。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 618,
+    "completion_tokens": 353,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 234
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文存在语义遗漏：源文'对中国的社会问题也是认真看待的'中'对中国是认真的'与'对社会问题认真看待'的并列关系被压缩为'takes China's social issues seriously'，丢失了'对中国是认真的'这一独立信息；'what he means'弱化了'他的说法'的具体指代。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'说法'译为'remarks'基本恰当，但'在意'译为'care about what he means'偏离原意（应为'attach importance to'或'take seriously'）；语法结构'because he is serious about China, and...'造成逻辑并列关系模糊，易被误读为'认真对待中国'而非'对中国是认真的'。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，'serious about China'和'takes social issues seriously'在英语中自然可解，未引入文化歧义，但未充分保留源文对'认真'一词的反复强调所体现的修辞力度。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般学术/评论语境，但'what he means'在专业表达中不够精确，且省略了'对中国是认真的'这一背景信息，可能影响读者对作者立场的完整理解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文存在语义遗漏：源文'对中国的社会问题也是认真看待的'中'对中国是认真的'与'对社会问题认真看待'的并列关系被压缩为'takes China's social issues seriously'，丢失了'对中国是认真的'这一独立信息；'what he means'弱化了'他的说法'的具体指代。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'说法'译为'remarks'基本恰当，但'在意'译为'care about what he means'偏离原意（应为'attach importance to'或'take seriously'）；语法结构'because he is serious about China, and...'造成逻辑并列关系模糊，易被误读为'认真对待中国'而非'对中国是认真的'。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化语言风格，'serious about China'和'takes social issues seriously'在英语中自然可解，未引入文化歧义，但未充分保留源文对'认真'一词的反复强调所体现的修辞力度。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配一般学术/评论语境，但'what he means'在专业表达中不够精确，且省略了'对中国是认真的'这一背景信息，可能影响读者对作者立场的完整理解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00165368,
+ "api_key_env_var": "LLM_API_KEY"
+}

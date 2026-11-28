@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1157",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1aea0435a07f42995305ffe54ae689bde34b815b66fbc41aa9b7e059e6f1d9b3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "985fb4427f117cf7c9ea58e08241ccc99148d934ff8e546af858c50beaab079e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:23.435+00:00",
+  "response_received_utc": "2026-11-27T22:20:34.250+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:23.435+00:00",
+  "latency_seconds": 10.812,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:23.435+00:00",
+    "received_utc": "2026-11-27T22:20:34.250+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.812,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'宣读赞辞'误译为'praised... when he read, said'（冗余且语法错误）；'李氏人工肝系统'译为'artificial liver system'丢失专有名词属性和归属；'治疗...获重大突破'结构被拆解为名词短语，弱化动作主体与逻辑关系；'显著降低病死率'译为'reduced the mortality rate'虽可接受，但未体现'显著'程度副词。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文严重偏离原文句法结构和信息组织逻辑：将源文一个主谓宾兼并列动词的紧凑陈述句，错误切分为多个碎片化、缺乏连接的名词短语（如'a major breakthrough...'与前文无语法关联），导致指代不清、因果模糊，未能准确路由原文的修辞性强调与事实性陈述的双重功能。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文整体尊重中文科技人文语境，'pioneer'、'artificial liver'、'mortality rate'等术语符合国际医学话语惯例；虽未加注'Li’s system'以凸显中国学者命名权的文化意义，但未引入不当西方中心主义表达或文化错位概念，文化适配度尚可。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定正式学术颁奖语境：'praised Li Lanjing when he read, said'暴露口语化混乱，不符合庄重宣读场景；缺失'award citation'或'citation for'等语境关键词；人名'Li Lanjing'拼写错误（应为Li Lanjuan），损害专业可信度。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818024,
+   "id": "chatcmpl-5d9718d2-d4f6-9e07-8ce7-76bd5a387e52",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 431,
+    "prompt_tokens": 762,
+    "total_tokens": 1193
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'宣读赞辞'误译为'praised... when he read, said'（冗余且语法错误）；'李氏人工肝系统'译为'artificial liver system'丢失专有名词属性和归属；'治疗...获重大突破'结构被拆解为名词短语，弱化动作主体与逻辑关系；'显著降低病死率'译为'reduced the mortality rate'虽可接受，但未体现'显著'程度副词。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文严重偏离原文句法结构和信息组织逻辑：将源文一个主谓宾兼并列动词的紧凑陈述句，错误切分为多个碎片化、缺乏连接的名词短语（如'a major breakthrough...'与前文无语法关联），导致指代不清、因果模糊，未能准确路由原文的修辞性强调与事实性陈述的双重功能。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文整体尊重中文科技人文语境，'pioneer'、'artificial liver'、'mortality rate'等术语符合国际医学话语惯例；虽未加注'Li’s system'以凸显中国学者命名权的文化意义，但未引入不当西方中心主义表达或文化错位概念，文化适配度尚可。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定正式学术颁奖语境：'praised Li Lanjing when he read, said'暴露口语化混乱，不符合庄重宣读场景；缺失'award citation'或'citation for'等语境关键词；人名'Li Lanjing'拼写错误（应为Li Lanjuan），损害专业可信度。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：'宣读赞辞'误译为'praised... when he read, said'（冗余且语法错误）；'李氏人工肝系统'译为'artificial liver system'丢失专有名词属性和归属；'治疗...获重大突破'结构被拆解为名词短语，弱化动作主体与逻辑关系；'显著降低病死率'译为'reduced the mortality rate'虽可接受，但未体现'显著'程度副词。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文严重偏离原文句法结构和信息组织逻辑：将源文一个主谓宾兼并列动词的紧凑陈述句，错误切分为多个碎片化、缺乏连接的名词短语（如'a major breakthrough...'与前文无语法关联），导致指代不清、因果模糊，未能准确路由原文的修辞性强调与事实性陈述的双重功能。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文整体尊重中文科技人文语境，'pioneer'、'artificial liver'、'mortality rate'等术语符合国际医学话语惯例；虽未加注'Li’s system'以凸显中国学者命名权的文化意义，但未引入不当西方中心主义表达或文化错位概念，文化适配度尚可。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定正式学术颁奖语境：'praised Li Lanjing when he read, said'暴露口语化混乱，不符合庄重宣读场景；缺失'award citation'或'citation for'等语境关键词；人名'Li Lanjing'拼写错误（应为Li Lanjuan），损害专业可信度。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014716,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

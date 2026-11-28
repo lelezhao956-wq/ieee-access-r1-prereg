@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1308",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0b0ff90cd672d35a49b3e8fbcbb6c838de8ace3c196c3c1aca29919299670aca"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "53b5d8b7a781263eb333df4ec9e1fc09fcf50d66824414132ae0ecd8e8bc07ef",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:23.294+00:00",
+  "response_received_utc": "2026-11-27T22:29:37.030+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:23.294+00:00",
+  "latency_seconds": 13.736,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:23.294+00:00",
+    "received_utc": "2026-11-27T22:29:37.030+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.736,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'教学质量评估导向'误译为'guidance for teaching quality evaluation'（应为'orientation toward teaching quality assessment'）；'考试的合格与否'直译为'if the exams... are qualified or not'不符合英语学术表达习惯（应译为'whether a university’s examination system meets quality standards'）；'全面把握'译作'comprehensive mastering'语法错误且语义僵硬（应为'holistic understanding'或'comprehensive grasp'）；'科学命题'译为'setting questions scientifically'不准确（标准术语是'scientific item development'或'rigorous test design'）；且漏译'在此基础上'的逻辑衔接功能。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'教学质量评估导向'（应体现制度性/政策性取向）、'合格'（非个体能力合格而是系统达标）、'科学命题'（教育测量学专指）译法均不恰当；语法层面存在主谓搭配错误（'relying more on the comprehensive mastering... as well as the setting questions...'中两个动名词结构并列但逻辑主语不一致）、冠词缺失（'a college'泛指不当，源文'一所大学'特指语境下应为'a given university'或'any university'）、介词误用（'on this basis'未显化'此'所指，导致指代模糊）；整体句式结构未能清晰复现源文‘更在于……以及……’的递进强调关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语文化习语，但将中国高等教育语境中的‘考试合格’这一行政化表述转化为国际通行的‘examination system meets quality standards’可提升跨文化可理解性；当前译文偏向字面直译，但未出现文化冒犯或严重错位，基本符合目标文化对学术文本的中立、客观期待。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配高等教育评估领域的专业语境：'qualified exams'易被误解为考生通过考试，而非考试体系本身的信效度达标；未采用领域惯例术语（如'assessment literacy', 'test validity', 'curriculum-aligned assessment'），也未体现‘教师教学学术能力’这一隐含重点；学术风格基本成立但术语精度不足，影响专业读者理解。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818564,
+   "id": "chatcmpl-c3a9118a-bd51-9d7c-bd54-6bc455063dc8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 565,
+    "prompt_tokens": 761,
+    "total_tokens": 1326
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'教学质量评估导向'误译为'guidance for teaching quality evaluation'（应为'orientation toward teaching quality assessment'）；'考试的合格与否'直译为'if the exams... are qualified or not'不符合英语学术表达习惯（应译为'whether a university’s examination system meets quality standards'）；'全面把握'译作'comprehensive mastering'语法错误且语义僵硬（应为'holistic understanding'或'comprehensive grasp'）；'科学命题'译为'setting questions scientifically'不准确（标准术语是'scientific item development'或'rigorous test design'）；且漏译'在此基础上'的逻辑衔接功能。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'教学质量评估导向'（应体现制度性/政策性取向）、'合格'（非个体能力合格而是系统达标）、'科学命题'（教育测量学专指）译法均不恰当；语法层面存在主谓搭配错误（'relying more on the comprehensive mastering... as well as the setting questions...'中两个动名词结构并列但逻辑主语不一致）、冠词缺失（'a college'泛指不当，源文'一所大学'特指语境下应为'a given university'或'any university'）、介词误用（'on this basis'未显化'此'所指，导致指代模糊）；整体句式结构未能清晰复现源文‘更在于……以及……’的递进强调关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语文化习语，但将中国高等教育语境中的‘考试合格’这一行政化表述转化为国际通行的‘examination system meets quality standards’可提升跨文化可理解性；当前译文偏向字面直译，但未出现文化冒犯或严重错位，基本符合目标文化对学术文本的中立、客观期待。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配高等教育评估领域的专业语境：'qualified exams'易被误解为考生通过考试，而非考试体系本身的信效度达标；未采用领域惯例术语（如'assessment literacy', 'test validity', 'curriculum-aligned assessment'），也未体现‘教师教学学术能力’这一隐含重点；学术风格基本成立但术语精度不足，影响专业读者理解。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'教学质量评估导向'误译为'guidance for teaching quality evaluation'（应为'orientation toward teaching quality assessment'）；'考试的合格与否'直译为'if the exams... are qualified or not'不符合英语学术表达习惯（应译为'whether a university’s examination system meets quality standards'）；'全面把握'译作'comprehensive mastering'语法错误且语义僵硬（应为'holistic understanding'或'comprehensive grasp'）；'科学命题'译为'setting questions scientifically'不准确（标准术语是'scientific item development'或'rigorous test design'）；且漏译'在此基础上'的逻辑衔接功能。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'教学质量评估导向'（应体现制度性/政策性取向）、'合格'（非个体能力合格而是系统达标）、'科学命题'（教育测量学专指）译法均不恰当；语法层面存在主谓搭配错误（'relying more on the comprehensive mastering... as well as the setting questions...'中两个动名词结构并列但逻辑主语不一致）、冠词缺失（'a college'泛指不当，源文'一所大学'特指语境下应为'a given university'或'any university'）、介词误用（'on this basis'未显化'此'所指，导致指代模糊）；整体句式结构未能清晰复现源文‘更在于……以及……’的递进强调关系。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语文化习语，但将中国高等教育语境中的‘考试合格’这一行政化表述转化为国际通行的‘examination system meets quality standards’可提升跨文化可理解性；当前译文偏向字面直译，但未出现文化冒犯或严重错位，基本符合目标文化对学术文本的中立、客观期待。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配高等教育评估领域的专业语境：'qualified exams'易被误解为考生通过考试，而非考试体系本身的信效度达标；未采用领域惯例术语（如'assessment literacy', 'test validity', 'curriculum-aligned assessment'），也未体现‘教师教学学术能力’这一隐含重点；学术风格基本成立但术语精度不足，影响专业读者理解。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017388,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

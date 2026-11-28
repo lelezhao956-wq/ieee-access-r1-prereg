@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0138",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "527c013fc4fd470d3626dbde8cd46b2399e1cd1571bcac15fbd57703e898f0b9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7f9dfdadd75c385941b5154af721e7a9fca01fb2f9aca36326f008a287437d55",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:15.057+00:00",
+  "response_received_utc": "2026-11-27T21:44:23.412+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:15.057+00:00",
+  "latency_seconds": 8.355,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:15.057+00:00",
+    "received_utc": "2026-11-27T21:44:23.412+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.355,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'check out'错误译为'退房'，严重偏离源文'完成购买并结账'的语义；'discounted postage rate'译为'折扣邮资'虽基本可懂，但未体现'自动享有的优惠运费费率'这一关键商业逻辑。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构对应源文指令性句式，但核心动词'check out'被误导向酒店场景，导致用户操作意图传递失败；'only once'位置调整后语义重心偏移，影响任务执行清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Check out'在电商语境中普遍译为'结算'或'下单'，而'退房'是典型酒店术语，属跨领域文化错配；中文电商用户无此认知映射，易引发操作困惑，但'照片选购+邮费优惠'整体场景仍可识别。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明确处于在线摄影服务购物流程语境，'check out'特指电商平台结账动作，译文脱离该上下文锚定至住宿场景，完全丧失原语境中的交易闭环与自动化优惠机制含义。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815856,
+   "id": "chatcmpl-6f911461-1868-98d3-b810-315ff211c7f9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 695,
+    "total_tokens": 1010
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'check out'错误译为'退房'，严重偏离源文'完成购买并结账'的语义；'discounted postage rate'译为'折扣邮资'虽基本可懂，但未体现'自动享有的优惠运费费率'这一关键商业逻辑。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构对应源文指令性句式，但核心动词'check out'被误导向酒店场景，导致用户操作意图传递失败；'only once'位置调整后语义重心偏移，影响任务执行清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Check out'在电商语境中普遍译为'结算'或'下单'，而'退房'是典型酒店术语，属跨领域文化错配；中文电商用户无此认知映射，易引发操作困惑，但'照片选购+邮费优惠'整体场景仍可识别。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明确处于在线摄影服务购物流程语境，'check out'特指电商平台结账动作，译文脱离该上下文锚定至住宿场景，完全丧失原语境中的交易闭环与自动化优惠机制含义。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'check out'错误译为'退房'，严重偏离源文'完成购买并结账'的语义；'discounted postage rate'译为'折扣邮资'虽基本可懂，但未体现'自动享有的优惠运费费率'这一关键商业逻辑。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文整体结构对应源文指令性句式，但核心动词'check out'被误导向酒店场景，导致用户操作意图传递失败；'only once'位置调整后语义重心偏移，影响任务执行清晰度。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Check out'在电商语境中普遍译为'结算'或'下单'，而'退房'是典型酒店术语，属跨领域文化错配；中文电商用户无此认知映射，易引发操作困惑，但'照片选购+邮费优惠'整体场景仍可识别。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明确处于在线摄影服务购物流程语境，'check out'特指电商平台结账动作，译文脱离该上下文锚定至住宿场景，完全丧失原语境中的交易闭环与自动化优惠机制含义。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001186,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

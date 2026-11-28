@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1787",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "216519d54721c391453302ad856f97510f1f66bb281a168d417fc0393c01d65e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a355980287b4df31b28bba4bd62ca0fa0b8313da367db5bf7cd84d566e42cbde",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:53.989+00:00",
+  "response_received_utc": "2026-11-27T22:29:10.021+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:53.989+00:00",
+  "latency_seconds": 16.032,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:53.989+00:00",
+    "received_utc": "2026-11-27T22:29:10.021+00:00",
+    "http_status": 200,
+    "latency_seconds": 16.032,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'加快补齐短板弱项'被直译为'accelerate the completion of shortcomings'，动宾搭配错误（shortcomings cannot be 'completed'）；'织密扎牢外防输入防线'中'织密扎牢'是形象化政经术语，译文'tighten the foreign defense import defense line'重复冗余、概念混乱（'foreign defense import defense'语义矛盾且生硬），且丢失'织密'（weave tightly）的隐喻义；'毫不放松、科学精准'语序与逻辑关系未准确体现（应强调'unrelenting yet scientific and precise'的辩证关系）。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'口岸城市'（正确译为'port cities'）、'疫情监测预警体系'（'epidemic monitoring and early warning system'）基本恰当，但'补齐短板弱项'未按政务文本惯例译为'address weaknesses and close gaps'；段落结构保留了源文并列逻辑，但末句语法松散、主谓不一致（'to accelerate... do a good job... and tighten...'中三个不定式并列但后两个缺乏主语承接，导致语义重心模糊）；语法层面存在冠词缺失（'the foreign defense import defense line'无冠词限定）、冗余重复（'foreign defense import defense'）、动词搭配不当等基础错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文政务话语中特有的修辞范式（如四字格'织密扎牢'、对仗结构'毫不放松、科学精准'）进行文化适配，未采用英语政策文本惯用的简洁权威表达（如'strengthen and solidify the outer defense against imported cases'）；'外防输入'作为中国疫情防控核心术语，应译为'establish a robust outer defense against imported cases'或类似标准化表述，而非字面拼凑的'foreign defense import defense line'，后者在英语政策语境中无对应概念且引发歧义（易误解为军事防御或贸易壁垒）；完全忽略目标读者（国际公共卫生/政策从业者）的认知框架和术语习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配公共卫生与政府治理专业语境：'完善机制'应译为'strengthen and refine mechanisms'而非' improving... mechanisms'（后者弱化制度建设力度）；'边境管控措施'宜译为'border control measures'虽可接受，但结合'口岸城市'上下文，'entry-point control measures'更精准；整段缺乏政策文本应有的正式度、紧凑性与术语一致性，不符合WHO或OECD等国际机构文件的语言规范；未提供必要背景锚定（如'外防输入'需隐含'imported COVID-19 cases'以明确对象）。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818534,
+   "id": "chatcmpl-900f58f5-2254-9b9d-ab5f-54be1973fe8a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 665,
+    "prompt_tokens": 805,
+    "total_tokens": 1470
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'加快补齐短板弱项'被直译为'accelerate the completion of shortcomings'，动宾搭配错误（shortcomings cannot be 'completed'）；'织密扎牢外防输入防线'中'织密扎牢'是形象化政经术语，译文'tighten the foreign defense import defense line'重复冗余、概念混乱（'foreign defense import defense'语义矛盾且生硬），且丢失'织密'（weave tightly）的隐喻义；'毫不放松、科学精准'语序与逻辑关系未准确体现（应强调'unrelenting yet scientific and precise'的辩证关系）。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'口岸城市'（正确译为'port cities'）、'疫情监测预警体系'（'epidemic monitoring and early warning system'）基本恰当，但'补齐短板弱项'未按政务文本惯例译为'address weaknesses and close gaps'；段落结构保留了源文并列逻辑，但末句语法松散、主谓不一致（'to accelerate... do a good job... and tighten...'中三个不定式并列但后两个缺乏主语承接，导致语义重心模糊）；语法层面存在冠词缺失（'the foreign defense import defense line'无冠词限定）、冗余重复（'foreign defense import defense'）、动词搭配不当等基础错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文政务话语中特有的修辞范式（如四字格'织密扎牢'、对仗结构'毫不放松、科学精准'）进行文化适配，未采用英语政策文本惯用的简洁权威表达（如'strengthen and solidify the outer defense against imported cases'）；'外防输入'作为中国疫情防控核心术语，应译为'establish a robust outer defense against imported cases'或类似标准化表述，而非字面拼凑的'foreign defense import defense line'，后者在英语政策语境中无对应概念且引发歧义（易误解为军事防御或贸易壁垒）；完全忽略目标读者（国际公共卫生/政策从业者）的认知框架和术语习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配公共卫生与政府治理专业语境：'完善机制'应译为'strengthen and refine mechanisms'而非' improving... mechanisms'（后者弱化制度建设力度）；'边境管控措施'宜译为'border control measures'虽可接受，但结合'口岸城市'上下文，'entry-point control measures'更精准；整段缺乏政策文本应有的正式度、紧凑性与术语一致性，不符合WHO或OECD等国际机构文件的语言规范；未提供必要背景锚定（如'外防输入'需隐含'imported COVID-19 cases'以明确对象）。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'加快补齐短板弱项'被直译为'accelerate the completion of shortcomings'，动宾搭配错误（shortcomings cannot be 'completed'）；'织密扎牢外防输入防线'中'织密扎牢'是形象化政经术语，译文'tighten the foreign defense import defense line'重复冗余、概念混乱（'foreign defense import defense'语义矛盾且生硬），且丢失'织密'（weave tightly）的隐喻义；'毫不放松、科学精准'语序与逻辑关系未准确体现（应强调'unrelenting yet scientific and precise'的辩证关系）。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'口岸城市'（正确译为'port cities'）、'疫情监测预警体系'（'epidemic monitoring and early warning system'）基本恰当，但'补齐短板弱项'未按政务文本惯例译为'address weaknesses and close gaps'；段落结构保留了源文并列逻辑，但末句语法松散、主谓不一致（'to accelerate... do a good job... and tighten...'中三个不定式并列但后两个缺乏主语承接，导致语义重心模糊）；语法层面存在冠词缺失（'the foreign defense import defense line'无冠词限定）、冗余重复（'foreign defense import defense'）、动词搭配不当等基础错误。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对中文政务话语中特有的修辞范式（如四字格'织密扎牢'、对仗结构'毫不放松、科学精准'）进行文化适配，未采用英语政策文本惯用的简洁权威表达（如'strengthen and solidify the outer defense against imported cases'）；'外防输入'作为中国疫情防控核心术语，应译为'establish a robust outer defense against imported cases'或类似标准化表述，而非字面拼凑的'foreign defense import defense line'，后者在英语政策语境中无对应概念且引发歧义（易误解为军事防御或贸易壁垒）；完全忽略目标读者（国际公共卫生/政策从业者）的认知框架和术语习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配公共卫生与政府治理专业语境：'完善机制'应译为'strengthen and refine mechanisms'而非' improving... mechanisms'（后者弱化制度建设力度）；'边境管控措施'宜译为'border control measures'虽可接受，但结合'口岸城市'上下文，'entry-point control measures'更精准；整段缺乏政策文本应有的正式度、紧凑性与术语一致性，不符合WHO或OECD等国际机构文件的语言规范；未提供必要背景锚定（如'外防输入'需隐含'imported COVID-19 cases'以明确对象）。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001974,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

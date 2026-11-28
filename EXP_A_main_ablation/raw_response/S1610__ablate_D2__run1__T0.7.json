@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1610",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "71fe64522d9b02ad70fccb8a34cdd96b282e78bec275bc1b571ac97d41cf5c55"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c37e26bc9c7f0e5000c93c90aa52f9228fa0c3d9cf21840e9869df5d65b401b8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:26.133+00:00",
+  "response_received_utc": "2026-11-27T22:15:28.152+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:26.133+00:00",
+  "latency_seconds": 2.019,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:26.133+00:00",
+    "received_utc": "2026-11-27T22:15:28.152+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.019,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "949f61b3-7f2a-43ca-bfc3-8486eb776276",
+   "object": "chat.completion",
+   "created": 1795817726,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“六稳”“六保”未展开）、误译（“国泰民安”音译为Guotai and Min'an）和歧义（“坚持稳中求进工作总基调”直译导致结构不清），部分文化负载词处理不当。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政治文献的正式语体，但术语处理不够专业（如“新发展理念”译为new development concept而非new development philosophy），且“六稳”“六保”等固定表述未提供解释，影响目标读者理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语“国泰民安”采用音译加直译，未考虑目标文化背景，造成理解障碍；“六稳”“六保”等中国特色表达未做跨文化适应，译文不符合目标文化的表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体适配政治文献的正式风格，但部分术语（如“新发展理念”）和固定表述（如“六稳”“六保”）的处理不够一致和专业，缺乏必要的背景信息帮助读者理解源文细节。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 322,
+    "total_tokens": 1143,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 565
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“六稳”“六保”未展开）、误译（“国泰民安”音译为Guotai and Min'an）和歧义（“坚持稳中求进工作总基调”直译导致结构不清），部分文化负载词处理不当。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政治文献的正式语体，但术语处理不够专业（如“新发展理念”译为new development concept而非new development philosophy），且“六稳”“六保”等固定表述未提供解释，影响目标读者理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语“国泰民安”采用音译加直译，未考虑目标文化背景，造成理解障碍；“六稳”“六保”等中国特色表达未做跨文化适应，译文不符合目标文化的表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体适配政治文献的正式风格，但部分术语（如“新发展理念”）和固定表述（如“六稳”“六保”）的处理不够一致和专业，缺乏必要的背景信息帮助读者理解源文细节。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“六稳”“六保”未展开）、误译（“国泰民安”音译为Guotai and Min'an）和歧义（“坚持稳中求进工作总基调”直译导致结构不清），部分文化负载词处理不当。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配政治文献的正式语体，但术语处理不够专业（如“新发展理念”译为new development concept而非new development philosophy），且“六稳”“六保”等固定表述未提供解释，影响目标读者理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语“国泰民安”采用音译加直译，未考虑目标文化背景，造成理解障碍；“六稳”“六保”等中国特色表达未做跨文化适应，译文不符合目标文化的表达规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体适配政治文献的正式风格，但部分术语（如“新发展理念”）和固定表述（如“六稳”“六保”）的处理不够一致和专业，缺乏必要的背景信息帮助读者理解源文细节。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00185812,
+ "api_key_env_var": "LLM_API_KEY"
+}

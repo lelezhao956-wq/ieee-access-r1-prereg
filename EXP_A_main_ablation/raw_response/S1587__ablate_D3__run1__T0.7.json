@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1587",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3f93956cd747c9b3d130a13bbccd4c0515d1cf930fb66235044d2629d7d196f1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c1a0ac86caed2f89e23edb881f828ada83091510af15c4206cbdf8c5d74a93ca",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:09:43.934+00:00",
+  "response_received_utc": "2026-11-27T23:09:46.265+00:00",
+  "first_request_sent_utc": "2026-11-27T23:09:43.934+00:00",
+  "latency_seconds": 2.331,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:09:43.934+00:00",
+    "received_utc": "2026-11-27T23:09:46.265+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.331,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b83827d6-c165-4a38-a665-07541fd6f66d",
+   "object": "chat.completion",
+   "created": 1795820984,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确，但'面对高利贷'译为'In the face of loan sharks'略显生硬，且'为啥不报警'的主语缺失在译文中以'you'补充，但源文隐含主语可能为'人们'或'受害者'，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'高利贷'译为'loan sharks'恰当，但'报警'译为'call the police'准确；整体传达源文含义，但'是否有难处'译为'if there were any difficulties'稍显泛化，未完全体现'难处'的语境含义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化，'loan sharks'和'call the police'为英语常用表达，但'电影里'译为'In the movie'清晰，未提供额外背景信息，但源文本身已足够。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，术语处理得当，语言风格自然，但'面对高利贷'的译法在英语中稍显不自然，整体一致性良好。\"},\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 295,
+    "total_tokens": 863,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 184
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确，但'面对高利贷'译为'In the face of loan sharks'略显生硬，且'为啥不报警'的主语缺失在译文中以'you'补充，但源文隐含主语可能为'人们'或'受害者'，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'高利贷'译为'loan sharks'恰当，但'报警'译为'call the police'准确；整体传达源文含义，但'是否有难处'译为'if there were any difficulties'稍显泛化，未完全体现'难处'的语境含义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化，'loan sharks'和'call the police'为英语常用表达，但'电影里'译为'In the movie'清晰，未提供额外背景信息，但源文本身已足够。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，术语处理得当，语言风格自然，但'面对高利贷'的译法在英语中稍显不自然，整体一致性良好。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确，但'面对高利贷'译为'In the face of loan sharks'略显生硬，且'为啥不报警'的主语缺失在译文中以'you'补充，但源文隐含主语可能为'人们'或'受害者'，存在轻微语义偏差。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'高利贷'译为'loan sharks'恰当，但'报警'译为'call the police'准确；整体传达源文含义，但'是否有难处'译为'if there were any difficulties'稍显泛化，未完全体现'难处'的语境含义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化，'loan sharks'和'call the police'为英语常用表达，但'电影里'译为'In the movie'清晰，未提供额外背景信息，但源文本身已足够。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配任务背景，术语处理得当，语言风格自然，但'面对高利贷'的译法在英语中稍显不自然，整体一致性良好。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00137168,
+ "api_key_env_var": "LLM_API_KEY"
+}

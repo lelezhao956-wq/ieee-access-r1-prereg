@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1116",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "37e62d0c8f0295238c68c285f21326b548a443102024b8b0fb27daf22447d925"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "924d574cd17c60271b24c2efdaf91683afa2876583b6755af5de6c384635d169",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:08:29.019+00:00",
+  "response_received_utc": "2026-11-27T23:08:31.772+00:00",
+  "first_request_sent_utc": "2026-11-27T23:08:29.019+00:00",
+  "latency_seconds": 2.752,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:08:29.019+00:00",
+    "received_utc": "2026-11-27T23:08:31.772+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.752,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "affdecdf-4d2c-493f-84b1-c45bf2a12d73",
+   "object": "chat.completion",
+   "created": 1795820909,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文遗漏了关键信息“实现港内船舶‘一次靠泊、多项服务’”，且错误地将“船舶维修与船舶应急救援服务”拆分为独立特色，导致源文核心含义严重丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“政务服务”译为“government affairs services”基本恰当，但“水上绿色综合服务区”结构处理生硬，且主要短语“一次靠泊、多项服务”完全缺失，未按步骤完整评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了绿色环保和服务的概念，但“政务服务”的译法可能让目标文化读者费解，且未对“一次靠泊、多项服务”这一中国航运特色表达做任何文化适应处理。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业语境下不完整，缺失核心服务模式描述，且句子结构破碎（如“berthing and multiple services”前无主语），无法满足目标语言在专业领域的完整性和连贯性要求。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 679,
+    "completion_tokens": 291,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 679
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文遗漏了关键信息“实现港内船舶‘一次靠泊、多项服务’”，且错误地将“船舶维修与船舶应急救援服务”拆分为独立特色，导致源文核心含义严重丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“政务服务”译为“government affairs services”基本恰当，但“水上绿色综合服务区”结构处理生硬，且主要短语“一次靠泊、多项服务”完全缺失，未按步骤完整评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了绿色环保和服务的概念，但“政务服务”的译法可能让目标文化读者费解，且未对“一次靠泊、多项服务”这一中国航运特色表达做任何文化适应处理。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业语境下不完整，缺失核心服务模式描述，且句子结构破碎（如“berthing and multiple services”前无主语），无法满足目标语言在专业领域的完整性和连贯性要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文遗漏了关键信息“实现港内船舶‘一次靠泊、多项服务’”，且错误地将“船舶维修与船舶应急救援服务”拆分为独立特色，导致源文核心含义严重丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“政务服务”译为“government affairs services”基本恰当，但“水上绿色综合服务区”结构处理生硬，且主要短语“一次靠泊、多项服务”完全缺失，未按步骤完整评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了绿色环保和服务的概念，但“政务服务”的译法可能让目标文化读者费解，且未对“一次靠泊、多项服务”这一中国航运特色表达做任何文化适应处理。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文在专业语境下不完整，缺失核心服务模式描述，且句子结构破碎（如“berthing and multiple services”前无主语），无法满足目标语言在专业领域的完整性和连贯性要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001843,
+ "api_key_env_var": "LLM_API_KEY"
+}

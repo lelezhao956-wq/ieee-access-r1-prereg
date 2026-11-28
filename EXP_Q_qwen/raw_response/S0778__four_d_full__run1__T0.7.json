@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0778",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8b92dbfbc594fa5505c61350384e37d59f1c2a13ff6a222810484cb4a1720cd9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6bc8b771cf0a2494d5487854425c24011173bf09dfedb0da3a2639c3937ff84f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:06.870+00:00",
+  "response_received_utc": "2026-11-27T21:58:20.265+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:06.870+00:00",
+  "latency_seconds": 13.395,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:06.870+00:00",
+    "received_utc": "2026-11-27T21:58:20.265+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.395,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语序错位和逻辑倒置：'following a whistleblower's evidence to MPs' 被错误译为'在向国会议员提供举报人证据后'，实则应是'在举报人向国会议员提交证据之后'，且'faced awkward questions... following...' 是因果关系（因举报证据曝光，故部长们被质询），而译文将'提供证据'的主语误植为部长们，造成事实性误译；'Afghan withdrawal effort' 译为'阿富汗撤军努力'生硬且未体现其作为已发生政治事件的特定指称（实指2021年美军及盟军仓促撤离行动），语义归因失准。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如 'whistleblower's evidence to MPs' 被误译为主动提供而非被动呈交，'awkward questions' 未体现其政治问责语境下的尖锐性与舆论压力；语法层面将时间状语从句 'following...' 错置为前导动作，违背英语原句因果时序；整体结构未能还原源文‘拨款宣布’作为新事件、‘部长受质询’作为前置触发事件的新闻逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽将 'whistleblower' 译为‘举报人’符合中文法律语境，但未加注说明其在英美政治语境中特指揭露政府不当行为的内部知情人（如涉阿富汗行动的情报人员），缺乏对目标文化读者理解该角色分量的必要铺垫；'ministers' 泛译为‘部长们’未体现英国议会制下‘内阁大臣’的政治权重，但尚属可接受范畴。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离国际政治新闻的专业语境：未体现‘Afghan withdrawal’特指2021年8月塔利班重掌政权前的混乱撤离，亦未呼应英国公众对政府危机应对能力的普遍质疑；‘awkward questions’ 在此语境实为议会质询（parliamentary scrutiny）中的严厉问责，译为‘尴尬问题’弱化了制度性监督力度，不符合专业政治报道的语言规范。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816687,
+   "id": "chatcmpl-e71f6a6f-5d31-91fb-9057-2f3f1fc08c76",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 545,
+    "prompt_tokens": 730,
+    "total_tokens": 1275
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语序错位和逻辑倒置：'following a whistleblower's evidence to MPs' 被错误译为'在向国会议员提供举报人证据后'，实则应是'在举报人向国会议员提交证据之后'，且'faced awkward questions... following...' 是因果关系（因举报证据曝光，故部长们被质询），而译文将'提供证据'的主语误植为部长们，造成事实性误译；'Afghan withdrawal effort' 译为'阿富汗撤军努力'生硬且未体现其作为已发生政治事件的特定指称（实指2021年美军及盟军仓促撤离行动），语义归因失准。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如 'whistleblower's evidence to MPs' 被误译为主动提供而非被动呈交，'awkward questions' 未体现其政治问责语境下的尖锐性与舆论压力；语法层面将时间状语从句 'following...' 错置为前导动作，违背英语原句因果时序；整体结构未能还原源文‘拨款宣布’作为新事件、‘部长受质询’作为前置触发事件的新闻逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽将 'whistleblower' 译为‘举报人’符合中文法律语境，但未加注说明其在英美政治语境中特指揭露政府不当行为的内部知情人（如涉阿富汗行动的情报人员），缺乏对目标文化读者理解该角色分量的必要铺垫；'ministers' 泛译为‘部长们’未体现英国议会制下‘内阁大臣’的政治权重，但尚属可接受范畴。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离国际政治新闻的专业语境：未体现‘Afghan withdrawal’特指2021年8月塔利班重掌政权前的混乱撤离，亦未呼应英国公众对政府危机应对能力的普遍质疑；‘awkward questions’ 在此语境实为议会质询（parliamentary scrutiny）中的严厉问责，译为‘尴尬问题’弱化了制度性监督力度，不符合专业政治报道的语言规范。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语序错位和逻辑倒置：'following a whistleblower's evidence to MPs' 被错误译为'在向国会议员提供举报人证据后'，实则应是'在举报人向国会议员提交证据之后'，且'faced awkward questions... following...' 是因果关系（因举报证据曝光，故部长们被质询），而译文将'提供证据'的主语误植为部长们，造成事实性误译；'Afghan withdrawal effort' 译为'阿富汗撤军努力'生硬且未体现其作为已发生政治事件的特定指称（实指2021年美军及盟军仓促撤离行动），语义归因失准。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如 'whistleblower's evidence to MPs' 被误译为主动提供而非被动呈交，'awkward questions' 未体现其政治问责语境下的尖锐性与舆论压力；语法层面将时间状语从句 'following...' 错置为前导动作，违背英语原句因果时序；整体结构未能还原源文‘拨款宣布’作为新事件、‘部长受质询’作为前置触发事件的新闻逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽将 'whistleblower' 译为‘举报人’符合中文法律语境，但未加注说明其在英美政治语境中特指揭露政府不当行为的内部知情人（如涉阿富汗行动的情报人员），缺乏对目标文化读者理解该角色分量的必要铺垫；'ministers' 泛译为‘部长们’未体现英国议会制下‘内阁大臣’的政治权重，但尚属可接受范畴。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离国际政治新闻的专业语境：未体现‘Afghan withdrawal’特指2021年8月塔利班重掌政权前的混乱撤离，亦未呼应英国公众对政府危机应对能力的普遍质疑；‘awkward questions’ 在此语境实为议会质询（parliamentary scrutiny）中的严厉问责，译为‘尴尬问题’弱化了制度性监督力度，不符合专业政治报道的语言规范。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001674,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

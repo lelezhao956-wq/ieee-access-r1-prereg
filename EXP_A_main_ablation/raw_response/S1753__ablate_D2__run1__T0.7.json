@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1753",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "10aa13bb23ea414bbdd340b058029014dfa3723780225a07b8ae3eedb90dbf9d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f2deae21ef4488153d2da0678fc5f089d62105f30abe99acd50bce4771d4ecf8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:05:36.228+00:00",
+  "response_received_utc": "2026-11-27T23:05:37.879+00:00",
+  "first_request_sent_utc": "2026-11-27T23:05:36.228+00:00",
+  "latency_seconds": 1.65,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:05:36.228+00:00",
+    "received_utc": "2026-11-27T23:05:37.879+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.65,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f10981c5-62bf-443a-a1c0-ddb34cb75ae1",
+   "object": "chat.completion",
+   "created": 1795820736,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达核心意思，但'四个出风口'误译为'four outputs'（应为four air outlets），'散热没问题'结构生硬易生歧义，'值得推荐'译为'it is recommended'丢失了'值得'的推荐价值含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"评估维度已按要求覆盖语义、文化、语境三方面，但译文本身在语法和术语上问题较多，整体评分需综合反映这些缺陷。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未涉及明显文化习语，但'值得推荐'的推荐语气在英文中未恰当本地化，'it is recommended'过于被动生硬，不符合产品评价的常见表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为产品评价，'出风口'应译为air outlets而非outputs，'散热'用heat dissipation尚可但搭配不当，整体语言风格不符合英文产品评论的专业语境。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 542,
+    "completion_tokens": 258,
+    "total_tokens": 800,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 158
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达核心意思，但'四个出风口'误译为'four outputs'（应为four air outlets），'散热没问题'结构生硬易生歧义，'值得推荐'译为'it is recommended'丢失了'值得'的推荐价值含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"评估维度已按要求覆盖语义、文化、语境三方面，但译文本身在语法和术语上问题较多，整体评分需综合反映这些缺陷。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未涉及明显文化习语，但'值得推荐'的推荐语气在英文中未恰当本地化，'it is recommended'过于被动生硬，不符合产品评价的常见表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为产品评价，'出风口'应译为air outlets而非outputs，'散热'用heat dissipation尚可但搭配不当，整体语言风格不符合英文产品评论的专业语境。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本传达核心意思，但'四个出风口'误译为'four outputs'（应为four air outlets），'散热没问题'结构生硬易生歧义，'值得推荐'译为'it is recommended'丢失了'值得'的推荐价值含义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"评估维度已按要求覆盖语义、文化、语境三方面，但译文本身在语法和术语上问题较多，整体评分需综合反映这些缺陷。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未涉及明显文化习语，但'值得推荐'的推荐语气在英文中未恰当本地化，'it is recommended'过于被动生硬，不符合产品评价的常见表达习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"作为产品评价，'出风口'应译为air outlets而非outputs，'散热'用heat dissipation尚可但搭配不当，整体语言风格不符合英文产品评论的专业语境。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00119768,
+ "api_key_env_var": "LLM_API_KEY"
+}

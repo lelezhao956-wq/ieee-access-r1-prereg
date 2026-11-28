@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1039",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7cb071b084d8e9cc239cd1b50d45983128a913b698489caf26dd50f3e9795a03"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a80bf2334540684a3969d5918b85b2b407cdf080702d69026b68870b5d3a9ab8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:14.660+00:00",
+  "response_received_utc": "2026-11-27T21:37:27.742+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:14.660+00:00",
+  "latency_seconds": 13.083,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:14.660+00:00",
+    "received_utc": "2026-11-27T21:37:27.742+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.083,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'音体美'被直译为'music, body and beauty'，完全失真（正确应为'music, physical education, and art'）；'校园文化能力'误译为'campus culture ability'（实指组织校园文化活动的能力）；'一专多能'译为'multi-skilled'模糊不准确（应体现'专业精深+跨领域能力'内涵）；'缓解…缺乏的问题'语法错误且语义冗余（'alleviate the problem of the shortage' → 'address the shortage'）；'body'属致命误译，造成语义污染。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语标定失败（未识别'音体美'为固定教育领域缩略语）；准确性评估缺失关键误译归因；段落结构虽保留源文并列逻辑但未修正病句；语法优先分析缺位，未指出'can master…, update…, master…, improve…, build…, and alleviate…'中主语一致性与情态动词滥用问题（'they can'无法对应源文'使他们…'的使役结构）。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'音体美'是中文基础教育特有学科分类术语，译文未映射至英语教育体系中通行的'MPEA'（Music, Physical Education, and Art）或全称表述，'body and beauty'触发西方语境下对body positivity/beauty industry的歧义联想，构成严重文化误读；未按目标文化惯例将'乡村教师短缺'置于教育公平/城乡资源分配框架下重构表达，丧失政策文本应有的文化定位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配中国基础教育政策文本语境，'校园文化能力''自我发展能力'等术语需对应教育部《义务教育课程方案》英文版标准译法（如'campus cultural activities competence'/'professional self-development capacity'）；'一专多能'须参照《新时代基础教育强师计划》英译惯例处理为'specialized yet versatile'；整体风格偏离政策文件所需的庄重性与术语精确性。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815435,
+   "id": "chatcmpl-65aed0dd-85b0-9226-9af1-6fddaa560043",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 526,
+    "prompt_tokens": 821,
+    "total_tokens": 1347
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'音体美'被直译为'music, body and beauty'，完全失真（正确应为'music, physical education, and art'）；'校园文化能力'误译为'campus culture ability'（实指组织校园文化活动的能力）；'一专多能'译为'multi-skilled'模糊不准确（应体现'专业精深+跨领域能力'内涵）；'缓解…缺乏的问题'语法错误且语义冗余（'alleviate the problem of the shortage' → 'address the shortage'）；'body'属致命误译，造成语义污染。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语标定失败（未识别'音体美'为固定教育领域缩略语）；准确性评估缺失关键误译归因；段落结构虽保留源文并列逻辑但未修正病句；语法优先分析缺位，未指出'can master…, update…, master…, improve…, build…, and alleviate…'中主语一致性与情态动词滥用问题（'they can'无法对应源文'使他们…'的使役结构）。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'音体美'是中文基础教育特有学科分类术语，译文未映射至英语教育体系中通行的'MPEA'（Music, Physical Education, and Art）或全称表述，'body and beauty'触发西方语境下对body positivity/beauty industry的歧义联想，构成严重文化误读；未按目标文化惯例将'乡村教师短缺'置于教育公平/城乡资源分配框架下重构表达，丧失政策文本应有的文化定位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配中国基础教育政策文本语境，'校园文化能力''自我发展能力'等术语需对应教育部《义务教育课程方案》英文版标准译法（如'campus cultural activities competence'/'professional self-development capacity'）；'一专多能'须参照《新时代基础教育强师计划》英译惯例处理为'specialized yet versatile'；整体风格偏离政策文件所需的庄重性与术语精确性。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'音体美'被直译为'music, body and beauty'，完全失真（正确应为'music, physical education, and art'）；'校园文化能力'误译为'campus culture ability'（实指组织校园文化活动的能力）；'一专多能'译为'multi-skilled'模糊不准确（应体现'专业精深+跨领域能力'内涵）；'缓解…缺乏的问题'语法错误且语义冗余（'alleviate the problem of the shortage' → 'address the shortage'）；'body'属致命误译，造成语义污染。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语标定失败（未识别'音体美'为固定教育领域缩略语）；准确性评估缺失关键误译归因；段落结构虽保留源文并列逻辑但未修正病句；语法优先分析缺位，未指出'can master…, update…, master…, improve…, build…, and alleviate…'中主语一致性与情态动词滥用问题（'they can'无法对应源文'使他们…'的使役结构）。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'音体美'是中文基础教育特有学科分类术语，译文未映射至英语教育体系中通行的'MPEA'（Music, Physical Education, and Art）或全称表述，'body and beauty'触发西方语境下对body positivity/beauty industry的歧义联想，构成严重文化误读；未按目标文化惯例将'乡村教师短缺'置于教育公平/城乡资源分配框架下重构表达，丧失政策文本应有的文化定位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配中国基础教育政策文本语境，'校园文化能力''自我发展能力'等术语需对应教育部《义务教育课程方案》英文版标准译法（如'campus cultural activities competence'/'professional self-development capacity'）；'一专多能'须参照《新时代基础教育强师计划》英译惯例处理为'specialized yet versatile'；整体风格偏离政策文件所需的庄重性与术语精确性。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017088,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

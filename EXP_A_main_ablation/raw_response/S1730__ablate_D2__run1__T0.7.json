@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1730",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b19b92b36ce02b5ddf9c2cb4302d6a7f1301d24e3a3327305ce34086bc1efee1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bd80ee3bdf3cf6551dfde3cc516dba076f40f30a3953eda5c8f030becb3ccd74",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:32.467+00:00",
+  "response_received_utc": "2026-11-27T22:01:34.780+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:32.467+00:00",
+  "latency_seconds": 2.313,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:32.467+00:00",
+    "received_utc": "2026-11-27T22:01:34.780+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.313,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ba2de985-0b38-47a1-965c-777c33aafacb",
+   "object": "chat.completion",
+   "created": 1795816892,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'China'来限定'leader of Taiwan'，构成政治性误译；同时'video'作为名词使用不当，'all over the whole world'冗余，但核心信息基本传达。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在评估维度中定义，无法评估。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将'台湾领导人'处理为'leader of Taiwan, China'，在目标文化中构成敏感政治误读，未做恰当文化调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配正式会议报道的语域，'held in a way of video'等表达不符合目标语言专业规范，且政治语境处理失当。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 215,
+    "total_tokens": 809,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 210
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'China'来限定'leader of Taiwan'，构成政治性误译；同时'video'作为名词使用不当，'all over the whole world'冗余，但核心信息基本传达。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在评估维度中定义，无法评估。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将'台湾领导人'处理为'leader of Taiwan, China'，在目标文化中构成敏感政治误读，未做恰当文化调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配正式会议报道的语域，'held in a way of video'等表达不符合目标语言专业规范，且政治语境处理失当。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文添加了源文没有的'China'来限定'leader of Taiwan'，构成政治性误译；同时'video'作为名词使用不当，'all over the whole world'冗余，但核心信息基本传达。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在评估维度中定义，无法评估。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将'台湾领导人'处理为'leader of Taiwan, China'，在目标文化中构成敏感政治误读，未做恰当文化调整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配正式会议报道的语域，'held in a way of video'等表达不符合目标语言专业规范，且政治语境处理失当。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00107768,
+ "api_key_env_var": "LLM_API_KEY"
+}

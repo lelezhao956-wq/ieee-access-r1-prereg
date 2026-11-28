@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0055",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "03befc77cb6412f4e712413ac5a012387baaf54c39bc2ce89ef0ffe3038a6a45"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e4bed8ea95681886bee80def9a558397ec7182ff35827c682201287e0a372fbc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:16.645+00:00",
+  "response_received_utc": "2026-11-27T21:37:25.916+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:16.645+00:00",
+  "latency_seconds": 9.271,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:16.645+00:00",
+    "received_utc": "2026-11-27T21:37:25.916+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.271,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在关键错误：'restaurand'明显是'restaurant'的拼写错误，译文未纠正而直接音译为'Restaurand'，造成语义失真；'were not able to response'中'response'应为'respond'，译文‘无法回应’虽可理解，但未体现原文语法错误背后的非母语者表达特征，削弱了语义归因准确性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并映射了源文中的两个核心行动对象（餐厅、骑手）和两个行为（打电话、未回应）及态度表达（道歉），结构清晰对应，无信息增删或错位，提示意图路由完整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文‘打电话给……’‘骑手’‘我道歉’均为符合中国本地生活语境的自然表达，‘骑手’精准对应外卖平台文化中的常用称谓，无直译生硬感，文化适配度高。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于外卖订单异常场景下完全合理，‘打电话给餐厅和骑手’‘无法回应’‘道歉’构成连贯的服务沟通逻辑，语境锚定准确；唯一弱项是未通过加注或意译处理‘Restaurand’这一明显拼写错误以暗示原文可靠性问题。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815437,
+   "id": "chatcmpl-13c98dcd-f5bd-9c43-93fd-4c96456bcc30",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 688,
+    "total_tokens": 1046
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在关键错误：'restaurand'明显是'restaurant'的拼写错误，译文未纠正而直接音译为'Restaurand'，造成语义失真；'were not able to response'中'response'应为'respond'，译文‘无法回应’虽可理解，但未体现原文语法错误背后的非母语者表达特征，削弱了语义归因准确性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并映射了源文中的两个核心行动对象（餐厅、骑手）和两个行为（打电话、未回应）及态度表达（道歉），结构清晰对应，无信息增删或错位，提示意图路由完整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文‘打电话给……’‘骑手’‘我道歉’均为符合中国本地生活语境的自然表达，‘骑手’精准对应外卖平台文化中的常用称谓，无直译生硬感，文化适配度高。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于外卖订单异常场景下完全合理，‘打电话给餐厅和骑手’‘无法回应’‘道歉’构成连贯的服务沟通逻辑，语境锚定准确；唯一弱项是未通过加注或意译处理‘Restaurand’这一明显拼写错误以暗示原文可靠性问题。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文意思，但存在关键错误：'restaurand'明显是'restaurant'的拼写错误，译文未纠正而直接音译为'Restaurand'，造成语义失真；'were not able to response'中'response'应为'respond'，译文‘无法回应’虽可理解，但未体现原文语法错误背后的非母语者表达特征，削弱了语义归因准确性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确识别并映射了源文中的两个核心行动对象（餐厅、骑手）和两个行为（打电话、未回应）及态度表达（道歉），结构清晰对应，无信息增删或错位，提示意图路由完整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中文‘打电话给……’‘骑手’‘我道歉’均为符合中国本地生活语境的自然表达，‘骑手’精准对应外卖平台文化中的常用称谓，无直译生硬感，文化适配度高。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于外卖订单异常场景下完全合理，‘打电话给餐厅和骑手’‘无法回应’‘道歉’构成连贯的服务沟通逻辑，语境锚定准确；唯一弱项是未通过加注或意译处理‘Restaurand’这一明显拼写错误以暗示原文可靠性问题。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012664,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1429",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "59864ae28fe519d256403966f20976560dfe0d721773f70b5ae037bb8c2dab86"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3fa9ef486145f4a23b72ced803a787c31366cabc4f65bb50d0cfbf6dcf655022",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:33:50.227+00:00",
+  "response_received_utc": "2026-11-27T22:33:52.702+00:00",
+  "first_request_sent_utc": "2026-11-27T22:33:50.227+00:00",
+  "latency_seconds": 2.475,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:33:50.227+00:00",
+    "received_utc": "2026-11-27T22:33:52.702+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.475,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "969f992f-378e-473a-9e68-c69994307dc7",
+   "object": "chat.completion",
+   "created": 1795818830,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：'没想到'被错误处理为'I didn't expect'后接完整从句，造成语法混乱；'晶圆制造服务'译为'wafer manufacturing services'基本正确，但'foundry wafers'误译了'做晶圆代工'（应为'do foundry'或'provide foundry services'），且'giants'前缺少定冠词，整体语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'晶圆代工'译法不当（'foundry wafers'非标准表达），译文语法结构有误（'I didn't expect giants who...but now they also have to...'句子结构不完整），导致源文含义未能准确传达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本保留了原文的对比和转折意味，但'当年'译为'back then'尚可，'看不起'译为'looked down on'恰当，然而整体表达不符合目标语言规范，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文在整体上未能准确传达源文意思，存在语法和语义错误，影响理解。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 664,
+    "completion_tokens": 313,
+    "total_tokens": 977,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：'没想到'被错误处理为'I didn't expect'后接完整从句，造成语法混乱；'晶圆制造服务'译为'wafer manufacturing services'基本正确，但'foundry wafers'误译了'做晶圆代工'（应为'do foundry'或'provide foundry services'），且'giants'前缺少定冠词，整体语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'晶圆代工'译法不当（'foundry wafers'非标准表达），译文语法结构有误（'I didn't expect giants who...but now they also have to...'句子结构不完整），导致源文含义未能准确传达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本保留了原文的对比和转折意味，但'当年'译为'back then'尚可，'看不起'译为'looked down on'恰当，然而整体表达不符合目标语言规范，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文在整体上未能准确传达源文意思，存在语法和语义错误，影响理解。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在明显语义错误：'没想到'被错误处理为'I didn't expect'后接完整从句，造成语法混乱；'晶圆制造服务'译为'wafer manufacturing services'基本正确，但'foundry wafers'误译了'做晶圆代工'（应为'do foundry'或'provide foundry services'），且'giants'前缺少定冠词，整体语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'晶圆代工'译法不当（'foundry wafers'非标准表达），译文语法结构有误（'I didn't expect giants who...but now they also have to...'句子结构不完整），导致源文含义未能准确传达。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本保留了原文的对比和转折意味，但'当年'译为'back then'尚可，'看不起'译为'looked down on'恰当，然而整体表达不符合目标语言规范，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文后，译文在整体上未能准确传达源文意思，存在语法和语义错误，影响理解。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00141424,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1296",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ef2da4c1b7f8e3b8d3dc1c3e24d55277f3f883e2270ec87de93818c31c2f72db"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d89eb52e5f5a7a8dff069be10246e25dd3dbfb4d2ef86ee4cdb21b5d9e67fb8e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:24.351+00:00",
+  "response_received_utc": "2026-11-27T22:24:33.466+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:24.351+00:00",
+  "latency_seconds": 9.115,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:24.351+00:00",
+    "received_utc": "2026-11-27T22:24:33.466+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.115,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'上查的到'被误译为'check'，丢失'在系统/数据库中可查证'的权威性和完成性含义），'**'符号处理错误（应为强调或脱敏标记，非字面星号），且'quality should be OK'弱化了源文隐含的肯定判断与信任依据。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上查的到'未被准确解析为'is verifiable in the Hong Kong system/database'；语法结构松散（无主语、动词时态混乱），准确性差，段落结构未传达源文口语化但具专业验证意味的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'香港上查的到'隐含的跨境监管信任语境（如香港海关/机电署数据库可查序列号即表合规），直译'check'完全剥离该文化—制度性内涵；英语母语者无法从中推断验证行为的权威性与技术可行性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配机电产品进口/售后验证的专业语境，'serial number verification in Hong Kong'需明确主体（e.g., 'listed in HK Customs database'）；语言风格既非专业书面亦非自然口语，违反目标文化对技术验证表述的精准性要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818265,
+   "id": "chatcmpl-e5fd30a4-55f8-9f4e-8486-3b88dcb16c00",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 716,
+    "total_tokens": 1067
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'上查的到'被误译为'check'，丢失'在系统/数据库中可查证'的权威性和完成性含义），'**'符号处理错误（应为强调或脱敏标记，非字面星号），且'quality should be OK'弱化了源文隐含的肯定判断与信任依据。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上查的到'未被准确解析为'is verifiable in the Hong Kong system/database'；语法结构松散（无主语、动词时态混乱），准确性差，段落结构未传达源文口语化但具专业验证意味的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'香港上查的到'隐含的跨境监管信任语境（如香港海关/机电署数据库可查序列号即表合规），直译'check'完全剥离该文化—制度性内涵；英语母语者无法从中推断验证行为的权威性与技术可行性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配机电产品进口/售后验证的专业语境，'serial number verification in Hong Kong'需明确主体（e.g., 'listed in HK Customs database'）；语言风格既非专业书面亦非自然口语，违反目标文化对技术验证表述的精准性要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（'上查的到'被误译为'check'，丢失'在系统/数据库中可查证'的权威性和完成性含义），'**'符号处理错误（应为强调或脱敏标记，非字面星号），且'quality should be OK'弱化了源文隐含的肯定判断与信任依据。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'上查的到'未被准确解析为'is verifiable in the Hong Kong system/database'；语法结构松散（无主语、动词时态混乱），准确性差，段落结构未传达源文口语化但具专业验证意味的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'香港上查的到'隐含的跨境监管信任语境（如香港海关/机电署数据库可查序列号即表合规），直译'check'完全剥离该文化—制度性内涵；英语母语者无法从中推断验证行为的权威性与技术可行性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配机电产品进口/售后验证的专业语境，'serial number verification in Hong Kong'需明确主体（e.g., 'listed in HK Customs database'）；语言风格既非专业书面亦非自然口语，违反目标文化对技术验证表述的精准性要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012748,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

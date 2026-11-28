@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0076",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4829b24fc26c5788c7ed3e906c31074647fdc1b22b06dfbc8c0318843b9394c2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6f569f5a668f0f386fd95505f810113a006dc0fde3da4d16aabf22360b2a2ef7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:09.377+00:00",
+  "response_received_utc": "2026-11-27T22:00:12.460+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:09.377+00:00",
+  "latency_seconds": 3.083,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:09.377+00:00",
+    "received_utc": "2026-11-27T22:00:12.460+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.083,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "66a1fa7d-f4bd-4053-9f4d-a1702f121195",
+   "object": "chat.completion",
+   "created": 1795816809,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：\\\"waited until the two cashiers were busy\\\"被译为\\\"一直等到收银员忙完\\\"，将\\\"正忙\\\"误译为\\\"忙完\\\"，导致时间逻辑反转；\\\"walked right by them\\\"译为\\\"从收银员身边走出大门\\\"，丢失了\\\"径直从他们身边经过\\\"的语义；\\\"then\\\"的先后顺序在译文中弱化。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语\\\"were busy\\\"（正忙于其他事）被误译为\\\"忙完\\\"，属于核心动词时态与语义的错误处理；\\\"walked right by them\\\"中\\\"right by\\\"（紧挨着经过）的语义丢失，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"场景为普通商店出口收银员，文化上无特殊障碍，译文整体可理解，但\\\"忙完\\\"造成的逻辑偏差影响读者对情节的理解。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文语言风格自然、符合中文叙事习惯，但\\\"忙完\\\"与源文\\\"正忙\\\"的语境不符，削弱了同伙趁乱溜走的叙事逻辑，上下文一致性受损。\"}, \"overall_score\": 2.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 669,
+    "completion_tokens": 300,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 541
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：\\\"waited until the two cashiers were busy\\\"被译为\\\"一直等到收银员忙完\\\"，将\\\"正忙\\\"误译为\\\"忙完\\\"，导致时间逻辑反转；\\\"walked right by them\\\"译为\\\"从收银员身边走出大门\\\"，丢失了\\\"径直从他们身边经过\\\"的语义；\\\"then\\\"的先后顺序在译文中弱化。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语\\\"were busy\\\"（正忙于其他事）被误译为\\\"忙完\\\"，属于核心动词时态与语义的错误处理；\\\"walked right by them\\\"中\\\"right by\\\"（紧挨着经过）的语义丢失，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"场景为普通商店出口收银员，文化上无特殊障碍，译文整体可理解，但\\\"忙完\\\"造成的逻辑偏差影响读者对情节的理解。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文语言风格自然、符合中文叙事习惯，但\\\"忙完\\\"与源文\\\"正忙\\\"的语境不符，削弱了同伙趁乱溜走的叙事逻辑，上下文一致性受损。\"}, \"overall_score\": 2.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键误译：\\\"waited until the two cashiers were busy\\\"被译为\\\"一直等到收银员忙完\\\"，将\\\"正忙\\\"误译为\\\"忙完\\\"，导致时间逻辑反转；\\\"walked right by them\\\"译为\\\"从收银员身边走出大门\\\"，丢失了\\\"径直从他们身边经过\\\"的语义；\\\"then\\\"的先后顺序在译文中弱化。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语\\\"were busy\\\"（正忙于其他事）被误译为\\\"忙完\\\"，属于核心动词时态与语义的错误处理；\\\"walked right by them\\\"中\\\"right by\\\"（紧挨着经过）的语义丢失，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"场景为普通商店出口收银员，文化上无特殊障碍，译文整体可理解，但\\\"忙完\\\"造成的逻辑偏差影响读者对情节的理解。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文语言风格自然、符合中文叙事习惯，但\\\"忙完\\\"与源文\\\"正忙\\\"的语境不符，削弱了同伙趁乱溜走的叙事逻辑，上下文一致性受损。\"}, \"overall_score\": 2.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00174356,
+ "api_key_env_var": "LLM_API_KEY"
+}

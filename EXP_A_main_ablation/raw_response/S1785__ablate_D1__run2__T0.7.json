@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1785",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bce15bf5e8f095aedfad33c779b1a0c15599a9b7fcee0736b42ea4ddf528b6c1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b93be8b67caea8c1c9ae653e2d5015fdb97d826eadc62a114e590f3820ee4c3c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:35.797+00:00",
+  "response_received_utc": "2026-11-27T22:42:37.353+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:35.797+00:00",
+  "latency_seconds": 1.556,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:35.797+00:00",
+    "received_utc": "2026-11-27T22:42:37.353+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.556,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "aa9d8fe5-fd7b-4c59-a36c-326da75d35aa",
+   "object": "chat.completion",
+   "created": 1795819355,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"关键术语'反人类罪行'译为'Crimes against humanity'准确，'一桩桩'译为复数'Crimes'保留列举感，'激起更多阿富汗人的仇恨'译为'stoked hatred among even more Afghans'完整传达'更多'的比较含义和'激起'的强化语义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"按步骤完成术语标注、含义评估、错误类型检查（无误译或语义丢失）、结构清晰度检查及分阶段反馈，语法正确，准确性高，整体一致。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Crimes against humanity'为国际法通用术语，跨文化传达无歧义；'Afghans'符合目标文化对阿富汗人的指称规范，但'stoked'略带口语色彩，在正式语境中可微调，整体适应良好。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配新闻/人权领域的专业语境，术语使用规范，'even more Afghans'准确对应'更多阿富汗人'的语境强调，无需额外背景信息即可理解，符合目标语言学术与专业表达要求。\"},\n  \"overall_score\": 4.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 293,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 554
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"关键术语'反人类罪行'译为'Crimes against humanity'准确，'一桩桩'译为复数'Crimes'保留列举感，'激起更多阿富汗人的仇恨'译为'stoked hatred among even more Afghans'完整传达'更多'的比较含义和'激起'的强化语义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"按步骤完成术语标注、含义评估、错误类型检查（无误译或语义丢失）、结构清晰度检查及分阶段反馈，语法正确，准确性高，整体一致。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Crimes against humanity'为国际法通用术语，跨文化传达无歧义；'Afghans'符合目标文化对阿富汗人的指称规范，但'stoked'略带口语色彩，在正式语境中可微调，整体适应良好。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配新闻/人权领域的专业语境，术语使用规范，'even more Afghans'准确对应'更多阿富汗人'的语境强调，无需额外背景信息即可理解，符合目标语言学术与专业表达要求。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"关键术语'反人类罪行'译为'Crimes against humanity'准确，'一桩桩'译为复数'Crimes'保留列举感，'激起更多阿富汗人的仇恨'译为'stoked hatred among even more Afghans'完整传达'更多'的比较含义和'激起'的强化语义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"按步骤完成术语标注、含义评估、错误类型检查（无误译或语义丢失）、结构清晰度检查及分阶段反馈，语法正确，准确性高，整体一致。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Crimes against humanity'为国际法通用术语，跨文化传达无歧义；'Afghans'符合目标文化对阿富汗人的指称规范，但'stoked'略带口语色彩，在正式语境中可微调，整体适应良好。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配新闻/人权领域的专业语境，术语使用规范，'even more Afghans'准确对应'更多阿富汗人'的语境强调，无需额外背景信息即可理解，符合目标语言学术与专业表达要求。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001726,
+ "api_key_env_var": "LLM_API_KEY"
+}

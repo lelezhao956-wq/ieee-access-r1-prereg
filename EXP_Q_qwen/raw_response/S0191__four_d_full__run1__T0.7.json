@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0191",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d1877220d52208812bcc6c5d8bf42c0459a5d76dc0961f6655820bca1557a158"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b27740121688e1ed252a1b76af6a043dd0c2e9e32456db51c46e23de5ac8810e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:51.711+00:00",
+  "response_received_utc": "2026-11-27T21:54:00.143+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:51.711+00:00",
+  "latency_seconds": 8.431,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:51.711+00:00",
+    "received_utc": "2026-11-27T21:54:00.143+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.431,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills' 被错误译为‘收银台’（虽可接受），但更严重的是将 'power' 直译为‘权力’，实指‘电力/供电’；语义完全错位，造成根本性误解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'tills'（此处指收银机/POS终端）和 'power'（此处为不可数名词，指电力供应）均未结合上下文正确识别与路由，导致误译；语法结构虽表面通顺，但掩盖了语义崩溃。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别英语中 'till' 在零售场景下特指带现金抽屉的电子收银终端，且 'power' 在技术语境中默认为电力——中文需映射为‘通电’‘有电’而非抽象‘权力’，文化-技术语境适配严重缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离故障排查、零售设施运维等合理语境，未使用专业领域惯用表达（如‘没电’‘断电’‘供电异常’），也未通过措辞暗示技术场景，导致目标读者无法准确定位问题类型。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816432,
+   "id": "chatcmpl-efcacb4d-e465-92ca-9e39-214ea4d073ca",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 709,
+    "total_tokens": 1031
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills' 被错误译为‘收银台’（虽可接受），但更严重的是将 'power' 直译为‘权力’，实指‘电力/供电’；语义完全错位，造成根本性误解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'tills'（此处指收银机/POS终端）和 'power'（此处为不可数名词，指电力供应）均未结合上下文正确识别与路由，导致误译；语法结构虽表面通顺，但掩盖了语义崩溃。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别英语中 'till' 在零售场景下特指带现金抽屉的电子收银终端，且 'power' 在技术语境中默认为电力——中文需映射为‘通电’‘有电’而非抽象‘权力’，文化-技术语境适配严重缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离故障排查、零售设施运维等合理语境，未使用专业领域惯用表达（如‘没电’‘断电’‘供电异常’），也未通过措辞暗示技术场景，导致目标读者无法准确定位问题类型。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills' 被错误译为‘收银台’（虽可接受），但更严重的是将 'power' 直译为‘权力’，实指‘电力/供电’；语义完全错位，造成根本性误解。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'tills'（此处指收银机/POS终端）和 'power'（此处为不可数名词，指电力供应）均未结合上下文正确识别与路由，导致误译；语法结构虽表面通顺，但掩盖了语义崩溃。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别英语中 'till' 在零售场景下特指带现金抽屉的电子收银终端，且 'power' 在技术语境中默认为电力——中文需映射为‘通电’‘有电’而非抽象‘权力’，文化-技术语境适配严重缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离故障排查、零售设施运维等合理语境，未使用专业领域惯用表达（如‘没电’‘断电’‘供电异常’），也未通过措辞暗示技术场景，导致目标读者无法准确定位问题类型。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012112,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

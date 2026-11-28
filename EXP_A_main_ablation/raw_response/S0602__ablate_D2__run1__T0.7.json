@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0602",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6cace35610efe5a9a21d323288c1bf9ce8d5a7cdcfb28e4ceee03501c265bec9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1dfb2a45ca2c732bab77fd18c77321972771a8af81eabcfdc1237eb7576847ff",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:51:20.256+00:00",
+  "response_received_utc": "2026-11-27T22:51:21.491+00:00",
+  "first_request_sent_utc": "2026-11-27T22:51:20.256+00:00",
+  "latency_seconds": 1.235,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:51:20.256+00:00",
+    "received_utc": "2026-11-27T22:51:21.491+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.235,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "999e79d6-6ae8-45c5-bf18-68e826da071a",
+   "object": "chat.completion",
+   "created": 1795819880,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'a line out the door'被直译为'门外有一条线'，'taking breaks'译为'正在休息一下'不准确，'like we weren't even here'译为'比如我们甚至没来过这里'完全丢失隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未正确处理习语和隐含意义，'a line out the door'应译为'排长队到门外'，整体语义传达失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别文化习语'a line out the door'，直译导致目标文化读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配口语化抱怨语境，'门外有一条线'等表达不符合目标语言习惯，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 227,
+    "total_tokens": 790,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 563
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'a line out the door'被直译为'门外有一条线'，'taking breaks'译为'正在休息一下'不准确，'like we weren't even here'译为'比如我们甚至没来过这里'完全丢失隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未正确处理习语和隐含意义，'a line out the door'应译为'排长队到门外'，整体语义传达失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别文化习语'a line out the door'，直译导致目标文化读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配口语化抱怨语境，'门外有一条线'等表达不符合目标语言习惯，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'a line out the door'被直译为'门外有一条线'，'taking breaks'译为'正在休息一下'不准确，'like we weren't even here'译为'比如我们甚至没来过这里'完全丢失隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未正确处理习语和隐含意义，'a line out the door'应译为'排长队到门外'，整体语义传达失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别文化习语'a line out the door'，直译导致目标文化读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配口语化抱怨语境，'门外有一条线'等表达不符合目标语言习惯，缺乏背景信息帮助理解。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001471,
+ "api_key_env_var": "LLM_API_KEY"
+}

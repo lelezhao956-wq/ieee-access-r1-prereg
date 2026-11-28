@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0649",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9cc16416ff0d67087e59b3344035fcf214bd89633e3cb929360a1bd327d04a8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6db177ed552f9a00aae570d3a3684fe3a461c3ae74707acbc1aec44ed07f46c2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:37.222+00:00",
+  "response_received_utc": "2026-11-27T22:22:47.914+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:37.222+00:00",
+  "latency_seconds": 10.693,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:37.222+00:00",
+    "received_utc": "2026-11-27T22:22:47.914+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.692,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义关系：'When I was bigger' 被合理理解为‘当我（心理/情感上）更成熟/更脆弱时’，虽直译为‘长大’略显字面，但结合上下文‘would have destroyed me’和对比‘now I just ignore it’，整体因果与转折逻辑完整保留，未增删或曲解核心含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和表达顺序：时间状语前置、虚拟语气后果、过去倾向性反应、现在对比行为，句式节奏和焦点分布（‘那会毁了我’→‘我会听’→‘但现在我只是忽略它’）与源文高度一致，无错位或重组导致的指代模糊或逻辑偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘bigger’在此处为英语惯用隐喻（指情感承受力弱、易受伤害的心理状态），译为‘长大’虽在中文里易被理解为生理年龄增长，但结合‘毁了我’‘忽略它’等强烈主观反应，中文读者仍可自然推断其心理维度；若译为‘更脆弱时’或‘心志尚不坚定时’则文化适配更优，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文成功锚定在个体心理成长的典型语境中——过去易受外界言语/评价伤害，如今具备情绪边界与自主判断力，‘ignore it’译为‘忽略它’简洁有力，符合中文口语化表达习惯，且与前后句形成清晰的时间—能力—态度演进脉络，语境连贯性完好。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818158,
+   "id": "chatcmpl-8d634220-e55d-9c65-9419-4f7374ccae96",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 425,
+    "prompt_tokens": 690,
+    "total_tokens": 1115
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义关系：'When I was bigger' 被合理理解为‘当我（心理/情感上）更成熟/更脆弱时’，虽直译为‘长大’略显字面，但结合上下文‘would have destroyed me’和对比‘now I just ignore it’，整体因果与转折逻辑完整保留，未增删或曲解核心含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和表达顺序：时间状语前置、虚拟语气后果、过去倾向性反应、现在对比行为，句式节奏和焦点分布（‘那会毁了我’→‘我会听’→‘但现在我只是忽略它’）与源文高度一致，无错位或重组导致的指代模糊或逻辑偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘bigger’在此处为英语惯用隐喻（指情感承受力弱、易受伤害的心理状态），译为‘长大’虽在中文里易被理解为生理年龄增长，但结合‘毁了我’‘忽略它’等强烈主观反应，中文读者仍可自然推断其心理维度；若译为‘更脆弱时’或‘心志尚不坚定时’则文化适配更优，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文成功锚定在个体心理成长的典型语境中——过去易受外界言语/评价伤害，如今具备情绪边界与自主判断力，‘ignore it’译为‘忽略它’简洁有力，符合中文口语化表达习惯，且与前后句形成清晰的时间—能力—态度演进脉络，语境连贯性完好。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文的语义关系：'When I was bigger' 被合理理解为‘当我（心理/情感上）更成熟/更脆弱时’，虽直译为‘长大’略显字面，但结合上下文‘would have destroyed me’和对比‘now I just ignore it’，整体因果与转折逻辑完整保留，未增删或曲解核心含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和表达顺序：时间状语前置、虚拟语气后果、过去倾向性反应、现在对比行为，句式节奏和焦点分布（‘那会毁了我’→‘我会听’→‘但现在我只是忽略它’）与源文高度一致，无错位或重组导致的指代模糊或逻辑偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘bigger’在此处为英语惯用隐喻（指情感承受力弱、易受伤害的心理状态），译为‘长大’虽在中文里易被理解为生理年龄增长，但结合‘毁了我’‘忽略它’等强烈主观反应，中文读者仍可自然推断其心理维度；若译为‘更脆弱时’或‘心志尚不坚定时’则文化适配更优，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文成功锚定在个体心理成长的典型语境中——过去易受外界言语/评价伤害，如今具备情绪边界与自主判断力，‘ignore it’译为‘忽略它’简洁有力，符合中文口语化表达习惯，且与前后句形成清晰的时间—能力—态度演进脉络，语境连贯性完好。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001402,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

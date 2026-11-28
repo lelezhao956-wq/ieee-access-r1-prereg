@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1630",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6bbf9b0ade355c10e1a2772683125b107017862fa8b44aafff477d4361475674"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c86923508529e487c20794772b9dcc559cb47410877ed9d58c1b1fde35fee395",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:22.125+00:00",
+  "response_received_utc": "2026-11-27T22:30:23.741+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:22.125+00:00",
+  "latency_seconds": 1.617,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:22.125+00:00",
+    "received_utc": "2026-11-27T22:30:23.741+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.617,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c078059e-0d15-4e7c-82b0-bc69677abd5b",
+   "object": "chat.completion",
+   "created": 1795818622,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文信息，但存在关键误译：'红牌威士忌'应译为'Red Label whisky'（品牌名），而非'the red brand whisky'；'国际洋酒大赛金奖'译为'gold medal of the International Wine Competition'不够精确，'洋酒'（进口烈酒）未体现，且'大赛'译为'Competition'可接受但品牌名错误导致语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'红牌威士忌'译法不当，品牌名应保留'Red Label'；'国际洋酒大赛'的翻译部分丢失'洋酒'含义；语法结构清晰，但品牌名误译影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'红牌威士忌'作为品牌名（Red Label）在目标文化中应保留原名，译文'the red brand whisky'造成文化误解；'洋酒'译为'Wine'不准确，因'Wine'通常指葡萄酒，而'洋酒'指进口烈酒，跨文化适应不足。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 620,
+    "completion_tokens": 291,
+    "total_tokens": 911,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 364
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文信息，但存在关键误译：'红牌威士忌'应译为'Red Label whisky'（品牌名），而非'the red brand whisky'；'国际洋酒大赛金奖'译为'gold medal of the International Wine Competition'不够精确，'洋酒'（进口烈酒）未体现，且'大赛'译为'Competition'可接受但品牌名错误导致语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'红牌威士忌'译法不当，品牌名应保留'Red Label'；'国际洋酒大赛'的翻译部分丢失'洋酒'含义；语法结构清晰，但品牌名误译影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'红牌威士忌'作为品牌名（Red Label）在目标文化中应保留原名，译文'the red brand whisky'造成文化误解；'洋酒'译为'Wine'不准确，因'Wine'通常指葡萄酒，而'洋酒'指进口烈酒，跨文化适应不足。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文信息，但存在关键误译：'红牌威士忌'应译为'Red Label whisky'（品牌名），而非'the red brand whisky'；'国际洋酒大赛金奖'译为'gold medal of the International Wine Competition'不够精确，'洋酒'（进口烈酒）未体现，且'大赛'译为'Competition'可接受但品牌名错误导致语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'红牌威士忌'译法不当，品牌名应保留'Red Label'；'国际洋酒大赛'的翻译部分丢失'洋酒'含义；语法结构清晰，但品牌名误译影响准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"'红牌威士忌'作为品牌名（Red Label）在目标文化中应保留原名，译文'the red brand whisky'造成文化误解；'洋酒'译为'Wine'不准确，因'Wine'通常指葡萄酒，而'洋酒'指进口烈酒，跨文化适应不足。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00153312,
+ "api_key_env_var": "LLM_API_KEY"
+}

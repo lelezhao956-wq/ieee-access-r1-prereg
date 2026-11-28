@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S0821",
+ "condition": "four_d_full",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "159a8b9df127c67b5d804518ab67e4470f6927f9d27a558af75698f9d1f7da7c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "20c6b06fdd09470b7decd358d4573eecf5610a6752fbf241a7374a8c310a874d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:16.682+00:00",
+  "response_received_utc": "2026-11-27T21:24:27.405+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:16.682+00:00",
+  "latency_seconds": 10.723,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:16.682+00:00",
+    "received_utc": "2026-11-27T21:24:27.405+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.723,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'holding'被错译为‘捧着’（应为‘等候/稍候’），‘egift card’译为‘礼品卡’虽可接受但丢失了‘电子’属性，‘conform the email’系严重误译（应为‘确认收件邮箱’或‘核对所发送的邮件’，‘conform’实为‘confirm’拼写错误，译文未识别该OCR/听写错误且按字面硬译）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘holding’‘egift card’‘confirm’均处理失当；语法层面主谓宾混乱（‘请按照发送的电子邮件进行确认’语义不清，未体现‘核实收件邮箱是否正确’这一核心意图）；整体结构未能还原源文的客服话术逻辑链（致歉→定位问题→明确动作指令）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Thank you for holding'是英语电话客服固定套语，中文应本地化为‘感谢您耐心等候’而非字面直译；‘egift card’在中文电商场景惯用‘电子礼品卡’，译文省略‘电子’弱化关键属性；整体语气偏生硬，未适配中文客服应有的礼貌委婉风格\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配客户服务专业语境：缺乏标准客服话术要素（如‘为您查询’‘建议您检查’等缓冲表达），‘捧着’属明显领域外词汇误用，且未体现B2C电商中对用户邮箱验证失败这一高频问题的专业响应范式\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814658,
+   "id": "chatcmpl-68dbdc07-ac6c-9a8d-908e-ddbebcb89e42",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 404,
+    "prompt_tokens": 724,
+    "total_tokens": 1128
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'holding'被错译为‘捧着’（应为‘等候/稍候’），‘egift card’译为‘礼品卡’虽可接受但丢失了‘电子’属性，‘conform the email’系严重误译（应为‘确认收件邮箱’或‘核对所发送的邮件’，‘conform’实为‘confirm’拼写错误，译文未识别该OCR/听写错误且按字面硬译）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘holding’‘egift card’‘confirm’均处理失当；语法层面主谓宾混乱（‘请按照发送的电子邮件进行确认’语义不清，未体现‘核实收件邮箱是否正确’这一核心意图）；整体结构未能还原源文的客服话术逻辑链（致歉→定位问题→明确动作指令）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Thank you for holding'是英语电话客服固定套语，中文应本地化为‘感谢您耐心等候’而非字面直译；‘egift card’在中文电商场景惯用‘电子礼品卡’，译文省略‘电子’弱化关键属性；整体语气偏生硬，未适配中文客服应有的礼貌委婉风格\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配客户服务专业语境：缺乏标准客服话术要素（如‘为您查询’‘建议您检查’等缓冲表达），‘捧着’属明显领域外词汇误用，且未体现B2C电商中对用户邮箱验证失败这一高频问题的专业响应范式\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'holding'被错译为‘捧着’（应为‘等候/稍候’），‘egift card’译为‘礼品卡’虽可接受但丢失了‘电子’属性，‘conform the email’系严重误译（应为‘确认收件邮箱’或‘核对所发送的邮件’，‘conform’实为‘confirm’拼写错误，译文未识别该OCR/听写错误且按字面硬译）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘holding’‘egift card’‘confirm’均处理失当；语法层面主谓宾混乱（‘请按照发送的电子邮件进行确认’语义不清，未体现‘核实收件邮箱是否正确’这一核心意图）；整体结构未能还原源文的客服话术逻辑链（致歉→定位问题→明确动作指令）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Thank you for holding'是英语电话客服固定套语，中文应本地化为‘感谢您耐心等候’而非字面直译；‘egift card’在中文电商场景惯用‘电子礼品卡’，译文省略‘电子’弱化关键属性；整体语气偏生硬，未适配中文客服应有的礼貌委婉风格\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配客户服务专业语境：缺乏标准客服话术要素（如‘为您查询’‘建议您检查’等缓冲表达），‘捧着’属明显领域外词汇误用，且未体现B2C电商中对用户邮箱验证失败这一高频问题的专业响应范式\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

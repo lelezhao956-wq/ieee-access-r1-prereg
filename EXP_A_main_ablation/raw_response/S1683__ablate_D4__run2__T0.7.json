@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1683",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1325d3d177b4d6cdcf40af494be212ffba5b3ff87c98876ed92c0473cd6ff12f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "91de642913cd18556a8060d9e18cfe3222be8f59b7c6698b8f74681fc72235f0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:40.490+00:00",
+  "response_received_utc": "2026-11-27T22:02:41.703+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:40.490+00:00",
+  "latency_seconds": 1.213,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:40.490+00:00",
+    "received_utc": "2026-11-27T22:02:41.703+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.213,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1d11a226-69bc-4a5e-ba4b-6017e0ac48db",
+   "object": "chat.completion",
+   "created": 1795816960,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“采完绿茶采红茶、黑茶”误译为“after picking green tea and black tea”，丢失了黑茶，且未能体现“采完……采……”的先后承接关系，造成语义遗漏和误译。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“黑茶”漏译，“采完绿茶采红茶、黑茶”的时序逻辑被简化为并列，译文虽大意可辨但准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"绿茶、红茶、黑茶为茶类文化术语，译文基本可理解，但“黑茶”缺失影响文化信息完整传递，整体跨文化表达尚可。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 184,
+    "total_tokens": 764,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 196
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“采完绿茶采红茶、黑茶”误译为“after picking green tea and black tea”，丢失了黑茶，且未能体现“采完……采……”的先后承接关系，造成语义遗漏和误译。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“黑茶”漏译，“采完绿茶采红茶、黑茶”的时序逻辑被简化为并列，译文虽大意可辨但准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"绿茶、红茶、黑茶为茶类文化术语，译文基本可理解，但“黑茶”缺失影响文化信息完整传递，整体跨文化表达尚可。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“采完绿茶采红茶、黑茶”误译为“after picking green tea and black tea”，丢失了黑茶，且未能体现“采完……采……”的先后承接关系，造成语义遗漏和误译。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“黑茶”漏译，“采完绿茶采红茶、黑茶”的时序逻辑被简化为并列，译文虽大意可辨但准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"绿茶、红茶、黑茶为茶类文化术语，译文基本可理解，但“黑茶”缺失影响文化信息完整传递，整体跨文化表达尚可。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00093968,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1380",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "14b06700dc7705f6ab767e560f09e2067a1aa6e0e7feb9839f61a17508013aa2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bda3436c0a2148e1b1255079854c2306db6bb5ee84f20d369eae31b2161db5c2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:38.634+00:00",
+  "response_received_utc": "2026-11-27T22:36:48.281+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:38.634+00:00",
+  "latency_seconds": 9.648,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:38.634+00:00",
+    "received_utc": "2026-11-27T22:36:48.281+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.648,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显语义遗漏（'一丁点儿'的极小量强调被弱化为'totally no'，过度绝对化；'慎买'被拆解为冗长被动结构，丢失警示语气；'购物需谨慎'误译为祈使句'be cautious please'，语法错误且语体失当）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'抗风险能力'直译为'risk resistance capacity'生硬且不符合英语财经/消费语境惯用表达（应为'risk resilience'或'capacity to withstand risk'）；句式结构松散，未保留原文紧凑警示节奏；语法错误（'shall be cautious before buying'主谓逻辑混乱，'be cautious please'缺失主语）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未适配英语消费者警示语境习惯——英文电商提示常用'Not suitable for those with no risk tolerance'或'Only for experienced investors'等精准、简洁、合规表达；直译'risk resistance capacity'无对应文化概念，且'be cautious please'违背英语警示语多用客观陈述或条件句的规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配电商场景专业语境：缺乏对目标用户（普通网购者）的语言亲和力与可读性；未遵循英美平台常见风控提示风格（如Amazon/FTC指南要求清晰、无歧义、非命令式）；术语和句式均不符合本地化营销文案标准\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818999,
+   "id": "chatcmpl-8df61e94-45c6-90eb-9f69-f1d10b081225",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 375,
+    "prompt_tokens": 720,
+    "total_tokens": 1095
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显语义遗漏（'一丁点儿'的极小量强调被弱化为'totally no'，过度绝对化；'慎买'被拆解为冗长被动结构，丢失警示语气；'购物需谨慎'误译为祈使句'be cautious please'，语法错误且语体失当）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'抗风险能力'直译为'risk resistance capacity'生硬且不符合英语财经/消费语境惯用表达（应为'risk resilience'或'capacity to withstand risk'）；句式结构松散，未保留原文紧凑警示节奏；语法错误（'shall be cautious before buying'主谓逻辑混乱，'be cautious please'缺失主语）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未适配英语消费者警示语境习惯——英文电商提示常用'Not suitable for those with no risk tolerance'或'Only for experienced investors'等精准、简洁、合规表达；直译'risk resistance capacity'无对应文化概念，且'be cautious please'违背英语警示语多用客观陈述或条件句的规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配电商场景专业语境：缺乏对目标用户（普通网购者）的语言亲和力与可读性；未遵循英美平台常见风控提示风格（如Amazon/FTC指南要求清晰、无歧义、非命令式）；术语和句式均不符合本地化营销文案标准\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显语义遗漏（'一丁点儿'的极小量强调被弱化为'totally no'，过度绝对化；'慎买'被拆解为冗长被动结构，丢失警示语气；'购物需谨慎'误译为祈使句'be cautious please'，语法错误且语体失当）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'抗风险能力'直译为'risk resistance capacity'生硬且不符合英语财经/消费语境惯用表达（应为'risk resilience'或'capacity to withstand risk'）；句式结构松散，未保留原文紧凑警示节奏；语法错误（'shall be cautious before buying'主谓逻辑混乱，'be cautious please'缺失主语）\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未适配英语消费者警示语境习惯——英文电商提示常用'Not suitable for those with no risk tolerance'或'Only for experienced investors'等精准、简洁、合规表达；直译'risk resistance capacity'无对应文化概念，且'be cautious please'违背英语警示语多用客观陈述或条件句的规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配电商场景专业语境：缺乏对目标用户（普通网购者）的语言亲和力与可读性；未遵循英美平台常见风控提示风格（如Amazon/FTC指南要求清晰、无歧义、非命令式）；术语和句式均不符合本地化营销文案标准\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001326,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

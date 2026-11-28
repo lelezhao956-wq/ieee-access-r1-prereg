@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0065",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d4c17ced9aa1f00c3a176948c98e99373156203e0f77972838b7268e92df2c62"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "73e6ec7d5695dccdf4e3cbe45643a0d869504d2f6597ea299e6b2c0a9421daba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:47.083+00:00",
+  "response_received_utc": "2026-11-27T21:51:55.321+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:47.083+00:00",
+  "latency_seconds": 8.238,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:47.083+00:00",
+    "received_utc": "2026-11-27T21:51:55.321+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.238,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文 'It is a rare occasion that it happens.' 显然存在拼写错误（'rear' 应为 'rare'），但译文未识别该常见误拼，直译为'后方的场合'，完全曲解语义，丧失原意（应为'此事发生的场合极为罕见'）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未触发对明显拼写错误的校验与合理推测，机械对应单词字面义，未能正确路由至'rare → 罕见/稀少'这一核心语义路径，提示响应严重失准\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中 'rare occasion' 是固定搭配表达事件稀有性，中文对应'难得的机会/罕见的情形'，而'后方的场合'在中文里无此惯用映射，文化语用层面完全脱节，仅勉强保留'场合'一词形式对应\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未结合常识语境（如事件发生的概率、逻辑合理性）进行校验——'后方的场合'在现实语境中无法自然指代事件发生频率，彻底脱离语境锚点\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816308,
+   "id": "chatcmpl-9ab0e7c0-fa20-97fa-be1b-ab004e0ef055",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 667,
+    "total_tokens": 978
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文 'It is a rare occasion that it happens.' 显然存在拼写错误（'rear' 应为 'rare'），但译文未识别该常见误拼，直译为'后方的场合'，完全曲解语义，丧失原意（应为'此事发生的场合极为罕见'）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未触发对明显拼写错误的校验与合理推测，机械对应单词字面义，未能正确路由至'rare → 罕见/稀少'这一核心语义路径，提示响应严重失准\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中 'rare occasion' 是固定搭配表达事件稀有性，中文对应'难得的机会/罕见的情形'，而'后方的场合'在中文里无此惯用映射，文化语用层面完全脱节，仅勉强保留'场合'一词形式对应\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未结合常识语境（如事件发生的概率、逻辑合理性）进行校验——'后方的场合'在现实语境中无法自然指代事件发生频率，彻底脱离语境锚点\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文 'It is a rare occasion that it happens.' 显然存在拼写错误（'rear' 应为 'rare'），但译文未识别该常见误拼，直译为'后方的场合'，完全曲解语义，丧失原意（应为'此事发生的场合极为罕见'）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未触发对明显拼写错误的校验与合理推测，机械对应单词字面义，未能正确路由至'rare → 罕见/稀少'这一核心语义路径，提示响应严重失准\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"英语中 'rare occasion' 是固定搭配表达事件稀有性，中文对应'难得的机会/罕见的情形'，而'后方的场合'在中文里无此惯用映射，文化语用层面完全脱节，仅勉强保留'场合'一词形式对应\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未结合常识语境（如事件发生的概率、逻辑合理性）进行校验——'后方的场合'在现实语境中无法自然指代事件发生频率，彻底脱离语境锚点\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011556,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

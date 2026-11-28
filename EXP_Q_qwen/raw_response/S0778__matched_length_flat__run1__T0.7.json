@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0778",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8b227096ffd61305f3250379b5fdef28c2e176dd731331ea1f686bcb2f4d0d88"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c2fd24fa656f02cc29cfd7b550261bd914a3112cca6815291c43c0d05f54686a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:07.278+00:00",
+  "response_received_utc": "2026-11-27T21:58:16.518+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:07.278+00:00",
+  "latency_seconds": 9.24,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:07.278+00:00",
+    "received_utc": "2026-11-27T21:58:16.518+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.24,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但时间逻辑存在偏差：源文强调‘whistleblower's evidence to MPs’是导致部长们被问及尴尬问题的背景/原因，而译文‘在向国会议员提供举报人证据后’错误地将部长们表述为证据提供方，实则举报人（whistleblower）才是提供者，属主谓错置。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文遵循了原文信息结构和焦点分布，将‘funding announcement’作为主句主语，‘ministers faced awkward questions’作为核心事件，因果关系框架得以保留，仅因语义归因偏差导致局部逻辑滑移，未偏离提示意图。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如‘whistleblower’译为‘举报人’、‘MPs’译为‘国会议员’、‘Afghan withdrawal effort’译为‘阿富汗撤军努力’均符合中文政治语境惯例，无文化误读或不当归化，保持专业性和中立性。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定了英国议会政治语境（如MPs、ministers、whistleblower机制），但将‘evidence to MPs’错误归属给 ministers，削弱了事件主体间权责关系的真实映射，影响对问责语境的理解深度。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816688,
+   "id": "chatcmpl-870b7f2c-e8bd-934c-998e-0db316d13f52",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 703,
+    "total_tokens": 1057
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但时间逻辑存在偏差：源文强调‘whistleblower's evidence to MPs’是导致部长们被问及尴尬问题的背景/原因，而译文‘在向国会议员提供举报人证据后’错误地将部长们表述为证据提供方，实则举报人（whistleblower）才是提供者，属主谓错置。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文遵循了原文信息结构和焦点分布，将‘funding announcement’作为主句主语，‘ministers faced awkward questions’作为核心事件，因果关系框架得以保留，仅因语义归因偏差导致局部逻辑滑移，未偏离提示意图。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如‘whistleblower’译为‘举报人’、‘MPs’译为‘国会议员’、‘Afghan withdrawal effort’译为‘阿富汗撤军努力’均符合中文政治语境惯例，无文化误读或不当归化，保持专业性和中立性。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定了英国议会政治语境（如MPs、ministers、whistleblower机制），但将‘evidence to MPs’错误归属给 ministers，削弱了事件主体间权责关系的真实映射，影响对问责语境的理解深度。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但时间逻辑存在偏差：源文强调‘whistleblower's evidence to MPs’是导致部长们被问及尴尬问题的背景/原因，而译文‘在向国会议员提供举报人证据后’错误地将部长们表述为证据提供方，实则举报人（whistleblower）才是提供者，属主谓错置。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文遵循了原文信息结构和焦点分布，将‘funding announcement’作为主句主语，‘ministers faced awkward questions’作为核心事件，因果关系框架得以保留，仅因语义归因偏差导致局部逻辑滑移，未偏离提示意图。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如‘whistleblower’译为‘举报人’、‘MPs’译为‘国会议员’、‘Afghan withdrawal effort’译为‘阿富汗撤军努力’均符合中文政治语境惯例，无文化误读或不当归化，保持专业性和中立性。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定了英国议会政治语境（如MPs、ministers、whistleblower机制），但将‘evidence to MPs’错误归属给 ministers，削弱了事件主体间权责关系的真实映射，影响对问责语境的理解深度。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0304",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "feae1e1281ca407e37c96b450bc820b7aafc0e572463582618a950146361ac6b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a64c3dd9328f644a9cf5e58e65c3e1e068f361acdcbd54c7471271329365d795",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:55.880+00:00",
+  "response_received_utc": "2026-11-27T21:44:07.137+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:55.880+00:00",
+  "latency_seconds": 11.257,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:55.880+00:00",
+    "received_utc": "2026-11-27T21:44:07.137+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.257,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留源文所有语义成分：'Despite the best efforts'译为'尽管尽了最大努力'准确传达让步关系；'paramedics'译为'医护人员'在中文语境中属合理泛化（虽更精确应为'急救人员/救护员'，但无实质误译）；'confirmed dead at the scene'译为'被证实在现场死亡'符合法医/新闻语境的客观表述；专有名词'Nechells'音译加保留处理得当，未添加无关信息。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语（paramedics→医护人员、confirmed dead→被证实死亡、at the scene→在现场）译法恰当；含义传达精准；无误译或语义丢失；句式结构（主谓宾+状语）清晰对应源文逻辑链；语法（被动语态‘被证实’）、准确性（时间地点状态完整）、整体一致性（客观冷静的新闻语体）三阶段均达标。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Paramedics'译为'医护人员'是文化适应性处理——中文无完全对等职业称谓，'急救人员'更精确但使用频次低，'医护人员'在大众媒体中可接受；'Nechells'未译而保留原名，符合中文新闻惯例（外国地名不翻译），但若面向本地读者可加注'伯明翰下辖区'以增强文化可及性，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配突发新闻报道语境，采用简洁、客观、去情感化的官方语体；'被证实死亡'符合中国警方/医院通报规范；未引入口语化或文学化表达；专业语义（死亡确认的法定现场性）准确传达，满足新闻传播领域的语境要求。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815836,
+   "id": "chatcmpl-30bfa31d-c367-9505-91cf-234a119df623",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 451,
+    "prompt_tokens": 721,
+    "total_tokens": 1172
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留源文所有语义成分：'Despite the best efforts'译为'尽管尽了最大努力'准确传达让步关系；'paramedics'译为'医护人员'在中文语境中属合理泛化（虽更精确应为'急救人员/救护员'，但无实质误译）；'confirmed dead at the scene'译为'被证实在现场死亡'符合法医/新闻语境的客观表述；专有名词'Nechells'音译加保留处理得当，未添加无关信息。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语（paramedics→医护人员、confirmed dead→被证实死亡、at the scene→在现场）译法恰当；含义传达精准；无误译或语义丢失；句式结构（主谓宾+状语）清晰对应源文逻辑链；语法（被动语态‘被证实’）、准确性（时间地点状态完整）、整体一致性（客观冷静的新闻语体）三阶段均达标。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Paramedics'译为'医护人员'是文化适应性处理——中文无完全对等职业称谓，'急救人员'更精确但使用频次低，'医护人员'在大众媒体中可接受；'Nechells'未译而保留原名，符合中文新闻惯例（外国地名不翻译），但若面向本地读者可加注'伯明翰下辖区'以增强文化可及性，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配突发新闻报道语境，采用简洁、客观、去情感化的官方语体；'被证实死亡'符合中国警方/医院通报规范；未引入口语化或文学化表达；专业语义（死亡确认的法定现场性）准确传达，满足新闻传播领域的语境要求。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整保留源文所有语义成分：'Despite the best efforts'译为'尽管尽了最大努力'准确传达让步关系；'paramedics'译为'医护人员'在中文语境中属合理泛化（虽更精确应为'急救人员/救护员'，但无实质误译）；'confirmed dead at the scene'译为'被证实在现场死亡'符合法医/新闻语境的客观表述；专有名词'Nechells'音译加保留处理得当，未添加无关信息。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语（paramedics→医护人员、confirmed dead→被证实死亡、at the scene→在现场）译法恰当；含义传达精准；无误译或语义丢失；句式结构（主谓宾+状语）清晰对应源文逻辑链；语法（被动语态‘被证实’）、准确性（时间地点状态完整）、整体一致性（客观冷静的新闻语体）三阶段均达标。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Paramedics'译为'医护人员'是文化适应性处理——中文无完全对等职业称谓，'急救人员'更精确但使用频次低，'医护人员'在大众媒体中可接受；'Nechells'未译而保留原名，符合中文新闻惯例（外国地名不翻译），但若面向本地读者可加注'伯明翰下辖区'以增强文化可及性，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配突发新闻报道语境，采用简洁、客观、去情感化的官方语体；'被证实死亡'符合中国警方/医院通报规范；未引入口语化或文学化表达；专业语义（死亡确认的法定现场性）准确传达，满足新闻传播领域的语境要求。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014788,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

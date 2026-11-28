@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0019",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9a7d32937a0457c6e4b709ca87f7f2b23f064d979151700447beae77eaf65153"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c7dd34af73497e4b209d99e36f67ca4d46dcd4e5a16402f1d98a23a0a357afa3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:35.216+00:00",
+  "response_received_utc": "2026-11-27T22:17:36.606+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:35.216+00:00",
+  "latency_seconds": 1.389,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:35.216+00:00",
+    "received_utc": "2026-11-27T22:17:36.606+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.389,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c4585d84-e6cb-4eed-b55c-a5e8fa153c7f",
+   "object": "chat.completion",
+   "created": 1795817855,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误：将“able to keep tabs on”误译为“能够密切关注”，导致因果关系颠倒；且“metaphorical balls”直译生硬，丢失了原文的比喻意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“able to keep tabs on”译法不当，造成逻辑关系错误；整体准确性不足，段落结构未能清晰传达源文因果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"对“metaphorical balls”这一文化比喻直译而未做任何解释或调整，目标文化读者难以理解其“同时处理多项事务”的隐含意义。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 194,
+    "total_tokens": 813,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 363
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误：将“able to keep tabs on”误译为“能够密切关注”，导致因果关系颠倒；且“metaphorical balls”直译生硬，丢失了原文的比喻意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“able to keep tabs on”译法不当，造成逻辑关系错误；整体准确性不足，段落结构未能清晰传达源文因果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"对“metaphorical balls”这一文化比喻直译而未做任何解释或调整，目标文化读者难以理解其“同时处理多项事务”的隐含意义。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误：将“able to keep tabs on”误译为“能够密切关注”，导致因果关系颠倒；且“metaphorical balls”直译生硬，丢失了原文的比喻意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“able to keep tabs on”译法不当，造成逻辑关系错误；整体准确性不足，段落结构未能清晰传达源文因果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"对“metaphorical balls”这一文化比喻直译而未做任何解释或调整，目标文化读者难以理解其“同时处理多项事务”的隐含意义。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00114412,
+ "api_key_env_var": "LLM_API_KEY"
+}

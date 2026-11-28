@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1626",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e0efed29ff0e971c810f38284ffb9994fd6c544156da1f6b6f5dce95c553607a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1bc712f0a62c24de753623cef4f5310084b1b8e9cdc507ff4c24be76d83fb82c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:05.156+00:00",
+  "response_received_utc": "2026-11-27T21:57:17.418+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:05.156+00:00",
+  "latency_seconds": 12.263,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:05.156+00:00",
+    "received_utc": "2026-11-27T21:57:17.418+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.263,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘一年四季有收入’误译为‘第四季度’）、重复误译（‘黑茶’被重复两次，漏译‘红茶’）、错误搭配（‘rises in a straight line’生硬直译，违背英语惯用表达），且‘采完绿茶采红茶、黑茶’的并列时序关系完全错译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘红茶’（oolong tea? no — it's black tea in Chinese tea taxonomy, but distinct from Western 'black tea'; here it should be 'black tea' and 'dark tea' for hēichá）未正确区分，'一年四季'误作'fourth quarter'属致命误译；语法结构混乱导致逻辑断裂，段落未传达源文‘全年连续采摘→持续增收→产值跃升’的因果链。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中国茶类命名文化冲突（‘红茶’在中文中指 fully oxidized tea = English ‘black tea’，而‘黑茶’是 post-fermented dark tea like pu’er，不可同译为 ‘black tea’）；‘产值直线上升’直译成‘rises in a straight line’违背英语经济/农业文本惯用语（应译为 ‘sharply increases’ or ‘surges’），且未适配目标读者对茶叶加工周期与农事节律的认知背景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符茶产业专业语境：混淆红茶（Lapsang Souchong/Keemun等）与黑茶（Pu’er/Fu Zhuan）的工艺和分类体系；未体现‘四季采摘’在南方茶园（如福建、湖南）的现实可行性（春绿、夏红、秋乌龙、冬黑茶或伏茶养护），也未使用行业接受术语（e.g., ‘dark tea’ for hēichá）；语言风格既非学术亦非政策传播所要求的准确、稳健表达。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816626,
+   "id": "chatcmpl-b68400c2-89cb-9f5c-a16a-1f33136d274f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 493,
+    "prompt_tokens": 747,
+    "total_tokens": 1240
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘一年四季有收入’误译为‘第四季度’）、重复误译（‘黑茶’被重复两次，漏译‘红茶’）、错误搭配（‘rises in a straight line’生硬直译，违背英语惯用表达），且‘采完绿茶采红茶、黑茶’的并列时序关系完全错译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘红茶’（oolong tea? no — it's black tea in Chinese tea taxonomy, but distinct from Western 'black tea'; here it should be 'black tea' and 'dark tea' for hēichá）未正确区分，'一年四季'误作'fourth quarter'属致命误译；语法结构混乱导致逻辑断裂，段落未传达源文‘全年连续采摘→持续增收→产值跃升’的因果链。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中国茶类命名文化冲突（‘红茶’在中文中指 fully oxidized tea = English ‘black tea’，而‘黑茶’是 post-fermented dark tea like pu’er，不可同译为 ‘black tea’）；‘产值直线上升’直译成‘rises in a straight line’违背英语经济/农业文本惯用语（应译为 ‘sharply increases’ or ‘surges’），且未适配目标读者对茶叶加工周期与农事节律的认知背景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符茶产业专业语境：混淆红茶（Lapsang Souchong/Keemun等）与黑茶（Pu’er/Fu Zhuan）的工艺和分类体系；未体现‘四季采摘’在南方茶园（如福建、湖南）的现实可行性（春绿、夏红、秋乌龙、冬黑茶或伏茶养护），也未使用行业接受术语（e.g., ‘dark tea’ for hēichá）；语言风格既非学术亦非政策传播所要求的准确、稳健表达。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘一年四季有收入’误译为‘第四季度’）、重复误译（‘黑茶’被重复两次，漏译‘红茶’）、错误搭配（‘rises in a straight line’生硬直译，违背英语惯用表达），且‘采完绿茶采红茶、黑茶’的并列时序关系完全错译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘红茶’（oolong tea? no — it's black tea in Chinese tea taxonomy, but distinct from Western 'black tea'; here it should be 'black tea' and 'dark tea' for hēichá）未正确区分，'一年四季'误作'fourth quarter'属致命误译；语法结构混乱导致逻辑断裂，段落未传达源文‘全年连续采摘→持续增收→产值跃升’的因果链。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中国茶类命名文化冲突（‘红茶’在中文中指 fully oxidized tea = English ‘black tea’，而‘黑茶’是 post-fermented dark tea like pu’er，不可同译为 ‘black tea’）；‘产值直线上升’直译成‘rises in a straight line’违背英语经济/农业文本惯用语（应译为 ‘sharply increases’ or ‘surges’），且未适配目标读者对茶叶加工周期与农事节律的认知背景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符茶产业专业语境：混淆红茶（Lapsang Souchong/Keemun等）与黑茶（Pu’er/Fu Zhuan）的工艺和分类体系；未体现‘四季采摘’在南方茶园（如福建、湖南）的现实可行性（春绿、夏红、秋乌龙、冬黑茶或伏茶养护），也未使用行业接受术语（e.g., ‘dark tea’ for hēichá）；语言风格既非学术亦非政策传播所要求的准确、稳健表达。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015836,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

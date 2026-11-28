@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0273",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d6fa55305914770440764beeed24ba31b5dc2564a17b46f5c28f53d438a653df"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a3e0de2d7f747aec07ccf13de270dd7d9151eb6b7dec6333b52fd759d0dd8142",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:23.298+00:00",
+  "response_received_utc": "2026-11-27T21:47:32.956+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:23.298+00:00",
+  "latency_seconds": 9.658,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:23.298+00:00",
+    "received_utc": "2026-11-27T21:47:32.956+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.658,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'say \\\"hello\\\" which plenty of customers say to be polite' 误处理为因果关系（‘很多顾客都说这是礼貌的’），实则原文是解释性定语从句，意为‘他说了“你好”，而许多顾客出于礼貌都会这么说’；‘which’指代的是‘说hello’这一行为，非‘hello’本身，译文造成逻辑主语错位和语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘hello’直译正确，但‘which plenty of customers say to be polite’被错误解析为宾语从句而非非限定性定语从句；语法层面未识别关系代词指代对象，导致准确性下降；段落结构虽简洁，却掩盖了原句的解释性逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘你好’作为通用礼节用语在中文文化中完全适配，且‘出于礼貌’的表达符合中文社交语境；虽未显化‘polite behavior as social convention’的文化内涵，但未出现文化误植或冒犯性调整，属合理本土化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适用于日常服务场景（如客服对话），但未体现原文隐含的对比意味（‘他只是说了你好’暗示其言行平淡/无特别之处，而‘很多顾客都这么做’进一步弱化其独特性），缺乏对语用功能（如淡化语气、客观陈述）的语境锚定。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816044,
+   "id": "chatcmpl-9128b950-1abf-9eca-b890-69f88ca23e95",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 707,
+    "total_tokens": 1084
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'say \\\"hello\\\" which plenty of customers say to be polite' 误处理为因果关系（‘很多顾客都说这是礼貌的’），实则原文是解释性定语从句，意为‘他说了“你好”，而许多顾客出于礼貌都会这么说’；‘which’指代的是‘说hello’这一行为，非‘hello’本身，译文造成逻辑主语错位和语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘hello’直译正确，但‘which plenty of customers say to be polite’被错误解析为宾语从句而非非限定性定语从句；语法层面未识别关系代词指代对象，导致准确性下降；段落结构虽简洁，却掩盖了原句的解释性逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘你好’作为通用礼节用语在中文文化中完全适配，且‘出于礼貌’的表达符合中文社交语境；虽未显化‘polite behavior as social convention’的文化内涵，但未出现文化误植或冒犯性调整，属合理本土化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适用于日常服务场景（如客服对话），但未体现原文隐含的对比意味（‘他只是说了你好’暗示其言行平淡/无特别之处，而‘很多顾客都这么做’进一步弱化其独特性），缺乏对语用功能（如淡化语气、客观陈述）的语境锚定。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将 'say \\\"hello\\\" which plenty of customers say to be polite' 误处理为因果关系（‘很多顾客都说这是礼貌的’），实则原文是解释性定语从句，意为‘他说了“你好”，而许多顾客出于礼貌都会这么说’；‘which’指代的是‘说hello’这一行为，非‘hello’本身，译文造成逻辑主语错位和语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘hello’直译正确，但‘which plenty of customers say to be polite’被错误解析为宾语从句而非非限定性定语从句；语法层面未识别关系代词指代对象，导致准确性下降；段落结构虽简洁，却掩盖了原句的解释性逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘你好’作为通用礼节用语在中文文化中完全适配，且‘出于礼貌’的表达符合中文社交语境；虽未显化‘polite behavior as social convention’的文化内涵，但未出现文化误植或冒犯性调整，属合理本土化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适用于日常服务场景（如客服对话），但未体现原文隐含的对比意味（‘他只是说了你好’暗示其言行平淡/无特别之处，而‘很多顾客都这么做’进一步弱化其独特性），缺乏对语用功能（如淡化语气、客观陈述）的语境锚定。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013196,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

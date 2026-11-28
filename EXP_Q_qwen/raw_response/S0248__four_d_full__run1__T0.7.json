@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0248",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b09bedf28a764146b8a4d0faf472ede710d640dddd3ea7f16679f4e0ff0d08a5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "9ebe12aeb06c416cb5729aafe90911dafbeec67358fee35e44d0131b036b08c4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:16.701+00:00",
+  "response_received_utc": "2026-11-27T21:32:26.452+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:16.701+00:00",
+  "latency_seconds": 9.753,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:16.701+00:00",
+    "received_utc": "2026-11-27T21:32:26.452+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.753,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills'被错译为‘收银台’（虽字面可接受，但此处指超市/零售店的结账终端设备，应译‘收银机’或‘收银终端’）；更严重的是‘power’被直译为‘权力’，完全违背语境——此处指电力供应，应译‘供电’或‘有电’；整句语义严重扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘tills’和‘power’均未按上下文正确解析；语法结构虽表面完整，但因关键词误译导致逻辑断裂；段落结构未体现源文的对比因果关系（‘some…while others…’），整体准确性与一致性严重缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化适配：英语中‘till’在英式英语零售语境中特指带电子系统与电源的收银终端，中文须避免与‘收银台’（物理柜台）混淆；‘power’在技术场景下默认指‘电力’而非抽象‘权力’，译文未依据目标文化中零售/IT领域常规表达进行本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离专业语境：该句明显出自零售系统故障报告或现场运维沟通，需准确传递设备供电状态；‘权力’属严重领域失当，违反中文技术文档/运维口语的基本规范，且未提供任何语境线索辅助读者校正理解。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815137,
+   "id": "chatcmpl-6f460a21-01f2-9dd3-9678-f5dce0ac3d93",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 379,
+    "prompt_tokens": 707,
+    "total_tokens": 1086
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills'被错译为‘收银台’（虽字面可接受，但此处指超市/零售店的结账终端设备，应译‘收银机’或‘收银终端’）；更严重的是‘power’被直译为‘权力’，完全违背语境——此处指电力供应，应译‘供电’或‘有电’；整句语义严重扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘tills’和‘power’均未按上下文正确解析；语法结构虽表面完整，但因关键词误译导致逻辑断裂；段落结构未体现源文的对比因果关系（‘some…while others…’），整体准确性与一致性严重缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化适配：英语中‘till’在英式英语零售语境中特指带电子系统与电源的收银终端，中文须避免与‘收银台’（物理柜台）混淆；‘power’在技术场景下默认指‘电力’而非抽象‘权力’，译文未依据目标文化中零售/IT领域常规表达进行本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离专业语境：该句明显出自零售系统故障报告或现场运维沟通，需准确传递设备供电状态；‘权力’属严重领域失当，违反中文技术文档/运维口语的基本规范，且未提供任何语境线索辅助读者校正理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'tills'被错译为‘收银台’（虽字面可接受，但此处指超市/零售店的结账终端设备，应译‘收银机’或‘收银终端’）；更严重的是‘power’被直译为‘权力’，完全违背语境——此处指电力供应，应译‘供电’或‘有电’；整句语义严重扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘tills’和‘power’均未按上下文正确解析；语法结构虽表面完整，但因关键词误译导致逻辑断裂；段落结构未体现源文的对比因果关系（‘some…while others…’），整体准确性与一致性严重缺失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行文化适配：英语中‘till’在英式英语零售语境中特指带电子系统与电源的收银终端，中文须避免与‘收银台’（物理柜台）混淆；‘power’在技术场景下默认指‘电力’而非抽象‘权力’，译文未依据目标文化中零售/IT领域常规表达进行本地化处理。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离专业语境：该句明显出自零售系统故障报告或现场运维沟通，需准确传递设备供电状态；‘权力’属严重领域失当，违反中文技术文档/运维口语的基本规范，且未提供任何语境线索辅助读者校正理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

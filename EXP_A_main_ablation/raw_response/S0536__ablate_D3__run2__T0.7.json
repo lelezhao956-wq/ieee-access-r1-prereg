@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0536",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fd0b6cef32184be92f2ebead331dc3b2aaed29b5aedacda3c1746d657792706b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "daa32d1662b0f7bcb7d2d06935e0b700c64fdf116c99fad6f78e4e6d7bd85aa0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:08.260+00:00",
+  "response_received_utc": "2026-11-27T21:37:10.749+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:08.260+00:00",
+  "latency_seconds": 2.49,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:08.260+00:00",
+    "received_utc": "2026-11-27T21:37:10.749+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.49,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0da09f36-dd6f-467a-a2e6-aa7a40076e17",
+   "object": "chat.completion",
+   "created": 1795815428,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将第一人称请求'Can you send my order'误译为'您可以将我的订单'，把'您'当作主语，丢失了'我（说话人）请求对方'的语义角色，造成施事与受事关系混乱。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'my order'译为'我的订单'基本恰当，但整体句式未准确传达源文的请求含义，'您可以将……吗'语法上可成立却语义指向错误。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"客服问答的语域和本地表达风格基本适配，但主语错位使问句在中文语境中显得不合逻辑，削弱了交际效果。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为客服场景问答，译文缺少对'我'这一请求方的明确指代，背景信息不足，读者难以准确理解是谁在请求改址。\"}, \"overall_score\": 2.4}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 544,
+    "completion_tokens": 239,
+    "total_tokens": 783,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 416
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将第一人称请求'Can you send my order'误译为'您可以将我的订单'，把'您'当作主语，丢失了'我（说话人）请求对方'的语义角色，造成施事与受事关系混乱。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'my order'译为'我的订单'基本恰当，但整体句式未准确传达源文的请求含义，'您可以将……吗'语法上可成立却语义指向错误。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"客服问答的语域和本地表达风格基本适配，但主语错位使问句在中文语境中显得不合逻辑，削弱了交际效果。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为客服场景问答，译文缺少对'我'这一请求方的明确指代，背景信息不足，读者难以准确理解是谁在请求改址。\"}, \"overall_score\": 2.4}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将第一人称请求'Can you send my order'误译为'您可以将我的订单'，把'您'当作主语，丢失了'我（说话人）请求对方'的语义角色，造成施事与受事关系混乱。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'my order'译为'我的订单'基本恰当，但整体句式未准确传达源文的请求含义，'您可以将……吗'语法上可成立却语义指向错误。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"客服问答的语域和本地表达风格基本适配，但主语错位使问句在中文语境中显得不合逻辑，削弱了交际效果。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为客服场景问答，译文缺少对'我'这一请求方的明确指代，背景信息不足，读者难以准确理解是谁在请求改址。\"}, \"overall_score\": 2.4}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00137456,
+ "api_key_env_var": "LLM_API_KEY"
+}

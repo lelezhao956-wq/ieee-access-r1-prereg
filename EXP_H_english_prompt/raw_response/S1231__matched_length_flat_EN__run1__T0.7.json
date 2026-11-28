@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1231",
+ "condition": "matched_length_flat_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "67856e646562fd99456b6dc30b61c431dda9e5856d0dde8a84149c0624c8b85a"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6e6dd6227e139aacf822e1334a8baa48ded23f75294ee0426fe1b4b73691052a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1adbced2c956209395f86deaa0447c251c106bb3b93aef9d09f4549f47375f19",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:20.456+00:00",
+  "response_received_utc": "2026-11-27T22:03:22.224+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:20.456+00:00",
+  "latency_seconds": 1.768,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:20.456+00:00",
+    "received_utc": "2026-11-27T22:03:22.224+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.768,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "75f66ce7-5b2a-4e46-9857-16c01529c5d8",
+   "object": "chat.completion",
+   "created": 1795817000,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation captures the 'how is it' question but omits the 'is it good to use' aspect and mistranslates '对表' as 'pair watch', losing key meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation maintains a question format but simplifies the two-part query into a single question about ease of use.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The term '对表' (couple's watch set) is not culturally adapted, resulting in the awkward and unclear 'pair watch'.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks context about the product being a couple's watch set and reduces the evaluation to just ease of use.\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 719,
+    "completion_tokens": 202,
+    "total_tokens": 921,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 719
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation captures the 'how is it' question but omits the 'is it good to use' aspect and mistranslates '对表' as 'pair watch', losing key meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation maintains a question format but simplifies the two-part query into a single question about ease of use.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The term '对表' (couple's watch set) is not culturally adapted, resulting in the awkward and unclear 'pair watch'.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks context about the product being a couple's watch set and reduces the evaluation to just ease of use.\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation captures the 'how is it' question but omits the 'is it good to use' aspect and mistranslates '对表' as 'pair watch', losing key meaning.\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"The translation maintains a question format but simplifies the two-part query into a single question about ease of use.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The term '对表' (couple's watch set) is not culturally adapted, resulting in the awkward and unclear 'pair watch'.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks context about the product being a couple's watch set and reduces the evaluation to just ease of use.\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001527,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1746",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5ba0d25f38f526eaf0fb91a5043661520ef63f6c82bee7b022170b1d3f344b57"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ac998bd8b196b386dcedeeb098d316e78b0f7f96fa1b9c2b2282d3f86735ec8e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:16.826+00:00",
+  "response_received_utc": "2026-11-27T22:44:19.492+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:16.826+00:00",
+  "latency_seconds": 2.666,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:16.826+00:00",
+    "received_utc": "2026-11-27T22:44:19.492+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.666,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fcce0cf6-a40d-4d2d-b037-bcf44cd3e9f1",
+   "object": "chat.completion",
+   "created": 1795819457,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义重复（如'integrated education environment integrated with the integration'）、误译（如'cross-products'应为'cross-disciplinary achievements'）、以及部分表达不够准确（如'Pan-Zhejiang University'可能引起歧义），导致语义清晰度和准确性受损。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文在结构上基本遵循源文的三个方面，但部分表达冗余和误译影响了信息的有效传递，整体可读性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'产学研'等文化特定表达进行了直译，但'Pan-Zhejiang University'可能无法为目标文化读者所理解，缺乏必要的解释或调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本适配学术语境，专业术语如'科教融合'、'校企结合'等翻译尚可，但部分表达不够地道，且'cross-products'等误译影响了专业性。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 279,
+    "total_tokens": 1029,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 494
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义重复（如'integrated education environment integrated with the integration'）、误译（如'cross-products'应为'cross-disciplinary achievements'）、以及部分表达不够准确（如'Pan-Zhejiang University'可能引起歧义），导致语义清晰度和准确性受损。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文在结构上基本遵循源文的三个方面，但部分表达冗余和误译影响了信息的有效传递，整体可读性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'产学研'等文化特定表达进行了直译，但'Pan-Zhejiang University'可能无法为目标文化读者所理解，缺乏必要的解释或调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本适配学术语境，专业术语如'科教融合'、'校企结合'等翻译尚可，但部分表达不够地道，且'cross-products'等误译影响了专业性。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义重复（如'integrated education environment integrated with the integration'）、误译（如'cross-products'应为'cross-disciplinary achievements'）、以及部分表达不够准确（如'Pan-Zhejiang University'可能引起歧义），导致语义清晰度和准确性受损。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文在结构上基本遵循源文的三个方面，但部分表达冗余和误译影响了信息的有效传递，整体可读性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'产学研'等文化特定表达进行了直译，但'Pan-Zhejiang University'可能无法为目标文化读者所理解，缺乏必要的解释或调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本适配学术语境，专业术语如'科教融合'、'校企结合'等翻译尚可，但部分表达不够地道，且'cross-products'等误译影响了专业性。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00161512,
+ "api_key_env_var": "LLM_API_KEY"
+}

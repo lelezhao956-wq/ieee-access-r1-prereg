@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0313",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8a26e846257dc0a831e55a92104de6f977b90bda76d815379511801c93bf3977"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7ecb247a233767ad2ed449f2bad6ed00b68b54e8b748756403d0ebe4acaf23c7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:04.908+00:00",
+  "response_received_utc": "2026-11-27T21:43:06.356+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:04.908+00:00",
+  "latency_seconds": 1.448,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:04.908+00:00",
+    "received_utc": "2026-11-27T21:43:06.356+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.448,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "da32c7a8-2032-46f9-a7e3-bdbd29dfa2c6",
+   "object": "chat.completion",
+   "created": 1795815785,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的核心信息，但存在语义模糊：'for large and expensive goods' 被译为'大型和昂贵的货物'，可能被误解为货物本身既大又贵，而源文意为'用于大型及昂贵货物'；且'International Tracked'作为服务名称译为'国际跟踪'不够准确，丢失了'追踪服务'的完整性。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'Royal Mail International Tracked'译法基本可接受但不够专业，'for'的用途关系未清晰表达，导致语义传达不够精确，结构上中文表达略显生硬。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"'皇家邮政'是目标文化中已知的机构译名，'国际跟踪'虽非标准服务名但可理解，整体跨文化适应较好，无文化冲突。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 242,
+    "total_tokens": 778,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 536
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的核心信息，但存在语义模糊：'for large and expensive goods' 被译为'大型和昂贵的货物'，可能被误解为货物本身既大又贵，而源文意为'用于大型及昂贵货物'；且'International Tracked'作为服务名称译为'国际跟踪'不够准确，丢失了'追踪服务'的完整性。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'Royal Mail International Tracked'译法基本可接受但不够专业，'for'的用途关系未清晰表达，导致语义传达不够精确，结构上中文表达略显生硬。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"'皇家邮政'是目标文化中已知的机构译名，'国际跟踪'虽非标准服务名但可理解，整体跨文化适应较好，无文化冲突。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的核心信息，但存在语义模糊：'for large and expensive goods' 被译为'大型和昂贵的货物'，可能被误解为货物本身既大又贵，而源文意为'用于大型及昂贵货物'；且'International Tracked'作为服务名称译为'国际跟踪'不够准确，丢失了'追踪服务'的完整性。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'Royal Mail International Tracked'译法基本可接受但不够专业，'for'的用途关系未清晰表达，导致语义传达不够精确，结构上中文表达略显生硬。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"'皇家邮政'是目标文化中已知的机构译名，'国际跟踪'虽非标准服务名但可理解，整体跨文化适应较好，无文化冲突。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001504,
+ "api_key_env_var": "LLM_API_KEY"
+}

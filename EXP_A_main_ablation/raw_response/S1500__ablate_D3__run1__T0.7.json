@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1500",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d895810663041c9bb5c2c55d6ed309d536cd355d3ca8300788464dab459d58be"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8ba89245327a7f2f1c80ad0744354e1181393dcfceb8d39039a2044055ac712c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:13.239+00:00",
+  "response_received_utc": "2026-11-27T21:56:15.693+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:13.239+00:00",
+  "latency_seconds": 2.454,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:13.239+00:00",
+    "received_utc": "2026-11-27T21:56:15.693+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.454,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4d51e7ea-9777-479c-a03a-6f1697711f56",
+   "object": "chat.completion",
+   "created": 1795816573,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但存在轻微语义损失：'pet development game' 不如 'pet-raising game' 准确表达养成含义；'gameplays' 为生造词，应为 'gameplay'；'which has exceeded' 的先行词指代不够清晰，可能产生歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如 'Axie Infinity'、'NFT'、'blockchain technology' 处理恰当，但 'gameplays' 和 'pet development game' 的术语选择不够专业，且语法结构造成轻微歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配目标语言文化，未涉及特殊文化要素，专业术语如 NFT、区块链等直接保留，符合行业惯例。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配游戏和区块链领域背景，但 'gameplays' 和 'pet development game' 不符合专业表达习惯，且 'which' 指代不清影响理解。\"\n  },\n  \"overall_score\": 4.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 289,
+    "total_tokens": 893,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 220
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但存在轻微语义损失：'pet development game' 不如 'pet-raising game' 准确表达养成含义；'gameplays' 为生造词，应为 'gameplay'；'which has exceeded' 的先行词指代不够清晰，可能产生歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如 'Axie Infinity'、'NFT'、'blockchain technology' 处理恰当，但 'gameplays' 和 'pet development game' 的术语选择不够专业，且语法结构造成轻微歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配目标语言文化，未涉及特殊文化要素，专业术语如 NFT、区块链等直接保留，符合行业惯例。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配游戏和区块链领域背景，但 'gameplays' 和 'pet development game' 不符合专业表达习惯，且 'which' 指代不清影响理解。\"\n  },\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但存在轻微语义损失：'pet development game' 不如 'pet-raising game' 准确表达养成含义；'gameplays' 为生造词，应为 'gameplay'；'which has exceeded' 的先行词指代不够清晰，可能产生歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语如 'Axie Infinity'、'NFT'、'blockchain technology' 处理恰当，但 'gameplays' 和 'pet development game' 的术语选择不够专业，且语法结构造成轻微歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文适配目标语言文化，未涉及特殊文化要素，专业术语如 NFT、区块链等直接保留，符合行业惯例。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配游戏和区块链领域背景，但 'gameplays' 和 'pet development game' 不符合专业表达习惯，且 'which' 指代不清影响理解。\"\n  },\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138368,
+ "api_key_env_var": "LLM_API_KEY"
+}

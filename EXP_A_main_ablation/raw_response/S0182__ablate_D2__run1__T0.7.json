@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0182",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "664954024906212bb04931c38904b496167cf58b0b256cadd79faaba7c67a1ba"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d3905164c4d2ba83d5ab7e22037babec5c6ce4358b4640f3b382be0fd19afe60",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:00.495+00:00",
+  "response_received_utc": "2026-11-27T22:42:01.869+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:00.495+00:00",
+  "latency_seconds": 1.374,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:00.495+00:00",
+    "received_utc": "2026-11-27T22:42:01.869+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.374,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7927eaac-09d5-465e-88d4-7a489dbc04d0",
+   "object": "chat.completion",
+   "created": 1795819320,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"源文“measure”在此语境中通常指“措施”或“方法”，译文误译为“测量值”，且“a measure”被译为“一组测量值”，添加了源文没有的“一组”含义，导致语义错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体任务类型识别为一般翻译，但未能根据上下文准确判断“measure”的专业含义，路由到通用语义导致误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文无明显文化习语或冲突，表达符合目标语言规范，但语义错误间接影响文化适应，故扣分。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配可能的技术或专业语境，将“measure”误解为测量值，与“包装中包含措施”的常见语境不符。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 530,
+    "completion_tokens": 244,
+    "total_tokens": 774,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 146
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"源文“measure”在此语境中通常指“措施”或“方法”，译文误译为“测量值”，且“a measure”被译为“一组测量值”，添加了源文没有的“一组”含义，导致语义错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体任务类型识别为一般翻译，但未能根据上下文准确判断“measure”的专业含义，路由到通用语义导致误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文无明显文化习语或冲突，表达符合目标语言规范，但语义错误间接影响文化适应，故扣分。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配可能的技术或专业语境，将“measure”误解为测量值，与“包装中包含措施”的常见语境不符。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"源文“measure”在此语境中通常指“措施”或“方法”，译文误译为“测量值”，且“a measure”被译为“一组测量值”，添加了源文没有的“一组”含义，导致语义错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体任务类型识别为一般翻译，但未能根据上下文准确判断“measure”的专业含义，路由到通用语义导致误译。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文无明显文化习语或冲突，表达符合目标语言规范，但语义错误间接影响文化适应，故扣分。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配可能的技术或专业语境，将“measure”误解为测量值，与“包装中包含措施”的常见语境不符。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00112968,
+ "api_key_env_var": "LLM_API_KEY"
+}

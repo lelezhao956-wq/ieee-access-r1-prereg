@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1048",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4aa823a86ca4bc6b6d81f426e7716137cd1bcd169fad2ed0085ea87505b5285d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a4b32a7d2715ad9c092823e83e4b66964c4d1407447f6f1e4d5f84fd77cbfcd8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:04:41.784+00:00",
+  "response_received_utc": "2026-11-27T22:04:50.877+00:00",
+  "first_request_sent_utc": "2026-11-27T22:04:41.784+00:00",
+  "latency_seconds": 9.094,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:04:41.784+00:00",
+    "received_utc": "2026-11-27T22:04:50.877+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.094,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括百年变局、疫情叠加、外部环境恶化、国内任务繁重艰巨等要点，但‘interwoven’译为‘intertwined’略显生硬，且‘extremely arduous and arduous’属明显重复，削弱了语义精炼性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑层次：时间状语→双重挑战→外部环境→国内任务，句式拆分合理，虽将原文一个复句处理为两个句子稍弱化因果/并列张力，但整体信息路由准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘百年未有之大变局’作为具有中国特色的政治话语概念，直译为‘unprecedented changes in the world in the past century’丢失了其固定表述（如‘once-in-a-century transformation’）的政治理解共识；‘novel coronavirus pneumonia’未采用国际通用简称‘COVID-19’，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于国际政策/时政语境中基本可理解，术语（如‘economic and social development’）符合官方英文文本惯例，但‘prevention and control of novel coronavirus pneumonia epidemic’冗长且不符合WHO标准命名惯例，影响专业语境锚定精度。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817082,
+   "id": "chatcmpl-53fa77c3-239f-901e-9fe1-bc90196e1c06",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 350,
+    "prompt_tokens": 754,
+    "total_tokens": 1104
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括百年变局、疫情叠加、外部环境恶化、国内任务繁重艰巨等要点，但‘interwoven’译为‘intertwined’略显生硬，且‘extremely arduous and arduous’属明显重复，削弱了语义精炼性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑层次：时间状语→双重挑战→外部环境→国内任务，句式拆分合理，虽将原文一个复句处理为两个句子稍弱化因果/并列张力，但整体信息路由准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘百年未有之大变局’作为具有中国特色的政治话语概念，直译为‘unprecedented changes in the world in the past century’丢失了其固定表述（如‘once-in-a-century transformation’）的政治理解共识；‘novel coronavirus pneumonia’未采用国际通用简称‘COVID-19’，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于国际政策/时政语境中基本可理解，术语（如‘economic and social development’）符合官方英文文本惯例，但‘prevention and control of novel coronavirus pneumonia epidemic’冗长且不符合WHO标准命名惯例，影响专业语境锚定精度。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括百年变局、疫情叠加、外部环境恶化、国内任务繁重艰巨等要点，但‘interwoven’译为‘intertwined’略显生硬，且‘extremely arduous and arduous’属明显重复，削弱了语义精炼性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文逻辑层次：时间状语→双重挑战→外部环境→国内任务，句式拆分合理，虽将原文一个复句处理为两个句子稍弱化因果/并列张力，但整体信息路由准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘百年未有之大变局’作为具有中国特色的政治话语概念，直译为‘unprecedented changes in the world in the past century’丢失了其固定表述（如‘once-in-a-century transformation’）的政治理解共识；‘novel coronavirus pneumonia’未采用国际通用简称‘COVID-19’，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于国际政策/时政语境中基本可理解，术语（如‘economic and social development’）符合官方英文文本惯例，但‘prevention and control of novel coronavirus pneumonia epidemic’冗长且不符合WHO标准命名惯例，影响专业语境锚定精度。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013032,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

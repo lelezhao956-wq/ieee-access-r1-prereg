@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1641",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1318c0d4300479846ce2edc3abb2632d3e25106be74548c70db66a4d60aec9f0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d5ab1885a749ce8dcd141ec265227eaf54faa56f729a95015070df807fb444b1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:28:29.476+00:00",
+  "response_received_utc": "2026-11-27T21:28:32.403+00:00",
+  "first_request_sent_utc": "2026-11-27T21:28:29.476+00:00",
+  "latency_seconds": 2.927,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:28:29.476+00:00",
+    "received_utc": "2026-11-27T21:28:32.403+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.927,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "00878241-06f4-446e-bc30-8ad2f6beaefd",
+   "object": "chat.completion",
+   "created": 1795814909,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如'补齐短板弱项'中的'弱项'未明确译出）和误译（'外防输入防线'误译为'external anti-input line of defense'，应为'external input prevention line of defense'），且'毫不放松'译为'without slackening'后接逗号导致结构断裂，影响语义清晰度。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配疫情防控领域的专业背景，但部分术语翻译不够准确（如'监测预警体系'译为'monitoring and early warning system'可接受，但'外防输入'的翻译不符合专业表达），且句式结构造成语义歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'织密扎牢外防输入防线'等文化特定表达处理生硬，直译导致目标读者难以理解，未充分考虑目标文化的表达规范，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配任务背景，但专业术语翻译不统一（如'防控'重复使用'prevention and control'但搭配不当），且未提供足够背景信息帮助理解'口岸城市'等概念，语言风格不够正式。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 334,
+    "total_tokens": 991,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 529
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如'补齐短板弱项'中的'弱项'未明确译出）和误译（'外防输入防线'误译为'external anti-input line of defense'，应为'external input prevention line of defense'），且'毫不放松'译为'without slackening'后接逗号导致结构断裂，影响语义清晰度。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配疫情防控领域的专业背景，但部分术语翻译不够准确（如'监测预警体系'译为'monitoring and early warning system'可接受，但'外防输入'的翻译不符合专业表达），且句式结构造成语义歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'织密扎牢外防输入防线'等文化特定表达处理生硬，直译导致目标读者难以理解，未充分考虑目标文化的表达规范，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配任务背景，但专业术语翻译不统一（如'防控'重复使用'prevention and control'但搭配不当），且未提供足够背景信息帮助理解'口岸城市'等概念，语言风格不够正式。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如'补齐短板弱项'中的'弱项'未明确译出）和误译（'外防输入防线'误译为'external anti-input line of defense'，应为'external input prevention line of defense'），且'毫不放松'译为'without slackening'后接逗号导致结构断裂，影响语义清晰度。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配疫情防控领域的专业背景，但部分术语翻译不够准确（如'监测预警体系'译为'monitoring and early warning system'可接受，但'外防输入'的翻译不符合专业表达），且句式结构造成语义歧义。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'织密扎牢外防输入防线'等文化特定表达处理生硬，直译导致目标读者难以理解，未充分考虑目标文化的表达规范，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配任务背景，但专业术语翻译不统一（如'防控'重复使用'prevention and control'但搭配不当），且未提供足够背景信息帮助理解'口岸城市'等概念，语言风格不够正式。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00186756,
+ "api_key_env_var": "LLM_API_KEY"
+}

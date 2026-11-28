@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1162",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7e0a9a73602d94e92afc28a8afea9c8d8ea30cd1267b6b18ba493dbcae5d2e08"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2aba3b0ded7ac9de4d3cb651b03e6e4457aa35c3b92ecc2348f5169bbe7002d0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:39.461+00:00",
+  "response_received_utc": "2026-11-27T22:36:41.048+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:39.461+00:00",
+  "latency_seconds": 1.586,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:39.461+00:00",
+    "received_utc": "2026-11-27T22:36:41.048+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.586,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ca6a7e17-7a16-4854-9cff-e002b3e0e374",
+   "object": "chat.completion",
+   "created": 1795818999,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'我只怕他送错了地址'误解为'I am afraid he sent the wrong address'，丢失了'只'的限定含义，且将'送错地址'（deliver to wrong address）误译为'sent the wrong address'（发送错误地址），造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按照评估维度进行结构化分析，仅输出简单译文，未体现语义归因、文化映射和语境锚定的评估过程。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文使用英语常见表达'I am afraid'对应'只怕'，基本符合目标文化表达习惯，但未考虑中文'只怕'所含的担忧语气细微差异。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息，且'送错地址'在常见语境下指投递错误，译文未能准确锚定该语境，造成理解障碍。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 534,
+    "completion_tokens": 251,
+    "total_tokens": 785,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 150
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'我只怕他送错了地址'误解为'I am afraid he sent the wrong address'，丢失了'只'的限定含义，且将'送错地址'（deliver to wrong address）误译为'sent the wrong address'（发送错误地址），造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按照评估维度进行结构化分析，仅输出简单译文，未体现语义归因、文化映射和语境锚定的评估过程。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文使用英语常见表达'I am afraid'对应'只怕'，基本符合目标文化表达习惯，但未考虑中文'只怕'所含的担忧语气细微差异。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息，且'送错地址'在常见语境下指投递错误，译文未能准确锚定该语境，造成理解障碍。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'我只怕他送错了地址'误解为'I am afraid he sent the wrong address'，丢失了'只'的限定含义，且将'送错地址'（deliver to wrong address）误译为'sent the wrong address'（发送错误地址），造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按照评估维度进行结构化分析，仅输出简单译文，未体现语义归因、文化映射和语境锚定的评估过程。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文使用英语常见表达'I am afraid'对应'只怕'，基本符合目标文化表达习惯，但未考虑中文'只怕'所含的担忧语气细微差异。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够背景信息，且'送错地址'在常见语境下指投递错误，译文未能准确锚定该语境，造成理解障碍。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116168,
+ "api_key_env_var": "LLM_API_KEY"
+}

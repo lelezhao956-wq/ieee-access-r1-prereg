@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1330",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "913a0cf7afba07e61e3ff613eb2a9865d5e36f9adcb510067b72df614d84f574"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "670bc273a052559414d160f87ad42dca2de0a0ee46897239f7e502c1caadc1dd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:40.828+00:00",
+  "response_received_utc": "2026-11-27T21:37:42.285+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:40.828+00:00",
+  "latency_seconds": 1.457,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:40.828+00:00",
+    "received_utc": "2026-11-27T21:37:42.285+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.457,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f7721748-503b-4830-a3a0-2bed29c000bd",
+   "object": "chat.completion",
+   "created": 1795815460,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"The translation invents 'They're free' (not in the source) and mistranslates '没见到有送' as 'haven't seen' rather than 'haven't seen any being delivered/given', losing the key meaning of '送' (deliver/give).\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"Key term '送' is mistranslated as 'free' instead of 'delivered/given', and the sentence is split into two clauses that distort the original single statement about six boxes not seen being delivered.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The translation imposes a commercial 'free' interpretation not present in the source, ignoring the contextual meaning of '送' as 'deliver/give' in everyday Chinese.\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"Without any context, the translation invents a promotional scenario ('They're free') that is unsupported and misrepresents the original complaint about missing deliveries.\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 718,
+    "completion_tokens": 255,
+    "total_tokens": 973,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 718
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"The translation invents 'They're free' (not in the source) and mistranslates '没见到有送' as 'haven't seen' rather than 'haven't seen any being delivered/given', losing the key meaning of '送' (deliver/give).\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"Key term '送' is mistranslated as 'free' instead of 'delivered/given', and the sentence is split into two clauses that distort the original single statement about six boxes not seen being delivered.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The translation imposes a commercial 'free' interpretation not present in the source, ignoring the contextual meaning of '送' as 'deliver/give' in everyday Chinese.\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"Without any context, the translation invents a promotional scenario ('They're free') that is unsupported and misrepresents the original complaint about missing deliveries.\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"The translation invents 'They're free' (not in the source) and mistranslates '没见到有送' as 'haven't seen' rather than 'haven't seen any being delivered/given', losing the key meaning of '送' (deliver/give).\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"Key term '送' is mistranslated as 'free' instead of 'delivered/given', and the sentence is split into two clauses that distort the original single statement about six boxes not seen being delivered.\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"The translation imposes a commercial 'free' interpretation not present in the source, ignoring the contextual meaning of '送' as 'deliver/give' in everyday Chinese.\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"Without any context, the translation invents a promotional scenario ('They're free') that is unsupported and misrepresents the original complaint about missing deliveries.\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001738,
+ "api_key_env_var": "LLM_API_KEY"
+}

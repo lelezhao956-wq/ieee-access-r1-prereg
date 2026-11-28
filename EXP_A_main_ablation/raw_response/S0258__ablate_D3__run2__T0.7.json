@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0258",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6fa67df609e73b4203e79a675f56cfb3312379d64f89145aa57c49ea815bec4f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6953b99a75b3bb3a1909feec8be031ec78036f05e1fdbcc44023afe2bfe0c4c8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:03.437+00:00",
+  "response_received_utc": "2026-11-27T22:22:05.372+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:03.437+00:00",
+  "latency_seconds": 1.935,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:03.437+00:00",
+    "received_utc": "2026-11-27T22:22:05.372+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.935,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "6c4306a4-aea4-49e4-a71b-898007221865",
+   "object": "chat.completion",
+   "created": 1795818123,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'if I see them'误译为'是否看到他们'，造成语义严重偏差，且'like I ask all my co-workers'的比较结构处理生硬，隐含意义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'if I see them'译法错误，条件状语被误解为疑问宾语，导致句子逻辑混乱，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本适配目标语言风格，但'是否看到他们'的表达不符合中文习惯，略显生硬，文化映射尚可但不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确传达源文日常对话的语境，'是否看到他们'造成歧义，影响读者对源文细节的理解。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 219,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 168
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'if I see them'误译为'是否看到他们'，造成语义严重偏差，且'like I ask all my co-workers'的比较结构处理生硬，隐含意义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'if I see them'译法错误，条件状语被误解为疑问宾语，导致句子逻辑混乱，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本适配目标语言风格，但'是否看到他们'的表达不符合中文习惯，略显生硬，文化映射尚可但不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确传达源文日常对话的语境，'是否看到他们'造成歧义，影响读者对源文细节的理解。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'if I see them'误译为'是否看到他们'，造成语义严重偏差，且'like I ask all my co-workers'的比较结构处理生硬，隐含意义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'if I see them'译法错误，条件状语被误解为疑问宾语，导致句子逻辑混乱，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本适配目标语言风格，但'是否看到他们'的表达不符合中文习惯，略显生硬，文化映射尚可但不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确传达源文日常对话的语境，'是否看到他们'造成歧义，影响读者对源文细节的理解。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00105168,
+ "api_key_env_var": "LLM_API_KEY"
+}

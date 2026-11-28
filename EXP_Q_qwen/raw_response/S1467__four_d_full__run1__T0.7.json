@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1467",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "540271e7c1212dd3fa307002b9b1669a551378437069d04a333737f95e88a5cb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a14909e8e6e016523e86f0f92649f91297d33750f4acb96da0251c5e02dc9667",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:07.160+00:00",
+  "response_received_utc": "2026-11-27T21:59:16.910+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:07.160+00:00",
+  "latency_seconds": 9.75,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:07.160+00:00",
+    "received_utc": "2026-11-27T21:59:16.910+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.75,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘厂家在定价的时候大多数都考虑到’被误译为‘most of the manufacturers in the pricing time to consider’，语法破碎且丢失‘普遍性考量’的逻辑主语和时态；‘靠什么去生存呢？’直译为‘rely on what to survive it?’，冗余代词‘it’无指代且动词搭配错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘袋装定价’译为‘bag pricing’不准确（应为‘pricing of bagged products’或‘bagged-goods pricing’），句式结构混乱导致因果逻辑断裂，语法错误（如缺少谓语动词、主谓不一致、悬垂结构）贯穿全句，严重影响准确性与一致性\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中文反问句‘那厂家靠什么去生存呢？’所承载的修辞紧迫感与商业现实焦虑，英语中需转换为 rhetorical question（e.g., ‘How, then, can manufacturers stay afloat?’）以符合目标文化表达规范，当前直译丧失语用功能\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业/市场营销专业语境，‘利润很低，或者说没有利润’应译为 ‘marginal or even zero profit’ 而非字面直译；缺乏行业惯用表达（如‘stay afloat’, ‘sustain operations’），影响专业可信度\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816748,
+   "id": "chatcmpl-38c6a66c-7b2c-925f-8ffc-839673c4b059",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 371,
+    "prompt_tokens": 763,
+    "total_tokens": 1134
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘厂家在定价的时候大多数都考虑到’被误译为‘most of the manufacturers in the pricing time to consider’，语法破碎且丢失‘普遍性考量’的逻辑主语和时态；‘靠什么去生存呢？’直译为‘rely on what to survive it?’，冗余代词‘it’无指代且动词搭配错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘袋装定价’译为‘bag pricing’不准确（应为‘pricing of bagged products’或‘bagged-goods pricing’），句式结构混乱导致因果逻辑断裂，语法错误（如缺少谓语动词、主谓不一致、悬垂结构）贯穿全句，严重影响准确性与一致性\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中文反问句‘那厂家靠什么去生存呢？’所承载的修辞紧迫感与商业现实焦虑，英语中需转换为 rhetorical question（e.g., ‘How, then, can manufacturers stay afloat?’）以符合目标文化表达规范，当前直译丧失语用功能\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业/市场营销专业语境，‘利润很低，或者说没有利润’应译为 ‘marginal or even zero profit’ 而非字面直译；缺乏行业惯用表达（如‘stay afloat’, ‘sustain operations’），影响专业可信度\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘厂家在定价的时候大多数都考虑到’被误译为‘most of the manufacturers in the pricing time to consider’，语法破碎且丢失‘普遍性考量’的逻辑主语和时态；‘靠什么去生存呢？’直译为‘rely on what to survive it?’，冗余代词‘it’无指代且动词搭配错误）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘袋装定价’译为‘bag pricing’不准确（应为‘pricing of bagged products’或‘bagged-goods pricing’），句式结构混乱导致因果逻辑断裂，语法错误（如缺少谓语动词、主谓不一致、悬垂结构）贯穿全句，严重影响准确性与一致性\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未处理中文反问句‘那厂家靠什么去生存呢？’所承载的修辞紧迫感与商业现实焦虑，英语中需转换为 rhetorical question（e.g., ‘How, then, can manufacturers stay afloat?’）以符合目标文化表达规范，当前直译丧失语用功能\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配商业/市场营销专业语境，‘利润很低，或者说没有利润’应译为 ‘marginal or even zero profit’ 而非字面直译；缺乏行业惯用表达（如‘stay afloat’, ‘sustain operations’），影响专业可信度\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013524,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

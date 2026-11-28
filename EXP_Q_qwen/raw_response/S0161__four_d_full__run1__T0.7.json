@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0161",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cda3f7057c40e42971acf5fa78b2e4025aa2470c6f8d34cacf859bbcab1c15f6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3fb5cfdf510f68faf2b08aa432bd12f52e4e14250fc1a3cb58e6f1f8b15622d5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:59.707+00:00",
+  "response_received_utc": "2026-11-27T21:54:08.621+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:59.707+00:00",
+  "latency_seconds": 8.914,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:59.707+00:00",
+    "received_utc": "2026-11-27T21:54:08.621+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.914,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'agent' 被直译为‘特工’，严重违背语境（租车场景中应为‘工作人员/业务员’）；括号内‘我没有造成’语义归因模糊，未体现源文‘which I did not cause’明确否定责任的法律/合同语用功能，且缺少‘those’指代性，导致因果关系松散。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘agent’译法失当；语法上中文‘特工’引发严重语义冲突；准确性崩溃于职业身份误判；段落结构虽保留原句顺序，但因核心词错译致使整体逻辑断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘agent’在中文租车语境中固定对应‘工作人员’‘客服人员’或‘柜台人员’，直译‘特工’触发间谍文化联想，完全忽视目标文化对服务行业角色的认知框架，构成严重文化失配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配汽车租赁行业的专业语境，‘agent’属典型行业术语，应译为‘租车专员’或‘业务员’；中文表达未遵循服务纠纷场景下责任澄清的正式语用规范（如应译为‘系非本人所致’或‘与本人无关’以匹配合同语言风格）。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816440,
+   "id": "chatcmpl-4b35dd6d-ca59-9e1f-94cb-68567e836bb9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 343,
+    "prompt_tokens": 716,
+    "total_tokens": 1059
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'agent' 被直译为‘特工’，严重违背语境（租车场景中应为‘工作人员/业务员’）；括号内‘我没有造成’语义归因模糊，未体现源文‘which I did not cause’明确否定责任的法律/合同语用功能，且缺少‘those’指代性，导致因果关系松散。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘agent’译法失当；语法上中文‘特工’引发严重语义冲突；准确性崩溃于职业身份误判；段落结构虽保留原句顺序，但因核心词错译致使整体逻辑断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘agent’在中文租车语境中固定对应‘工作人员’‘客服人员’或‘柜台人员’，直译‘特工’触发间谍文化联想，完全忽视目标文化对服务行业角色的认知框架，构成严重文化失配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配汽车租赁行业的专业语境，‘agent’属典型行业术语，应译为‘租车专员’或‘业务员’；中文表达未遵循服务纠纷场景下责任澄清的正式语用规范（如应译为‘系非本人所致’或‘与本人无关’以匹配合同语言风格）。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'agent' 被直译为‘特工’，严重违背语境（租车场景中应为‘工作人员/业务员’）；括号内‘我没有造成’语义归因模糊，未体现源文‘which I did not cause’明确否定责任的法律/合同语用功能，且缺少‘those’指代性，导致因果关系松散。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘agent’译法失当；语法上中文‘特工’引发严重语义冲突；准确性崩溃于职业身份误判；段落结构虽保留原句顺序，但因核心词错译致使整体逻辑断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘agent’在中文租车语境中固定对应‘工作人员’‘客服人员’或‘柜台人员’，直译‘特工’触发间谍文化联想，完全忽视目标文化对服务行业角色的认知框架，构成严重文化失配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配汽车租赁行业的专业语境，‘agent’属典型行业术语，应译为‘租车专员’或‘业务员’；中文表达未遵循服务纠纷场景下责任澄清的正式语用规范（如应译为‘系非本人所致’或‘与本人无关’以匹配合同语言风格）。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012588,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

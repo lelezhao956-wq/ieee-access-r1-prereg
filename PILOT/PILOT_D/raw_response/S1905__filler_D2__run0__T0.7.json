@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_D",
+ "provider": "deepseek",
+ "item_id": "S1905",
+ "condition": "filler_D2",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "777d79f24c4b2decadedab3fa03188c1b744127f4909ec50c9cc4326b3e80057"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2af432aa693a2610657322727741f321400d4e25a6351650d49155881673aeaa",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:25:04.234+00:00",
+  "response_received_utc": "2026-11-27T21:25:07.458+00:00",
+  "first_request_sent_utc": "2026-11-27T21:25:04.234+00:00",
+  "latency_seconds": 3.224,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:25:04.234+00:00",
+    "received_utc": "2026-11-27T21:25:07.458+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.224,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "eb7ee06e-62b5-406d-95c5-4b3bd922e6a6",
+   "object": "chat.completion",
+   "created": 1795814704,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义偏差：'知道你们学不会'译为'I know you can't learn it'，主语从'你们'变为'我'，造成语义错误；'搞个便宜货糊弄你们'译为'make a bargain to fool you'，'bargain'不能准确表达'便宜货'；'不会'译为'won't play again'，丢失了'不会'的推测含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体比较后，译文虽覆盖了大部分内容，但细节处理不够精准，如'知道你们学不会'的主语误译和'便宜货'的词汇选择不当，影响了语义的准确传达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将'搞个便宜货糊弄你们'处理为'make a bargain to fool you'，基本传达了'用便宜货糊弄'的文化意象，但'bargain'一词在目标文化中更强调'划算的交易'，而非'廉价品'，略有偏差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了网球拍销售的一般语境，但'知道你们学不会'的主语误译导致逻辑主语混乱，影响了读者对源文逻辑的理解，且'you won't play again'未能完全体现'不会'的推测语气。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 729,
+    "completion_tokens": 358,
+    "total_tokens": 1087,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 601
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义偏差：'知道你们学不会'译为'I know you can't learn it'，主语从'你们'变为'我'，造成语义错误；'搞个便宜货糊弄你们'译为'make a bargain to fool you'，'bargain'不能准确表达'便宜货'；'不会'译为'won't play again'，丢失了'不会'的推测含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体比较后，译文虽覆盖了大部分内容，但细节处理不够精准，如'知道你们学不会'的主语误译和'便宜货'的词汇选择不当，影响了语义的准确传达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将'搞个便宜货糊弄你们'处理为'make a bargain to fool you'，基本传达了'用便宜货糊弄'的文化意象，但'bargain'一词在目标文化中更强调'划算的交易'，而非'廉价品'，略有偏差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了网球拍销售的一般语境，但'知道你们学不会'的主语误译导致逻辑主语混乱，影响了读者对源文逻辑的理解，且'you won't play again'未能完全体现'不会'的推测语气。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在语义偏差：'知道你们学不会'译为'I know you can't learn it'，主语从'你们'变为'我'，造成语义错误；'搞个便宜货糊弄你们'译为'make a bargain to fool you'，'bargain'不能准确表达'便宜货'；'不会'译为'won't play again'，丢失了'不会'的推测含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体比较后，译文虽覆盖了大部分内容，但细节处理不够精准，如'知道你们学不会'的主语误译和'便宜货'的词汇选择不当，影响了语义的准确传达。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文将'搞个便宜货糊弄你们'处理为'make a bargain to fool you'，基本传达了'用便宜货糊弄'的文化意象，但'bargain'一词在目标文化中更强调'划算的交易'，而非'廉价品'，略有偏差。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了网球拍销售的一般语境，但'知道你们学不会'的主语误译导致逻辑主语混乱，影响了读者对源文逻辑的理解，且'you won't play again'未能完全体现'不会'的推测语气。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00203556,
+ "api_key_env_var": "LLM_API_KEY"
+}

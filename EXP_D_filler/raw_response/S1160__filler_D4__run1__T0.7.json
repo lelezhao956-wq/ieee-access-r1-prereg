@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1160",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "592cd839716f8e799953fb0e550d4d793bbf256e01d0dc8b5843a8e5afb98751"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9f40f58a6baf12919bad03eae8c0e6f70a151c11f832d540954a510b83072d9d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:26.500+00:00",
+  "response_received_utc": "2026-11-27T21:45:29.266+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:26.500+00:00",
+  "latency_seconds": 2.766,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:26.500+00:00",
+    "received_utc": "2026-11-27T21:45:29.266+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.766,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ebd9d558-03dc-4d91-8723-66b1758a3e1a",
+   "object": "chat.completion",
+   "created": 1795815926,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了源文信息点，但存在多处误译（如“适合肤质混合性”译为“suitable for skin mixing”、“适用肌龄”译为“applicable muscle age”、“补水效果棒”译为“hydrating effect stick”），且“防伪”译为“anti-counterfeiting”未完整传达“有防伪”状态，语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“肌龄”“混合性肤质”“防伪”“清爽舒适”等译法不当或生硬，句子结构机械对应源文逗号分隔，缺乏英语自然衔接，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将“肌龄”直译为“muscle age”属于跨文化误读，未考虑目标文化中“skin age”的惯用表达；“高端大气”译为“high-end atmosphere”不符合英语产品评价习惯，文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文可见译文逐词对应源文，虽无重大信息遗漏，但多处表达生硬、误译影响整体理解，作为产品描述的可读性和准确性均较差。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 858,
+    "completion_tokens": 306,
+    "total_tokens": 1164,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 218
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了源文信息点，但存在多处误译（如“适合肤质混合性”译为“suitable for skin mixing”、“适用肌龄”译为“applicable muscle age”、“补水效果棒”译为“hydrating effect stick”），且“防伪”译为“anti-counterfeiting”未完整传达“有防伪”状态，语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“肌龄”“混合性肤质”“防伪”“清爽舒适”等译法不当或生硬，句子结构机械对应源文逗号分隔，缺乏英语自然衔接，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将“肌龄”直译为“muscle age”属于跨文化误读，未考虑目标文化中“skin age”的惯用表达；“高端大气”译为“high-end atmosphere”不符合英语产品评价习惯，文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文可见译文逐词对应源文，虽无重大信息遗漏，但多处表达生硬、误译影响整体理解，作为产品描述的可读性和准确性均较差。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了源文信息点，但存在多处误译（如“适合肤质混合性”译为“suitable for skin mixing”、“适用肌龄”译为“applicable muscle age”、“补水效果棒”译为“hydrating effect stick”），且“防伪”译为“anti-counterfeiting”未完整传达“有防伪”状态，语义传达不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如“肌龄”“混合性肤质”“防伪”“清爽舒适”等译法不当或生硬，句子结构机械对应源文逗号分隔，缺乏英语自然衔接，影响可读性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"将“肌龄”直译为“muscle age”属于跨文化误读，未考虑目标文化中“skin age”的惯用表达；“高端大气”译为“high-end atmosphere”不符合英语产品评价习惯，文化适应不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"通读全文可见译文逐词对应源文，虽无重大信息遗漏，但多处表达生硬、误译影响整体理解，作为产品描述的可读性和准确性均较差。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014548,
+ "api_key_env_var": "LLM_API_KEY"
+}

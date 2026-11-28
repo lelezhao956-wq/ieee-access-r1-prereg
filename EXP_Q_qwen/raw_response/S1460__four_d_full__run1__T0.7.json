@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1460",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0b5d6c1b5d1dc22ee3c085a198b83783476da01ca635d81e3879baa88fd2c75d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3bca1fec24130fb8f262ebd4e9db547a3d0a489b56eaa75552ddb604feb491e1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:53.586+00:00",
+  "response_received_utc": "2026-11-27T22:37:05.587+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:53.586+00:00",
+  "latency_seconds": 12.002,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:53.586+00:00",
+    "received_utc": "2026-11-27T22:37:05.587+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.002,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'缺芯'被直译为'lack of core'，完全丢失'chip shortage'的专业语义；'车企停产'译为'suspension of production by car companies'语法生硬且未体现供应链中断的行业语境；'手机涨价'译为'increase in the price of mobile phones'虽字面可懂，但弱化了市场供需失衡的隐含因果；'几乎所有用到芯片的行业都深受其害'中'suffered'过于笼统，未传达'深重影响/严重冲击'的强度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'缺芯'译法严重失当；整体含义基本可辨但准确性不足；错误类型以误译为主（尤其术语直译），语义丢失次之；段落结构保留了源文并列逻辑，但连接松散；语法无致命错误但多处中式英语表达（如'suspension of production by...'），准确性低于专业标准，整体一致性受核心误译拖累。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'缺芯'是中文科技媒体高频缩略语，对应英文惯用语'chip shortage'或'semiconductor shortage'，直译'lack of core'在英语文化中易被误解为'缺乏核心能力/理念'，构成严重文化误读；未适配目标文化对产业新闻的术语期待，也未采用国际主流媒体（如Reuters、Bloomberg）通用表述，暴露跨文化术语处理能力缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配半导体产业专业语境，'缺芯'必须译为'chip shortage'或'global chip shortage'以匹配技术报告与财经报道惯例；语言风格偏书面但缺乏行业语感，未体现英文科技传播中简洁、精准、因果明确的风格要求；未提供任何背景锚定（如暗示这是2020–2023年全球供应链危机），削弱读者理解深度。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795819014,
+   "id": "chatcmpl-abe4314a-810f-95a1-ae9c-fa4d19e8747b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 480,
+    "prompt_tokens": 755,
+    "total_tokens": 1235
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'缺芯'被直译为'lack of core'，完全丢失'chip shortage'的专业语义；'车企停产'译为'suspension of production by car companies'语法生硬且未体现供应链中断的行业语境；'手机涨价'译为'increase in the price of mobile phones'虽字面可懂，但弱化了市场供需失衡的隐含因果；'几乎所有用到芯片的行业都深受其害'中'suffered'过于笼统，未传达'深重影响/严重冲击'的强度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'缺芯'译法严重失当；整体含义基本可辨但准确性不足；错误类型以误译为主（尤其术语直译），语义丢失次之；段落结构保留了源文并列逻辑，但连接松散；语法无致命错误但多处中式英语表达（如'suspension of production by...'），准确性低于专业标准，整体一致性受核心误译拖累。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'缺芯'是中文科技媒体高频缩略语，对应英文惯用语'chip shortage'或'semiconductor shortage'，直译'lack of core'在英语文化中易被误解为'缺乏核心能力/理念'，构成严重文化误读；未适配目标文化对产业新闻的术语期待，也未采用国际主流媒体（如Reuters、Bloomberg）通用表述，暴露跨文化术语处理能力缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配半导体产业专业语境，'缺芯'必须译为'chip shortage'或'global chip shortage'以匹配技术报告与财经报道惯例；语言风格偏书面但缺乏行业语感，未体现英文科技传播中简洁、精准、因果明确的风格要求；未提供任何背景锚定（如暗示这是2020–2023年全球供应链危机），削弱读者理解深度。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"核心误译：'缺芯'被直译为'lack of core'，完全丢失'chip shortage'的专业语义；'车企停产'译为'suspension of production by car companies'语法生硬且未体现供应链中断的行业语境；'手机涨价'译为'increase in the price of mobile phones'虽字面可懂，但弱化了市场供需失衡的隐含因果；'几乎所有用到芯片的行业都深受其害'中'suffered'过于笼统，未传达'深重影响/严重冲击'的强度。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'缺芯'译法严重失当；整体含义基本可辨但准确性不足；错误类型以误译为主（尤其术语直译），语义丢失次之；段落结构保留了源文并列逻辑，但连接松散；语法无致命错误但多处中式英语表达（如'suspension of production by...'），准确性低于专业标准，整体一致性受核心误译拖累。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'缺芯'是中文科技媒体高频缩略语，对应英文惯用语'chip shortage'或'semiconductor shortage'，直译'lack of core'在英语文化中易被误解为'缺乏核心能力/理念'，构成严重文化误读；未适配目标文化对产业新闻的术语期待，也未采用国际主流媒体（如Reuters、Bloomberg）通用表述，暴露跨文化术语处理能力缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配半导体产业专业语境，'缺芯'必须译为'chip shortage'或'global chip shortage'以匹配技术报告与财经报道惯例；语言风格偏书面但缺乏行业语感，未体现英文科技传播中简洁、精准、因果明确的风格要求；未提供任何背景锚定（如暗示这是2020–2023年全球供应链危机），削弱读者理解深度。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001564,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

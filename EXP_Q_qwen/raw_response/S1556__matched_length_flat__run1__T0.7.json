@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1556",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b6358e2b0ff5d606d3c21a2a1e63a5c081c1ed589ef4d76fca6c06ba6c35e522"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "868dd1a60dd66e23b02c07c0cee5e3a0d4bef9deb93b84e9a555edb18f624ce0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:02.339+00:00",
+  "response_received_utc": "2026-11-27T22:36:11.917+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:02.339+00:00",
+  "latency_seconds": 9.578,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:02.339+00:00",
+    "received_utc": "2026-11-27T22:36:11.917+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.578,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：需练习上下车姿势，否则会尴尬，原因是在爬出车舱时卡住一半；但'get stuck in half'属生硬直译，英语中更自然的说法是'get stuck halfway'或'get stuck with your body half out'，存在轻微语义失准。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点（练习必要性、尴尬后果、具体原因），无添加、无遗漏、无错位，句式结构与逻辑顺序与源文一致，提示要素路由精准。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘爬不出车舱’在中文中常用于幽默描述狭小/非标准车辆（如观光车、老式面包车）的窘境，英语用'climb out of the cabin'可接受，但'cabin'易被理解为飞机/船舱，略欠文化适配；更地道的表达可能是'squeeze out of the vehicle'或'get in and out of the seat'，取决于实际语境。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能合理锚定于日常交通场景，'getting on and off the car'虽略显宽泛（'car'不如'vehicle'或'coach'贴切，因'爬出'暗示非普通轿车），但整体语境可理解；括号内解释虽稍显直白，仍有效支撑原意。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818963,
+   "id": "chatcmpl-e392ae11-0dde-9aa9-8c75-806653f7d168",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 707,
+    "total_tokens": 1079
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：需练习上下车姿势，否则会尴尬，原因是在爬出车舱时卡住一半；但'get stuck in half'属生硬直译，英语中更自然的说法是'get stuck halfway'或'get stuck with your body half out'，存在轻微语义失准。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点（练习必要性、尴尬后果、具体原因），无添加、无遗漏、无错位，句式结构与逻辑顺序与源文一致，提示要素路由精准。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘爬不出车舱’在中文中常用于幽默描述狭小/非标准车辆（如观光车、老式面包车）的窘境，英语用'climb out of the cabin'可接受，但'cabin'易被理解为飞机/船舱，略欠文化适配；更地道的表达可能是'squeeze out of the vehicle'或'get in and out of the seat'，取决于实际语境。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能合理锚定于日常交通场景，'getting on and off the car'虽略显宽泛（'car'不如'vehicle'或'coach'贴切，因'爬出'暗示非普通轿车），但整体语境可理解；括号内解释虽稍显直白，仍有效支撑原意。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：需练习上下车姿势，否则会尴尬，原因是在爬出车舱时卡住一半；但'get stuck in half'属生硬直译，英语中更自然的说法是'get stuck halfway'或'get stuck with your body half out'，存在轻微语义失准。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整覆盖源文所有信息点（练习必要性、尴尬后果、具体原因），无添加、无遗漏、无错位，句式结构与逻辑顺序与源文一致，提示要素路由精准。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘爬不出车舱’在中文中常用于幽默描述狭小/非标准车辆（如观光车、老式面包车）的窘境，英语用'climb out of the cabin'可接受，但'cabin'易被理解为飞机/船舱，略欠文化适配；更地道的表达可能是'squeeze out of the vehicle'或'get in and out of the seat'，取决于实际语境。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能合理锚定于日常交通场景，'getting on and off the car'虽略显宽泛（'car'不如'vehicle'或'coach'贴切，因'爬出'暗示非普通轿车），但整体语境可理解；括号内解释虽稍显直白，仍有效支撑原意。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013096,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

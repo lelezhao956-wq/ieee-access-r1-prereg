@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0055",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dc94bf5ee2316619b1ac27375e0505163dbfb2dceb09365c7af19532a24b0dad"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "94f56902942a72718619f242dd41a7652cdcc3468f28ac0b6dea8fd40a5356ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:15.451+00:00",
+  "response_received_utc": "2026-11-27T21:37:26.560+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:15.451+00:00",
+  "latency_seconds": 11.109,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:15.451+00:00",
+    "received_utc": "2026-11-27T21:37:26.560+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.109,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显误译：'restaurand'是源文拼写错误（应为'restaurant'），但译文直接音译为'Restaurand'未修正；'were not able to response'中'response'是名词误用，正确应为'respond'，译文‘无法回应’虽勉强可解但弱化了‘未能接通/未予答复’的语义；‘I apologise’译为‘我道歉’语气生硬，未体现英语原文中常见的服务场景下委婉致歉语用功能。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语处理失当（如保留错误拼写Restaurand）；含义基本传达但准确性不足；错误类型识别清晰（误译+语法误植），但段落结构虽与源文一致却未优化中文表达逻辑；语法层面未指出‘response’词性错误导致译文被动化偏差，准确性评估未深入语用层，整体一致性未关联服务沟通语境。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘I apologise’在餐饮/外卖服务场景中隐含的客户关怀文化脚本，中文应适配本土服务话术（如‘非常抱歉’‘很抱歉未能及时联系上’）；直译‘我道歉’不符合中文客服语境中谦和、主动担责的表达规范，暴露跨文化语用适配缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台服务语境，专业领域中‘rider’应译为‘骑手’（已正确）但需配合行业惯用语体；‘restaurand’未按语境推断并校正为‘餐厅’，损害信息可靠性；整体语言风格未体现中文本地化服务沟通所需的简洁、共情与责任表述。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815436,
+   "id": "chatcmpl-2529df38-a5d5-9409-8b7d-6c9c41fb85a0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 715,
+    "total_tokens": 1161
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显误译：'restaurand'是源文拼写错误（应为'restaurant'），但译文直接音译为'Restaurand'未修正；'were not able to response'中'response'是名词误用，正确应为'respond'，译文‘无法回应’虽勉强可解但弱化了‘未能接通/未予答复’的语义；‘I apologise’译为‘我道歉’语气生硬，未体现英语原文中常见的服务场景下委婉致歉语用功能。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语处理失当（如保留错误拼写Restaurand）；含义基本传达但准确性不足；错误类型识别清晰（误译+语法误植），但段落结构虽与源文一致却未优化中文表达逻辑；语法层面未指出‘response’词性错误导致译文被动化偏差，准确性评估未深入语用层，整体一致性未关联服务沟通语境。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘I apologise’在餐饮/外卖服务场景中隐含的客户关怀文化脚本，中文应适配本土服务话术（如‘非常抱歉’‘很抱歉未能及时联系上’）；直译‘我道歉’不符合中文客服语境中谦和、主动担责的表达规范，暴露跨文化语用适配缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台服务语境，专业领域中‘rider’应译为‘骑手’（已正确）但需配合行业惯用语体；‘restaurand’未按语境推断并校正为‘餐厅’，损害信息可靠性；整体语言风格未体现中文本地化服务沟通所需的简洁、共情与责任表述。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在明显误译：'restaurand'是源文拼写错误（应为'restaurant'），但译文直接音译为'Restaurand'未修正；'were not able to response'中'response'是名词误用，正确应为'respond'，译文‘无法回应’虽勉强可解但弱化了‘未能接通/未予答复’的语义；‘I apologise’译为‘我道歉’语气生硬，未体现英语原文中常见的服务场景下委婉致歉语用功能。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语处理失当（如保留错误拼写Restaurand）；含义基本传达但准确性不足；错误类型识别清晰（误译+语法误植），但段落结构虽与源文一致却未优化中文表达逻辑；语法层面未指出‘response’词性错误导致译文被动化偏差，准确性评估未深入语用层，整体一致性未关联服务沟通语境。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别‘I apologise’在餐饮/外卖服务场景中隐含的客户关怀文化脚本，中文应适配本土服务话术（如‘非常抱歉’‘很抱歉未能及时联系上’）；直译‘我道歉’不符合中文客服语境中谦和、主动担责的表达规范，暴露跨文化语用适配缺失。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台服务语境，专业领域中‘rider’应译为‘骑手’（已正确）但需配合行业惯用语体；‘restaurand’未按语境推断并校正为‘餐厅’，损害信息可靠性；整体语言风格未体现中文本地化服务沟通所需的简洁、共情与责任表述。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001464,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

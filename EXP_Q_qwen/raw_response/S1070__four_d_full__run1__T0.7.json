@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1070",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "945ee9abe5ee32bd8ded456c4009bb5beefecedbe89ddb813fc843950ece89d3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5798a5b2dbc3c37cd941cfba53423c9dca3e6ff6ffbf1ece16ec28c428cb404d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:37:05.003+00:00",
+  "response_received_utc": "2026-11-27T21:37:15.749+00:00",
+  "first_request_sent_utc": "2026-11-27T21:37:05.003+00:00",
+  "latency_seconds": 10.747,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:37:05.003+00:00",
+    "received_utc": "2026-11-27T21:37:15.749+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.746,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘口水鸡’作为川菜名菜被直译为‘chicken’，丢失核心文化指代；‘整盒是生肉’误译为‘whole box of chicken is raw meat’，实际‘口水鸡’是熟食冷菜，源文‘生肉’属用户认知错误但需保留语境逻辑；‘是否可以退款’被弱化为‘can be refunded’，丧失疑问语气和礼貌请求功能。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘口水鸡’未译为通用英文名‘Sichuan cold chicken’或加注；语法结构松散无标点，三个并列短句缺乏连接，违反英语商务/客服语境中清晰、礼貌、完整问句的规范；误译（raw meat）、语义丢失（菜名文化义、疑问语气）、结构混乱三类错误均未修正。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理‘口水鸡’的文化专有性，未采用国际餐饮常用译法（如‘Sichuan-style shredded chicken in chili oil’）或必要解释；将用户因不熟悉菜式产生的误解（以为是生肉）直译为事实陈述，未在目标文化中做认知适配（如加‘I mistakenly thought it was raw’），导致文化误导。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服场景所需的专业性与礼貌度（应为‘Could I please request a refund? The dish appears to be raw, but I believe it should be cooked’）；未体现中文原句隐含的消费者困惑与合理诉求，语言风格粗陋，不符合英语母语者在消费纠纷中的表达惯例。\"},\n  \"overall_score\": 1.7\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815425,
+   "id": "chatcmpl-a8a5e884-cafd-991f-8e09-641bc92fb64e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 427,
+    "prompt_tokens": 710,
+    "total_tokens": 1137
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘口水鸡’作为川菜名菜被直译为‘chicken’，丢失核心文化指代；‘整盒是生肉’误译为‘whole box of chicken is raw meat’，实际‘口水鸡’是熟食冷菜，源文‘生肉’属用户认知错误但需保留语境逻辑；‘是否可以退款’被弱化为‘can be refunded’，丧失疑问语气和礼貌请求功能。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘口水鸡’未译为通用英文名‘Sichuan cold chicken’或加注；语法结构松散无标点，三个并列短句缺乏连接，违反英语商务/客服语境中清晰、礼貌、完整问句的规范；误译（raw meat）、语义丢失（菜名文化义、疑问语气）、结构混乱三类错误均未修正。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理‘口水鸡’的文化专有性，未采用国际餐饮常用译法（如‘Sichuan-style shredded chicken in chili oil’）或必要解释；将用户因不熟悉菜式产生的误解（以为是生肉）直译为事实陈述，未在目标文化中做认知适配（如加‘I mistakenly thought it was raw’），导致文化误导。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服场景所需的专业性与礼貌度（应为‘Could I please request a refund? The dish appears to be raw, but I believe it should be cooked’）；未体现中文原句隐含的消费者困惑与合理诉求，语言风格粗陋，不符合英语母语者在消费纠纷中的表达惯例。\"},\n  \"overall_score\": 1.7\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（‘口水鸡’作为川菜名菜被直译为‘chicken’，丢失核心文化指代；‘整盒是生肉’误译为‘whole box of chicken is raw meat’，实际‘口水鸡’是熟食冷菜，源文‘生肉’属用户认知错误但需保留语境逻辑；‘是否可以退款’被弱化为‘can be refunded’，丧失疑问语气和礼貌请求功能。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘口水鸡’未译为通用英文名‘Sichuan cold chicken’或加注；语法结构松散无标点，三个并列短句缺乏连接，违反英语商务/客服语境中清晰、礼貌、完整问句的规范；误译（raw meat）、语义丢失（菜名文化义、疑问语气）、结构混乱三类错误均未修正。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理‘口水鸡’的文化专有性，未采用国际餐饮常用译法（如‘Sichuan-style shredded chicken in chili oil’）或必要解释；将用户因不熟悉菜式产生的误解（以为是生肉）直译为事实陈述，未在目标文化中做认知适配（如加‘I mistakenly thought it was raw’），导致文化误导。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配电商客服场景所需的专业性与礼貌度（应为‘Could I please request a refund? The dish appears to be raw, but I believe it should be cooked’）；未体现中文原句隐含的消费者困惑与合理诉求，语言风格粗陋，不符合英语母语者在消费纠纷中的表达惯例。\"},\n  \"overall_score\": 1.7\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.7,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001422,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

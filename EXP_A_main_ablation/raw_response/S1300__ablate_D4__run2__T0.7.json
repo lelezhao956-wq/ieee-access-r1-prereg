@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1300",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e9e0f76ecfc722e6f37cb767e6f16b92e71c29fb6df3567f7bd5bcb645248329"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ef3cb3416179264c4b96fe58b79d5149ccc7a7910c590874dc58f93d951a3d4f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:44.257+00:00",
+  "response_received_utc": "2026-11-27T22:27:45.442+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:44.257+00:00",
+  "latency_seconds": 1.184,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:44.257+00:00",
+    "received_utc": "2026-11-27T22:27:45.442+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.184,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f3e21be9-e792-40c2-84f0-9094c21ee486",
+   "object": "chat.completion",
+   "created": 1795818464,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“难属”误译为“refugees”，导致语义严重偏差，且“在需要时”隐含的“如有需要”条件被简化为“when necessary”，略有信息弱化。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语识别错误，将“难属”译为“refugees”而非“bereaved families”，造成核心语义误译，影响整体准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“难属”是特定文化语境下的委婉表达，指遇难者家属，译文未做文化适应，直接误译为“refugees”，造成文化冲突和歧义。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 199,
+    "total_tokens": 759,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“难属”误译为“refugees”，导致语义严重偏差，且“在需要时”隐含的“如有需要”条件被简化为“when necessary”，略有信息弱化。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语识别错误，将“难属”译为“refugees”而非“bereaved families”，造成核心语义误译，影响整体准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“难属”是特定文化语境下的委婉表达，指遇难者家属，译文未做文化适应，直接误译为“refugees”，造成文化冲突和歧义。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“难属”误译为“refugees”，导致语义严重偏差，且“在需要时”隐含的“如有需要”条件被简化为“when necessary”，略有信息弱化。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语识别错误，将“难属”译为“refugees”而非“bereaved families”，造成核心语义误译，影响整体准确性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"“难属”是特定文化语境下的委婉表达，指遇难者家属，译文未做文化适应，直接误译为“refugees”，造成文化冲突和歧义。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00097968,
+ "api_key_env_var": "LLM_API_KEY"
+}

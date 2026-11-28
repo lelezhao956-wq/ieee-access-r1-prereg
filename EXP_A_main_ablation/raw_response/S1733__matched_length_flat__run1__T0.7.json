@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1733",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3ac372b1ccc81c9c4e1185d3e89298c1d3f2dfb6e75ba0f08a723c40ffca803c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fd966de2756965ed8cef04f8fe02743339e7568ad145704a3147fa90e6d92baa",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:58.664+00:00",
+  "response_received_utc": "2026-11-27T21:37:00.079+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:58.664+00:00",
+  "latency_seconds": 1.414,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:58.664+00:00",
+    "received_utc": "2026-11-27T21:37:00.079+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.414,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0e1f68cd-fc53-410c-9f9a-eb3b77987ff3",
+   "object": "chat.completion",
+   "created": 1795815418,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“用一段时间再追评”错误地译为“it will take a while to review again”，语义完全偏离源文，且“review again”与“追评”含义不符。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"提示路由维度不涉及具体内容，但译文未准确传达源文的意图（即稍后追加评论），导致指令性信息丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文“追评”是中文电商常见表达，译为“review again”虽可理解但缺乏文化对应，且“it will take a while”生硬，整体文化映射一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“再追评”误解为“再审核”，且“it will take a while”与源文“用一段时间”指代不同，语境锚定严重偏差。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 638,
+    "completion_tokens": 239,
+    "total_tokens": 877,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 638
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“用一段时间再追评”错误地译为“it will take a while to review again”，语义完全偏离源文，且“review again”与“追评”含义不符。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"提示路由维度不涉及具体内容，但译文未准确传达源文的意图（即稍后追加评论），导致指令性信息丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文“追评”是中文电商常见表达，译为“review again”虽可理解但缺乏文化对应，且“it will take a while”生硬，整体文化映射一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“再追评”误解为“再审核”，且“it will take a while”与源文“用一段时间”指代不同，语境锚定严重偏差。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“用一段时间再追评”错误地译为“it will take a while to review again”，语义完全偏离源文，且“review again”与“追评”含义不符。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"提示路由维度不涉及具体内容，但译文未准确传达源文的意图（即稍后追加评论），导致指令性信息丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文“追评”是中文电商常见表达，译为“review again”虽可理解但缺乏文化对应，且“it will take a while”生硬，整体文化映射一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文将“再追评”误解为“再审核”，且“it will take a while”与源文“用一段时间”指代不同，语境锚定严重偏差。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001594,
+ "api_key_env_var": "LLM_API_KEY"
+}

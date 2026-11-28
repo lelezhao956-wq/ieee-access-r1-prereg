@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1614",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c9e51dd92c8292558020c4f3d1b81b4862b7f3207fffa0f5ab58a90b99cd5f1d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d2dd6656800b12b88a65987bef92f78c71c55ea5e567d2fd4ec762da28f67f08",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:04.698+00:00",
+  "response_received_utc": "2026-11-27T22:36:06.387+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:04.698+00:00",
+  "latency_seconds": 1.689,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:04.698+00:00",
+    "received_utc": "2026-11-27T22:36:06.387+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.689,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "eeb4d643-356f-44b3-9bdc-416f14a2e542",
+   "object": "chat.completion",
+   "created": 1795818965,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义错误：所有中文人名均被音译成毫无意义的英文形式（如刘遵义译为Liu Liu），'澳大'误译为'Australian'，'荣誉博士学位'误译为'Australian honorary doctorate'，导致核心信息完全丢失。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如人名、机构名、学位名称的翻译均不恰当，且译文语法错误（如'excellence achievements'）造成语义歧义，未能准确传达源文含义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将澳门大学误译为'Macao University'，且将'澳大'误作'Australian'，严重违背目标文化背景和表达规范，未能进行恰当的跨文化适应。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配学术典礼的正式语境，人名和机构名翻译错误百出，缺乏必要的背景信息，完全不符合目标语言在学术领域的语境要求。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 756,
+    "completion_tokens": 260,
+    "total_tokens": 1016,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 756
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义错误：所有中文人名均被音译成毫无意义的英文形式（如刘遵义译为Liu Liu），'澳大'误译为'Australian'，'荣誉博士学位'误译为'Australian honorary doctorate'，导致核心信息完全丢失。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如人名、机构名、学位名称的翻译均不恰当，且译文语法错误（如'excellence achievements'）造成语义歧义，未能准确传达源文含义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将澳门大学误译为'Macao University'，且将'澳大'误作'Australian'，严重违背目标文化背景和表达规范，未能进行恰当的跨文化适应。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配学术典礼的正式语境，人名和机构名翻译错误百出，缺乏必要的背景信息，完全不符合目标语言在学术领域的语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义错误：所有中文人名均被音译成毫无意义的英文形式（如刘遵义译为Liu Liu），'澳大'误译为'Australian'，'荣誉博士学位'误译为'Australian honorary doctorate'，导致核心信息完全丢失。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如人名、机构名、学位名称的翻译均不恰当，且译文语法错误（如'excellence achievements'）造成语义歧义，未能准确传达源文含义。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文将澳门大学误译为'Macao University'，且将'澳大'误作'Australian'，严重违背目标文化背景和表达规范，未能进行恰当的跨文化适应。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文不适配学术典礼的正式语境，人名和机构名翻译错误百出，缺乏必要的背景信息，完全不符合目标语言在学术领域的语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001796,
+ "api_key_env_var": "LLM_API_KEY"
+}

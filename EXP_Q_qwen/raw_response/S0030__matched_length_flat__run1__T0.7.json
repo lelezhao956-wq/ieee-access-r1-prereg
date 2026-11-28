@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0030",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6afa82b29108fcd792fbd9425e9fa979d4e101efc0d60a5fe8c69af275e1c5bc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "58eee67a2e366b3dfdc7822c0c0afec5f71ab1346d0f88e285dbf38808e2b03b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:05.205+00:00",
+  "response_received_utc": "2026-11-27T21:35:13.738+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:05.205+00:00",
+  "latency_seconds": 8.533,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:05.205+00:00",
+    "received_utc": "2026-11-27T21:35:13.738+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.533,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语法错误和语义断裂，如‘退款政策的项目’‘收到的原始状态，他们是与所有原始包装一起运送的’等表述完全扭曲源文逻辑，未能准确传达‘30天无条件退货前提（原状、原包装、未拆封/未使用）’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文信息结构：源文以条件从句清晰界定退款资格（as long as...），而译文将条件肢解为三个不连贯短句，缺乏主谓一致和逻辑连接词，导致指令性信息传递失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文电商语境中‘30天退款政策’‘原包装’‘未拆封’等概念表达符合本地消费者认知习惯，虽用词生硬但未出现文化错位或禁忌，术语基本可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离商业服务文本语境，未体现‘客户须主动退回商品’这一隐含动作，且‘他们没有被篡改’等表述在中文客服场景中不合惯例（应为‘未擅自拆封或使用’），削弱了条款的可执行性和专业性。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815306,
+   "id": "chatcmpl-133b0c58-eac8-9471-995b-5c7cb07c6dd2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 721,
+    "total_tokens": 1044
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语法错误和语义断裂，如‘退款政策的项目’‘收到的原始状态，他们是与所有原始包装一起运送的’等表述完全扭曲源文逻辑，未能准确传达‘30天无条件退货前提（原状、原包装、未拆封/未使用）’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文信息结构：源文以条件从句清晰界定退款资格（as long as...），而译文将条件肢解为三个不连贯短句，缺乏主谓一致和逻辑连接词，导致指令性信息传递失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文电商语境中‘30天退款政策’‘原包装’‘未拆封’等概念表达符合本地消费者认知习惯，虽用词生硬但未出现文化错位或禁忌，术语基本可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离商业服务文本语境，未体现‘客户须主动退回商品’这一隐含动作，且‘他们没有被篡改’等表述在中文客服场景中不合惯例（应为‘未擅自拆封或使用’），削弱了条款的可执行性和专业性。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语法错误和语义断裂，如‘退款政策的项目’‘收到的原始状态，他们是与所有原始包装一起运送的’等表述完全扭曲源文逻辑，未能准确传达‘30天无条件退货前提（原状、原包装、未拆封/未使用）’这一核心语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文信息结构：源文以条件从句清晰界定退款资格（as long as...），而译文将条件肢解为三个不连贯短句，缺乏主谓一致和逻辑连接词，导致指令性信息传递失败。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文电商语境中‘30天退款政策’‘原包装’‘未拆封’等概念表达符合本地消费者认知习惯，虽用词生硬但未出现文化错位或禁忌，术语基本可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离商业服务文本语境，未体现‘客户须主动退回商品’这一隐含动作，且‘他们没有被篡改’等表述在中文客服场景中不合惯例（应为‘未擅自拆封或使用’），削弱了条款的可执行性和专业性。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012228,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

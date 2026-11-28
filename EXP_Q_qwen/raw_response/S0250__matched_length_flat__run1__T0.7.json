@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0250",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0c5c3da33bc2bfd2dc607c73eb5a2baa6959f2c63fcb3689682fce8881dc54c5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7b230a571be2d3522f21b1475f5c0049ad0add9c55a94e19565e6fc8bdb49e1f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:38.748+00:00",
+  "response_received_utc": "2026-11-27T21:35:46.439+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:38.748+00:00",
+  "latency_seconds": 7.691,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:38.748+00:00",
+    "received_utc": "2026-11-27T21:35:46.439+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.691,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了停产和致歉的意思，但‘will not be returning to stock’被直译为‘不会回到股票’，属严重术语误译（stock在此指‘库存’而非‘股票’），语义失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构完整对应源文逻辑链（停产→无补货→致歉），信息顺序与功能角色（说明+致歉）准确传递，仅末端术语偏差未破坏整体路由意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文道歉表达‘我们很抱歉’符合服务场景的礼貌惯例，‘停产’是通用商业术语，文化适配得当；唯一瑕疵是‘股票’一词可能引发金融联想，但属术语误用而非文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在电商/客服语境中，‘out of stock’固定对应‘缺货/无库存’，译为‘股票’完全脱离真实业务语境，导致读者可能误解为金融产品，语境锚定失效。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815339,
+   "id": "chatcmpl-ad02b487-8d9e-9456-80b3-4d3225d0fb55",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 678,
+    "total_tokens": 957
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了停产和致歉的意思，但‘will not be returning to stock’被直译为‘不会回到股票’，属严重术语误译（stock在此指‘库存’而非‘股票’），语义失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构完整对应源文逻辑链（停产→无补货→致歉），信息顺序与功能角色（说明+致歉）准确传递，仅末端术语偏差未破坏整体路由意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文道歉表达‘我们很抱歉’符合服务场景的礼貌惯例，‘停产’是通用商业术语，文化适配得当；唯一瑕疵是‘股票’一词可能引发金融联想，但属术语误用而非文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在电商/客服语境中，‘out of stock’固定对应‘缺货/无库存’，译为‘股票’完全脱离真实业务语境，导致读者可能误解为金融产品，语境锚定失效。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了停产和致歉的意思，但‘will not be returning to stock’被直译为‘不会回到股票’，属严重术语误译（stock在此指‘库存’而非‘股票’），语义失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构完整对应源文逻辑链（停产→无补货→致歉），信息顺序与功能角色（说明+致歉）准确传递，仅末端术语偏差未破坏整体路由意图。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文道歉表达‘我们很抱歉’符合服务场景的礼貌惯例，‘停产’是通用商业术语，文化适配得当；唯一瑕疵是‘股票’一词可能引发金融联想，但属术语误用而非文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在电商/客服语境中，‘out of stock’固定对应‘缺货/无库存’，译为‘股票’完全脱离真实业务语境，导致读者可能误解为金融产品，语境锚定失效。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011004,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

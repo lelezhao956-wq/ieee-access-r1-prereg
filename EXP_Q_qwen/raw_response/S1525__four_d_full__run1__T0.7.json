@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1525",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0d805f5db7bd569a56efd609949558a7f4d92e23bb039b4c2b8e480550fafeef"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "458698e9a90d9fa52f98d61c4135a088792b789fea304db21026a4b178711b70",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:35.245+00:00",
+  "response_received_utc": "2026-11-27T21:32:46.803+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:35.245+00:00",
+  "latency_seconds": 11.559,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:35.245+00:00",
+    "received_utc": "2026-11-27T21:32:46.803+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.559,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'abduction and trafficking' 错误合并了源文未提及的'abduction'（绑架），且'party who buys'生硬直译，'should also be concerned and punished'中'concerned'完全曲解'被关注'为心理状态而非'应受关注/重视'，语义严重偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拐卖犯罪'误译为'abduction and trafficking'（混淆拐卖与绑架），'购买被拐儿童一方'译为'the party who buys abducted children'语法生硬且法律指代不清；段落结构虽保留原句框架，但核心动词逻辑（'应被关注和惩治'）被拆解为矛盾搭配'concerned and punished'，导致语义断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未适配英语法律语境——中文'拐卖'特指《刑法》第240条'拐卖妇女、儿童罪'，对应英文标准术语为'child trafficking'（非'abduction'），而'关注'在此系司法政策层面的'be held accountable / subject to scrutiny'，非情感义'concerned'；目标文化对'buyer criminalization'已有共识（如US Trafficking Victims Protection Act），但译文未激活该认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配中国刑事司法语境：'拐卖犯罪'是法定罪名，须译为'child trafficking offenses'以匹配国际反拐公约及联合国ODC术语；'购买被拐儿童一方'实指'buyers of trafficked children'（刑法第241条买方入罪对象），译文'party who buys'缺乏法律主体明确性，且未体现'买卖同罪'的政策转向这一关键语境信息。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815156,
+   "id": "chatcmpl-454c6839-2eca-9ac1-b0ea-ffc320d89418",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 463,
+    "prompt_tokens": 730,
+    "total_tokens": 1193
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'abduction and trafficking' 错误合并了源文未提及的'abduction'（绑架），且'party who buys'生硬直译，'should also be concerned and punished'中'concerned'完全曲解'被关注'为心理状态而非'应受关注/重视'，语义严重偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拐卖犯罪'误译为'abduction and trafficking'（混淆拐卖与绑架），'购买被拐儿童一方'译为'the party who buys abducted children'语法生硬且法律指代不清；段落结构虽保留原句框架，但核心动词逻辑（'应被关注和惩治'）被拆解为矛盾搭配'concerned and punished'，导致语义断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未适配英语法律语境——中文'拐卖'特指《刑法》第240条'拐卖妇女、儿童罪'，对应英文标准术语为'child trafficking'（非'abduction'），而'关注'在此系司法政策层面的'be held accountable / subject to scrutiny'，非情感义'concerned'；目标文化对'buyer criminalization'已有共识（如US Trafficking Victims Protection Act），但译文未激活该认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配中国刑事司法语境：'拐卖犯罪'是法定罪名，须译为'child trafficking offenses'以匹配国际反拐公约及联合国ODC术语；'购买被拐儿童一方'实指'buyers of trafficked children'（刑法第241条买方入罪对象），译文'party who buys'缺乏法律主体明确性，且未体现'买卖同罪'的政策转向这一关键语境信息。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译：'abduction and trafficking' 错误合并了源文未提及的'abduction'（绑架），且'party who buys'生硬直译，'should also be concerned and punished'中'concerned'完全曲解'被关注'为心理状态而非'应受关注/重视'，语义严重偏移。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拐卖犯罪'误译为'abduction and trafficking'（混淆拐卖与绑架），'购买被拐儿童一方'译为'the party who buys abducted children'语法生硬且法律指代不清；段落结构虽保留原句框架，但核心动词逻辑（'应被关注和惩治'）被拆解为矛盾搭配'concerned and punished'，导致语义断裂。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文未适配英语法律语境——中文'拐卖'特指《刑法》第240条'拐卖妇女、儿童罪'，对应英文标准术语为'child trafficking'（非'abduction'），而'关注'在此系司法政策层面的'be held accountable / subject to scrutiny'，非情感义'concerned'；目标文化对'buyer criminalization'已有共识（如US Trafficking Victims Protection Act），但译文未激活该认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配中国刑事司法语境：'拐卖犯罪'是法定罪名，须译为'child trafficking offenses'以匹配国际反拐公约及联合国ODC术语；'购买被拐儿童一方'实指'buyers of trafficked children'（刑法第241条买方入罪对象），译文'party who buys'缺乏法律主体明确性，且未体现'买卖同罪'的政策转向这一关键语境信息。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

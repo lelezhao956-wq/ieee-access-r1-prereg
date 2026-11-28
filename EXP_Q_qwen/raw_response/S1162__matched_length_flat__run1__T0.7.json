@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1162",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2cd9343a89c65f2bdf94db692650607b04f91ec1fb228be8ff2cd8ea33fb4103"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "63f879a8f3187ce2d081a95c802926de0a2a873beea17de62c05115d45eee03f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:06.660+00:00",
+  "response_received_utc": "2026-11-27T21:53:15.806+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:06.660+00:00",
+  "latency_seconds": 9.147,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:06.660+00:00",
+    "received_utc": "2026-11-27T21:53:15.806+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.147,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘送错了地址’直译为‘sent the wrong address’，但中文原意是担心对方把物品（如快递、信件等）寄送到错误的收件地址，而非‘发送了一个错误的地址信息’；语义焦点偏移，动词‘送’隐含‘寄送物品’的动作，而译文误作‘发送地址’这一抽象信息。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确响应了源文的语法结构和表层意图（表达担忧），主谓宾清晰，时态（一般过去时）虽略显突兀（原文为现在时态的‘我只怕’），但英语中常用过去时表达委婉担忧，属合理语用迁移。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达轻微担忧或客气推脱时均倾向使用‘I’m afraid…’句式，该译法自然贴合英语母语者的惯用表达习惯，无文化冲突或冗余，符合日常交际语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文‘他送错了地址’预设存在一个待投递的实体对象（如包裹、文件）及明确收件地址，而译文未体现该隐含语境，易被理解为‘他发出了一个错误的地址字符串’，削弱了真实交际场景中的指涉锚定。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816387,
+   "id": "chatcmpl-6a7de76f-b8ad-9b2a-84d9-7a8803482823",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 667,
+    "total_tokens": 1019
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘送错了地址’直译为‘sent the wrong address’，但中文原意是担心对方把物品（如快递、信件等）寄送到错误的收件地址，而非‘发送了一个错误的地址信息’；语义焦点偏移，动词‘送’隐含‘寄送物品’的动作，而译文误作‘发送地址’这一抽象信息。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确响应了源文的语法结构和表层意图（表达担忧），主谓宾清晰，时态（一般过去时）虽略显突兀（原文为现在时态的‘我只怕’），但英语中常用过去时表达委婉担忧，属合理语用迁移。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达轻微担忧或客气推脱时均倾向使用‘I’m afraid…’句式，该译法自然贴合英语母语者的惯用表达习惯，无文化冲突或冗余，符合日常交际语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文‘他送错了地址’预设存在一个待投递的实体对象（如包裹、文件）及明确收件地址，而译文未体现该隐含语境，易被理解为‘他发出了一个错误的地址字符串’，削弱了真实交际场景中的指涉锚定。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将‘送错了地址’直译为‘sent the wrong address’，但中文原意是担心对方把物品（如快递、信件等）寄送到错误的收件地址，而非‘发送了一个错误的地址信息’；语义焦点偏移，动词‘送’隐含‘寄送物品’的动作，而译文误作‘发送地址’这一抽象信息。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文准确响应了源文的语法结构和表层意图（表达担忧），主谓宾清晰，时态（一般过去时）虽略显突兀（原文为现在时态的‘我只怕’），但英语中常用过去时表达委婉担忧，属合理语用迁移。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文在表达轻微担忧或客气推脱时均倾向使用‘I’m afraid…’句式，该译法自然贴合英语母语者的惯用表达习惯，无文化冲突或冗余，符合日常交际语境。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文‘他送错了地址’预设存在一个待投递的实体对象（如包裹、文件）及明确收件地址，而译文未体现该隐含语境，易被理解为‘他发出了一个错误的地址字符串’，削弱了真实交际场景中的指涉锚定。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012376,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

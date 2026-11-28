@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1040",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d5e659fa980133513a5c88853dbcebdcf656c5b0fae54bbffc83e99e748c9d9a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9b04c5d61ef9c327687b885698ee69bbb58ac146fa52fc03f5fd6833415a2666",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:23.180+00:00",
+  "response_received_utc": "2026-11-27T22:00:26.555+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:23.180+00:00",
+  "latency_seconds": 3.375,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:23.180+00:00",
+    "received_utc": "2026-11-27T22:00:26.555+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.375,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "322be2ab-f814-4d6c-98e5-3d0a40fb2ce7",
+   "object": "chat.completion",
+   "created": 1795816823,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了核心意思，但存在语义遗漏（如“动态管理”后的“总量控制”被合并为“total control”，但“动态管理”与“总量控制”的并列关系不清晰）和译法不当（“以岗定人”译为“determining people with posts”不够准确，应为“determining people based on posts”），且“principle”单复数使用混乱，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“按需设岗”译为“setting posts according to needs”尚可，但“以岗定人”译法不准确，“谁开发、谁使用、谁负责”直译但可接受，整体结构冗长且principle重复导致逻辑不清，未能清晰传达原则的并列关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上能够传达政策原则的大意，但部分表述不符合英语政策文本的惯用表达，如“one person one post”略显生硬，且“principle”单复数不一致影响可读性，文化映射基本可行但不够地道。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未充分适配专业政策文本的语境要求，术语翻译不够精准（如“以岗定人”），且句子结构冗长、principle重复，影响专业性和清晰度，背景信息传达不足。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 366,
+    "total_tokens": 1106,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 484
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了核心意思，但存在语义遗漏（如“动态管理”后的“总量控制”被合并为“total control”，但“动态管理”与“总量控制”的并列关系不清晰）和译法不当（“以岗定人”译为“determining people with posts”不够准确，应为“determining people based on posts”），且“principle”单复数使用混乱，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“按需设岗”译为“setting posts according to needs”尚可，但“以岗定人”译法不准确，“谁开发、谁使用、谁负责”直译但可接受，整体结构冗长且principle重复导致逻辑不清，未能清晰传达原则的并列关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上能够传达政策原则的大意，但部分表述不符合英语政策文本的惯用表达，如“one person one post”略显生硬，且“principle”单复数不一致影响可读性，文化映射基本可行但不够地道。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未充分适配专业政策文本的语境要求，术语翻译不够精准（如“以岗定人”），且句子结构冗长、principle重复，影响专业性和清晰度，背景信息传达不足。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了核心意思，但存在语义遗漏（如“动态管理”后的“总量控制”被合并为“total control”，但“动态管理”与“总量控制”的并列关系不清晰）和译法不当（“以岗定人”译为“determining people with posts”不够准确，应为“determining people based on posts”），且“principle”单复数使用混乱，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“按需设岗”译为“setting posts according to needs”尚可，但“以岗定人”译法不准确，“谁开发、谁使用、谁负责”直译但可接受，整体结构冗长且principle重复导致逻辑不清，未能清晰传达原则的并列关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上能够传达政策原则的大意，但部分表述不符合英语政策文本的惯用表达，如“one person one post”略显生硬，且“principle”单复数不一致影响可读性，文化映射基本可行但不够地道。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未充分适配专业政策文本的语境要求，术语翻译不够精准（如“以岗定人”），且句子结构冗长、principle重复，影响专业性和清晰度，背景信息传达不足。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00195312,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0033",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "317f7aecfc32e33730bd985a90e102c004a0f4aa6cdbb6652b888801f982bfdf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "90e7e586b90ac39cbb035f3d754440c04a840bef9d02ea09acda91a795b57ea7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:23.927+00:00",
+  "response_received_utc": "2026-11-27T21:58:35.117+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:23.927+00:00",
+  "latency_seconds": 11.189,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:23.927+00:00",
+    "received_utc": "2026-11-27T21:58:35.117+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.189,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘miniature set’未译）、误译（‘shuttlebay’错译为‘梭子鱼舱’，实为‘航天飞机机库/穿梭机舱’；‘shuttle’被错误对应为‘梭子鱼’而非‘穿梭机’），且语法结构混乱导致核心动作关系失真（‘通过门交谈’不合逻辑，源文意为‘角色站在通向机库的门前说话，同时叠加微缩布景和穿梭机模型以呈现飞船尺度与生机’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘shuttlebay’‘shuttle’‘miniature set’均处理错误；句法主干误析（将介词短语‘by doors that opened into...’错误嫁接为‘通过门’方式状语），导致动作主体、空间关系和制作意图全面失准；段落结构未能反映源文的技术性描述逻辑\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘shuttle’音义混淆为‘梭子鱼’暴露对科幻影视制作术语的文化缺位；目标语中缺乏对好莱坞特效拍摄惯例（如forced perspective miniatures）的基本映射，未采用中文影视工业惯用语（如‘微缩模型’‘机库舱门’）进行适配\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配影视特效制作专业语境：‘shuttlebay’应译为‘穿梭机机库’（《星际迷航》等通用译法），‘miniature set’必须译为‘微缩布景’或‘微缩模型场景’，‘give the ship scale and life’需体现视觉修辞目的，而非字面‘赋予船的规模和生命’这种生硬表达\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816704,
+   "id": "chatcmpl-387f51b1-1b48-955c-9f37-1ca61c4ea225",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 443,
+    "prompt_tokens": 736,
+    "total_tokens": 1179
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘miniature set’未译）、误译（‘shuttlebay’错译为‘梭子鱼舱’，实为‘航天飞机机库/穿梭机舱’；‘shuttle’被错误对应为‘梭子鱼’而非‘穿梭机’），且语法结构混乱导致核心动作关系失真（‘通过门交谈’不合逻辑，源文意为‘角色站在通向机库的门前说话，同时叠加微缩布景和穿梭机模型以呈现飞船尺度与生机’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘shuttlebay’‘shuttle’‘miniature set’均处理错误；句法主干误析（将介词短语‘by doors that opened into...’错误嫁接为‘通过门’方式状语），导致动作主体、空间关系和制作意图全面失准；段落结构未能反映源文的技术性描述逻辑\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘shuttle’音义混淆为‘梭子鱼’暴露对科幻影视制作术语的文化缺位；目标语中缺乏对好莱坞特效拍摄惯例（如forced perspective miniatures）的基本映射，未采用中文影视工业惯用语（如‘微缩模型’‘机库舱门’）进行适配\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配影视特效制作专业语境：‘shuttlebay’应译为‘穿梭机机库’（《星际迷航》等通用译法），‘miniature set’必须译为‘微缩布景’或‘微缩模型场景’，‘give the ship scale and life’需体现视觉修辞目的，而非字面‘赋予船的规模和生命’这种生硬表达\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘miniature set’未译）、误译（‘shuttlebay’错译为‘梭子鱼舱’，实为‘航天飞机机库/穿梭机舱’；‘shuttle’被错误对应为‘梭子鱼’而非‘穿梭机’），且语法结构混乱导致核心动作关系失真（‘通过门交谈’不合逻辑，源文意为‘角色站在通向机库的门前说话，同时叠加微缩布景和穿梭机模型以呈现飞船尺度与生机’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘shuttlebay’‘shuttle’‘miniature set’均处理错误；句法主干误析（将介词短语‘by doors that opened into...’错误嫁接为‘通过门’方式状语），导致动作主体、空间关系和制作意图全面失准；段落结构未能反映源文的技术性描述逻辑\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘shuttle’音义混淆为‘梭子鱼’暴露对科幻影视制作术语的文化缺位；目标语中缺乏对好莱坞特效拍摄惯例（如forced perspective miniatures）的基本映射，未采用中文影视工业惯用语（如‘微缩模型’‘机库舱门’）进行适配\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全未适配影视特效制作专业语境：‘shuttlebay’应译为‘穿梭机机库’（《星际迷航》等通用译法），‘miniature set’必须译为‘微缩布景’或‘微缩模型场景’，‘give the ship scale and life’需体现视觉修辞目的，而非字面‘赋予船的规模和生命’这种生硬表达\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014748,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

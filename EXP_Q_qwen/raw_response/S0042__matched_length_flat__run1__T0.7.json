@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0042",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "348f0e6e01219a6c0ca695093b3cc1a71af9bb44483d975117349abf0b7622df"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "001c7b9ec8f9727b47d2b9a33a9a81c05a35f889143806377a839f34d078d230",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:21.650+00:00",
+  "response_received_utc": "2026-11-27T22:23:34.583+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:21.650+00:00",
+  "latency_seconds": 12.933,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:21.650+00:00",
+    "received_utc": "2026-11-27T22:23:34.583+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.933,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重失实且截断，将‘morbidly obese’误译为‘病态肥胖的事实，已经失去了所有这些重量’（逻辑混乱，‘失去重量’不能修饰‘事实’），‘have lost all this weight’本意是‘已减掉大量体重’，却译成‘已经失去了所有这些重量’，语义扭曲；后半句完全缺失，关键信息如‘despite... it has bothered/deterred approximately no one’未翻译，导致核心语义（减肥与赘皮未影响他人接纳）彻底丢失。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未完成，戛然而止于‘因为我不’，明显未响应完整源文指令，属严重漏译；既未处理括号内动机说明（‘because I don't want it to be a secret’），也未传达结论性反讽语气（‘approximately no one’的强调效果完全消失），提示路由完全失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘morbidly obese’作为临床术语，在中文语境需谨慎处理（如‘病理性肥胖’或加注说明），但译文生硬直译为‘病态肥胖’且搭配错误；‘excess skin’译为‘多余的皮肤’虽字面可通，但未体现其在减重社群中的特定文化含义（常称‘赘皮’或‘松弛皮肤’），更关键的是原文自嘲、坦诚、略带反讽的语气（如‘at the very least’, ‘right at the forefront’）全然丢失，文化语用层面严重脱节。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离原始语境——这是一段第一人称叙事性独白，体现减重成功者对身体变化与社会接纳关系的反思；译文不仅截断，还将复杂因果逻辑（假设→现实反差→经验总结）简化为病句堆砌，说话人的身份、语气、意图（坦率披露以消除误解）均未锚定，语境彻底瓦解。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818202,
+   "id": "chatcmpl-8b7ad88f-4ca9-9e1f-9dad-f8b0b189749f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 496,
+    "prompt_tokens": 766,
+    "total_tokens": 1262
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重失实且截断，将‘morbidly obese’误译为‘病态肥胖的事实，已经失去了所有这些重量’（逻辑混乱，‘失去重量’不能修饰‘事实’），‘have lost all this weight’本意是‘已减掉大量体重’，却译成‘已经失去了所有这些重量’，语义扭曲；后半句完全缺失，关键信息如‘despite... it has bothered/deterred approximately no one’未翻译，导致核心语义（减肥与赘皮未影响他人接纳）彻底丢失。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未完成，戛然而止于‘因为我不’，明显未响应完整源文指令，属严重漏译；既未处理括号内动机说明（‘because I don't want it to be a secret’），也未传达结论性反讽语气（‘approximately no one’的强调效果完全消失），提示路由完全失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘morbidly obese’作为临床术语，在中文语境需谨慎处理（如‘病理性肥胖’或加注说明），但译文生硬直译为‘病态肥胖’且搭配错误；‘excess skin’译为‘多余的皮肤’虽字面可通，但未体现其在减重社群中的特定文化含义（常称‘赘皮’或‘松弛皮肤’），更关键的是原文自嘲、坦诚、略带反讽的语气（如‘at the very least’, ‘right at the forefront’）全然丢失，文化语用层面严重脱节。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离原始语境——这是一段第一人称叙事性独白，体现减重成功者对身体变化与社会接纳关系的反思；译文不仅截断，还将复杂因果逻辑（假设→现实反差→经验总结）简化为病句堆砌，说话人的身份、语气、意图（坦率披露以消除误解）均未锚定，语境彻底瓦解。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重失实且截断，将‘morbidly obese’误译为‘病态肥胖的事实，已经失去了所有这些重量’（逻辑混乱，‘失去重量’不能修饰‘事实’），‘have lost all this weight’本意是‘已减掉大量体重’，却译成‘已经失去了所有这些重量’，语义扭曲；后半句完全缺失，关键信息如‘despite... it has bothered/deterred approximately no one’未翻译，导致核心语义（减肥与赘皮未影响他人接纳）彻底丢失。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文未完成，戛然而止于‘因为我不’，明显未响应完整源文指令，属严重漏译；既未处理括号内动机说明（‘because I don't want it to be a secret’），也未传达结论性反讽语气（‘approximately no one’的强调效果完全消失），提示路由完全失效。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘morbidly obese’作为临床术语，在中文语境需谨慎处理（如‘病理性肥胖’或加注说明），但译文生硬直译为‘病态肥胖’且搭配错误；‘excess skin’译为‘多余的皮肤’虽字面可通，但未体现其在减重社群中的特定文化含义（常称‘赘皮’或‘松弛皮肤’），更关键的是原文自嘲、坦诚、略带反讽的语气（如‘at the very least’, ‘right at the forefront’）全然丢失，文化语用层面严重脱节。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离原始语境——这是一段第一人称叙事性独白，体现减重成功者对身体变化与社会接纳关系的反思；译文不仅截断，还将复杂因果逻辑（假设→现实反差→经验总结）简化为病句堆砌，说话人的身份、语气、意图（坦率披露以消除误解）均未锚定，语境彻底瓦解。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016048,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

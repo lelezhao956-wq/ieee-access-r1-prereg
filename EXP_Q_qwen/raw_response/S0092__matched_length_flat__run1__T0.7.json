@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0092",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a0a18bc71f4aa8cda6f4b34f334c089b9a3a59b30b6ea704c33374494f303f20"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6951ecf62dc6d054b6eebb9dd59ca34f2dcab3f5f277222c81d0fb3ba841c083",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:23.463+00:00",
+  "response_received_utc": "2026-11-27T22:02:32.510+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:23.463+00:00",
+  "latency_seconds": 9.047,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:23.463+00:00",
+    "received_utc": "2026-11-27T22:02:32.510+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.047,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'traps 5'错误译为'陷阱5人死亡'，严重歪曲原意（应为'困住5人'），且'陷阱'属完全误译，语义归因严重失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并传递源文核心新闻要素（死亡1人、被困5人），关键动词'traps'被路由至错误语义场（'陷阱'而非'困住'），提示响应路径发生根本性偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文新闻标题惯例（如‘某地事故致X死Y伤/被困’）基本得到遵循，地名‘华盛顿州滑雪胜地’处理得当，文化框架适配度尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在突发事件报道语境下，'traps 5'必须明确传达‘5人被困待援’的紧急状态，而译文‘陷阱5人死亡’制造虚假死伤信息，彻底破坏语境可信度与行动指引性。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816944,
+   "id": "chatcmpl-4ea7d41b-fef3-93d6-8d73-de2323e5527f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 681,
+    "total_tokens": 964
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'traps 5'错误译为'陷阱5人死亡'，严重歪曲原意（应为'困住5人'），且'陷阱'属完全误译，语义归因严重失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并传递源文核心新闻要素（死亡1人、被困5人），关键动词'traps'被路由至错误语义场（'陷阱'而非'困住'），提示响应路径发生根本性偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文新闻标题惯例（如‘某地事故致X死Y伤/被困’）基本得到遵循，地名‘华盛顿州滑雪胜地’处理得当，文化框架适配度尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在突发事件报道语境下，'traps 5'必须明确传达‘5人被困待援’的紧急状态，而译文‘陷阱5人死亡’制造虚假死伤信息，彻底破坏语境可信度与行动指引性。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'traps 5'错误译为'陷阱5人死亡'，严重歪曲原意（应为'困住5人'），且'陷阱'属完全误译，语义归因严重失败。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并传递源文核心新闻要素（死亡1人、被困5人），关键动词'traps'被路由至错误语义场（'陷阱'而非'困住'），提示响应路径发生根本性偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文新闻标题惯例（如‘某地事故致X死Y伤/被困’）基本得到遵循，地名‘华盛顿州滑雪胜地’处理得当，文化框架适配度尚可。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"在突发事件报道语境下，'traps 5'必须明确传达‘5人被困待援’的紧急状态，而译文‘陷阱5人死亡’制造虚假死伤信息，彻底破坏语境可信度与行动指引性。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0011108,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

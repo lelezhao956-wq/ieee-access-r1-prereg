@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1292",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "45ba0c25d3c5a85dde4fb493222a901dabaccfa1875308670ee2eb7d5a07143b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1cc8720723aaafd173a9c689d98cb70100b575f9247e3941a4010e3f5209048b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:27.022+00:00",
+  "response_received_utc": "2026-11-27T21:53:30.154+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:27.022+00:00",
+  "latency_seconds": 3.132,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:27.022+00:00",
+    "received_utc": "2026-11-27T21:53:30.154+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.132,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "197b2b32-c8af-480d-89fa-d0f8c552777f",
+   "object": "chat.completion",
+   "created": 1795816407,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文两个分句的主语错误合并，'asked me to sign'的主语变成了'this company'，而源文是'让我签合同'指公司让我签，但'asked me'的施动者被误置为'I'，导致'我要求自己签合同'的荒谬含义，语义归属严重错误。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'失去信任'译为'lost trust'基本恰当，但'一开始什么都没有讲清楚'被译为'without making anything clear at first'时主语缺失且'at first'位置不当，未能准确传达'一开始就什么都没说清楚'的含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语，'lost trust'和'sign the contract'均为通用表达，跨文化适应基本无碍，但'at first'的用法在目标文化中略显生硬，未能自然传达'一开始'的强调意味。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般商务抱怨语境，但'asked me to sign'的主语混乱导致逻辑断裂，读者难以理解是公司未说明就要求签约，背景信息传达不足。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 300,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 562
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文两个分句的主语错误合并，'asked me to sign'的主语变成了'this company'，而源文是'让我签合同'指公司让我签，但'asked me'的施动者被误置为'I'，导致'我要求自己签合同'的荒谬含义，语义归属严重错误。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'失去信任'译为'lost trust'基本恰当，但'一开始什么都没有讲清楚'被译为'without making anything clear at first'时主语缺失且'at first'位置不当，未能准确传达'一开始就什么都没说清楚'的含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语，'lost trust'和'sign the contract'均为通用表达，跨文化适应基本无碍，但'at first'的用法在目标文化中略显生硬，未能自然传达'一开始'的强调意味。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般商务抱怨语境，但'asked me to sign'的主语混乱导致逻辑断裂，读者难以理解是公司未说明就要求签约，背景信息传达不足。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文两个分句的主语错误合并，'asked me to sign'的主语变成了'this company'，而源文是'让我签合同'指公司让我签，但'asked me'的施动者被误置为'I'，导致'我要求自己签合同'的荒谬含义，语义归属严重错误。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'失去信任'译为'lost trust'基本恰当，但'一开始什么都没有讲清楚'被译为'without making anything clear at first'时主语缺失且'at first'位置不当，未能准确传达'一开始就什么都没说清楚'的含义。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无特殊文化习语，'lost trust'和'sign the contract'均为通用表达，跨文化适应基本无碍，但'at first'的用法在目标文化中略显生硬，未能自然传达'一开始'的强调意味。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般商务抱怨语境，但'asked me to sign'的主语混乱导致逻辑断裂，读者难以理解是公司未说明就要求签约，背景信息传达不足。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001762,
+ "api_key_env_var": "LLM_API_KEY"
+}

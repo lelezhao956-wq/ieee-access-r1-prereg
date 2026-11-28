@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1254",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fa63523ac11ff69bb4e4204b1efd8020a720de24ca4be6aed4d7bbe8115d001f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "97f8107a8433b95539d6c3a3dff13e321aa90bb3184380e9208011c1c880a1c5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:31:18.481+00:00",
+  "response_received_utc": "2026-11-27T21:31:29.690+00:00",
+  "first_request_sent_utc": "2026-11-27T21:31:18.481+00:00",
+  "latency_seconds": 11.209,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:31:18.481+00:00",
+    "received_utc": "2026-11-27T21:31:29.690+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.209,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘及时开出了**’中‘**’应为发票/invoice，但译为‘open **’完全失义；‘店家’误译为‘shopkeeper’（个体）而非更准确的‘store staff’或‘vendor’；‘bios’未大写为‘BIOS’，技术术语不规范；‘服务也不错’被生硬直译为‘served well’，未体现中文里对服务态度/响应性的褒义评价。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当（‘店家’→‘shopkeeper’、‘bios’→‘bios’、‘**’→无解释）；语法结构虽基本完整，但‘open ** in time’严重歧义（英语中‘open an invoice’不存在，应为‘issue an invoice’）；段落结构未能还原源文轻量评价+具体行为支撑的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘shopkeeper’隐含西方小商户个体形象，与中文‘店家’（泛指电商/线下店铺客服团队）存在文化错位；未将‘开出发票’这一中国消费场景强惯例转化为目标文化可理解的‘issued an official invoice’，缺乏跨文化适配；但‘reminding me to update the BIOS’在技术语境中属可接受直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配IT售后/电商消费专业语境：‘开出**’明确指‘开具电子发票’，属中国增值税体系下强制凭证，必须译为‘issued an electronic invoice’并酌情加注；‘BIOS’未大写且未说明是固件更新行为；整体风格偏口语但用词不地道（如‘served well’不符合英语服务评价惯用表达）。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815079,
+   "id": "chatcmpl-4e8970b7-0460-92a0-8e80-c4c837555247",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 712,
+    "total_tokens": 1157
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘及时开出了**’中‘**’应为发票/invoice，但译为‘open **’完全失义；‘店家’误译为‘shopkeeper’（个体）而非更准确的‘store staff’或‘vendor’；‘bios’未大写为‘BIOS’，技术术语不规范；‘服务也不错’被生硬直译为‘served well’，未体现中文里对服务态度/响应性的褒义评价。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当（‘店家’→‘shopkeeper’、‘bios’→‘bios’、‘**’→无解释）；语法结构虽基本完整，但‘open ** in time’严重歧义（英语中‘open an invoice’不存在，应为‘issue an invoice’）；段落结构未能还原源文轻量评价+具体行为支撑的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘shopkeeper’隐含西方小商户个体形象，与中文‘店家’（泛指电商/线下店铺客服团队）存在文化错位；未将‘开出发票’这一中国消费场景强惯例转化为目标文化可理解的‘issued an official invoice’，缺乏跨文化适配；但‘reminding me to update the BIOS’在技术语境中属可接受直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配IT售后/电商消费专业语境：‘开出**’明确指‘开具电子发票’，属中国增值税体系下强制凭证，必须译为‘issued an electronic invoice’并酌情加注；‘BIOS’未大写且未说明是固件更新行为；整体风格偏口语但用词不地道（如‘served well’不符合英语服务评价惯用表达）。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（‘及时开出了**’中‘**’应为发票/invoice，但译为‘open **’完全失义；‘店家’误译为‘shopkeeper’（个体）而非更准确的‘store staff’或‘vendor’；‘bios’未大写为‘BIOS’，技术术语不规范；‘服务也不错’被生硬直译为‘served well’，未体现中文里对服务态度/响应性的褒义评价。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语处理不当（‘店家’→‘shopkeeper’、‘bios’→‘bios’、‘**’→无解释）；语法结构虽基本完整，但‘open ** in time’严重歧义（英语中‘open an invoice’不存在，应为‘issue an invoice’）；段落结构未能还原源文轻量评价+具体行为支撑的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘shopkeeper’隐含西方小商户个体形象，与中文‘店家’（泛指电商/线下店铺客服团队）存在文化错位；未将‘开出发票’这一中国消费场景强惯例转化为目标文化可理解的‘issued an official invoice’，缺乏跨文化适配；但‘reminding me to update the BIOS’在技术语境中属可接受直译。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配IT售后/电商消费专业语境：‘开出**’明确指‘开具电子发票’，属中国增值税体系下强制凭证，必须译为‘issued an electronic invoice’并酌情加注；‘BIOS’未大写且未说明是固件更新行为；整体风格偏口语但用词不地道（如‘served well’不符合英语服务评价惯用表达）。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014596,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

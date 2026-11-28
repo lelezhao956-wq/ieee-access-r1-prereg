@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0166",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e2dd22546369e5dc2a898724f2974c175e1e075a6df8113678e1a268a82871d4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f6ddece9a16e35dfe0588152a7ab811a71856943dc27e2629a1b0d3a0af68a6a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:00.638+00:00",
+  "response_received_utc": "2026-11-27T21:58:02.803+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:00.638+00:00",
+  "latency_seconds": 2.165,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:00.638+00:00",
+    "received_utc": "2026-11-27T21:58:02.803+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.165,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ef1a964b-b66c-457b-a160-726ceffee1e1",
+   "object": "chat.completion",
+   "created": 1795816680,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了关键动词短语'pull his shit on'的语义（意为'对某人耍花招/行骗'），误译为'把他的狗屎詹姆斯·兰迪'，导致动宾关系错误、语义不通，且'let try and'结构未准确传达'让某人试图'的完整含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"基本遵循了指令要求的维度评估框架，但未在语义归因中充分展开文化背景对'pull his shit on'隐含意义的影响，且未明确处理一词多义在上下文中的选择依据。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未识别'pull his shit on'为英语口语习语（意为'对某人耍花招/行骗'），直译为'狗屎'造成文化意象错位和粗俗感，未考虑目标文化对这类表达的接受度，也未做出恰当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配源文口语化、带有挑衅意味的语境，'把他的狗屎詹姆斯·兰迪'结构混乱，无法让目标读者理解乌里·盖勒对詹姆斯·兰迪行骗的语境细节，专业人名保留但整体表达不符合中文语言习惯。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 336,
+    "total_tokens": 886,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 550
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了关键动词短语'pull his shit on'的语义（意为'对某人耍花招/行骗'），误译为'把他的狗屎詹姆斯·兰迪'，导致动宾关系错误、语义不通，且'let try and'结构未准确传达'让某人试图'的完整含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"基本遵循了指令要求的维度评估框架，但未在语义归因中充分展开文化背景对'pull his shit on'隐含意义的影响，且未明确处理一词多义在上下文中的选择依据。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未识别'pull his shit on'为英语口语习语（意为'对某人耍花招/行骗'），直译为'狗屎'造成文化意象错位和粗俗感，未考虑目标文化对这类表达的接受度，也未做出恰当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配源文口语化、带有挑衅意味的语境，'把他的狗屎詹姆斯·兰迪'结构混乱，无法让目标读者理解乌里·盖勒对詹姆斯·兰迪行骗的语境细节，专业人名保留但整体表达不符合中文语言习惯。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文丢失了关键动词短语'pull his shit on'的语义（意为'对某人耍花招/行骗'），误译为'把他的狗屎詹姆斯·兰迪'，导致动宾关系错误、语义不通，且'let try and'结构未准确传达'让某人试图'的完整含义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"基本遵循了指令要求的维度评估框架，但未在语义归因中充分展开文化背景对'pull his shit on'隐含意义的影响，且未明确处理一词多义在上下文中的选择依据。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未识别'pull his shit on'为英语口语习语（意为'对某人耍花招/行骗'），直译为'狗屎'造成文化意象错位和粗俗感，未考虑目标文化对这类表达的接受度，也未做出恰当调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配源文口语化、带有挑衅意味的语境，'把他的狗屎詹姆斯·兰迪'结构混乱，无法让目标读者理解乌里·盖勒对詹姆斯·兰迪行骗的语境细节，专业人名保留但整体表达不符合中文语言习惯。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001894,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1075",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4be975993c0f638efb16c42ffec38861f9cd6c09bf1925099417051b16f14fd8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7186212fc1efb3d3c6a504a76d3cd99cc8c402cbe476434adb84c42d06e3d77c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:01.782+00:00",
+  "response_received_utc": "2026-11-27T21:53:02.914+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:01.782+00:00",
+  "latency_seconds": 1.132,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:01.782+00:00",
+    "received_utc": "2026-11-27T21:53:02.914+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.132,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5981fcc5-7b57-46a5-b333-df46d0e53e5e",
+   "object": "chat.completion",
+   "created": 1795816381,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'拍子'被误译为'beat'（应为'racket'），造成核心语义错误；'友好程度'译'degree of friendliness'生硬但可理解，整体语义传达有严重偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拍子'应译'racket'却误作'beat'，'入门拍'译'entry-level beat'同样错误，导致准确性和一致性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'工业垃圾'直译'industrial waste'在目标文化中可理解，但'拍子'的文化语境（球拍）丢失，跨文化适应不足。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 188,
+    "total_tokens": 792,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 348
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'拍子'被误译为'beat'（应为'racket'），造成核心语义错误；'友好程度'译'degree of friendliness'生硬但可理解，整体语义传达有严重偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拍子'应译'racket'却误作'beat'，'入门拍'译'entry-level beat'同样错误，导致准确性和一致性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'工业垃圾'直译'industrial waste'在目标文化中可理解，但'拍子'的文化语境（球拍）丢失，跨文化适应不足。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'拍子'被误译为'beat'（应为'racket'），造成核心语义错误；'友好程度'译'degree of friendliness'生硬但可理解，整体语义传达有严重偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拍子'应译'racket'却误作'beat'，'入门拍'译'entry-level beat'同样错误，导致准确性和一致性受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'工业垃圾'直译'industrial waste'在目标文化中可理解，但'拍子'的文化语境（球拍）丢失，跨文化适应不足。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00110512,
+ "api_key_env_var": "LLM_API_KEY"
+}

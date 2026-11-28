@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1629",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "660859464c3cf54ccace42087e41e85ad7beb36ed4ec1548b839123c1c3a3832"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "24b0bef5c841cf6add0772140b6d4c887bc8fd129aba0d5811cd7475bcca7309",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:55:58.967+00:00",
+  "response_received_utc": "2026-11-27T22:56:01.408+00:00",
+  "first_request_sent_utc": "2026-11-27T22:55:58.967+00:00",
+  "latency_seconds": 2.441,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:55:58.967+00:00",
+    "received_utc": "2026-11-27T22:56:01.408+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.441,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "57c1ece9-ca06-488e-a35f-5fb315225909",
+   "object": "chat.completion",
+   "created": 1795820159,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义错误：'考点均按考区划分考场'被误译为'test centers are divided into test centers'，造成逻辑混乱；'考查当天'被译为'on the day of the test'，丢失'考查'的评估含义；'按时段'译为'on time'错误；'不同考区考场'译为'different test centers'丢失考区信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的逻辑结构，条件关系表达不清，且'考查当天'与'按时段'的对应关系缺失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化习语，但'考区''考点'等术语翻译不当，可能影响目标文化读者对考试组织方式的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'考区'与'考点'混淆），译文不符合学术或专业领域的表达规范。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 593,
+    "completion_tokens": 254,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 209
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义错误：'考点均按考区划分考场'被误译为'test centers are divided into test centers'，造成逻辑混乱；'考查当天'被译为'on the day of the test'，丢失'考查'的评估含义；'按时段'译为'on time'错误；'不同考区考场'译为'different test centers'丢失考区信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的逻辑结构，条件关系表达不清，且'考查当天'与'按时段'的对应关系缺失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化习语，但'考区''考点'等术语翻译不当，可能影响目标文化读者对考试组织方式的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'考区'与'考点'混淆），译文不符合学术或专业领域的表达规范。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在严重语义错误：'考点均按考区划分考场'被误译为'test centers are divided into test centers'，造成逻辑混乱；'考查当天'被译为'on the day of the test'，丢失'考查'的评估含义；'按时段'译为'on time'错误；'不同考区考场'译为'different test centers'丢失考区信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的逻辑结构，条件关系表达不清，且'考查当天'与'按时段'的对应关系缺失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未涉及文化习语，但'考区''考点'等术语翻译不当，可能影响目标文化读者对考试组织方式的理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语翻译不准确（如'考区'与'考点'混淆），译文不符合学术或专业领域的表达规范。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00123268,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1017",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fba6a15382a4e5f1c7f778ed16a2e0572a6a55af84e440f131f261be4f5b348f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cd73ab9d5a21bd4ee7bd14e6cb2b3e4be57c5e96421e31d5f2fe9ebc5046a4ea",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:24.594+00:00",
+  "response_received_utc": "2026-11-27T22:23:26.390+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:24.594+00:00",
+  "latency_seconds": 1.796,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:24.594+00:00",
+    "received_utc": "2026-11-27T22:23:26.390+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.796,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cc2db4d8-45ec-4eec-a967-13ba146d8dbf",
+   "object": "chat.completion",
+   "created": 1795818204,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如'性平'误译为'clean in nature'，'归经'误译为'in continuity with'，'补气'误译为'tonifying your qi'，'和血'误译为'reconciling the blood'，'强心'误译为'strengthening heart'，'美容'误译为'beautifying the skin'，'延年益寿'误译为'prolonging life'，且最后一句'阴虚火旺不受参茸等温热滋补'完全误译，导致语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未提供prompt_routing相关信息，无法评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"中医术语翻译生硬，如'归经'译为'in continuity with'不符合目标文化表达，'补气'译为'tonifying your qi'中'your'使用不当，且缺乏对中医文化背景的适当解释，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中医专业领域术语，如'性平'、'归经'等翻译不专业，语言风格不符合医学英语规范，且未提供足够背景信息帮助读者理解中医概念。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 774,
+    "completion_tokens": 340,
+    "total_tokens": 1114,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如'性平'误译为'clean in nature'，'归经'误译为'in continuity with'，'补气'误译为'tonifying your qi'，'和血'误译为'reconciling the blood'，'强心'误译为'strengthening heart'，'美容'误译为'beautifying the skin'，'延年益寿'误译为'prolonging life'，且最后一句'阴虚火旺不受参茸等温热滋补'完全误译，导致语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未提供prompt_routing相关信息，无法评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"中医术语翻译生硬，如'归经'译为'in continuity with'不符合目标文化表达，'补气'译为'tonifying your qi'中'your'使用不当，且缺乏对中医文化背景的适当解释，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中医专业领域术语，如'性平'、'归经'等翻译不专业，语言风格不符合医学英语规范，且未提供足够背景信息帮助读者理解中医概念。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义错误和遗漏，如'性平'误译为'clean in nature'，'归经'误译为'in continuity with'，'补气'误译为'tonifying your qi'，'和血'误译为'reconciling the blood'，'强心'误译为'strengthening heart'，'美容'误译为'beautifying the skin'，'延年益寿'误译为'prolonging life'，且最后一句'阴虚火旺不受参茸等温热滋补'完全误译，导致语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"未提供prompt_routing相关信息，无法评估。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"中医术语翻译生硬，如'归经'译为'in continuity with'不符合目标文化表达，'补气'译为'tonifying your qi'中'your'使用不当，且缺乏对中医文化背景的适当解释，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中医专业领域术语，如'性平'、'归经'等翻译不专业，语言风格不符合医学英语规范，且未提供足够背景信息帮助读者理解中医概念。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015068,
+ "api_key_env_var": "LLM_API_KEY"
+}

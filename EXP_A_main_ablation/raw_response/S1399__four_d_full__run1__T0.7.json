@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1399",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0f04d8684f4f07dac8b16daf49f02aee577f52ed6c9e6df8f4f495faef5edfb7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "edefa1922b00de395b3b543346527021340751300b06ddf27254489c886d9ac1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:09.576+00:00",
+  "response_received_utc": "2026-11-27T21:59:12.877+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:09.576+00:00",
+  "latency_seconds": 3.301,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:09.576+00:00",
+    "received_utc": "2026-11-27T21:59:12.877+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.301,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "63214dd2-94bf-41fc-a798-2b8660d6962c",
+   "object": "chat.completion",
+   "created": 1795816749,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文“我正在输入code”是进行时，表示正在进行的动作，译文“I'm entering a code”基本对应，但“为什么变成确认订单”是询问状态变化的原因，译文“why did it become a confirmed order”用过去时且将“确认订单”译为“confirmed order”（已确认的订单），改变了原意（原意是“确认订单”这个界面或动作，而非已确认的订单），造成语义偏差和时态不一致。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“code”直译恰当，“确认订单”译法不准确；整体含义传达有偏差，时态和名词化处理不当；错误类型主要为误译（confirmed order）和时态不一致；段落结构简单但未清楚传达源文疑问语气；语法基本正确但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无涉及文化习语或特定表达，直译处理，未需文化调整；但“confirmed order”在目标文化中可能被理解为订单已确认的状态，而非界面动作，跨文化表达规范上略有偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般用户界面场景，但“confirmed order”作为专业术语可能误导读者认为订单已被确认，而非“确认订单”的操作或页面，语境一致性不足，未提供足够背景消除歧义。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 634,
+    "completion_tokens": 345,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 250
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文“我正在输入code”是进行时，表示正在进行的动作，译文“I'm entering a code”基本对应，但“为什么变成确认订单”是询问状态变化的原因，译文“why did it become a confirmed order”用过去时且将“确认订单”译为“confirmed order”（已确认的订单），改变了原意（原意是“确认订单”这个界面或动作，而非已确认的订单），造成语义偏差和时态不一致。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“code”直译恰当，“确认订单”译法不准确；整体含义传达有偏差，时态和名词化处理不当；错误类型主要为误译（confirmed order）和时态不一致；段落结构简单但未清楚传达源文疑问语气；语法基本正确但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无涉及文化习语或特定表达，直译处理，未需文化调整；但“confirmed order”在目标文化中可能被理解为订单已确认的状态，而非界面动作，跨文化表达规范上略有偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般用户界面场景，但“confirmed order”作为专业术语可能误导读者认为订单已被确认，而非“确认订单”的操作或页面，语境一致性不足，未提供足够背景消除歧义。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文“我正在输入code”是进行时，表示正在进行的动作，译文“I'm entering a code”基本对应，但“为什么变成确认订单”是询问状态变化的原因，译文“why did it become a confirmed order”用过去时且将“确认订单”译为“confirmed order”（已确认的订单），改变了原意（原意是“确认订单”这个界面或动作，而非已确认的订单），造成语义偏差和时态不一致。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“code”直译恰当，“确认订单”译法不准确；整体含义传达有偏差，时态和名词化处理不当；错误类型主要为误译（confirmed order）和时态不一致；段落结构简单但未清楚传达源文疑问语气；语法基本正确但准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无涉及文化习语或特定表达，直译处理，未需文化调整；但“confirmed order”在目标文化中可能被理解为订单已确认的状态，而非界面动作，跨文化表达规范上略有偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配一般用户界面场景，但“confirmed order”作为专业术语可能误导读者认为订单已被确认，而非“确认订单”的操作或页面，语境一致性不足，未提供足够背景消除歧义。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00163768,
+ "api_key_env_var": "LLM_API_KEY"
+}

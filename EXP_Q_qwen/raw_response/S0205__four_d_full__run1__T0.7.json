@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0205",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5a3ae5be8db6e4564ac2b4a35c1af845bd4b6b421420a7cf62f2ac970206fef9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a53559e80deae959ed0a5520de1b3cfe1feb1fab64d700ed8fc468899cda67f9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:36.928+00:00",
+  "response_received_utc": "2026-11-27T21:54:46.020+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:36.928+00:00",
+  "latency_seconds": 9.093,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:36.928+00:00",
+    "received_utc": "2026-11-27T21:54:46.020+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.093,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'say \\\"hello\\\" to be polite' 错译为 '说这很有礼貌'，误将目的状语（为表礼貌而打招呼）曲解为评价性判断（打招呼这件事本身有礼貌），导致语义扭曲；'plenty of customers' 译为'很多顾客'尚可，但丢失了源文隐含的寻常性与中性语用色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'to be polite' 被错误归因为对'你好'的评价而非说话者的动机；语法上将不定式目的状语误作主句谓语的补足语，造成逻辑主语错位；整体结构看似通顺，实则颠倒因果，准确性严重受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'你好'作为中文通用招呼语的文化映射恰当，但未处理英语中 'say hello to be polite' 所体现的服务场景中程式化礼貌（非真诚问候而是社交义务）这一文化语用层，中文译文反而赋予其正面道德评价，产生文化过载。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般服务场景语境，语言风格通俗自然，但未体现原文隐含的观察者视角（如客服人员转述顾客行为）及轻微疏离语气，专业语境下缺乏对语用意图的精确锚定。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816477,
+   "id": "chatcmpl-6b96ea80-7317-9c4b-97a5-40b9cc540ef8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 708,
+    "total_tokens": 1060
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'say \\\"hello\\\" to be polite' 错译为 '说这很有礼貌'，误将目的状语（为表礼貌而打招呼）曲解为评价性判断（打招呼这件事本身有礼貌），导致语义扭曲；'plenty of customers' 译为'很多顾客'尚可，但丢失了源文隐含的寻常性与中性语用色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'to be polite' 被错误归因为对'你好'的评价而非说话者的动机；语法上将不定式目的状语误作主句谓语的补足语，造成逻辑主语错位；整体结构看似通顺，实则颠倒因果，准确性严重受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'你好'作为中文通用招呼语的文化映射恰当，但未处理英语中 'say hello to be polite' 所体现的服务场景中程式化礼貌（非真诚问候而是社交义务）这一文化语用层，中文译文反而赋予其正面道德评价，产生文化过载。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般服务场景语境，语言风格通俗自然，但未体现原文隐含的观察者视角（如客服人员转述顾客行为）及轻微疏离语气，专业语境下缺乏对语用意图的精确锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'say \\\"hello\\\" to be polite' 错译为 '说这很有礼貌'，误将目的状语（为表礼貌而打招呼）曲解为评价性判断（打招呼这件事本身有礼貌），导致语义扭曲；'plenty of customers' 译为'很多顾客'尚可，但丢失了源文隐含的寻常性与中性语用色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语 'to be polite' 被错误归因为对'你好'的评价而非说话者的动机；语法上将不定式目的状语误作主句谓语的补足语，造成逻辑主语错位；整体结构看似通顺，实则颠倒因果，准确性严重受损。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'你好'作为中文通用招呼语的文化映射恰当，但未处理英语中 'say hello to be polite' 所体现的服务场景中程式化礼貌（非真诚问候而是社交义务）这一文化语用层，中文译文反而赋予其正面道德评价，产生文化过载。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般服务场景语境，语言风格通俗自然，但未体现原文隐含的观察者视角（如客服人员转述顾客行为）及轻微疏离语气，专业语境下缺乏对语用意图的精确锚定。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012704,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

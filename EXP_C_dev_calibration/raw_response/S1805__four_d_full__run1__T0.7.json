@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S1805",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e6f7fae36b73b1af727356b6d31934aa1700c51d9fa7c91e7f5fd31bcee5a15d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e08059250828738a24e7d0e2e2ad8b7e50c6bde61931b5a572a01dbd34fbb794",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:19.523+00:00",
+  "response_received_utc": "2026-11-27T21:48:21.821+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:19.523+00:00",
+  "latency_seconds": 2.299,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:19.523+00:00",
+    "received_utc": "2026-11-27T21:48:21.821+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.299,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9a0c55a4-cce3-4028-9912-80a6b36652cc",
+   "object": "chat.completion",
+   "created": 1795816099,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译关键短语：'看好编号下单'被译为'Look at the number of orders'（看订单数量），丢失了'根据编号下单'的指令意义；'售出不退不换'被译为'are sold unchangeable'，丢失了'不退不换'的售后政策含义，且'unchangeable'用词不当。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'编号'、'下单'、'不退不换'均未恰当处理，整体含义传达失败，未按错误类型有效区分反馈，段落结构混乱，语法错误导致语义不清。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别中文电商常见表达'看好编号下单'和'不退不换'的文化习语，译文未做任何跨文化适应，完全不符合目标文化的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配电商交易场景的专业语境，'unchangeable'不适用于商品售后政策表述，缺乏必要的背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 1.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 639,
+    "completion_tokens": 277,
+    "total_tokens": 916,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 639
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译关键短语：'看好编号下单'被译为'Look at the number of orders'（看订单数量），丢失了'根据编号下单'的指令意义；'售出不退不换'被译为'are sold unchangeable'，丢失了'不退不换'的售后政策含义，且'unchangeable'用词不当。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'编号'、'下单'、'不退不换'均未恰当处理，整体含义传达失败，未按错误类型有效区分反馈，段落结构混乱，语法错误导致语义不清。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别中文电商常见表达'看好编号下单'和'不退不换'的文化习语，译文未做任何跨文化适应，完全不符合目标文化的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配电商交易场景的专业语境，'unchangeable'不适用于商品售后政策表述，缺乏必要的背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 1.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译关键短语：'看好编号下单'被译为'Look at the number of orders'（看订单数量），丢失了'根据编号下单'的指令意义；'售出不退不换'被译为'are sold unchangeable'，丢失了'不退不换'的售后政策含义，且'unchangeable'用词不当。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'编号'、'下单'、'不退不换'均未恰当处理，整体含义传达失败，未按错误类型有效区分反馈，段落结构混乱，语法错误导致语义不清。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别中文电商常见表达'看好编号下单'和'不退不换'的文化习语，译文未做任何跨文化适应，完全不符合目标文化的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配电商交易场景的专业语境，'unchangeable'不适用于商品售后政策表述，缺乏必要的背景信息帮助读者理解源文细节。\"},\n  \"overall_score\": 1.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001747,
+ "api_key_env_var": "LLM_API_KEY"
+}

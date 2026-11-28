@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0126",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "acf3b91efeb9d5917976696a261cab8fa48015069632a565a620dc0ab2e2bde0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "385adaa73a60fcf9bf7e0ab0bc3977d10862322f4c068d8b9ef9febedad2e70b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:19.624+00:00",
+  "response_received_utc": "2026-11-27T22:28:29.492+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:19.624+00:00",
+  "latency_seconds": 9.868,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:19.624+00:00",
+    "received_utc": "2026-11-27T22:28:29.492+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.868,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'rider'被错译为‘乘客’（应为配送员/骑手），'order'译为‘订单’虽可接受但语境中更宜译为‘包裹’或‘货件’，'pick it up'指取货动作而非‘取货’这一抽象行为，且‘currently trying to pick it up now’存在冗余时态叠加，译文未处理该语义累赘，导致信息失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’误译为‘乘客’属基础术语错误；语法上将现在进行时‘is currently trying...now’直译为‘正在尝试取货’未消解英语冗余，造成中文表达生硬；整体准确性低，段落结构虽简洁但掩盖了核心语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘rider’在本地生活服务平台语境中普遍译为‘骑手’（如美团、饿了么），译为‘乘客’完全违背中文数字生活文化认知；虽无习语，但术语选择未映射目标文化中成熟的平台用工身份概念，文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显不适配物流/即时配送专业语境：‘rider’是行业标准术语，必须译为‘骑手’或‘配送员’；‘order’在此处实指已生成的待取货对象（即货件），非下单行为本身，译文未体现任务背景中的操作对象实体性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818500,
+   "id": "chatcmpl-a392b5a8-59b6-9658-8a3d-28ef0cb94cd7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 714,
+    "total_tokens": 1102
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'rider'被错译为‘乘客’（应为配送员/骑手），'order'译为‘订单’虽可接受但语境中更宜译为‘包裹’或‘货件’，'pick it up'指取货动作而非‘取货’这一抽象行为，且‘currently trying to pick it up now’存在冗余时态叠加，译文未处理该语义累赘，导致信息失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’误译为‘乘客’属基础术语错误；语法上将现在进行时‘is currently trying...now’直译为‘正在尝试取货’未消解英语冗余，造成中文表达生硬；整体准确性低，段落结构虽简洁但掩盖了核心语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘rider’在本地生活服务平台语境中普遍译为‘骑手’（如美团、饿了么），译为‘乘客’完全违背中文数字生活文化认知；虽无习语，但术语选择未映射目标文化中成熟的平台用工身份概念，文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显不适配物流/即时配送专业语境：‘rider’是行业标准术语，必须译为‘骑手’或‘配送员’；‘order’在此处实指已生成的待取货对象（即货件），非下单行为本身，译文未体现任务背景中的操作对象实体性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"严重误译：'rider'被错译为‘乘客’（应为配送员/骑手），'order'译为‘订单’虽可接受但语境中更宜译为‘包裹’或‘货件’，'pick it up'指取货动作而非‘取货’这一抽象行为，且‘currently trying to pick it up now’存在冗余时态叠加，译文未处理该语义累赘，导致信息失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘rider’误译为‘乘客’属基础术语错误；语法上将现在进行时‘is currently trying...now’直译为‘正在尝试取货’未消解英语冗余，造成中文表达生硬；整体准确性低，段落结构虽简洁但掩盖了核心语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘rider’在本地生活服务平台语境中普遍译为‘骑手’（如美团、饿了么），译为‘乘客’完全违背中文数字生活文化认知；虽无习语，但术语选择未映射目标文化中成熟的平台用工身份概念，文化适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"明显不适配物流/即时配送专业语境：‘rider’是行业标准术语，必须译为‘骑手’或‘配送员’；‘order’在此处实指已生成的待取货对象（即货件），非下单行为本身，译文未体现任务背景中的操作对象实体性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013472,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

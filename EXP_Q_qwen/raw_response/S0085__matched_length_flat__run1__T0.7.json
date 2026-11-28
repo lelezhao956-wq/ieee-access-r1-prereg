@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0085",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "de84ca2ee4100c0e717141a11dc8cbb7ded5c99db922681783fbac686bc9efea"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "43c0d8da317c4e538313ed3c366ca6ea55607a85b6d0498682577dd541b297c6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:01.661+00:00",
+  "response_received_utc": "2026-11-27T22:25:13.610+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:01.661+00:00",
+  "latency_seconds": 11.95,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:01.661+00:00",
+    "received_utc": "2026-11-27T22:25:13.610+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.949,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘receiving a letter listing… I'd be charged for’被简化为‘列出了我还要收取的其他一些损坏’，动词‘charged for’（被收费/索赔）误译为‘收取’（主动行为），逻辑主客体颠倒；‘repainting the rear of the car’译作‘重新粉刷车尾’虽可懂，但‘rear’在此语境中更可能指‘车门所在位置的后部区域’或泛指‘车身尾部’，结合‘scratches to the door’，实际应是‘因门上划痕导致需重喷整扇车门或相邻面板’，译文未体现因果逻辑链的合理性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙述顺序，无添加、删减或重组关键成分，时间线索（几周后→收到信→含划痕→归还后几天需重喷）、因果链条（划痕→需重喷→故索赔）均完整保留，句式转换自然，符合中文表达习惯。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"租车纠纷、维修索赔、书面通知等场景在中英文化中具有高度对应性，译文使用‘租车’‘归还’‘划痕’‘重新粉刷’等术语准确匹配目标语读者认知图式，无文化错位、冗余解释或不当归化，专业语境适配得当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定关键语境细节：‘repainting the rear of the car’与前文‘scratches to the door’存在空间逻辑矛盾（门非车尾），原文隐含荒谬性——因门划痕而重喷车尾，意在讽刺租车公司不合理索赔，该反讽语境在译文中被弱化为平淡陈述，丧失原文的修辞意图和语用张力。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818302,
+   "id": "chatcmpl-cf427a88-93c6-9f00-bba0-a9053cd36c54",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 479,
+    "prompt_tokens": 738,
+    "total_tokens": 1217
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘receiving a letter listing… I'd be charged for’被简化为‘列出了我还要收取的其他一些损坏’，动词‘charged for’（被收费/索赔）误译为‘收取’（主动行为），逻辑主客体颠倒；‘repainting the rear of the car’译作‘重新粉刷车尾’虽可懂，但‘rear’在此语境中更可能指‘车门所在位置的后部区域’或泛指‘车身尾部’，结合‘scratches to the door’，实际应是‘因门上划痕导致需重喷整扇车门或相邻面板’，译文未体现因果逻辑链的合理性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙述顺序，无添加、删减或重组关键成分，时间线索（几周后→收到信→含划痕→归还后几天需重喷）、因果链条（划痕→需重喷→故索赔）均完整保留，句式转换自然，符合中文表达习惯。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"租车纠纷、维修索赔、书面通知等场景在中英文化中具有高度对应性，译文使用‘租车’‘归还’‘划痕’‘重新粉刷’等术语准确匹配目标语读者认知图式，无文化错位、冗余解释或不当归化，专业语境适配得当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定关键语境细节：‘repainting the rear of the car’与前文‘scratches to the door’存在空间逻辑矛盾（门非车尾），原文隐含荒谬性——因门划痕而重喷车尾，意在讽刺租车公司不合理索赔，该反讽语境在译文中被弱化为平淡陈述，丧失原文的修辞意图和语用张力。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但‘receiving a letter listing… I'd be charged for’被简化为‘列出了我还要收取的其他一些损坏’，动词‘charged for’（被收费/索赔）误译为‘收取’（主动行为），逻辑主客体颠倒；‘repainting the rear of the car’译作‘重新粉刷车尾’虽可懂，但‘rear’在此语境中更可能指‘车门所在位置的后部区域’或泛指‘车身尾部’，结合‘scratches to the door’，实际应是‘因门上划痕导致需重喷整扇车门或相邻面板’，译文未体现因果逻辑链的合理性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和叙述顺序，无添加、删减或重组关键成分，时间线索（几周后→收到信→含划痕→归还后几天需重喷）、因果链条（划痕→需重喷→故索赔）均完整保留，句式转换自然，符合中文表达习惯。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"租车纠纷、维修索赔、书面通知等场景在中英文化中具有高度对应性，译文使用‘租车’‘归还’‘划痕’‘重新粉刷’等术语准确匹配目标语读者认知图式，无文化错位、冗余解释或不当归化，专业语境适配得当。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定关键语境细节：‘repainting the rear of the car’与前文‘scratches to the door’存在空间逻辑矛盾（门非车尾），原文隐含荒谬性——因门划痕而重喷车尾，意在讽刺租车公司不合理索赔，该反讽语境在译文中被弱化为平淡陈述，丧失原文的修辞意图和语用张力。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015484,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

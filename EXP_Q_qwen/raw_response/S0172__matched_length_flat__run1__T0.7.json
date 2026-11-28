@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0172",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9beed741b8a9c145f6509c3844dd429f2ee2848ad3b6987bf4592b68745e072f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cc20cec4b1c4d325631b2158f2106e4d1b04b1733f32fa34002e1acca6035ee1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:11.301+00:00",
+  "response_received_utc": "2026-11-27T21:52:22.158+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:11.301+00:00",
+  "latency_seconds": 10.857,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:11.301+00:00",
+    "received_utc": "2026-11-27T21:52:22.158+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.857,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的操作指令，但‘自动进入睡眠后’存在语义偏差，应为‘自动进入睡眠前’，因原文'Automatically go to sleep after'指设备在无操作后经过指定时长才入睡，故‘after’修饰的是触发睡眠的延迟时间，而非‘睡眠之后’；译文误将介词after理解为时间终点，导致逻辑倒置。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的交互式操作结构（点击→选择）、关键界面元素（列表、时间选项）和变量占位符（#PRS_ORG#），指令动词‘点击’‘选择’与源文‘Tap’‘select’对应得当，步骤顺序与认知流程一致，无信息增删或错位。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘睡眠模式（sleep）’在中文科技语境中已通用且无文化冲突，‘eReader’直译为‘电子阅读器’虽未展开，但结合品牌占位符#PRS_ORG#（如Sony PRS系列）符合国内用户对专业设备的认知习惯，标点、空格及中英文混排格式（如‘#PRS_ORG#eReader’）符合本地化UI文本规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定于设备设置界面这一技术语境，但‘进入睡眠前的时间’易被误解为‘在睡眠发生之前某个时刻’，而实际指‘从最后操作起计时、直至进入睡眠状态所等待的时长’；理想表述应为‘设备无操作后进入睡眠的等待时间’以强化上下文中的‘超时自动休眠’机制。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816332,
+   "id": "chatcmpl-7c6c34ec-2707-9377-8e98-6010c806a165",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 428,
+    "prompt_tokens": 702,
+    "total_tokens": 1130
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的操作指令，但‘自动进入睡眠后’存在语义偏差，应为‘自动进入睡眠前’，因原文'Automatically go to sleep after'指设备在无操作后经过指定时长才入睡，故‘after’修饰的是触发睡眠的延迟时间，而非‘睡眠之后’；译文误将介词after理解为时间终点，导致逻辑倒置。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的交互式操作结构（点击→选择）、关键界面元素（列表、时间选项）和变量占位符（#PRS_ORG#），指令动词‘点击’‘选择’与源文‘Tap’‘select’对应得当，步骤顺序与认知流程一致，无信息增删或错位。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘睡眠模式（sleep）’在中文科技语境中已通用且无文化冲突，‘eReader’直译为‘电子阅读器’虽未展开，但结合品牌占位符#PRS_ORG#（如Sony PRS系列）符合国内用户对专业设备的认知习惯，标点、空格及中英文混排格式（如‘#PRS_ORG#eReader’）符合本地化UI文本规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定于设备设置界面这一技术语境，但‘进入睡眠前的时间’易被误解为‘在睡眠发生之前某个时刻’，而实际指‘从最后操作起计时、直至进入睡眠状态所等待的时长’；理想表述应为‘设备无操作后进入睡眠的等待时间’以强化上下文中的‘超时自动休眠’机制。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的操作指令，但‘自动进入睡眠后’存在语义偏差，应为‘自动进入睡眠前’，因原文'Automatically go to sleep after'指设备在无操作后经过指定时长才入睡，故‘after’修饰的是触发睡眠的延迟时间，而非‘睡眠之后’；译文误将介词after理解为时间终点，导致逻辑倒置。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文完整保留了源文的交互式操作结构（点击→选择）、关键界面元素（列表、时间选项）和变量占位符（#PRS_ORG#），指令动词‘点击’‘选择’与源文‘Tap’‘select’对应得当，步骤顺序与认知流程一致，无信息增删或错位。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语‘睡眠模式（sleep）’在中文科技语境中已通用且无文化冲突，‘eReader’直译为‘电子阅读器’虽未展开，但结合品牌占位符#PRS_ORG#（如Sony PRS系列）符合国内用户对专业设备的认知习惯，标点、空格及中英文混排格式（如‘#PRS_ORG#eReader’）符合本地化UI文本规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文正确锚定于设备设置界面这一技术语境，但‘进入睡眠前的时间’易被误解为‘在睡眠发生之前某个时刻’，而实际指‘从最后操作起计时、直至进入睡眠状态所等待的时长’；理想表述应为‘设备无操作后进入睡眠的等待时间’以强化上下文中的‘超时自动休眠’机制。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014176,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

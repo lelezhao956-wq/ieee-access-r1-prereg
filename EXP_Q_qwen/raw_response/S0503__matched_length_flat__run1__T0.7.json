@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0503",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f70b2c17430dc7fd14ebc4909edd01f2e83472e5aa72e42b7a720645b6c0c7a4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "37d079b0122781933093ec192496e17261bdd2f2f7428f431041285cc31ddbdc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:31.239+00:00",
+  "response_received_utc": "2026-11-27T21:41:40.829+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:31.239+00:00",
+  "latency_seconds": 9.589,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:31.239+00:00",
+    "received_utc": "2026-11-27T21:41:40.829+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.589,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'Thank you for your waiting time' 对应 '感谢您的等候'（虽略显书面但语义完整），'I have checked the information into your account' 中 'checked...into' 是非标准搭配，但结合语境可理解为‘已将信息录入/核对并录入’，译文‘已将信息输入您的账户’合理捕捉其核心动作与宾语关系，未增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实响应源文指令性/服务性意图，将英语客服常用致歉+操作确认结构自然转化为中文服务用语，仅‘waiting time’直译为‘等候’稍显字面（更惯用‘耐心等待’或‘久等’），但未影响功能传达，路由意图清晰。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文客户服务场景的礼貌表达（‘感谢您的…’‘我已…’），语气得体、主谓结构明确，无文化不适或生硬移植，完全适配目标语境的文化期待与交际规范。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定在客户服务交互语境中：‘等候’暗示用户曾处于等待状态，‘已将信息输入账户’明确指向系统操作完成，时态（已完成）、主体（客服人员）、对象（用户账户）和动作（信息录入）均与源文语境严丝合缝。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815692,
+   "id": "chatcmpl-16c7f8bf-c82f-9136-85a9-ef45709514b6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 677,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'Thank you for your waiting time' 对应 '感谢您的等候'（虽略显书面但语义完整），'I have checked the information into your account' 中 'checked...into' 是非标准搭配，但结合语境可理解为‘已将信息录入/核对并录入’，译文‘已将信息输入您的账户’合理捕捉其核心动作与宾语关系，未增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实响应源文指令性/服务性意图，将英语客服常用致歉+操作确认结构自然转化为中文服务用语，仅‘waiting time’直译为‘等候’稍显字面（更惯用‘耐心等待’或‘久等’），但未影响功能传达，路由意图清晰。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文客户服务场景的礼貌表达（‘感谢您的…’‘我已…’），语气得体、主谓结构明确，无文化不适或生硬移植，完全适配目标语境的文化期待与交际规范。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定在客户服务交互语境中：‘等候’暗示用户曾处于等待状态，‘已将信息输入账户’明确指向系统操作完成，时态（已完成）、主体（客服人员）、对象（用户账户）和动作（信息录入）均与源文语境严丝合缝。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义：'Thank you for your waiting time' 对应 '感谢您的等候'（虽略显书面但语义完整），'I have checked the information into your account' 中 'checked...into' 是非标准搭配，但结合语境可理解为‘已将信息录入/核对并录入’，译文‘已将信息输入您的账户’合理捕捉其核心动作与宾语关系，未增删或曲解。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文忠实响应源文指令性/服务性意图，将英语客服常用致歉+操作确认结构自然转化为中文服务用语，仅‘waiting time’直译为‘等候’稍显字面（更惯用‘耐心等待’或‘久等’），但未影响功能传达，路由意图清晰。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文采用符合中文客户服务场景的礼貌表达（‘感谢您的…’‘我已…’），语气得体、主谓结构明确，无文化不适或生硬移植，完全适配目标语境的文化期待与交际规范。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文精准锚定在客户服务交互语境中：‘等候’暗示用户曾处于等待状态，‘已将信息输入账户’明确指向系统操作完成，时态（已完成）、主体（客服人员）、对象（用户账户）和动作（信息录入）均与源文语境严丝合缝。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012896,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

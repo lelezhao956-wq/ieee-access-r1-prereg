@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1748",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9631b187385a4f8236f9a228f34c3b34acf4c0a54ebb15b618ec15f5cbeb282d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c404afa8f596813a1473698ba288ab59674416f2b9374e1a7153dec85553143f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:31.043+00:00",
+  "response_received_utc": "2026-11-27T21:36:41.560+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:31.043+00:00",
+  "latency_seconds": 10.517,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:31.043+00:00",
+    "received_utc": "2026-11-27T21:36:41.560+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.517,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义误译：'refusing to leave' 错误地将中性/客观状态（未出发）人格化为故意抗拒，且 'take out' 在美式英语中多指顾客自行取餐，与‘外卖配送’语义不符；时间表达 '19:25' 未转换为英语惯用的12小时制+AM/PM，影响可读性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 '骑手' 译为 'rider' 可接受但不够精准（应为 'delivery rider' 或 'courier'），'不肯出发' 被错误归因为主观拒绝而非客观延迟；语法上并列句结构掩盖了因果/时序关系，未体现‘已收到却仍未出发’的隐含不满与异常性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Take out' 是文化适配的常见尝试，虽不精确但属目标语真实存在词汇；英语用户能理解大致场景，但未采用更地道的 'food delivery order' 或 'my delivery'，略失专业性；'refusing' 引入的文化预设（意志对抗）与中文原句的客观陈述存在轻微文化错位，但未造成严重误解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配外卖平台客服或投诉场景所需的专业性与中立性：'refusing' 带强烈指责语气，不符合英文客服文本惯用的客观、非归责表述（如 'has not yet departed'）；缺乏对'19:25'所处时间段（如 evening rush hour）的语境提示，削弱问题紧迫感传达。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815392,
+   "id": "chatcmpl-f9fefded-b794-9805-b635-46ead9a8ad22",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 416,
+    "prompt_tokens": 715,
+    "total_tokens": 1131
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义误译：'refusing to leave' 错误地将中性/客观状态（未出发）人格化为故意抗拒，且 'take out' 在美式英语中多指顾客自行取餐，与‘外卖配送’语义不符；时间表达 '19:25' 未转换为英语惯用的12小时制+AM/PM，影响可读性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 '骑手' 译为 'rider' 可接受但不够精准（应为 'delivery rider' 或 'courier'），'不肯出发' 被错误归因为主观拒绝而非客观延迟；语法上并列句结构掩盖了因果/时序关系，未体现‘已收到却仍未出发’的隐含不满与异常性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Take out' 是文化适配的常见尝试，虽不精确但属目标语真实存在词汇；英语用户能理解大致场景，但未采用更地道的 'food delivery order' 或 'my delivery'，略失专业性；'refusing' 引入的文化预设（意志对抗）与中文原句的客观陈述存在轻微文化错位，但未造成严重误解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配外卖平台客服或投诉场景所需的专业性与中立性：'refusing' 带强烈指责语气，不符合英文客服文本惯用的客观、非归责表述（如 'has not yet departed'）；缺乏对'19:25'所处时间段（如 evening rush hour）的语境提示，削弱问题紧迫感传达。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义误译：'refusing to leave' 错误地将中性/客观状态（未出发）人格化为故意抗拒，且 'take out' 在美式英语中多指顾客自行取餐，与‘外卖配送’语义不符；时间表达 '19:25' 未转换为英语惯用的12小时制+AM/PM，影响可读性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语 '骑手' 译为 'rider' 可接受但不够精准（应为 'delivery rider' 或 'courier'），'不肯出发' 被错误归因为主观拒绝而非客观延迟；语法上并列句结构掩盖了因果/时序关系，未体现‘已收到却仍未出发’的隐含不满与异常性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Take out' 是文化适配的常见尝试，虽不精确但属目标语真实存在词汇；英语用户能理解大致场景，但未采用更地道的 'food delivery order' 或 'my delivery'，略失专业性；'refusing' 引入的文化预设（意志对抗）与中文原句的客观陈述存在轻微文化错位，但未造成严重误解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配外卖平台客服或投诉场景所需的专业性与中立性：'refusing' 带强烈指责语气，不符合英文客服文本惯用的客观、非归责表述（如 'has not yet departed'）；缺乏对'19:25'所处时间段（如 evening rush hour）的语境提示，削弱问题紧迫感传达。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001404,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

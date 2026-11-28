@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1173",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "76d15866b832bd1abd8f107114de2d2c33b894996e6a8917c18d16b54279af26"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8165fdfd48da3e155518b653769b2fa8cf4535a9a580596d515832efef5d3cdd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:29.705+00:00",
+  "response_received_utc": "2026-11-27T21:43:39.415+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:29.705+00:00",
+  "latency_seconds": 9.71,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:29.705+00:00",
+    "received_utc": "2026-11-27T21:43:39.415+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.71,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义（味道偏差、咸味不足导致甜味突出、需脑补甜+香料配菜的组合），但'bottom taste'属生造表达，应为'underlying saltiness'或'base saltiness'更准确；'make up for'误译'脑补'，实际应为'imagine'或'picture mentally'。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的指令性与互动语气（如'大家可以脑补...'→'you can...'），句式结构合理，逻辑流向一致，仅'highlight the sweetness'略显绝对化（原文是相对凸显），未显著偏离提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'脑补'是中文网络文化特有表达（意为基于已有信息进行创造性想象），译为'you can make up for...'完全错误——'make up for'意为'弥补'，造成语义反转；正确处理需体现认知参与和轻松调侃的亚文化语感，如'feel free to imagine...'或'just picture...'更贴切。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定在美食评价语境中，保留了口语化、主观体验性强的风格（如'a little off', 'not salty enough'），'various spice side dishes'虽略泛化但符合中餐语境下对'各种香料配菜'的合理外推，无明显语境错位。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815810,
+   "id": "chatcmpl-be384b51-ed28-9243-8f10-a5c51acd0700",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 378,
+    "prompt_tokens": 716,
+    "total_tokens": 1094
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义（味道偏差、咸味不足导致甜味突出、需脑补甜+香料配菜的组合），但'bottom taste'属生造表达，应为'underlying saltiness'或'base saltiness'更准确；'make up for'误译'脑补'，实际应为'imagine'或'picture mentally'。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的指令性与互动语气（如'大家可以脑补...'→'you can...'），句式结构合理，逻辑流向一致，仅'highlight the sweetness'略显绝对化（原文是相对凸显），未显著偏离提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'脑补'是中文网络文化特有表达（意为基于已有信息进行创造性想象），译为'you can make up for...'完全错误——'make up for'意为'弥补'，造成语义反转；正确处理需体现认知参与和轻松调侃的亚文化语感，如'feel free to imagine...'或'just picture...'更贴切。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定在美食评价语境中，保留了口语化、主观体验性强的风格（如'a little off', 'not salty enough'），'various spice side dishes'虽略泛化但符合中餐语境下对'各种香料配菜'的合理外推，无明显语境错位。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义（味道偏差、咸味不足导致甜味突出、需脑补甜+香料配菜的组合），但'bottom taste'属生造表达，应为'underlying saltiness'或'base saltiness'更准确；'make up for'误译'脑补'，实际应为'imagine'或'picture mentally'。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循了源文的指令性与互动语气（如'大家可以脑补...'→'you can...'），句式结构合理，逻辑流向一致，仅'highlight the sweetness'略显绝对化（原文是相对凸显），未显著偏离提示意图。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'脑补'是中文网络文化特有表达（意为基于已有信息进行创造性想象），译为'you can make up for...'完全错误——'make up for'意为'弥补'，造成语义反转；正确处理需体现认知参与和轻松调侃的亚文化语感，如'feel free to imagine...'或'just picture...'更贴切。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定在美食评价语境中，保留了口语化、主观体验性强的风格（如'a little off', 'not salty enough'），'various spice side dishes'虽略泛化但符合中餐语境下对'各种香料配菜'的合理外推，无明显语境错位。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013288,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

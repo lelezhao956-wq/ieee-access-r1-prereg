@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "H",
+ "provider": "deepseek",
+ "item_id": "S1225",
+ "condition": "four_d_full_EN",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "aca67aeb21924b3441f34c9f729ebaaa7fe33c706d6e65d3599888e794c569ab"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "53a378f54eec12f98a5ac2669c0459d0a4f159491c621aa07780a381675a852c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:14.779+00:00",
+  "response_received_utc": "2026-11-27T22:00:17.567+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:14.779+00:00",
+  "latency_seconds": 2.788,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:14.779+00:00",
+    "received_utc": "2026-11-27T22:00:17.567+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.788,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c936ae84-1128-413f-b421-ac906395e152",
+   "object": "chat.completion",
+   "created": 1795816814,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation severely distorts meaning: '做好没人去拿' is rendered as 'no one will get it when I do it well' (wrong causal relation), and '冤枉我变自取' becomes 'wrong, I will take it myself' (mistranslating '冤枉' as 'wrong' and losing the sense of being falsely accused).\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms like '#PRS_ORG#' are inconsistently formatted (extra space) and '作证' is kept but the overall sentence structure fails to convey the source meaning; grammatical issues like 'when I do it well' create ambiguity.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation does not adapt the Chinese expression '冤枉我变自取' into natural English; it relies on literal rendering that confuses the target reader about the accusation and self-collection context.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks contextual clarity and does not provide sufficient background for understanding the situation (e.g., what is being taken, why the organization is involved), making it unsuitable for professional or academic use.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 760,
+    "completion_tokens": 289,
+    "total_tokens": 1049,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 760
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation severely distorts meaning: '做好没人去拿' is rendered as 'no one will get it when I do it well' (wrong causal relation), and '冤枉我变自取' becomes 'wrong, I will take it myself' (mistranslating '冤枉' as 'wrong' and losing the sense of being falsely accused).\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms like '#PRS_ORG#' are inconsistently formatted (extra space) and '作证' is kept but the overall sentence structure fails to convey the source meaning; grammatical issues like 'when I do it well' create ambiguity.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation does not adapt the Chinese expression '冤枉我变自取' into natural English; it relies on literal rendering that confuses the target reader about the accusation and self-collection context.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks contextual clarity and does not provide sufficient background for understanding the situation (e.g., what is being taken, why the organization is involved), making it unsuitable for professional or academic use.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"The translation severely distorts meaning: '做好没人去拿' is rendered as 'no one will get it when I do it well' (wrong causal relation), and '冤枉我变自取' becomes 'wrong, I will take it myself' (mistranslating '冤枉' as 'wrong' and losing the sense of being falsely accused).\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms like '#PRS_ORG#' are inconsistently formatted (extra space) and '作证' is kept but the overall sentence structure fails to convey the source meaning; grammatical issues like 'when I do it well' create ambiguity.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"The translation does not adapt the Chinese expression '冤枉我变自取' into natural English; it relies on literal rendering that confuses the target reader about the accusation and self-collection context.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation lacks contextual clarity and does not provide sufficient background for understanding the situation (e.g., what is being taken, why the organization is involved), making it unsuitable for professional or academic use.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001916,
+ "api_key_env_var": "LLM_API_KEY"
+}

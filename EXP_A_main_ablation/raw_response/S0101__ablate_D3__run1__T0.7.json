@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0101",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b4be1ca65ebe30894a4f8bc2356264b2e0674c780c0df3fde8f3a6a5407a9ce7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "69a847555d979048fc5289ec9742484802e99be1315d14ee3bb5f35581987a54",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:50.922+00:00",
+  "response_received_utc": "2026-11-27T21:38:52.647+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:50.922+00:00",
+  "latency_seconds": 1.725,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:50.922+00:00",
+    "received_utc": "2026-11-27T21:38:52.647+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.725,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ab78863c-98e6-4693-8892-edbd0954f224",
+   "object": "chat.completion",
+   "created": 1795815531,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译，'Brexit'被错误译为'英国退出欧盟领导下'，导致语义混乱；'European legal action'误译为'欧洲将采取法律行动'，丢失了'法律'细节；但主要信息'12月10日截止日期'和'巴黎威胁'基本保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Brexit'处理不当，造成语义模糊；译文虽传达大致框架，但'under Brexit'的修饰关系完全错误，且'European legal action'的翻译不够精确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Brexit'作为文化政治术语，译文未采用通用译法'英国脱欧'，而是生硬直译并添加'领导下'，不符合中文表达习惯，但整体事件背景仍可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业政治语境下，'Brexit'和'European legal action'的翻译不准确，缺乏领域知识适配，且译文未提供足够背景帮助读者理解'脱欧'与渔业许可证的关联。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 588,
+    "completion_tokens": 284,
+    "total_tokens": 872,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 204
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译，'Brexit'被错误译为'英国退出欧盟领导下'，导致语义混乱；'European legal action'误译为'欧洲将采取法律行动'，丢失了'法律'细节；但主要信息'12月10日截止日期'和'巴黎威胁'基本保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Brexit'处理不当，造成语义模糊；译文虽传达大致框架，但'under Brexit'的修饰关系完全错误，且'European legal action'的翻译不够精确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Brexit'作为文化政治术语，译文未采用通用译法'英国脱欧'，而是生硬直译并添加'领导下'，不符合中文表达习惯，但整体事件背景仍可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业政治语境下，'Brexit'和'European legal action'的翻译不准确，缺乏领域知识适配，且译文未提供足够背景帮助读者理解'脱欧'与渔业许可证的关联。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重误译，'Brexit'被错误译为'英国退出欧盟领导下'，导致语义混乱；'European legal action'误译为'欧洲将采取法律行动'，丢失了'法律'细节；但主要信息'12月10日截止日期'和'巴黎威胁'基本保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Brexit'处理不当，造成语义模糊；译文虽传达大致框架，但'under Brexit'的修饰关系完全错误，且'European legal action'的翻译不够精确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Brexit'作为文化政治术语，译文未采用通用译法'英国脱欧'，而是生硬直译并添加'领导下'，不符合中文表达习惯，但整体事件背景仍可理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业政治语境下，'Brexit'和'European legal action'的翻译不准确，缺乏领域知识适配，且译文未提供足够背景帮助读者理解'脱欧'与渔业许可证的关联。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134768,
+ "api_key_env_var": "LLM_API_KEY"
+}

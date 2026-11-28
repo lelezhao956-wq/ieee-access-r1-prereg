@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1634",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "918ee309971c744e564bf512330e08fafa6e665a662ea7c02b71b0914cc60ac6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "bd86928d3c0550ca48597169705eddcd49750b512eb59bead71adc943fb51fc3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:02.894+00:00",
+  "response_received_utc": "2026-11-27T22:09:05.878+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:02.894+00:00",
+  "latency_seconds": 2.985,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:02.894+00:00",
+    "received_utc": "2026-11-27T22:09:05.878+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.985,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3e48428a-2891-4600-b418-b198a822a06f",
+   "object": "chat.completion",
+   "created": 1795817343,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义损失和误译：'爱家创酷'被误译为'Love and Create Cool'，未能准确传达'爱家'（爱家庭）和'创酷'（创造酷炫）的含义；'书香嘉年华'译为'book carnival'丢失了'书香'的文化意象；'全家爱阅读'译为'family love to read'语法结构不当，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上适配任务背景，但部分活动名称的翻译不够专业，如'爱家创酷'的直译显得生硬，未能体现活动名称的创意性；'书香嘉年华'的翻译未能传达文化内涵，可能影响目标读者对活动性质的理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化习语的处理不够恰当：'书香'是中文特有的文化概念，译为'book'未能传达其文化内涵；'六一'儿童节译为'June 1st' Children's Day 虽可理解，但未采用目标文化中常见的'International Children's Day'，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标语言的语境，但部分表达如'family love to read'不符合英语表达习惯，且活动名称的翻译缺乏一致性，背景信息提供不足，可能影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 373,
+    "total_tokens": 1010,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 253
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义损失和误译：'爱家创酷'被误译为'Love and Create Cool'，未能准确传达'爱家'（爱家庭）和'创酷'（创造酷炫）的含义；'书香嘉年华'译为'book carnival'丢失了'书香'的文化意象；'全家爱阅读'译为'family love to read'语法结构不当，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上适配任务背景，但部分活动名称的翻译不够专业，如'爱家创酷'的直译显得生硬，未能体现活动名称的创意性；'书香嘉年华'的翻译未能传达文化内涵，可能影响目标读者对活动性质的理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化习语的处理不够恰当：'书香'是中文特有的文化概念，译为'book'未能传达其文化内涵；'六一'儿童节译为'June 1st' Children's Day 虽可理解，但未采用目标文化中常见的'International Children's Day'，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标语言的语境，但部分表达如'family love to read'不符合英语表达习惯，且活动名称的翻译缺乏一致性，背景信息提供不足，可能影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义损失和误译：'爱家创酷'被误译为'Love and Create Cool'，未能准确传达'爱家'（爱家庭）和'创酷'（创造酷炫）的含义；'书香嘉年华'译为'book carnival'丢失了'书香'的文化意象；'全家爱阅读'译为'family love to read'语法结构不当，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上适配任务背景，但部分活动名称的翻译不够专业，如'爱家创酷'的直译显得生硬，未能体现活动名称的创意性；'书香嘉年华'的翻译未能传达文化内涵，可能影响目标读者对活动性质的理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文对文化习语的处理不够恰当：'书香'是中文特有的文化概念，译为'book'未能传达其文化内涵；'六一'儿童节译为'June 1st' Children's Day 虽可理解，但未采用目标文化中常见的'International Children's Day'，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标语言的语境，但部分表达如'family love to read'不符合英语表达习惯，且活动名称的翻译缺乏一致性，背景信息提供不足，可能影响读者对源文细节的理解。\"\n  },\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00175268,
+ "api_key_env_var": "LLM_API_KEY"
+}

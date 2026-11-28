@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1380",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cd5095e9a20b39422ae0146956e97cd0413c51383a22e07a31431a90db09cd4f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "aa612a9c5df2230ee1cbc12ccafa0895ad212d12227f6b0ddf29838821ad3b52",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:44.166+00:00",
+  "response_received_utc": "2026-11-27T21:54:46.251+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:44.166+00:00",
+  "latency_seconds": 2.085,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:44.166+00:00",
+    "received_utc": "2026-11-27T21:54:46.251+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.085,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a19338c0-bc20-4c71-9e18-90adc0bc1edc",
+   "object": "chat.completion",
+   "created": 1795816484,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义偏差和语法问题，如'have totally no risk resistance capacity'表达不自然，'be cautious please'结构不当，且源文的隐含警告语气有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'抗风险能力'译为'risk resistance capacity'不够地道，整体准确性尚可但存在误译和语义丢失，语法结构造成一定歧义，段落结构基本清楚但表达不够连贯。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上传达了源文的警示意图，但文化映射不够到位，如'慎买'译为'shall be cautious before buying'过于正式，缺乏原文的口语化警示风格，且'be cautious please'不符合英语警示语习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了网购风险提示的背景，但语言风格不够本地化，表达生硬，未能完全满足目标语言在警示语境下的自然表达要求。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 661,
+    "completion_tokens": 283,
+    "total_tokens": 944,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 533
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义偏差和语法问题，如'have totally no risk resistance capacity'表达不自然，'be cautious please'结构不当，且源文的隐含警告语气有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'抗风险能力'译为'risk resistance capacity'不够地道，整体准确性尚可但存在误译和语义丢失，语法结构造成一定歧义，段落结构基本清楚但表达不够连贯。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上传达了源文的警示意图，但文化映射不够到位，如'慎买'译为'shall be cautious before buying'过于正式，缺乏原文的口语化警示风格，且'be cautious please'不符合英语警示语习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了网购风险提示的背景，但语言风格不够本地化，表达生硬，未能完全满足目标语言在警示语境下的自然表达要求。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要意思，但存在语义偏差和语法问题，如'have totally no risk resistance capacity'表达不自然，'be cautious please'结构不当，且源文的隐含警告语气有所减弱。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'抗风险能力'译为'risk resistance capacity'不够地道，整体准确性尚可但存在误译和语义丢失，语法结构造成一定歧义，段落结构基本清楚但表达不够连贯。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文整体上传达了源文的警示意图，但文化映射不够到位，如'慎买'译为'shall be cautious before buying'过于正式，缺乏原文的口语化警示风格，且'be cautious please'不符合英语警示语习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了网购风险提示的背景，但语言风格不够本地化，表达生硬，未能完全满足目标语言在警示语境下的自然表达要求。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00166756,
+ "api_key_env_var": "LLM_API_KEY"
+}

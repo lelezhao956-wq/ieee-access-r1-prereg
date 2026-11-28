@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1007",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "0610a43513e1bd614582bb1b582ec7bb77cc37fef8e21d561067b05b9c93cf80"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "acdf2191b98c7b208c8b416114a188495f3e0ff7afea6d43e4279607659c7e0a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:44.389+00:00",
+  "response_received_utc": "2026-11-27T23:03:47.384+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:44.389+00:00",
+  "latency_seconds": 2.994,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:44.389+00:00",
+    "received_utc": "2026-11-27T23:03:47.384+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.994,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "988043da-aed1-432a-bfce-bc4f7e988c30",
+   "object": "chat.completion",
+   "created": 1795820624,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在多处严重误译和语义丢失，如将“奥密克戎变种”误译为“Omick variation”、“豪登省”误译为“Houden province”、“医师组织报告说”误译为“doctors...that patients”，且丢失“例如身体疼痛和咳嗽等与流感类似的症状”中的流感类比信息。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语译法错误（Omicron、Gauteng、医师组织），语法结构混乱导致语义歧义，如“a group of more than 5,000 doctors...that patients”结构不完整，未能准确传达源文含义。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"地名和变种名称翻译错误，未能正确映射源语言文化背景中的专有名词，且目标语言表达不自然。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配新闻背景不足，专业术语错误，语法错误影响可读性，未能满足目标语言在新闻报道中的语境要求。\"}, \"overall_score\": 1.4}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 259,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 240
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在多处严重误译和语义丢失，如将“奥密克戎变种”误译为“Omick variation”、“豪登省”误译为“Houden province”、“医师组织报告说”误译为“doctors...that patients”，且丢失“例如身体疼痛和咳嗽等与流感类似的症状”中的流感类比信息。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语译法错误（Omicron、Gauteng、医师组织），语法结构混乱导致语义歧义，如“a group of more than 5,000 doctors...that patients”结构不完整，未能准确传达源文含义。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"地名和变种名称翻译错误，未能正确映射源语言文化背景中的专有名词，且目标语言表达不自然。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配新闻背景不足，专业术语错误，语法错误影响可读性，未能满足目标语言在新闻报道中的语境要求。\"}, \"overall_score\": 1.4}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在多处严重误译和语义丢失，如将“奥密克戎变种”误译为“Omick variation”、“豪登省”误译为“Houden province”、“医师组织报告说”误译为“doctors...that patients”，且丢失“例如身体疼痛和咳嗽等与流感类似的症状”中的流感类比信息。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语译法错误（Omicron、Gauteng、医师组织），语法结构混乱导致语义歧义，如“a group of more than 5,000 doctors...that patients”结构不完整，未能准确传达源文含义。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"地名和变种名称翻译错误，未能正确映射源语言文化背景中的专有名词，且目标语言表达不自然。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配新闻背景不足，专业术语错误，语法错误影响可读性，未能满足目标语言在新闻报道中的语境要求。\"}, \"overall_score\": 1.4}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00128368,
+ "api_key_env_var": "LLM_API_KEY"
+}

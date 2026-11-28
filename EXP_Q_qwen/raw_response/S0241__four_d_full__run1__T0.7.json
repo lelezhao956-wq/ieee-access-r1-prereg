@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0241",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3074616eceb052265b39e41282b740b88652150b155f1ffb4bccf0b9beb3c490"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "49461685052fc3ac316afd4c1e070470067fe7b167e2ecc3bae93cd7cfd89112",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:18:07.969+00:00",
+  "response_received_utc": "2026-11-27T22:18:18.258+00:00",
+  "first_request_sent_utc": "2026-11-27T22:18:07.969+00:00",
+  "latency_seconds": 10.289,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:18:07.969+00:00",
+    "received_utc": "2026-11-27T22:18:18.258+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.289,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rolled in postal tubes'被错译为'用邮筒滚动发送'，完全曲解物理动作（照片卷起后装入邮筒寄送）和工具名称（'postal tubes'是专用邮寄纸筒，非'邮筒'即信箱）；'sent rolled'的被动完成态及方式状语结构未被正确解析，导致语义荒谬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'postal tubes'误译为'邮筒'（应为'邮递纸筒'或'邮寄圆筒'），'rolled'错误理解为动词‘滚动发送’而非形容词性过去分词表状态‘卷起的’；语法上将状语'rolled in postal tubes'错当谓语核心，造成主谓逻辑崩溃；整体未传达原句的物流说明功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配中文电商语境下对国际物流的专业表达习惯，'邮筒'在中文中特指街头收信箱，与国际快递中使用的硬质圆筒形包装（常称'邮筒'属望文生义）存在文化认知冲突；缺乏对目标用户（国际买家）可能依赖的清晰包装说明的文化敏感性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配跨境电商场景所需的专业、准确、无歧义的物流说明语言风格；'滚动发送'违反中文技术文档/电商提示语的简洁性与客观性规范；未提供任何背景线索帮助读者理解该包装方式的目的（防折损），也未符合中文消费者对国际运输术语的理解惯习。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817888,
+   "id": "chatcmpl-f3b9b779-b76e-9248-ae3c-fb247d64cb5e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 405,
+    "prompt_tokens": 704,
+    "total_tokens": 1109
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rolled in postal tubes'被错译为'用邮筒滚动发送'，完全曲解物理动作（照片卷起后装入邮筒寄送）和工具名称（'postal tubes'是专用邮寄纸筒，非'邮筒'即信箱）；'sent rolled'的被动完成态及方式状语结构未被正确解析，导致语义荒谬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'postal tubes'误译为'邮筒'（应为'邮递纸筒'或'邮寄圆筒'），'rolled'错误理解为动词‘滚动发送’而非形容词性过去分词表状态‘卷起的’；语法上将状语'rolled in postal tubes'错当谓语核心，造成主谓逻辑崩溃；整体未传达原句的物流说明功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配中文电商语境下对国际物流的专业表达习惯，'邮筒'在中文中特指街头收信箱，与国际快递中使用的硬质圆筒形包装（常称'邮筒'属望文生义）存在文化认知冲突；缺乏对目标用户（国际买家）可能依赖的清晰包装说明的文化敏感性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配跨境电商场景所需的专业、准确、无歧义的物流说明语言风格；'滚动发送'违反中文技术文档/电商提示语的简洁性与客观性规范；未提供任何背景线索帮助读者理解该包装方式的目的（防折损），也未符合中文消费者对国际运输术语的理解惯习。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rolled in postal tubes'被错译为'用邮筒滚动发送'，完全曲解物理动作（照片卷起后装入邮筒寄送）和工具名称（'postal tubes'是专用邮寄纸筒，非'邮筒'即信箱）；'sent rolled'的被动完成态及方式状语结构未被正确解析，导致语义荒谬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'postal tubes'误译为'邮筒'（应为'邮递纸筒'或'邮寄圆筒'），'rolled'错误理解为动词‘滚动发送’而非形容词性过去分词表状态‘卷起的’；语法上将状语'rolled in postal tubes'错当谓语核心，造成主谓逻辑崩溃；整体未传达原句的物流说明功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配中文电商语境下对国际物流的专业表达习惯，'邮筒'在中文中特指街头收信箱，与国际快递中使用的硬质圆筒形包装（常称'邮筒'属望文生义）存在文化认知冲突；缺乏对目标用户（国际买家）可能依赖的清晰包装说明的文化敏感性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配跨境电商场景所需的专业、准确、无歧义的物流说明语言风格；'滚动发送'违反中文技术文档/电商提示语的简洁性与客观性规范；未提供任何背景线索帮助读者理解该包装方式的目的（防折损），也未符合中文消费者对国际运输术语的理解惯习。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013732,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

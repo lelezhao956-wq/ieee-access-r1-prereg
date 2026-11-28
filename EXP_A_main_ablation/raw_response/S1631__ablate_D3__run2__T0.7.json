@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1631",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "abbbdf29bbc447a2972bee84f337c6afb3bb26de65690f4c0ad365c62dc2208a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e49984f20d1601fa8cd4b398b2b3c54d11c64ceacea19d0e8cdcdddd8dd55ea7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:39.768+00:00",
+  "response_received_utc": "2026-11-27T22:20:42.120+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:39.768+00:00",
+  "latency_seconds": 2.352,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:39.768+00:00",
+    "received_utc": "2026-11-27T22:20:42.120+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.352,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c02af5ae-5855-47b9-8738-dc8c6219c124",
+   "object": "chat.completion",
+   "created": 1795818039,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处关键语义遗漏和误译，如“稳中求进工作总基调”误译为“general key of the work”，“六稳”“六保”未解释，“国泰民安”和“风清气正”的社会政治环境表述混乱，且结尾逻辑关系错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“建党精神”“新发展理念”“新发展格局”等翻译不准确或生硬，且句子结构松散，未能清晰传达源文的逻辑层次和因果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能恰当处理中文政治术语的文化内涵，如“六稳”“六保”缺乏解释，导致目标读者难以理解，且语言风格不符合英语政治文献的规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供必要的背景信息来解释中国特有政策术语，且部分表述不符合英语政治文本的专业语境要求，整体一致性较差。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 799,
+    "completion_tokens": 271,
+    "total_tokens": 1070,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 415
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处关键语义遗漏和误译，如“稳中求进工作总基调”误译为“general key of the work”，“六稳”“六保”未解释，“国泰民安”和“风清气正”的社会政治环境表述混乱，且结尾逻辑关系错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“建党精神”“新发展理念”“新发展格局”等翻译不准确或生硬，且句子结构松散，未能清晰传达源文的逻辑层次和因果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能恰当处理中文政治术语的文化内涵，如“六稳”“六保”缺乏解释，导致目标读者难以理解，且语言风格不符合英语政治文献的规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供必要的背景信息来解释中国特有政策术语，且部分表述不符合英语政治文本的专业语境要求，整体一致性较差。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处关键语义遗漏和误译，如“稳中求进工作总基调”误译为“general key of the work”，“六稳”“六保”未解释，“国泰民安”和“风清气正”的社会政治环境表述混乱，且结尾逻辑关系错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“建党精神”“新发展理念”“新发展格局”等翻译不准确或生硬，且句子结构松散，未能清晰传达源文的逻辑层次和因果关系。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未能恰当处理中文政治术语的文化内涵，如“六稳”“六保”缺乏解释，导致目标读者难以理解，且语言风格不符合英语政治文献的规范。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供必要的背景信息来解释中国特有政策术语，且部分表述不符合英语政治文本的专业语境要求，整体一致性较差。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00150668,
+ "api_key_env_var": "LLM_API_KEY"
+}

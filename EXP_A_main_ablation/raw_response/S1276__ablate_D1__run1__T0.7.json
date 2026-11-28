@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1276",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "449854d9ac3263ced12183cc98f8ae521dc8288aa4e3b589255643a6e504fbc6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "db1c0313572141a00b0dc86aac97e4b97b9f2642f054d565dc8db07198049dd4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:24.990+00:00",
+  "response_received_utc": "2026-11-27T22:35:26.819+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:24.990+00:00",
+  "latency_seconds": 1.829,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:24.990+00:00",
+    "received_utc": "2026-11-27T22:35:26.819+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.829,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "136d6aa0-48e2-4343-bf01-1424af29afe0",
+   "object": "chat.completion",
+   "created": 1795818925,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但'will be vaccinated for children'表达不当，且'Ministry of health'大小写不一致，影响语义精确性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'塞卫生部'译为'The Serbian Ministry of health'基本恰当但大小写有误，'辉瑞新冠疫苗'译为'Pfizer covid-19 vaccine'可接受；准确性上'为儿童接种'误译为被动结构导致语义偏差；结构上句子清楚但语法错误影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将'塞卫生部'明确为塞尔维亚，考虑了目标文化背景，表达基本符合英语规范，但'covid-19'大小写不规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配公共卫生新闻语境，术语基本准确，但语法错误和大小写问题降低了专业度。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 583,
+    "completion_tokens": 242,
+    "total_tokens": 825,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 199
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但'will be vaccinated for children'表达不当，且'Ministry of health'大小写不一致，影响语义精确性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'塞卫生部'译为'The Serbian Ministry of health'基本恰当但大小写有误，'辉瑞新冠疫苗'译为'Pfizer covid-19 vaccine'可接受；准确性上'为儿童接种'误译为被动结构导致语义偏差；结构上句子清楚但语法错误影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将'塞卫生部'明确为塞尔维亚，考虑了目标文化背景，表达基本符合英语规范，但'covid-19'大小写不规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配公共卫生新闻语境，术语基本准确，但语法错误和大小写问题降低了专业度。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文信息，但'will be vaccinated for children'表达不当，且'Ministry of health'大小写不一致，影响语义精确性。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'塞卫生部'译为'The Serbian Ministry of health'基本恰当但大小写有误，'辉瑞新冠疫苗'译为'Pfizer covid-19 vaccine'可接受；准确性上'为儿童接种'误译为被动结构导致语义偏差；结构上句子清楚但语法错误影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文将'塞卫生部'明确为塞尔维亚，考虑了目标文化背景，表达基本符合英语规范，但'covid-19'大小写不规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配公共卫生新闻语境，术语基本准确，但语法错误和大小写问题降低了专业度。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00117468,
+ "api_key_env_var": "LLM_API_KEY"
+}

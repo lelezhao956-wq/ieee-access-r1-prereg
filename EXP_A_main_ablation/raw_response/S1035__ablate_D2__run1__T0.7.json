@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1035",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bb53301e424c47449631d7576f5c0262f1cf34213ad2def749e8d2c8e288e39b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3e1c010518a5cccd1164e7c0704d1afd6739412eb1a4c5bf2e7e2fce9c5245a5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:53.401+00:00",
+  "response_received_utc": "2026-11-27T21:51:55.822+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:53.401+00:00",
+  "latency_seconds": 2.421,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:53.401+00:00",
+    "received_utc": "2026-11-27T21:51:55.822+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.421,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cdd25c98-20dd-4205-93f7-2025401fd386",
+   "object": "chat.completion",
+   "created": 1795816313,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文严重误译源文，将'与想像中的不一样'和'款式风格不合为理'错误合并为'style is unreasonable'，导致语义遗漏和逻辑混乱，未准确传达'不接受以款式风格不合为由退换和给中差评'的核心意思。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"JSON中未包含prompt_routing维度，且输出格式不符合要求，存在结构错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未恰当处理中文电商文化中'中差评'等特有表达，直译为'bad reviews'丢失了'中评'和'差评'的区分，且'与想像中的不一样'的顾客主观预期文化内涵未体现。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文虽涉及退货和评价语境，但表达生硬且逻辑不清，未能适配电商店铺声明的专业语境，'中差评'等术语处理不当，影响读者理解。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 281,
+    "total_tokens": 847,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文严重误译源文，将'与想像中的不一样'和'款式风格不合为理'错误合并为'style is unreasonable'，导致语义遗漏和逻辑混乱，未准确传达'不接受以款式风格不合为由退换和给中差评'的核心意思。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"JSON中未包含prompt_routing维度，且输出格式不符合要求，存在结构错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未恰当处理中文电商文化中'中差评'等特有表达，直译为'bad reviews'丢失了'中评'和'差评'的区分，且'与想像中的不一样'的顾客主观预期文化内涵未体现。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文虽涉及退货和评价语境，但表达生硬且逻辑不清，未能适配电商店铺声明的专业语境，'中差评'等术语处理不当，影响读者理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文严重误译源文，将'与想像中的不一样'和'款式风格不合为理'错误合并为'style is unreasonable'，导致语义遗漏和逻辑混乱，未准确传达'不接受以款式风格不合为由退换和给中差评'的核心意思。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"JSON中未包含prompt_routing维度，且输出格式不符合要求，存在结构错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未恰当处理中文电商文化中'中差评'等特有表达，直译为'bad reviews'丢失了'中评'和'差评'的区分，且'与想像中的不一样'的顾客主观预期文化内涵未体现。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文虽涉及退货和评价语境，但表达生硬且逻辑不清，未能适配电商店铺声明的专业语境，'中差评'等术语处理不当，影响读者理解。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00131368,
+ "api_key_env_var": "LLM_API_KEY"
+}

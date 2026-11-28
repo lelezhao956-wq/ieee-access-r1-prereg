@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S1951",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "380a68590942ff436c204f5fd9d3dbfad8927d198a7d840b382aaa953d9c8064"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "eb0f92b09c2af20e733aec47d7c9f6375e7bb68e712b79dd7afadd33efe89341",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:42:27.156+00:00",
+  "response_received_utc": "2026-11-27T22:42:29.130+00:00",
+  "first_request_sent_utc": "2026-11-27T22:42:27.156+00:00",
+  "latency_seconds": 1.974,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:42:27.156+00:00",
+    "received_utc": "2026-11-27T22:42:29.130+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.974,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cb174719-d496-4152-9bb8-c35cd232858b",
+   "object": "chat.completion",
+   "created": 1795819347,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心术语基本对应，但源文连续名词短语的修饰关系（如“CN1口用端子台”作为“刹车电阻”的定语）在译文中被平铺为独立名词，语义结构略有松散。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文按源文顺序逐项输出术语，路由清晰，但未通过标点或连接词明确各项之间的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"工业连接器与刹车电阻术语采用通用英文对应词，无文化专有项需转换，映射准确。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺少标点分隔和修饰关系标记，导致“CN1口用端子台刹车电阻”的完整语境（端子台用于刹车电阻）在英文中不易直接还原。\"},\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 226,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 650
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心术语基本对应，但源文连续名词短语的修饰关系（如“CN1口用端子台”作为“刹车电阻”的定语）在译文中被平铺为独立名词，语义结构略有松散。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文按源文顺序逐项输出术语，路由清晰，但未通过标点或连接词明确各项之间的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"工业连接器与刹车电阻术语采用通用英文对应词，无文化专有项需转换，映射准确。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺少标点分隔和修饰关系标记，导致“CN1口用端子台刹车电阻”的完整语境（端子台用于刹车电阻）在英文中不易直接还原。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心术语基本对应，但源文连续名词短语的修饰关系（如“CN1口用端子台”作为“刹车电阻”的定语）在译文中被平铺为独立名词，语义结构略有松散。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文按源文顺序逐项输出术语，路由清晰，但未通过标点或连接词明确各项之间的逻辑层次。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"工业连接器与刹车电阻术语采用通用英文对应词，无文化专有项需转换，映射准确。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺少标点分隔和修饰关系标记，导致“CN1口用端子台刹车电阻”的完整语境（端子台用于刹车电阻）在英文中不易直接还原。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001554,
+ "api_key_env_var": "LLM_API_KEY"
+}

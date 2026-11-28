@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0155",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e8ae157a5f7ce65558aa5cc45ade30cdea5e08123653caaf8c092d05730b70a1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "32eabacdf3168067341ad408c633ce0d0840740b1f948fee655be2d45f1bb12b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:36:19.307+00:00",
+  "response_received_utc": "2026-11-27T22:36:31.437+00:00",
+  "first_request_sent_utc": "2026-11-27T22:36:19.307+00:00",
+  "latency_seconds": 12.133,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:36:19.307+00:00",
+    "received_utc": "2026-11-27T22:36:31.437+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.133,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rental'被错译为'租金'（应为'租用车辆'），'repainting the rear of the car'被误译为'重新粉刷车尾'（实际指'车尾部'，即后车身，非字面‘车尾’；且'few days after I returned my rental'时间逻辑混乱，译文未体现‘我归还车辆几天后’才需补漆这一关键因果关系，也遗漏了'which supposedly required'中'据称/声称'的质疑语气和责任归属模糊性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'rental'（应译作'租用车辆'或'租车'）、'repainting the rear of the car'（指重喷车身后部，非'车尾'）、'supposedly'（未译出，削弱原文对索赔合理性的质疑）处理严重失当；语法结构导致歧义（'交还租金'违反中文搭配，造成语义断裂），整体信息流未能复现源文的讽刺性问责逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显性处理英语租车文化中常见的'事后追加损坏索赔'这一消费者争议场景，但'划痕''重喷漆'等表述符合中文汽车服务语境；'租金'误译暴露了对'car rental'行业术语的文化认知偏差，未按中文习惯采用'租车公司''租用车辆'等规范表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配汽车租赁专业语境：'租金'属财务概念，与车辆物理损伤无直接关联，正确术语应为'租用车辆'或'所租车辆'；'车尾'易被理解为行李箱盖或末端结构，而'rear of the car'在汽修语境中明确指'车身后部'（含后翼子板、后门、后备箱盖等整体区域），译文缺乏领域知识支撑，影响专业可信度。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818980,
+   "id": "chatcmpl-da57a344-457b-9219-a386-0b362cd52a90",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 488,
+    "prompt_tokens": 768,
+    "total_tokens": 1256
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rental'被错译为'租金'（应为'租用车辆'），'repainting the rear of the car'被误译为'重新粉刷车尾'（实际指'车尾部'，即后车身，非字面‘车尾’；且'few days after I returned my rental'时间逻辑混乱，译文未体现‘我归还车辆几天后’才需补漆这一关键因果关系，也遗漏了'which supposedly required'中'据称/声称'的质疑语气和责任归属模糊性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'rental'（应译作'租用车辆'或'租车'）、'repainting the rear of the car'（指重喷车身后部，非'车尾'）、'supposedly'（未译出，削弱原文对索赔合理性的质疑）处理严重失当；语法结构导致歧义（'交还租金'违反中文搭配，造成语义断裂），整体信息流未能复现源文的讽刺性问责逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显性处理英语租车文化中常见的'事后追加损坏索赔'这一消费者争议场景，但'划痕''重喷漆'等表述符合中文汽车服务语境；'租金'误译暴露了对'car rental'行业术语的文化认知偏差，未按中文习惯采用'租车公司''租用车辆'等规范表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配汽车租赁专业语境：'租金'属财务概念，与车辆物理损伤无直接关联，正确术语应为'租用车辆'或'所租车辆'；'车尾'易被理解为行李箱盖或末端结构，而'rear of the car'在汽修语境中明确指'车身后部'（含后翼子板、后门、后备箱盖等整体区域），译文缺乏领域知识支撑，影响专业可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'rental'被错译为'租金'（应为'租用车辆'），'repainting the rear of the car'被误译为'重新粉刷车尾'（实际指'车尾部'，即后车身，非字面‘车尾’；且'few days after I returned my rental'时间逻辑混乱，译文未体现‘我归还车辆几天后’才需补漆这一关键因果关系，也遗漏了'which supposedly required'中'据称/声称'的质疑语气和责任归属模糊性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'rental'（应译作'租用车辆'或'租车'）、'repainting the rear of the car'（指重喷车身后部，非'车尾'）、'supposedly'（未译出，削弱原文对索赔合理性的质疑）处理严重失当；语法结构导致歧义（'交还租金'违反中文搭配，造成语义断裂），整体信息流未能复现源文的讽刺性问责逻辑。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未显性处理英语租车文化中常见的'事后追加损坏索赔'这一消费者争议场景，但'划痕''重喷漆'等表述符合中文汽车服务语境；'租金'误译暴露了对'car rental'行业术语的文化认知偏差，未按中文习惯采用'租车公司''租用车辆'等规范表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配汽车租赁专业语境：'租金'属财务概念，与车辆物理损伤无直接关联，正确术语应为'租用车辆'或'所租车辆'；'车尾'易被理解为行李箱盖或末端结构，而'rear of the car'在汽修语境中明确指'车身后部'（含后翼子板、后门、后备箱盖等整体区域），译文缺乏领域知识支撑，影响专业可信度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015904,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

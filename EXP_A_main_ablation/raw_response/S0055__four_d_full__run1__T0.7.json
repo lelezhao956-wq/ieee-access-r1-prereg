@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0055",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dc94bf5ee2316619b1ac27375e0505163dbfb2dceb09365c7af19532a24b0dad"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "94f56902942a72718619f242dd41a7652cdcc3468f28ac0b6dea8fd40a5356ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:04.730+00:00",
+  "response_received_utc": "2026-11-27T21:52:06.478+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:04.730+00:00",
+  "latency_seconds": 1.748,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:04.730+00:00",
+    "received_utc": "2026-11-27T21:52:06.478+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.748,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4e8e93b7-ebca-43cf-86d7-8a8a6d3b9108",
+   "object": "chat.completion",
+   "created": 1795816324,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文拼写错误'restaurand'应指餐厅，译文音译为'Restaurand'造成指代不清；'rider'译为'骑手'在配送语境中正确；'response'应为'respond'，译文'回应'基本达意；整体语义部分丢失，但核心信息可辨。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'restaurand'未正确还原为'餐厅'，属误译；'rider'译为'骑手'恰当；语法结构基本通顺，但'Restaurand'作为未翻译词造成理解障碍，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'骑手'在中文外卖文化中对应'delivery rider'，译法合理；但'restaurand'未做文化适配，保留原拼写不符合中文表达规范，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"任务背景为配送/餐饮场景，'骑手'适配领域，但'restaurand'未译为'餐厅'导致专业术语缺失，译文在目标语境中不够清晰一致。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 296,
+    "total_tokens": 947,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 139
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文拼写错误'restaurand'应指餐厅，译文音译为'Restaurand'造成指代不清；'rider'译为'骑手'在配送语境中正确；'response'应为'respond'，译文'回应'基本达意；整体语义部分丢失，但核心信息可辨。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'restaurand'未正确还原为'餐厅'，属误译；'rider'译为'骑手'恰当；语法结构基本通顺，但'Restaurand'作为未翻译词造成理解障碍，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'骑手'在中文外卖文化中对应'delivery rider'，译法合理；但'restaurand'未做文化适配，保留原拼写不符合中文表达规范，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"任务背景为配送/餐饮场景，'骑手'适配领域，但'restaurand'未译为'餐厅'导致专业术语缺失，译文在目标语境中不够清晰一致。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文拼写错误'restaurand'应指餐厅，译文音译为'Restaurand'造成指代不清；'rider'译为'骑手'在配送语境中正确；'response'应为'respond'，译文'回应'基本达意；整体语义部分丢失，但核心信息可辨。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'restaurand'未正确还原为'餐厅'，属误译；'rider'译为'骑手'恰当；语法结构基本通顺，但'Restaurand'作为未翻译词造成理解障碍，准确性不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'骑手'在中文外卖文化中对应'delivery rider'，译法合理；但'restaurand'未做文化适配，保留原拼写不符合中文表达规范，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"任务背景为配送/餐饮场景，'骑手'适配领域，但'restaurand'未译为'餐厅'导致专业术语缺失，译文在目标语境中不够清晰一致。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00133324,
+ "api_key_env_var": "LLM_API_KEY"
+}

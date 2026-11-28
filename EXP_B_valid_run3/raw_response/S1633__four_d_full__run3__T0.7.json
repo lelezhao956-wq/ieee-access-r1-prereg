@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "B",
+ "provider": "deepseek",
+ "item_id": "S1633",
+ "condition": "four_d_full",
+ "run": 3,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a0ea42c3a700a3e1c8af32680c201bb84f5cb4f887080ef531824adf83624ed1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "95ccf5774f6ec4d17d7f657f085cd39e15c98ddfe44b682579e0463bf76a2143",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:54.406+00:00",
+  "response_received_utc": "2026-11-27T22:29:57.073+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:54.406+00:00",
+  "latency_seconds": 2.667,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:54.406+00:00",
+    "received_utc": "2026-11-27T22:29:57.073+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.667,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0a69e215-3765-4023-af52-55ec372fd97d",
+   "object": "chat.completion",
+   "created": 1795818594,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在时态错误（'will be held' 应为过去时）、'创新茶科技' 误译为 'innovative tea technology'（应为动词短语），以及 'black tea' 可能引起歧义（红茶在英语中通常为 'black tea'，但 'Xinhua black tea' 可能被误解为黑茶），但主要信息基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 '湖南茶业博览会' 译为 'Hunan Tea Expo' 尚可，但 '新化红茶' 译为 'Xinhua black tea' 不够精确（应为 'Xinhua black tea' 或 'Xinhua Hongcha'），且 '创新茶科技' 的动词结构处理不当，导致语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本保留了文化元素，但 'black tea' 在目标文化中可能被理解为黑茶而非红茶，缺乏必要的文化调整或注释，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配新闻报道的语体，但时态错误和术语处理不当影响了专业性和语境一致性，背景信息基本足够但细节处理欠佳。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 755,
+    "completion_tokens": 311,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 243
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在时态错误（'will be held' 应为过去时）、'创新茶科技' 误译为 'innovative tea technology'（应为动词短语），以及 'black tea' 可能引起歧义（红茶在英语中通常为 'black tea'，但 'Xinhua black tea' 可能被误解为黑茶），但主要信息基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 '湖南茶业博览会' 译为 'Hunan Tea Expo' 尚可，但 '新化红茶' 译为 'Xinhua black tea' 不够精确（应为 'Xinhua black tea' 或 'Xinhua Hongcha'），且 '创新茶科技' 的动词结构处理不当，导致语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本保留了文化元素，但 'black tea' 在目标文化中可能被理解为黑茶而非红茶，缺乏必要的文化调整或注释，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配新闻报道的语体，但时态错误和术语处理不当影响了专业性和语境一致性，背景信息基本足够但细节处理欠佳。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在时态错误（'will be held' 应为过去时）、'创新茶科技' 误译为 'innovative tea technology'（应为动词短语），以及 'black tea' 可能引起歧义（红茶在英语中通常为 'black tea'，但 'Xinhua black tea' 可能被误解为黑茶），但主要信息基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 '湖南茶业博览会' 译为 'Hunan Tea Expo' 尚可，但 '新化红茶' 译为 'Xinhua black tea' 不够精确（应为 'Xinhua black tea' 或 'Xinhua Hongcha'），且 '创新茶科技' 的动词结构处理不当，导致语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本保留了文化元素，但 'black tea' 在目标文化中可能被理解为黑茶而非红茶，缺乏必要的文化调整或注释，跨文化适应一般。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配新闻报道的语体，但时态错误和术语处理不当影响了专业性和语境一致性，背景信息基本足够但细节处理欠佳。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149724,
+ "api_key_env_var": "LLM_API_KEY"
+}

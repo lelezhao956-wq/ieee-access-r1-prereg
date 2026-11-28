@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1381",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6f6a4c7c082ccc1c70cacd60048c23f864409db9b622db32a1b969bcc5fe1f7b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "376697b37ec2f4cff7d8ab018887f2893f73348746c0d27fa8b787066cd2e78a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:23:54.542+00:00",
+  "response_received_utc": "2026-11-27T22:24:03.952+00:00",
+  "first_request_sent_utc": "2026-11-27T22:23:54.542+00:00",
+  "latency_seconds": 9.409,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:23:54.542+00:00",
+    "received_utc": "2026-11-27T22:24:03.952+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.409,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义失真：'fruit fishing'是‘水果捞’的字面直译，完全错误；'real material is sufficient'生硬僵硬且不符合英语表达习惯；'southern taste of the soft flour'曲解了‘松软面粉的南方口感’，将质地与地域风味错误捆绑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别并响应源文的评价性语境（怀旧、味觉体验、首次尝试的惊喜），反而引入不合逻辑的表述（如'fruit fishing'），导致核心意图传递失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理中文餐饮文化专有概念：'水果捞'是广式冷饮甜品，应译为'fruit parfait'或'fresh fruit mix'；'叉烧包'译作'barbecued buns'虽可懂但丧失'char siu bao'这一通用文化负载词；'南方口感'被误译为地理风味而非质地+地域饮食风格的综合文化感知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实消费语境：'I haven't been to Richang for a long time'忽略‘日昌’作为连锁品牌名应保留拼音‘Richang’但需加注（如Richang Restaurant）；全句缺乏口语化语气和情感节奏，无法还原原文轻松欣喜的食客口吻。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818235,
+   "id": "chatcmpl-c0a8c517-3b24-9dd9-987a-a99297afe736",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 737,
+    "total_tokens": 1100
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义失真：'fruit fishing'是‘水果捞’的字面直译，完全错误；'real material is sufficient'生硬僵硬且不符合英语表达习惯；'southern taste of the soft flour'曲解了‘松软面粉的南方口感’，将质地与地域风味错误捆绑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别并响应源文的评价性语境（怀旧、味觉体验、首次尝试的惊喜），反而引入不合逻辑的表述（如'fruit fishing'），导致核心意图传递失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理中文餐饮文化专有概念：'水果捞'是广式冷饮甜品，应译为'fruit parfait'或'fresh fruit mix'；'叉烧包'译作'barbecued buns'虽可懂但丧失'char siu bao'这一通用文化负载词；'南方口感'被误译为地理风味而非质地+地域饮食风格的综合文化感知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实消费语境：'I haven't been to Richang for a long time'忽略‘日昌’作为连锁品牌名应保留拼音‘Richang’但需加注（如Richang Restaurant）；全句缺乏口语化语气和情感节奏，无法还原原文轻松欣喜的食客口吻。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义失真：'fruit fishing'是‘水果捞’的字面直译，完全错误；'real material is sufficient'生硬僵硬且不符合英语表达习惯；'southern taste of the soft flour'曲解了‘松软面粉的南方口感’，将质地与地域风味错误捆绑。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确识别并响应源文的评价性语境（怀旧、味觉体验、首次尝试的惊喜），反而引入不合逻辑的表述（如'fruit fishing'），导致核心意图传递失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理中文餐饮文化专有概念：'水果捞'是广式冷饮甜品，应译为'fruit parfait'或'fresh fruit mix'；'叉烧包'译作'barbecued buns'虽可懂但丧失'char siu bao'这一通用文化负载词；'南方口感'被误译为地理风味而非质地+地域饮食风格的综合文化感知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实消费语境：'I haven't been to Richang for a long time'忽略‘日昌’作为连锁品牌名应保留拼音‘Richang’但需加注（如Richang Restaurant）；全句缺乏口语化语气和情感节奏，无法还原原文轻松欣喜的食客口吻。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013156,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

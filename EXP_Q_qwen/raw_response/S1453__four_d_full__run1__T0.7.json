@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1453",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "09ebc3e99adbb823abfc2f6f996d11ee7e4b572aacdd9b2463ca411e66115caf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "4696227147f79191dc808b1cd471fe51b32e1433b683fd0714cb00fd861836fd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:29:01.166+00:00",
+  "response_received_utc": "2026-11-27T22:29:11.275+00:00",
+  "first_request_sent_utc": "2026-11-27T22:29:01.166+00:00",
+  "latency_seconds": 10.109,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:29:01.166+00:00",
+    "received_utc": "2026-11-27T22:29:11.275+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.109,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语法错误（'judgment and punishment to the suspect' 应为 'of the suspect' 或 'of the accused'），且'is secondary'未准确传达'其次才是……'的递进语序与话语权重，弱化了'审判与惩罚'在逻辑序列中的次位性；'suspect'在司法语境中常指未定罪者，而源文'嫌疑人'在此处语境中已隐含被追诉事实，宜用'accused'或'defendant'更妥\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'嫌疑人'译为'suspect'虽常见但欠精准；'其次才是'被简化为'is secondary'，丢失了汉语中'其次……才……'所承载的程序正当性与价值排序隐含义；语法结构基本清晰，但主谓一致处理正确却语义层级模糊\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语法律语境中'suspect'严格区别于'accused'或'defendant'，直译未适配目标文化对程序阶段的敏感区分，易引发'有罪推定'误解；未按普通法系惯例调整术语以契合读者认知框架，属文化映射不足\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配司法专业语境：'judgment'在英美法中多指法院裁决（judgment），而此处'审判'对应'trial'；'punishment'前置缺乏'after conviction'等限定，违背刑事程序常识；整体未满足法律文本所需的术语精确性与逻辑严谨性要求\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818542,
+   "id": "chatcmpl-796a3a9f-f1ba-91ba-8066-346c91d10b25",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 695,
+    "total_tokens": 1094
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语法错误（'judgment and punishment to the suspect' 应为 'of the suspect' 或 'of the accused'），且'is secondary'未准确传达'其次才是……'的递进语序与话语权重，弱化了'审判与惩罚'在逻辑序列中的次位性；'suspect'在司法语境中常指未定罪者，而源文'嫌疑人'在此处语境中已隐含被追诉事实，宜用'accused'或'defendant'更妥\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'嫌疑人'译为'suspect'虽常见但欠精准；'其次才是'被简化为'is secondary'，丢失了汉语中'其次……才……'所承载的程序正当性与价值排序隐含义；语法结构基本清晰，但主谓一致处理正确却语义层级模糊\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语法律语境中'suspect'严格区别于'accused'或'defendant'，直译未适配目标文化对程序阶段的敏感区分，易引发'有罪推定'误解；未按普通法系惯例调整术语以契合读者认知框架，属文化映射不足\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配司法专业语境：'judgment'在英美法中多指法院裁决（judgment），而此处'审判'对应'trial'；'punishment'前置缺乏'after conviction'等限定，违背刑事程序常识；整体未满足法律文本所需的术语精确性与逻辑严谨性要求\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语法错误（'judgment and punishment to the suspect' 应为 'of the suspect' 或 'of the accused'），且'is secondary'未准确传达'其次才是……'的递进语序与话语权重，弱化了'审判与惩罚'在逻辑序列中的次位性；'suspect'在司法语境中常指未定罪者，而源文'嫌疑人'在此处语境中已隐含被追诉事实，宜用'accused'或'defendant'更妥\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'嫌疑人'译为'suspect'虽常见但欠精准；'其次才是'被简化为'is secondary'，丢失了汉语中'其次……才……'所承载的程序正当性与价值排序隐含义；语法结构基本清晰，但主谓一致处理正确却语义层级模糊\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语法律语境中'suspect'严格区别于'accused'或'defendant'，直译未适配目标文化对程序阶段的敏感区分，易引发'有罪推定'误解；未按普通法系惯例调整术语以契合读者认知框架，属文化映射不足\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配司法专业语境：'judgment'在英美法中多指法院裁决（judgment），而此处'审判'对应'trial'；'punishment'前置缺乏'after conviction'等限定，违背刑事程序常识；整体未满足法律文本所需的术语精确性与逻辑严谨性要求\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001354,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

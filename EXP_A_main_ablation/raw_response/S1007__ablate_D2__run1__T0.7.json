@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1007",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e17bcb6f1b1d94e560fdacd072be97ba87b9a990a91ed15e02172ca6e7482f6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "adc15655d82d43b0247174e38ee466a661465b152595c5d259a93d9c45b1ba7c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:43.547+00:00",
+  "response_received_utc": "2026-11-27T23:03:45.705+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:43.547+00:00",
+  "latency_seconds": 2.158,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:43.547+00:00",
+    "received_utc": "2026-11-27T23:03:45.705+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.158,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d7c26b2e-ad92-4e3b-b60e-95fd6407d80a",
+   "object": "chat.completion",
+   "created": 1795820623,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'Omick variation' 应为 'Omicron variant'，'Houden province' 应为 'Gauteng province'，'a group of more than 5,000 doctors... that patients' 语法结构混乱，丢失了 'reported' 和 'similar to flu' 等信息，且 'physical pain' 不如 'body aches' 准确。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在提示中定义，无法评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"专有名词音译错误（Omicron 误为 Omick，Gauteng 误为 Houden），未考虑目标文化对南非省份和变种名称的认知，跨文化适应差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确传达医学语境中的关键信息（如症状与流感类似），专业术语处理不当，且语法错误影响信息清晰度。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 620,
+    "completion_tokens": 256,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 492
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'Omick variation' 应为 'Omicron variant'，'Houden province' 应为 'Gauteng province'，'a group of more than 5,000 doctors... that patients' 语法结构混乱，丢失了 'reported' 和 'similar to flu' 等信息，且 'physical pain' 不如 'body aches' 准确。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在提示中定义，无法评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"专有名词音译错误（Omicron 误为 Omick，Gauteng 误为 Houden），未考虑目标文化对南非省份和变种名称的认知，跨文化适应差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确传达医学语境中的关键信息（如症状与流感类似），专业术语处理不当，且语法错误影响信息清晰度。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'Omick variation' 应为 'Omicron variant'，'Houden province' 应为 'Gauteng province'，'a group of more than 5,000 doctors... that patients' 语法结构混乱，丢失了 'reported' 和 'similar to flu' 等信息，且 'physical pain' 不如 'body aches' 准确。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"该维度未在提示中定义，无法评估。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"专有名词音译错误（Omicron 误为 Omick，Gauteng 误为 Houden），未考虑目标文化对南非省份和变种名称的认知，跨文化适应差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未准确传达医学语境中的关键信息（如症状与流感类似），专业术语处理不当，且语法错误影响信息清晰度。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151856,
+ "api_key_env_var": "LLM_API_KEY"
+}

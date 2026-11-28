@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1393",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "196fa54c0f60f92ea953019d718ebe722dd1fe68991fb63ad0056700ec2ae88b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a160a7a4fb37d0ddbc5ed76410fa8381b52ffd95dc88381006107cc18960e78e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:43:22.024+00:00",
+  "response_received_utc": "2026-11-27T21:43:23.923+00:00",
+  "first_request_sent_utc": "2026-11-27T21:43:22.024+00:00",
+  "latency_seconds": 1.899,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:43:22.024+00:00",
+    "received_utc": "2026-11-27T21:43:23.923+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.899,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d92381ef-0bc8-48b3-8ab6-7a3d9151ee17",
+   "object": "chat.completion",
+   "created": 1795815802,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：将“呈‘个’字型”错误译为“in the shape of 'a'”，严重扭曲原意；同时遗漏“网传”中“传”的传播含义，仅用“posted”未能完整传达非正式传播的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“个”字型误译，未按步骤识别文化特定字形描述；语法结构基本正确，但语义准确性严重受损，反馈未有效按错误类型区分。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未处理“个”字型这一中文特有字形文化要素，误译为“a”形，导致目标读者完全误解女孩站姿；未提供必要背景信息帮助理解源文细节。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化对汉字字形描述的认知需求，误译导致语境不一致；虽银行账号等信息直译可理解，但整体未满足准确传达社会现象报道的语境要求。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 289,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 394
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：将“呈‘个’字型”错误译为“in the shape of 'a'”，严重扭曲原意；同时遗漏“网传”中“传”的传播含义，仅用“posted”未能完整传达非正式传播的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“个”字型误译，未按步骤识别文化特定字形描述；语法结构基本正确，但语义准确性严重受损，反馈未有效按错误类型区分。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未处理“个”字型这一中文特有字形文化要素，误译为“a”形，导致目标读者完全误解女孩站姿；未提供必要背景信息帮助理解源文细节。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化对汉字字形描述的认知需求，误译导致语境不一致；虽银行账号等信息直译可理解，但整体未满足准确传达社会现象报道的语境要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键误译：将“呈‘个’字型”错误译为“in the shape of 'a'”，严重扭曲原意；同时遗漏“网传”中“传”的传播含义，仅用“posted”未能完整传达非正式传播的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语“个”字型误译，未按步骤识别文化特定字形描述；语法结构基本正确，但语义准确性严重受损，反馈未有效按错误类型区分。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未处理“个”字型这一中文特有字形文化要素，误译为“a”形，导致目标读者完全误解女孩站姿；未提供必要背景信息帮助理解源文细节。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标文化对汉字字形描述的认知需求，误译导致语境不一致；虽银行账号等信息直译可理解，但整体未满足准确传达社会现象报道的语境要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00155512,
+ "api_key_env_var": "LLM_API_KEY"
+}

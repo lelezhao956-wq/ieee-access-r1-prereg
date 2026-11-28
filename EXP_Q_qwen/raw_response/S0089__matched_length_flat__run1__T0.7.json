@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0089",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e033c7c038f248cb830b15c1862118f29b937372c4e69f33cfa69dfa4817c32d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5721f26bac393809a30aa710c07e66b366dbf427ac155bbc6b4932cb9971587e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:47.002+00:00",
+  "response_received_utc": "2026-11-27T22:11:54.060+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:47.002+00:00",
+  "latency_seconds": 7.058,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:47.002+00:00",
+    "received_utc": "2026-11-27T22:11:54.060+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.058,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但'pick it up'直译为'捡起它'在物流/外卖语境中存在语义偏差，应译为'取货'或'接单'更符合实际场景。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，无添加、删减或重组，句式对应清晰，主谓宾关系完整保留。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'pick it up'在中文外卖场景中习惯说'取餐'或'取货'而非字面'捡起它'，后者带有物理拾取小物件的歧义，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能识别出这是订单履约场景，但未将'pick it up'锚定到本地化服务语境（如骑手取餐），导致动作动词选择失准。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817508,
+   "id": "chatcmpl-fdadf438-8b01-9109-9894-df6e093ba1be",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 689,
+    "total_tokens": 946
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但'pick it up'直译为'捡起它'在物流/外卖语境中存在语义偏差，应译为'取货'或'接单'更符合实际场景。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，无添加、删减或重组，句式对应清晰，主谓宾关系完整保留。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'pick it up'在中文外卖场景中习惯说'取餐'或'取货'而非字面'捡起它'，后者带有物理拾取小物件的歧义，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能识别出这是订单履约场景，但未将'pick it up'锚定到本地化服务语境（如骑手取餐），导致动作动词选择失准。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文语义，但'pick it up'直译为'捡起它'在物流/外卖语境中存在语义偏差，应译为'取货'或'接单'更符合实际场景。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和逻辑顺序，无添加、删减或重组，句式对应清晰，主谓宾关系完整保留。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'pick it up'在中文外卖场景中习惯说'取餐'或'取货'而非字面'捡起它'，后者带有物理拾取小物件的歧义，文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能识别出这是订单履约场景，但未将'pick it up'锚定到本地化服务语境（如骑手取餐），导致动作动词选择失准。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010652,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

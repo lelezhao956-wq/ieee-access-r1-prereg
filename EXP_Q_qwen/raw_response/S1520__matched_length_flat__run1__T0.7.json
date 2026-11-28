@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1520",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "43383b0fb8a0ddbc034ac0faaa7c159e2e471bb5ce4c4fa35c23a170c8d1a1b2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e5f914bff5b08e83b559c857f48a7342776911fb691c9297917887659e722ef9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:58:19.561+00:00",
+  "response_received_utc": "2026-11-27T21:58:30.029+00:00",
+  "first_request_sent_utc": "2026-11-27T21:58:19.561+00:00",
+  "latency_seconds": 10.468,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:58:19.561+00:00",
+    "received_utc": "2026-11-27T21:58:30.029+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.468,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义：'外观材质'被误译为'The appearance of the material'（应为'Exterior material'或'Build quality'），'大气'被直译为'the appearance of the atmosphere'（完全失义），'可以的'被误译为'can be clear'（语法错误且逻辑混乱），'越重的东西感觉越好'被字面直译为'the heavier things feel better'，未传达中文中'厚重感=高级感'的文化隐喻，整体信息扭曲严重。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的信息结构和功能导向：源文是产品参数式评价（外观/显示/轻薄三维度），译文却混用名词短语与不完整从句，标点缺失、大小写随意，'Display effect'等标题未统一格式，无法对应原始评价框架，提示意图完全断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文消费语境中'大气''有质感''越重越好'所承载的品质认知文化逻辑，将'厚重感=高级感'这一本土化价值判断直译为字面物理重量比较，导致英语读者误解为产品设计缺陷，文化内涵彻底丢失且产生负面歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电子产品评测语境：'屏幕分辨率可以的'在中文口语中表示'够用/尚可'，但译成'the screen resolution can be clear'既不符合技术表达惯例（应为'resolution is adequate/crisp'），也违背屏幕清晰度与分辨率的因果关系常识，上下文锚定全面失效。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816700,
+   "id": "chatcmpl-3b28f1b5-24d5-9ca7-8d9a-5981f4d7f25d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 414,
+    "prompt_tokens": 719,
+    "total_tokens": 1133
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义：'外观材质'被误译为'The appearance of the material'（应为'Exterior material'或'Build quality'），'大气'被直译为'the appearance of the atmosphere'（完全失义），'可以的'被误译为'can be clear'（语法错误且逻辑混乱），'越重的东西感觉越好'被字面直译为'the heavier things feel better'，未传达中文中'厚重感=高级感'的文化隐喻，整体信息扭曲严重。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的信息结构和功能导向：源文是产品参数式评价（外观/显示/轻薄三维度），译文却混用名词短语与不完整从句，标点缺失、大小写随意，'Display effect'等标题未统一格式，无法对应原始评价框架，提示意图完全断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文消费语境中'大气''有质感''越重越好'所承载的品质认知文化逻辑，将'厚重感=高级感'这一本土化价值判断直译为字面物理重量比较，导致英语读者误解为产品设计缺陷，文化内涵彻底丢失且产生负面歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电子产品评测语境：'屏幕分辨率可以的'在中文口语中表示'够用/尚可'，但译成'the screen resolution can be clear'既不符合技术表达惯例（应为'resolution is adequate/crisp'），也违背屏幕清晰度与分辨率的因果关系常识，上下文锚定全面失效。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义：'外观材质'被误译为'The appearance of the material'（应为'Exterior material'或'Build quality'），'大气'被直译为'the appearance of the atmosphere'（完全失义），'可以的'被误译为'can be clear'（语法错误且逻辑混乱），'越重的东西感觉越好'被字面直译为'the heavier things feel better'，未传达中文中'厚重感=高级感'的文化隐喻，整体信息扭曲严重。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文的信息结构和功能导向：源文是产品参数式评价（外观/显示/轻薄三维度），译文却混用名词短语与不完整从句，标点缺失、大小写随意，'Display effect'等标题未统一格式，无法对应原始评价框架，提示意图完全断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文消费语境中'大气''有质感''越重越好'所承载的品质认知文化逻辑，将'厚重感=高级感'这一本土化价值判断直译为字面物理重量比较，导致英语读者误解为产品设计缺陷，文化内涵彻底丢失且产生负面歧义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离电子产品评测语境：'屏幕分辨率可以的'在中文口语中表示'够用/尚可'，但译成'the screen resolution can be clear'既不符合技术表达惯例（应为'resolution is adequate/crisp'），也违背屏幕清晰度与分辨率的因果关系常识，上下文锚定全面失效。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014032,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

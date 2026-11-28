@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1527",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "01ef925d23a7567100e6919e14b77b0c0c266cc7ef5be8232abc94520899f724"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0f1ad01eb90c095fd14d3489f2aefa22db68088c42841eb5cba7287d08639ffd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:16:47.405+00:00",
+  "response_received_utc": "2026-11-27T22:16:48.871+00:00",
+  "first_request_sent_utc": "2026-11-27T22:16:47.405+00:00",
+  "latency_seconds": 1.466,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:16:47.405+00:00",
+    "received_utc": "2026-11-27T22:16:48.871+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.466,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "673d95e9-259c-4c9a-8d28-023bbbf09fb9",
+   "object": "chat.completion",
+   "created": 1795817807,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的信息，但将'安全卫生问题'译为'safety and health issues'不够准确，'health'在此语境下不如'hygiene'贴切，且'will be'时态选择可能造成语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'安全卫生'的译法不够恰当，'health'未能准确对应'卫生'，且'will be'时态可能误导为将来必然发生，而非可能性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标语言的一般表达习惯，'safety and health issues'在英语中可理解，但未完全体现中文'卫生'的特定含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文未充分适配食品安全领域的专业术语要求，'health issues'在食品语境下不如'hygiene issues'专业，可能影响读者理解。\"\n  },\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 266,
+    "total_tokens": 806,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 412
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的信息，但将'安全卫生问题'译为'safety and health issues'不够准确，'health'在此语境下不如'hygiene'贴切，且'will be'时态选择可能造成语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'安全卫生'的译法不够恰当，'health'未能准确对应'卫生'，且'will be'时态可能误导为将来必然发生，而非可能性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标语言的一般表达习惯，'safety and health issues'在英语中可理解，但未完全体现中文'卫生'的特定含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文未充分适配食品安全领域的专业术语要求，'health issues'在食品语境下不如'hygiene issues'专业，可能影响读者理解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的信息，但将'安全卫生问题'译为'safety and health issues'不够准确，'health'在此语境下不如'hygiene'贴切，且'will be'时态选择可能造成语义偏差。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'安全卫生'的译法不够恰当，'health'未能准确对应'卫生'，且'will be'时态可能误导为将来必然发生，而非可能性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标语言的一般表达习惯，'safety and health issues'在英语中可理解，但未完全体现中文'卫生'的特定含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文未充分适配食品安全领域的专业术语要求，'health issues'在食品语境下不如'hygiene issues'专业，可能影响读者理解。\"\n  },\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00147856,
+ "api_key_env_var": "LLM_API_KEY"
+}

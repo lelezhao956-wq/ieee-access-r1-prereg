@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0074",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b5568dd2a091209f18d5023a671c6831660064d7ed0402ad4347828eab462d38"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d52459e99d745e16ce8c5dc36b28d353fb0d32a936232432bba604384da90e7a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:14.533+00:00",
+  "response_received_utc": "2026-11-27T22:01:25.157+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:14.533+00:00",
+  "latency_seconds": 10.624,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:14.533+00:00",
+    "received_utc": "2026-11-27T22:01:25.157+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.624,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'public memorial'被错译为‘公共纪念碑’（应为‘公开追思会/悼念活动’），且‘buried in a private ceremony’语法误译为‘被埋葬在…仪式上’（正确应为‘以私人仪式下葬’），动词介词搭配错误导致语义扭曲，隐含的丧葬文化惯例（仪式与安葬行为的区分）完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘private ceremony’和‘public memorial’译法失当；语法层面将介词结构‘in a private ceremony’直译为地点状语，违背中文表达习惯；准确性严重不足，段落结构虽保留原句顺序但语义链条断裂；分阶段评估均显示基础语言处理失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘memorial’在美式英语丧葬语境中特指活人参与的悼念仪式（非实体纪念碑），中文‘纪念碑’强烈暗示建筑性纪念物，造成重大文化误读；未适配中文殡葬文化中‘追思会’‘告别仪式’等规范表达，缺乏对目标文化中仪式与安葬行为分离惯例的认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻报道语境所需的准确、庄重与文化得体性；‘纪念碑’一词违背中文媒体对逝者报道的常规措辞规范，也未考虑读者对西方丧葬习俗的认知差异，导致专业可信度崩塌。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816875,
+   "id": "chatcmpl-ecb46779-165e-99fb-871f-8177ca304f58",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 383,
+    "prompt_tokens": 728,
+    "total_tokens": 1111
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'public memorial'被错译为‘公共纪念碑’（应为‘公开追思会/悼念活动’），且‘buried in a private ceremony’语法误译为‘被埋葬在…仪式上’（正确应为‘以私人仪式下葬’），动词介词搭配错误导致语义扭曲，隐含的丧葬文化惯例（仪式与安葬行为的区分）完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘private ceremony’和‘public memorial’译法失当；语法层面将介词结构‘in a private ceremony’直译为地点状语，违背中文表达习惯；准确性严重不足，段落结构虽保留原句顺序但语义链条断裂；分阶段评估均显示基础语言处理失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘memorial’在美式英语丧葬语境中特指活人参与的悼念仪式（非实体纪念碑），中文‘纪念碑’强烈暗示建筑性纪念物，造成重大文化误读；未适配中文殡葬文化中‘追思会’‘告别仪式’等规范表达，缺乏对目标文化中仪式与安葬行为分离惯例的认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻报道语境所需的准确、庄重与文化得体性；‘纪念碑’一词违背中文媒体对逝者报道的常规措辞规范，也未考虑读者对西方丧葬习俗的认知差异，导致专业可信度崩塌。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'public memorial'被错译为‘公共纪念碑’（应为‘公开追思会/悼念活动’），且‘buried in a private ceremony’语法误译为‘被埋葬在…仪式上’（正确应为‘以私人仪式下葬’），动词介词搭配错误导致语义扭曲，隐含的丧葬文化惯例（仪式与安葬行为的区分）完全丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘private ceremony’和‘public memorial’译法失当；语法层面将介词结构‘in a private ceremony’直译为地点状语，违背中文表达习惯；准确性严重不足，段落结构虽保留原句顺序但语义链条断裂；分阶段评估均显示基础语言处理失败。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未识别‘memorial’在美式英语丧葬语境中特指活人参与的悼念仪式（非实体纪念碑），中文‘纪念碑’强烈暗示建筑性纪念物，造成重大文化误读；未适配中文殡葬文化中‘追思会’‘告别仪式’等规范表达，缺乏对目标文化中仪式与安葬行为分离惯例的认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配新闻报道语境所需的准确、庄重与文化得体性；‘纪念碑’一词违背中文媒体对逝者报道的常规措辞规范，也未考虑读者对西方丧葬习俗的认知差异，导致专业可信度崩塌。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013484,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

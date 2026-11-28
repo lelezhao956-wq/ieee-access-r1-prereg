@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1113",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8096f601bd7110a5062d33ebefef62ecb15290f097d29ffa900a36038eafeffb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "545e605c92b4cdb43e28c7b8b68f74948724ede687b4ac748bcb2323a42be4e5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:56.770+00:00",
+  "response_received_utc": "2026-11-27T22:26:10.388+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:56.770+00:00",
+  "latency_seconds": 13.617,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:56.770+00:00",
+    "received_utc": "2026-11-27T22:26:10.388+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.617,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘宝典’被直译为‘treasure book’而未体现其作为权威/系统性工具书的隐含义）、误译（‘手绘’译为‘hand-painted’错误，应为‘hand-drawn’；‘表现’译为‘performance’完全错义，应为‘presentation’或‘rendering’；作者名‘罗剑 李羽 梁军’被错误拆解为三个独立人名+姓氏结构，且未按中文名惯例处理为‘Luo Jian, Li Yu, Liang Jun’）；语法结构导致歧义（‘+’符号机械保留，破坏英语标题规范，造成逻辑关系不清）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语译法普遍失当（‘工业设计手绘’应整体译为‘industrial design sketching/hand drawing’而非割裂；‘从业指南’译为‘practice guide’不准确，应为‘career guide’或‘professional practice guide’）；段落结构未重构为符合英文图书标题惯例（缺乏主副标题分层、出版信息位置混乱）；语法错误前置（动名词误用、名词堆砌、冠词缺失），严重影响准确性基础\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化适配：‘宝典’是典型中文营销修辞，直译‘treasure book’在英语出版语境中无对应认知，应转化为‘definitive guide’或‘masterclass’；‘闪电发货’是电商俚语，译为‘lightning delivery’属字面硬译，目标文化中惯用‘same-day shipping’或‘express delivery’；作者署名未遵循西方学术出版惯例（姓名顺序、逗号分隔、无职称/角色说明），也未保留中文原序的文化意图\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配专业出版语境：工业设计领域术语（sketching, rendering, portfolio presentation）全被误译；电商标题需兼顾搜索优化与专业可信度，但译文既不符合Amazon/Thames & Hudson等平台书目规范，也未体现清华大学出版社的学术品牌调性；语言风格混杂俚语与生硬直译，缺乏目标文化中技术类工具书应有的清晰性、权威性与可读性\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818357,
+   "id": "chatcmpl-a0b4389f-d480-9098-86b1-a414d90beb3f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 558,
+    "prompt_tokens": 739,
+    "total_tokens": 1297
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘宝典’被直译为‘treasure book’而未体现其作为权威/系统性工具书的隐含义）、误译（‘手绘’译为‘hand-painted’错误，应为‘hand-drawn’；‘表现’译为‘performance’完全错义，应为‘presentation’或‘rendering’；作者名‘罗剑 李羽 梁军’被错误拆解为三个独立人名+姓氏结构，且未按中文名惯例处理为‘Luo Jian, Li Yu, Liang Jun’）；语法结构导致歧义（‘+’符号机械保留，破坏英语标题规范，造成逻辑关系不清）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语译法普遍失当（‘工业设计手绘’应整体译为‘industrial design sketching/hand drawing’而非割裂；‘从业指南’译为‘practice guide’不准确，应为‘career guide’或‘professional practice guide’）；段落结构未重构为符合英文图书标题惯例（缺乏主副标题分层、出版信息位置混乱）；语法错误前置（动名词误用、名词堆砌、冠词缺失），严重影响准确性基础\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化适配：‘宝典’是典型中文营销修辞，直译‘treasure book’在英语出版语境中无对应认知，应转化为‘definitive guide’或‘masterclass’；‘闪电发货’是电商俚语，译为‘lightning delivery’属字面硬译，目标文化中惯用‘same-day shipping’或‘express delivery’；作者署名未遵循西方学术出版惯例（姓名顺序、逗号分隔、无职称/角色说明），也未保留中文原序的文化意图\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配专业出版语境：工业设计领域术语（sketching, rendering, portfolio presentation）全被误译；电商标题需兼顾搜索优化与专业可信度，但译文既不符合Amazon/Thames & Hudson等平台书目规范，也未体现清华大学出版社的学术品牌调性；语言风格混杂俚语与生硬直译，缺乏目标文化中技术类工具书应有的清晰性、权威性与可读性\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如‘宝典’被直译为‘treasure book’而未体现其作为权威/系统性工具书的隐含义）、误译（‘手绘’译为‘hand-painted’错误，应为‘hand-drawn’；‘表现’译为‘performance’完全错义，应为‘presentation’或‘rendering’；作者名‘罗剑 李羽 梁军’被错误拆解为三个独立人名+姓氏结构，且未按中文名惯例处理为‘Luo Jian, Li Yu, Liang Jun’）；语法结构导致歧义（‘+’符号机械保留，破坏英语标题规范，造成逻辑关系不清）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语译法普遍失当（‘工业设计手绘’应整体译为‘industrial design sketching/hand drawing’而非割裂；‘从业指南’译为‘practice guide’不准确，应为‘career guide’或‘professional practice guide’）；段落结构未重构为符合英文图书标题惯例（缺乏主副标题分层、出版信息位置混乱）；语法错误前置（动名词误用、名词堆砌、冠词缺失），严重影响准确性基础\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化适配：‘宝典’是典型中文营销修辞，直译‘treasure book’在英语出版语境中无对应认知，应转化为‘definitive guide’或‘masterclass’；‘闪电发货’是电商俚语，译为‘lightning delivery’属字面硬译，目标文化中惯用‘same-day shipping’或‘express delivery’；作者署名未遵循西方学术出版惯例（姓名顺序、逗号分隔、无职称/角色说明），也未保留中文原序的文化意图\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不匹配专业出版语境：工业设计领域术语（sketching, rendering, portfolio presentation）全被误译；电商标题需兼顾搜索优化与专业可信度，但译文既不符合Amazon/Thames & Hudson等平台书目规范，也未体现清华大学出版社的学术品牌调性；语言风格混杂俚语与生硬直译，缺乏目标文化中技术类工具书应有的清晰性、权威性与可读性\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017072,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0602",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c5a11172311d3b4913cbdec54a367aae909aced4db41a15dc3bcb7dac5c7ff64"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6c8efa6310d7b33d49c1c0c82560cc4d6b3f2fa64f5d2ee50a91693bbc3c1b32",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:51:22.176+00:00",
+  "response_received_utc": "2026-11-27T22:51:23.842+00:00",
+  "first_request_sent_utc": "2026-11-27T22:51:22.176+00:00",
+  "latency_seconds": 1.666,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:51:22.176+00:00",
+    "received_utc": "2026-11-27T22:51:23.842+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.666,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ff4fcaea-6f80-457c-834b-1c5a864fd1dd",
+   "object": "chat.completion",
+   "created": 1795819882,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'a line out the door'直译为'门外有一条线'，丢失了'排长队'的含义；'taking breaks'译为'正在休息一下'不准确；'like we weren't even here'译为'比如我们甚至没来过这里'完全错误，丢失了'无视我们存在'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语处理不当：'a line out the door'（排到门外的长队）误译为'门外有一条线'；'taking breaks'（休息）译为'正在休息一下'不自然；'random'（随意地）误译为'随机'；'like we weren't even here'（好像我们不存在一样）完全误译。语法上中文表达生硬，结构不清。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'a line out the door'为英语中表示排长队的习语，直译导致文化意象丢失；'like we weren't even here'的抱怨语气在译文中未体现，不符合目标文化表达习惯。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 272,
+    "total_tokens": 835,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 179
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'a line out the door'直译为'门外有一条线'，丢失了'排长队'的含义；'taking breaks'译为'正在休息一下'不准确；'like we weren't even here'译为'比如我们甚至没来过这里'完全错误，丢失了'无视我们存在'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语处理不当：'a line out the door'（排到门外的长队）误译为'门外有一条线'；'taking breaks'（休息）译为'正在休息一下'不自然；'random'（随意地）误译为'随机'；'like we weren't even here'（好像我们不存在一样）完全误译。语法上中文表达生硬，结构不清。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'a line out the door'为英语中表示排长队的习语，直译导致文化意象丢失；'like we weren't even here'的抱怨语气在译文中未体现，不符合目标文化表达习惯。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'a line out the door'直译为'门外有一条线'，丢失了'排长队'的含义；'taking breaks'译为'正在休息一下'不准确；'like we weren't even here'译为'比如我们甚至没来过这里'完全错误，丢失了'无视我们存在'的隐含意义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语处理不当：'a line out the door'（排到门外的长队）误译为'门外有一条线'；'taking breaks'（休息）译为'正在休息一下'不自然；'random'（随意地）误译为'随机'；'like we weren't even here'（好像我们不存在一样）完全误译。语法上中文表达生硬，结构不清。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'a line out the door'为英语中表示排长队的习语，直译导致文化意象丢失；'like we weren't even here'的抱怨语气在译文中未体现，不符合目标文化表达习惯。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127468,
+ "api_key_env_var": "LLM_API_KEY"
+}

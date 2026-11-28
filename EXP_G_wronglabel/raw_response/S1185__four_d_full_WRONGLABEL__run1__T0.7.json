@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1185",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7e39bd2b9459a9c3af9fd78cb19c5b93a651ea2c588f8749939e7fc8246fdfb6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "58f9bd6ba89f6ce5b5692b71a6892410a992039d0cb38766ae8851288b05a3ff",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:01.260+00:00",
+  "response_received_utc": "2026-11-27T22:52:03.042+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:01.260+00:00",
+  "latency_seconds": 1.782,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:01.260+00:00",
+    "received_utc": "2026-11-27T22:52:03.042+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.782,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "1f2f0a5d-e21b-4506-b900-eae79d1ace1e",
+   "object": "chat.completion",
+   "created": 1795819921,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应，但存在语义偏差：'will not sell at a price' 误译了'卖不上价钱'（应为卖不出高价），'is not fragrant?' 直译'不香吗'导致语义不通，且'千元拍的享受'隐含意义未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'prince'、'邓禄普'、'二手'等译法基本恰当，但整体句式结构混乱，'选择prince、或者邓禄普'后接逗号导致语义连贯性差，且'新拍500、600就很好了'结构不清，影响准确性传达。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化习语'不香吗'直译为'is not fragrant?'完全未考虑目标文化表达规范，造成理解障碍；'卖不上价钱'的文化内涵也未恰当转换，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了二手球拍购买建议的日常语境，但语言风格生硬，'enjoyment of a thousand yuan racket is not fragrant?' 不符合目标语言表达习惯，且未提供足够背景帮助读者理解'千元拍'的对比意义。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 742,
+    "completion_tokens": 319,
+    "total_tokens": 1061,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 742
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应，但存在语义偏差：'will not sell at a price' 误译了'卖不上价钱'（应为卖不出高价），'is not fragrant?' 直译'不香吗'导致语义不通，且'千元拍的享受'隐含意义未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'prince'、'邓禄普'、'二手'等译法基本恰当，但整体句式结构混乱，'选择prince、或者邓禄普'后接逗号导致语义连贯性差，且'新拍500、600就很好了'结构不清，影响准确性传达。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化习语'不香吗'直译为'is not fragrant?'完全未考虑目标文化表达规范，造成理解障碍；'卖不上价钱'的文化内涵也未恰当转换，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了二手球拍购买建议的日常语境，但语言风格生硬，'enjoyment of a thousand yuan racket is not fragrant?' 不符合目标语言表达习惯，且未提供足够背景帮助读者理解'千元拍'的对比意义。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本逐字对应，但存在语义偏差：'will not sell at a price' 误译了'卖不上价钱'（应为卖不出高价），'is not fragrant?' 直译'不香吗'导致语义不通，且'千元拍的享受'隐含意义未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'prince'、'邓禄普'、'二手'等译法基本恰当，但整体句式结构混乱，'选择prince、或者邓禄普'后接逗号导致语义连贯性差，且'新拍500、600就很好了'结构不清，影响准确性传达。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"文化习语'不香吗'直译为'is not fragrant?'完全未考虑目标文化表达规范，造成理解障碍；'卖不上价钱'的文化内涵也未恰当转换，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了二手球拍购买建议的日常语境，但语言风格生硬，'enjoyment of a thousand yuan racket is not fragrant?' 不符合目标语言表达习惯，且未提供足够背景帮助读者理解'千元拍'的对比意义。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002018,
+ "api_key_env_var": "LLM_API_KEY"
+}

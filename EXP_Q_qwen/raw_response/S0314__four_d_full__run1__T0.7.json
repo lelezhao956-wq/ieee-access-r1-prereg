@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0314",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1d4b87ff621f1a99e49b5cf32bf7c750f7334d2f458ccef68431937a5498c04c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "58c598ca2e8f58cc4a4aad15639659508f32ee2a13e482e17f44b134356febaf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:58.825+00:00",
+  "response_received_utc": "2026-11-27T22:18:07.201+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:58.825+00:00",
+  "latency_seconds": 8.376,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:58.825+00:00",
+    "received_utc": "2026-11-27T22:18:07.201+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.376,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键信息：'listed mill'（法定保护的纺织厂）被完全省略，'built in the 1800s' 错误译为‘建于19世纪’（语法上暗示Snugpak公司建于19世纪，实为厂房建于19世纪），主语混淆导致历史事实扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'listed mill'未译，'Snugpak are based in...' 被错误重构为'Snugpak位于...'，丢失介词结构和地点属性；语法层面主谓逻辑错位，准确性与结构清晰度均严重不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Yorkshire Dales'译为'约克郡山谷'符合中文地理命名惯例，但未体现其作为英国国家公园级自然遗产的文化分量；'listed'涉及英国文化遗产保护制度，译文零处理，未做目标文化适配说明或补偿。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现企业介绍文本应有的专业性与历史准确性，'建于19世纪'易使中文读者误认品牌创立时间，违反商业传播语境对事实严谨性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817879,
+   "id": "chatcmpl-736ed90f-b4ba-9c14-98c8-fe2ccabf3dff",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 721,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键信息：'listed mill'（法定保护的纺织厂）被完全省略，'built in the 1800s' 错误译为‘建于19世纪’（语法上暗示Snugpak公司建于19世纪，实为厂房建于19世纪），主语混淆导致历史事实扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'listed mill'未译，'Snugpak are based in...' 被错误重构为'Snugpak位于...'，丢失介词结构和地点属性；语法层面主谓逻辑错位，准确性与结构清晰度均严重不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Yorkshire Dales'译为'约克郡山谷'符合中文地理命名惯例，但未体现其作为英国国家公园级自然遗产的文化分量；'listed'涉及英国文化遗产保护制度，译文零处理，未做目标文化适配说明或补偿。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现企业介绍文本应有的专业性与历史准确性，'建于19世纪'易使中文读者误认品牌创立时间，违反商业传播语境对事实严谨性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重遗漏关键信息：'listed mill'（法定保护的纺织厂）被完全省略，'built in the 1800s' 错误译为‘建于19世纪’（语法上暗示Snugpak公司建于19世纪，实为厂房建于19世纪），主语混淆导致历史事实扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'listed mill'未译，'Snugpak are based in...' 被错误重构为'Snugpak位于...'，丢失介词结构和地点属性；语法层面主谓逻辑错位，准确性与结构清晰度均严重不足。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Yorkshire Dales'译为'约克郡山谷'符合中文地理命名惯例，但未体现其作为英国国家公园级自然遗产的文化分量；'listed'涉及英国文化遗产保护制度，译文零处理，未做目标文化适配说明或补偿。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未体现企业介绍文本应有的专业性与历史准确性，'建于19世纪'易使中文读者误认品牌创立时间，违反商业传播语境对事实严谨性的基本要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012108,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

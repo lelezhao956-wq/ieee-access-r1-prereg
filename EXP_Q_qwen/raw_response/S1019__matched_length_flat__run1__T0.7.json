@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1019",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bf57097297c39bf8c798072a71f8592e2641ab766b64a65cc716cdef574f07a1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3714d9c8d1c3bc7db892ed420d6b22fdf1ac7feeefbab6c9fba144685ff323d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:16.194+00:00",
+  "response_received_utc": "2026-11-27T22:13:28.346+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:16.194+00:00",
+  "latency_seconds": 12.152,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:16.194+00:00",
+    "received_utc": "2026-11-27T22:13:28.346+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.152,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的药用功效和适应症，但存在多处语义偏差：如'flat sex'误译'性平'（应为'neutral nature'），'shengjin'未翻译而直接音译，'strengthening sperm'错误对应'强精'（应为'stimulating essence/jing'或'enhancing vital essence'），且'beauty, rejuvenating the skin'将'美容、嫩肤'处理为并列动词短语，忽略其作为中医养生目标的语义整合性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本遵循源文信息流顺序（性味归经→功效→主治→特殊适用人群），逻辑链条完整，术语层级（如功效罗列、病症列举）与源文呼应良好，仅在‘阴虚火旺不受参茸等温热滋补’一句中将‘不受’误译为‘not subject to’（应为‘intolerant of’或‘cannot tolerate’），属局部路由偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键中医概念缺乏文化适配：'肺、胃、肾经'直译为'lungs, stomach, kidney meridians'未加解释，易引发解剖学误解；'阴虚火旺'译为'patients who are not subject to warm nourishment'完全丢失病理机制内涵；'参茸'译作'ginseng mushrooms'混淆人参（ginseng）与鹿茸（deer antler velvet），属严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别文本为中医药说明文体，使用名词化结构（如'It has the effect of...'）和被动式（'It is used to treat...'）符合英文科普语境，但过度直译导致部分表达脱离目标语读者认知框架（如'freshening'表'提神'不准确，'rejuvenating the skin'脱离中医'嫩肤'的气血濡养语境）。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817597,
+   "id": "chatcmpl-25426458-05b3-9793-bed5-e7a0bdb70f9f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 489,
+    "prompt_tokens": 904,
+    "total_tokens": 1393
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的药用功效和适应症，但存在多处语义偏差：如'flat sex'误译'性平'（应为'neutral nature'），'shengjin'未翻译而直接音译，'strengthening sperm'错误对应'强精'（应为'stimulating essence/jing'或'enhancing vital essence'），且'beauty, rejuvenating the skin'将'美容、嫩肤'处理为并列动词短语，忽略其作为中医养生目标的语义整合性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本遵循源文信息流顺序（性味归经→功效→主治→特殊适用人群），逻辑链条完整，术语层级（如功效罗列、病症列举）与源文呼应良好，仅在‘阴虚火旺不受参茸等温热滋补’一句中将‘不受’误译为‘not subject to’（应为‘intolerant of’或‘cannot tolerate’），属局部路由偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键中医概念缺乏文化适配：'肺、胃、肾经'直译为'lungs, stomach, kidney meridians'未加解释，易引发解剖学误解；'阴虚火旺'译为'patients who are not subject to warm nourishment'完全丢失病理机制内涵；'参茸'译作'ginseng mushrooms'混淆人参（ginseng）与鹿茸（deer antler velvet），属严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别文本为中医药说明文体，使用名词化结构（如'It has the effect of...'）和被动式（'It is used to treat...'）符合英文科普语境，但过度直译导致部分表达脱离目标语读者认知框架（如'freshening'表'提神'不准确，'rejuvenating the skin'脱离中医'嫩肤'的气血濡养语境）。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的药用功效和适应症，但存在多处语义偏差：如'flat sex'误译'性平'（应为'neutral nature'），'shengjin'未翻译而直接音译，'strengthening sperm'错误对应'强精'（应为'stimulating essence/jing'或'enhancing vital essence'），且'beauty, rejuvenating the skin'将'美容、嫩肤'处理为并列动词短语，忽略其作为中医养生目标的语义整合性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构基本遵循源文信息流顺序（性味归经→功效→主治→特殊适用人群），逻辑链条完整，术语层级（如功效罗列、病症列举）与源文呼应良好，仅在‘阴虚火旺不受参茸等温热滋补’一句中将‘不受’误译为‘not subject to’（应为‘intolerant of’或‘cannot tolerate’），属局部路由偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键中医概念缺乏文化适配：'肺、胃、肾经'直译为'lungs, stomach, kidney meridians'未加解释，易引发解剖学误解；'阴虚火旺'译为'patients who are not subject to warm nourishment'完全丢失病理机制内涵；'参茸'译作'ginseng mushrooms'混淆人参（ginseng）与鹿茸（deer antler velvet），属严重文化错位。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别文本为中医药说明文体，使用名词化结构（如'It has the effect of...'）和被动式（'It is used to treat...'）符合英文科普语境，但过度直译导致部分表达脱离目标语读者认知框架（如'freshening'表'提神'不准确，'rejuvenating the skin'脱离中医'嫩肤'的气血濡养语境）。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017012,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

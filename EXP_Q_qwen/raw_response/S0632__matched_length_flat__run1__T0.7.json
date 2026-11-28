@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0632",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "145d675b41a86c820bc86e2648d29bf2a477b9b6831de89276505c38b798249e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3a1c8012bb97f9909166a8bae2ccfd828dd63d031d6ebf7eb54085ff9f410505",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:27:39.891+00:00",
+  "response_received_utc": "2026-11-27T22:27:48.897+00:00",
+  "first_request_sent_utc": "2026-11-27T22:27:39.891+00:00",
+  "latency_seconds": 9.006,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:27:39.891+00:00",
+    "received_utc": "2026-11-27T22:27:48.897+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.006,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心语义（沸腾效率低的评论可能正确，因热水器保温性好），但将口语化缩写'bc'直译为'bc'未处理，且'SO MUCH insulation'译为'这么多的绝缘'生硬，未体现强调语气和专业术语'insulation'在此处应译为'保温层'或'隔热性能'更准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未对源文中的非正式表达（'bc'、'that thing'、大写字母强调'SO MUCH'）进行恰当的中文对应转换，缺乏对提示风格（随意、口语化、带情绪强调）的识别与路由，导致语域错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中英文技术语境下对'insulation'的理解存在文化惯性差异——英语母语者自然联想到热水器保温性能，而中文读者易误解为'电气绝缘'；译文未通过选词（如'超强保温设计'）或微调实现有效文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定原文隐含的技术讨论语境（如能效对比、家用热水系统常识），'那东西'指代模糊，未明确呼应前文可能存在的热水器型号或类型，削弱了上下文连贯性。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818460,
+   "id": "chatcmpl-aa659048-e5b8-9e40-9ca3-d0a807440262",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 697,
+    "total_tokens": 1043
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心语义（沸腾效率低的评论可能正确，因热水器保温性好），但将口语化缩写'bc'直译为'bc'未处理，且'SO MUCH insulation'译为'这么多的绝缘'生硬，未体现强调语气和专业术语'insulation'在此处应译为'保温层'或'隔热性能'更准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未对源文中的非正式表达（'bc'、'that thing'、大写字母强调'SO MUCH'）进行恰当的中文对应转换，缺乏对提示风格（随意、口语化、带情绪强调）的识别与路由，导致语域错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中英文技术语境下对'insulation'的理解存在文化惯性差异——英语母语者自然联想到热水器保温性能，而中文读者易误解为'电气绝缘'；译文未通过选词（如'超强保温设计'）或微调实现有效文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定原文隐含的技术讨论语境（如能效对比、家用热水系统常识），'那东西'指代模糊，未明确呼应前文可能存在的热水器型号或类型，削弱了上下文连贯性。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心语义（沸腾效率低的评论可能正确，因热水器保温性好），但将口语化缩写'bc'直译为'bc'未处理，且'SO MUCH insulation'译为'这么多的绝缘'生硬，未体现强调语气和专业术语'insulation'在此处应译为'保温层'或'隔热性能'更准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未对源文中的非正式表达（'bc'、'that thing'、大写字母强调'SO MUCH'）进行恰当的中文对应转换，缺乏对提示风格（随意、口语化、带情绪强调）的识别与路由，导致语域错位。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中英文技术语境下对'insulation'的理解存在文化惯性差异——英语母语者自然联想到热水器保温性能，而中文读者易误解为'电气绝缘'；译文未通过选词（如'超强保温设计'）或微调实现有效文化适配。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定原文隐含的技术讨论语境（如能效对比、家用热水系统常识），'那东西'指代模糊，未明确呼应前文可能存在的热水器型号或类型，削弱了上下文连贯性。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012496,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

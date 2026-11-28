@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0750",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dd860d925adfb3bc3cab93982e34464dba28d5de860ccecda5841f927f24392c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8b6947720993ddd92d797d12ceaf5f4d5de87f132380ddee2d2d8d87d7858aa3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:00:05.106+00:00",
+  "response_received_utc": "2026-11-27T23:00:07.563+00:00",
+  "first_request_sent_utc": "2026-11-27T23:00:05.106+00:00",
+  "latency_seconds": 2.456,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:00:05.106+00:00",
+    "received_utc": "2026-11-27T23:00:07.563+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.456,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b5a04225-afca-40c6-b178-e65b306639ee",
+   "object": "chat.completion",
+   "created": 1795820405,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'feedback'误译为'反馈'，在电商语境中应为'评价'或'信用记录'，导致语义偏差；其余信息基本保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'feedback'译法不当，造成核心含义传达错误，但句子结构清晰，其他部分准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'feedback'在中文电商语境中通常说'评价'，译文直译'反馈'不符合目标文化表达习惯，但整体可理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 158,
+    "total_tokens": 727,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 185
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'feedback'误译为'反馈'，在电商语境中应为'评价'或'信用记录'，导致语义偏差；其余信息基本保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'feedback'译法不当，造成核心含义传达错误，但句子结构清晰，其他部分准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'feedback'在中文电商语境中通常说'评价'，译文直译'反馈'不符合目标文化表达习惯，但整体可理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'feedback'误译为'反馈'，在电商语境中应为'评价'或'信用记录'，导致语义偏差；其余信息基本保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'feedback'译法不当，造成核心含义传达错误，但句子结构清晰，其他部分准确。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'feedback'在中文电商语境中通常说'评价'，译文直译'反馈'不符合目标文化表达习惯，但整体可理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00082468,
+ "api_key_env_var": "LLM_API_KEY"
+}

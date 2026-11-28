@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0371",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2fd18f86b31fbe3d1d83d9bac795ebc249aff74f4656922af658f8392da5c6ed"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b6de0eb54781bbd6bac518fee0be3c3fe3662c71ec13d8f76193fabf9458b02c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:48:38.468+00:00",
+  "response_received_utc": "2026-11-27T22:48:40.102+00:00",
+  "first_request_sent_utc": "2026-11-27T22:48:38.468+00:00",
+  "latency_seconds": 1.634,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:48:38.468+00:00",
+    "received_utc": "2026-11-27T22:48:40.102+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.634,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fbab545c-d2c1-48fe-bdb4-39e9fa6ced76",
+   "object": "chat.completion",
+   "created": 1795819718,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译关键短语：'fell' 未传达'民调下滑'的隐含义，'could do no ills' 被错误译为'什么病也做不了'，语义完全丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语'golden boy'译'金童'尚可，但'fell'和'could do no ills'处理错误，未按步骤有效检查语义和语法，导致整体传达失败。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未适配目标文化背景，'fell'在政治语境中指民调下降，译文'倒下'易误解为物理跌倒；'could do no ills'的文化习语被完全误译。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未提供足够背景信息，且误译使读者无法理解源文关于政治人物民调对比的细节，完全不适配政治评论语境。\"\n  },\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 561,
+    "completion_tokens": 273,
+    "total_tokens": 834,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 177
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译关键短语：'fell' 未传达'民调下滑'的隐含义，'could do no ills' 被错误译为'什么病也做不了'，语义完全丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语'golden boy'译'金童'尚可，但'fell'和'could do no ills'处理错误，未按步骤有效检查语义和语法，导致整体传达失败。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未适配目标文化背景，'fell'在政治语境中指民调下降，译文'倒下'易误解为物理跌倒；'could do no ills'的文化习语被完全误译。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未提供足够背景信息，且误译使读者无法理解源文关于政治人物民调对比的细节，完全不适配政治评论语境。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文严重误译关键短语：'fell' 未传达'民调下滑'的隐含义，'could do no ills' 被错误译为'什么病也做不了'，语义完全丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"关键术语'golden boy'译'金童'尚可，但'fell'和'could do no ills'处理错误，未按步骤有效检查语义和语法，导致整体传达失败。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 1,\n    \"rationale\": \"未适配目标文化背景，'fell'在政治语境中指民调下降，译文'倒下'易误解为物理跌倒；'could do no ills'的文化习语被完全误译。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未提供足够背景信息，且误译使读者无法理解源文关于政治人物民调对比的细节，完全不适配政治评论语境。\"\n  },\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127668,
+ "api_key_env_var": "LLM_API_KEY"
+}

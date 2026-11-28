@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0614",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f07acf0125a8edd2fc71bd8cef53c4b7fd54e01f37945153c5abd3d3f44b41b6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e6ad7b6debc2f7b6a26bd5bfb29cf23f8e7e77229121470343e336c05c62ac51",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:17.502+00:00",
+  "response_received_utc": "2026-11-27T21:40:19.970+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:17.502+00:00",
+  "latency_seconds": 2.468,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:17.502+00:00",
+    "received_utc": "2026-11-27T21:40:19.970+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.468,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "de61d319-58f3-4c12-9884-1c5156957da7",
+   "object": "chat.completion",
+   "created": 1795815617,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在多处严重误译（如将'kind bounce'译为'善意的反弹'、'Earls'译为'伯爵'、'tries'译为'尝试'、'sin-bin'译为'罪恶桶'），且丢失了'as'表达的因果关系，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'kind bounce'、'Earls'、'tries'、'sin-bin'、'reduced to 13'均翻译错误，未能准确传达源文含义，错误类型包括误译和语义丢失，段落结构虽保留但意思未清楚传达。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"橄榄球术语（如sin-bin、tries）和文化专名（Earls）被误译，完全未适配目标文化的体育语境，缺乏必要的背景信息，前后不一致。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配橄榄球比赛的专业背景，术语翻译错误导致读者无法理解比赛细节，不满足专业领域的语境要求。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 277,
+    "total_tokens": 871,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 210
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在多处严重误译（如将'kind bounce'译为'善意的反弹'、'Earls'译为'伯爵'、'tries'译为'尝试'、'sin-bin'译为'罪恶桶'），且丢失了'as'表达的因果关系，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'kind bounce'、'Earls'、'tries'、'sin-bin'、'reduced to 13'均翻译错误，未能准确传达源文含义，错误类型包括误译和语义丢失，段落结构虽保留但意思未清楚传达。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"橄榄球术语（如sin-bin、tries）和文化专名（Earls）被误译，完全未适配目标文化的体育语境，缺乏必要的背景信息，前后不一致。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配橄榄球比赛的专业背景，术语翻译错误导致读者无法理解比赛细节，不满足专业领域的语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文存在多处严重误译（如将'kind bounce'译为'善意的反弹'、'Earls'译为'伯爵'、'tries'译为'尝试'、'sin-bin'译为'罪恶桶'），且丢失了'as'表达的因果关系，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'kind bounce'、'Earls'、'tries'、'sin-bin'、'reduced to 13'均翻译错误，未能准确传达源文含义，错误类型包括误译和语义丢失，段落结构虽保留但意思未清楚传达。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"橄榄球术语（如sin-bin、tries）和文化专名（Earls）被误译，完全未适配目标文化的体育语境，缺乏必要的背景信息，前后不一致。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配橄榄球比赛的专业背景，术语翻译错误导致读者无法理解比赛细节，不满足专业领域的语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00132568,
+ "api_key_env_var": "LLM_API_KEY"
+}

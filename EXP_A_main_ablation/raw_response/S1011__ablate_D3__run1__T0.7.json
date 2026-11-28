@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1011",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ea2bb6e24c1e7dcb9d632da6723e2bb99e3d19f8794bbc27fabd8d6bc3a8ccf2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8b3a2365d0e4b48a3061556835e32dc7f1d194a095b38b717cf4b3a5372e5139",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:47:13.070+00:00",
+  "response_received_utc": "2026-11-27T22:47:15.933+00:00",
+  "first_request_sent_utc": "2026-11-27T22:47:13.070+00:00",
+  "latency_seconds": 2.863,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:47:13.070+00:00",
+    "received_utc": "2026-11-27T22:47:15.933+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.863,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "daba40c2-8b2a-4e34-9da1-0552e8081014",
+   "object": "chat.completion",
+   "created": 1795819633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“味甘，性平”译为“sweet, flat”不准确，“归脾，胃经”译为“to the spleen, stomach”丢失“经”的概念，“益气生津”中“生津”未译出，“脾胃虚弱”译为“spleen and stomach weakness”结构错误，“气血不足失眠者”译为“Qi and blood insomnia”造成严重歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“归经”未体现，“生津”丢失，“安神”译为“tranquilize the mind”尚可但整体准确性差；语法结构造成歧义，如“Qi and blood insomnia”无法理解；段落结构虽保留但意思传达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"中医文化概念如“归经”“生津”未恰当传达，目标读者难以理解；译文未提供足够背景信息，如“经”的概念缺失；语言风格不专业，不符合中医学术语境。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中医专业领域要求，术语翻译不准确且不一致（如“spleen and stomach”重复出现但结构错误），缺乏必要的文化背景说明，整体不符合学术或专业语境。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 350,
+    "total_tokens": 962,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 612
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“味甘，性平”译为“sweet, flat”不准确，“归脾，胃经”译为“to the spleen, stomach”丢失“经”的概念，“益气生津”中“生津”未译出，“脾胃虚弱”译为“spleen and stomach weakness”结构错误，“气血不足失眠者”译为“Qi and blood insomnia”造成严重歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“归经”未体现，“生津”丢失，“安神”译为“tranquilize the mind”尚可但整体准确性差；语法结构造成歧义，如“Qi and blood insomnia”无法理解；段落结构虽保留但意思传达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"中医文化概念如“归经”“生津”未恰当传达，目标读者难以理解；译文未提供足够背景信息，如“经”的概念缺失；语言风格不专业，不符合中医学术语境。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中医专业领域要求，术语翻译不准确且不一致（如“spleen and stomach”重复出现但结构错误），缺乏必要的文化背景说明，整体不符合学术或专业语境。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“味甘，性平”译为“sweet, flat”不准确，“归脾，胃经”译为“to the spleen, stomach”丢失“经”的概念，“益气生津”中“生津”未译出，“脾胃虚弱”译为“spleen and stomach weakness”结构错误，“气血不足失眠者”译为“Qi and blood insomnia”造成严重歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“归经”未体现，“生津”丢失，“安神”译为“tranquilize the mind”尚可但整体准确性差；语法结构造成歧义，如“Qi and blood insomnia”无法理解；段落结构虽保留但意思传达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"中医文化概念如“归经”“生津”未恰当传达，目标读者难以理解；译文未提供足够背景信息，如“经”的概念缺失；语言风格不专业，不符合中医学术语境。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配中医专业领域要求，术语翻译不准确且不一致（如“spleen and stomach”重复出现但结构错误），缺乏必要的文化背景说明，整体不符合学术或专业语境。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002012,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1540",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6587be3fa45a14584a0d01a2a301afa2f63d48df74fa5777b557b31a9356a5a9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7835b953790331b3c3284d988b3c9871e6135b479d512012af8cbe1f0ebb0e79",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:01.567+00:00",
+  "response_received_utc": "2026-11-27T21:54:12.010+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:01.567+00:00",
+  "latency_seconds": 10.442,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:01.567+00:00",
+    "received_utc": "2026-11-27T21:54:12.010+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.442,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'draw thrushes' 是对 '画眉' 的字面直译兼文化误读，'画眉' 指画眉毛（eyebrow makeup），而非鸟类‘画眉鸟’（thrush）；'眉尾'译为 'tail of the eyebrows' 虽可理解但不地道，应为 'outer ends of the eyebrows' 或 'brow tails'；'日常不画眉'被错误处理为频率状语修饰动词，导致逻辑荒谬，且未传达‘不化妆者因此感到尴尬’的因果关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'画眉'完全误译为' draw thrushes'，暴露基础术语识别失败；语法上主谓搭配不当（'The tail... was shaved' 暗示单数实体被剃，而实际指双侧眉尾），且从句关系混乱（which refers to 'shaved' rather than the situation），导致准确性与结构清晰度双重崩溃。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化映射：'画眉'作为中国美妆常见行为，在英语中对应 'fill in/shape/groom eyebrows'，而 'draw thrushes' 不仅无此文化关联，反而引入完全无关的鸟类意象，构成严重文化错位与语义污染。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离美妆/个人护理语境，未采用目标语言惯用表达（如 'brow grooming', 'everyday makeup routine'），也未适配英语读者对'embarrassment due to groomed brows'的认知框架；缺乏基本领域常识支撑。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816442,
+   "id": "chatcmpl-58581b4f-c193-9a84-9888-441f5b80b180",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 413,
+    "prompt_tokens": 717,
+    "total_tokens": 1130
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'draw thrushes' 是对 '画眉' 的字面直译兼文化误读，'画眉' 指画眉毛（eyebrow makeup），而非鸟类‘画眉鸟’（thrush）；'眉尾'译为 'tail of the eyebrows' 虽可理解但不地道，应为 'outer ends of the eyebrows' 或 'brow tails'；'日常不画眉'被错误处理为频率状语修饰动词，导致逻辑荒谬，且未传达‘不化妆者因此感到尴尬’的因果关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'画眉'完全误译为' draw thrushes'，暴露基础术语识别失败；语法上主谓搭配不当（'The tail... was shaved' 暗示单数实体被剃，而实际指双侧眉尾），且从句关系混乱（which refers to 'shaved' rather than the situation），导致准确性与结构清晰度双重崩溃。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化映射：'画眉'作为中国美妆常见行为，在英语中对应 'fill in/shape/groom eyebrows'，而 'draw thrushes' 不仅无此文化关联，反而引入完全无关的鸟类意象，构成严重文化错位与语义污染。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离美妆/个人护理语境，未采用目标语言惯用表达（如 'brow grooming', 'everyday makeup routine'），也未适配英语读者对'embarrassment due to groomed brows'的认知框架；缺乏基本领域常识支撑。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'draw thrushes' 是对 '画眉' 的字面直译兼文化误读，'画眉' 指画眉毛（eyebrow makeup），而非鸟类‘画眉鸟’（thrush）；'眉尾'译为 'tail of the eyebrows' 虽可理解但不地道，应为 'outer ends of the eyebrows' 或 'brow tails'；'日常不画眉'被错误处理为频率状语修饰动词，导致逻辑荒谬，且未传达‘不化妆者因此感到尴尬’的因果关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'画眉'完全误译为' draw thrushes'，暴露基础术语识别失败；语法上主谓搭配不当（'The tail... was shaved' 暗示单数实体被剃，而实际指双侧眉尾），且从句关系混乱（which refers to 'shaved' rather than the situation），导致准确性与结构清晰度双重崩溃。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未做任何文化映射：'画眉'作为中国美妆常见行为，在英语中对应 'fill in/shape/groom eyebrows'，而 'draw thrushes' 不仅无此文化关联，反而引入完全无关的鸟类意象，构成严重文化错位与语义污染。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离美妆/个人护理语境，未采用目标语言惯用表达（如 'brow grooming', 'everyday makeup routine'），也未适配英语读者对'embarrassment due to groomed brows'的认知框架；缺乏基本领域常识支撑。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013996,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

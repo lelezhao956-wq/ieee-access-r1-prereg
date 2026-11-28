@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1106",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d2bc7ec88acb3dd854aa0713bc617401fbfd3295499bf27e892b5ad79c70f871"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "0e1a59e740025870910a7a9ab429104988238e2218bc20a624255c8ca5dbf435",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:39.675+00:00",
+  "response_received_utc": "2026-11-27T21:42:41.290+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:39.675+00:00",
+  "latency_seconds": 1.616,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:39.675+00:00",
+    "received_utc": "2026-11-27T21:42:41.290+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.616,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b60dea87-db36-424e-9a7a-3f6a9c4e0191",
+   "object": "chat.completion",
+   "created": 1795815759,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将红茶误译为black tea（应为black tea本身没错，但源文'红茶'英文是black tea，而'黑茶'是dark tea，译文将黑茶和红茶都译为black tea，造成混淆和语义丢失；'轮番发力'译为taken turns to make efforts生硬且语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'黑茶'误译为black tea（应为dark tea），'茶旅融合'译为integration of tea tourism不够准确（应为tea-tourism integration），'轮番发力'处理不当，整体准确传达不足。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"茶类术语文化映射错误，黑茶与红茶混淆，茶旅融合概念传达不清晰，未能准确反映中国茶产业语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业领域术语处理不当，译文语法结构生硬（'the main tea such as...have taken turns'），不符合目标语言专业表达习惯，缺乏足够背景信息帮助理解。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 266,
+    "total_tokens": 876,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将红茶误译为black tea（应为black tea本身没错，但源文'红茶'英文是black tea，而'黑茶'是dark tea，译文将黑茶和红茶都译为black tea，造成混淆和语义丢失；'轮番发力'译为taken turns to make efforts生硬且语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'黑茶'误译为black tea（应为dark tea），'茶旅融合'译为integration of tea tourism不够准确（应为tea-tourism integration），'轮番发力'处理不当，整体准确传达不足。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"茶类术语文化映射错误，黑茶与红茶混淆，茶旅融合概念传达不清晰，未能准确反映中国茶产业语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业领域术语处理不当，译文语法结构生硬（'the main tea such as...have taken turns'），不符合目标语言专业表达习惯，缺乏足够背景信息帮助理解。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将红茶误译为black tea（应为black tea本身没错，但源文'红茶'英文是black tea，而'黑茶'是dark tea，译文将黑茶和红茶都译为black tea，造成混淆和语义丢失；'轮番发力'译为taken turns to make efforts生硬且语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'黑茶'误译为black tea（应为dark tea），'茶旅融合'译为integration of tea tourism不够准确（应为tea-tourism integration），'轮番发力'处理不当，整体准确传达不足。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"茶类术语文化映射错误，黑茶与红茶混淆，茶旅融合概念传达不清晰，未能准确反映中国茶产业语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业领域术语处理不当，译文语法结构生硬（'the main tea such as...have taken turns'），不符合目标语言专业表达习惯，缺乏足够背景信息帮助理解。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00129768,
+ "api_key_env_var": "LLM_API_KEY"
+}

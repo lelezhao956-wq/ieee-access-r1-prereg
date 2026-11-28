@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1616",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e1d19d97e27a8734a0eddbf77606117e910839df39b8fbf6d6321990d6482727"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8efb9c4a2641f45404685aab1368f4b5452256c6f476dcb6a2c3a1596fb09570",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:27.957+00:00",
+  "response_received_utc": "2026-11-27T22:05:39.532+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:27.957+00:00",
+  "latency_seconds": 11.575,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:27.957+00:00",
+    "received_utc": "2026-11-27T22:05:39.532+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.575,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将原意‘可不可以退回钱款’（询问可能性/政策允许性）错误译为‘may not be able to refund the money’（暗示大概率不可退，且语法错误：‘you may not be able to refund’主谓逻辑混乱，应为‘you may not be eligible for a refund’或‘the money may not be refunded’）；‘取消订单’译为‘cancel your order’正确，但整体语义严重倒置，遗漏了疑问语气和许可/政策询问意图\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘取消订单’翻译恰当，但‘可不可以退回钱款’被误译为否定倾向的非疑问句，未传达源文的请求/咨询语气；语法结构错误（被动含义误作主动施事，主语‘you’不能‘refund the money’在该语境中不合逻辑），准确性极低，段落结构虽简短却完全扭曲原意\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语电商场景中常用‘Will I get a refund if I cancel?’或‘Is cancellation eligible for a refund?’等直接疑问表达，译文未采用目标文化惯用咨询句式，也未适配英语母语者对退款政策问询的预期语用规范，但无明显文化习语误用，故未达严重文化失当\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不适用于专业电商客服或支付系统本地化场景：缺少礼貌标记（如‘please’）、未体现用户中心视角（应强调用户是否‘receive’而非‘refund’），且违反英文退款政策表述惯例（须明确主体为商家/系统执行退款，非用户主动‘refund the money’）\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817128,
+   "id": "chatcmpl-37d91ddf-8bfe-932c-a56e-51477d66a014",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 421,
+    "prompt_tokens": 702,
+    "total_tokens": 1123
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将原意‘可不可以退回钱款’（询问可能性/政策允许性）错误译为‘may not be able to refund the money’（暗示大概率不可退，且语法错误：‘you may not be able to refund’主谓逻辑混乱，应为‘you may not be eligible for a refund’或‘the money may not be refunded’）；‘取消订单’译为‘cancel your order’正确，但整体语义严重倒置，遗漏了疑问语气和许可/政策询问意图\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘取消订单’翻译恰当，但‘可不可以退回钱款’被误译为否定倾向的非疑问句，未传达源文的请求/咨询语气；语法结构错误（被动含义误作主动施事，主语‘you’不能‘refund the money’在该语境中不合逻辑），准确性极低，段落结构虽简短却完全扭曲原意\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语电商场景中常用‘Will I get a refund if I cancel?’或‘Is cancellation eligible for a refund?’等直接疑问表达，译文未采用目标文化惯用咨询句式，也未适配英语母语者对退款政策问询的预期语用规范，但无明显文化习语误用，故未达严重文化失当\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不适用于专业电商客服或支付系统本地化场景：缺少礼貌标记（如‘please’）、未体现用户中心视角（应强调用户是否‘receive’而非‘refund’），且违反英文退款政策表述惯例（须明确主体为商家/系统执行退款，非用户主动‘refund the money’）\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将原意‘可不可以退回钱款’（询问可能性/政策允许性）错误译为‘may not be able to refund the money’（暗示大概率不可退，且语法错误：‘you may not be able to refund’主谓逻辑混乱，应为‘you may not be eligible for a refund’或‘the money may not be refunded’）；‘取消订单’译为‘cancel your order’正确，但整体语义严重倒置，遗漏了疑问语气和许可/政策询问意图\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘取消订单’翻译恰当，但‘可不可以退回钱款’被误译为否定倾向的非疑问句，未传达源文的请求/咨询语气；语法结构错误（被动含义误作主动施事，主语‘you’不能‘refund the money’在该语境中不合逻辑），准确性极低，段落结构虽简短却完全扭曲原意\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英语电商场景中常用‘Will I get a refund if I cancel?’或‘Is cancellation eligible for a refund?’等直接疑问表达，译文未采用目标文化惯用咨询句式，也未适配英语母语者对退款政策问询的预期语用规范，但无明显文化习语误用，故未达严重文化失当\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不适用于专业电商客服或支付系统本地化场景：缺少礼貌标记（如‘please’）、未体现用户中心视角（应强调用户是否‘receive’而非‘refund’），且违反英文退款政策表述惯例（须明确主体为商家/系统执行退款，非用户主动‘refund the money’）\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014036,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

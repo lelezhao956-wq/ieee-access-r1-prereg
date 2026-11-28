@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0027",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3a9eb0d632c3b8fced75ade151ce82814a410d1d4de14a21721b58850ea046fd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5587bb6cf60cf7db366f020bf43cdc7662264ae620fd61b3eeb404ffc9f7e579",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:54.208+00:00",
+  "response_received_utc": "2026-11-27T21:49:57.019+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:54.208+00:00",
+  "latency_seconds": 2.811,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:54.208+00:00",
+    "received_utc": "2026-11-27T21:49:57.019+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.811,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "57a9c309-7fc2-4704-bd94-dfe64b9000aa",
+   "object": "chat.completion",
+   "created": 1795816194,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处严重语义错误：'talking by doors that opened into the shuttlebay' 被误译为'说话的门打开进入穿梭舱'，丢失了'人物在门旁说话'的核心含义；'the miniature set and shuttle superimposed' 被误译为'微型集和航天飞机叠加'，'set'（模型布景）误译为'集'；'to give the ship scale and life' 被误译为'给船舶规模和生命'，完全扭曲了原意（应为'赋予飞船比例感和真实感'）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'shuttlebay'（穿梭舱）基本正确，但'set'（布景/模型）误译为'集'，'scale'（比例感）误译为'规模'；整体译文未能准确传达源文含义，错误类型包括误译和语义丢失；段落结构混乱，语法不通导致意思难以理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未涉及特殊文化习语，但'give the ship scale and life'是英语中常见的表达方式，意为'赋予飞船比例感和真实感'，译文直译为'给船舶规模和生命'，未考虑目标文化的表达习惯，造成理解困难；整体跨文化适应较差。\"\n  },\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 339,
+    "total_tokens": 907,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 184
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处严重语义错误：'talking by doors that opened into the shuttlebay' 被误译为'说话的门打开进入穿梭舱'，丢失了'人物在门旁说话'的核心含义；'the miniature set and shuttle superimposed' 被误译为'微型集和航天飞机叠加'，'set'（模型布景）误译为'集'；'to give the ship scale and life' 被误译为'给船舶规模和生命'，完全扭曲了原意（应为'赋予飞船比例感和真实感'）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'shuttlebay'（穿梭舱）基本正确，但'set'（布景/模型）误译为'集'，'scale'（比例感）误译为'规模'；整体译文未能准确传达源文含义，错误类型包括误译和语义丢失；段落结构混乱，语法不通导致意思难以理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未涉及特殊文化习语，但'give the ship scale and life'是英语中常见的表达方式，意为'赋予飞船比例感和真实感'，译文直译为'给船舶规模和生命'，未考虑目标文化的表达习惯，造成理解困难；整体跨文化适应较差。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处严重语义错误：'talking by doors that opened into the shuttlebay' 被误译为'说话的门打开进入穿梭舱'，丢失了'人物在门旁说话'的核心含义；'the miniature set and shuttle superimposed' 被误译为'微型集和航天飞机叠加'，'set'（模型布景）误译为'集'；'to give the ship scale and life' 被误译为'给船舶规模和生命'，完全扭曲了原意（应为'赋予飞船比例感和真实感'）。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语处理不当：'shuttlebay'（穿梭舱）基本正确，但'set'（布景/模型）误译为'集'，'scale'（比例感）误译为'规模'；整体译文未能准确传达源文含义，错误类型包括误译和语义丢失；段落结构混乱，语法不通导致意思难以理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未涉及特殊文化习语，但'give the ship scale and life'是英语中常见的表达方式，意为'赋予飞船比例感和真实感'，译文直译为'给船舶规模和生命'，未考虑目标文化的表达习惯，造成理解困难；整体跨文化适应较差。\"\n  },\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00154768,
+ "api_key_env_var": "LLM_API_KEY"
+}

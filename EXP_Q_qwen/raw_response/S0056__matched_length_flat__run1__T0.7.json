@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0056",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7750ad96dba0fde5e372dc816b23cb6f8b6b05b4930c32f96de447550d909794"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8eceb52b34311140510761c4c4f5ca07d9698b1c3746b7ff1dc51ad96ccfa6a7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:24.537+00:00",
+  "response_received_utc": "2026-11-27T21:57:35.101+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:24.537+00:00",
+  "latency_seconds": 10.564,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:24.537+00:00",
+    "received_utc": "2026-11-27T21:57:35.101+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.564,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'complete BS'被误译为'完整的'（漏译粗俗贬义），'from Caesar through Bonaparte...'结构被错误处理为'凯撒通过波拿巴'，导致逻辑断裂和指代混乱，'each of those megalomaniacs'未准确传达为'每一位自大狂'而显得语义模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的修辞意图和情感强度——原文强烈的讽刺、鄙夷与历史批判立场在译文中弱化甚至扭曲，句式重组失败导致语气脱节，未能将‘despise’的强烈否定性及列举人名所承载的意识形态批判有效路由到目标语。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"人名翻译基本规范（Caesar/凯撒、Bonaparte/波拿巴等）符合中文习惯，但‘megalomaniacs’译为‘自大狂’虽可接受，却弱化了英语中该词特有的政治病理学内涵；‘BS’完全回避文化负载，未采用任何功能对等策略（如‘胡说八道’‘一派胡言’），导致批判力度大幅衰减。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文语境：未体现作者对西方强权人物一以贯之的尖锐批判立场，‘long since known’隐含的认知历时性被抹去，‘this world view’指代不明（未呼应前文），且将历史人物简单并列而未保留原文从古罗马到当代的线性讽喻结构，语境锚点全面失准。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816645,
+   "id": "chatcmpl-22a8c60d-c75d-9158-98fe-82bd7e025212",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 418,
+    "prompt_tokens": 729,
+    "total_tokens": 1147
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'complete BS'被误译为'完整的'（漏译粗俗贬义），'from Caesar through Bonaparte...'结构被错误处理为'凯撒通过波拿巴'，导致逻辑断裂和指代混乱，'each of those megalomaniacs'未准确传达为'每一位自大狂'而显得语义模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的修辞意图和情感强度——原文强烈的讽刺、鄙夷与历史批判立场在译文中弱化甚至扭曲，句式重组失败导致语气脱节，未能将‘despise’的强烈否定性及列举人名所承载的意识形态批判有效路由到目标语。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"人名翻译基本规范（Caesar/凯撒、Bonaparte/波拿巴等）符合中文习惯，但‘megalomaniacs’译为‘自大狂’虽可接受，却弱化了英语中该词特有的政治病理学内涵；‘BS’完全回避文化负载，未采用任何功能对等策略（如‘胡说八道’‘一派胡言’），导致批判力度大幅衰减。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文语境：未体现作者对西方强权人物一以贯之的尖锐批判立场，‘long since known’隐含的认知历时性被抹去，‘this world view’指代不明（未呼应前文），且将历史人物简单并列而未保留原文从古罗马到当代的线性讽喻结构，语境锚点全面失准。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'complete BS'被误译为'完整的'（漏译粗俗贬义），'from Caesar through Bonaparte...'结构被错误处理为'凯撒通过波拿巴'，导致逻辑断裂和指代混乱，'each of those megalomaniacs'未准确传达为'每一位自大狂'而显得语义模糊。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的修辞意图和情感强度——原文强烈的讽刺、鄙夷与历史批判立场在译文中弱化甚至扭曲，句式重组失败导致语气脱节，未能将‘despise’的强烈否定性及列举人名所承载的意识形态批判有效路由到目标语。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"人名翻译基本规范（Caesar/凯撒、Bonaparte/波拿巴等）符合中文习惯，但‘megalomaniacs’译为‘自大狂’虽可接受，却弱化了英语中该词特有的政治病理学内涵；‘BS’完全回避文化负载，未采用任何功能对等策略（如‘胡说八道’‘一派胡言’），导致批判力度大幅衰减。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文语境：未体现作者对西方强权人物一以贯之的尖锐批判立场，‘long since known’隐含的认知历时性被抹去，‘this world view’指代不明（未呼应前文），且将历史人物简单并列而未保留原文从古罗马到当代的线性讽喻结构，语境锚点全面失准。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014192,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

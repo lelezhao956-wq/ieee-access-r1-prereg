@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1528",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d22a921d27c474774c15d88b563b5aea636f511719444695ddd18aa8572475bd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c75252f5e6e4b8283726e24975e59b9d02504dc9ede4791bbd54252b0c5c17b0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:10.342+00:00",
+  "response_received_utc": "2026-11-27T21:41:19.230+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:10.342+00:00",
+  "latency_seconds": 8.889,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:10.342+00:00",
+    "received_utc": "2026-11-27T21:41:19.230+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.889,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'澳大'被错译为'University of Australia'（实为University of Macau），'中药质量研究国家重点实验室'被错误对应到澳大利亚；'大湾区中医药的蓬勃发展'被泛化为'medicine in the Greater Bay Area'，丢失'TCM'核心语义；'贡献了巨大作用'语法错误且搭配不当（'contributed a huge role'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部误译（澳大→University of Australia，中药→Chinese medicine未保留，国家重点实验室→national key laboratory正确但归属错误）；段落结构虽保留冒号分层，但因主体错位导致逻辑断裂；语法错误频发（主谓不一致、冠词缺失、不可数名词误用）\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视'澳大'（澳门大学）作为中国特别行政区高校的文化定位，将其映射为澳大利亚机构，构成严重文化失真；'中医药'作为中国国家战略与文化标识被弱化为泛义'medicine'，未做目标文化适配或必要解释\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重违背学术翻译规范：专业机构名称、国家级科研平台名称必须准确专名化；未体现粤港澳大湾区中医药协同发展这一政策语境；目标语言风格不符合英文科技/政策文本的严谨性要求\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815671,
+   "id": "chatcmpl-2a5b0b0c-fa07-9a27-b36c-981dae97a619",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 792,
+    "total_tokens": 1134
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'澳大'被错译为'University of Australia'（实为University of Macau），'中药质量研究国家重点实验室'被错误对应到澳大利亚；'大湾区中医药的蓬勃发展'被泛化为'medicine in the Greater Bay Area'，丢失'TCM'核心语义；'贡献了巨大作用'语法错误且搭配不当（'contributed a huge role'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部误译（澳大→University of Australia，中药→Chinese medicine未保留，国家重点实验室→national key laboratory正确但归属错误）；段落结构虽保留冒号分层，但因主体错位导致逻辑断裂；语法错误频发（主谓不一致、冠词缺失、不可数名词误用）\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视'澳大'（澳门大学）作为中国特别行政区高校的文化定位，将其映射为澳大利亚机构，构成严重文化失真；'中医药'作为中国国家战略与文化标识被弱化为泛义'medicine'，未做目标文化适配或必要解释\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重违背学术翻译规范：专业机构名称、国家级科研平台名称必须准确专名化；未体现粤港澳大湾区中医药协同发展这一政策语境；目标语言风格不符合英文科技/政策文本的严谨性要求\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'澳大'被错译为'University of Australia'（实为University of Macau），'中药质量研究国家重点实验室'被错误对应到澳大利亚；'大湾区中医药的蓬勃发展'被泛化为'medicine in the Greater Bay Area'，丢失'TCM'核心语义；'贡献了巨大作用'语法错误且搭配不当（'contributed a huge role'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全部误译（澳大→University of Australia，中药→Chinese medicine未保留，国家重点实验室→national key laboratory正确但归属错误）；段落结构虽保留冒号分层，但因主体错位导致逻辑断裂；语法错误频发（主谓不一致、冠词缺失、不可数名词误用）\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽视'澳大'（澳门大学）作为中国特别行政区高校的文化定位，将其映射为澳大利亚机构，构成严重文化失真；'中医药'作为中国国家战略与文化标识被弱化为泛义'medicine'，未做目标文化适配或必要解释\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重违背学术翻译规范：专业机构名称、国家级科研平台名称必须准确专名化；未体现粤港澳大湾区中医药协同发展这一政策语境；目标语言风格不符合英文科技/政策文本的严谨性要求\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013176,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

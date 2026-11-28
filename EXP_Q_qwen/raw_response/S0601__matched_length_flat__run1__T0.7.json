@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0601",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8f02080580205558e410cc0e6c40ef81bca73f34e17b64c424188f9c1e664733"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "48ac8aa3e2635fa1c245622c56518478b9f3e09d70eed08f584f21c4801115a8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:42.187+00:00",
+  "response_received_utc": "2026-11-27T21:57:51.385+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:42.187+00:00",
+  "latency_seconds": 9.199,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:42.187+00:00",
+    "received_utc": "2026-11-27T21:57:51.385+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.199,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错译和语法混乱，如‘income level that would pay more taxes’误译为‘收入水平，将支付更多的税’，‘gig worker’错译为‘小货车工人’（实为‘零工经济从业者’），且句式结构断裂，逻辑关系模糊，严重偏离源文原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的修辞意图与论证逻辑——原文是第一人称道德自省式陈述，强调个体消费选择对劳工权益的间接责任，而译文因语义失准和表达生硬，完全削弱了呼吁性、反思性和连贯性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"部分概念尝试本土化（如‘living wage’译为‘生活工资’基本可接受），但关键文化负载词‘gig worker’被严重误译为无对应关系的‘小货车工人’，暴露对当代全球零工经济语境缺乏认知，文化适配存在根本性偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文社会语境（美国税收政策讨论、消费伦理与平台劳动批判），将‘wait a few days’机械直译为‘等待几天’，未体现其隐含的‘抵制即时配送文化’的批判立场；整体丧失语境中的价值权衡与道德张力。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816663,
+   "id": "chatcmpl-7ae0e603-cb95-9800-b791-035a8bcc6186",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 355,
+    "prompt_tokens": 767,
+    "total_tokens": 1122
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错译和语法混乱，如‘income level that would pay more taxes’误译为‘收入水平，将支付更多的税’，‘gig worker’错译为‘小货车工人’（实为‘零工经济从业者’），且句式结构断裂，逻辑关系模糊，严重偏离源文原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的修辞意图与论证逻辑——原文是第一人称道德自省式陈述，强调个体消费选择对劳工权益的间接责任，而译文因语义失准和表达生硬，完全削弱了呼吁性、反思性和连贯性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"部分概念尝试本土化（如‘living wage’译为‘生活工资’基本可接受），但关键文化负载词‘gig worker’被严重误译为无对应关系的‘小货车工人’，暴露对当代全球零工经济语境缺乏认知，文化适配存在根本性偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文社会语境（美国税收政策讨论、消费伦理与平台劳动批判），将‘wait a few days’机械直译为‘等待几天’，未体现其隐含的‘抵制即时配送文化’的批判立场；整体丧失语境中的价值权衡与道德张力。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错译和语法混乱，如‘income level that would pay more taxes’误译为‘收入水平，将支付更多的税’，‘gig worker’错译为‘小货车工人’（实为‘零工经济从业者’），且句式结构断裂，逻辑关系模糊，严重偏离源文原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的修辞意图与论证逻辑——原文是第一人称道德自省式陈述，强调个体消费选择对劳工权益的间接责任，而译文因语义失准和表达生硬，完全削弱了呼吁性、反思性和连贯性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"部分概念尝试本土化（如‘living wage’译为‘生活工资’基本可接受），但关键文化负载词‘gig worker’被严重误译为无对应关系的‘小货车工人’，暴露对当代全球零工经济语境缺乏认知，文化适配存在根本性偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原文社会语境（美国税收政策讨论、消费伦理与平台劳动批判），将‘wait a few days’机械直译为‘等待几天’，未体现其隐含的‘抵制即时配送文化’的批判立场；整体丧失语境中的价值权衡与道德张力。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

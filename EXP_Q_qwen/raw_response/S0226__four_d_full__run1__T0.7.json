@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0226",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8acf0b733f392bbad359b212d1e49e92e71b80f9e7ec061579f347641df42fa9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d8961c30aa4e1d8fecbaa28e83290020d5f6f6115231e2a9d14114dcf7cca069",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:56.941+00:00",
+  "response_received_utc": "2026-11-27T22:03:09.787+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:56.941+00:00",
+  "latency_seconds": 12.846,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:56.941+00:00",
+    "received_utc": "2026-11-27T22:03:09.787+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.846,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'often using for better skin care products than the average shaver' 被误译为‘经常用于比一般剃须刀更好的护肤品’，完全颠倒逻辑关系——原文意为‘该剃须产品本身常被用作比普通剃须刀更优的护肤产品’（即它兼具剃须与护肤功能），而非‘被用于其他护肤品’；动词‘using’缺少主语且时态错误（应为被动语态或完成体），‘shaver’被错误译为‘剃须刀’（此处指‘使用者/剃须者’，即‘普通剃须者’，非工具）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘shaver’误译为‘剃须刀’（应为‘剃须者’或‘使用者’）；‘using for better skin care products’结构未被正确归因，将介词for误解为‘用于……之中’而非‘作为……用途’；语法层面忽视了‘is so great and often using’的并列谓语不一致错误（is…using 应为 is…used 或 is…used as），导致语义断裂；段落结构看似完整但核心逻辑坍塌\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘skin care products’直译为‘护肤品’在中文语境中合理；问题在于未适配中文日化品类表达习惯——‘剃须产品’作为‘护肤品’的子类需明确其跨界定位（如‘兼具护肤功效的剃须产品’），而译文制造了工具与产品的荒谬从属关系，暴露跨文化概念映射失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重偏离个护/美容领域专业表达规范：‘shaver’在化妆品营销语境中固定指‘使用剃须产品的人’（如‘for sensitive shavers’=‘针对敏感肌剃须者’），译为‘剃须刀’违反行业术语惯例；中文目标读者无法从‘用于……护肤品’推断出该产品自身即为高阶护肤型剃须品，缺乏必要语境锚定\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816977,
+   "id": "chatcmpl-1a7c5349-f6e6-9a52-9b44-e2bc6b5c592a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 522,
+    "prompt_tokens": 719,
+    "total_tokens": 1241
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'often using for better skin care products than the average shaver' 被误译为‘经常用于比一般剃须刀更好的护肤品’，完全颠倒逻辑关系——原文意为‘该剃须产品本身常被用作比普通剃须刀更优的护肤产品’（即它兼具剃须与护肤功能），而非‘被用于其他护肤品’；动词‘using’缺少主语且时态错误（应为被动语态或完成体），‘shaver’被错误译为‘剃须刀’（此处指‘使用者/剃须者’，即‘普通剃须者’，非工具）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘shaver’误译为‘剃须刀’（应为‘剃须者’或‘使用者’）；‘using for better skin care products’结构未被正确归因，将介词for误解为‘用于……之中’而非‘作为……用途’；语法层面忽视了‘is so great and often using’的并列谓语不一致错误（is…using 应为 is…used 或 is…used as），导致语义断裂；段落结构看似完整但核心逻辑坍塌\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘skin care products’直译为‘护肤品’在中文语境中合理；问题在于未适配中文日化品类表达习惯——‘剃须产品’作为‘护肤品’的子类需明确其跨界定位（如‘兼具护肤功效的剃须产品’），而译文制造了工具与产品的荒谬从属关系，暴露跨文化概念映射失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重偏离个护/美容领域专业表达规范：‘shaver’在化妆品营销语境中固定指‘使用剃须产品的人’（如‘for sensitive shavers’=‘针对敏感肌剃须者’），译为‘剃须刀’违反行业术语惯例；中文目标读者无法从‘用于……护肤品’推断出该产品自身即为高阶护肤型剃须品，缺乏必要语境锚定\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义错位：'often using for better skin care products than the average shaver' 被误译为‘经常用于比一般剃须刀更好的护肤品’，完全颠倒逻辑关系——原文意为‘该剃须产品本身常被用作比普通剃须刀更优的护肤产品’（即它兼具剃须与护肤功能），而非‘被用于其他护肤品’；动词‘using’缺少主语且时态错误（应为被动语态或完成体），‘shaver’被错误译为‘剃须刀’（此处指‘使用者/剃须者’，即‘普通剃须者’，非工具）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘shaver’误译为‘剃须刀’（应为‘剃须者’或‘使用者’）；‘using for better skin care products’结构未被正确归因，将介词for误解为‘用于……之中’而非‘作为……用途’；语法层面忽视了‘is so great and often using’的并列谓语不一致错误（is…using 应为 is…used 或 is…used as），导致语义断裂；段落结构看似完整但核心逻辑坍塌\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现文化习语，但‘skin care products’直译为‘护肤品’在中文语境中合理；问题在于未适配中文日化品类表达习惯——‘剃须产品’作为‘护肤品’的子类需明确其跨界定位（如‘兼具护肤功效的剃须产品’），而译文制造了工具与产品的荒谬从属关系，暴露跨文化概念映射失效\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重偏离个护/美容领域专业表达规范：‘shaver’在化妆品营销语境中固定指‘使用剃须产品的人’（如‘for sensitive shavers’=‘针对敏感肌剃须者’），译为‘剃须刀’违反行业术语惯例；中文目标读者无法从‘用于……护肤品’推断出该产品自身即为高阶护肤型剃须品，缺乏必要语境锚定\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016192,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

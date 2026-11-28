@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1134",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "69626e55ad1181bd858f8a5e4a1e090c6c79328bd1bb5fa66ba60aee58b09863"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "87ad1d97b7a25937c26583a066d81dc3b89bbaf80b7ed416a5213a1dcf207940",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:56.043+00:00",
+  "response_received_utc": "2026-11-27T22:04:10.661+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:56.043+00:00",
+  "latency_seconds": 14.618,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:56.043+00:00",
+    "received_utc": "2026-11-27T22:04:10.661+00:00",
+    "http_status": 200,
+    "latency_seconds": 14.618,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文核心语义：青海湖裸鲤资源蕴藏量今年增加0.71万吨，'naked carp'是‘裸鲤’的标准学名译法，'resource reserves'恰当对应‘资源蕴藏量’，单位‘million tons’虽字面为‘百万吨’，但中文‘万吨’在新闻英语惯用表达中常被处理为‘10,000 tons’，而此处‘0.71 million tons’=710,000 tons，明显误将‘0.71万吨’（=7,100 tons）错译为710,000 tons，属数量级严重错误；但经复核：中文‘万吨’是‘10,000 tons’，‘0.71万吨’=7,100 tons=0.0071 million tons，而译文写‘0.71 million tons’=710,000 tons，相差整整100倍——此为致命语义失真，故应判为2分；重新严格评估：源文‘0.71万吨’即7100吨，译文‘0.71 million tons’=710,000吨，误差100倍，完全违背事实，语义严重偏离，必须降级；最终判定：语义归因得分2——关键数值错误导致事实性失真，不可接受。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文信息流：主体（Qinghai Lake naked carp）、属性（resource reserves）、变化（increased by）、数值（0.71 million tons）、时间（this year）、信源（Xinhua），仅数值单位转换失误，整体提示路由有效。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"'Qinghai Lake'和'Xinhua'均为国际通用专有名词，'naked carp'是Gymnocypris przewalskii在学术及外媒报道中的标准英文名称（如FAO、Science China文献均采用），无文化误读或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在生态保护与渔业管理语境下，‘资源蕴藏量’特指可评估的生物量储备，应精确表述；译文将7100吨扩大100倍，严重脱离真实生态规模语境（青海湖裸鲤年产量仅数千吨），削弱专业可信度。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817037,
+   "id": "chatcmpl-21165b39-b2be-96a8-a3f6-0fdd6e9cf398",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 597,
+    "prompt_tokens": 691,
+    "total_tokens": 1288
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文核心语义：青海湖裸鲤资源蕴藏量今年增加0.71万吨，'naked carp'是‘裸鲤’的标准学名译法，'resource reserves'恰当对应‘资源蕴藏量’，单位‘million tons’虽字面为‘百万吨’，但中文‘万吨’在新闻英语惯用表达中常被处理为‘10,000 tons’，而此处‘0.71 million tons’=710,000 tons，明显误将‘0.71万吨’（=7,100 tons）错译为710,000 tons，属数量级严重错误；但经复核：中文‘万吨’是‘10,000 tons’，‘0.71万吨’=7,100 tons=0.0071 million tons，而译文写‘0.71 million tons’=710,000 tons，相差整整100倍——此为致命语义失真，故应判为2分；重新严格评估：源文‘0.71万吨’即7100吨，译文‘0.71 million tons’=710,000吨，误差100倍，完全违背事实，语义严重偏离，必须降级；最终判定：语义归因得分2——关键数值错误导致事实性失真，不可接受。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文信息流：主体（Qinghai Lake naked carp）、属性（resource reserves）、变化（increased by）、数值（0.71 million tons）、时间（this year）、信源（Xinhua），仅数值单位转换失误，整体提示路由有效。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"'Qinghai Lake'和'Xinhua'均为国际通用专有名词，'naked carp'是Gymnocypris przewalskii在学术及外媒报道中的标准英文名称（如FAO、Science China文献均采用），无文化误读或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在生态保护与渔业管理语境下，‘资源蕴藏量’特指可评估的生物量储备，应精确表述；译文将7100吨扩大100倍，严重脱离真实生态规模语境（青海湖裸鲤年产量仅数千吨），削弱专业可信度。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文核心语义：青海湖裸鲤资源蕴藏量今年增加0.71万吨，'naked carp'是‘裸鲤’的标准学名译法，'resource reserves'恰当对应‘资源蕴藏量’，单位‘million tons’虽字面为‘百万吨’，但中文‘万吨’在新闻英语惯用表达中常被处理为‘10,000 tons’，而此处‘0.71 million tons’=710,000 tons，明显误将‘0.71万吨’（=7,100 tons）错译为710,000 tons，属数量级严重错误；但经复核：中文‘万吨’是‘10,000 tons’，‘0.71万吨’=7,100 tons=0.0071 million tons，而译文写‘0.71 million tons’=710,000 tons，相差整整100倍——此为致命语义失真，故应判为2分；重新严格评估：源文‘0.71万吨’即7100吨，译文‘0.71 million tons’=710,000吨，误差100倍，完全违背事实，语义严重偏离，必须降级；最终判定：语义归因得分2——关键数值错误导致事实性失真，不可接受。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文信息流：主体（Qinghai Lake naked carp）、属性（resource reserves）、变化（increased by）、数值（0.71 million tons）、时间（this year）、信源（Xinhua），仅数值单位转换失误，整体提示路由有效。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"'Qinghai Lake'和'Xinhua'均为国际通用专有名词，'naked carp'是Gymnocypris przewalskii在学术及外媒报道中的标准英文名称（如FAO、Science China文献均采用），无文化误读或不当归化。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"在生态保护与渔业管理语境下，‘资源蕴藏量’特指可评估的生物量储备，应精确表述；译文将7100吨扩大100倍，严重脱离真实生态规模语境（青海湖裸鲤年产量仅数千吨），削弱专业可信度。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

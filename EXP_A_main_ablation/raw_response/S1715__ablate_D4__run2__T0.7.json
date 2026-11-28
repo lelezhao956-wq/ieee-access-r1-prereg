@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1715",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4d2f3fee79209c13cb8fa139c0b2a8da8f6a6c5842ed2a398ad13a73d9164979"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c9611c4c6ed739f09c1b15f20a56e6a53b94ddb00792a353779aa789a7390075",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:23.325+00:00",
+  "response_received_utc": "2026-11-27T21:36:24.431+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:23.325+00:00",
+  "latency_seconds": 1.106,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:23.325+00:00",
+    "received_utc": "2026-11-27T21:36:24.431+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.106,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "78fe4fbe-3b18-4771-8895-87bc0faddb87",
+   "object": "chat.completion",
+   "created": 1795815383,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“取消”误译为“cancelled”，导致食物被取消的语义错误，且“如果这些食物不热”的隐含条件（可能指上菜温度或保温状态）未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“取消”译法不当，造成误译；语法结构正确但语义歧义明显，整体传达效果差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特殊文化习语，但“cancelled”在餐饮语境中不自然，目标文化更常用“removed”或“taken off”，译法未做恰当调整。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 182,
+    "total_tokens": 722,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 156
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“取消”误译为“cancelled”，导致食物被取消的语义错误，且“如果这些食物不热”的隐含条件（可能指上菜温度或保温状态）未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“取消”译法不当，造成误译；语法结构正确但语义歧义明显，整体传达效果差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特殊文化习语，但“cancelled”在餐饮语境中不自然，目标文化更常用“removed”或“taken off”，译法未做恰当调整。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“取消”误译为“cancelled”，导致食物被取消的语义错误，且“如果这些食物不热”的隐含条件（可能指上菜温度或保温状态）未准确传达。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“取消”译法不当，造成误译；语法结构正确但语义歧义明显，整体传达效果差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特殊文化习语，但“cancelled”在餐饮语境中不自然，目标文化更常用“removed”或“taken off”，译法未做恰当调整。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00089168,
+ "api_key_env_var": "LLM_API_KEY"
+}

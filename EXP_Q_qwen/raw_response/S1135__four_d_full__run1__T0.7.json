@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1135",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2addbecc53bbaea192bc207558c756cbc7cb17910374599dfc822086ea6a58fd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "7d0eca2141f4e2e4162813767f1b2c2200f76f11da9206474abfd501966b3373",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:18.674+00:00",
+  "response_received_utc": "2026-11-27T22:14:29.301+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:18.674+00:00",
+  "latency_seconds": 10.627,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:18.674+00:00",
+    "received_utc": "2026-11-27T22:14:29.301+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.627,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'漏送餐品'被错译为'missed the meal'（整餐未送达），而实际指部分菜品遗漏；'就一个虾饺给我吃！？'含强烈不满与讽刺语气，译为'I will eat a shrimp dumpling!'语态错误（将来时无依据）、语气弱化、丢失反问与抱怨情感，且未体现'只有一份'的限量贬义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'漏送餐品'处理失当；'就一个……！？'结构未识别为典型汉语强调+反问句式，导致语法结构错配；整体准确性差，段落结构虽简洁但无法传达源文的投诉语境和情绪张力。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射中文外卖投诉语境中'虾饺'作为单样小食在整单中的象征性匮乏（文化上暗示服务敷衍），英文直译'shrimp dumpling'无问题，但缺失'only one'的强调及'给我吃！？'所承载的消费者主权质疑与戏谑控诉，未适配英语投诉话语中常见的'just one?!'或'All I got was...?!'等自然表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台用户投诉这一高语境任务：缺少明确责任指向（'漏送'应体现为'failed to include'或'omitted'而非模糊的'missed'），语气不符合英语消费者评论惯用的直接质问风格（如'Where’s the rest of my order?!'），也未满足本地化服务沟通所需的清晰、问责与情绪可读性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817659,
+   "id": "chatcmpl-61e70f69-0a1b-9146-907a-464240371cb1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 423,
+    "prompt_tokens": 719,
+    "total_tokens": 1142
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'漏送餐品'被错译为'missed the meal'（整餐未送达），而实际指部分菜品遗漏；'就一个虾饺给我吃！？'含强烈不满与讽刺语气，译为'I will eat a shrimp dumpling!'语态错误（将来时无依据）、语气弱化、丢失反问与抱怨情感，且未体现'只有一份'的限量贬义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'漏送餐品'处理失当；'就一个……！？'结构未识别为典型汉语强调+反问句式，导致语法结构错配；整体准确性差，段落结构虽简洁但无法传达源文的投诉语境和情绪张力。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射中文外卖投诉语境中'虾饺'作为单样小食在整单中的象征性匮乏（文化上暗示服务敷衍），英文直译'shrimp dumpling'无问题，但缺失'only one'的强调及'给我吃！？'所承载的消费者主权质疑与戏谑控诉，未适配英语投诉话语中常见的'just one?!'或'All I got was...?!'等自然表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台用户投诉这一高语境任务：缺少明确责任指向（'漏送'应体现为'failed to include'或'omitted'而非模糊的'missed'），语气不符合英语消费者评论惯用的直接质问风格（如'Where’s the rest of my order?!'），也未满足本地化服务沟通所需的清晰、问责与情绪可读性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'漏送餐品'被错译为'missed the meal'（整餐未送达），而实际指部分菜品遗漏；'就一个虾饺给我吃！？'含强烈不满与讽刺语气，译为'I will eat a shrimp dumpling!'语态错误（将来时无依据）、语气弱化、丢失反问与抱怨情感，且未体现'只有一份'的限量贬义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'漏送餐品'处理失当；'就一个……！？'结构未识别为典型汉语强调+反问句式，导致语法结构错配；整体准确性差，段落结构虽简洁但无法传达源文的投诉语境和情绪张力。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未映射中文外卖投诉语境中'虾饺'作为单样小食在整单中的象征性匮乏（文化上暗示服务敷衍），英文直译'shrimp dumpling'无问题，但缺失'only one'的强调及'给我吃！？'所承载的消费者主权质疑与戏谑控诉，未适配英语投诉话语中常见的'just one?!'或'All I got was...?!'等自然表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配外卖平台用户投诉这一高语境任务：缺少明确责任指向（'漏送'应体现为'failed to include'或'omitted'而非模糊的'missed'），语气不符合英语消费者评论惯用的直接质问风格（如'Where’s the rest of my order?!'），也未满足本地化服务沟通所需的清晰、问责与情绪可读性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014212,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

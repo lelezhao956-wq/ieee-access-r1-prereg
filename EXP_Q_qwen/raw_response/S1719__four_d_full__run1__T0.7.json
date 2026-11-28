@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1719",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5501f6b96919ca2669aadf39b5391c2f636f5cd0690f362c88ae2f71074c99d9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5d3219ca816ddb5fba79e79fa4a2431dcdd51e20360b90d37a18fecbbe9a150f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:19.439+00:00",
+  "response_received_utc": "2026-11-27T21:52:30.141+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:19.439+00:00",
+  "latency_seconds": 10.702,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:19.439+00:00",
+    "received_utc": "2026-11-27T21:52:30.141+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.702,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'olive impurity oil' 是严重错误，'impurity' 暗示污染物/杂质油，而源文'橄榄杂质油'实为行业误称，标准术语应为 'olive pomace oil'；'dissolution method' 不准确，应为 'solvent extraction'；缺少'or olive fruit residue oil' 的对应译法，且未体现'精炼'与'提取'的先后逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语（如'橄榄果渣油'→'olive pomace oil'）基本标定正确，但未识别'橄榄杂质油'是中文语境下对 pomace oil 的历史性误称；语法结构清晰，但准确性受术语误译拖累；段落结构简洁对应源文，整体组织符合提示路由步骤要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行必要文化映射：'olive impurity oil' 违反英语食品法规语义惯例（FDA/ISO 禁用'impurity'描述合规食用油），也未向目标文化读者解释该中文名称的行业误用背景，缺乏跨文化调适和专业规范意识。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"部分适配专业语境（使用'pomace oil'），但'impurity oil'严重违背食品科学与贸易领域术语规范；未体现 ISO 2393:2019 或 Codex Stan 210 对橄榄果渣油的定义，缺乏面向国际标准的专业锚定。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816340,
+   "id": "chatcmpl-2cc8e83a-4c60-9419-888e-8255ecbdbf9b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 394,
+    "prompt_tokens": 740,
+    "total_tokens": 1134
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'olive impurity oil' 是严重错误，'impurity' 暗示污染物/杂质油，而源文'橄榄杂质油'实为行业误称，标准术语应为 'olive pomace oil'；'dissolution method' 不准确，应为 'solvent extraction'；缺少'or olive fruit residue oil' 的对应译法，且未体现'精炼'与'提取'的先后逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语（如'橄榄果渣油'→'olive pomace oil'）基本标定正确，但未识别'橄榄杂质油'是中文语境下对 pomace oil 的历史性误称；语法结构清晰，但准确性受术语误译拖累；段落结构简洁对应源文，整体组织符合提示路由步骤要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行必要文化映射：'olive impurity oil' 违反英语食品法规语义惯例（FDA/ISO 禁用'impurity'描述合规食用油），也未向目标文化读者解释该中文名称的行业误用背景，缺乏跨文化调适和专业规范意识。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"部分适配专业语境（使用'pomace oil'），但'impurity oil'严重违背食品科学与贸易领域术语规范；未体现 ISO 2393:2019 或 Codex Stan 210 对橄榄果渣油的定义，缺乏面向国际标准的专业锚定。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键误译：'olive impurity oil' 是严重错误，'impurity' 暗示污染物/杂质油，而源文'橄榄杂质油'实为行业误称，标准术语应为 'olive pomace oil'；'dissolution method' 不准确，应为 'solvent extraction'；缺少'or olive fruit residue oil' 的对应译法，且未体现'精炼'与'提取'的先后逻辑关系。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语（如'橄榄果渣油'→'olive pomace oil'）基本标定正确，但未识别'橄榄杂质油'是中文语境下对 pomace oil 的历史性误称；语法结构清晰，但准确性受术语误译拖累；段落结构简洁对应源文，整体组织符合提示路由步骤要求。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未进行必要文化映射：'olive impurity oil' 违反英语食品法规语义惯例（FDA/ISO 禁用'impurity'描述合规食用油），也未向目标文化读者解释该中文名称的行业误用背景，缺乏跨文化调适和专业规范意识。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"部分适配专业语境（使用'pomace oil'），但'impurity oil'严重违背食品科学与贸易领域术语规范；未体现 ISO 2393:2019 或 Codex Stan 210 对橄榄果渣油的定义，缺乏面向国际标准的专业锚定。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00138,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

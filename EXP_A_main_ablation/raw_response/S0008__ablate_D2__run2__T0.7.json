@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0008",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "31b6416bb58ac66076f22a6faca76ea86a2133ec8f9d3290173cbb9a51555bde"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8d446f5c752d93d84e668d6a1b38a9640b72be817b63df16656cedac9e402a5d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:05.852+00:00",
+  "response_received_utc": "2026-11-27T21:57:08.483+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:05.852+00:00",
+  "latency_seconds": 2.631,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:05.852+00:00",
+    "received_utc": "2026-11-27T21:57:08.483+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.631,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "4bc15707-03d2-45f2-a5cf-20c43800f7f8",
+   "object": "chat.completion",
+   "created": 1795816626,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：将“The Best of Both Worlds”误写为“The Best of Both World”，人名“Worf and Data”未翻译，且“shuttle”误译为“航天飞机”（应为穿梭机或航天飞机，但上下文为星际飞船）；此外，源文隐含的对比（我们看到发射，但视角是从航天飞机内部）在译文中表达不清，造成歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了直译策略，但未对专有名词和文化背景进行适当处理，导致部分信息丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对科幻作品中的专有名词（如剧集名称、人名）进行文化适配或音译，且“shuttle”的翻译不符合科幻语境下的习惯表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配科幻影视领域的术语规范（如“shuttle”应译为“穿梭机”），且剧集名称翻译不准确，缺乏背景信息补充。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 592,
+    "completion_tokens": 273,
+    "total_tokens": 865,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 464
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：将“The Best of Both Worlds”误写为“The Best of Both World”，人名“Worf and Data”未翻译，且“shuttle”误译为“航天飞机”（应为穿梭机或航天飞机，但上下文为星际飞船）；此外，源文隐含的对比（我们看到发射，但视角是从航天飞机内部）在译文中表达不清，造成歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了直译策略，但未对专有名词和文化背景进行适当处理，导致部分信息丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对科幻作品中的专有名词（如剧集名称、人名）进行文化适配或音译，且“shuttle”的翻译不符合科幻语境下的习惯表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配科幻影视领域的术语规范（如“shuttle”应译为“穿梭机”），且剧集名称翻译不准确，缺乏背景信息补充。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：将“The Best of Both Worlds”误写为“The Best of Both World”，人名“Worf and Data”未翻译，且“shuttle”误译为“航天飞机”（应为穿梭机或航天飞机，但上下文为星际飞船）；此外，源文隐含的对比（我们看到发射，但视角是从航天飞机内部）在译文中表达不清，造成歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本遵循了直译策略，但未对专有名词和文化背景进行适当处理，导致部分信息丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未对科幻作品中的专有名词（如剧集名称、人名）进行文化适配或音译，且“shuttle”的翻译不符合科幻语境下的习惯表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配科幻影视领域的术语规范（如“shuttle”应译为“穿梭机”），且剧集名称翻译不准确，缺乏背景信息补充。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00155856,
+ "api_key_env_var": "LLM_API_KEY"
+}

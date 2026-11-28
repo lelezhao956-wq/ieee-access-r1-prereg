@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0243",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "64987bd62472708dba3607021df9365da83c83e612039f9af4fc90179e5bfca0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1dcba1686a5043fd275cda93b34c744428982b16ab69efc541cb0aaef665fca4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:33:36.210+00:00",
+  "response_received_utc": "2026-11-27T21:33:45.044+00:00",
+  "first_request_sent_utc": "2026-11-27T21:33:36.210+00:00",
+  "latency_seconds": 8.834,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:33:36.210+00:00",
+    "received_utc": "2026-11-27T21:33:45.044+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.834,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文‘他们都被杀了’基本传达了源文‘They'd all have been killed’的核心语义，但弱化了原句的虚拟语气和完成体所隐含的‘本会（但实际未发生）’的反事实意味，丢失了‘would have been’的假设性与未实现性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的命题内容和主谓结构，未添加、删减或错置关键信息，动词‘杀’、主语‘他们’、全称量词‘都’均对应得当，指令理解与执行精准。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句无文化专有项（如习语、制度、宗教概念等），中英文在生死表述上具有高度语义对等性，‘被杀’为自然、中性、无文化负载的标准表达，符合中文读者认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文使用过去将来完成时（would have been killed），强烈暗示该事件是相对于某一过去时间点的未实现假设（如‘If they’d stayed, they’d all have been killed’），而译文‘都被杀了’在中文里默认为已实现的完成事实，缺乏语境所需的虚拟/条件锚点，易引发事实性误读。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815217,
+   "id": "chatcmpl-9c7068d8-0924-921b-93d5-ee867e05960c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 660,
+    "total_tokens": 1002
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文‘他们都被杀了’基本传达了源文‘They'd all have been killed’的核心语义，但弱化了原句的虚拟语气和完成体所隐含的‘本会（但实际未发生）’的反事实意味，丢失了‘would have been’的假设性与未实现性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的命题内容和主谓结构，未添加、删减或错置关键信息，动词‘杀’、主语‘他们’、全称量词‘都’均对应得当，指令理解与执行精准。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句无文化专有项（如习语、制度、宗教概念等），中英文在生死表述上具有高度语义对等性，‘被杀’为自然、中性、无文化负载的标准表达，符合中文读者认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文使用过去将来完成时（would have been killed），强烈暗示该事件是相对于某一过去时间点的未实现假设（如‘If they’d stayed, they’d all have been killed’），而译文‘都被杀了’在中文里默认为已实现的完成事实，缺乏语境所需的虚拟/条件锚点，易引发事实性误读。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文‘他们都被杀了’基本传达了源文‘They'd all have been killed’的核心语义，但弱化了原句的虚拟语气和完成体所隐含的‘本会（但实际未发生）’的反事实意味，丢失了‘would have been’的假设性与未实现性。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的命题内容和主谓结构，未添加、删减或错置关键信息，动词‘杀’、主语‘他们’、全称量词‘都’均对应得当，指令理解与执行精准。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句无文化专有项（如习语、制度、宗教概念等），中英文在生死表述上具有高度语义对等性，‘被杀’为自然、中性、无文化负载的标准表达，符合中文读者认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文使用过去将来完成时（would have been killed），强烈暗示该事件是相对于某一过去时间点的未实现假设（如‘If they’d stayed, they’d all have been killed’），而译文‘都被杀了’在中文里默认为已实现的完成事实，缺乏语境所需的虚拟/条件锚点，易引发事实性误读。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001212,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

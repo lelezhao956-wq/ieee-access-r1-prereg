@@ -1,0 +1,104 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0193",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b3221393390b90187d3c9e9103c91b18854cf8fafc00b1b317770b478f3df50b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "081cfb36a1be74ded455b12f5356c8838f022dd2542e73addd1f4ae79f815356",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:37:36.563+00:00",
+  "response_received_utc": "2026-11-27T22:37:38.343+00:00",
+  "first_request_sent_utc": "2026-11-27T22:37:36.563+00:00",
+  "latency_seconds": 1.78,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:37:36.563+00:00",
+    "received_utc": "2026-11-27T22:37:38.343+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.78,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c10e2f01-b75b-4879-9a29-a8feaaf652e8",
+   "object": "chat.completion",
+   "created": 1795819056,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'will quietly breathe a sigh of relief'误译为'会悄悄地松一口气'，时态和情态不准确；'no pictures...have been leaked - yet'的否定结构被拆成'还没有被泄露--还没有'，语义重复且丢失了'no pictures'的强调；'breath'（应为breathe）的拼写不影响理解，但整体语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'quietly breathe a sigh of relief'译为'悄悄地松一口气'基本达意但时态情态有偏差；'no pictures...leaked - yet'的否定强调未准确再现，存在语义丢失和冗余重复；语法结构上中文'还没有被泄露--还没有'造成歧义和重复，段落意思传达不够清楚。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'quietly breathe a sigh of relief'是英语常见习语，译为'悄悄地松一口气'基本可理解，但未完全体现'quietly'的隐秘性和'relief'的如释重负感；'--yet'的强调语气在中文中用'--还没有'处理，符合中文表达习惯但略显生硬，整体跨文化适应尚可。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 552,
+    "completion_tokens": 303,
+    "total_tokens": 855,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 296
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'will quietly breathe a sigh of relief'误译为'会悄悄地松一口气'，时态和情态不准确；'no pictures...have been leaked - yet'的否定结构被拆成'还没有被泄露--还没有'，语义重复且丢失了'no pictures'的强调；'breath'（应为breathe）的拼写不影响理解，但整体语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'quietly breathe a sigh of relief'译为'悄悄地松一口气'基本达意但时态情态有偏差；'no pictures...leaked - yet'的否定强调未准确再现，存在语义丢失和冗余重复；语法结构上中文'还没有被泄露--还没有'造成歧义和重复，段落意思传达不够清楚。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'quietly breathe a sigh of relief'是英语常见习语，译为'悄悄地松一口气'基本可理解，但未完全体现'quietly'的隐秘性和'relief'的如释重负感；'--yet'的强调语气在中文中用'--还没有'处理，符合中文表达习惯但略显生硬，整体跨文化适应尚可。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'will quietly breathe a sigh of relief'误译为'会悄悄地松一口气'，时态和情态不准确；'no pictures...have been leaked - yet'的否定结构被拆成'还没有被泄露--还没有'，语义重复且丢失了'no pictures'的强调；'breath'（应为breathe）的拼写不影响理解，但整体语义传达不完整。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'quietly breathe a sigh of relief'译为'悄悄地松一口气'基本达意但时态情态有偏差；'no pictures...leaked - yet'的否定强调未准确再现，存在语义丢失和冗余重复；语法结构上中文'还没有被泄露--还没有'造成歧义和重复，段落意思传达不够清楚。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'quietly breathe a sigh of relief'是英语常见习语，译为'悄悄地松一口气'基本可理解，但未完全体现'quietly'的隐秘性和'relief'的如释重负感；'--yet'的强调语气在中文中用'--还没有'处理，符合中文表达习惯但略显生硬，整体跨文化适应尚可。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151312,
+ "api_key_env_var": "LLM_API_KEY"
+}

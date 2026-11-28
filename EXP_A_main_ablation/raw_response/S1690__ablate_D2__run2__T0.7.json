@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1690",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "480729a495176fbf189a9121bf7d9eb00b22217bd71af6fdd30582e3732812ce"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74f49740169a39da558b7586c005c965d37591bf9641f78364c9ae7bdc8342d2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:20.848+00:00",
+  "response_received_utc": "2026-11-27T22:09:23.670+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:20.848+00:00",
+  "latency_seconds": 2.821,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:20.848+00:00",
+    "received_utc": "2026-11-27T22:09:23.670+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.821,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8d36980b-f624-4bf2-949c-cf84eb1b5525",
+   "object": "chat.completion",
+   "created": 1795817361,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'九歌图'被译为'Nine Pines'（九棵松），完全丢失原意（《九歌图》为画作名称）；'正版书籍闪电发货'译为'genuine book lightning delivery'，语义生硬且丢失'正版'的授权正品含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按用户指定的评估维度（语义归因、文化映射、语境锚定）结构化输出，而是将维度混入评分键，且遗漏'文化映射'与'语境锚定'的独立评分。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化专名'九歌图'（楚辞文化意象），误译为植物名，未做任何跨文化适应或背景补充。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配书籍销售语境：'genuine book'不符合英文电商表达（应为'authentic copy'），'lightning delivery'也不自然（应为'lightning-fast shipping'）。\"},\n  \"overall_score\": 1\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 537,
+    "completion_tokens": 274,
+    "total_tokens": 811,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 153
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'九歌图'被译为'Nine Pines'（九棵松），完全丢失原意（《九歌图》为画作名称）；'正版书籍闪电发货'译为'genuine book lightning delivery'，语义生硬且丢失'正版'的授权正品含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按用户指定的评估维度（语义归因、文化映射、语境锚定）结构化输出，而是将维度混入评分键，且遗漏'文化映射'与'语境锚定'的独立评分。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化专名'九歌图'（楚辞文化意象），误译为植物名，未做任何跨文化适应或背景补充。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配书籍销售语境：'genuine book'不符合英文电商表达（应为'authentic copy'），'lightning delivery'也不自然（应为'lightning-fast shipping'）。\"},\n  \"overall_score\": 1\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重误译：'九歌图'被译为'Nine Pines'（九棵松），完全丢失原意（《九歌图》为画作名称）；'正版书籍闪电发货'译为'genuine book lightning delivery'，语义生硬且丢失'正版'的授权正品含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未按用户指定的评估维度（语义归因、文化映射、语境锚定）结构化输出，而是将维度混入评分键，且遗漏'文化映射'与'语境锚定'的独立评分。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全未处理文化专名'九歌图'（楚辞文化意象），误译为植物名，未做任何跨文化适应或背景补充。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配书籍销售语境：'genuine book'不符合英文电商表达（应为'authentic copy'），'lightning delivery'也不自然（应为'lightning-fast shipping'）。\"},\n  \"overall_score\": 1\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00125668,
+ "api_key_env_var": "LLM_API_KEY"
+}

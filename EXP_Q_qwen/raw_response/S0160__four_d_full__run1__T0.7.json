@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0160",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "96236da881a909bb25b5f1e53d91c4acdad683e8b5e90f2e342c15c81f4897d0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1abcfda5006f9a8369ba9a5b75bb66e0af5e6ac17ce05d9c051d8d49fbe65d8e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:15.340+00:00",
+  "response_received_utc": "2026-11-27T22:09:24.005+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:15.340+00:00",
+  "latency_seconds": 8.665,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:15.340+00:00",
+    "received_utc": "2026-11-27T22:09:24.005+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.665,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'turn the device completely'被错译为'完全转动设备'（字面直译），实指'彻底关机/强制重启'；'per 30 seconds'误译为'每隔30秒'，正确应为'持续按住30秒'；动词'leave your finger pressing'结构理解错误，导致动作逻辑颠倒。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'power button'译法恰当，但'turn the device completely'和'per 30 seconds'处理完全错误；语法层面将时间状语误作重复频率，造成动作指令失效；整体结构虽简洁但含义与源文根本相悖。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用中文技术文档常见表达（如'长按电源键30秒'），但'电源按钮'符合中文硬件术语规范；无文化习语，故未产生文化冲突，仅因专业表达失当削弱本地化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配电子设备操作指南的专业语境：未采用行业标准表述（如'长按'、'强制重启'、'关机'），缺乏技术准确性与用户指导有效性，不符合中文消费电子说明书的语言风格与功能要求。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817356,
+   "id": "chatcmpl-4de8041c-9311-9ed8-bb57-b4c5f20e822d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 711,
+    "total_tokens": 1044
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'turn the device completely'被错译为'完全转动设备'（字面直译），实指'彻底关机/强制重启'；'per 30 seconds'误译为'每隔30秒'，正确应为'持续按住30秒'；动词'leave your finger pressing'结构理解错误，导致动作逻辑颠倒。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'power button'译法恰当，但'turn the device completely'和'per 30 seconds'处理完全错误；语法层面将时间状语误作重复频率，造成动作指令失效；整体结构虽简洁但含义与源文根本相悖。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用中文技术文档常见表达（如'长按电源键30秒'），但'电源按钮'符合中文硬件术语规范；无文化习语，故未产生文化冲突，仅因专业表达失当削弱本地化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配电子设备操作指南的专业语境：未采用行业标准表述（如'长按'、'强制重启'、'关机'），缺乏技术准确性与用户指导有效性，不符合中文消费电子说明书的语言风格与功能要求。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义误译：'turn the device completely'被错译为'完全转动设备'（字面直译），实指'彻底关机/强制重启'；'per 30 seconds'误译为'每隔30秒'，正确应为'持续按住30秒'；动词'leave your finger pressing'结构理解错误，导致动作逻辑颠倒。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'power button'译法恰当，但'turn the device completely'和'per 30 seconds'处理完全错误；语法层面将时间状语误作重复频率，造成动作指令失效；整体结构虽简洁但含义与源文根本相悖。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用中文技术文档常见表达（如'长按电源键30秒'），但'电源按钮'符合中文硬件术语规范；无文化习语，故未产生文化冲突，仅因专业表达失当削弱本地化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不适配电子设备操作指南的专业语境：未采用行业标准表述（如'长按'、'强制重启'、'关机'），缺乏技术准确性与用户指导有效性，不符合中文消费电子说明书的语言风格与功能要求。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012348,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

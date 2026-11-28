@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0051",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7391f03573aea68a0ba419c1f3a112c6a179bd54c868fced5cc32877678993ee"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "108374e63e913fc5134d9900c51f40304fbaecfdc77c5ce98d3722e03706c544",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:46:13.670+00:00",
+  "response_received_utc": "2026-11-27T22:46:16.388+00:00",
+  "first_request_sent_utc": "2026-11-27T22:46:13.670+00:00",
+  "latency_seconds": 2.718,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:46:13.670+00:00",
+    "received_utc": "2026-11-27T22:46:16.388+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.718,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "eb0d7c4f-5758-4413-bd59-70da3c4d3139",
+   "object": "chat.completion",
+   "created": 1795819573,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“at the very least”译成“至少”不够准确，“morbidly obese”译成“病态肥胖”可接受但“have lost all this weight”译成“已经减掉了这么多体重”丢失了“all”的强调，“excess skin”译成“皮肤过多”不自然，“deterred”译成“阻止”不准确，“bothered/deterred approximately no one”译成“几乎没有人打扰/阻止过”意思扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“deter”应译为“吓退”或“使退缩”，“excess skin”应译为“多余的皮肤”，“bothered”应译为“困扰”，译文未能准确传达源文含义，且存在语义丢失和误译，段落结构虽保留但意思传达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言习惯，如“皮肤过多”不符合中文表达，“在我的经验中”生硬，且未提供足够背景帮助读者理解“excess skin”在减肥语境下的含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配任务背景，专业术语翻译不准确，语言风格不自然，未能满足目标语言在相关语境下的表达要求。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 648,
+    "completion_tokens": 354,
+    "total_tokens": 1002,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 136
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“at the very least”译成“至少”不够准确，“morbidly obese”译成“病态肥胖”可接受但“have lost all this weight”译成“已经减掉了这么多体重”丢失了“all”的强调，“excess skin”译成“皮肤过多”不自然，“deterred”译成“阻止”不准确，“bothered/deterred approximately no one”译成“几乎没有人打扰/阻止过”意思扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“deter”应译为“吓退”或“使退缩”，“excess skin”应译为“多余的皮肤”，“bothered”应译为“困扰”，译文未能准确传达源文含义，且存在语义丢失和误译，段落结构虽保留但意思传达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言习惯，如“皮肤过多”不符合中文表达，“在我的经验中”生硬，且未提供足够背景帮助读者理解“excess skin”在减肥语境下的含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配任务背景，专业术语翻译不准确，语言风格不自然，未能满足目标语言在相关语境下的表达要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处语义遗漏和误译，如“at the very least”译成“至少”不够准确，“morbidly obese”译成“病态肥胖”可接受但“have lost all this weight”译成“已经减掉了这么多体重”丢失了“all”的强调，“excess skin”译成“皮肤过多”不自然，“deterred”译成“阻止”不准确，“bothered/deterred approximately no one”译成“几乎没有人打扰/阻止过”意思扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语翻译不当，如“deter”应译为“吓退”或“使退缩”，“excess skin”应译为“多余的皮肤”，“bothered”应译为“困扰”，译文未能准确传达源文含义，且存在语义丢失和误译，段落结构虽保留但意思传达不清。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配目标语言习惯，如“皮肤过多”不符合中文表达，“在我的经验中”生硬，且未提供足够背景帮助读者理解“excess skin”在减肥语境下的含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配任务背景，专业术语翻译不准确，语言风格不自然，未能满足目标语言在相关语境下的表达要求。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156224,
+ "api_key_env_var": "LLM_API_KEY"
+}

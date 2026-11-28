@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1215",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1e8a39d95bfce4b41c3e0fea33db2118a1e8a07435df08fec0ab3f40f994f40d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a2a9d0f3e67f0a24ce34d08c7ef20915793f5c5f9f4a7ab924ba0b0570669158",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:02:42.566+00:00",
+  "response_received_utc": "2026-11-27T23:02:44.026+00:00",
+  "first_request_sent_utc": "2026-11-27T23:02:42.566+00:00",
+  "latency_seconds": 1.46,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:02:42.566+00:00",
+    "received_utc": "2026-11-27T23:02:44.026+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.46,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "adc066c1-65b4-4b33-a1dd-c6818c3a582c",
+   "object": "chat.completion",
+   "created": 1795820562,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达原文意思，但'足疗保健'误译为'pedicure and healthcare'（pedicure指修脚，非足疗），'国美小编'译为'the author of Gome'丢失'小编'的编辑身份，'对朋友们有所帮助'泛化为'help people who concern about it'，存在语义偏移。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'足浴盆'译为'foot tubs'可接受，但'足疗保健'处理不当；语法结构基本正确，但'provide good pedicure and healthcare effect'搭配生硬，'help people who concern about it'表达不自然，准确性受误译影响。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'国美小编'是中文电商/媒体语境下的特定身份，译文'the author of Gome'未体现编辑角色，目标文化读者难以理解其机构背景；'足疗'作为中医保健概念被误译为'pedicure'，造成文化概念错位。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 266,
+    "total_tokens": 846,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 324
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达原文意思，但'足疗保健'误译为'pedicure and healthcare'（pedicure指修脚，非足疗），'国美小编'译为'the author of Gome'丢失'小编'的编辑身份，'对朋友们有所帮助'泛化为'help people who concern about it'，存在语义偏移。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'足浴盆'译为'foot tubs'可接受，但'足疗保健'处理不当；语法结构基本正确，但'provide good pedicure and healthcare effect'搭配生硬，'help people who concern about it'表达不自然，准确性受误译影响。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'国美小编'是中文电商/媒体语境下的特定身份，译文'the author of Gome'未体现编辑角色，目标文化读者难以理解其机构背景；'足疗'作为中医保健概念被误译为'pedicure'，造成文化概念错位。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达原文意思，但'足疗保健'误译为'pedicure and healthcare'（pedicure指修脚，非足疗），'国美小编'译为'the author of Gome'丢失'小编'的编辑身份，'对朋友们有所帮助'泛化为'help people who concern about it'，存在语义偏移。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'足浴盆'译为'foot tubs'可接受，但'足疗保健'处理不当；语法结构基本正确，但'provide good pedicure and healthcare effect'搭配生硬，'help people who concern about it'表达不自然，准确性受误译影响。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'国美小编'是中文电商/媒体语境下的特定身份，译文'the author of Gome'未体现编辑角色，目标文化读者难以理解其机构背景；'足疗'作为中医保健概念被误译为'pedicure'，造成文化概念错位。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00139312,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0190",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f231c1eb88db81ffba6297be56b24ba1a5287f2fd7e2b8061c45991408214782"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "2f7caec39aa9b9c5d3c43682d58c36255eca147ae1b3a873e78b78c9e606a436",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:13.907+00:00",
+  "response_received_utc": "2026-11-27T21:42:15.488+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:13.907+00:00",
+  "latency_seconds": 1.581,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:13.907+00:00",
+    "received_utc": "2026-11-27T21:42:15.488+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.581,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a843d3b4-4323-4cdb-b036-72c49974d1bc",
+   "object": "chat.completion",
+   "created": 1795815734,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文的语义，但将“all the things you might count”直译为“所有你可能计算的事情”略显生硬，可能造成理解障碍，且“where we have the most support of all”译为“得到最多支持的地方”正确但稍显冗长。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语处理基本恰当，但“count”译为“计算”在语境中不够自然，可考虑“考量”或“列举”；整体准确性较高，但存在轻微语义丢失（如“of all”的强调意味未充分体现）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的语言风格，未涉及复杂文化要素，但“华盛顿”可能指代华盛顿州或华盛顿特区，译文未提供足够背景信息，可能造成歧义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文在一般语境下可理解，但“计算的事情”不符合中文习惯表达，且缺乏对“华盛顿”具体指代的说明，影响读者理解源文细节。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 294,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 442
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文的语义，但将“all the things you might count”直译为“所有你可能计算的事情”略显生硬，可能造成理解障碍，且“where we have the most support of all”译为“得到最多支持的地方”正确但稍显冗长。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语处理基本恰当，但“count”译为“计算”在语境中不够自然，可考虑“考量”或“列举”；整体准确性较高，但存在轻微语义丢失（如“of all”的强调意味未充分体现）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的语言风格，未涉及复杂文化要素，但“华盛顿”可能指代华盛顿州或华盛顿特区，译文未提供足够背景信息，可能造成歧义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文在一般语境下可理解，但“计算的事情”不符合中文习惯表达，且缺乏对“华盛顿”具体指代的说明，影响读者理解源文细节。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文的语义，但将“all the things you might count”直译为“所有你可能计算的事情”略显生硬，可能造成理解障碍，且“where we have the most support of all”译为“得到最多支持的地方”正确但稍显冗长。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语处理基本恰当，但“count”译为“计算”在语境中不够自然，可考虑“考量”或“列举”；整体准确性较高，但存在轻微语义丢失（如“of all”的强调意味未充分体现）。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配目标文化的语言风格，未涉及复杂文化要素，但“华盛顿”可能指代华盛顿州或华盛顿特区，译文未提供足够背景信息，可能造成歧义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文在一般语境下可理解，但“计算的事情”不符合中文习惯表达，且缺乏对“华盛顿”具体指代的说明，影响读者理解源文细节。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00162056,
+ "api_key_env_var": "LLM_API_KEY"
+}

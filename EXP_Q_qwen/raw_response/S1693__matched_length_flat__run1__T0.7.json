@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1693",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caca22db824e50ff644e8da5861588846abf73ec95c677586ad85f4351110eec"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0a12a2a31e558593ddff73b085617c7fa5b992139815db012c308054b5232ec7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:43.228+00:00",
+  "response_received_utc": "2026-11-27T22:01:53.700+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:43.228+00:00",
+  "latency_seconds": 10.471,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:43.228+00:00",
+    "received_utc": "2026-11-27T22:01:53.700+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.471,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义偏差：'短版'被误译为'short version'（应为'weakness'或'shortcoming'），'亮哥'直译为'Liang Ge'未作适当文化处理，且'面部表情管理比较差'生硬直译，未能准确传达'不擅于控制/展现自然表情'的原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传递了源文核心信息（表情不自然、摄影师抓拍精彩瞬间），但关键概念错译导致指令性/描述性意图部分失真，如将自嘲语气弱化为字面陈述，提示意图锚定不够精准。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'亮哥'作为中式亲切称呼直译为'Liang Ge'缺乏英语社交称谓适配（如'Photographer Liang'或'Brother Liang'更妥），'短版'属中文网络俚语，译为'short version'完全脱离文化语境，造成理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出摄影场景和人际互动语境，但未体现原文轻松自嘲的口语语体风格，句式僵硬（如'I think this is also...'冗余且不自然），人物关系（摄影师与被摄者之间的熟络感）未有效传递。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816904,
+   "id": "chatcmpl-0b056686-e9fe-9028-994c-cdc09f822dda",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 710,
+    "total_tokens": 1055
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义偏差：'短版'被误译为'short version'（应为'weakness'或'shortcoming'），'亮哥'直译为'Liang Ge'未作适当文化处理，且'面部表情管理比较差'生硬直译，未能准确传达'不擅于控制/展现自然表情'的原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传递了源文核心信息（表情不自然、摄影师抓拍精彩瞬间），但关键概念错译导致指令性/描述性意图部分失真，如将自嘲语气弱化为字面陈述，提示意图锚定不够精准。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'亮哥'作为中式亲切称呼直译为'Liang Ge'缺乏英语社交称谓适配（如'Photographer Liang'或'Brother Liang'更妥），'短版'属中文网络俚语，译为'short version'完全脱离文化语境，造成理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出摄影场景和人际互动语境，但未体现原文轻松自嘲的口语语体风格，句式僵硬（如'I think this is also...'冗余且不自然），人物关系（摄影师与被摄者之间的熟络感）未有效传递。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义偏差：'短版'被误译为'short version'（应为'weakness'或'shortcoming'），'亮哥'直译为'Liang Ge'未作适当文化处理，且'面部表情管理比较差'生硬直译，未能准确传达'不擅于控制/展现自然表情'的原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传递了源文核心信息（表情不自然、摄影师抓拍精彩瞬间），但关键概念错译导致指令性/描述性意图部分失真，如将自嘲语气弱化为字面陈述，提示意图锚定不够精准。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'亮哥'作为中式亲切称呼直译为'Liang Ge'缺乏英语社交称谓适配（如'Photographer Liang'或'Brother Liang'更妥），'短版'属中文网络俚语，译为'short version'完全脱离文化语境，造成理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出摄影场景和人际互动语境，但未体现原文轻松自嘲的口语语体风格，句式僵硬（如'I think this is also...'冗余且不自然），人物关系（摄影师与被摄者之间的熟络感）未有效传递。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001258,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1056",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1add43757f9e8edfd32b395eec2f6d3ba8ec7c2a3140ac293e94ac42ad2e5a98"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "fb6f6f4269447fffa70839be28068151986d798fa44220ca6a286d185ad2b5b9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:49:58.085+00:00",
+  "response_received_utc": "2026-11-27T22:50:00.460+00:00",
+  "first_request_sent_utc": "2026-11-27T22:49:58.085+00:00",
+  "latency_seconds": 2.375,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:49:58.085+00:00",
+    "received_utc": "2026-11-27T22:50:00.460+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.375,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "21b00645-99e9-4ff5-941a-ea949c907393",
+   "object": "chat.completion",
+   "created": 1795819798,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要意思，但存在关键误译：将“参茸”译为“ginseng matsutake”（人参松茸），而“茸”应指鹿茸，导致语义偏差；此外“补脑”译为“tonifying brain”生硬但可理解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“白木耳”译为“white agaric”可接受，但“平性”译为“flat nature”不地道；“参茸”误译明显；整体准确度中等。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中医术语的翻译部分采用了直译（如“tonifying kidney”），但“参茸”误译丢失了文化内涵，且“Yin deficiency”等术语未加解释，可能影响目标读者理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配中医说明文体，但部分术语翻译不统一（如“补气”译为“tonifying qi”而“和血”译为“harmonizing blood”），且“参茸”误译降低了专业性。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 285,
+    "total_tokens": 1053,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 256
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要意思，但存在关键误译：将“参茸”译为“ginseng matsutake”（人参松茸），而“茸”应指鹿茸，导致语义偏差；此外“补脑”译为“tonifying brain”生硬但可理解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“白木耳”译为“white agaric”可接受，但“平性”译为“flat nature”不地道；“参茸”误译明显；整体准确度中等。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中医术语的翻译部分采用了直译（如“tonifying kidney”），但“参茸”误译丢失了文化内涵，且“Yin deficiency”等术语未加解释，可能影响目标读者理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配中医说明文体，但部分术语翻译不统一（如“补气”译为“tonifying qi”而“和血”译为“harmonizing blood”），且“参茸”误译降低了专业性。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要意思，但存在关键误译：将“参茸”译为“ginseng matsutake”（人参松茸），而“茸”应指鹿茸，导致语义偏差；此外“补脑”译为“tonifying brain”生硬但可理解。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“白木耳”译为“white agaric”可接受，但“平性”译为“flat nature”不地道；“参茸”误译明显；整体准确度中等。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中医术语的翻译部分采用了直译（如“tonifying kidney”），但“参茸”误译丢失了文化内涵，且“Yin deficiency”等术语未加解释，可能影响目标读者理解。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配中医说明文体，但部分术语翻译不统一（如“补气”译为“tonifying qi”而“和血”译为“harmonizing blood”），且“参茸”误译降低了专业性。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00140624,
+ "api_key_env_var": "LLM_API_KEY"
+}

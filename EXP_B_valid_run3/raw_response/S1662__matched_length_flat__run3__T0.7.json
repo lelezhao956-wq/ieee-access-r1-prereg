@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "B",
+ "provider": "deepseek",
+ "item_id": "S1662",
+ "condition": "matched_length_flat",
+ "run": 3,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9bd216148b69e3d8f4ddca4543adcc1b2f48f76256945096e1cd348dbf55a75a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ef06d029235de42bce3a3cd0cb1080799fce1199d98421381c2902eee6a5d0ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:05.462+00:00",
+  "response_received_utc": "2026-11-27T22:44:07.155+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:05.462+00:00",
+  "latency_seconds": 1.693,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:05.462+00:00",
+    "received_utc": "2026-11-27T22:44:07.155+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.693,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "02dc61cc-9d72-480a-9800-822d52237030",
+   "object": "chat.completion",
+   "created": 1795819445,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将询问是否同一位骑手配送的疑问句误译为过去时感叹句，且'give it to me'改变了'送'的配送含义，语义偏离较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文为一般疑问句，译文用感叹号且时态错误，未能正确路由疑问语气。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"骑手配送场景在英语文化中可理解，无显著文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离配送语境，将'送'误解为'give'，且时态与语境不符。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 188,
+    "total_tokens": 818,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 246
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将询问是否同一位骑手配送的疑问句误译为过去时感叹句，且'give it to me'改变了'送'的配送含义，语义偏离较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文为一般疑问句，译文用感叹号且时态错误，未能正确路由疑问语气。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"骑手配送场景在英语文化中可理解，无显著文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离配送语境，将'送'误解为'give'，且时态与语境不符。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将询问是否同一位骑手配送的疑问句误译为过去时感叹句，且'give it to me'改变了'送'的配送含义，语义偏离较大。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"源文为一般疑问句，译文用感叹号且时态错误，未能正确路由疑问语气。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"骑手配送场景在英语文化中可理解，无显著文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离配送语境，将'送'误解为'give'，且时态与语境不符。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00100568,
+ "api_key_env_var": "LLM_API_KEY"
+}

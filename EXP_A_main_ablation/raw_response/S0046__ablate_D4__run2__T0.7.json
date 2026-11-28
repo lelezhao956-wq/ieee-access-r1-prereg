@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0046",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "650ae0bf2b92d0819c4866229c585206f41dafd48cad3632c1ad62f95a1d4340"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8cc97a9fd2d8a08eebdf53b1fdc8ee81fd3083df458dfbd81ee8707ab12f4b15",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:31.081+00:00",
+  "response_received_utc": "2026-11-27T21:39:32.748+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:31.081+00:00",
+  "latency_seconds": 1.667,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:31.081+00:00",
+    "received_utc": "2026-11-27T21:39:32.748+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.667,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f0d75451-f54c-44f8-af24-4033f7efe1f1",
+   "object": "chat.completion",
+   "created": 1795815571,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处关键术语误译（如'all-action display'译为'全动作表演'、'try'译为'尝试'、'class'译为'班级'），导致语义严重失真，但部分结构信息得以保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'try'（达阵）和'class'（水准）的误译未得到纠正，整体准确性差，但反馈步骤基本遵循。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"橄榄球文化术语（'try'、'one-way traffic'）被字面直译，未考虑目标文化背景，造成理解障碍。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 181,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 226
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处关键术语误译（如'all-action display'译为'全动作表演'、'try'译为'尝试'、'class'译为'班级'），导致语义严重失真，但部分结构信息得以保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'try'（达阵）和'class'（水准）的误译未得到纠正，整体准确性差，但反馈步骤基本遵循。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"橄榄球文化术语（'try'、'one-way traffic'）被字面直译，未考虑目标文化背景，造成理解障碍。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"多处关键术语误译（如'all-action display'译为'全动作表演'、'try'译为'尝试'、'class'译为'班级'），导致语义严重失真，但部分结构信息得以保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'try'（达阵）和'class'（水准）的误译未得到纠正，整体准确性差，但反馈步骤基本遵循。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"橄榄球文化术语（'try'、'one-way traffic'）被字面直译，未考虑目标文化背景，造成理解障碍。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00095768,
+ "api_key_env_var": "LLM_API_KEY"
+}

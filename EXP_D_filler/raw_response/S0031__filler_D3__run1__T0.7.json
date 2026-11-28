@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0031",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ec06d861ea721fe7ce0eaf60d3bd876297cdf56bf87d9ee686303ca080b0f84e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "83af66cbb0c4b295d4ac2657497d6ae9c399b945316b088241fee5ad62155da0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:16.223+00:00",
+  "response_received_utc": "2026-11-27T22:35:18.322+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:16.223+00:00",
+  "latency_seconds": 2.099,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:16.223+00:00",
+    "received_utc": "2026-11-27T22:35:18.322+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.099,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "762e9fb4-76db-4174-b9a7-528b72430b3a",
+   "object": "chat.completion",
+   "created": 1795818916,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误：'capped by'误译为'被...封盖'，'captivating try'误译为'迷人的尝试'（应为'精彩的达阵'），'showed his class'误译为'展示他的班级'，'one-way traffic'误译为'单向交通'，且丢失了'from the moment'的语义关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'captivating try'和'showed his class'译法不当，未能准确传达源文含义，多处误译和语义丢失导致整体信息失真。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"橄榄球术语'try'（达阵）和'one-way traffic'（一边倒）的文化含义未正确映射，译文读者难以理解源文所描述的体育场景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配体育报道的语境要求，专业术语误译且语言表达生硬，缺乏对橄榄球背景知识的恰当处理。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 726,
+    "completion_tokens": 269,
+    "total_tokens": 995,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 598
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误：'capped by'误译为'被...封盖'，'captivating try'误译为'迷人的尝试'（应为'精彩的达阵'），'showed his class'误译为'展示他的班级'，'one-way traffic'误译为'单向交通'，且丢失了'from the moment'的语义关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'captivating try'和'showed his class'译法不当，未能准确传达源文含义，多处误译和语义丢失导致整体信息失真。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"橄榄球术语'try'（达阵）和'one-way traffic'（一边倒）的文化含义未正确映射，译文读者难以理解源文所描述的体育场景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配体育报道的语境要求，专业术语误译且语言表达生硬，缺乏对橄榄球背景知识的恰当处理。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义错误：'capped by'误译为'被...封盖'，'captivating try'误译为'迷人的尝试'（应为'精彩的达阵'），'showed his class'误译为'展示他的班级'，'one-way traffic'误译为'单向交通'，且丢失了'from the moment'的语义关系。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'captivating try'和'showed his class'译法不当，未能准确传达源文含义，多处误译和语义丢失导致整体信息失真。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"橄榄球术语'try'（达阵）和'one-way traffic'（一边倒）的文化含义未正确映射，译文读者难以理解源文所描述的体育场景。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配体育报道的语境要求，专业术语误译且语言表达生硬，缺乏对橄榄球背景知识的恰当处理。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00167656,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_H",
+ "provider": "deepseek",
+ "item_id": "S1920",
+ "condition": "four_d_full_EN",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "Chinese",
+ "tgt_lang_label": "English",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "84cc7f2e00c64b3d5a4af63ce39471012406c0dfb79d96d4a1e472de00adf125"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9ea1655782fbd60ed3c5347b966066de486244af2e03567b8607b388c44bedf2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e7485c360a9b4730d07cd8e06e7796ed58a1759178a030d54a2291c55bb32075",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:27.907+00:00",
+  "response_received_utc": "2026-11-27T21:24:29.988+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:27.907+00:00",
+  "latency_seconds": 2.082,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:27.907+00:00",
+    "received_utc": "2026-11-27T21:24:29.988+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.082,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d0309dba-c2a8-425d-b80f-64c3cecfd16d",
+   "object": "chat.completion",
+   "created": 1795814668,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"Several mistranslations and omissions: '保修全国联保' rendered as 'warranty national joint' (incomprehensible; should be 'nationwide joint warranty'), '表底材质精钢' translated as 'bottom material stainless steel' (missing 'case back'), and '人工蓝宝石水晶玻璃' as 'artificial sapphire crystal glass' (should be 'synthetic sapphire crystal'); '男表39.5mm 女表27.4mm' loses the gender distinction.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are inconsistently handled: '钢带' as 'steel strap' is acceptable but '表带接口类型平型接口' as 'strap interface type flat interface' is awkward and unclear; '显示类别指针' as 'display category pointer' is unnatural (should be 'analog display'); overall meaning is partially conveyed but with multiple errors.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"Cultural idioms like '全国联保' (nationwide joint warranty) and '蝴蝶型' (butterfly clasp) are not adapted to target-culture conventions, resulting in confusing literal renderings; no adjustment for target reader background knowledge.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the specialized domain of watch product listings: terminology is non-standard (e.g., 'watch mirror material' for '表镜材质', 'display category pointer'), and the list-like structure is preserved but with awkward phrasing that hinders professional readability.\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 908,
+    "completion_tokens": 371,
+    "total_tokens": 1279,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 908
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"Several mistranslations and omissions: '保修全国联保' rendered as 'warranty national joint' (incomprehensible; should be 'nationwide joint warranty'), '表底材质精钢' translated as 'bottom material stainless steel' (missing 'case back'), and '人工蓝宝石水晶玻璃' as 'artificial sapphire crystal glass' (should be 'synthetic sapphire crystal'); '男表39.5mm 女表27.4mm' loses the gender distinction.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are inconsistently handled: '钢带' as 'steel strap' is acceptable but '表带接口类型平型接口' as 'strap interface type flat interface' is awkward and unclear; '显示类别指针' as 'display category pointer' is unnatural (should be 'analog display'); overall meaning is partially conveyed but with multiple errors.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"Cultural idioms like '全国联保' (nationwide joint warranty) and '蝴蝶型' (butterfly clasp) are not adapted to target-culture conventions, resulting in confusing literal renderings; no adjustment for target reader background knowledge.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the specialized domain of watch product listings: terminology is non-standard (e.g., 'watch mirror material' for '表镜材质', 'display category pointer'), and the list-like structure is preserved but with awkward phrasing that hinders professional readability.\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"Several mistranslations and omissions: '保修全国联保' rendered as 'warranty national joint' (incomprehensible; should be 'nationwide joint warranty'), '表底材质精钢' translated as 'bottom material stainless steel' (missing 'case back'), and '人工蓝宝石水晶玻璃' as 'artificial sapphire crystal glass' (should be 'synthetic sapphire crystal'); '男表39.5mm 女表27.4mm' loses the gender distinction.\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"Key terms are inconsistently handled: '钢带' as 'steel strap' is acceptable but '表带接口类型平型接口' as 'strap interface type flat interface' is awkward and unclear; '显示类别指针' as 'display category pointer' is unnatural (should be 'analog display'); overall meaning is partially conveyed but with multiple errors.\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"Cultural idioms like '全国联保' (nationwide joint warranty) and '蝴蝶型' (butterfly clasp) are not adapted to target-culture conventions, resulting in confusing literal renderings; no adjustment for target reader background knowledge.\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"The translation does not suit the specialized domain of watch product listings: terminology is non-standard (e.g., 'watch mirror material' for '表镜材质', 'display category pointer'), and the list-like structure is preserved but with awkward phrasing that hinders professional readability.\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.002392,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1524",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "66377c7841cbec0c8bfa9d6283d4e00f5911daa41e7bcf0a2d90c5e0fac40a97"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "51376d77ed18ea7023e2510478a087363bf194b53a49a86832864fc3217798af",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:41.032+00:00",
+  "response_received_utc": "2026-11-27T21:45:54.053+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:41.032+00:00",
+  "latency_seconds": 13.021,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:41.032+00:00",
+    "received_utc": "2026-11-27T21:45:54.053+00:00",
+    "http_status": 200,
+    "latency_seconds": 13.021,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'塞卫生部'误译为'Ministry of Health of Cyprus'（应为Serbia）；'将开始接种'被错译为过去时'started'，丢失将来时态；'为...儿童接种辉瑞新冠疫苗'结构混乱，'vaccinating the Pfizer COVID-19 vaccine'属严重动宾搭配错误（应为administering/vaccinating with）；年龄范围'5岁至11岁'误译为'children of 5 years old to 11 years old'（冗余且不自然，标准表达为'children aged 5 to 11'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓倒装生硬（'It was also announced by...'）、时态错用、动词搭配错误；准确性层面关键国名、时态、动作主体（谁接种？谁被接种？）全部失准；段落结构虽保留单句形式但逻辑链断裂，未传达‘宣布启动’这一政策行为的正式性与前瞻性\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'塞'在中文新闻语境中常规指代塞尔维亚（Serbia），而误映射为塞浦路斯（Cyprus），暴露对中文简称文化惯例缺乏认知；英语公共卫生报道惯例要求机构名称准确、时态严谨、被动/主动语态得体，本译文多项违背目标文化专业表达规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符公共卫生领域专业语境：WHO及CDC标准术语应为'administer the Pfizer-BioNTech COVID-19 vaccine'或'initiate vaccination for children aged 5–11'；未适配国际读者对疫苗政策报道的预期风格（如强调监管批准状态、剂量方案等隐含信息缺失）；语言风格既非学术严谨亦非大众媒体简洁，定位模糊\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815942,
+   "id": "chatcmpl-6acdc8cb-c5a8-99f4-b657-ef31c9a6afe6",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 466,
+    "prompt_tokens": 747,
+    "total_tokens": 1213
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'塞卫生部'误译为'Ministry of Health of Cyprus'（应为Serbia）；'将开始接种'被错译为过去时'started'，丢失将来时态；'为...儿童接种辉瑞新冠疫苗'结构混乱，'vaccinating the Pfizer COVID-19 vaccine'属严重动宾搭配错误（应为administering/vaccinating with）；年龄范围'5岁至11岁'误译为'children of 5 years old to 11 years old'（冗余且不自然，标准表达为'children aged 5 to 11'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓倒装生硬（'It was also announced by...'）、时态错用、动词搭配错误；准确性层面关键国名、时态、动作主体（谁接种？谁被接种？）全部失准；段落结构虽保留单句形式但逻辑链断裂，未传达‘宣布启动’这一政策行为的正式性与前瞻性\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'塞'在中文新闻语境中常规指代塞尔维亚（Serbia），而误映射为塞浦路斯（Cyprus），暴露对中文简称文化惯例缺乏认知；英语公共卫生报道惯例要求机构名称准确、时态严谨、被动/主动语态得体，本译文多项违背目标文化专业表达规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符公共卫生领域专业语境：WHO及CDC标准术语应为'administer the Pfizer-BioNTech COVID-19 vaccine'或'initiate vaccination for children aged 5–11'；未适配国际读者对疫苗政策报道的预期风格（如强调监管批准状态、剂量方案等隐含信息缺失）；语言风格既非学术严谨亦非大众媒体简洁，定位模糊\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义错误：'塞卫生部'误译为'Ministry of Health of Cyprus'（应为Serbia）；'将开始接种'被错译为过去时'started'，丢失将来时态；'为...儿童接种辉瑞新冠疫苗'结构混乱，'vaccinating the Pfizer COVID-19 vaccine'属严重动宾搭配错误（应为administering/vaccinating with）；年龄范围'5岁至11岁'误译为'children of 5 years old to 11 years old'（冗余且不自然，标准表达为'children aged 5 to 11'）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"语法层面主谓倒装生硬（'It was also announced by...'）、时态错用、动词搭配错误；准确性层面关键国名、时态、动作主体（谁接种？谁被接种？）全部失准；段落结构虽保留单句形式但逻辑链断裂，未传达‘宣布启动’这一政策行为的正式性与前瞻性\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'塞'在中文新闻语境中常规指代塞尔维亚（Serbia），而误映射为塞浦路斯（Cyprus），暴露对中文简称文化惯例缺乏认知；英语公共卫生报道惯例要求机构名称准确、时态严谨、被动/主动语态得体，本译文多项违背目标文化专业表达规范\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符公共卫生领域专业语境：WHO及CDC标准术语应为'administer the Pfizer-BioNTech COVID-19 vaccine'或'initiate vaccination for children aged 5–11'；未适配国际读者对疫苗政策报道的预期风格（如强调监管批准状态、剂量方案等隐含信息缺失）；语言风格既非学术严谨亦非大众媒体简洁，定位模糊\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015296,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

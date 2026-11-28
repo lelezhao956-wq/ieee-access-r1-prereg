@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1496",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9ac62f382792bfbddeb9746d385cbd0ca5a66bad2f723b59a4256e3c28b884f9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a2641cbecb758728eb1c0728a6543ed73160d7f2dce157e648610fd43032412c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:56.507+00:00",
+  "response_received_utc": "2026-11-27T22:17:57.583+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:56.507+00:00",
+  "latency_seconds": 1.076,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:56.507+00:00",
+    "received_utc": "2026-11-27T22:17:57.583+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.076,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "095a01f6-c9bd-489e-804d-c32c6e0aaa82",
+   "object": "chat.completion",
+   "created": 1795817876,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"关键术语'美国证监会'误译为'United States Securities Regulatory Commission'（应为SEC），但整体含义基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语译法不当，部分结构如'listed it'主语不清，但主要信息可理解。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"文化特定机构名未采用标准译名，但其他表达符合目标文化规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业领域术语不准确，影响专业语境下的可信度。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 167,
+    "total_tokens": 795,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 628
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"关键术语'美国证监会'误译为'United States Securities Regulatory Commission'（应为SEC），但整体含义基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语译法不当，部分结构如'listed it'主语不清，但主要信息可理解。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"文化特定机构名未采用标准译名，但其他表达符合目标文化规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业领域术语不准确，影响专业语境下的可信度。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"关键术语'美国证监会'误译为'United States Securities Regulatory Commission'（应为SEC），但整体含义基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"术语译法不当，部分结构如'listed it'主语不清，但主要信息可理解。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"文化特定机构名未采用标准译名，但其他表达符合目标文化规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业领域术语不准确，影响专业语境下的可信度。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001296,
+ "api_key_env_var": "LLM_API_KEY"
+}

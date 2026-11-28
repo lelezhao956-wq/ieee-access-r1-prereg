@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0661",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a790d218bc036f7f20741a29ce0ffacfbfca02faf6a29e4c67297c96caa6fc18"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "44daa0ec405df292714e9730bee187c364198ca1b217f000d1a47f9a0713b576",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:05.591+00:00",
+  "response_received_utc": "2026-11-27T22:00:07.040+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:05.591+00:00",
+  "latency_seconds": 1.449,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:05.591+00:00",
+    "received_utc": "2026-11-27T22:00:07.040+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.449,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f86b0a28-00e2-45b7-9f81-dc6b1c229ca6",
+   "object": "chat.completion",
+   "created": 1795816805,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心语义基本准确，但将'procedure'译为'程序'在医疗语境下不够精准，应为'手术'或'医疗程序'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用或未明确任务路由，译文未体现对专业医疗语境的适配。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将'generally hated by insurance'译为'被保险公司所厌恶'符合中文表达习惯，但'保险公司'的拟人化表达略显生硬。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"缺乏专业医疗语境支撑，'procedure'和'insurance'的领域含义未充分锚定，可能造成读者理解偏差。\"},\n  \"overall_score\": 3.7\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 547,
+    "completion_tokens": 198,
+    "total_tokens": 745,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 547
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心语义基本准确，但将'procedure'译为'程序'在医疗语境下不够精准，应为'手术'或'医疗程序'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用或未明确任务路由，译文未体现对专业医疗语境的适配。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将'generally hated by insurance'译为'被保险公司所厌恶'符合中文表达习惯，但'保险公司'的拟人化表达略显生硬。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"缺乏专业医疗语境支撑，'procedure'和'insurance'的领域含义未充分锚定，可能造成读者理解偏差。\"},\n  \"overall_score\": 3.7\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心语义基本准确，但将'procedure'译为'程序'在医疗语境下不够精准，应为'手术'或'医疗程序'。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用或未明确任务路由，译文未体现对专业医疗语境的适配。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"将'generally hated by insurance'译为'被保险公司所厌恶'符合中文表达习惯，但'保险公司'的拟人化表达略显生硬。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"缺乏专业医疗语境支撑，'procedure'和'insurance'的领域含义未充分锚定，可能造成读者理解偏差。\"},\n  \"overall_score\": 3.7\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.7,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001339,
+ "api_key_env_var": "LLM_API_KEY"
+}

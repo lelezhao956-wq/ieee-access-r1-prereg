@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0163",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5a7015cfa0b8e31cae294d3a934966372923379deb36e726c0f14e5bd82a5ca2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e932e85d497abc247abb7b3d98b033cf570ded52c4e4ec6c559af65ea092e570",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:42.704+00:00",
+  "response_received_utc": "2026-11-27T21:59:54.391+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:42.704+00:00",
+  "latency_seconds": 11.687,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:42.704+00:00",
+    "received_utc": "2026-11-27T21:59:54.391+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.687,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'books'在此技术语境中指电子书（e-books），而非‘账簿’；'load'应为‘加载’但搭配不当（‘将被加载’更准确），且‘#PRS_ORG#’作为占位符未加说明，易引发歧义；‘sync is completed’译为‘同步完成’正确，但‘wait till’隐含‘无需操作’的轻松预期，译文未体现该语气层次。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘books’误译为‘账簿’（会计术语），违背上下文（PRS系列为索尼电子阅读器）；段落结构基本清晰，但语法上‘将自动加载’缺少被动语态显化（应为‘将被自动加载’），影响动作主体与逻辑关系的准确传递；整体未分阶段反馈，但评估覆盖了语法、准确性、一致性主干。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文采用符合中文科技用户习惯的简洁指令式表达（如‘只需…然后…’），省略冗余连接词，适配目标文化对操作指引的高效性期待；‘登录到您的帐户’符合中文本地化规范（‘帐户’虽为旧字形但仍在IT领域通用）；无文化习语冲突，未引入源语文化特有概念，适配性强。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离领域语境：源文出自电子阅读器（PRS）用户界面或帮助文档，‘books’必须译为‘图书’或‘电子书’，‘#PRS_ORG#’应理解为品牌/设备标识符（如‘PRS设备’或‘您的PRS阅读器’），而非保留不可读占位符；译文未体现消费电子产品的用户友好型技术文档风格，也未满足中文科技本地化对术语统一与用户认知适配的基本要求。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816783,
+   "id": "chatcmpl-24ba8501-de28-99cd-9257-9e9f6b64315d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 468,
+    "prompt_tokens": 730,
+    "total_tokens": 1198
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'books'在此技术语境中指电子书（e-books），而非‘账簿’；'load'应为‘加载’但搭配不当（‘将被加载’更准确），且‘#PRS_ORG#’作为占位符未加说明，易引发歧义；‘sync is completed’译为‘同步完成’正确，但‘wait till’隐含‘无需操作’的轻松预期，译文未体现该语气层次。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘books’误译为‘账簿’（会计术语），违背上下文（PRS系列为索尼电子阅读器）；段落结构基本清晰，但语法上‘将自动加载’缺少被动语态显化（应为‘将被自动加载’），影响动作主体与逻辑关系的准确传递；整体未分阶段反馈，但评估覆盖了语法、准确性、一致性主干。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文采用符合中文科技用户习惯的简洁指令式表达（如‘只需…然后…’），省略冗余连接词，适配目标文化对操作指引的高效性期待；‘登录到您的帐户’符合中文本地化规范（‘帐户’虽为旧字形但仍在IT领域通用）；无文化习语冲突，未引入源语文化特有概念，适配性强。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离领域语境：源文出自电子阅读器（PRS）用户界面或帮助文档，‘books’必须译为‘图书’或‘电子书’，‘#PRS_ORG#’应理解为品牌/设备标识符（如‘PRS设备’或‘您的PRS阅读器’），而非保留不可读占位符；译文未体现消费电子产品的用户友好型技术文档风格，也未满足中文科技本地化对术语统一与用户认知适配的基本要求。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'books'在此技术语境中指电子书（e-books），而非‘账簿’；'load'应为‘加载’但搭配不当（‘将被加载’更准确），且‘#PRS_ORG#’作为占位符未加说明，易引发歧义；‘sync is completed’译为‘同步完成’正确，但‘wait till’隐含‘无需操作’的轻松预期，译文未体现该语气层次。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘books’误译为‘账簿’（会计术语），违背上下文（PRS系列为索尼电子阅读器）；段落结构基本清晰，但语法上‘将自动加载’缺少被动语态显化（应为‘将被自动加载’），影响动作主体与逻辑关系的准确传递；整体未分阶段反馈，但评估覆盖了语法、准确性、一致性主干。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文采用符合中文科技用户习惯的简洁指令式表达（如‘只需…然后…’），省略冗余连接词，适配目标文化对操作指引的高效性期待；‘登录到您的帐户’符合中文本地化规范（‘帐户’虽为旧字形但仍在IT领域通用）；无文化习语冲突，未引入源语文化特有概念，适配性强。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全脱离领域语境：源文出自电子阅读器（PRS）用户界面或帮助文档，‘books’必须译为‘图书’或‘电子书’，‘#PRS_ORG#’应理解为品牌/设备标识符（如‘PRS设备’或‘您的PRS阅读器’），而非保留不可读占位符；译文未体现消费电子产品的用户友好型技术文档风格，也未满足中文科技本地化对术语统一与用户认知适配的基本要求。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00152,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

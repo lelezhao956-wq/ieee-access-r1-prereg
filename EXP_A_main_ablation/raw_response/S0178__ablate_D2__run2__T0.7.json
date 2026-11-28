@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0178",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d6df43acb8b0a420b2185fcf84cefc5fa55ea4e4f3f415f3c342e2af91b1f2e1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "befd673ad8e0d6476090939ce399885a0a561ef421f950a48c2e76875ec56bae",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:57.209+00:00",
+  "response_received_utc": "2026-11-27T21:48:58.705+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:57.209+00:00",
+  "latency_seconds": 1.495,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:57.209+00:00",
+    "received_utc": "2026-11-27T21:48:58.705+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.495,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "22b186ba-0eb7-435c-97f5-44153db2c42b",
+   "object": "chat.completion",
+   "created": 1795816137,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"核心信息基本保留，但'Shuttlebays 2 and 3'误译为'Shuttlebays 2号和3号'，应为'2号和3号穿梭机库'；'on decks 12 and 13'译为'在12号和13号甲板上'，'号'字冗余且可能造成'12号甲板'的歧义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务适配良好，但未识别'Shuttlebay'为专业术语，直接保留英文，未做术语处理。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Shuttlebay'作为科幻文化专有名词，保留原文可接受，但缺乏对中文观众的文化适应，未加注或意译。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未提供足够背景信息帮助读者理解'Shuttlebay'概念，且'甲板'与'号'搭配在专业语境中不够规范。\"},\n  \"overall_score\": 3.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 262,
+    "total_tokens": 825,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 563
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"核心信息基本保留，但'Shuttlebays 2 and 3'误译为'Shuttlebays 2号和3号'，应为'2号和3号穿梭机库'；'on decks 12 and 13'译为'在12号和13号甲板上'，'号'字冗余且可能造成'12号甲板'的歧义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务适配良好，但未识别'Shuttlebay'为专业术语，直接保留英文，未做术语处理。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Shuttlebay'作为科幻文化专有名词，保留原文可接受，但缺乏对中文观众的文化适应，未加注或意译。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未提供足够背景信息帮助读者理解'Shuttlebay'概念，且'甲板'与'号'搭配在专业语境中不够规范。\"},\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"核心信息基本保留，但'Shuttlebays 2 and 3'误译为'Shuttlebays 2号和3号'，应为'2号和3号穿梭机库'；'on decks 12 and 13'译为'在12号和13号甲板上'，'号'字冗余且可能造成'12号甲板'的歧义。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"整体任务适配良好，但未识别'Shuttlebay'为专业术语，直接保留英文，未做术语处理。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'Shuttlebay'作为科幻文化专有名词，保留原文可接受，但缺乏对中文观众的文化适应，未加注或意译。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未提供足够背景信息帮助读者理解'Shuttlebay'概念，且'甲板'与'号'搭配在专业语境中不够规范。\"},\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001611,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0215",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "786050e613c6a5685047566386faceda8e0675cb34a8541fe718d729c2dfc09b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3f661cbc7fb0d9992479a4b80596082052fec5bd6aba9c5466a05309209e10ef",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:55.881+00:00",
+  "response_received_utc": "2026-11-27T21:46:57.378+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:55.881+00:00",
+  "latency_seconds": 1.498,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:55.881+00:00",
+    "received_utc": "2026-11-27T21:46:57.378+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.498,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "954d86ad-0f77-494c-8c2f-d2733d03d2a9",
+   "object": "chat.completion",
+   "created": 1795816016,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的“rear occasion”应为“rare occasion”的拼写错误，译文误将“rear”直译为“后方”，导致语义完全错误，信息丢失严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文的拼写错误，未进行任何语义纠错或合理推断，直接进行了字面错误翻译。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未对“rare occasion”这一常见表达进行文化适配，反而生造出“后方场合”这一不符合中文表达习惯的短语。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离上下文，既未体现“罕见”的语义，也未满足中文通顺表达的基本语境要求。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 206,
+    "total_tokens": 737,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 531
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的“rear occasion”应为“rare occasion”的拼写错误，译文误将“rear”直译为“后方”，导致语义完全错误，信息丢失严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文的拼写错误，未进行任何语义纠错或合理推断，直接进行了字面错误翻译。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未对“rare occasion”这一常见表达进行文化适配，反而生造出“后方场合”这一不符合中文表达习惯的短语。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离上下文，既未体现“罕见”的语义，也未满足中文通顺表达的基本语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"源文中的“rear occasion”应为“rare occasion”的拼写错误，译文误将“rear”直译为“后方”，导致语义完全错误，信息丢失严重。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未识别源文的拼写错误，未进行任何语义纠错或合理推断，直接进行了字面错误翻译。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未对“rare occasion”这一常见表达进行文化适配，反而生造出“后方场合”这一不符合中文表达习惯的短语。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文完全脱离上下文，既未体现“罕见”的语义，也未满足中文通顺表达的基本语境要求。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001355,
+ "api_key_env_var": "LLM_API_KEY"
+}

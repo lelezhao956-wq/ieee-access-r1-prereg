@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0261",
+ "condition": "filler_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "715eeefbe1cc60ce77e7528705801465266adabb94c2e3b8b40d7b1115d5dc2d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "72c0c81c3e553e8d2e8245f237fdc2bbd936791fad44c22c182119c73f0c5e59",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:24.485+00:00",
+  "response_received_utc": "2026-11-27T21:53:26.816+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:24.485+00:00",
+  "latency_seconds": 2.331,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:24.485+00:00",
+    "received_utc": "2026-11-27T21:53:26.816+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.331,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "bfeb7663-6ad6-4ca7-ac72-2521659eda7b",
+   "object": "chat.completion",
+   "created": 1795816404,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中的“closes”在金融语境下指“收盘价/收盘交易”，译文直译为“收盘”看似对应，但“put him on two closes in a row”实际含义是“让他连续经历两次收盘（交易）”，译文“让他连续两次收盘”语义偏移，未能准确传达“put someone on”的使役安排含义，且“收盘”作为动作主体不清晰。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“closes”译为“收盘”虽保留了金融领域词形，但未体现其作为名词性事件（收盘交易/收盘价）的用法；“put him on”译为“让他”丢失了“安排他参与/经历”的使役语义，属于语义丢失与误译并存。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“closes”是英语金融交易领域的特定表达，中文“收盘”虽为对应术语，但“连续两次收盘”在目标文化中不是自然搭配，未做恰当调整以符合中文金融表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够语境让读者理解“两次收盘”指何种交易安排，专业领域表达生硬，前后一致性尚可但整体适配度低。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 313,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 510
+    },
+    "prompt_cache_hit_tokens": 510,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中的“closes”在金融语境下指“收盘价/收盘交易”，译文直译为“收盘”看似对应，但“put him on two closes in a row”实际含义是“让他连续经历两次收盘（交易）”，译文“让他连续两次收盘”语义偏移，未能准确传达“put someone on”的使役安排含义，且“收盘”作为动作主体不清晰。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“closes”译为“收盘”虽保留了金融领域词形，但未体现其作为名词性事件（收盘交易/收盘价）的用法；“put him on”译为“让他”丢失了“安排他参与/经历”的使役语义，属于语义丢失与误译并存。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“closes”是英语金融交易领域的特定表达，中文“收盘”虽为对应术语，但“连续两次收盘”在目标文化中不是自然搭配，未做恰当调整以符合中文金融表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够语境让读者理解“两次收盘”指何种交易安排，专业领域表达生硬，前后一致性尚可但整体适配度低。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中的“closes”在金融语境下指“收盘价/收盘交易”，译文直译为“收盘”看似对应，但“put him on two closes in a row”实际含义是“让他连续经历两次收盘（交易）”，译文“让他连续两次收盘”语义偏移，未能准确传达“put someone on”的使役安排含义，且“收盘”作为动作主体不清晰。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“closes”译为“收盘”虽保留了金融领域词形，但未体现其作为名词性事件（收盘交易/收盘价）的用法；“put him on”译为“让他”丢失了“安排他参与/经历”的使役语义，属于语义丢失与误译并存。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"“closes”是英语金融交易领域的特定表达，中文“收盘”虽为对应术语，但“连续两次收盘”在目标文化中不是自然搭配，未做恰当调整以符合中文金融表达习惯。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未提供足够语境让读者理解“两次收盘”指何种交易安排，专业领域表达生硬，前后一致性尚可但整体适配度低。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013962,
+ "api_key_env_var": "LLM_API_KEY"
+}

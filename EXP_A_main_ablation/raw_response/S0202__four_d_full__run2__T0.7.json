@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0202",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4081b5fcd38ad8ebb76951f2b42207de816b1365591c03d50a750a13e8223c98"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3f50ffa8f1216895b3e42861a1141cda036a09e35c7c301d1038fd10b4895e0b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:33:33.205+00:00",
+  "response_received_utc": "2026-11-27T22:33:34.509+00:00",
+  "first_request_sent_utc": "2026-11-27T22:33:33.205+00:00",
+  "latency_seconds": 1.305,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:33:33.205+00:00",
+    "received_utc": "2026-11-27T22:33:34.509+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.305,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5fd3c3be-372b-40d6-81c6-e0af7b40e11b",
+   "object": "chat.completion",
+   "created": 1795818813,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全误译关键短语，如'fell'误为'倒在哪里'，'could do no ills'误为'不会生病'，且丢失'his golden boy'的隐含意义，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'Nixon'、'Carter'、'Reagan'音译正确，但词组'fell'和'could do no ills'的译法错误，未传达源文含义，反馈类型为严重误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"习语'golden boy'和'could do no ills'的翻译完全未考虑文化背景，直译导致目标文化读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配政治评论语境，缺乏必要背景信息，且表达不符合中文习惯，整体语境锚定失败。\"},\n  \"overall_score\": 1.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 252,
+    "total_tokens": 898,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全误译关键短语，如'fell'误为'倒在哪里'，'could do no ills'误为'不会生病'，且丢失'his golden boy'的隐含意义，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'Nixon'、'Carter'、'Reagan'音译正确，但词组'fell'和'could do no ills'的译法错误，未传达源文含义，反馈类型为严重误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"习语'golden boy'和'could do no ills'的翻译完全未考虑文化背景，直译导致目标文化读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配政治评论语境，缺乏必要背景信息，且表达不符合中文习惯，整体语境锚定失败。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文完全误译关键短语，如'fell'误为'倒在哪里'，'could do no ills'误为'不会生病'，且丢失'his golden boy'的隐含意义，语义严重失真。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'Nixon'、'Carter'、'Reagan'音译正确，但词组'fell'和'could do no ills'的译法错误，未传达源文含义，反馈类型为严重误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"习语'golden boy'和'could do no ills'的翻译完全未考虑文化背景，直译导致目标文化读者无法理解，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文未适配政治评论语境，缺乏必要背景信息，且表达不符合中文习惯，整体语境锚定失败。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00115224,
+ "api_key_env_var": "LLM_API_KEY"
+}

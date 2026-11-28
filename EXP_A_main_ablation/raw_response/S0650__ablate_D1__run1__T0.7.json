@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0650",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c2adef25b81ab26a1ca87308f7ec0bdf7557e94dcd9118a528203db6ca16d3cb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5e98e22bdc6a3fd1f9bf64bb80766c6f4ff8ea96d9f08b781a6068e0709d6481",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:10:04.927+00:00",
+  "response_received_utc": "2026-11-27T23:10:06.462+00:00",
+  "first_request_sent_utc": "2026-11-27T23:10:04.927+00:00",
+  "latency_seconds": 1.535,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:10:04.927+00:00",
+    "received_utc": "2026-11-27T23:10:06.462+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.535,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "56ede329-bfb7-45b0-9cfa-1c14d651bb8a",
+   "object": "chat.completion",
+   "created": 1795821005,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“delink”误译为“脱钩”，且“in the wild”直译为“在野外”，严重偏离源文技术语境中的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语识别与处理不当，未能准确传达源文含义，错误类型以误译和语义丢失为主。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对技术习语“in the wild”进行文化适配，直译导致目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配技术领域语境，“脱钩”和“在野外”不符合中文技术表达规范。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 189,
+    "total_tokens": 760,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 187
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“delink”误译为“脱钩”，且“in the wild”直译为“在野外”，严重偏离源文技术语境中的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语识别与处理不当，未能准确传达源文含义，错误类型以误译和语义丢失为主。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对技术习语“in the wild”进行文化适配，直译导致目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配技术领域语境，“脱钩”和“在野外”不符合中文技术表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“delink”误译为“脱钩”，且“in the wild”直译为“在野外”，严重偏离源文技术语境中的含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"术语识别与处理不当，未能准确传达源文含义，错误类型以误译和语义丢失为主。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未对技术习语“in the wild”进行文化适配，直译导致目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配技术领域语境，“脱钩”和“在野外”不符合中文技术表达规范。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00095068,
+ "api_key_env_var": "LLM_API_KEY"
+}

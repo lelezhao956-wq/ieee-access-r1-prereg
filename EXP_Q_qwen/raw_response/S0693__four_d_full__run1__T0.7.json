@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0693",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b22d550fd1140cb3034b0e5c54d5fe5715ddcab312ee48b110a9349129a4d8e7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c7df5ff23e9459c94c65aab72aec163e8d7917850005a44df29404d954ee7b90",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:11.830+00:00",
+  "response_received_utc": "2026-11-27T21:51:20.427+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:11.830+00:00",
+  "latency_seconds": 8.597,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:11.830+00:00",
+    "received_utc": "2026-11-27T21:51:20.427+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.597,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心动词'contact them'为'代替他们联系'，将主语错置；'you can contact them instead'被曲解为'你可以代替他们联系'，完全丢失'转而由你主动联系（以替代其他方式）'的语义，且'instead'位置与逻辑关系彻底错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'contact them instead'未被正确锚定，语法结构误判导致主谓宾倒置；'once they are nearby your delivery address'勉强可读但'附近'未体现动态接近过程；整体未分阶段校验语法-准确性-一致性，错误叠加。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，但中文习惯用'等他们一到配送地址附近，你就直接联系他们'体现动作先后与责任转移，译文未适配中文服务场景中简洁、主动、客户导向的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自电商/物流客服语境，需体现操作指引的清晰性与主动性，译文却造成责任主体混乱（仿佛客户要替配送员联系），违背中文用户对履约流程的认知预期，也未满足服务文本所需的明确性与可操作性。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816272,
+   "id": "chatcmpl-016da29e-fe91-9c35-80bb-433c9fa7b0dc",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 710,
+    "total_tokens": 1039
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心动词'contact them'为'代替他们联系'，将主语错置；'you can contact them instead'被曲解为'你可以代替他们联系'，完全丢失'转而由你主动联系（以替代其他方式）'的语义，且'instead'位置与逻辑关系彻底错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'contact them instead'未被正确锚定，语法结构误判导致主谓宾倒置；'once they are nearby your delivery address'勉强可读但'附近'未体现动态接近过程；整体未分阶段校验语法-准确性-一致性，错误叠加。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，但中文习惯用'等他们一到配送地址附近，你就直接联系他们'体现动作先后与责任转移，译文未适配中文服务场景中简洁、主动、客户导向的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自电商/物流客服语境，需体现操作指引的清晰性与主动性，译文却造成责任主体混乱（仿佛客户要替配送员联系），违背中文用户对履约流程的认知预期，也未满足服务文本所需的明确性与可操作性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心动词'contact them'为'代替他们联系'，将主语错置；'you can contact them instead'被曲解为'你可以代替他们联系'，完全丢失'转而由你主动联系（以替代其他方式）'的语义，且'instead'位置与逻辑关系彻底错位。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'contact them instead'未被正确锚定，语法结构误判导致主谓宾倒置；'once they are nearby your delivery address'勉强可读但'附近'未体现动态接近过程；整体未分阶段校验语法-准确性-一致性，错误叠加。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，但中文习惯用'等他们一到配送地址附近，你就直接联系他们'体现动作先后与责任转移，译文未适配中文服务场景中简洁、主动、客户导向的表达规范。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句明显出自电商/物流客服语境，需体现操作指引的清晰性与主动性，译文却造成责任主体混乱（仿佛客户要替配送员联系），违背中文用户对履约流程的认知预期，也未满足服务文本所需的明确性与可操作性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001226,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

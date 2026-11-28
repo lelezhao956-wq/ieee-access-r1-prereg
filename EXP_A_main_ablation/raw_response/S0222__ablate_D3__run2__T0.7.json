@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0222",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8336bbe2ffb4ab13b3a17854d26d28d6e1a1967762bc44c89cbe6f7c2ef21e46"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9a92acff02929b8d7c49542c24b04267a62ada9904fbf357dea8c4715396a340",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:38.087+00:00",
+  "response_received_utc": "2026-11-27T22:11:40.208+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:38.087+00:00",
+  "latency_seconds": 2.121,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:38.087+00:00",
+    "received_utc": "2026-11-27T22:11:40.208+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.121,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "65ad3ca2-58f8-43be-9a7c-b1cca68b47ad",
+   "object": "chat.completion",
+   "created": 1795817498,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“got me a car”误译为“给我买了一辆车”，严重扭曲了租车公司提供车辆的原意，且“charged me a fortune”译为“收取了一大笔钱”虽可接受但略显生硬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“Hertz”音译为“赫兹”尚可，但核心短语“got me a car”被错误处理为“买”，导致语义传达失败，且未区分错误类型进行反馈。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"赫兹作为租车品牌的背景未明确，但中文读者或可理解；“walked over”译为“走到”基本达意，但整体文化适配性一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配租车服务语境，将“提供车辆”误为“购买车辆”，造成专业领域理解偏差，且缺乏必要背景说明。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 249,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 184
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“got me a car”误译为“给我买了一辆车”，严重扭曲了租车公司提供车辆的原意，且“charged me a fortune”译为“收取了一大笔钱”虽可接受但略显生硬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“Hertz”音译为“赫兹”尚可，但核心短语“got me a car”被错误处理为“买”，导致语义传达失败，且未区分错误类型进行反馈。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"赫兹作为租车品牌的背景未明确，但中文读者或可理解；“walked over”译为“走到”基本达意，但整体文化适配性一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配租车服务语境，将“提供车辆”误为“购买车辆”，造成专业领域理解偏差，且缺乏必要背景说明。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“got me a car”误译为“给我买了一辆车”，严重扭曲了租车公司提供车辆的原意，且“charged me a fortune”译为“收取了一大笔钱”虽可接受但略显生硬。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“Hertz”音译为“赫兹”尚可，但核心短语“got me a car”被错误处理为“买”，导致语义传达失败，且未区分错误类型进行反馈。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"赫兹作为租车品牌的背景未明确，但中文读者或可理解；“walked over”译为“走到”基本达意，但整体文化适配性一般。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配租车服务语境，将“提供车辆”误为“购买车辆”，造成专业领域理解偏差，且缺乏必要背景说明。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118768,
+ "api_key_env_var": "LLM_API_KEY"
+}

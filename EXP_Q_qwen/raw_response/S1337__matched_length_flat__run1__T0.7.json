@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1337",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b617e376b820f184d6d92491dee63501f743fffce041200fecd858b2d94e8efd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cc02682ab69ac3d20f420078eff3eb31e4b52afd8cf09c33098807a9d76bacfd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:32.722+00:00",
+  "response_received_utc": "2026-11-27T21:32:42.237+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:32.722+00:00",
+  "latency_seconds": 9.515,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:32.722+00:00",
+    "received_utc": "2026-11-27T21:32:42.237+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.515,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括‘入坑’（意为初次进入/投身某行业）、培训的推荐性及对自制力弱者的特别适用性，但‘enter the pit’直译生硬，未完全捕捉‘入坑’在网络语境中略带自嘲与调侃的隐含语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构重复冗余（‘training is a very good choice’出现两次），未能有效重组句式以符合英文表达习惯；源文中‘尤其是……更是……’的递进强调逻辑在译文中被弱化为并列，提示意图（强调培训对特定人群的必要性）传递不够精准。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘enter the pit’是对中文网络流行语‘入坑’的字面直译，在英语中无对应文化认知，易引发困惑或负面联想（如危险、陷阱）；缺乏对‘坑’作为亚文化术语（指沉浸式兴趣入门路径）的合理本地化处理，文化适配严重不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出语境为职业发展建议场景，保留了‘industry’‘self-control’等关键概念，但未通过措辞（如用‘commitment-intensive field’或‘structured onboarding’替代‘pit’）锚定到目标读者（如职场新人）的真实认知框架，语境贴合度中等。\"},\n  \"overall_score\": 3.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815153,
+   "id": "chatcmpl-dc37082d-69db-9a3e-9991-b15fbe5b0787",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 369,
+    "prompt_tokens": 714,
+    "total_tokens": 1083
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括‘入坑’（意为初次进入/投身某行业）、培训的推荐性及对自制力弱者的特别适用性，但‘enter the pit’直译生硬，未完全捕捉‘入坑’在网络语境中略带自嘲与调侃的隐含语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构重复冗余（‘training is a very good choice’出现两次），未能有效重组句式以符合英文表达习惯；源文中‘尤其是……更是……’的递进强调逻辑在译文中被弱化为并列，提示意图（强调培训对特定人群的必要性）传递不够精准。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘enter the pit’是对中文网络流行语‘入坑’的字面直译，在英语中无对应文化认知，易引发困惑或负面联想（如危险、陷阱）；缺乏对‘坑’作为亚文化术语（指沉浸式兴趣入门路径）的合理本地化处理，文化适配严重不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出语境为职业发展建议场景，保留了‘industry’‘self-control’等关键概念，但未通过措辞（如用‘commitment-intensive field’或‘structured onboarding’替代‘pit’）锚定到目标读者（如职场新人）的真实认知框架，语境贴合度中等。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义，包括‘入坑’（意为初次进入/投身某行业）、培训的推荐性及对自制力弱者的特别适用性，但‘enter the pit’直译生硬，未完全捕捉‘入坑’在网络语境中略带自嘲与调侃的隐含语义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构重复冗余（‘training is a very good choice’出现两次），未能有效重组句式以符合英文表达习惯；源文中‘尤其是……更是……’的递进强调逻辑在译文中被弱化为并列，提示意图（强调培训对特定人群的必要性）传递不够精准。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘enter the pit’是对中文网络流行语‘入坑’的字面直译，在英语中无对应文化认知，易引发困惑或负面联想（如危险、陷阱）；缺乏对‘坑’作为亚文化术语（指沉浸式兴趣入门路径）的合理本地化处理，文化适配严重不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能识别出语境为职业发展建议场景，保留了‘industry’‘self-control’等关键概念，但未通过措辞（如用‘commitment-intensive field’或‘structured onboarding’替代‘pit’）锚定到目标读者（如职场新人）的真实认知框架，语境贴合度中等。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013092,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

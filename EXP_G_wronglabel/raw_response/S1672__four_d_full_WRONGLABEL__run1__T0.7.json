@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1672",
+ "condition": "four_d_full_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8dbac24af3cd17fe6d30bd339e0628ae83efe61476a03691f2e95824b4cb166e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f2a92184b4d3a7f0e17875b6d5316ed29568b53d81aa77635627940f08a83904",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:00:36.218+00:00",
+  "response_received_utc": "2026-11-27T23:00:37.750+00:00",
+  "first_request_sent_utc": "2026-11-27T23:00:36.218+00:00",
+  "latency_seconds": 1.532,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:00:36.218+00:00",
+    "received_utc": "2026-11-27T23:00:37.750+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.532,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9f19cad2-e0c4-45c0-8301-3071943c0392",
+   "object": "chat.completion",
+   "created": 1795820436,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'餐厅表示'译为'the restaurant said'基本可接受，但'已经煮好食物半个多小时了'被误译为'has been cooked for more than half an hour'，将'煮好'（已完成）误解为持续烹饪，且丢失'表示'的转述语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'煮好'译法不当，未区分完成态与持续态；整体准确性受时态误用影响，语法结构造成'食物已被煮了半小时'的歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语冲突，但中文'半个多小时'译为'more than half an hour'基本对应，未做特别文化调整。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般餐厅场景，但'has been cooked'与'煮好'的完成语义不符，影响读者对'食物已做好半小时'的理解。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 257,
+    "total_tokens": 894,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 637
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'餐厅表示'译为'the restaurant said'基本可接受，但'已经煮好食物半个多小时了'被误译为'has been cooked for more than half an hour'，将'煮好'（已完成）误解为持续烹饪，且丢失'表示'的转述语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'煮好'译法不当，未区分完成态与持续态；整体准确性受时态误用影响，语法结构造成'食物已被煮了半小时'的歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语冲突，但中文'半个多小时'译为'more than half an hour'基本对应，未做特别文化调整。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般餐厅场景，但'has been cooked'与'煮好'的完成语义不符，影响读者对'食物已做好半小时'的理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文'餐厅表示'译为'the restaurant said'基本可接受，但'已经煮好食物半个多小时了'被误译为'has been cooked for more than half an hour'，将'煮好'（已完成）误解为持续烹饪，且丢失'表示'的转述语气。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'煮好'译法不当，未区分完成态与持续态；整体准确性受时态误用影响，语法结构造成'食物已被煮了半小时'的歧义。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语冲突，但中文'半个多小时'译为'more than half an hour'基本对应，未做特别文化调整。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般餐厅场景，但'has been cooked'与'煮好'的完成语义不符，影响读者对'食物已做好半小时'的理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001665,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "B",
+ "provider": "deepseek",
+ "item_id": "S1765",
+ "condition": "four_d_full",
+ "run": 3,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "110cac03dff588798d84f599532dad4ae106256e7f0ba4e40fdcd1460ae0d6cb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "849a395bb41ec5e76161634bcdefd55df26a9d1ab0897b98db9dd3aeb8b7383d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:23.166+00:00",
+  "response_received_utc": "2026-11-27T23:03:25.831+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:23.166+00:00",
+  "latency_seconds": 2.665,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:23.166+00:00",
+    "received_utc": "2026-11-27T23:03:25.831+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.665,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7e5b9a9e-a1b8-4aa9-ab2b-5b01c44a6f06",
+   "object": "chat.completion",
+   "created": 1795820603,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了取消订单的条件，但源文'这么恐怖'是感叹语气，译文'It's so horrible'语义模糊且未明确指代，存在轻微语义偏移；'请取消订单'的委婉请求被译为第一人称' I will cancel'，丢失了原文的礼貌语气，但核心条件句意保留。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'30分钟'、'取消订单'译法准确，但'这么恐怖'处理为'It's so horrible'指代不明，且'请取消'的祈使请求被改为第一人称意愿，属于语气误译，整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'It's so horrible'是目标文化中常见的口语化表达，符合英语感叹习惯，但源文'这么恐怖'可能隐含对配送速度的夸张抱怨，译文未加调整，跨文化适应尚可。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配外卖或配送场景的日常语言风格，条件句结构清晰，但'请取消订单'的礼貌请求被转换为第一人称声明，在服务语境中略显生硬，整体语境一致性较好。\"},\n  \"overall_score\": 3.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 306,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 510
+    },
+    "prompt_cache_hit_tokens": 510,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了取消订单的条件，但源文'这么恐怖'是感叹语气，译文'It's so horrible'语义模糊且未明确指代，存在轻微语义偏移；'请取消订单'的委婉请求被译为第一人称' I will cancel'，丢失了原文的礼貌语气，但核心条件句意保留。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'30分钟'、'取消订单'译法准确，但'这么恐怖'处理为'It's so horrible'指代不明，且'请取消'的祈使请求被改为第一人称意愿，属于语气误译，整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'It's so horrible'是目标文化中常见的口语化表达，符合英语感叹习惯，但源文'这么恐怖'可能隐含对配送速度的夸张抱怨，译文未加调整，跨文化适应尚可。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配外卖或配送场景的日常语言风格，条件句结构清晰，但'请取消订单'的礼貌请求被转换为第一人称声明，在服务语境中略显生硬，整体语境一致性较好。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了取消订单的条件，但源文'这么恐怖'是感叹语气，译文'It's so horrible'语义模糊且未明确指代，存在轻微语义偏移；'请取消订单'的委婉请求被译为第一人称' I will cancel'，丢失了原文的礼貌语气，但核心条件句意保留。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'30分钟'、'取消订单'译法准确，但'这么恐怖'处理为'It's so horrible'指代不明，且'请取消'的祈使请求被改为第一人称意愿，属于语气误译，整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"'It's so horrible'是目标文化中常见的口语化表达，符合英语感叹习惯，但源文'这么恐怖'可能隐含对配送速度的夸张抱怨，译文未加调整，跨文化适应尚可。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文适配外卖或配送场景的日常语言风格，条件句结构清晰，但'请取消订单'的礼貌请求被转换为第一人称声明，在服务语境中略显生硬，整体语境一致性较好。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013682,
+ "api_key_env_var": "LLM_API_KEY"
+}

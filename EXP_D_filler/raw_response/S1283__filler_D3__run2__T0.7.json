@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1283",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b4c11e014c57f49db0faa6a4d511c09b8a365545a0d213d52af01bffa7980439"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "3adbdefc0dd95f89e697f33c4fd10f5b69203dee43c4133fbc6921626d9a7a37",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:28:11.324+00:00",
+  "response_received_utc": "2026-11-27T21:28:13.682+00:00",
+  "first_request_sent_utc": "2026-11-27T21:28:11.324+00:00",
+  "latency_seconds": 2.358,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:28:11.324+00:00",
+    "received_utc": "2026-11-27T21:28:13.682+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.358,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "0abdc602-4bfd-4ff5-ad2d-404d7502f553",
+   "object": "chat.completion",
+   "created": 1795814891,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'订单多等20分钟都没有送到'错误理解为'超过20分钟未送达'，'多等20分钟'表示额外等待20分钟，而非时间超过20分钟，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'多等20分钟'被误译为'more than 20 minutes'，未能准确传达'再等20分钟'的等待时长含义，属于误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体句子结构可理解，但'多等20分钟'的翻译偏离了中文日常表达中'额外等待'的语义，可能影响目标读者对抱怨焦点的把握。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在一般语境下可理解，但未准确适配源文关于配送超时抱怨的语境，'more than 20 minutes'可能被误解为总时长而非额外等待时间。\"},\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 652,
+    "completion_tokens": 250,
+    "total_tokens": 902,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 524
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'订单多等20分钟都没有送到'错误理解为'超过20分钟未送达'，'多等20分钟'表示额外等待20分钟，而非时间超过20分钟，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'多等20分钟'被误译为'more than 20 minutes'，未能准确传达'再等20分钟'的等待时长含义，属于误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体句子结构可理解，但'多等20分钟'的翻译偏离了中文日常表达中'额外等待'的语义，可能影响目标读者对抱怨焦点的把握。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在一般语境下可理解，但未准确适配源文关于配送超时抱怨的语境，'more than 20 minutes'可能被误解为总时长而非额外等待时间。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'订单多等20分钟都没有送到'错误理解为'超过20分钟未送达'，'多等20分钟'表示额外等待20分钟，而非时间超过20分钟，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键短语'多等20分钟'被误译为'more than 20 minutes'，未能准确传达'再等20分钟'的等待时长含义，属于误译。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体句子结构可理解，但'多等20分钟'的翻译偏离了中文日常表达中'额外等待'的语义，可能影响目标读者对抱怨焦点的把握。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文在一般语境下可理解，但未准确适配源文关于配送超时抱怨的语境，'more than 20 minutes'可能被误解为总时长而非额外等待时间。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00152656,
+ "api_key_env_var": "LLM_API_KEY"
+}

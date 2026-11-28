@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_Q",
+ "provider": "qwen",
+ "item_id": "S0810",
+ "condition": "four_d_full",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "dev",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "71a6524af520661f2d467a868af4895825e52662082129c2eb6b401d6cfa8834"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0e5a29df6b5ec36e5ff90543e4ecb86e99a6fb37b47bf73651f0db0557756f12",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:25:01.238+00:00",
+  "response_received_utc": "2026-11-27T21:25:11.687+00:00",
+  "first_request_sent_utc": "2026-11-27T21:25:01.238+00:00",
+  "latency_seconds": 10.449,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:25:01.238+00:00",
+    "received_utc": "2026-11-27T21:25:11.687+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.449,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'Tortuga'是产品名而非动物乌龟）、误译（'priced up'被直译为‘全部定价的时候’，应为‘核算总价后’）、括号内重复‘500澳元’属明显错误，且‘运费和汇率’语序混乱、括号结构残缺，导致语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Tortuga'未识别为品牌/型号名而误译为生物‘乌龟’；'priced up'未按上下文处理为成本核算动作；括号内容翻译错乱，段落结构未能清晰传达因果逻辑（想要→因超预算放弃）；语法错误（如‘它已经超过了500澳元（包括500澳元）’）直接损害准确性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Tortuga'在英语科技/户外装备语境中常指知名背包品牌Tortuga Gear，直译‘乌龟’完全忽略该文化专有性；中文读者无法从中识别产品类别，亦未采用音译+注释或行业通用译法（如‘托图加旅行包’），未适配目标文化对消费电子/旅行装备的命名认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/消费评论语境，缺乏对价格构成（运费、汇率波动）的专业化表达；‘incl. shipping and exchange rate’被机械拆解为冗余、矛盾的括号内容，违背中文财经/电商文本简洁准确的风格规范，也未体现消费者对跨境购物成本敏感性的语境锚定。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814702,
+   "id": "chatcmpl-fb381ae0-1cac-9c12-8ad5-421d1b0afaf5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 412,
+    "prompt_tokens": 743,
+    "total_tokens": 1155
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'Tortuga'是产品名而非动物乌龟）、误译（'priced up'被直译为‘全部定价的时候’，应为‘核算总价后’）、括号内重复‘500澳元’属明显错误，且‘运费和汇率’语序混乱、括号结构残缺，导致语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Tortuga'未识别为品牌/型号名而误译为生物‘乌龟’；'priced up'未按上下文处理为成本核算动作；括号内容翻译错乱，段落结构未能清晰传达因果逻辑（想要→因超预算放弃）；语法错误（如‘它已经超过了500澳元（包括500澳元）’）直接损害准确性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Tortuga'在英语科技/户外装备语境中常指知名背包品牌Tortuga Gear，直译‘乌龟’完全忽略该文化专有性；中文读者无法从中识别产品类别，亦未采用音译+注释或行业通用译法（如‘托图加旅行包’），未适配目标文化对消费电子/旅行装备的命名认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/消费评论语境，缺乏对价格构成（运费、汇率波动）的专业化表达；‘incl. shipping and exchange rate’被机械拆解为冗余、矛盾的括号内容，违背中文财经/电商文本简洁准确的风格规范，也未体现消费者对跨境购物成本敏感性的语境锚定。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（'Tortuga'是产品名而非动物乌龟）、误译（'priced up'被直译为‘全部定价的时候’，应为‘核算总价后’）、括号内重复‘500澳元’属明显错误，且‘运费和汇率’语序混乱、括号结构残缺，导致语义歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Tortuga'未识别为品牌/型号名而误译为生物‘乌龟’；'priced up'未按上下文处理为成本核算动作；括号内容翻译错乱，段落结构未能清晰传达因果逻辑（想要→因超预算放弃）；语法错误（如‘它已经超过了500澳元（包括500澳元）’）直接损害准确性。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'Tortuga'在英语科技/户外装备语境中常指知名背包品牌Tortuga Gear，直译‘乌龟’完全忽略该文化专有性；中文读者无法从中识别产品类别，亦未采用音译+注释或行业通用译法（如‘托图加旅行包’），未适配目标文化对消费电子/旅行装备的命名认知习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商/消费评论语境，缺乏对价格构成（运费、汇率波动）的专业化表达；‘incl. shipping and exchange rate’被机械拆解为冗余、矛盾的括号内容，违背中文财经/电商文本简洁准确的风格规范，也未体现消费者对跨境购物成本敏感性的语境锚定。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014184,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

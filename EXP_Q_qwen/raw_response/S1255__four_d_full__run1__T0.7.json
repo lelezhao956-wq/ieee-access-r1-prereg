@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1255",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f5547e5cff897cfcacb879bb037119847fdc91622d7842399a512d975e9cf6a2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cf27510be0637bfc80e394c7359416d324a46e732237fedeaa3ed9ae50904a1e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:28.896+00:00",
+  "response_received_utc": "2026-11-27T22:13:39.106+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:28.896+00:00",
+  "latency_seconds": 10.211,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:28.896+00:00",
+    "received_utc": "2026-11-27T22:13:39.106+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.211,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义冗余（'for delivery'无对应源文成分）且动词短语'knock on the door'字面化过度，源文‘敲门送货’是汉语中常见的简略表达，意为‘敲门后交付货物’，而非‘为交付而敲门’；'would'引入了非源文所含的过去将来时态与不确定性，造成语义偏移。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘敲门送货’被拆解为字面动作+目的结构，虽不够地道但基本可解；语法上主谓宾结构完整，准确性中等偏上；段落（单句）结构清晰；分阶段评估显示语法正确但准确性受时态和介词短语干扰。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未识别‘敲门送货’在中文日常服务场景中的固定搭配属性（类似英语‘doorstep delivery’或‘hand over at the door’），机械直译导致文化映射失效；英语母语者更可能说‘I’ll knock and deliver’或‘I’ll deliver and knock first’，当前译法不符合目标文化对服务流程的自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配物流/即时配送等常见任务背景——该场景下英语惯用‘drop off at the door’‘hand-deliver with a knock’等更精准表达；语言风格偏书面、稍显生硬，未体现中文原句的口语化、指令性语境特征；整体缺乏对服务行业语境的领域适配。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817609,
+   "id": "chatcmpl-cb946b65-b233-9cc9-8553-4452413c6b5f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 693,
+    "total_tokens": 1096
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义冗余（'for delivery'无对应源文成分）且动词短语'knock on the door'字面化过度，源文‘敲门送货’是汉语中常见的简略表达，意为‘敲门后交付货物’，而非‘为交付而敲门’；'would'引入了非源文所含的过去将来时态与不确定性，造成语义偏移。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘敲门送货’被拆解为字面动作+目的结构，虽不够地道但基本可解；语法上主谓宾结构完整，准确性中等偏上；段落（单句）结构清晰；分阶段评估显示语法正确但准确性受时态和介词短语干扰。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未识别‘敲门送货’在中文日常服务场景中的固定搭配属性（类似英语‘doorstep delivery’或‘hand over at the door’），机械直译导致文化映射失效；英语母语者更可能说‘I’ll knock and deliver’或‘I’ll deliver and knock first’，当前译法不符合目标文化对服务流程的自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配物流/即时配送等常见任务背景——该场景下英语惯用‘drop off at the door’‘hand-deliver with a knock’等更精准表达；语言风格偏书面、稍显生硬，未体现中文原句的口语化、指令性语境特征；整体缺乏对服务行业语境的领域适配。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文存在语义冗余（'for delivery'无对应源文成分）且动词短语'knock on the door'字面化过度，源文‘敲门送货’是汉语中常见的简略表达，意为‘敲门后交付货物’，而非‘为交付而敲门’；'would'引入了非源文所含的过去将来时态与不确定性，造成语义偏移。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语‘敲门送货’被拆解为字面动作+目的结构，虽不够地道但基本可解；语法上主谓宾结构完整，准确性中等偏上；段落（单句）结构清晰；分阶段评估显示语法正确但准确性受时态和介词短语干扰。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"译文未识别‘敲门送货’在中文日常服务场景中的固定搭配属性（类似英语‘doorstep delivery’或‘hand over at the door’），机械直译导致文化映射失效；英语母语者更可能说‘I’ll knock and deliver’或‘I’ll deliver and knock first’，当前译法不符合目标文化对服务流程的自然表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未适配物流/即时配送等常见任务背景——该场景下英语惯用‘drop off at the door’‘hand-deliver with a knock’等更精准表达；语言风格偏书面、稍显生硬，未体现中文原句的口语化、指令性语境特征；整体缺乏对服务行业语境的领域适配。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013604,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

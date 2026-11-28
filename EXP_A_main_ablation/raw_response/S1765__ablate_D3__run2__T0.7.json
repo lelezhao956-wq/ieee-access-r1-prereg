@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1765",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dad21962be25f267c8190056fec4677814904c70340110440e6c57ebed342ca0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "f564989676642113a74593fc8f4671d1481d4e34805e5d49ac649300f886cc0a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:03:24.146+00:00",
+  "response_received_utc": "2026-11-27T23:03:26.839+00:00",
+  "first_request_sent_utc": "2026-11-27T23:03:24.146+00:00",
+  "latency_seconds": 2.693,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:03:24.146+00:00",
+    "received_utc": "2026-11-27T23:03:26.839+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.693,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b6b94e6d-c7a7-4b89-bb92-96d7272b66f8",
+   "object": "chat.completion",
+   "created": 1795820604,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文'这么恐怖'是感叹，译文误加连接词'and'并改变主语关系；'30分钟内不到的话请取消订单'是请求，译文改为'I will cancel'，丢失了'请'的请求语气，但核心条件取消含义基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'取消订单'译为cancel the order恰当，但'这么恐怖'译为It's so horrible偏离语境，且'请'的礼貌请求被误译为第一人称意愿，造成准确性错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文'这么恐怖'是口语化感叹，译文'It's so horrible'在英语中也可理解，但'请取消订单'的礼貌请求在目标文化中更宜保留为祈使或请求句式，译文改为第一人称决定略失原味。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般口语场景，但未保留源文'请'的礼貌请求语气，在服务/订单语境中可能显得过于自我中心，背景信息传达基本足够但语气偏移。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 553,
+    "completion_tokens": 288,
+    "total_tokens": 841,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 169
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文'这么恐怖'是感叹，译文误加连接词'and'并改变主语关系；'30分钟内不到的话请取消订单'是请求，译文改为'I will cancel'，丢失了'请'的请求语气，但核心条件取消含义基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'取消订单'译为cancel the order恰当，但'这么恐怖'译为It's so horrible偏离语境，且'请'的礼貌请求被误译为第一人称意愿，造成准确性错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文'这么恐怖'是口语化感叹，译文'It's so horrible'在英语中也可理解，但'请取消订单'的礼貌请求在目标文化中更宜保留为祈使或请求句式，译文改为第一人称决定略失原味。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般口语场景，但未保留源文'请'的礼貌请求语气，在服务/订单语境中可能显得过于自我中心，背景信息传达基本足够但语气偏移。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文'这么恐怖'是感叹，译文误加连接词'and'并改变主语关系；'30分钟内不到的话请取消订单'是请求，译文改为'I will cancel'，丢失了'请'的请求语气，但核心条件取消含义基本传达。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'取消订单'译为cancel the order恰当，但'这么恐怖'译为It's so horrible偏离语境，且'请'的礼貌请求被误译为第一人称意愿，造成准确性错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文'这么恐怖'是口语化感叹，译文'It's so horrible'在英语中也可理解，但'请取消订单'的礼貌请求在目标文化中更宜保留为祈使或请求句式，译文改为第一人称决定略失原味。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般口语场景，但未保留源文'请'的礼貌请求语气，在服务/订单语境中可能显得过于自我中心，背景信息传达基本足够但语气偏移。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00132868,
+ "api_key_env_var": "LLM_API_KEY"
+}

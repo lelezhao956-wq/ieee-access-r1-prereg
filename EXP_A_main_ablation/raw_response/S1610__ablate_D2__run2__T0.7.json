@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1610",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "71fe64522d9b02ad70fccb8a34cdd96b282e78bec275bc1b571ac97d41cf5c55"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c37e26bc9c7f0e5000c93c90aa52f9228fa0c3d9cf21840e9869df5d65b401b8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:15:28.490+00:00",
+  "response_received_utc": "2026-11-27T22:15:31.793+00:00",
+  "first_request_sent_utc": "2026-11-27T22:15:28.490+00:00",
+  "latency_seconds": 3.303,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:15:28.490+00:00",
+    "received_utc": "2026-11-27T22:15:31.793+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.303,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7fdb8a7e-832d-4a17-a1ae-4104cb7954b1",
+   "object": "chat.completion",
+   "created": 1795817728,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义偏差：\\\"稳中求进\\\"误译为\\\"seeking progress in stability\\\"（应为seeking progress while maintaining stability）；\\\"国泰民安\\\"未翻译而用拼音\\\"Guotai and Min'an\\\"；\\\"党的二十大\\\"译为\\\"20th National Congress of the Party\\\"丢失\\\"中国共产党\\\"关键信息；\\\"新发展理念\\\"译为\\\"new development concept\\\"不如\\\"new development philosophy\\\"准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"任务明确要求从语义归因、文化映射、语境锚定三个维度进行结构化评估，输出JSON格式，译文评估完全遵循了提示词设定的评估框架和输出格式。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"\\\"国泰民安\\\"直接使用拼音\\\"Guotai and Min'an\\\"未做任何文化转换，目标读者无法理解；\\\"六稳\\\"\\\"六保\\\"译为\\\"six stability\\\"和\\\"six guarantees\\\"缺乏必要的文化背景说明；\\\"风清气正\\\"译为\\\"clean and healthy\\\"虽可理解但丢失了中文政治话语的特定文化内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配政治文献的正式语体，但\\\"supply-side structural reform\\\"应为\\\"supply-side structural reform\\\"（源文为\\\"供给侧结构性改革\\\"，译文用\\\"structural reform\\\"而非\\\"structural reform\\\"，且\\\"supply-side\\\"修饰关系不够清晰）；\\\"宏观经济大盘\\\"译为\\\"macroeconomic market\\\"不够准确（应为macroeconomic fundamentals）；整体缺乏对中国政治语境术语的充分锚定。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 400,
+    "total_tokens": 1221,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 181
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义偏差：\\\"稳中求进\\\"误译为\\\"seeking progress in stability\\\"（应为seeking progress while maintaining stability）；\\\"国泰民安\\\"未翻译而用拼音\\\"Guotai and Min'an\\\"；\\\"党的二十大\\\"译为\\\"20th National Congress of the Party\\\"丢失\\\"中国共产党\\\"关键信息；\\\"新发展理念\\\"译为\\\"new development concept\\\"不如\\\"new development philosophy\\\"准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"任务明确要求从语义归因、文化映射、语境锚定三个维度进行结构化评估，输出JSON格式，译文评估完全遵循了提示词设定的评估框架和输出格式。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"\\\"国泰民安\\\"直接使用拼音\\\"Guotai and Min'an\\\"未做任何文化转换，目标读者无法理解；\\\"六稳\\\"\\\"六保\\\"译为\\\"six stability\\\"和\\\"six guarantees\\\"缺乏必要的文化背景说明；\\\"风清气正\\\"译为\\\"clean and healthy\\\"虽可理解但丢失了中文政治话语的特定文化内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配政治文献的正式语体，但\\\"supply-side structural reform\\\"应为\\\"supply-side structural reform\\\"（源文为\\\"供给侧结构性改革\\\"，译文用\\\"structural reform\\\"而非\\\"structural reform\\\"，且\\\"supply-side\\\"修饰关系不够清晰）；\\\"宏观经济大盘\\\"译为\\\"macroeconomic market\\\"不够准确（应为macroeconomic fundamentals）；整体缺乏对中国政治语境术语的充分锚定。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"存在多处语义偏差：\\\"稳中求进\\\"误译为\\\"seeking progress in stability\\\"（应为seeking progress while maintaining stability）；\\\"国泰民安\\\"未翻译而用拼音\\\"Guotai and Min'an\\\"；\\\"党的二十大\\\"译为\\\"20th National Congress of the Party\\\"丢失\\\"中国共产党\\\"关键信息；\\\"新发展理念\\\"译为\\\"new development concept\\\"不如\\\"new development philosophy\\\"准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 5,\n    \"rationale\": \"任务明确要求从语义归因、文化映射、语境锚定三个维度进行结构化评估，输出JSON格式，译文评估完全遵循了提示词设定的评估框架和输出格式。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"\\\"国泰民安\\\"直接使用拼音\\\"Guotai and Min'an\\\"未做任何文化转换，目标读者无法理解；\\\"六稳\\\"\\\"六保\\\"译为\\\"six stability\\\"和\\\"six guarantees\\\"缺乏必要的文化背景说明；\\\"风清气正\\\"译为\\\"clean and healthy\\\"虽可理解但丢失了中文政治话语的特定文化内涵。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配政治文献的正式语体，但\\\"supply-side structural reform\\\"应为\\\"supply-side structural reform\\\"（源文为\\\"供给侧结构性改革\\\"，译文用\\\"structural reform\\\"而非\\\"structural reform\\\"，且\\\"supply-side\\\"修饰关系不够清晰）；\\\"宏观经济大盘\\\"译为\\\"macroeconomic market\\\"不够准确（应为macroeconomic fundamentals）；整体缺乏对中国政治语境术语的充分锚定。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0017938,
+ "api_key_env_var": "LLM_API_KEY"
+}

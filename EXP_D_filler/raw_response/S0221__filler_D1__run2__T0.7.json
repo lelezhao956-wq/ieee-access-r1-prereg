@@ -1,0 +1,104 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0221",
+ "condition": "filler_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4402b0fa5fc93efc3532348e04c3e116ba006bfcc1eb17f2136c65940aa76e02"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d8cccafea115c8ef5fc8e1097092cb3d5ba8d239f09e50e96dfe792240bd3f30",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:01.348+00:00",
+  "response_received_utc": "2026-11-27T21:34:04.111+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:01.348+00:00",
+  "latency_seconds": 2.763,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:01.348+00:00",
+    "received_utc": "2026-11-27T21:34:04.111+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.763,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a4371385-90dd-4935-965d-034ddc9130ef",
+   "object": "chat.completion",
+   "created": 1795815241,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'often using for better skin care products than the average shaver'错误理解为'经常用于比普通剃刀更好的护肤产品'，导致核心语义关系颠倒，原意应为'经常被用于（制作）比普通剃刀更好的护肤产品'，整体传达严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'shaving product'译为'剃须产品'尚可，但'better skin care products'与'than the average shaver'的比较关系被误译，译文未准确传达源文含义，出现明显误译和语义逻辑错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语，'剃须产品''护肤产品'等表达符合目标文化常识，但未对源文隐含的'产品被用于制作更好护肤品'这一跨语境信息做出恰当调整，导致文化语义传递不完整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在美容护理领域的专业语境下未能准确锚定'using for'的目的关系，造成术语搭配与逻辑关系错误，且未提供必要背景信息帮助读者理解源文细节，整体语境适配性较差。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 667,
+    "completion_tokens": 302,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 155
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'often using for better skin care products than the average shaver'错误理解为'经常用于比普通剃刀更好的护肤产品'，导致核心语义关系颠倒，原意应为'经常被用于（制作）比普通剃刀更好的护肤产品'，整体传达严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'shaving product'译为'剃须产品'尚可，但'better skin care products'与'than the average shaver'的比较关系被误译，译文未准确传达源文含义，出现明显误译和语义逻辑错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语，'剃须产品''护肤产品'等表达符合目标文化常识，但未对源文隐含的'产品被用于制作更好护肤品'这一跨语境信息做出恰当调整，导致文化语义传递不完整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在美容护理领域的专业语境下未能准确锚定'using for'的目的关系，造成术语搭配与逻辑关系错误，且未提供必要背景信息帮助读者理解源文细节，整体语境适配性较差。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文'often using for better skin care products than the average shaver'错误理解为'经常用于比普通剃刀更好的护肤产品'，导致核心语义关系颠倒，原意应为'经常被用于（制作）比普通剃刀更好的护肤产品'，整体传达严重失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'shaving product'译为'剃须产品'尚可，但'better skin care products'与'than the average shaver'的比较关系被误译，译文未准确传达源文含义，出现明显误译和语义逻辑错误。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化习语，'剃须产品''护肤产品'等表达符合目标文化常识，但未对源文隐含的'产品被用于制作更好护肤品'这一跨语境信息做出恰当调整，导致文化语义传递不完整。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在美容护理领域的专业语境下未能准确锚定'using for'的目的关系，造成术语搭配与逻辑关系错误，且未提供必要背景信息帮助读者理解源文细节，整体语境适配性较差。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00137324,
+ "api_key_env_var": "LLM_API_KEY"
+}

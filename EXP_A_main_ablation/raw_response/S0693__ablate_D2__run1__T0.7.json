@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0693",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4d536000b678050d28e3b2fa4b2b4b90a4731863225a3fac2b7e4cea8b8a99e6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "303444cdf581c287fda99b725651f5381fd61393c1f4028011009bf4fe27a277",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:45:10.982+00:00",
+  "response_received_utc": "2026-11-27T21:45:12.515+00:00",
+  "first_request_sent_utc": "2026-11-27T21:45:10.982+00:00",
+  "latency_seconds": 1.533,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:45:10.982+00:00",
+    "received_utc": "2026-11-27T21:45:12.515+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.533,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b1951cad-0e92-4d97-af5d-47bdad4621d7",
+   "object": "chat.completion",
+   "created": 1795815911,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"误译关键代词：将'you can contact them'译为'你可以代替他们联系'，意思完全相反，造成严重语义错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未按评估维度要求处理，但输出格式基本符合。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，译法未涉及文化冲突，但表达不符合中文习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配物流配送语境，'代替他们联系'在上下文中不合逻辑。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 550,
+    "completion_tokens": 168,
+    "total_tokens": 718,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 166
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"误译关键代词：将'you can contact them'译为'你可以代替他们联系'，意思完全相反，造成严重语义错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未按评估维度要求处理，但输出格式基本符合。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，译法未涉及文化冲突，但表达不符合中文习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配物流配送语境，'代替他们联系'在上下文中不合逻辑。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"误译关键代词：将'you can contact them'译为'你可以代替他们联系'，意思完全相反，造成严重语义错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未按评估维度要求处理，但输出格式基本符合。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无文化习语，译法未涉及文化冲突，但表达不符合中文习惯。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配物流配送语境，'代替他们联系'在上下文中不合逻辑。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00084568,
+ "api_key_env_var": "LLM_API_KEY"
+}

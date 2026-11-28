@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1602",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e1ada5957a7abc43cc2905ffcb9f0c98bb3e87b0faf2ab61c05e0ae79d9a08d3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "91f2aa86f6abfa415374a63210f8ae55a42cf69c292a92757bb969a133092c85",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:03.025+00:00",
+  "response_received_utc": "2026-11-27T22:52:04.493+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:03.025+00:00",
+  "latency_seconds": 1.468,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:03.025+00:00",
+    "received_utc": "2026-11-27T22:52:04.493+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.468,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e09914a9-cafc-435c-8e5a-5053ae944871",
+   "object": "chat.completion",
+   "created": 1795819923,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文与源文人名几乎完全不对应，多处人名被错误替换或音译错误，如刘遵义译为Liu Shoui、陈凯先译为Chen Keqiang、中村修二译为Zhuang Liu、李兰娟译为Li Liu Yuan、李效良译为Liu Keqiang、朱丽兰译为Zhou Yuan、江朝晖译为Jiang Yuan，导致严重信息丢失和误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但按指令要求占位评分；译文基本遵循了学位授予的句式结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"人名文化映射完全错误，未保留源语言人名特征，且中村修二为日本人名却被误作中文名处理，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"学位类型（教育、理学、工商管理）翻译正确，但人名错误导致专业语境严重失真，无法满足学术场景的准确性要求。\"},\n  \"overall_score\": 1.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 264,
+    "total_tokens": 937,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 673
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文与源文人名几乎完全不对应，多处人名被错误替换或音译错误，如刘遵义译为Liu Shoui、陈凯先译为Chen Keqiang、中村修二译为Zhuang Liu、李兰娟译为Li Liu Yuan、李效良译为Liu Keqiang、朱丽兰译为Zhou Yuan、江朝晖译为Jiang Yuan，导致严重信息丢失和误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但按指令要求占位评分；译文基本遵循了学位授予的句式结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"人名文化映射完全错误，未保留源语言人名特征，且中村修二为日本人名却被误作中文名处理，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"学位类型（教育、理学、工商管理）翻译正确，但人名错误导致专业语境严重失真，无法满足学术场景的准确性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文与源文人名几乎完全不对应，多处人名被错误替换或音译错误，如刘遵义译为Liu Shoui、陈凯先译为Chen Keqiang、中村修二译为Zhuang Liu、李兰娟译为Li Liu Yuan、李效良译为Liu Keqiang、朱丽兰译为Zhou Yuan、江朝晖译为Jiang Yuan，导致严重信息丢失和误译。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未启用该维度，但按指令要求占位评分；译文基本遵循了学位授予的句式结构。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"人名文化映射完全错误，未保留源语言人名特征，且中村修二为日本人名却被误作中文名处理，跨文化适应失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"学位类型（教育、理学、工商管理）翻译正确，但人名错误导致专业语境严重失真，无法满足学术场景的准确性要求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001729,
+ "api_key_env_var": "LLM_API_KEY"
+}

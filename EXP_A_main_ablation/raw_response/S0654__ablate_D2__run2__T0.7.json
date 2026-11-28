@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0654",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8c86f2487d9e20d408eaf6b920254a4942806604074bb0e25de6d0759522c60c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4d619e4a9abaee269bda54b3dac4a54ee9e5756a0d04f3398b20f0c997303702",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:26.742+00:00",
+  "response_received_utc": "2026-11-27T22:08:28.659+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:26.742+00:00",
+  "latency_seconds": 1.917,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:26.742+00:00",
+    "received_utc": "2026-11-27T22:08:28.659+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.917,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b6ea6ae2-f172-4f3a-b6be-643656b984da",
+   "object": "chat.completion",
+   "created": 1795817306,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将'pay attention to people as they leave'误译为'离开时不要让任何人进入并关注他们'，完全丢失了'关注离开的人（尤其是孩子的手）'的核心语义，且'Don't let anyone in'的禁止对象被错误地绑定到'离开时'，造成严重语义扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"译文未按源文结构正确切分'Don't let anyone in'与'pay attention to people as they leave'两个并列指令，导致语义路由错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"源文'kids' hands'暗示关注孩子的手（可能涉及安全或物品拿取），译文直译为'孩子的手'但未体现文化语境中的安全警示意图，表达生硬且易引起误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配安全提示类文本的简洁明确风格，'离开时不要让任何人进入'与'关注他们'逻辑混乱，缺乏对场景（如门口监管）的语境锚定。\"\n  },\n  \"overall_score\": 1.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 548,
+    "completion_tokens": 296,
+    "total_tokens": 844,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 548
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将'pay attention to people as they leave'误译为'离开时不要让任何人进入并关注他们'，完全丢失了'关注离开的人（尤其是孩子的手）'的核心语义，且'Don't let anyone in'的禁止对象被错误地绑定到'离开时'，造成严重语义扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"译文未按源文结构正确切分'Don't let anyone in'与'pay attention to people as they leave'两个并列指令，导致语义路由错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"源文'kids' hands'暗示关注孩子的手（可能涉及安全或物品拿取），译文直译为'孩子的手'但未体现文化语境中的安全警示意图，表达生硬且易引起误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配安全提示类文本的简洁明确风格，'离开时不要让任何人进入'与'关注他们'逻辑混乱，缺乏对场景（如门口监管）的语境锚定。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将'pay attention to people as they leave'误译为'离开时不要让任何人进入并关注他们'，完全丢失了'关注离开的人（尤其是孩子的手）'的核心语义，且'Don't let anyone in'的禁止对象被错误地绑定到'离开时'，造成严重语义扭曲。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"译文未按源文结构正确切分'Don't let anyone in'与'pay attention to people as they leave'两个并列指令，导致语义路由错误。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"源文'kids' hands'暗示关注孩子的手（可能涉及安全或物品拿取），译文直译为'孩子的手'但未体现文化语境中的安全警示意图，表达生硬且易引起误解。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配安全提示类文本的简洁明确风格，'离开时不要让任何人进入'与'关注他们'逻辑混乱，缺乏对场景（如门口监管）的语境锚定。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001732,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0602",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "fb0c8fc37e93eb3d252efc9862c28f102eb8873b808675144537c743c6c77dcc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "cdbc82c944f42f5be6bb2e6459a4b40a43920b58d94d90921cd76f7ce5c704e3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:52.386+00:00",
+  "response_received_utc": "2026-11-27T21:37:02.451+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:52.386+00:00",
+  "latency_seconds": 10.065,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:52.386+00:00",
+    "received_utc": "2026-11-27T21:37:02.451+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.065,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'A line out the door'被错译为'门外有一条线'（应为'队伍排到了门外'），'they were taking breaks and talking about random non-work related stuff'被生硬直译且逻辑混乱，'like we weren't even here'误译为'比如我们甚至没来过这里'（正确含义是'仿佛我们根本不存在/不在场'），语义链条断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别原文的语用意图——讽刺服务人员怠工、忽视顾客；'random non-work related stuff'和'like we weren't even here'本应触发对职场失礼语境的识别与适配，但译文机械对应，完全未路由到恰当的表达策略。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未引入明显中式文化干扰项，但'line out the door'作为英语常见夸张表达（形容人多拥挤）未转化为中文惯用说法（如'排长队'或'队伍都排到门外了'），'taking breaks'在服务场景中隐含不当性未通过措辞（如'擅自休息'）体现文化语用负荷。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实服务场景语境：'they'指代的服务方与'we'（顾客）的权力关系、被忽视的委屈感、口语化抱怨语气（如'random', 'weren't even here'）均未锚定，导致译文读起来像中性描述而非情绪化投诉。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815413,
+   "id": "chatcmpl-3c74175c-b8eb-9a47-bbcd-c58d103d96f7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 394,
+    "prompt_tokens": 698,
+    "total_tokens": 1092
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'A line out the door'被错译为'门外有一条线'（应为'队伍排到了门外'），'they were taking breaks and talking about random non-work related stuff'被生硬直译且逻辑混乱，'like we weren't even here'误译为'比如我们甚至没来过这里'（正确含义是'仿佛我们根本不存在/不在场'），语义链条断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别原文的语用意图——讽刺服务人员怠工、忽视顾客；'random non-work related stuff'和'like we weren't even here'本应触发对职场失礼语境的识别与适配，但译文机械对应，完全未路由到恰当的表达策略。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未引入明显中式文化干扰项，但'line out the door'作为英语常见夸张表达（形容人多拥挤）未转化为中文惯用说法（如'排长队'或'队伍都排到门外了'），'taking breaks'在服务场景中隐含不当性未通过措辞（如'擅自休息'）体现文化语用负荷。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实服务场景语境：'they'指代的服务方与'we'（顾客）的权力关系、被忽视的委屈感、口语化抱怨语气（如'random', 'weren't even here'）均未锚定，导致译文读起来像中性描述而非情绪化投诉。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：'A line out the door'被错译为'门外有一条线'（应为'队伍排到了门外'），'they were taking breaks and talking about random non-work related stuff'被生硬直译且逻辑混乱，'like we weren't even here'误译为'比如我们甚至没来过这里'（正确含义是'仿佛我们根本不存在/不在场'），语义链条断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别原文的语用意图——讽刺服务人员怠工、忽视顾客；'random non-work related stuff'和'like we weren't even here'本应触发对职场失礼语境的识别与适配，但译文机械对应，完全未路由到恰当的表达策略。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未引入明显中式文化干扰项，但'line out the door'作为英语常见夸张表达（形容人多拥挤）未转化为中文惯用说法（如'排长队'或'队伍都排到门外了'），'taking breaks'在服务场景中隐含不当性未通过措辞（如'擅自休息'）体现文化语用负荷。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实服务场景语境：'they'指代的服务方与'we'（顾客）的权力关系、被忽视的委屈感、口语化抱怨语气（如'random', 'weren't even here'）均未锚定，导致译文读起来像中性描述而非情绪化投诉。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013464,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

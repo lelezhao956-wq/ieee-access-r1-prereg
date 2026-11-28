@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1707",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "255003b9e9352083f318e3128f4818586f5fcff1d157d32370703322da34ca44"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ad7f411f3602d793bb3c7ec6da66591a24b401d659b580ddcc404c9596043038",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:39.236+00:00",
+  "response_received_utc": "2026-11-27T21:56:49.191+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:39.236+00:00",
+  "latency_seconds": 9.955,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:39.236+00:00",
+    "received_utc": "2026-11-27T21:56:49.191+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.955,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'A meal for an hour and a half'严重偏离源文语义，源文'一个餐等了一个半小时'虽为口语化表达（实指'等上菜等了一个半小时'），但核心是'等待时长'；译文却字面直译为'一顿饭持续一个半小时'，完全丢失'等待'动作和主语（顾客/我）的施事角色，语义归因错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别源文隐含的事件结构（[主体] 等 [客体] [时长]），错误将'餐'当作主语并赋予其持续性，未正确路由'等'这一核心谓词及其论元关系，导致句法骨架坍塌。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中英文餐饮场景中'等餐'属共通经验，但中文口语'一个餐等了...'省略主语和动词宾语（如'上菜'）属高频委婉表达，而英文需显化主语和动作（e.g., 'We waited for our food for an hour and a half'），译文未完成文化惯例适配，仅保留字面成分，可理解但失真。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自餐馆抱怨语境（强调等待之久），译文剥离所有语境线索（无人称、无动词、无事件逻辑），无法锚定到真实对话或服务场景，丧失原句的语用意图和情感张力。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816600,
+   "id": "chatcmpl-fb33c2f6-9df0-9bed-9a68-129879302b76",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 389,
+    "prompt_tokens": 664,
+    "total_tokens": 1053
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'A meal for an hour and a half'严重偏离源文语义，源文'一个餐等了一个半小时'虽为口语化表达（实指'等上菜等了一个半小时'），但核心是'等待时长'；译文却字面直译为'一顿饭持续一个半小时'，完全丢失'等待'动作和主语（顾客/我）的施事角色，语义归因错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别源文隐含的事件结构（[主体] 等 [客体] [时长]），错误将'餐'当作主语并赋予其持续性，未正确路由'等'这一核心谓词及其论元关系，导致句法骨架坍塌。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中英文餐饮场景中'等餐'属共通经验，但中文口语'一个餐等了...'省略主语和动词宾语（如'上菜'）属高频委婉表达，而英文需显化主语和动作（e.g., 'We waited for our food for an hour and a half'），译文未完成文化惯例适配，仅保留字面成分，可理解但失真。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自餐馆抱怨语境（强调等待之久），译文剥离所有语境线索（无人称、无动词、无事件逻辑），无法锚定到真实对话或服务场景，丧失原句的语用意图和情感张力。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文'A meal for an hour and a half'严重偏离源文语义，源文'一个餐等了一个半小时'虽为口语化表达（实指'等上菜等了一个半小时'），但核心是'等待时长'；译文却字面直译为'一顿饭持续一个半小时'，完全丢失'等待'动作和主语（顾客/我）的施事角色，语义归因错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能识别源文隐含的事件结构（[主体] 等 [客体] [时长]），错误将'餐'当作主语并赋予其持续性，未正确路由'等'这一核心谓词及其论元关系，导致句法骨架坍塌。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"中英文餐饮场景中'等餐'属共通经验，但中文口语'一个餐等了...'省略主语和动词宾语（如'上菜'）属高频委婉表达，而英文需显化主语和动作（e.g., 'We waited for our food for an hour and a half'），译文未完成文化惯例适配，仅保留字面成分，可理解但失真。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显出自餐馆抱怨语境（强调等待之久），译文剥离所有语境线索（无人称、无动词、无事件逻辑），无法锚定到真实对话或服务场景，丧失原句的语用意图和情感张力。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013092,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0182",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7a0884fa1cc33826f1a64a574999ff60994ca331e9f0fb44581ff39df62e7bcf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0cc247d4f4dd508056a59965cc8d5bb6714fc70e52c02e03abd11a7b39a2ad2a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:33.877+00:00",
+  "response_received_utc": "2026-11-27T21:30:41.470+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:33.877+00:00",
+  "latency_seconds": 7.594,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:33.877+00:00",
+    "received_utc": "2026-11-27T21:30:41.470+00:00",
+    "http_status": 200,
+    "latency_seconds": 7.594,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中的'measure'指‘一项措施/举措’，而非‘测量值’；‘pack’指配套文件包或政策包，非物理‘包装’；译文完全误读核心概念，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的指令性/陈述性语境（如政策文档中的规范表述），错误将技术管理术语转译为物理计量术语，导致信息类型错配。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中英文行政语境中均使用‘措施’‘配套文件’等概念，但译文选用‘一组测量值’引入科学计量文化意象，与原文政策/法规语境不兼容，映射失准但未造成冒犯性文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏对典型上下文（如欧盟立法文件、项目管理文档）中‘measure in the pack’固定搭配的理解，未能锚定其指代已打包发布的某项具体政策措施，导致脱离实际使用场景。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815034,
+   "id": "chatcmpl-30921b42-f89b-9459-840e-51ac92ae5c4d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 664,
+    "total_tokens": 947
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中的'measure'指‘一项措施/举措’，而非‘测量值’；‘pack’指配套文件包或政策包，非物理‘包装’；译文完全误读核心概念，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的指令性/陈述性语境（如政策文档中的规范表述），错误将技术管理术语转译为物理计量术语，导致信息类型错配。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中英文行政语境中均使用‘措施’‘配套文件’等概念，但译文选用‘一组测量值’引入科学计量文化意象，与原文政策/法规语境不兼容，映射失准但未造成冒犯性文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏对典型上下文（如欧盟立法文件、项目管理文档）中‘measure in the pack’固定搭配的理解，未能锚定其指代已打包发布的某项具体政策措施，导致脱离实际使用场景。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"源文中的'measure'指‘一项措施/举措’，而非‘测量值’；‘pack’指配套文件包或政策包，非物理‘包装’；译文完全误读核心概念，语义严重偏离。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并传递源文的指令性/陈述性语境（如政策文档中的规范表述），错误将技术管理术语转译为物理计量术语，导致信息类型错配。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中英文行政语境中均使用‘措施’‘配套文件’等概念，但译文选用‘一组测量值’引入科学计量文化意象，与原文政策/法规语境不兼容，映射失准但未造成冒犯性文化冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"缺乏对典型上下文（如欧盟立法文件、项目管理文档）中‘measure in the pack’固定搭配的理解，未能锚定其指代已打包发布的某项具体政策措施，导致脱离实际使用场景。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0010972,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

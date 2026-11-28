@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0087",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "97a73330067852503f756793936f8fed6f5e8be49b880c7f5d9f071a748ad367"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "23fc9fd9093b7f78cb23c73218ed3030b8af9251c99b8dc602ff2e6fa43f51e9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:29.535+00:00",
+  "response_received_utc": "2026-11-27T22:14:31.283+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:29.535+00:00",
+  "latency_seconds": 1.748,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:29.535+00:00",
+    "received_utc": "2026-11-27T22:14:31.283+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.748,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "94794527-9b7f-456f-a0d9-10f0cc6272b4",
+   "object": "chat.completion",
+   "created": 1795817669,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“loss of four more to Covid”误译为“输给Covid的四名球员”，语义完全相反；并遗漏“Missing 17 players to injury”中“因伤缺阵”的准确表述，造成信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“Missing”和“loss”处理不当，“loss”误译为“输给”，且“to injury”结构未准确传达；虽按步骤检查，但核心误译未纠正。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将“Covid”直译为“Covid”可接受，但“loss”在疫情语境下应理解为“因感染缺阵”，译文未体现该文化背景，导致语义偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"体育新闻语境下，“loss”指球员缺阵而非比赛失利，译文误译为“输给”，严重违背专业语境，造成读者误解。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 585,
+    "completion_tokens": 254,
+    "total_tokens": 839,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 457
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“loss of four more to Covid”误译为“输给Covid的四名球员”，语义完全相反；并遗漏“Missing 17 players to injury”中“因伤缺阵”的准确表述，造成信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“Missing”和“loss”处理不当，“loss”误译为“输给”，且“to injury”结构未准确传达；虽按步骤检查，但核心误译未纠正。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将“Covid”直译为“Covid”可接受，但“loss”在疫情语境下应理解为“因感染缺阵”，译文未体现该文化背景，导致语义偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"体育新闻语境下，“loss”指球员缺阵而非比赛失利，译文误译为“输给”，严重违背专业语境，造成读者误解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“loss of four more to Covid”误译为“输给Covid的四名球员”，语义完全相反；并遗漏“Missing 17 players to injury”中“因伤缺阵”的准确表述，造成信息丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“Missing”和“loss”处理不当，“loss”误译为“输给”，且“to injury”结构未准确传达；虽按步骤检查，但核心误译未纠正。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"将“Covid”直译为“Covid”可接受，但“loss”在疫情语境下应理解为“因感染缺阵”，译文未体现该文化背景，导致语义偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"体育新闻语境下，“loss”指球员缺阵而非比赛失利，译文误译为“输给”，严重违背专业语境，造成读者误解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00147556,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "C",
+ "provider": "deepseek",
+ "item_id": "S1999",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6cb88bd79611238a2f9bf40431c6cfbb806de69f34303de4db2b9a5f11c6fb4a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "4f37f2d43fdce6a2925f46692b65707258598c70798422e65f1d81bb391d46fb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:56:21.185+00:00",
+  "response_received_utc": "2026-11-27T22:56:23.433+00:00",
+  "first_request_sent_utc": "2026-11-27T22:56:21.185+00:00",
+  "latency_seconds": 2.249,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:56:21.185+00:00",
+    "received_utc": "2026-11-27T22:56:23.433+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.249,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "18dca0ea-31ea-401d-b589-45765a1c65c0",
+   "object": "chat.completion",
+   "created": 1795820181,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达了主要意思，但'内推名额'误译为'internal quotas'（应为referral slots），'推荐去公司'误译为'recommend going to the company'（应为recommend to companies），且'省不少事情'译为'save a lot of things'不自然，存在语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'就业协议'译为'employment agreements'尚可，但'内推名额'和'推荐去公司'处理不当；语法上第二句主语'the interview session'与'save'搭配造成歧义；整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'内推名额'是中文招聘文化特有概念，译文'internal quotas'未能传达其'referral'含义，目标文化读者难以理解；'save a lot of things'不符合英语表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般培训就业语境，但专业术语处理不精准，且缺乏对'referral'背景的说明，影响读者理解。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 685,
+    "completion_tokens": 280,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 685
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达了主要意思，但'内推名额'误译为'internal quotas'（应为referral slots），'推荐去公司'误译为'recommend going to the company'（应为recommend to companies），且'省不少事情'译为'save a lot of things'不自然，存在语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'就业协议'译为'employment agreements'尚可，但'内推名额'和'推荐去公司'处理不当；语法上第二句主语'the interview session'与'save'搭配造成歧义；整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'内推名额'是中文招聘文化特有概念，译文'internal quotas'未能传达其'referral'含义，目标文化读者难以理解；'save a lot of things'不符合英语表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般培训就业语境，但专业术语处理不精准，且缺乏对'referral'背景的说明，影响读者理解。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"基本传达了主要意思，但'内推名额'误译为'internal quotas'（应为referral slots），'推荐去公司'误译为'recommend going to the company'（应为recommend to companies），且'省不少事情'译为'save a lot of things'不自然，存在语义偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语'就业协议'译为'employment agreements'尚可，但'内推名额'和'推荐去公司'处理不当；语法上第二句主语'the interview session'与'save'搭配造成歧义；整体准确性一般。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'内推名额'是中文招聘文化特有概念，译文'internal quotas'未能传达其'referral'含义，目标文化读者难以理解；'save a lot of things'不符合英语表达规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般培训就业语境，但专业术语处理不精准，且缺乏对'referral'背景的说明，影响读者理解。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001805,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1537",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c89a9352b801be15f1b1e7fd03c8424359ccf490a16deba350d18f96c76f6695"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "42a8533d7850323c96633c8222b0575ecbcf4812c8b21d89ec936c7cb62d1b5e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:01:34.799+00:00",
+  "response_received_utc": "2026-11-27T22:01:44.249+00:00",
+  "first_request_sent_utc": "2026-11-27T22:01:34.799+00:00",
+  "latency_seconds": 9.45,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:01:34.799+00:00",
+    "received_utc": "2026-11-27T22:01:44.249+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.45,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘上下左右四周’简化为‘four sides’略失‘上下’的空间维度信息，且‘chain locks’属生硬直译，工程术语中更常用‘interlocking’或‘mechanical interlock’，影响专业语义精度。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑顺序，未添加、删减或调序关键成分，完整覆盖‘优势在于…结构…组合砌筑形成…’的因果链，提示路由高度忠实。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句为纯工程技术描述，无文化专有项、习语或地域性隐含意义，中英文在土木工程语境下概念对等性强，翻译无需文化调适，自然映射到位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将‘检查井’译为‘inspection shafts’符合英式工程用语习惯（美式常用‘manhole’），但‘concave groove structures’未体现‘凹凸槽’的成对性（即凹槽与凸槽互补配合），削弱了链锁机理的语境可理解性。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816895,
+   "id": "chatcmpl-293eac4e-d89e-9bf8-b666-8232bbaadd6f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 710,
+    "total_tokens": 1026
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘上下左右四周’简化为‘four sides’略失‘上下’的空间维度信息，且‘chain locks’属生硬直译，工程术语中更常用‘interlocking’或‘mechanical interlock’，影响专业语义精度。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑顺序，未添加、删减或调序关键成分，完整覆盖‘优势在于…结构…组合砌筑形成…’的因果链，提示路由高度忠实。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句为纯工程技术描述，无文化专有项、习语或地域性隐含意义，中英文在土木工程语境下概念对等性强，翻译无需文化调适，自然映射到位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将‘检查井’译为‘inspection shafts’符合英式工程用语习惯（美式常用‘manhole’），但‘concave groove structures’未体现‘凹凸槽’的成对性（即凹槽与凸槽互补配合），削弱了链锁机理的语境可理解性。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘上下左右四周’简化为‘four sides’略失‘上下’的空间维度信息，且‘chain locks’属生硬直译，工程术语中更常用‘interlocking’或‘mechanical interlock’，影响专业语义精度。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑顺序，未添加、删减或调序关键成分，完整覆盖‘优势在于…结构…组合砌筑形成…’的因果链，提示路由高度忠实。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"该句为纯工程技术描述，无文化专有项、习语或地域性隐含意义，中英文在土木工程语境下概念对等性强，翻译无需文化调适，自然映射到位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将‘检查井’译为‘inspection shafts’符合英式工程用语习惯（美式常用‘manhole’），但‘concave groove structures’未体现‘凹凸槽’的成对性（即凹槽与凸槽互补配合），削弱了链锁机理的语境可理解性。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1408",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e7657d755e969ed0d434a9912a867e5b6139c0b90837b221a6f2c5c6a859d42e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "100de84cc51e82a8fad57520135fa100a2de9d5ba0e53811b203be801134bfc8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:22:16.927+00:00",
+  "response_received_utc": "2026-11-27T22:22:27.832+00:00",
+  "first_request_sent_utc": "2026-11-27T22:22:16.927+00:00",
+  "latency_seconds": 10.905,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:22:16.927+00:00",
+    "received_utc": "2026-11-27T22:22:27.832+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.905,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义，如‘很无语’直译为‘very speechless’不符合英语习惯表达，‘跟有那大病一样’误译为‘Like the serious illness’丢失比喻逻辑，且‘安全通道’译作‘safe passage’易被理解为临时疏散通道而非消防楼梯，关键动作逻辑（如电梯拒停、被迫走楼梯、家具店阻断出口）混乱不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文的抱怨语境和口语化叙事意图，将中文网络调侃语气（‘很无语’‘来回折腾’）处理为字面僵硬表达，未识别出原文是以第一人称亲历者视角展开的连贯因果链（电梯失灵→改走楼梯→出口被封），导致信息流断裂、重点偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语者对公共设施故障的常见表述范式（如‘this elevator is malfunctioning’‘keeps skipping my floor’），‘负二到负一’未转换为通用建筑术语‘B2 to B1’，‘安全通道’未映射为更准确的‘fire exit staircase’或‘emergency stairwell’，家具店关门导致无法脱困的荒诞感也未通过措辞强化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实建筑语境：未体现‘负二层/负一层’是地下楼层的常规设定，‘直接通到一个家具店’被译为‘directly leads to a furniture store’模糊了该店非法占用或设计缺陷导致出口被堵的关键隐含事实，整体未能锚定在城市老旧楼宇管理失序的具体社会语境中。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818137,
+   "id": "chatcmpl-30948eac-143d-9b5a-8f5f-302572a54159",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 433,
+    "prompt_tokens": 779,
+    "total_tokens": 1212
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义，如‘很无语’直译为‘very speechless’不符合英语习惯表达，‘跟有那大病一样’误译为‘Like the serious illness’丢失比喻逻辑，且‘安全通道’译作‘safe passage’易被理解为临时疏散通道而非消防楼梯，关键动作逻辑（如电梯拒停、被迫走楼梯、家具店阻断出口）混乱不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文的抱怨语境和口语化叙事意图，将中文网络调侃语气（‘很无语’‘来回折腾’）处理为字面僵硬表达，未识别出原文是以第一人称亲历者视角展开的连贯因果链（电梯失灵→改走楼梯→出口被封），导致信息流断裂、重点偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语者对公共设施故障的常见表述范式（如‘this elevator is malfunctioning’‘keeps skipping my floor’），‘负二到负一’未转换为通用建筑术语‘B2 to B1’，‘安全通道’未映射为更准确的‘fire exit staircase’或‘emergency stairwell’，家具店关门导致无法脱困的荒诞感也未通过措辞强化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实建筑语境：未体现‘负二层/负一层’是地下楼层的常规设定，‘直接通到一个家具店’被译为‘directly leads to a furniture store’模糊了该店非法占用或设计缺陷导致出口被堵的关键隐含事实，整体未能锚定在城市老旧楼宇管理失序的具体社会语境中。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义，如‘很无语’直译为‘very speechless’不符合英语习惯表达，‘跟有那大病一样’误译为‘Like the serious illness’丢失比喻逻辑，且‘安全通道’译作‘safe passage’易被理解为临时疏散通道而非消防楼梯，关键动作逻辑（如电梯拒停、被迫走楼梯、家具店阻断出口）混乱不清。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文的抱怨语境和口语化叙事意图，将中文网络调侃语气（‘很无语’‘来回折腾’）处理为字面僵硬表达，未识别出原文是以第一人称亲历者视角展开的连贯因果链（电梯失灵→改走楼梯→出口被封），导致信息流断裂、重点偏移。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语母语者对公共设施故障的常见表述范式（如‘this elevator is malfunctioning’‘keeps skipping my floor’），‘负二到负一’未转换为通用建筑术语‘B2 to B1’，‘安全通道’未映射为更准确的‘fire exit staircase’或‘emergency stairwell’，家具店关门导致无法脱困的荒诞感也未通过措辞强化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实建筑语境：未体现‘负二层/负一层’是地下楼层的常规设定，‘直接通到一个家具店’被译为‘directly leads to a furniture store’模糊了该店非法占用或设计缺陷导致出口被堵的关键隐含事实，整体未能锚定在城市老旧楼宇管理失序的具体社会语境中。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014892,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

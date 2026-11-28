@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "PILOT_A",
+ "provider": "deepseek",
+ "item_id": "S1920",
+ "condition": "ablate_D1",
+ "run": 0,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "dev",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f9fe63452eac253b5ba55203f12f9172be90e7c776cad298c649a72f4a8735c3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "064da279f3744862cc3e7927e4d799a529349105af7585c60d410060bc9064e7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:24:26.837+00:00",
+  "response_received_utc": "2026-11-27T21:24:28.796+00:00",
+  "first_request_sent_utc": "2026-11-27T21:24:26.837+00:00",
+  "latency_seconds": 1.958,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:24:26.837+00:00",
+    "received_utc": "2026-11-27T21:24:28.796+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.958,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "05af08a4-f6cc-4169-8c83-3c224788a0ab",
+   "object": "chat.completion",
+   "created": 1795814667,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的产品参数，但部分术语翻译不准确或生硬，如“warranty national joint”应为“national warranty”，“display category pointer”应为“pointer display”，“dial size”混淆了表盘尺寸与表壳尺寸，且“39.5 mm men's watch”结构不清。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“欧米茄”译法正确，但“机芯类别”译为“movement type”尚可，“表扣类型”译为“buckle type”可接受，而“保修全国联保”和“显示类别指针”等译法不够专业，且未区分男表女表尺寸的表述。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及明显文化冲突，但“全国联保”译为“national joint”不符合目标文化表达习惯，应调整为“national warranty”或“nationwide warranty”，以符合英语产品描述规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配产品参数描述的语境，但部分表达如“watch mirror material”不够专业（应为“crystal material”或“glass material”），且“has been evaluated by 3 people”略显生硬，整体专业性和流畅性有待提升。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 739,
+    "completion_tokens": 326,
+    "total_tokens": 1065,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 611
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的产品参数，但部分术语翻译不准确或生硬，如“warranty national joint”应为“national warranty”，“display category pointer”应为“pointer display”，“dial size”混淆了表盘尺寸与表壳尺寸，且“39.5 mm men's watch”结构不清。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“欧米茄”译法正确，但“机芯类别”译为“movement type”尚可，“表扣类型”译为“buckle type”可接受，而“保修全国联保”和“显示类别指针”等译法不够专业，且未区分男表女表尺寸的表述。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及明显文化冲突，但“全国联保”译为“national joint”不符合目标文化表达习惯，应调整为“national warranty”或“nationwide warranty”，以符合英语产品描述规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配产品参数描述的语境，但部分表达如“watch mirror material”不够专业（应为“crystal material”或“glass material”），且“has been evaluated by 3 people”略显生硬，整体专业性和流畅性有待提升。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的产品参数，但部分术语翻译不准确或生硬，如“warranty national joint”应为“national warranty”，“display category pointer”应为“pointer display”，“dial size”混淆了表盘尺寸与表壳尺寸，且“39.5 mm men's watch”结构不清。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“欧米茄”译法正确，但“机芯类别”译为“movement type”尚可，“表扣类型”译为“buckle type”可接受，而“保修全国联保”和“显示类别指针”等译法不够专业，且未区分男表女表尺寸的表述。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文基本直译，未涉及明显文化冲突，但“全国联保”译为“national joint”不符合目标文化表达习惯，应调整为“national warranty”或“nationwide warranty”，以符合英语产品描述规范。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配产品参数描述的语境，但部分表达如“watch mirror material”不够专业（应为“crystal material”或“glass material”），且“has been evaluated by 3 people”略显生硬，整体专业性和流畅性有待提升。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00191756,
+ "api_key_env_var": "LLM_API_KEY"
+}

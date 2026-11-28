@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0156",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ae47ab5d23b0fbfa5825bd2567d1e093a4aa014505e3af7f0de7af5ce7431b87"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "56dbe2360761f544ebc63215fdf6b036be70b497d1264c3af2fdcd6949f10a15",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:24:11.068+00:00",
+  "response_received_utc": "2026-11-27T22:24:20.414+00:00",
+  "first_request_sent_utc": "2026-11-27T22:24:11.068+00:00",
+  "latency_seconds": 9.346,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:24:11.068+00:00",
+    "received_utc": "2026-11-27T22:24:20.414+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.346,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘它是引用的交货时间’严重曲解原意：源文‘Upon ordering it is to the lead time quoted’语法虽简略但意为‘下单后，交货期以所报交货期为准’；译文主语‘它’指代不明，动词‘是’未体现‘适用/遵从’含义，且‘引用的’错误将quoted译作被动引述而非‘已报/已告知的’商业术语含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并传递源文作为商务条款句的功能性意图——即确立交货期的约束效力；‘在订购时’仅对应upon ordering，却遗漏了核心的规范性逻辑（‘以…为准’），导致指令性语义完全丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未出现文化禁忌或冒犯性表达，但将商业惯例中明确的‘quoted lead time’（已报交期，标准外贸术语）译为模糊的‘引用的交货时间’，削弱了中文商务语境下对‘承诺时效’的专业认知映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离国际贸易合同或订单确认书的典型语境，未体现该句作为责任界定条款的定位；‘它是…’的抽象表述无法锚定到具体履约主体、时间基准或法律效力层面，语境支撑彻底失效。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818252,
+   "id": "chatcmpl-6695685a-019f-935b-a3ec-58f197175a19",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 670,
+    "total_tokens": 1032
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘它是引用的交货时间’严重曲解原意：源文‘Upon ordering it is to the lead time quoted’语法虽简略但意为‘下单后，交货期以所报交货期为准’；译文主语‘它’指代不明，动词‘是’未体现‘适用/遵从’含义，且‘引用的’错误将quoted译作被动引述而非‘已报/已告知的’商业术语含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并传递源文作为商务条款句的功能性意图——即确立交货期的约束效力；‘在订购时’仅对应upon ordering，却遗漏了核心的规范性逻辑（‘以…为准’），导致指令性语义完全丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未出现文化禁忌或冒犯性表达，但将商业惯例中明确的‘quoted lead time’（已报交期，标准外贸术语）译为模糊的‘引用的交货时间’，削弱了中文商务语境下对‘承诺时效’的专业认知映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离国际贸易合同或订单确认书的典型语境，未体现该句作为责任界定条款的定位；‘它是…’的抽象表述无法锚定到具体履约主体、时间基准或法律效力层面，语境支撑彻底失效。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文‘它是引用的交货时间’严重曲解原意：源文‘Upon ordering it is to the lead time quoted’语法虽简略但意为‘下单后，交货期以所报交货期为准’；译文主语‘它’指代不明，动词‘是’未体现‘适用/遵从’含义，且‘引用的’错误将quoted译作被动引述而非‘已报/已告知的’商业术语含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能正确识别并传递源文作为商务条款句的功能性意图——即确立交货期的约束效力；‘在订购时’仅对应upon ordering，却遗漏了核心的规范性逻辑（‘以…为准’），导致指令性语义完全丢失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽未出现文化禁忌或冒犯性表达，但将商业惯例中明确的‘quoted lead time’（已报交期，标准外贸术语）译为模糊的‘引用的交货时间’，削弱了中文商务语境下对‘承诺时效’的专业认知映射。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离国际贸易合同或订单确认书的典型语境，未体现该句作为责任界定条款的定位；‘它是…’的抽象表述无法锚定到具体履约主体、时间基准或法律效力层面，语境支撑彻底失效。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00126,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

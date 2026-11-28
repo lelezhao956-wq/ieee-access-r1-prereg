@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0126",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2c99c101a31b5fbcba2ed43b487086f77f8114db3fc24485efe36d687eea67e9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3fe2fa512635bb867c4ec347bcdc14cf8abd59d6ab68a54f1b572b84ad0ff49e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:28:16.171+00:00",
+  "response_received_utc": "2026-11-27T22:28:24.877+00:00",
+  "first_request_sent_utc": "2026-11-27T22:28:16.171+00:00",
+  "latency_seconds": 8.707,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:28:16.171+00:00",
+    "received_utc": "2026-11-27T22:28:24.877+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.707,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'rider'误译为'乘客'而非更符合语境的'骑手'（如外卖/快递配送员），且'correct order'直译为'正确的订单'略显生硬，应为'该笔订单'或'此订单'以体现指代性；核心信息基本传达，但关键角色身份失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构和逻辑顺序：先陈述检查动作，再呈现观察结果，时态（现在进行时）与情态（'currently trying'→'正在尝试'）对应合理，未添加或遗漏命题性内容。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达符合本地平台常用术语习惯（如'取货'在本地外卖/即时配送场景中自然可接受），虽'rider'译为'乘客'属术语错配，但未引发明显文化不适或理解障碍，整体语用适配度较好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文语境明显指向物流/外卖履约场景（rider pick up order），译文'乘客'严重偏离真实角色关系，导致语境锚定失效；'这里'（here）未明确对应界面位置或系统视图，削弱了现场感与操作语境。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818497,
+   "id": "chatcmpl-7d3e53a5-c3e5-9b39-b562-68c48c971cab",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 334,
+    "prompt_tokens": 687,
+    "total_tokens": 1021
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'rider'误译为'乘客'而非更符合语境的'骑手'（如外卖/快递配送员），且'correct order'直译为'正确的订单'略显生硬，应为'该笔订单'或'此订单'以体现指代性；核心信息基本传达，但关键角色身份失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构和逻辑顺序：先陈述检查动作，再呈现观察结果，时态（现在进行时）与情态（'currently trying'→'正在尝试'）对应合理，未添加或遗漏命题性内容。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达符合本地平台常用术语习惯（如'取货'在本地外卖/即时配送场景中自然可接受），虽'rider'译为'乘客'属术语错配，但未引发明显文化不适或理解障碍，整体语用适配度较好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文语境明显指向物流/外卖履约场景（rider pick up order），译文'乘客'严重偏离真实角色关系，导致语境锚定失效；'这里'（here）未明确对应界面位置或系统视图，削弱了现场感与操作语境。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文将'rider'误译为'乘客'而非更符合语境的'骑手'（如外卖/快递配送员），且'correct order'直译为'正确的订单'略显生硬，应为'该笔订单'或'此订单'以体现指代性；核心信息基本传达，但关键角色身份失准。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构和逻辑顺序：先陈述检查动作，再呈现观察结果，时态（现在进行时）与情态（'currently trying'→'正在尝试'）对应合理，未添加或遗漏命题性内容。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"中文表达符合本地平台常用术语习惯（如'取货'在本地外卖/即时配送场景中自然可接受），虽'rider'译为'乘客'属术语错配，但未引发明显文化不适或理解障碍，整体语用适配度较好。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文语境明显指向物流/外卖履约场景（rider pick up order），译文'乘客'严重偏离真实角色关系，导致语境锚定失效；'这里'（here）未明确对应界面位置或系统视图，削弱了现场感与操作语境。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012176,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

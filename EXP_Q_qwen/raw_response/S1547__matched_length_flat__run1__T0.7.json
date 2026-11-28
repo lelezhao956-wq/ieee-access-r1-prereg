@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1547",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e82b180915c530c870368eb6f036bb243177426465d511ac6799ede1d5805e0b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "312146bf05ac339c4b27b7270dc698cf8820e362bb0b1ef4959c3e88b8d2aeaa",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:23.511+00:00",
+  "response_received_utc": "2026-11-27T22:05:32.618+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:23.511+00:00",
+  "latency_seconds": 9.107,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:23.511+00:00",
+    "received_utc": "2026-11-27T22:05:32.618+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.107,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'饭店'被错译为'hotel'（应为'restaurant'），'五金店'被荒谬译为'hardware stores'却错误前置修饰'hotel'形成不存在的'hotel hardware stores'，'味道一般般'直译为'taste of the hotel'完全脱离原指餐馆口味的语义核心。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文中的关键实体与关系：'饭店'和'五金店'是并列的两类本地商铺，而非从属关系；译文却将二者强行捆绑为修饰结构，导致逻辑断裂和指代混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中英文生活语境中'饭店'专指提供餐饮服务的场所（restaurant），绝非住宿场所（hotel）；'五金店'作为常见社区商业类型在英语中对应'hardware store'，但译文将其与hotel错误组合，暴露出对中文日常商业生态及英文惯用搭配的双重文化失察。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文描述的是居民区周边生活配套的匮乏与平庸，语境明确为本地社区环境评价；译文因核心名词误译而彻底脱离该现实语境，虚构出与酒店业相关的无关场景，丧失所有地域性、功能性和评价锚点。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817124,
+   "id": "chatcmpl-48f5fe66-3565-9d48-9243-b084cf2eadae",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 692,
+    "total_tokens": 1040
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'饭店'被错译为'hotel'（应为'restaurant'），'五金店'被荒谬译为'hardware stores'却错误前置修饰'hotel'形成不存在的'hotel hardware stores'，'味道一般般'直译为'taste of the hotel'完全脱离原指餐馆口味的语义核心。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文中的关键实体与关系：'饭店'和'五金店'是并列的两类本地商铺，而非从属关系；译文却将二者强行捆绑为修饰结构，导致逻辑断裂和指代混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中英文生活语境中'饭店'专指提供餐饮服务的场所（restaurant），绝非住宿场所（hotel）；'五金店'作为常见社区商业类型在英语中对应'hardware store'，但译文将其与hotel错误组合，暴露出对中文日常商业生态及英文惯用搭配的双重文化失察。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文描述的是居民区周边生活配套的匮乏与平庸，语境明确为本地社区环境评价；译文因核心名词误译而彻底脱离该现实语境，虚构出与酒店业相关的无关场景，丧失所有地域性、功能性和评价锚点。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译：'饭店'被错译为'hotel'（应为'restaurant'），'五金店'被荒谬译为'hardware stores'却错误前置修饰'hotel'形成不存在的'hotel hardware stores'，'味道一般般'直译为'taste of the hotel'完全脱离原指餐馆口味的语义核心。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文中的关键实体与关系：'饭店'和'五金店'是并列的两类本地商铺，而非从属关系；译文却将二者强行捆绑为修饰结构，导致逻辑断裂和指代混乱。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中英文生活语境中'饭店'专指提供餐饮服务的场所（restaurant），绝非住宿场所（hotel）；'五金店'作为常见社区商业类型在英语中对应'hardware store'，但译文将其与hotel错误组合，暴露出对中文日常商业生态及英文惯用搭配的双重文化失察。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文描述的是居民区周边生活配套的匮乏与平庸，语境明确为本地社区环境评价；译文因核心名词误译而彻底脱离该现实语境，虚构出与酒店业相关的无关场景，丧失所有地域性、功能性和评价锚点。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012496,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

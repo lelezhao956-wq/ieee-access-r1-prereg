@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1565",
+ "condition": "four_d_full",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1630fb3c02cb2819f02e9666e898daff5e92b862e224f2445c0e69d29ab5a193"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c5f7925cc74acde4ec01c7cf617160ec6098149f3e51b3a346f184c52b85eee2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:26:29.809+00:00",
+  "response_received_utc": "2026-11-27T22:26:32.606+00:00",
+  "first_request_sent_utc": "2026-11-27T22:26:29.809+00:00",
+  "latency_seconds": 2.797,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:26:29.809+00:00",
+    "received_utc": "2026-11-27T22:26:32.606+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.797,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "75f67771-eaee-4eba-8dac-5d5f05fd173d",
+   "object": "chat.completion",
+   "created": 1795818390,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文意思，但存在语义遗漏：'健康告知和职业这块'中的'职业'被译为'occupation'，但源文此处指'职业告知'，译文未明确；'有可能被拒赔的风险'译为'the risk of being rejected'，未明确是'拒赔'，语义略有偏差；'非保险从业人员'译为'Non-insurance practitioners'，大小写不规范且表达不够准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如'健康告知'译为'health notification'不够专业，通常应为'health disclosure'；'理赔隐患'译为'hidden dangers in claim settlement'基本达意但不够地道；句子结构基本清晰，但部分表达如'subjective awareness'不够准确，整体准确性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显文化习语，但'健康告知'和'职业'作为保险专业术语，译法未充分考虑目标文化的专业表达习惯，如'health notification'可能引起误解，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配保险销售场景，但专业术语处理不够精准，如'health notification'和'occupation'未明确告知语境，背景信息传达不够充分，整体语境一致性尚可。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 778,
+    "completion_tokens": 351,
+    "total_tokens": 1129,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 138
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文意思，但存在语义遗漏：'健康告知和职业这块'中的'职业'被译为'occupation'，但源文此处指'职业告知'，译文未明确；'有可能被拒赔的风险'译为'the risk of being rejected'，未明确是'拒赔'，语义略有偏差；'非保险从业人员'译为'Non-insurance practitioners'，大小写不规范且表达不够准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如'健康告知'译为'health notification'不够专业，通常应为'health disclosure'；'理赔隐患'译为'hidden dangers in claim settlement'基本达意但不够地道；句子结构基本清晰，但部分表达如'subjective awareness'不够准确，整体准确性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显文化习语，但'健康告知'和'职业'作为保险专业术语，译法未充分考虑目标文化的专业表达习惯，如'health notification'可能引起误解，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配保险销售场景，但专业术语处理不够精准，如'health notification'和'occupation'未明确告知语境，背景信息传达不够充分，整体语境一致性尚可。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文意思，但存在语义遗漏：'健康告知和职业这块'中的'职业'被译为'occupation'，但源文此处指'职业告知'，译文未明确；'有可能被拒赔的风险'译为'the risk of being rejected'，未明确是'拒赔'，语义略有偏差；'非保险从业人员'译为'Non-insurance practitioners'，大小写不规范且表达不够准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如'健康告知'译为'health notification'不够专业，通常应为'health disclosure'；'理赔隐患'译为'hidden dangers in claim settlement'基本达意但不够地道；句子结构基本清晰，但部分表达如'subjective awareness'不够准确，整体准确性一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文未涉及明显文化习语，但'健康告知'和'职业'作为保险专业术语，译法未充分考虑目标文化的专业表达习惯，如'health notification'可能引起误解，跨文化适应一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配保险销售场景，但专业术语处理不够精准，如'health notification'和'occupation'未明确告知语境，背景信息传达不够充分，整体语境一致性尚可。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015548,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "F",
+ "provider": "deepseek",
+ "item_id": "S0516",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.0,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "25820c01b936a58a180850f1ad799b6fe3a833f0d2d59f99a02efe7a1e142d0d"
+    }
+   ],
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8429e2a766c2847b5cea4ac1be0f7f5da68012226b13454f179b433c7e08e8cf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:45:44.794+00:00",
+  "response_received_utc": "2026-11-27T22:45:46.416+00:00",
+  "first_request_sent_utc": "2026-11-27T22:45:44.794+00:00",
+  "latency_seconds": 1.622,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:45:44.794+00:00",
+    "received_utc": "2026-11-27T22:45:46.416+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.622,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "a5cef920-c2ef-4f9a-afe3-b4f30b8d26a7",
+   "object": "chat.completion",
+   "created": 1795819544,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了主语'it'（指代某支球队），且'defeated Dallas in three straight meetings'被误译为'连续三场比赛击败达拉斯'，'meetings'在此语境下指'交锋/对阵'而非'比赛'，语义不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'meetings'译法不当，'it'的指代未传达，导致源文含义（某队自1986-88赛季连续三次交锋击败达拉斯后已30多年未再做到）严重缺失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"体育语境中'meetings'译为'比赛'虽可理解，但未体现'交锋'的对抗性，且主语缺失影响文化背景中球队指代的明确性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配体育报道的语境，主语省略造成信息不完整，'meetings'的领域含义处理不当，整体一致性差。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 265,
+    "total_tokens": 919,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 654
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了主语'it'（指代某支球队），且'defeated Dallas in three straight meetings'被误译为'连续三场比赛击败达拉斯'，'meetings'在此语境下指'交锋/对阵'而非'比赛'，语义不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'meetings'译法不当，'it'的指代未传达，导致源文含义（某队自1986-88赛季连续三次交锋击败达拉斯后已30多年未再做到）严重缺失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"体育语境中'meetings'译为'比赛'虽可理解，但未体现'交锋'的对抗性，且主语缺失影响文化背景中球队指代的明确性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配体育报道的语境，主语省略造成信息不完整，'meetings'的领域含义处理不当，整体一致性差。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了主语'it'（指代某支球队），且'defeated Dallas in three straight meetings'被误译为'连续三场比赛击败达拉斯'，'meetings'在此语境下指'交锋/对阵'而非'比赛'，语义不准确。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'meetings'译法不当，'it'的指代未传达，导致源文含义（某队自1986-88赛季连续三次交锋击败达拉斯后已30多年未再做到）严重缺失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"体育语境中'meetings'译为'比赛'虽可理解，但未体现'交锋'的对抗性，且主语缺失影响文化背景中球队指代的明确性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配体育报道的语境，主语省略造成信息不完整，'meetings'的领域含义处理不当，整体一致性差。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001714,
+ "api_key_env_var": "LLM_API_KEY"
+}

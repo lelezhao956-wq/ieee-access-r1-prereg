@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0616",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "757519f278fe62f9f39ef6c9f92196d05207a09f8fabdd3585826a0f54906035"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a42ef1c385c40607b71cf710d532039327231c721c1be35d66dfa9bb186b88f6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:49.728+00:00",
+  "response_received_utc": "2026-11-27T22:00:01.017+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:49.728+00:00",
+  "latency_seconds": 11.29,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:49.728+00:00",
+    "received_utc": "2026-11-27T22:00:01.017+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.29,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键语义遗漏（'while paying floral tributes'被误译为'同时对死者的照片致以花香'，动词逻辑主语错置导致时间/行为关系混乱；'Sibsagar MLA'未译出职务属性，'Krishak Mukti Sangram Samiti'未加必要说明；'nationalist organisations'引号保留但未体现源文反讽或争议性语境）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'MLA'未译为'阿萨姆邦议会议员'而直留英文缩写，影响可读性；句子结构重组失当导致因果与并列关系模糊（将'who was... and was jailed...'处理为同位定语从句却用逗号隔开，中文形成歧义长句）；语法层面主谓宾链条断裂，准确性受损\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'nationalist organisations'直译为'民族主义组织'未加引号外的语境提示，易引发目标文化中对'民族主义'的正面联想，而源文语境实含批判性；'floral tributes'译作'花香'属严重误译（应为'敬献花圈/鲜花致敬'），完全丢失仪式性文化行为内涵，且未适配中文政治悼念场景的惯用表达\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配印度地方政治语境（如MLA、Krishak Mukti Sangram Samiti需简要注释其作为阿萨姆农民运动组织的背景）；'stir'译为'骚乱'过度负面化，原文中该词在印度英语新闻中常指有组织的抗议活动，中性偏贬，应译为'抗议风波'或'抗争行动'更合专业语境\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816790,
+   "id": "chatcmpl-06e28b9f-4da6-98b8-b70c-d9b5b93465a9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 450,
+    "prompt_tokens": 810,
+    "total_tokens": 1260
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键语义遗漏（'while paying floral tributes'被误译为'同时对死者的照片致以花香'，动词逻辑主语错置导致时间/行为关系混乱；'Sibsagar MLA'未译出职务属性，'Krishak Mukti Sangram Samiti'未加必要说明；'nationalist organisations'引号保留但未体现源文反讽或争议性语境）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'MLA'未译为'阿萨姆邦议会议员'而直留英文缩写，影响可读性；句子结构重组失当导致因果与并列关系模糊（将'who was... and was jailed...'处理为同位定语从句却用逗号隔开，中文形成歧义长句）；语法层面主谓宾链条断裂，准确性受损\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'nationalist organisations'直译为'民族主义组织'未加引号外的语境提示，易引发目标文化中对'民族主义'的正面联想，而源文语境实含批判性；'floral tributes'译作'花香'属严重误译（应为'敬献花圈/鲜花致敬'），完全丢失仪式性文化行为内涵，且未适配中文政治悼念场景的惯用表达\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配印度地方政治语境（如MLA、Krishak Mukti Sangram Samiti需简要注释其作为阿萨姆农民运动组织的背景）；'stir'译为'骚乱'过度负面化，原文中该词在印度英语新闻中常指有组织的抗议活动，中性偏贬，应译为'抗议风波'或'抗争行动'更合专业语境\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在关键语义遗漏（'while paying floral tributes'被误译为'同时对死者的照片致以花香'，动词逻辑主语错置导致时间/行为关系混乱；'Sibsagar MLA'未译出职务属性，'Krishak Mukti Sangram Samiti'未加必要说明；'nationalist organisations'引号保留但未体现源文反讽或争议性语境）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'MLA'未译为'阿萨姆邦议会议员'而直留英文缩写，影响可读性；句子结构重组失当导致因果与并列关系模糊（将'who was... and was jailed...'处理为同位定语从句却用逗号隔开，中文形成歧义长句）；语法层面主谓宾链条断裂，准确性受损\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'nationalist organisations'直译为'民族主义组织'未加引号外的语境提示，易引发目标文化中对'民族主义'的正面联想，而源文语境实含批判性；'floral tributes'译作'花香'属严重误译（应为'敬献花圈/鲜花致敬'），完全丢失仪式性文化行为内涵，且未适配中文政治悼念场景的惯用表达\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配印度地方政治语境（如MLA、Krishak Mukti Sangram Samiti需简要注释其作为阿萨姆农民运动组织的背景）；'stir'译为'骚乱'过度负面化，原文中该词在印度英语新闻中常指有组织的抗议活动，中性偏贬，应译为'抗议风波'或'抗争行动'更合专业语境\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001548,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1502",
+ "condition": "filler_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "afd6402670f97c8e920983f4d45af8d75137fb349be3d538bf659917d3856752"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "30cb917f6e949f320aaa7862b1ebb4deeb5905eb8839782c6f5eedf8f519ce0c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:57:31.711+00:00",
+  "response_received_utc": "2026-11-27T22:57:34.070+00:00",
+  "first_request_sent_utc": "2026-11-27T22:57:31.711+00:00",
+  "latency_seconds": 2.36,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:57:31.711+00:00",
+    "received_utc": "2026-11-27T22:57:34.070+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.36,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "da8152c7-dbbe-4201-ab79-327a99bf502b",
+   "object": "chat.completion",
+   "created": 1795820251,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误：'Meta'被译为小写'Universally'，可能指代错误；'market value'被误译为'Universally'；'loss of $251 billion in market value'丢失了'市值'这一核心信息；'responded that he was'错误地将回应内容转为直接引语，且'he was'与原文'面临'的主语不一致；'原因为何'的询问对象不明确，译文'Why?'可能被误解为询问扎克伯格回应的原因而非Meta大跌的原因。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'Meta'、'市值'、'蒸发'处理不当，导致信息传达不准确；语法上虽基本通顺，但'Universally'与'the loss of $251 billion in market value'结构造成歧义；整体准确性因多处误译和语义丢失而较差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将'Meta'译为小写'Universally'，未保留公司名称的文化专有性，可能造成目标文化读者理解困难；但'Zuckerberg'和'Universally'等专有名词的直译基本可接受，跨文化适应存在一定问题但未严重冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后，译文虽大致传达'朋友聊Meta大跌和扎克伯格回应'的框架，但关键数据'市值蒸发2510亿美元'被误译为'Universally'，且'原因为何'的指代不清，导致整体信息失真。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 684,
+    "completion_tokens": 408,
+    "total_tokens": 1092,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 428
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误：'Meta'被译为小写'Universally'，可能指代错误；'market value'被误译为'Universally'；'loss of $251 billion in market value'丢失了'市值'这一核心信息；'responded that he was'错误地将回应内容转为直接引语，且'he was'与原文'面临'的主语不一致；'原因为何'的询问对象不明确，译文'Why?'可能被误解为询问扎克伯格回应的原因而非Meta大跌的原因。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'Meta'、'市值'、'蒸发'处理不当，导致信息传达不准确；语法上虽基本通顺，但'Universally'与'the loss of $251 billion in market value'结构造成歧义；整体准确性因多处误译和语义丢失而较差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将'Meta'译为小写'Universally'，未保留公司名称的文化专有性，可能造成目标文化读者理解困难；但'Zuckerberg'和'Universally'等专有名词的直译基本可接受，跨文化适应存在一定问题但未严重冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后，译文虽大致传达'朋友聊Meta大跌和扎克伯格回应'的框架，但关键数据'市值蒸发2510亿美元'被误译为'Universally'，且'原因为何'的指代不清，导致整体信息失真。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义错误：'Meta'被译为小写'Universally'，可能指代错误；'market value'被误译为'Universally'；'loss of $251 billion in market value'丢失了'市值'这一核心信息；'responded that he was'错误地将回应内容转为直接引语，且'he was'与原文'面临'的主语不一致；'原因为何'的询问对象不明确，译文'Why?'可能被误解为询问扎克伯格回应的原因而非Meta大跌的原因。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'Meta'、'市值'、'蒸发'处理不当，导致信息传达不准确；语法上虽基本通顺，但'Universally'与'the loss of $251 billion in market value'结构造成歧义；整体准确性因多处误译和语义丢失而较差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文将'Meta'译为小写'Universally'，未保留公司名称的文化专有性，可能造成目标文化读者理解困难；但'Zuckerberg'和'Universally'等专有名词的直译基本可接受，跨文化适应存在一定问题但未严重冲突。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"整体通读后，译文虽大致传达'朋友聊Meta大跌和扎克伯格回应'的框架，但关键数据'市值蒸发2510亿美元'被误译为'Universally'，且'原因为何'的指代不清，导致整体信息失真。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00206512,
+ "api_key_env_var": "LLM_API_KEY"
+}

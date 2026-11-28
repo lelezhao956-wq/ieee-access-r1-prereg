@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0265",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "df01c8598a4cfa6549bbab7d8d94bfee9dfae3d448fcf1777bb4864ea1087d1c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e1b03dc0fc07a56ad9ab75c786d434d2d66da444c5a52a443bca0e791032e92a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:07:21.061+00:00",
+  "response_received_utc": "2026-11-27T22:07:29.688+00:00",
+  "first_request_sent_utc": "2026-11-27T22:07:21.061+00:00",
+  "latency_seconds": 8.626,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:07:21.061+00:00",
+    "received_utc": "2026-11-27T22:07:29.688+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.626,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译‘great’为‘伟大的’，严重偏离日常问候语的语义功能；‘Have a...’结构被僵化处理为‘有一个...’，丢失了英语祈使/祝愿句式所承载的惯用交际功能，属典型误译与语义功能丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未识别‘Have a great day’作为固定礼貌套语的关键术语属性，语法分析停留在字面结构（主谓宾），未进入语用层面；准确性评估完全缺失对话语功能的判断，整体反馈未按要求分阶段展开。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未映射中英文化中日常告别语的差异：英语‘Have a great day’是轻量、高频、无实质评价意味的祝福语，而‘有一个伟大的一天’在中文里既不符合表达习惯，又隐含夸张甚至反讽色彩，造成文化失当与语用冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离日常交际语境，未适配目标语言自然口语风格，也未考虑该短语在邮件签名、服务场景、口头告别等常见使用情境中的惯例表达（如‘祝你今天愉快’），缺乏基本语境适配意识。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817242,
+   "id": "chatcmpl-323cf73e-4fdd-97c7-bcf3-3e23f0218b4a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 685,
+    "total_tokens": 1010
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译‘great’为‘伟大的’，严重偏离日常问候语的语义功能；‘Have a...’结构被僵化处理为‘有一个...’，丢失了英语祈使/祝愿句式所承载的惯用交际功能，属典型误译与语义功能丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未识别‘Have a great day’作为固定礼貌套语的关键术语属性，语法分析停留在字面结构（主谓宾），未进入语用层面；准确性评估完全缺失对话语功能的判断，整体反馈未按要求分阶段展开。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未映射中英文化中日常告别语的差异：英语‘Have a great day’是轻量、高频、无实质评价意味的祝福语，而‘有一个伟大的一天’在中文里既不符合表达习惯，又隐含夸张甚至反讽色彩，造成文化失当与语用冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离日常交际语境，未适配目标语言自然口语风格，也未考虑该短语在邮件签名、服务场景、口头告别等常见使用情境中的惯例表达（如‘祝你今天愉快’），缺乏基本语境适配意识。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文直译‘great’为‘伟大的’，严重偏离日常问候语的语义功能；‘Have a...’结构被僵化处理为‘有一个...’，丢失了英语祈使/祝愿句式所承载的惯用交际功能，属典型误译与语义功能丢失。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未识别‘Have a great day’作为固定礼貌套语的关键术语属性，语法分析停留在字面结构（主谓宾），未进入语用层面；准确性评估完全缺失对话语功能的判断，整体反馈未按要求分阶段展开。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未映射中英文化中日常告别语的差异：英语‘Have a great day’是轻量、高频、无实质评价意味的祝福语，而‘有一个伟大的一天’在中文里既不符合表达习惯，又隐含夸张甚至反讽色彩，造成文化失当与语用冲突。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离日常交际语境，未适配目标语言自然口语风格，也未考虑该短语在邮件签名、服务场景、口头告别等常见使用情境中的惯例表达（如‘祝你今天愉快’），缺乏基本语境适配意识。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001198,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1528",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ebdb8dd411887de11666d49959ca73ec7c9b85f8760971606bb1ed4d94f55277"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d08fde69f0ebfbaccf48e6504d5c80ff178161c223b4a6c62a0cc320feae14b6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:39:49.810+00:00",
+  "response_received_utc": "2026-11-27T22:39:51.795+00:00",
+  "first_request_sent_utc": "2026-11-27T22:39:49.810+00:00",
+  "latency_seconds": 1.985,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:39:49.810+00:00",
+    "received_utc": "2026-11-27T22:39:51.795+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.985,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fa2da8bf-0ceb-45fd-aa4c-9504125ac286",
+   "object": "chat.completion",
+   "created": 1795819190,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键实体'澳大'被误译为'Australia/University of Australia'（应为University of Macau），'中医药'被误译为'medicine'（应为Chinese medicine），造成严重语义错误和遗漏。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未遵循机器翻译质量评估的结构化维度要求，评估维度与提示指令不匹配。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将澳门机构误作澳大利亚，完全丢失中医药文化语境，未做任何跨文化适应。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"专业术语（中医药、澳大）翻译错误，不符合学术语境，且'contributed a huge role'搭配不当。\"},\n  \"overall_score\": 1\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 635,
+    "completion_tokens": 198,
+    "total_tokens": 833,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 507
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键实体'澳大'被误译为'Australia/University of Australia'（应为University of Macau），'中医药'被误译为'medicine'（应为Chinese medicine），造成严重语义错误和遗漏。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未遵循机器翻译质量评估的结构化维度要求，评估维度与提示指令不匹配。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将澳门机构误作澳大利亚，完全丢失中医药文化语境，未做任何跨文化适应。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"专业术语（中医药、澳大）翻译错误，不符合学术语境，且'contributed a huge role'搭配不当。\"},\n  \"overall_score\": 1\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"关键实体'澳大'被误译为'Australia/University of Australia'（应为University of Macau），'中医药'被误译为'medicine'（应为Chinese medicine），造成严重语义错误和遗漏。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"未遵循机器翻译质量评估的结构化维度要求，评估维度与提示指令不匹配。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将澳门机构误作澳大利亚，完全丢失中医药文化语境，未做任何跨文化适应。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"专业术语（中医药、澳大）翻译错误，不符合学术语境，且'contributed a huge role'搭配不当。\"},\n  \"overall_score\": 1\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130156,
+ "api_key_env_var": "LLM_API_KEY"
+}

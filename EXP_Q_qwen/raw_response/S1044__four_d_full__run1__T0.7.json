@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1044",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f4df46a0a5bd8f11e3126d099bbf25cb29539cba8fdcf28f9742ed146acca38a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a7e539aa6005d113014183de39017532c0a5d20eda13fb088b87a10742d1293c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:19.457+00:00",
+  "response_received_utc": "2026-11-27T22:06:30.036+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:19.457+00:00",
+  "latency_seconds": 10.579,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:19.457+00:00",
+    "received_utc": "2026-11-27T22:06:30.036+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.579,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如书名《现代电视新闻学》完全未译）、误译（'Leaf'误作人名而非作者姓氏'Ye Zi'，且年份位置错置）、结构混乱导致核心信息（教材性质、用途、层级）失真；'IP'属明显乱码/误输入，'Exact syllabus'夸大且不准确\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'现代电视新闻学'未翻译，'硕士研究生考试大纲辅导教材'被错误切分为不相关的短语，语法结构破碎（斜杠滥用、大小写随意、标点缺失），段落逻辑断裂，无法对应源文层级化标题结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文教育体系特有概念（如‘课后习题’‘典型题’‘入学考试试题’在英语学术出版中需规范表述为‘end-of-chapter exercises’‘model questions’‘entrance examination papers’），‘硕士研究生考试’直译为‘postgraduate exams’虽可接受，但未适配英美语境中更常见的‘graduate admissions exams’或学科具体名称，文化负载词零本地化\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符学术出版语境：书名未斜体/引号、作者名未按汉英惯例转写（‘Ye Zi’而非‘Leaf’）、术语不符合教育类参考书英文命名规范（如应体现‘A Companion to’或‘Study Guide for’），缺乏必要元信息（出版社、版次等暗示可信度的要素），风格既非正式学术亦非市场导向，定位模糊\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817180,
+   "id": "chatcmpl-0d9d5a61-2d14-99cf-9379-05cb14ab2c01",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 752,
+    "total_tokens": 1159
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如书名《现代电视新闻学》完全未译）、误译（'Leaf'误作人名而非作者姓氏'Ye Zi'，且年份位置错置）、结构混乱导致核心信息（教材性质、用途、层级）失真；'IP'属明显乱码/误输入，'Exact syllabus'夸大且不准确\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'现代电视新闻学'未翻译，'硕士研究生考试大纲辅导教材'被错误切分为不相关的短语，语法结构破碎（斜杠滥用、大小写随意、标点缺失），段落逻辑断裂，无法对应源文层级化标题结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文教育体系特有概念（如‘课后习题’‘典型题’‘入学考试试题’在英语学术出版中需规范表述为‘end-of-chapter exercises’‘model questions’‘entrance examination papers’），‘硕士研究生考试’直译为‘postgraduate exams’虽可接受，但未适配英美语境中更常见的‘graduate admissions exams’或学科具体名称，文化负载词零本地化\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符学术出版语境：书名未斜体/引号、作者名未按汉英惯例转写（‘Ye Zi’而非‘Leaf’）、术语不符合教育类参考书英文命名规范（如应体现‘A Companion to’或‘Study Guide for’），缺乏必要元信息（出版社、版次等暗示可信度的要素），风格既非正式学术亦非市场导向，定位模糊\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如书名《现代电视新闻学》完全未译）、误译（'Leaf'误作人名而非作者姓氏'Ye Zi'，且年份位置错置）、结构混乱导致核心信息（教材性质、用途、层级）失真；'IP'属明显乱码/误输入，'Exact syllabus'夸大且不准确\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'现代电视新闻学'未翻译，'硕士研究生考试大纲辅导教材'被错误切分为不相关的短语，语法结构破碎（斜杠滥用、大小写随意、标点缺失），段落逻辑断裂，无法对应源文层级化标题结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文教育体系特有概念（如‘课后习题’‘典型题’‘入学考试试题’在英语学术出版中需规范表述为‘end-of-chapter exercises’‘model questions’‘entrance examination papers’），‘硕士研究生考试’直译为‘postgraduate exams’虽可接受，但未适配英美语境中更常见的‘graduate admissions exams’或学科具体名称，文化负载词零本地化\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符学术出版语境：书名未斜体/引号、作者名未按汉英惯例转写（‘Ye Zi’而非‘Leaf’）、术语不符合教育类参考书英文命名规范（如应体现‘A Companion to’或‘Study Guide for’），缺乏必要元信息（出版社、版次等暗示可信度的要素），风格既非正式学术亦非市场导向，定位模糊\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014156,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

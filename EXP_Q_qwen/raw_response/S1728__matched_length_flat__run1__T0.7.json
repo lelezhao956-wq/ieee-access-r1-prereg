@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1728",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7cc13852fa1d67d3b8eae91055a8b6803b7fe37a2202f6fbab90581a091b89ba"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "298a0fe7449223d707ec44e34f4ddd6e3c915cf90836641e7e346f2984f3f700",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:38:22.752+00:00",
+  "response_received_utc": "2026-11-27T21:38:31.970+00:00",
+  "first_request_sent_utc": "2026-11-27T21:38:22.752+00:00",
+  "latency_seconds": 9.218,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:38:22.752+00:00",
+    "received_utc": "2026-11-27T21:38:31.970+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.218,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心信息，但将‘排水井’误译为‘pumping shafts’（抽水井），正确术语应为‘drainage wells’或‘drainage shafts’；‘下沉’译作‘sink’属动词误用，应为‘sinking’或‘settlement’；‘成形尺寸标准’译为‘standard forming size’不够专业，宜为‘consistent, standardized dimensions’。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文结构与逻辑顺序，信息要素完整对应（不易坍塌/下沉/漏水、井壁模块性能稳定、操作简单、尺寸标准），未添加或遗漏关键主张，仅在术语选择和语法适配上存在轻微偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用符合工程英语惯例的表达（如‘inspection shafts’、‘mechanical performance’、‘standardized’），无中式直译痕迹，术语和风格适配国际土木工程文档语境，未引发文化误解或理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能被置于市政基础设施建设或预制混凝土构件技术文档的合理语境中，但‘pumping shafts’可能误导读者以为涉及泵送功能，而源文‘排水井’纯指重力流排水检查构筑物，语境精确性略有损耗。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815503,
+   "id": "chatcmpl-7abd2bf6-f02f-92bf-a326-017516a2a02a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 736,
+    "total_tokens": 1092
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心信息，但将‘排水井’误译为‘pumping shafts’（抽水井），正确术语应为‘drainage wells’或‘drainage shafts’；‘下沉’译作‘sink’属动词误用，应为‘sinking’或‘settlement’；‘成形尺寸标准’译为‘standard forming size’不够专业，宜为‘consistent, standardized dimensions’。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文结构与逻辑顺序，信息要素完整对应（不易坍塌/下沉/漏水、井壁模块性能稳定、操作简单、尺寸标准），未添加或遗漏关键主张，仅在术语选择和语法适配上存在轻微偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用符合工程英语惯例的表达（如‘inspection shafts’、‘mechanical performance’、‘standardized’），无中式直译痕迹，术语和风格适配国际土木工程文档语境，未引发文化误解或理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能被置于市政基础设施建设或预制混凝土构件技术文档的合理语境中，但‘pumping shafts’可能误导读者以为涉及泵送功能，而源文‘排水井’纯指重力流排水检查构筑物，语境精确性略有损耗。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心信息，但将‘排水井’误译为‘pumping shafts’（抽水井），正确术语应为‘drainage wells’或‘drainage shafts’；‘下沉’译作‘sink’属动词误用，应为‘sinking’或‘settlement’；‘成形尺寸标准’译为‘standard forming size’不够专业，宜为‘consistent, standardized dimensions’。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文结构与逻辑顺序，信息要素完整对应（不易坍塌/下沉/漏水、井壁模块性能稳定、操作简单、尺寸标准），未添加或遗漏关键主张，仅在术语选择和语法适配上存在轻微偏差。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"译文使用符合工程英语惯例的表达（如‘inspection shafts’、‘mechanical performance’、‘standardized’），无中式直译痕迹，术语和风格适配国际土木工程文档语境，未引发文化误解或理解障碍。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能被置于市政基础设施建设或预制混凝土构件技术文档的合理语境中，但‘pumping shafts’可能误导读者以为涉及泵送功能，而源文‘排水井’纯指重力流排水检查构筑物，语境精确性略有损耗。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013008,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

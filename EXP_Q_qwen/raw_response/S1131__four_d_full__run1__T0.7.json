@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1131",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "008adce55836691f9877a895235145a3610998e40c34f5d9b2455a6215a93849"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6dccd49c3c6b69ebb54817fccda97a83f006b3cf2332c4aaa4cec9fc80ab2714",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:23.855+00:00",
+  "response_received_utc": "2026-11-27T21:36:34.269+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:23.855+00:00",
+  "latency_seconds": 10.413,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:23.855+00:00",
+    "received_utc": "2026-11-27T21:36:34.269+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.413,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"存在一处关键单位误译：'0.71万吨'被错译为'0.71 million tons'（即710,000吨），而'万吨'是中文特有计量单位，1万吨 = 10,000吨，故0.71万吨 = 7,100吨；同理'10.85万吨'应为108,500吨（正确），但增量表述因单位混淆导致数量级失真；其余语义基本完整，隐含意义（保护成效显著）传达准确。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'青海湖裸鲤'译为'naked carp'虽字面可接受，但专业生态领域通行译名为'Qinghai Lake naked carp'或'Gymnocypris przewalskii'（学名），当前译法欠精准；段落结构清晰，语法正确无歧义，但增量数值的单位处理违背源文逻辑链，影响准确性阶段判断。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"未使用中式直译习语，'initial stage of protection in 2002'恰当传达'保护初期'的历史语境；英语读者能理解该时间节点象征意义；无文化冲突表达，符合国际环保报道规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配新闻与生态保护专业语境，但'0.71 million tons'严重偏离科学数据表达惯例（应为7,100 tons），削弱专业可信度；目标语言风格简洁客观，符合新华社英文版定位，唯单位换算缺失必要技术敏感性。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815384,
+   "id": "chatcmpl-b50a4fd4-e53e-970e-be0b-b3564f86505d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 410,
+    "prompt_tokens": 814,
+    "total_tokens": 1224
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"存在一处关键单位误译：'0.71万吨'被错译为'0.71 million tons'（即710,000吨），而'万吨'是中文特有计量单位，1万吨 = 10,000吨，故0.71万吨 = 7,100吨；同理'10.85万吨'应为108,500吨（正确），但增量表述因单位混淆导致数量级失真；其余语义基本完整，隐含意义（保护成效显著）传达准确。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'青海湖裸鲤'译为'naked carp'虽字面可接受，但专业生态领域通行译名为'Qinghai Lake naked carp'或'Gymnocypris przewalskii'（学名），当前译法欠精准；段落结构清晰，语法正确无歧义，但增量数值的单位处理违背源文逻辑链，影响准确性阶段判断。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"未使用中式直译习语，'initial stage of protection in 2002'恰当传达'保护初期'的历史语境；英语读者能理解该时间节点象征意义；无文化冲突表达，符合国际环保报道规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配新闻与生态保护专业语境，但'0.71 million tons'严重偏离科学数据表达惯例（应为7,100 tons），削弱专业可信度；目标语言风格简洁客观，符合新华社英文版定位，唯单位换算缺失必要技术敏感性。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"存在一处关键单位误译：'0.71万吨'被错译为'0.71 million tons'（即710,000吨），而'万吨'是中文特有计量单位，1万吨 = 10,000吨，故0.71万吨 = 7,100吨；同理'10.85万吨'应为108,500吨（正确），但增量表述因单位混淆导致数量级失真；其余语义基本完整，隐含意义（保护成效显著）传达准确。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'青海湖裸鲤'译为'naked carp'虽字面可接受，但专业生态领域通行译名为'Qinghai Lake naked carp'或'Gymnocypris przewalskii'（学名），当前译法欠精准；段落结构清晰，语法正确无歧义，但增量数值的单位处理违背源文逻辑链，影响准确性阶段判断。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"未使用中式直译习语，'initial stage of protection in 2002'恰当传达'保护初期'的历史语境；英语读者能理解该时间节点象征意义；无文化冲突表达，符合国际环保报道规范。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配新闻与生态保护专业语境，但'0.71 million tons'严重偏离科学数据表达惯例（应为7,100 tons），削弱专业可信度；目标语言风格简洁客观，符合新华社英文版定位，唯单位换算缺失必要技术敏感性。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014712,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1077",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91eaaf5cdcd5bcfa8fd84f1eac93832c76061c8a85ac71320bb87cda6a332c6c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f90a71e27c8bdb3d2fbba22874bde9e4dbef65e9571a1c83d855e37a855e69a0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:32.454+00:00",
+  "response_received_utc": "2026-11-27T22:35:41.882+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:32.454+00:00",
+  "latency_seconds": 9.428,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:32.454+00:00",
+    "received_utc": "2026-11-27T22:35:41.882+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.428,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文主语是买方陆先生（'好不容易看中的房子…就差签合同，卖方却不卖了'），而译文误将'owner'（应指房主/卖方）与' settled the house and agreed to sign the contract'错误搭配，逻辑颠倒，且'owner finally settled the house'完全无对应源文依据，属事实性误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文叙事焦点和因果关系——源文强调买方已履约待签、卖方单方毁约；译文却模糊主客体，混淆动作执行者（把卖方行为错写成买方或中立第三方），导致核心冲突失焦。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'临门一脚'被直译缺失，但用'finally'和上下文勉强传递紧迫感；'定金''房款'等术语译为'deposit'和'payment'基本恰当，但未体现中国房产交易中'deposit'的法律约束力差异，文化负载信息有弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离房地产交易典型语境：源文隐含卖方违约的法律/道德谴责语境，而译文'seller refused to sell'平淡中性，未传达'无奈又愤怒'的情绪张力及买卖双方权责不对等的现实背景。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818933,
+   "id": "chatcmpl-d4ff27f2-8df0-9c52-b31a-32a0320b840b",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 366,
+    "prompt_tokens": 730,
+    "total_tokens": 1096
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文主语是买方陆先生（'好不容易看中的房子…就差签合同，卖方却不卖了'），而译文误将'owner'（应指房主/卖方）与' settled the house and agreed to sign the contract'错误搭配，逻辑颠倒，且'owner finally settled the house'完全无对应源文依据，属事实性误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文叙事焦点和因果关系——源文强调买方已履约待签、卖方单方毁约；译文却模糊主客体，混淆动作执行者（把卖方行为错写成买方或中立第三方），导致核心冲突失焦。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'临门一脚'被直译缺失，但用'finally'和上下文勉强传递紧迫感；'定金''房款'等术语译为'deposit'和'payment'基本恰当，但未体现中国房产交易中'deposit'的法律约束力差异，文化负载信息有弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离房地产交易典型语境：源文隐含卖方违约的法律/道德谴责语境，而译文'seller refused to sell'平淡中性，未传达'无奈又愤怒'的情绪张力及买卖双方权责不对等的现实背景。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解原意：源文主语是买方陆先生（'好不容易看中的房子…就差签合同，卖方却不卖了'），而译文误将'owner'（应指房主/卖方）与' settled the house and agreed to sign the contract'错误搭配，逻辑颠倒，且'owner finally settled the house'完全无对应源文依据，属事实性误译。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未准确响应源文叙事焦点和因果关系——源文强调买方已履约待签、卖方单方毁约；译文却模糊主客体，混淆动作执行者（把卖方行为错写成买方或中立第三方），导致核心冲突失焦。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'临门一脚'被直译缺失，但用'finally'和上下文勉强传递紧迫感；'定金''房款'等术语译为'deposit'和'payment'基本恰当，但未体现中国房产交易中'deposit'的法律约束力差异，文化负载信息有弱化。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离房地产交易典型语境：源文隐含卖方违约的法律/道德谴责语境，而译文'seller refused to sell'平淡中性，未传达'无奈又愤怒'的情绪张力及买卖双方权责不对等的现实背景。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001316,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

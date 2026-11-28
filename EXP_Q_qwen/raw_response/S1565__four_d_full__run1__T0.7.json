@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1565",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1630fb3c02cb2819f02e9666e898daff5e92b862e224f2445c0e69d29ab5a193"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "c5f7925cc74acde4ec01c7cf617160ec6098149f3e51b3a346f184c52b85eee2",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:41:27.861+00:00",
+  "response_received_utc": "2026-11-27T21:41:38.248+00:00",
+  "first_request_sent_utc": "2026-11-27T21:41:27.861+00:00",
+  "latency_seconds": 10.387,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:41:27.861+00:00",
+    "received_utc": "2026-11-27T21:41:38.248+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.387,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'健康告知'误译为'health notification'（应为'health disclosure'或'mandatory health declaration'）；'职业这块'简化为'occupation'丢失‘职业类别/风险等级’的专业内涵；'主观意识'直译为'subjective awareness'不自然，应为'personal assumptions'或'lay interpretations'；'理赔隐患'译为'hidden dangers in claim settlement'语义模糊且非行业术语，应为'claim disputes'或'potential claim denials'\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'健康告知''理赔隐患''拒赔'译法不当；段落结构基本对应但逻辑衔接松散（如'which will lead to...'指代不清）；语法层面存在主谓不一致（'Non-insurance practitioners often add... and feel...'中并列动词时态与人称隐含不协调），准确性受损，整体一致性未达专业文本要求\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语习语，但'apply for insurance by themselves'符合英语保险场景表达习惯；'being rejected'虽略显笼统，但在英美保险语境中可接受为'rejection of claims'的简略表达；整体规避了中式直译，未引发目标文化理解障碍\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配保险业专业语境：'Internet product customers'模糊（应明确为'online insurance platforms'或'direct-to-consumer digital insurers'）；缺乏对'健康告知'作为法定披露义务的制度性说明，未向英文读者暗示其法律强制性，削弱风险警示力度\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815688,
+   "id": "chatcmpl-ff6df66b-e52f-9f70-9025-8e9f2cf460c2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 411,
+    "prompt_tokens": 845,
+    "total_tokens": 1256
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'健康告知'误译为'health notification'（应为'health disclosure'或'mandatory health declaration'）；'职业这块'简化为'occupation'丢失‘职业类别/风险等级’的专业内涵；'主观意识'直译为'subjective awareness'不自然，应为'personal assumptions'或'lay interpretations'；'理赔隐患'译为'hidden dangers in claim settlement'语义模糊且非行业术语，应为'claim disputes'或'potential claim denials'\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'健康告知''理赔隐患''拒赔'译法不当；段落结构基本对应但逻辑衔接松散（如'which will lead to...'指代不清）；语法层面存在主谓不一致（'Non-insurance practitioners often add... and feel...'中并列动词时态与人称隐含不协调），准确性受损，整体一致性未达专业文本要求\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语习语，但'apply for insurance by themselves'符合英语保险场景表达习惯；'being rejected'虽略显笼统，但在英美保险语境中可接受为'rejection of claims'的简略表达；整体规避了中式直译，未引发目标文化理解障碍\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配保险业专业语境：'Internet product customers'模糊（应明确为'online insurance platforms'或'direct-to-consumer digital insurers'）；缺乏对'健康告知'作为法定披露义务的制度性说明，未向英文读者暗示其法律强制性，削弱风险警示力度\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在多处语义偏差：'健康告知'误译为'health notification'（应为'health disclosure'或'mandatory health declaration'）；'职业这块'简化为'occupation'丢失‘职业类别/风险等级’的专业内涵；'主观意识'直译为'subjective awareness'不自然，应为'personal assumptions'或'lay interpretations'；'理赔隐患'译为'hidden dangers in claim settlement'语义模糊且非行业术语，应为'claim disputes'或'potential claim denials'\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如'健康告知''理赔隐患''拒赔'译法不当；段落结构基本对应但逻辑衔接松散（如'which will lead to...'指代不清）；语法层面存在主谓不一致（'Non-insurance practitioners often add... and feel...'中并列动词时态与人称隐含不协调），准确性受损，整体一致性未达专业文本要求\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"虽未使用英语习语，但'apply for insurance by themselves'符合英语保险场景表达习惯；'being rejected'虽略显笼统，但在英美保险语境中可接受为'rejection of claims'的简略表达；整体规避了中式直译，未引发目标文化理解障碍\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配保险业专业语境：'Internet product customers'模糊（应明确为'online insurance platforms'或'direct-to-consumer digital insurers'）；缺乏对'健康告知'作为法定披露义务的制度性说明，未向英文读者暗示其法律强制性，削弱风险警示力度\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001498,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

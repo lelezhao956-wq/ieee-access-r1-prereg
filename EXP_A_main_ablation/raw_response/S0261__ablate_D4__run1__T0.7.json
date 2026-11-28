@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0261",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "65d34e8fe6fab3839b68e953aca64c4ab5b4b60d256abb7375f94dcbcb65dd3f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5068cbd09b051ed65e2cdb864fba98feb546c4c09c468dc69bc2284bacfe384d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:22.768+00:00",
+  "response_received_utc": "2026-11-27T21:53:24.186+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:22.768+00:00",
+  "latency_seconds": 1.418,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:22.768+00:00",
+    "received_utc": "2026-11-27T21:53:24.186+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.418,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "9f65cc31-ea1a-41cc-b040-bcce8b8ba026",
+   "object": "chat.completion",
+   "created": 1795816402,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文中可能指赛马/棒球等语境中'close'（接近的局/回合）误译为金融'收盘'，完全丢失原意且造成严重歧义。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'closes'被错误处理为'收盘'，未识别其体育竞技语境含义，整体准确性极低。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将英语体育习语'put him on two closes'生硬套用金融术语，未考虑目标文化中该表达的实际语境，跨文化适应失败。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 166,
+    "total_tokens": 701,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 279
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文中可能指赛马/棒球等语境中'close'（接近的局/回合）误译为金融'收盘'，完全丢失原意且造成严重歧义。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'closes'被错误处理为'收盘'，未识别其体育竞技语境含义，整体准确性极低。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将英语体育习语'put him on two closes'生硬套用金融术语，未考虑目标文化中该表达的实际语境，跨文化适应失败。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文中可能指赛马/棒球等语境中'close'（接近的局/回合）误译为金融'收盘'，完全丢失原意且造成严重歧义。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'closes'被错误处理为'收盘'，未识别其体育竞技语境含义，整体准确性极低。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"将英语体育习语'put him on two closes'生硬套用金融术语，未考虑目标文化中该表达的实际语境，跨文化适应失败。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00094812,
+ "api_key_env_var": "LLM_API_KEY"
+}

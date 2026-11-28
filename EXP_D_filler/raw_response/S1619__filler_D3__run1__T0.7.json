@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1619",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "85b0afc115de90e3f3bae16965726bfaafbeabdf611ddac54025094c6ec3bcdb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6347bf5c9bedf1edbf6b45b29544b277236c3b7483ee700bb83312031ff6df20",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:34.239+00:00",
+  "response_received_utc": "2026-11-27T21:53:36.025+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:34.239+00:00",
+  "latency_seconds": 1.786,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:34.239+00:00",
+    "received_utc": "2026-11-27T21:53:36.025+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.786,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f68b5d72-f813-4578-8d4b-0428ee525a82",
+   "object": "chat.completion",
+   "created": 1795816414,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“所在市（地、州、盟）及所在直辖市”中“及所在直辖市”的对应关系模糊，译文“the municipalities where they are located”指代不清）和误译（“make announcements”的主语错误，应为“provinces... determine and announce”），且“alliances”对“盟”的翻译不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“口岸城市”（port cities）、“县（市、区、旗）”（counties (cities, districts, flags)）基本恰当，但“盟”译为“alliances”不准确；译文语法结构导致语义歧义（如“make announcements”的主语错误），影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体上译文传达了源文的行政区域划分和疫情防控背景，但“盟”作为内蒙古行政区划单位，译为“alliances”未能准确映射文化背景，且“flags”对“旗”的翻译虽直译但可能造成目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配疫情防控的专业背景，但行政术语翻译不够精准（如“盟”），且语法错误导致逻辑不清，影响专业语境下的可读性和准确性。\"},\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 764,
+    "completion_tokens": 334,
+    "total_tokens": 1098,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 252
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“所在市（地、州、盟）及所在直辖市”中“及所在直辖市”的对应关系模糊，译文“the municipalities where they are located”指代不清）和误译（“make announcements”的主语错误，应为“provinces... determine and announce”），且“alliances”对“盟”的翻译不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“口岸城市”（port cities）、“县（市、区、旗）”（counties (cities, districts, flags)）基本恰当，但“盟”译为“alliances”不准确；译文语法结构导致语义歧义（如“make announcements”的主语错误），影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体上译文传达了源文的行政区域划分和疫情防控背景，但“盟”作为内蒙古行政区划单位，译为“alliances”未能准确映射文化背景，且“flags”对“旗”的翻译虽直译但可能造成目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配疫情防控的专业背景，但行政术语翻译不够精准（如“盟”），且语法错误导致逻辑不清，影响专业语境下的可读性和准确性。\"},\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文的主要信息，但存在语义遗漏（如“所在市（地、州、盟）及所在直辖市”中“及所在直辖市”的对应关系模糊，译文“the municipalities where they are located”指代不清）和误译（“make announcements”的主语错误，应为“provinces... determine and announce”），且“alliances”对“盟”的翻译不够准确。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如“口岸城市”（port cities）、“县（市、区、旗）”（counties (cities, districts, flags)）基本恰当，但“盟”译为“alliances”不准确；译文语法结构导致语义歧义（如“make announcements”的主语错误），影响准确性。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"整体上译文传达了源文的行政区域划分和疫情防控背景，但“盟”作为内蒙古行政区划单位，译为“alliances”未能准确映射文化背景，且“flags”对“旗”的翻译虽直译但可能造成目标读者理解困难。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配疫情防控的专业背景，但行政术语翻译不够精准（如“盟”），且语法错误导致逻辑不清，影响专业语境下的可读性和准确性。\"},\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00159824,
+ "api_key_env_var": "LLM_API_KEY"
+}

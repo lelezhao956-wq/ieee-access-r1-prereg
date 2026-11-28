@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1284",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e590889f6be819ac828041417bf0b6b77b9a9af56387130e211bee3fd21387fd"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5e1cb79bccfb9c7f8af11037785fb6dc6468993b34cb3d7480ba2a8ea21076cc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:34.722+00:00",
+  "response_received_utc": "2026-11-27T21:46:36.023+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:34.722+00:00",
+  "latency_seconds": 1.301,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:34.722+00:00",
+    "received_utc": "2026-11-27T21:46:36.023+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.301,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c26095ed-6f94-4d01-8736-69cba75e5225",
+   "object": "chat.completion",
+   "created": 1795815994,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文'拉不到'（无法拉到/吸引到）这一关键语义成分，仅译出'完成不了'，隐含的'拉人/拉资源'含义完全缺失，且'完成'的对象不明。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拉不到'被误译为'can't finish'，属误译；译文语法正确但准确性不足，源文口语省略结构未得到恰当还原。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为口语化省略表达，无显著文化习语；译文采用目标语口语缩略形式'Can't'尚可，但未能体现中文'拉'的社交/招募含义。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 526,
+    "completion_tokens": 191,
+    "total_tokens": 717,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 398
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文'拉不到'（无法拉到/吸引到）这一关键语义成分，仅译出'完成不了'，隐含的'拉人/拉资源'含义完全缺失，且'完成'的对象不明。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拉不到'被误译为'can't finish'，属误译；译文语法正确但准确性不足，源文口语省略结构未得到恰当还原。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为口语化省略表达，无显著文化习语；译文采用目标语口语缩略形式'Can't'尚可，但未能体现中文'拉'的社交/招募含义。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文丢失了源文'拉不到'（无法拉到/吸引到）这一关键语义成分，仅译出'完成不了'，隐含的'拉人/拉资源'含义完全缺失，且'完成'的对象不明。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'拉不到'被误译为'can't finish'，属误译；译文语法正确但准确性不足，源文口语省略结构未得到恰当还原。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文为口语化省略表达，无显著文化习语；译文采用目标语口语缩略形式'Can't'尚可，但未能体现中文'拉'的社交/招募含义。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00116456,
+ "api_key_env_var": "LLM_API_KEY"
+}

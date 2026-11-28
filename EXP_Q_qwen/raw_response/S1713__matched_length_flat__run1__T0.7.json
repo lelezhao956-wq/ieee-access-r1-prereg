@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1713",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7897b09d815b3fe5809a7876cdfc5fe9bea2bf566285bdeea84b23b92915c652"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e5d23ccabe0202377673886ccbff096adb1de29cc66cd2b8fd461cf695bf695c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:57:48.567+00:00",
+  "response_received_utc": "2026-11-27T21:57:57.310+00:00",
+  "first_request_sent_utc": "2026-11-27T21:57:48.567+00:00",
+  "latency_seconds": 8.742,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:57:48.567+00:00",
+    "received_utc": "2026-11-27T21:57:57.310+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.742,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘找个差不多的价格练手’直译为‘find a similar price to practice first’，严重偏离原意；‘差不多的价格’实指‘价格适中、不贵的入门级装备或课程’，而非字面意义的价格相似性，核心语义丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了尝试网球、担心坚持不了、想先低成本试水三层意图，但关键动作‘找（性价比合适的入门选项）’被错误映射为‘找一个类似的价格’，导致指令性信息错位，提示意图部分传导失真。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘练手’是典型口语化习语，隐含‘低成本试水、积累经验、降低决策风险’的文化逻辑；英语‘practice first’仅表动作，完全缺失‘经济理性试探’和‘低门槛入门’的文化内涵，未适配目标语读者对初学者消费行为的认知框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文语境是消费者在运动入门阶段的谨慎决策心理，强调价格敏感性与行为可持续性的权衡；译文未锚定此消费决策语境，将‘差不多的价格’孤立处理，未关联到‘入门球拍/课程/场地费用’等具体场景实体，语境悬浮。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816669,
+   "id": "chatcmpl-bc74965d-f01f-9713-9b71-91883179b600",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 700,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘找个差不多的价格练手’直译为‘find a similar price to practice first’，严重偏离原意；‘差不多的价格’实指‘价格适中、不贵的入门级装备或课程’，而非字面意义的价格相似性，核心语义丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了尝试网球、担心坚持不了、想先低成本试水三层意图，但关键动作‘找（性价比合适的入门选项）’被错误映射为‘找一个类似的价格’，导致指令性信息错位，提示意图部分传导失真。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘练手’是典型口语化习语，隐含‘低成本试水、积累经验、降低决策风险’的文化逻辑；英语‘practice first’仅表动作，完全缺失‘经济理性试探’和‘低门槛入门’的文化内涵，未适配目标语读者对初学者消费行为的认知框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文语境是消费者在运动入门阶段的谨慎决策心理，强调价格敏感性与行为可持续性的权衡；译文未锚定此消费决策语境，将‘差不多的价格’孤立处理，未关联到‘入门球拍/课程/场地费用’等具体场景实体，语境悬浮。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘找个差不多的价格练手’直译为‘find a similar price to practice first’，严重偏离原意；‘差不多的价格’实指‘价格适中、不贵的入门级装备或课程’，而非字面意义的价格相似性，核心语义丢失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本传达了尝试网球、担心坚持不了、想先低成本试水三层意图，但关键动作‘找（性价比合适的入门选项）’被错误映射为‘找一个类似的价格’，导致指令性信息错位，提示意图部分传导失真。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"中文‘练手’是典型口语化习语，隐含‘低成本试水、积累经验、降低决策风险’的文化逻辑；英语‘practice first’仅表动作，完全缺失‘经济理性试探’和‘低门槛入门’的文化内涵，未适配目标语读者对初学者消费行为的认知框架。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"原文语境是消费者在运动入门阶段的谨慎决策心理，强调价格敏感性与行为可持续性的权衡；译文未锚定此消费决策语境，将‘差不多的价格’孤立处理，未关联到‘入门球拍/课程/场地费用’等具体场景实体，语境悬浮。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

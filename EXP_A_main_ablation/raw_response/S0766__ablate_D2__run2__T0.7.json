@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0766",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c227964a13fff69edbda71a892c49910e4fba97705c9203a66a9d944197bd850"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c9244f6bf2dd8fe723ad91ff0c2aa51e4c390ef2783d49fea0fb8af4ddc3847a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:44:52.573+00:00",
+  "response_received_utc": "2026-11-27T22:44:54.218+00:00",
+  "first_request_sent_utc": "2026-11-27T22:44:52.573+00:00",
+  "latency_seconds": 1.646,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:44:52.573+00:00",
+    "received_utc": "2026-11-27T22:44:54.218+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.646,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d682e93f-9423-42f9-b594-262cbc4379e2",
+   "object": "chat.completion",
+   "created": 1795819492,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在语义遗漏和误译：'without any major side effects'中的'major'被遗漏，'medication'被误译为'药物治疗'，且'over 95% of men'的修饰关系不清导致歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未提供额外约束，按默认要求评估。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"医学术语翻译基本符合目标文化规范，但'major side effects'的强调程度未充分体现。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语翻译基本准确，但语义歧义和误译影响了专业语境的精确性。\"},\n  \"overall_score\": 2.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 193,
+    "total_tokens": 759,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 182
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在语义遗漏和误译：'without any major side effects'中的'major'被遗漏，'medication'被误译为'药物治疗'，且'over 95% of men'的修饰关系不清导致歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未提供额外约束，按默认要求评估。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"医学术语翻译基本符合目标文化规范，但'major side effects'的强调程度未充分体现。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语翻译基本准确，但语义歧义和误译影响了专业语境的精确性。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在语义遗漏和误译：'without any major side effects'中的'major'被遗漏，'medication'被误译为'药物治疗'，且'over 95% of men'的修饰关系不清导致歧义。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未提供额外约束，按默认要求评估。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"医学术语翻译基本符合目标文化规范，但'major side effects'的强调程度未充分体现。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语翻译基本准确，但语义歧义和误译影响了专业语境的精确性。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00096168,
+ "api_key_env_var": "LLM_API_KEY"
+}

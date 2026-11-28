@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "G",
+ "provider": "deepseek",
+ "item_id": "S1702",
+ "condition": "matched_length_flat_WRONGLABEL",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4eccba3e138be28ba7bf607cf1f5c0eb39083b0444add57abf3c18da9d3e66e4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "700c9b2d2404c1ebcb45e89facacaa1a0d121b6392e05e5398334d151b8c535d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:19.171+00:00",
+  "response_received_utc": "2026-11-27T22:52:20.323+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:19.171+00:00",
+  "latency_seconds": 1.151,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:19.171+00:00",
+    "received_utc": "2026-11-27T22:52:20.323+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.151,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ffa7f6a0-b404-4b47-a8ae-3a5670001558",
+   "object": "chat.completion",
+   "created": 1795819939,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文的疑问句完全歪曲为陈述句，丢失了'是否达到最低消费'的核心语义，意思不可理解。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文的疑问意图未被保留，译文输出为无意义的陈述，未正确路由到提问功能。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"货币符号和促销代码概念基本对应，但'买够多少钱'的最低消费文化含义未被传达。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离促销使用场景，'buy enough money to use'逻辑混乱，无法锚定实际语境。\"}, \"overall_score\": 1.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 176,
+    "total_tokens": 818,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 642
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文的疑问句完全歪曲为陈述句，丢失了'是否达到最低消费'的核心语义，意思不可理解。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文的疑问意图未被保留，译文输出为无意义的陈述，未正确路由到提问功能。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"货币符号和促销代码概念基本对应，但'买够多少钱'的最低消费文化含义未被传达。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离促销使用场景，'buy enough money to use'逻辑混乱，无法锚定实际语境。\"}, \"overall_score\": 1.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将源文的疑问句完全歪曲为陈述句，丢失了'是否达到最低消费'的核心语义，意思不可理解。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文的疑问意图未被保留，译文输出为无意义的陈述，未正确路由到提问功能。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"货币符号和促销代码概念基本对应，但'买够多少钱'的最低消费文化含义未被传达。\"}, \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文脱离促销使用场景，'buy enough money to use'逻辑混乱，无法锚定实际语境。\"}, \"overall_score\": 1.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001346,
+ "api_key_env_var": "LLM_API_KEY"
+}

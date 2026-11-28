@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0004",
+ "condition": "filler_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91679858ea232d3e5ced658c8b15df4b2b83efcfe3c3d20cc9b9397132621dd3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "db7b934d6b45d91f9c057297ebe786443c4858e9030941e07770d14f26f84a6f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:39:19.680+00:00",
+  "response_received_utc": "2026-11-27T22:39:21.319+00:00",
+  "first_request_sent_utc": "2026-11-27T22:39:19.680+00:00",
+  "latency_seconds": 1.639,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:39:19.680+00:00",
+    "received_utc": "2026-11-27T22:39:21.319+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.639,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "fa88ff35-4f63-42cb-a610-d683f870431f",
+   "object": "chat.completion",
+   "created": 1795819159,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译：'Ashes'（板球系列赛）译为'灰烬'，'grounds'（场地）译为'地面'，导致语义严重偏离；'mains power'（市电）译为'主要电源'不够准确；但'back-up'（后备）等基本意思保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Ashes'和'grounds'的译法不恰当，造成核心含义错误；整体句子结构虽可读，但关键信息传达失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别'Ashes'作为板球文化专有名词，直译'灰烬'完全丢失文化背景，且'grounds'误译为'地面'，导致整体理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了体育场馆供电的专业语境但术语错误，如'mains power'译为'主要电源'不够专业，且缺乏对板球文化的背景信息，影响目标读者理解。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 712,
+    "completion_tokens": 273,
+    "total_tokens": 985,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译：'Ashes'（板球系列赛）译为'灰烬'，'grounds'（场地）译为'地面'，导致语义严重偏离；'mains power'（市电）译为'主要电源'不够准确；但'back-up'（后备）等基本意思保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Ashes'和'grounds'的译法不恰当，造成核心含义错误；整体句子结构虽可读，但关键信息传达失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别'Ashes'作为板球文化专有名词，直译'灰烬'完全丢失文化背景，且'grounds'误译为'地面'，导致整体理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了体育场馆供电的专业语境但术语错误，如'mains power'译为'主要电源'不够专业，且缺乏对板球文化的背景信息，影响目标读者理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语误译：'Ashes'（板球系列赛）译为'灰烬'，'grounds'（场地）译为'地面'，导致语义严重偏离；'mains power'（市电）译为'主要电源'不够准确；但'back-up'（后备）等基本意思保留。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'Ashes'和'grounds'的译法不恰当，造成核心含义错误；整体句子结构虽可读，但关键信息传达失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未能识别'Ashes'作为板球文化专有名词，直译'灰烬'完全丢失文化背景，且'grounds'误译为'地面'，导致整体理解偏差。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文适配了体育场馆供电的专业语境但术语错误，如'mains power'译为'主要电源'不够专业，且缺乏对板球文化的背景信息，影响目标读者理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00130224,
+ "api_key_env_var": "LLM_API_KEY"
+}

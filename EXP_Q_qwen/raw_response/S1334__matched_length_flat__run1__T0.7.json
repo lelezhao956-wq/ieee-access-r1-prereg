@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1334",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d7ffa27b170a88ec3bf64fe0700cac3749e0425689e4c3518d357f665678e2f2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6c298ca049ad0783662808f02ecd45e2b6bfa6c2380fd4af4b1e7972ca0a8fcb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:54.767+00:00",
+  "response_received_utc": "2026-11-27T22:20:05.405+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:54.767+00:00",
+  "latency_seconds": 10.639,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:54.767+00:00",
+    "received_utc": "2026-11-27T22:20:05.405+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.639,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：如'屁股上的红'直译为'the red on the ass'严重失当，应指笔记本后盖/转轴处的品牌Logo（联想小新常见红色点缀），且'whole is much higher than the expected value'生硬套用中文表达，未准确传递'超出期待值'的自然口语感。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并处理源文中的关键语用意图——这是一条带有强烈主观评价、亲切口语化风格的电商用户评论；译文机械分句、缺乏连接词与语气词，完全丢失'觉得还行真的很不错啊''挺值的''女生也挺适合的'等情感强化和受众指向功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化失当：'屁股'直译为'ass'在英语中属粗俗用语，完全违背中文原意（指笔记本背部/后盖）；'葡萄酒的颜色'译为'wine color'虽字面可解，但英语母语者更习惯说'burgundy'或'deep claret'；'艳俗'译为'gaudy'过度负面，原文实为贬义弱化表达，意在强调‘不俗气’。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文彻底脱离产品评测语境：未识别'买笔记本'隐含的消费决策场景，'性价比很高''比想象中轻/好看'等表述缺乏比较基准（如竞品或预期型号），且未将'女生也挺适合的'锚定到外观设计、重量、配色等具体适配维度，导致推荐依据模糊。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817995,
+   "id": "chatcmpl-d50adb78-bbfe-9c1d-abb9-2de4293b8c7e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 425,
+    "prompt_tokens": 785,
+    "total_tokens": 1210
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：如'屁股上的红'直译为'the red on the ass'严重失当，应指笔记本后盖/转轴处的品牌Logo（联想小新常见红色点缀），且'whole is much higher than the expected value'生硬套用中文表达，未准确传递'超出期待值'的自然口语感。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并处理源文中的关键语用意图——这是一条带有强烈主观评价、亲切口语化风格的电商用户评论；译文机械分句、缺乏连接词与语气词，完全丢失'觉得还行真的很不错啊''挺值的''女生也挺适合的'等情感强化和受众指向功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化失当：'屁股'直译为'ass'在英语中属粗俗用语，完全违背中文原意（指笔记本背部/后盖）；'葡萄酒的颜色'译为'wine color'虽字面可解，但英语母语者更习惯说'burgundy'或'deep claret'；'艳俗'译为'gaudy'过度负面，原文实为贬义弱化表达，意在强调‘不俗气’。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文彻底脱离产品评测语境：未识别'买笔记本'隐含的消费决策场景，'性价比很高''比想象中轻/好看'等表述缺乏比较基准（如竞品或预期型号），且未将'女生也挺适合的'锚定到外观设计、重量、配色等具体适配维度，导致推荐依据模糊。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心信息，但存在多处语义偏差：如'屁股上的红'直译为'the red on the ass'严重失当，应指笔记本后盖/转轴处的品牌Logo（联想小新常见红色点缀），且'whole is much higher than the expected value'生硬套用中文表达，未准确传递'超出期待值'的自然口语感。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别并处理源文中的关键语用意图——这是一条带有强烈主观评价、亲切口语化风格的电商用户评论；译文机械分句、缺乏连接词与语气词，完全丢失'觉得还行真的很不错啊''挺值的''女生也挺适合的'等情感强化和受众指向功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"关键文化失当：'屁股'直译为'ass'在英语中属粗俗用语，完全违背中文原意（指笔记本背部/后盖）；'葡萄酒的颜色'译为'wine color'虽字面可解，但英语母语者更习惯说'burgundy'或'deep claret'；'艳俗'译为'gaudy'过度负面，原文实为贬义弱化表达，意在强调‘不俗气’。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文彻底脱离产品评测语境：未识别'买笔记本'隐含的消费决策场景，'性价比很高''比想象中轻/好看'等表述缺乏比较基准（如竞品或预期型号），且未将'女生也挺适合的'锚定到外观设计、重量、配色等具体适配维度，导致推荐依据模糊。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001478,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

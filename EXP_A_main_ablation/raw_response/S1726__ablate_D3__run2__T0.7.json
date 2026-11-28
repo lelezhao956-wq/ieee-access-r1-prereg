@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1726",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5a0684d217d88c812281b10e955df10cbddb201fe045f57e4b67790699b793b5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "a19f59b98adeb507c9079c5b49ed23c53b27593e3967fac591baf99db7dee2dc",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:54:21.028+00:00",
+  "response_received_utc": "2026-11-27T22:54:23.802+00:00",
+  "first_request_sent_utc": "2026-11-27T22:54:21.028+00:00",
+  "latency_seconds": 2.774,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:54:21.028+00:00",
+    "received_utc": "2026-11-27T22:54:23.802+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.774,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "191bf8ca-b648-4188-bf6f-2892f39678fa",
+   "object": "chat.completion",
+   "created": 1795820061,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了数据对比，但'小编'译为'I'丢失了第三人称媒体作者身份，'myvi'未说明为车型，'人家'的对比语气弱化，'嗯'译为'hum'稍显生硬，存在语义细节丢失和隐含意义传达不足。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'0-100km/h加速'译法正确，但'myvi'和'小编'处理不当；语法结构无重大歧义，但'when my myvi just reaches 30km/h'可能被误读为'我的myvi'，准确性受文化词影响。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'myvi'是马来西亚本土车型，直接保留未加解释，目标读者可能无法理解其作为普通家用车的文化对比含义；'小编'的中国媒体语境也未在译文中体现，文化适配不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够背景帮助目标读者理解'myvi'的车型定位和'小编'的媒体身份，专业领域（汽车性能）的术语处理基本正确，但文化语境锚定薄弱，整体一致性一般。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 614,
+    "completion_tokens": 325,
+    "total_tokens": 939,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 486
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了数据对比，但'小编'译为'I'丢失了第三人称媒体作者身份，'myvi'未说明为车型，'人家'的对比语气弱化，'嗯'译为'hum'稍显生硬，存在语义细节丢失和隐含意义传达不足。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'0-100km/h加速'译法正确，但'myvi'和'小编'处理不当；语法结构无重大歧义，但'when my myvi just reaches 30km/h'可能被误读为'我的myvi'，准确性受文化词影响。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'myvi'是马来西亚本土车型，直接保留未加解释，目标读者可能无法理解其作为普通家用车的文化对比含义；'小编'的中国媒体语境也未在译文中体现，文化适配不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够背景帮助目标读者理解'myvi'的车型定位和'小编'的媒体身份，专业领域（汽车性能）的术语处理基本正确，但文化语境锚定薄弱，整体一致性一般。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了数据对比，但'小编'译为'I'丢失了第三人称媒体作者身份，'myvi'未说明为车型，'人家'的对比语气弱化，'嗯'译为'hum'稍显生硬，存在语义细节丢失和隐含意义传达不足。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语'0-100km/h加速'译法正确，但'myvi'和'小编'处理不当；语法结构无重大歧义，但'when my myvi just reaches 30km/h'可能被误读为'我的myvi'，准确性受文化词影响。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"'myvi'是马来西亚本土车型，直接保留未加解释，目标读者可能无法理解其作为普通家用车的文化对比含义；'小编'的中国媒体语境也未在译文中体现，文化适配不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未提供足够背景帮助目标读者理解'myvi'的车型定位和'小编'的媒体身份，专业领域（汽车性能）的术语处理基本正确，但文化语境锚定薄弱，整体一致性一般。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00178856,
+ "api_key_env_var": "LLM_API_KEY"
+}

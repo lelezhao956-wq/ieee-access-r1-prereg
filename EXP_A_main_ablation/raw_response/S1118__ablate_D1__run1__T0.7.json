@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1118",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8433cf11bd265c21f473a3f6f1fdb5237ffb2fb259c9934b9e3db89fc61fc77c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "053d842d35b76edfcac8a88c0f3b33051b1061c8c6080908859d3fb8dd8c4c31",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:04:46.040+00:00",
+  "response_received_utc": "2026-11-27T23:04:48.825+00:00",
+  "first_request_sent_utc": "2026-11-27T23:04:46.040+00:00",
+  "latency_seconds": 2.785,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:04:46.040+00:00",
+    "received_utc": "2026-11-27T23:04:48.825+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.785,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2cc00887-6260-4151-98f7-05d9d97d231a",
+   "object": "chat.completion",
+   "created": 1795820686,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“0.71万吨”误译为“0.71 million tons”，实际应为7,100吨，导致数量级错误，且“10.85万吨”误译为“108,500 tons”（应为108,500吨，但英文数字表达错误，正确应为108,500 metric tons，且与“0.71 million tons”矛盾），严重歪曲源文含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“裸鲤”译为“naked carp”基本可接受，但“资源蕴藏量”译为“reserves of naked carp resources”冗余且不专业，“累计增长40余倍”译为“an increase of more than 40 times”语义偏差（应为增长到40多倍或增长40余倍），整体准确传达不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文保留了新华社电头格式和记者署名，符合目标文化新闻体例，无文化习语冲突，跨文化适应基本恰当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“裸鲤”译法可接受，但数量单位换算错误严重破坏专业语境，且“0.71 million tons”与“108,500 tons”逻辑矛盾，未能提供准确背景信息。\"},\n  \"overall_score\": 1.8\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 320,
+    "total_tokens": 1008,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 176
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“0.71万吨”误译为“0.71 million tons”，实际应为7,100吨，导致数量级错误，且“10.85万吨”误译为“108,500 tons”（应为108,500吨，但英文数字表达错误，正确应为108,500 metric tons，且与“0.71 million tons”矛盾），严重歪曲源文含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“裸鲤”译为“naked carp”基本可接受，但“资源蕴藏量”译为“reserves of naked carp resources”冗余且不专业，“累计增长40余倍”译为“an increase of more than 40 times”语义偏差（应为增长到40多倍或增长40余倍），整体准确传达不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文保留了新华社电头格式和记者署名，符合目标文化新闻体例，无文化习语冲突，跨文化适应基本恰当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“裸鲤”译法可接受，但数量单位换算错误严重破坏专业语境，且“0.71 million tons”与“108,500 tons”逻辑矛盾，未能提供准确背景信息。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将“0.71万吨”误译为“0.71 million tons”，实际应为7,100吨，导致数量级错误，且“10.85万吨”误译为“108,500 tons”（应为108,500吨，但英文数字表达错误，正确应为108,500 metric tons，且与“0.71 million tons”矛盾），严重歪曲源文含义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“裸鲤”译为“naked carp”基本可接受，但“资源蕴藏量”译为“reserves of naked carp resources”冗余且不专业，“累计增长40余倍”译为“an increase of more than 40 times”语义偏差（应为增长到40多倍或增长40余倍），整体准确传达不足。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文保留了新华社电头格式和记者署名，符合目标文化新闻体例，无文化习语冲突，跨文化适应基本恰当。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"专业术语“裸鲤”译法可接受，但数量单位换算错误严重破坏专业语境，且“0.71 million tons”与“108,500 tons”逻辑矛盾，未能提供准确背景信息。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00146624,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1374",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d1b3901b9228229aa7623d8e4f50a85b81a0afecd1976dbeb383ef314affc3f7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "38705a565b8f66d86cdcdaefc0d0d93e187adbee45d750ee62832c3ee38cc3e7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:18.484+00:00",
+  "response_received_utc": "2026-11-27T22:02:28.433+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:18.484+00:00",
+  "latency_seconds": 9.949,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:18.484+00:00",
+    "received_utc": "2026-11-27T22:02:28.433+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.949,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的构成要素（书名、作者国籍、作者名、译者名、出版社、营销标签），但‘情迷巧克力’译为‘Passionate in Chocolate’存在搭配不当（应为‘Passion for Chocolate’或更惯用的‘Chocolat’），且‘满额减’直译为‘full discount’语义模糊，未能精准对应促销术语。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与顺序：书名→国籍标注→作者→译者→出版社→营销标签，未增删、未错位、未混淆成分归属，各修饰关系和括号嵌套逻辑完全对齐。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘情迷巧克力’作为经典法语小说《Chocolat》的中译名，其文化意象（诗意化迷醉感）在‘Passionate in Chocolate’中丢失；‘满额减’是中文电商特有促销概念，‘full discount’易被理解为‘全额折扣’，严重偏离原意，缺乏本地化适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定图书元数据语境（出版物著录+电商标题），保留关键识别信息（作者、译者、出版社），营销短语虽不精准但功能可识别；仅‘[genuine book, full discount]’的括号位置与中文【】对应合理，整体符合电商平台商品标题惯例。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816939,
+   "id": "chatcmpl-3d7032fe-de0b-9b24-97ab-2b9d7775cbc5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 713,
+    "total_tokens": 1089
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的构成要素（书名、作者国籍、作者名、译者名、出版社、营销标签），但‘情迷巧克力’译为‘Passionate in Chocolate’存在搭配不当（应为‘Passion for Chocolate’或更惯用的‘Chocolat’），且‘满额减’直译为‘full discount’语义模糊，未能精准对应促销术语。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与顺序：书名→国籍标注→作者→译者→出版社→营销标签，未增删、未错位、未混淆成分归属，各修饰关系和括号嵌套逻辑完全对齐。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘情迷巧克力’作为经典法语小说《Chocolat》的中译名，其文化意象（诗意化迷醉感）在‘Passionate in Chocolate’中丢失；‘满额减’是中文电商特有促销概念，‘full discount’易被理解为‘全额折扣’，严重偏离原意，缺乏本地化适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定图书元数据语境（出版物著录+电商标题），保留关键识别信息（作者、译者、出版社），营销短语虽不精准但功能可识别；仅‘[genuine book, full discount]’的括号位置与中文【】对应合理，整体符合电商平台商品标题惯例。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的构成要素（书名、作者国籍、作者名、译者名、出版社、营销标签），但‘情迷巧克力’译为‘Passionate in Chocolate’存在搭配不当（应为‘Passion for Chocolate’或更惯用的‘Chocolat’），且‘满额减’直译为‘full discount’语义模糊，未能精准对应促销术语。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与顺序：书名→国籍标注→作者→译者→出版社→营销标签，未增删、未错位、未混淆成分归属，各修饰关系和括号嵌套逻辑完全对齐。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘情迷巧克力’作为经典法语小说《Chocolat》的中译名，其文化意象（诗意化迷醉感）在‘Passionate in Chocolate’中丢失；‘满额减’是中文电商特有促销概念，‘full discount’易被理解为‘全额折扣’，严重偏离原意，缺乏本地化适配。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文成功锚定图书元数据语境（出版物著录+电商标题），保留关键识别信息（作者、译者、出版社），营销短语虽不精准但功能可识别；仅‘[genuine book, full discount]’的括号位置与中文【】对应合理，整体符合电商平台商品标题惯例。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013224,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

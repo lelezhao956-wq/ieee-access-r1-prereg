@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1024",
+ "condition": "ablate_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "651147e0d5e0d95da3094fbb8ed7a0de67c23c4ccece6cd6ee2a2dba13df1aac"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "478c256fb9891bc83b00f56abe9b413776a9a3ce916572b496e47b233311d0a9",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:10.571+00:00",
+  "response_received_utc": "2026-11-27T22:35:11.872+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:10.571+00:00",
+  "latency_seconds": 1.301,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:10.571+00:00",
+    "received_utc": "2026-11-27T22:35:11.872+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.301,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "200dc786-72dc-4d60-bae8-8908de5cb7b4",
+   "object": "chat.completion",
+   "created": 1795818910,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重语义丢失：源文的'我打电话跟你们的staff说明了'（我通过电话向你们员工解释了）在译文中完全缺失，仅剩'My #NAME #打电话跟你们的 staff explained'，且中文部分未翻译，'My'无对应成分。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'staff'保留未译，'打电话跟...说明'的核心动作和'我'的主语关系被破坏，译文为源文与中文混杂的碎片，无法传达原意。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文混用中英文且未做任何跨文化调整，'staff'直接保留英文虽可接受，但整体表达不符合目标语规范，文化适应失败。\"}, \"overall_score\": 1.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 537,
+    "completion_tokens": 197,
+    "total_tokens": 734,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 281
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重语义丢失：源文的'我打电话跟你们的staff说明了'（我通过电话向你们员工解释了）在译文中完全缺失，仅剩'My #NAME #打电话跟你们的 staff explained'，且中文部分未翻译，'My'无对应成分。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'staff'保留未译，'打电话跟...说明'的核心动作和'我'的主语关系被破坏，译文为源文与中文混杂的碎片，无法传达原意。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文混用中英文且未做任何跨文化调整，'staff'直接保留英文虽可接受，但整体表达不符合目标语规范，文化适应失败。\"}, \"overall_score\": 1.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 1, \"rationale\": \"严重语义丢失：源文的'我打电话跟你们的staff说明了'（我通过电话向你们员工解释了）在译文中完全缺失，仅剩'My #NAME #打电话跟你们的 staff explained'，且中文部分未翻译，'My'无对应成分。\"}, \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语'staff'保留未译，'打电话跟...说明'的核心动作和'我'的主语关系被破坏，译文为源文与中文混杂的碎片，无法传达原意。\"}, \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文混用中英文且未做任何跨文化调整，'staff'直接保留英文虽可接受，但整体表达不符合目标语规范，文化适应失败。\"}, \"overall_score\": 1.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00107412,
+ "api_key_env_var": "LLM_API_KEY"
+}

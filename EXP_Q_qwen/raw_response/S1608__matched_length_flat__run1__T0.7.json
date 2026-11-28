@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1608",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3597b126a86249644c9b80513b62fc6c846a9c203b161155a7158a42106471cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "30643895d14e66287b95bc3c843f338149a04e30c6628ae1863d919ca370d630",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:18.369+00:00",
+  "response_received_utc": "2026-11-27T22:11:27.483+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:18.369+00:00",
+  "latency_seconds": 9.114,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:18.369+00:00",
+    "received_utc": "2026-11-27T22:11:27.483+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.114,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心数据和对比关系，但存在两处语义偏差：'serious diseases'应为'severe cases'（病症≠疾病类型），且'early outbreaks in South Africa'未明确指代'early cases of the outbreak'，导致死亡率主体模糊。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文的三个并列分句，逻辑顺序与信息层级保持一致，标点与连接词（分号、while）使用基本得当，仅首句冒号后大小写不规范影响专业感。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如'covid-19'、'length of stay'符合国际公共卫生英语惯例，机构名'National Institute of infectious diseases'虽缺少冠词和大小写规范，但无文化错位或本地化不当问题，读者能无障碍理解其指代。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺失关键语境锚点：未明确'前一波疫情'（previous wave）与'近期患者'的时间参照系是否同属南非；末句'20% of the early outbreaks'严重歧义，源文'南非早期爆发的病例中死亡比例达20%'被简化为'early outbreaks'，将'病例死亡率'错误转述为'疫情爆发本身的比例'，削弱事实可信度。\"},\n  \"overall_score\": 3.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817479,
+   "id": "chatcmpl-3f6f4e15-fbcc-94b8-a340-15819e7b7417",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 819,
+    "total_tokens": 1171
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心数据和对比关系，但存在两处语义偏差：'serious diseases'应为'severe cases'（病症≠疾病类型），且'early outbreaks in South Africa'未明确指代'early cases of the outbreak'，导致死亡率主体模糊。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文的三个并列分句，逻辑顺序与信息层级保持一致，标点与连接词（分号、while）使用基本得当，仅首句冒号后大小写不规范影响专业感。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如'covid-19'、'length of stay'符合国际公共卫生英语惯例，机构名'National Institute of infectious diseases'虽缺少冠词和大小写规范，但无文化错位或本地化不当问题，读者能无障碍理解其指代。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺失关键语境锚点：未明确'前一波疫情'（previous wave）与'近期患者'的时间参照系是否同属南非；末句'20% of the early outbreaks'严重歧义，源文'南非早期爆发的病例中死亡比例达20%'被简化为'early outbreaks'，将'病例死亡率'错误转述为'疫情爆发本身的比例'，削弱事实可信度。\"},\n  \"overall_score\": 3.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心数据和对比关系，但存在两处语义偏差：'serious diseases'应为'severe cases'（病症≠疾病类型），且'early outbreaks in South Africa'未明确指代'early cases of the outbreak'，导致死亡率主体模糊。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文结构清晰对应源文的三个并列分句，逻辑顺序与信息层级保持一致，标点与连接词（分号、while）使用基本得当，仅首句冒号后大小写不规范影响专业感。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"术语如'covid-19'、'length of stay'符合国际公共卫生英语惯例，机构名'National Institute of infectious diseases'虽缺少冠词和大小写规范，但无文化错位或本地化不当问题，读者能无障碍理解其指代。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文缺失关键语境锚点：未明确'前一波疫情'（previous wave）与'近期患者'的时间参照系是否同属南非；末句'20% of the early outbreaks'严重歧义，源文'南非早期爆发的病例中死亡比例达20%'被简化为'early outbreaks'，将'病例死亡率'错误转述为'疫情爆发本身的比例'，削弱事实可信度。\"},\n  \"overall_score\": 3.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013592,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

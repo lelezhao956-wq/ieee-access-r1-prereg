@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1459",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7cceeeed84de2f1c032c1daa82c035f006bec24b5939fc2257a09281a8d107c9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "7e169a24018bf301a14c4ffe2c0933eff42f436aedc6f27d6295bf44a8f406f1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:38.384+00:00",
+  "response_received_utc": "2026-11-27T22:14:41.807+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:38.384+00:00",
+  "latency_seconds": 3.423,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:38.384+00:00",
+    "received_utc": "2026-11-27T22:14:41.807+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.423,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "13fef936-b29e-445d-b709-3dda0455a012",
+   "object": "chat.completion",
+   "created": 1795817678,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义扭曲，如“有识才爱才敬才”译为“knowledge and talent respect”生硬且丢失“爱才敬才”的语义，“芙蓉人才行动计划”误译为“Hunan Talent Action Plan”丢失文化专名，“引育留用全链条”译为“all-chain talents”不准确，且“沃土、热土、乐土”的隐喻被错误处理为“ground/hot ground/earthly land”，造成语义失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了源文的宏观结构，但部分词汇选择（如“traction”对应“牵引”）和语法结构（如“in-depth implementation”缺少主语）造成语义模糊，整体传达效果一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专名“芙蓉人才行动计划”未保留文化意象而泛化为“Hunan Talent Action Plan”，隐喻“沃土、热土、乐土”的译法生硬且不符合目标文化表达习惯，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配人才政策领域的专业术语（如“引育留用”），语言风格生硬，缺乏必要的背景信息补充，难以满足目标语言在专业领域的语境要求。\"\n  },\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 672,
+    "completion_tokens": 347,
+    "total_tokens": 1019,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 544
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义扭曲，如“有识才爱才敬才”译为“knowledge and talent respect”生硬且丢失“爱才敬才”的语义，“芙蓉人才行动计划”误译为“Hunan Talent Action Plan”丢失文化专名，“引育留用全链条”译为“all-chain talents”不准确，且“沃土、热土、乐土”的隐喻被错误处理为“ground/hot ground/earthly land”，造成语义失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了源文的宏观结构，但部分词汇选择（如“traction”对应“牵引”）和语法结构（如“in-depth implementation”缺少主语）造成语义模糊，整体传达效果一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专名“芙蓉人才行动计划”未保留文化意象而泛化为“Hunan Talent Action Plan”，隐喻“沃土、热土、乐土”的译法生硬且不符合目标文化表达习惯，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配人才政策领域的专业术语（如“引育留用”），语言风格生硬，缺乏必要的背景信息补充，难以满足目标语言在专业领域的语境要求。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在多处误译和语义扭曲，如“有识才爱才敬才”译为“knowledge and talent respect”生硬且丢失“爱才敬才”的语义，“芙蓉人才行动计划”误译为“Hunan Talent Action Plan”丢失文化专名，“引育留用全链条”译为“all-chain talents”不准确，且“沃土、热土、乐土”的隐喻被错误处理为“ground/hot ground/earthly land”，造成语义失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本遵循了源文的宏观结构，但部分词汇选择（如“traction”对应“牵引”）和语法结构（如“in-depth implementation”缺少主语）造成语义模糊，整体传达效果一般。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化专名“芙蓉人才行动计划”未保留文化意象而泛化为“Hunan Talent Action Plan”，隐喻“沃土、热土、乐土”的译法生硬且不符合目标文化表达习惯，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配人才政策领域的专业术语（如“引育留用”），语言风格生硬，缺乏必要的背景信息补充，难以满足目标语言在专业领域的语境要求。\"\n  },\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00193456,
+ "api_key_env_var": "LLM_API_KEY"
+}

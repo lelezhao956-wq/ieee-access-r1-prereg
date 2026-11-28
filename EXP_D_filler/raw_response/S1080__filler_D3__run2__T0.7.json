@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1080",
+ "condition": "filler_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "bfcffaf5e7c7059d49c23c7e79db52cb4c3d4ead7d2e5892a1a2d9d2ae85ebf8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "6ac73f8ed3d76ba87bc1c66c74df7a2dc857b4bdafacd408f3ab0a06ba956624",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:12.610+00:00",
+  "response_received_utc": "2026-11-27T22:40:14.810+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:12.610+00:00",
+  "latency_seconds": 2.2,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:12.610+00:00",
+    "received_utc": "2026-11-27T22:40:14.810+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.2,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "dab1e685-dc7d-4229-927e-a4833f2b876e",
+   "object": "chat.completion",
+   "created": 1795819212,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但“没有见到骑手”的主语处理为“I haven't seen the rider”与源文隐含的“餐厅没有见到骑手”存在轻微语义偏差，属于指代归属不够精确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“订单”“骑手”“餐厅”译法恰当，整体含义传达清晰，但最后分句的主语归属造成了轻微歧义，属于准确性层面的小瑕疵。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"源文为日常外卖场景描述，不涉及特殊文化背景，译文用词自然，整体印象与源文一致。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配外卖配送的日常语境，术语使用合理，但“I haven't seen the rider”在语境中可能被误读为下单者本人未见骑手，而非餐厅未见骑手，背景信息锚定略有不足。\"\n  },\n  \"overall_score\": 4.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 273,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 675
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但“没有见到骑手”的主语处理为“I haven't seen the rider”与源文隐含的“餐厅没有见到骑手”存在轻微语义偏差，属于指代归属不够精确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“订单”“骑手”“餐厅”译法恰当，整体含义传达清晰，但最后分句的主语归属造成了轻微歧义，属于准确性层面的小瑕疵。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"源文为日常外卖场景描述，不涉及特殊文化背景，译文用词自然，整体印象与源文一致。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配外卖配送的日常语境，术语使用合理，但“I haven't seen the rider”在语境中可能被误读为下单者本人未见骑手，而非餐厅未见骑手，背景信息锚定略有不足。\"\n  },\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本准确传达了源文信息，但“没有见到骑手”的主语处理为“I haven't seen the rider”与源文隐含的“餐厅没有见到骑手”存在轻微语义偏差，属于指代归属不够精确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"关键术语“订单”“骑手”“餐厅”译法恰当，整体含义传达清晰，但最后分句的主语归属造成了轻微歧义，属于准确性层面的小瑕疵。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"源文为日常外卖场景描述，不涉及特殊文化背景，译文用词自然，整体印象与源文一致。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配外卖配送的日常语境，术语使用合理，但“I haven't seen the rider”在语境中可能被误读为下单者本人未见骑手，而非餐厅未见骑手，背景信息锚定略有不足。\"\n  },\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001767,
+ "api_key_env_var": "LLM_API_KEY"
+}

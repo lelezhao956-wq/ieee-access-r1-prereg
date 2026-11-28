@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1720",
+ "condition": "ablate_D1",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "534984c8eb630a7a34584d4da7f20e5dcdbf4a9e56b8a9e0657fe0daf2a2831c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "9d6a49f25ba9635ec900cd8be7285448ef199e0ee7561cab70cad856b13f3237",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:34:17.702+00:00",
+  "response_received_utc": "2026-11-27T21:34:19.535+00:00",
+  "first_request_sent_utc": "2026-11-27T21:34:17.702+00:00",
+  "latency_seconds": 1.833,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:34:17.702+00:00",
+    "received_utc": "2026-11-27T21:34:19.535+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.833,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "3f6d85f0-e4ae-41c9-9093-10ed54ffe1cf",
+   "object": "chat.completion",
+   "created": 1795815257,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“爱车”译为“your car”基本恰当，但“朋友”译为“Friends”造成指代错误，源文是称呼“想要...的朋友”，译文变成“朋友们的车”，语义归属错乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"按步骤检查：术语“爱车”译法可接受，但“your car”与“Friends”搭配导致所属关系错误，误译了“为你的爱车”的主体，语法上“Friends who want...”结构使“your”指代不明。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“欢迎联系我们”译为“welcome to contact us”虽略带中式英语痕迹，但目标文化可理解，未涉及明显文化冲突或习语障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"任务背景为商业联系邀请，译文基本适配，但“Friends”在英语商业语境中略显随意，且指代不清影响读者理解源文细节。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 262,
+    "total_tokens": 817,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 171
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“爱车”译为“your car”基本恰当，但“朋友”译为“Friends”造成指代错误，源文是称呼“想要...的朋友”，译文变成“朋友们的车”，语义归属错乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"按步骤检查：术语“爱车”译法可接受，但“your car”与“Friends”搭配导致所属关系错误，误译了“为你的爱车”的主体，语法上“Friends who want...”结构使“your”指代不明。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“欢迎联系我们”译为“welcome to contact us”虽略带中式英语痕迹，但目标文化可理解，未涉及明显文化冲突或习语障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"任务背景为商业联系邀请，译文基本适配，但“Friends”在英语商业语境中略显随意，且指代不清影响读者理解源文细节。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语“爱车”译为“your car”基本恰当，但“朋友”译为“Friends”造成指代错误，源文是称呼“想要...的朋友”，译文变成“朋友们的车”，语义归属错乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"按步骤检查：术语“爱车”译法可接受，但“your car”与“Friends”搭配导致所属关系错误，误译了“为你的爱车”的主体，语法上“Friends who want...”结构使“your”指代不明。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"“欢迎联系我们”译为“welcome to contact us”虽略带中式英语痕迹，但目标文化可理解，未涉及明显文化冲突或习语障碍。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"任务背景为商业联系邀请，译文基本适配，但“Friends”在英语商业语境中略显随意，且指代不清影响读者理解源文细节。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00122668,
+ "api_key_env_var": "LLM_API_KEY"
+}

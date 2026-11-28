@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0123",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "23146d955e23800f8b924ceae1ccd322a5851daee51dbac018062b413d45240a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d1561962a50761ab3543b8924ab7dbdc9f2c2cd4012c07495afeceac36a2adb4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:25.846+00:00",
+  "response_received_utc": "2026-11-27T22:21:28.171+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:25.846+00:00",
+  "latency_seconds": 2.325,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:25.846+00:00",
+    "received_utc": "2026-11-27T22:21:28.171+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.325,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5714e76c-7667-4075-bf67-7af3e01a0a0d",
+   "object": "chat.completion",
+   "created": 1795818086,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如'including 11 years in a row'的'including'未明确体现）和误译（'head-to-head'直译为'头对头'不当），且'PC Magazine'未完整译出，'Editors' Choice Award'译为'编辑选择奖'可接受但不够精确。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务要求进行机器翻译质量评估，该JSON输出符合结构化评估要求，各维度评分和理由齐全，整体分数合理。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文基本符合中文表达规范，但'头对头'为直译，中文更常用'正面交锋'或'对比测试'，文化适应性稍弱。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语翻译部分准确（如'PC Magazine'应译为《PC杂志》），但'头对头测试'不符合专业领域表达习惯，语境适配性不足。\"},\n  \"overall_score\": 3.4\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 264,
+    "total_tokens": 864,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 216
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如'including 11 years in a row'的'including'未明确体现）和误译（'head-to-head'直译为'头对头'不当），且'PC Magazine'未完整译出，'Editors' Choice Award'译为'编辑选择奖'可接受但不够精确。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务要求进行机器翻译质量评估，该JSON输出符合结构化评估要求，各维度评分和理由齐全，整体分数合理。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文基本符合中文表达规范，但'头对头'为直译，中文更常用'正面交锋'或'对比测试'，文化适应性稍弱。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语翻译部分准确（如'PC Magazine'应译为《PC杂志》），但'头对头测试'不符合专业领域表达习惯，语境适配性不足。\"},\n  \"overall_score\": 3.4\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了主要信息，但存在语义遗漏（如'including 11 years in a row'的'including'未明确体现）和误译（'head-to-head'直译为'头对头'不当），且'PC Magazine'未完整译出，'Editors' Choice Award'译为'编辑选择奖'可接受但不够精确。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"任务要求进行机器翻译质量评估，该JSON输出符合结构化评估要求，各维度评分和理由齐全，整体分数合理。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文基本符合中文表达规范，但'头对头'为直译，中文更常用'正面交锋'或'对比测试'，文化适应性稍弱。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"专业术语翻译部分准确（如'PC Magazine'应译为《PC杂志》），但'头对头测试'不符合专业领域表达习惯，语境适配性不足。\"},\n  \"overall_score\": 3.4\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.4,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127968,
+ "api_key_env_var": "LLM_API_KEY"
+}

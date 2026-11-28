@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1488",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "75d58f89c7b3635c2cc9aa64062a5d2f6e9961c41501ee228696e2d8ea486ce4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "af1bc50e832bb8a66bdf581f724037fa15ef96232a47c525c4a266ec3cfb2174",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:30:20.854+00:00",
+  "response_received_utc": "2026-11-27T21:30:22.902+00:00",
+  "first_request_sent_utc": "2026-11-27T21:30:20.854+00:00",
+  "latency_seconds": 2.049,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:30:20.854+00:00",
+    "received_utc": "2026-11-27T21:30:22.902+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.048,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ded5e102-32a0-4eb4-bb34-205a505846fa",
+   "object": "chat.completion",
+   "created": 1795815021,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：将'人工增殖放流'误译为'naked carps...have been artificially increased and stocked'（裸鲤被人工增加和放流），颠倒了动作主体，且'累计实施人工增殖放流近1.8亿尾'应为放流尾数而非裸鲤数量；贡献率表述基本正确，但整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'增殖放流'译法不当，'naked carp'可接受但'have been artificially increased and stocked'造成语义歧义，语法结构使读者误以为裸鲤自身被增加，而非人工放流鱼苗。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专业领域背景基本保留，但'增殖放流'作为中国渔业管理术语未准确对应英文惯用表达（如'artificial propagation and release'），目标读者可能难以理解实际含义。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配农业农村领域背景，但术语处理不够专业，'increased and stocked'在渔业语境中不自然，且未提供足够背景帮助读者理解放流尾数的含义。\"}, \"overall_score\": 2.3}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 294,
+    "total_tokens": 920,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 498
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：将'人工增殖放流'误译为'naked carps...have been artificially increased and stocked'（裸鲤被人工增加和放流），颠倒了动作主体，且'累计实施人工增殖放流近1.8亿尾'应为放流尾数而非裸鲤数量；贡献率表述基本正确，但整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'增殖放流'译法不当，'naked carp'可接受但'have been artificially increased and stocked'造成语义歧义，语法结构使读者误以为裸鲤自身被增加，而非人工放流鱼苗。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专业领域背景基本保留，但'增殖放流'作为中国渔业管理术语未准确对应英文惯用表达（如'artificial propagation and release'），目标读者可能难以理解实际含义。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配农业农村领域背景，但术语处理不够专业，'increased and stocked'在渔业语境中不自然，且未提供足够背景帮助读者理解放流尾数的含义。\"}, \"overall_score\": 2.3}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在关键语义错误：将'人工增殖放流'误译为'naked carps...have been artificially increased and stocked'（裸鲤被人工增加和放流），颠倒了动作主体，且'累计实施人工增殖放流近1.8亿尾'应为放流尾数而非裸鲤数量；贡献率表述基本正确，但整体语义传达不准确。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'增殖放流'译法不当，'naked carp'可接受但'have been artificially increased and stocked'造成语义歧义，语法结构使读者误以为裸鲤自身被增加，而非人工放流鱼苗。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"专业领域背景基本保留，但'增殖放流'作为中国渔业管理术语未准确对应英文惯用表达（如'artificial propagation and release'），目标读者可能难以理解实际含义。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配农业农村领域背景，但术语处理不够专业，'increased and stocked'在渔业语境中不自然，且未提供足够背景帮助读者理解放流尾数的含义。\"}, \"overall_score\": 2.3}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00167656,
+ "api_key_env_var": "LLM_API_KEY"
+}

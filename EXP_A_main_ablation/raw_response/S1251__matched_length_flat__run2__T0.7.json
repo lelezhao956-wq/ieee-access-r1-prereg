@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1251",
+ "condition": "matched_length_flat",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b6f292cd0b2019699e8bb712c68042b60f072521aaa9a9c2417de1406bc06ff4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "983145ad3affd80db51e3405f68c268bde09c8d05fe2c36521fd99d7eb353071",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:31.473+00:00",
+  "response_received_utc": "2026-11-27T21:52:33.009+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:31.473+00:00",
+  "latency_seconds": 1.536,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:31.473+00:00",
+    "received_utc": "2026-11-27T21:52:33.009+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.536,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "25c50d15-ccff-4b0c-8fc2-adb5f143766a",
+   "object": "chat.completion",
+   "created": 1795816351,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心动作'叫'和'重送'在译文中分别对应'call'和'resend'，语义基本保留，但'然后'仅译为'then'，源文隐含的先后承接关系在英文中略显生硬。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文将'重送'处理为'resend'，但'叫重送'更接近'ask to resend'或'tell them to resend'，'call resend'在英文中搭配不自然，指代和指令关系不够清晰。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文为简短操作指令，不涉及明显文化专有项，译文用通用技术词汇'resend'基本可跨文化理解。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文缺少主语和上下文，译文'call resend'同样孤立，且'call'与'resend'之间的逻辑关系在英文中不够明确，需依赖额外语境才能准确理解。\"}, \"overall_score\": 3.5}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 623,
+    "completion_tokens": 263,
+    "total_tokens": 886,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 239
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心动作'叫'和'重送'在译文中分别对应'call'和'resend'，语义基本保留，但'然后'仅译为'then'，源文隐含的先后承接关系在英文中略显生硬。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文将'重送'处理为'resend'，但'叫重送'更接近'ask to resend'或'tell them to resend'，'call resend'在英文中搭配不自然，指代和指令关系不够清晰。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文为简短操作指令，不涉及明显文化专有项，译文用通用技术词汇'resend'基本可跨文化理解。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文缺少主语和上下文，译文'call resend'同样孤立，且'call'与'resend'之间的逻辑关系在英文中不够明确，需依赖额外语境才能准确理解。\"}, \"overall_score\": 3.5}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 4, \"rationale\": \"核心动作'叫'和'重送'在译文中分别对应'call'和'resend'，语义基本保留，但'然后'仅译为'then'，源文隐含的先后承接关系在英文中略显生硬。\"}, \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文将'重送'处理为'resend'，但'叫重送'更接近'ask to resend'或'tell them to resend'，'call resend'在英文中搭配不自然，指代和指令关系不够清晰。\"}, \"cultural_mapping\": {\"score\": 4, \"rationale\": \"源文为简短操作指令，不涉及明显文化专有项，译文用通用技术词汇'resend'基本可跨文化理解。\"}, \"contextual_grounding\": {\"score\": 3, \"rationale\": \"源文缺少主语和上下文，译文'call resend'同样孤立，且'call'与'resend'之间的逻辑关系在英文中不够明确，需依赖额外语境才能准确理解。\"}, \"overall_score\": 3.5}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00129868,
+ "api_key_env_var": "LLM_API_KEY"
+}

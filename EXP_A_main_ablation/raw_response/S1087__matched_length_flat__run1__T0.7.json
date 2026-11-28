@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1087",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d3a81b7b852e2e02ae8f5ef46e546c25f32cd51ce2a5166b04d359ae9f8b2ff6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "77b557b38f8ab7b7328f6a3954ea0ec150ed270b504e54b097001b4e18b1e107",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:06:30.968+00:00",
+  "response_received_utc": "2026-11-27T23:06:33.362+00:00",
+  "first_request_sent_utc": "2026-11-27T23:06:30.968+00:00",
+  "latency_seconds": 2.394,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:06:30.968+00:00",
+    "received_utc": "2026-11-27T23:06:33.362+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.394,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5f056e60-aff3-432a-9eba-45915df095e6",
+   "object": "chat.completion",
+   "created": 1795820791,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文信息，但最后一句误将“杨浩东殷殷寄语青年党员”译为“He addressed young Party members warmly”后，将“从党的百年奋斗史中汲取奋进的力量”等寄语内容错误地处理为杨浩东自身的动作，造成语义归因偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文对提问内容及解答方式的处理基本到位，但结尾部分将寄语内容与杨浩东的行为混为一谈，未能清晰区分谁对谁提出要求，提示路由不够准确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"对“两个确立”“三个历史决议”等政治术语的翻译基本可接受，文化意象映射总体合理，但“用青春奉献书写责任和担当”译为“writing responsibility and responsibility”略显生硬，文化表达稍欠自然。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"整体语境把握尚可，但结尾处将杨浩东对青年的寄语错误地译为杨浩东自身的行动，导致上下文逻辑衔接出现偏差，语境锚定不够精准。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 840,
+    "completion_tokens": 283,
+    "total_tokens": 1123,
+    "prompt_tokens_details": {
+     "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 200
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文信息，但最后一句误将“杨浩东殷殷寄语青年党员”译为“He addressed young Party members warmly”后，将“从党的百年奋斗史中汲取奋进的力量”等寄语内容错误地处理为杨浩东自身的动作，造成语义归因偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文对提问内容及解答方式的处理基本到位，但结尾部分将寄语内容与杨浩东的行为混为一谈，未能清晰区分谁对谁提出要求，提示路由不够准确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"对“两个确立”“三个历史决议”等政治术语的翻译基本可接受，文化意象映射总体合理，但“用青春奉献书写责任和担当”译为“writing responsibility and responsibility”略显生硬，文化表达稍欠自然。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"整体语境把握尚可，但结尾处将杨浩东对青年的寄语错误地译为杨浩东自身的行动，导致上下文逻辑衔接出现偏差，语境锚定不够精准。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达源文信息，但最后一句误将“杨浩东殷殷寄语青年党员”译为“He addressed young Party members warmly”后，将“从党的百年奋斗史中汲取奋进的力量”等寄语内容错误地处理为杨浩东自身的动作，造成语义归因偏差。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文对提问内容及解答方式的处理基本到位，但结尾部分将寄语内容与杨浩东的行为混为一谈，未能清晰区分谁对谁提出要求，提示路由不够准确。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"对“两个确立”“三个历史决议”等政治术语的翻译基本可接受，文化意象映射总体合理，但“用青春奉献书写责任和担当”译为“writing responsibility and responsibility”略显生硬，文化表达稍欠自然。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"整体语境把握尚可，但结尾处将杨浩东对青年的寄语错误地译为杨浩东自身的行动，导致上下文逻辑衔接出现偏差，语境锚定不够精准。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013448,
+ "api_key_env_var": "LLM_API_KEY"
+}

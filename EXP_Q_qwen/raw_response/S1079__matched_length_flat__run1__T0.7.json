@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1079",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1b6da4069b1c73a42ad54e39658b3bfa0d3bb3a90442f08f93aea72ee7ca8386"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "d57adc492c8f2babc346000838cb046a7c95b8dd5d1302dd5f6bdb10b5cfb11f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:26.436+00:00",
+  "response_received_utc": "2026-11-27T21:53:35.324+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:26.436+00:00",
+  "latency_seconds": 8.888,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:26.436+00:00",
+    "received_utc": "2026-11-27T21:53:35.324+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.888,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：用户刚下单、系统显示骑手已在餐厅等待、但餐厅称订单已备好且未见到骑手；唯一偏差是‘I didn’t see the rider’错误将视角切换为说话人（用户）自称‘没看见骑手’，而源文‘没有见到骑手’主语是餐厅，语义归属错位。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文作为客户投诉/异常反馈的交际意图，保持了问题陈述的清晰性与紧迫感，但未显式强化‘矛盾点’（系统状态vs.餐厅反馈）这一关键推理线索，稍弱于理想提示路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’（外卖骑手）、‘restaurant’、‘order ready’等术语符合英语母语者对外卖场景的认知惯例，无中式直译痕迹，文化概念映射自然准确。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在外卖服务真实语境中，时态（past simple for completed action, past continuous for ongoing state）和逻辑关系（but contrast）恰当，但‘which showed that...’从句结构略弱化了系统界面信息与现实状况之间的即时冲突感，语境张力略逊于源文。\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816407,
+   "id": "chatcmpl-f0b267f0-ec28-91a1-85e5-6399d6edad69",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 343,
+    "prompt_tokens": 708,
+    "total_tokens": 1051
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：用户刚下单、系统显示骑手已在餐厅等待、但餐厅称订单已备好且未见到骑手；唯一偏差是‘I didn’t see the rider’错误将视角切换为说话人（用户）自称‘没看见骑手’，而源文‘没有见到骑手’主语是餐厅，语义归属错位。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文作为客户投诉/异常反馈的交际意图，保持了问题陈述的清晰性与紧迫感，但未显式强化‘矛盾点’（系统状态vs.餐厅反馈）这一关键推理线索，稍弱于理想提示路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’（外卖骑手）、‘restaurant’、‘order ready’等术语符合英语母语者对外卖场景的认知惯例，无中式直译痕迹，文化概念映射自然准确。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在外卖服务真实语境中，时态（past simple for completed action, past continuous for ongoing state）和逻辑关系（but contrast）恰当，但‘which showed that...’从句结构略弱化了系统界面信息与现实状况之间的即时冲突感，语境张力略逊于源文。\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的核心语义：用户刚下单、系统显示骑手已在餐厅等待、但餐厅称订单已备好且未见到骑手；唯一偏差是‘I didn’t see the rider’错误将视角切换为说话人（用户）自称‘没看见骑手’，而源文‘没有见到骑手’主语是餐厅，语义归属错位。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文正确识别并响应了源文作为客户投诉/异常反馈的交际意图，保持了问题陈述的清晰性与紧迫感，但未显式强化‘矛盾点’（系统状态vs.餐厅反馈）这一关键推理线索，稍弱于理想提示路由。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’（外卖骑手）、‘restaurant’、‘order ready’等术语符合英语母语者对外卖场景的认知惯例，无中式直译痕迹，文化概念映射自然准确。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在外卖服务真实语境中，时态（past simple for completed action, past continuous for ongoing state）和逻辑关系（but contrast）恰当，但‘which showed that...’从句结构略弱化了系统界面信息与现实状况之间的即时冲突感，语境张力略逊于源文。\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012524,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

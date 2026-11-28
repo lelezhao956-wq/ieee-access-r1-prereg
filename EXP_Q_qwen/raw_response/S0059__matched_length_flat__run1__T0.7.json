@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0059",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6cca07e2f963137bfb718b6699067d38f786710c915ea75e4aaa73c820f9d4b7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "91ba0ccc434cf8272ba67a1123c3c084e9c5d13230546e3ca44d9240c3418d06",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:00.446+00:00",
+  "response_received_utc": "2026-11-27T21:29:15.680+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:00.446+00:00",
+  "latency_seconds": 15.233,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:00.446+00:00",
+    "received_utc": "2026-11-27T21:29:15.680+00:00",
+    "http_status": 200,
+    "latency_seconds": 15.233,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息，但存在两处关键语义偏差：'meme-crypto'译为'迷因密码'不够规范（应为'迷因币'或'模因币'），且'$20 billion'误译为'200亿美元'（应为'200亿'美元即20 billion = 200亿，但中文习惯说'200亿美元'正确；此处实际错误是'20 billion'被错写为'200亿美元'——20 billion = 20,000 million = 200亿，即'200亿美元'表述正确；真正错误在于原文'eye-watering $20 billion'中'$20 billion'实为200亿美元，译文写对了，但'it's all-time high'中的拼写错误'it's'（应为'its'）未影响理解；主要失分点是'12th biggest crypto in the world by valuation'译为'第12大估值密码'语序生硬、概念不准——'by valuation'指'按市值排名'，应译为'按市值计算的世界第12大加密货币'，'估值密码'属生造词且歧义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑流向，时间顺序（最新走红→当前下跌→仍居高位→排名结果）、让步关系（'despite'译为'尽管'准确）、数量层级（60%、$20 billion、12th）均完整对应，无信息增删或逻辑倒置。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Shiba Inu'直译'柴犬'符合中文圈通用译法，但'meme-crypto'译为'迷因密码'未适配中文加密货币社区惯用语（普遍称'迷因币'如狗狗币DOGE、柴犬币SHIB），'eye-watering'译为'高达'弱化了原文夸张修辞的网络亚文化张力，缺乏'令人瞠目结舌'等更具传播力的本土化表达。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将金融语境（market cap, all-time high, valuation ranking）整体锚定在加密货币领域，术语使用基本一致，但'密码'一词易与'密码学'混淆，应统一为'加密货币'或'代币'以确保专业语境清晰；'市值仍高达'传递了原文惊叹语气，但'第12大估值密码'的表述损害了行业话语惯例的准确性。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814941,
+   "id": "chatcmpl-c535fb6e-81aa-94b7-8702-1bd8d14af195",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 632,
+    "prompt_tokens": 751,
+    "total_tokens": 1383
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息，但存在两处关键语义偏差：'meme-crypto'译为'迷因密码'不够规范（应为'迷因币'或'模因币'），且'$20 billion'误译为'200亿美元'（应为'200亿'美元即20 billion = 200亿，但中文习惯说'200亿美元'正确；此处实际错误是'20 billion'被错写为'200亿美元'——20 billion = 20,000 million = 200亿，即'200亿美元'表述正确；真正错误在于原文'eye-watering $20 billion'中'$20 billion'实为200亿美元，译文写对了，但'it's all-time high'中的拼写错误'it's'（应为'its'）未影响理解；主要失分点是'12th biggest crypto in the world by valuation'译为'第12大估值密码'语序生硬、概念不准——'by valuation'指'按市值排名'，应译为'按市值计算的世界第12大加密货币'，'估值密码'属生造词且歧义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑流向，时间顺序（最新走红→当前下跌→仍居高位→排名结果）、让步关系（'despite'译为'尽管'准确）、数量层级（60%、$20 billion、12th）均完整对应，无信息增删或逻辑倒置。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Shiba Inu'直译'柴犬'符合中文圈通用译法，但'meme-crypto'译为'迷因密码'未适配中文加密货币社区惯用语（普遍称'迷因币'如狗狗币DOGE、柴犬币SHIB），'eye-watering'译为'高达'弱化了原文夸张修辞的网络亚文化张力，缺乏'令人瞠目结舌'等更具传播力的本土化表达。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将金融语境（market cap, all-time high, valuation ranking）整体锚定在加密货币领域，术语使用基本一致，但'密码'一词易与'密码学'混淆，应统一为'加密货币'或'代币'以确保专业语境清晰；'市值仍高达'传递了原文惊叹语气，但'第12大估值密码'的表述损害了行业话语惯例的准确性。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心信息，但存在两处关键语义偏差：'meme-crypto'译为'迷因密码'不够规范（应为'迷因币'或'模因币'），且'$20 billion'误译为'200亿美元'（应为'200亿'美元即20 billion = 200亿，但中文习惯说'200亿美元'正确；此处实际错误是'20 billion'被错写为'200亿美元'——20 billion = 20,000 million = 200亿，即'200亿美元'表述正确；真正错误在于原文'eye-watering $20 billion'中'$20 billion'实为200亿美元，译文写对了，但'it's all-time high'中的拼写错误'it's'（应为'its'）未影响理解；主要失分点是'12th biggest crypto in the world by valuation'译为'第12大估值密码'语序生硬、概念不准——'by valuation'指'按市值排名'，应译为'按市值计算的世界第12大加密货币'，'估值密码'属生造词且歧义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构与逻辑流向，时间顺序（最新走红→当前下跌→仍居高位→排名结果）、让步关系（'despite'译为'尽管'准确）、数量层级（60%、$20 billion、12th）均完整对应，无信息增删或逻辑倒置。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Shiba Inu'直译'柴犬'符合中文圈通用译法，但'meme-crypto'译为'迷因密码'未适配中文加密货币社区惯用语（普遍称'迷因币'如狗狗币DOGE、柴犬币SHIB），'eye-watering'译为'高达'弱化了原文夸张修辞的网络亚文化张力，缺乏'令人瞠目结舌'等更具传播力的本土化表达。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文将金融语境（market cap, all-time high, valuation ranking）整体锚定在加密货币领域，术语使用基本一致，但'密码'一词易与'密码学'混淆，应统一为'加密货币'或'代币'以确保专业语境清晰；'市值仍高达'传递了原文惊叹语气，但'第12大估值密码'的表述损害了行业话语惯例的准确性。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0018648,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

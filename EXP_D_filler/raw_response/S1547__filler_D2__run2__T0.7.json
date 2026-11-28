@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1547",
+ "condition": "filler_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d7e5bd50d3ef552a93e4db91bb237ee37ca3caf515aa335b19dcb4fdb39e4843"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "641106db7099c8206af304bdc1c53ba0d0bd18a24f6a45ab431f2fdcb302e910",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:57.357+00:00",
+  "response_received_utc": "2026-11-27T21:56:58.792+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:57.357+00:00",
+  "latency_seconds": 1.435,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:57.357+00:00",
+    "received_utc": "2026-11-27T21:56:58.792+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.435,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8c93f6bd-1523-4e11-9562-5a743ff97929",
+   "object": "chat.completion",
+   "created": 1795816617,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“饭店”误译为hotel，且将“饭店味道一般般”错误归因为hotel的taste，同时“五金店”译为hardware stores虽正确但“hotel hardware stores”造成歧义，语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"通读整体后发现译文未准确传达源文关于周边设施和饭店味道的信息，局部词汇错误导致整体语义偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未识别中文“饭店”的多义性（可指餐馆或酒店），直接译为hotel导致文化语境错位，不符合目标文化对餐饮评价的表达习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配日常评价周边环境的语境，将“饭店”误作hotel使读者无法理解源文对餐饮质量的抱怨，缺乏必要的背景一致性。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 257,
+    "total_tokens": 911,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 142
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“饭店”误译为hotel，且将“饭店味道一般般”错误归因为hotel的taste，同时“五金店”译为hardware stores虽正确但“hotel hardware stores”造成歧义，语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"通读整体后发现译文未准确传达源文关于周边设施和饭店味道的信息，局部词汇错误导致整体语义偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未识别中文“饭店”的多义性（可指餐馆或酒店），直接译为hotel导致文化语境错位，不符合目标文化对餐饮评价的表达习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配日常评价周边环境的语境，将“饭店”误作hotel使读者无法理解源文对餐饮质量的抱怨，缺乏必要的背景一致性。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文将“饭店”误译为hotel，且将“饭店味道一般般”错误归因为hotel的taste，同时“五金店”译为hardware stores虽正确但“hotel hardware stores”造成歧义，语义严重失真。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"通读整体后发现译文未准确传达源文关于周边设施和饭店味道的信息，局部词汇错误导致整体语义偏差。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"未识别中文“饭店”的多义性（可指餐馆或酒店），直接译为hotel导致文化语境错位，不符合目标文化对餐饮评价的表达习惯。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文未适配日常评价周边环境的语境，将“饭店”误作hotel使读者无法理解源文对餐饮质量的抱怨，缺乏必要的背景一致性。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00118024,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0043",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8aced58c4869b66f4c4084089ddd37c122f96b91c33fb9404244139532b2bd43"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bed3aa0ee0ca8f0dd9327a7884cd8a02f5f034039a43dd3fbdb0f1d6f98e1c3f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:07:45.020+00:00",
+  "response_received_utc": "2026-11-27T22:07:57.206+00:00",
+  "first_request_sent_utc": "2026-11-27T22:07:45.020+00:00",
+  "latency_seconds": 12.185,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:07:45.020+00:00",
+    "received_utc": "2026-11-27T22:07:57.206+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.185,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'ditches the cart'被误译为‘挖出来’（应为‘丢弃/扔掉手推车’），‘leaving the socket set in it as he yanked his pants up’结构混乱，错误将‘leaving...in it’理解为把插座‘放在里面’，实则是‘丢弃手推车时让套筒组留在里面’；‘diving them off’完全漏译（应为‘猛踩油门疾驰而去’），且‘臭名昭著的同伙’虽字面可通，但脱离上下文夸大贬义色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的动作逻辑链和因果关系：源文呈现连贯逃逸序列（弃车→提裤→奔向车辆→跳入→同伙驾车狂飙），译文却断裂为静态动作堆砌，缺失‘yanked his pants up’与‘leaving the socket set in it’的时间伴随性，也未体现‘diving them off’所隐含的紧急驾驶姿态，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘infamous accomplice’译为‘臭名昭著的同伙’基本传达负面标签，符合英语原意的文化负载；但‘getaway vehicle’译为‘逃生车’属中式直译，未采用更地道的‘逃逸车辆’或‘接应车’，且全句缺乏犯罪场景下中文惯用的紧凑节奏感，文化适配度中等偏下。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离犯罪逃逸这一核心语境：‘socket set’（套筒扳手组）作为盗窃工具被遗弃在手推车中是关键细节，译文‘插座’系严重术语误译（socket在此指机械套筒，非电源插座），导致专业语境彻底崩塌；动作动词全部失准，使读者无法构建合理情境图景。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817266,
+   "id": "chatcmpl-ab3a4109-bfcb-905a-a309-4f68cf1ab337",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 490,
+    "prompt_tokens": 724,
+    "total_tokens": 1214
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'ditches the cart'被误译为‘挖出来’（应为‘丢弃/扔掉手推车’），‘leaving the socket set in it as he yanked his pants up’结构混乱，错误将‘leaving...in it’理解为把插座‘放在里面’，实则是‘丢弃手推车时让套筒组留在里面’；‘diving them off’完全漏译（应为‘猛踩油门疾驰而去’），且‘臭名昭著的同伙’虽字面可通，但脱离上下文夸大贬义色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的动作逻辑链和因果关系：源文呈现连贯逃逸序列（弃车→提裤→奔向车辆→跳入→同伙驾车狂飙），译文却断裂为静态动作堆砌，缺失‘yanked his pants up’与‘leaving the socket set in it’的时间伴随性，也未体现‘diving them off’所隐含的紧急驾驶姿态，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘infamous accomplice’译为‘臭名昭著的同伙’基本传达负面标签，符合英语原意的文化负载；但‘getaway vehicle’译为‘逃生车’属中式直译，未采用更地道的‘逃逸车辆’或‘接应车’，且全句缺乏犯罪场景下中文惯用的紧凑节奏感，文化适配度中等偏下。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离犯罪逃逸这一核心语境：‘socket set’（套筒扳手组）作为盗窃工具被遗弃在手推车中是关键细节，译文‘插座’系严重术语误译（socket在此指机械套筒，非电源插座），导致专业语境彻底崩塌；动作动词全部失准，使读者无法构建合理情境图景。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'ditches the cart'被误译为‘挖出来’（应为‘丢弃/扔掉手推车’），‘leaving the socket set in it as he yanked his pants up’结构混乱，错误将‘leaving...in it’理解为把插座‘放在里面’，实则是‘丢弃手推车时让套筒组留在里面’；‘diving them off’完全漏译（应为‘猛踩油门疾驰而去’），且‘臭名昭著的同伙’虽字面可通，但脱离上下文夸大贬义色彩。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确响应源文的动作逻辑链和因果关系：源文呈现连贯逃逸序列（弃车→提裤→奔向车辆→跳入→同伙驾车狂飙），译文却断裂为静态动作堆砌，缺失‘yanked his pants up’与‘leaving the socket set in it’的时间伴随性，也未体现‘diving them off’所隐含的紧急驾驶姿态，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘infamous accomplice’译为‘臭名昭著的同伙’基本传达负面标签，符合英语原意的文化负载；但‘getaway vehicle’译为‘逃生车’属中式直译，未采用更地道的‘逃逸车辆’或‘接应车’，且全句缺乏犯罪场景下中文惯用的紧凑节奏感，文化适配度中等偏下。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离犯罪逃逸这一核心语境：‘socket set’（套筒扳手组）作为盗窃工具被遗弃在手推车中是关键细节，译文‘插座’系严重术语误译（socket在此指机械套筒，非电源插座），导致专业语境彻底崩塌；动作动词全部失准，使读者无法构建合理情境图景。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015592,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

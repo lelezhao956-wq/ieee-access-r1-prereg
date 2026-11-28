@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1264",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a9e3bb99e89a3d57a955360bdd548fe63bf164df06a56dd1e5fe15c6a50ecc02"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "1463cf9add66b4311470c057cc9f97ce6309bea1a47c1e37a0f260d85fb5dad3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:12.291+00:00",
+  "response_received_utc": "2026-11-27T22:25:14.486+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:12.291+00:00",
+  "latency_seconds": 2.195,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:12.291+00:00",
+    "received_utc": "2026-11-27T22:25:14.486+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.195,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "cc82b632-166e-446e-8bbb-a464c20fd174",
+   "object": "chat.completion",
+   "created": 1795818312,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文信息，但源文隐含的'选择'是双方共同决定或非明确主语，译文添加了'我'作为主语，略有语义偏移，且'后来'译为'Later'稍显模糊，但整体准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在提示中明确定义，但根据上下文推测可能涉及任务路由或提示匹配，译文与源文直接对应，无明显问题，但缺乏额外信息，给予中等分数。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文无文化特定表达，直译'天气好的周末'为'weekend with good weather'符合目标文化表达习惯，无文化冲突或调整需求。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配日常对话语境，语言风格自然，但源文可能为口语片段，译文稍显正式，且未提供额外背景信息，但整体可理解。\"\n  },\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 273,
+    "total_tokens": 809,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 152
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文信息，但源文隐含的'选择'是双方共同决定或非明确主语，译文添加了'我'作为主语，略有语义偏移，且'后来'译为'Later'稍显模糊，但整体准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在提示中明确定义，但根据上下文推测可能涉及任务路由或提示匹配，译文与源文直接对应，无明显问题，但缺乏额外信息，给予中等分数。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文无文化特定表达，直译'天气好的周末'为'weekend with good weather'符合目标文化表达习惯，无文化冲突或调整需求。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配日常对话语境，语言风格自然，但源文可能为口语片段，译文稍显正式，且未提供额外背景信息，但整体可理解。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文信息，但源文隐含的'选择'是双方共同决定或非明确主语，译文添加了'我'作为主语，略有语义偏移，且'后来'译为'Later'稍显模糊，但整体准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"该维度未在提示中明确定义，但根据上下文推测可能涉及任务路由或提示匹配，译文与源文直接对应，无明显问题，但缺乏额外信息，给予中等分数。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文无文化特定表达，直译'天气好的周末'为'weekend with good weather'符合目标文化表达习惯，无文化冲突或调整需求。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配日常对话语境，语言风格自然，但源文可能为口语片段，译文稍显正式，且未提供额外背景信息，但整体可理解。\"\n  },\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00125168,
+ "api_key_env_var": "LLM_API_KEY"
+}

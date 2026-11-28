@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0058",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "312d204b91eed08116f4db442acb6a5ba7698bf52947982f13372536f9bd977c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "b3ef2cef3e9e929fb98e4d7e73b96e297073a2d51397a6d69d6898974cbffacb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:13.678+00:00",
+  "response_received_utc": "2026-11-27T22:19:15.270+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:13.678+00:00",
+  "latency_seconds": 1.593,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:13.678+00:00",
+    "received_utc": "2026-11-27T22:19:15.270+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.593,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e4e17618-9f34-4551-b687-6b8cccf6215c",
+   "object": "chat.completion",
+   "created": 1795817953,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'syphon money'误译为'虹吸钱'（应为'抽走钱'或'秘密转移资金'）；'remit'误译为'汇'（应为'返还'或'汇回'）；'remit that deduction back to you separately'结构混乱，误译为'汇回你单独扣除'，丢失'separately'（单独地）修饰'remit'的含义，且'扣除'作为宾语不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语译法不当：'syphon'、'remit'、'separately'处理错误；译文未准确传达源文含义，'汇回你单独扣除'造成严重歧义；语法结构混乱导致语义不清；整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文涉及税务操作中的'税后扣除'和'返还'概念，译文基本保留了这些文化概念，但'虹吸钱'和'汇回'的表达不符合中文习惯，跨文化适应不足。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 268,
+    "total_tokens": 869,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 345
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'syphon money'误译为'虹吸钱'（应为'抽走钱'或'秘密转移资金'）；'remit'误译为'汇'（应为'返还'或'汇回'）；'remit that deduction back to you separately'结构混乱，误译为'汇回你单独扣除'，丢失'separately'（单独地）修饰'remit'的含义，且'扣除'作为宾语不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语译法不当：'syphon'、'remit'、'separately'处理错误；译文未准确传达源文含义，'汇回你单独扣除'造成严重歧义；语法结构混乱导致语义不清；整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文涉及税务操作中的'税后扣除'和'返还'概念，译文基本保留了这些文化概念，但'虹吸钱'和'汇回'的表达不符合中文习惯，跨文化适应不足。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义错误：'syphon money'误译为'虹吸钱'（应为'抽走钱'或'秘密转移资金'）；'remit'误译为'汇'（应为'返还'或'汇回'）；'remit that deduction back to you separately'结构混乱，误译为'汇回你单独扣除'，丢失'separately'（单独地）修饰'remit'的含义，且'扣除'作为宾语不当。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语译法不当：'syphon'、'remit'、'separately'处理错误；译文未准确传达源文含义，'汇回你单独扣除'造成严重歧义；语法结构混乱导致语义不清；整体一致性差。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文涉及税务操作中的'税后扣除'和'返还'概念，译文基本保留了这些文化概念，但'虹吸钱'和'汇回'的表达不符合中文习惯，跨文化适应不足。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00142212,
+ "api_key_env_var": "LLM_API_KEY"
+}

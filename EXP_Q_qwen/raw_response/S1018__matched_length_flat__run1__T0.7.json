@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1018",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5e7a32fa448414f0dae9eaf69fb73a3f63cc6d4879d2fc484c3ef036fdf4a0a0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "62b83c2853676514edd526e762384fdfdd354a2c55d30a117a4bcaeb31705ce6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:06:44.268+00:00",
+  "response_received_utc": "2026-11-27T22:06:53.647+00:00",
+  "first_request_sent_utc": "2026-11-27T22:06:44.268+00:00",
+  "latency_seconds": 9.378,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:06:44.268+00:00",
+    "received_utc": "2026-11-27T22:06:53.647+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.378,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘玉子烧’错译为‘peanuts’（花生），将‘馒头’错译为‘pancakes’（煎饼），语义严重失真；且‘#PRS_ORG# 退了#NUMBER# 元’被误译为‘withdrew #NUMBER# Dollar’，‘退’在此语境中是退款而非主动撤回资金，动词和名词搭配错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未忠实反映源文的指令性/陈述性意图（用户报缺货并说明退款事实），反而引入歧义（‘withdrew’暗示机构主动撤资），关键实体映射断裂，导致下游任务（如客服自动响应、订单异常识别）无法正确路由。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘玉子烧’（Japanese omelette）和‘馒头’（Chinese steamed bun）均为具文化特异性食物，译成泛化且不相关的‘peanuts’和‘pancakes’彻底丢失文化指涉，未能建立目标语读者对原食俗场景的认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显是电商/外卖订单异常反馈场景（缺货+平台退款），但译文用‘did not come’模糊责任主体，‘withdrew Dollar’违反常见退款表述惯例（应为‘refunded #NUMBER# dollars’），脱离真实交易语境。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817205,
+   "id": "chatcmpl-8487fd98-a0b9-9ce1-a10e-8d8b3470c2a8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 696,
+    "total_tokens": 1058
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘玉子烧’错译为‘peanuts’（花生），将‘馒头’错译为‘pancakes’（煎饼），语义严重失真；且‘#PRS_ORG# 退了#NUMBER# 元’被误译为‘withdrew #NUMBER# Dollar’，‘退’在此语境中是退款而非主动撤回资金，动词和名词搭配错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未忠实反映源文的指令性/陈述性意图（用户报缺货并说明退款事实），反而引入歧义（‘withdrew’暗示机构主动撤资），关键实体映射断裂，导致下游任务（如客服自动响应、订单异常识别）无法正确路由。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘玉子烧’（Japanese omelette）和‘馒头’（Chinese steamed bun）均为具文化特异性食物，译成泛化且不相关的‘peanuts’和‘pancakes’彻底丢失文化指涉，未能建立目标语读者对原食俗场景的认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显是电商/外卖订单异常反馈场景（缺货+平台退款），但译文用‘did not come’模糊责任主体，‘withdrew Dollar’违反常见退款表述惯例（应为‘refunded #NUMBER# dollars’），脱离真实交易语境。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘玉子烧’错译为‘peanuts’（花生），将‘馒头’错译为‘pancakes’（煎饼），语义严重失真；且‘#PRS_ORG# 退了#NUMBER# 元’被误译为‘withdrew #NUMBER# Dollar’，‘退’在此语境中是退款而非主动撤回资金，动词和名词搭配错误。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未忠实反映源文的指令性/陈述性意图（用户报缺货并说明退款事实），反而引入歧义（‘withdrew’暗示机构主动撤资），关键实体映射断裂，导致下游任务（如客服自动响应、订单异常识别）无法正确路由。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘玉子烧’（Japanese omelette）和‘馒头’（Chinese steamed bun）均为具文化特异性食物，译成泛化且不相关的‘peanuts’和‘pancakes’彻底丢失文化指涉，未能建立目标语读者对原食俗场景的认知锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"源文明显是电商/外卖订单异常反馈场景（缺货+平台退款），但译文用‘did not come’模糊责任主体，‘withdrew Dollar’违反常见退款表述惯例（应为‘refunded #NUMBER# dollars’），脱离真实交易语境。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012808,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

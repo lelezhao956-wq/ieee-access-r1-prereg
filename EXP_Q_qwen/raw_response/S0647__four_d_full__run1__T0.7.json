@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0647",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f90b202a618cd08bb139816557bfd43643d126dc8fb473f9dd1b2c146dbbf870"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1c51f1f5361c0ee0f75d6b17c61c976f91234a03b15bd76b38f35c23d30263ac",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:00.113+00:00",
+  "response_received_utc": "2026-11-27T22:05:09.784+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:00.113+00:00",
+  "latency_seconds": 9.672,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:00.113+00:00",
+    "received_utc": "2026-11-27T22:05:09.784+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.672,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘come in’表包装方式未译出）、误译（‘carded envelope’错译为‘卡片信封’，实为‘硬纸卡式固定信封’）、语法结构混乱导致歧义（‘在一个坚固的卡片信封在与框架的盒子里’违反中文介词逻辑和语序）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如‘sturdy carded envelope’未准确解析（‘carded’指用硬纸卡衬垫固定，非‘卡片’），语法层面主干缺失、介词滥用、成分杂糅，准确性全盘失效，段落结构完全无法对应源文信息流\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，但‘frame’译为‘框架’虽字面可通，未体现其作为相框的日常文化语境；译文未做任何目标文化适配（如中文电商场景惯用‘带硬卡纸信封’‘随相框同盒封装’等自然表达）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不适用于产品包装说明的专业语境，术语错误且缺乏行业表达规范（如‘carded envelope’应译为‘硬卡纸固定式信封’或‘卡装信封’），语言风格生硬不符合中文消费类说明书简洁准确的要求\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817101,
+   "id": "chatcmpl-a86a5185-0bcd-9960-a7b8-576c89d9d325",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 705,
+    "total_tokens": 1053
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘come in’表包装方式未译出）、误译（‘carded envelope’错译为‘卡片信封’，实为‘硬纸卡式固定信封’）、语法结构混乱导致歧义（‘在一个坚固的卡片信封在与框架的盒子里’违反中文介词逻辑和语序）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如‘sturdy carded envelope’未准确解析（‘carded’指用硬纸卡衬垫固定，非‘卡片’），语法层面主干缺失、介词滥用、成分杂糅，准确性全盘失效，段落结构完全无法对应源文信息流\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，但‘frame’译为‘框架’虽字面可通，未体现其作为相框的日常文化语境；译文未做任何目标文化适配（如中文电商场景惯用‘带硬卡纸信封’‘随相框同盒封装’等自然表达）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不适用于产品包装说明的专业语境，术语错误且缺乏行业表达规范（如‘carded envelope’应译为‘硬卡纸固定式信封’或‘卡装信封’），语言风格生硬不符合中文消费类说明书简洁准确的要求\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘come in’表包装方式未译出）、误译（‘carded envelope’错译为‘卡片信封’，实为‘硬纸卡式固定信封’）、语法结构混乱导致歧义（‘在一个坚固的卡片信封在与框架的盒子里’违反中文介词逻辑和语序）\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如‘sturdy carded envelope’未准确解析（‘carded’指用硬纸卡衬垫固定，非‘卡片’），语法层面主干缺失、介词滥用、成分杂糅，准确性全盘失效，段落结构完全无法对应源文信息流\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无明显文化习语，但‘frame’译为‘框架’虽字面可通，未体现其作为相框的日常文化语境；译文未做任何目标文化适配（如中文电商场景惯用‘带硬卡纸信封’‘随相框同盒封装’等自然表达）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"不适用于产品包装说明的专业语境，术语错误且缺乏行业表达规范（如‘carded envelope’应译为‘硬卡纸固定式信封’或‘卡装信封’），语言风格生硬不符合中文消费类说明书简洁准确的要求\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00126,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

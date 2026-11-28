@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0133",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "81e2521d9b79a2b1c35b7eb9e2a9b4742632caf6ea2603d0890a89f306d56aa1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f5b3fc3837042d7bd62efabd4d207db76ad8da03664391d96432c7f5248f9831",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:56:15.630+00:00",
+  "response_received_utc": "2026-11-27T21:56:26.123+00:00",
+  "first_request_sent_utc": "2026-11-27T21:56:15.630+00:00",
+  "latency_seconds": 10.494,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:56:15.630+00:00",
+    "received_utc": "2026-11-27T21:56:26.123+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.493,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文的语义：'Yes that means...'被恰当译为'是的，这意味着...'，'how many calories it burns'和'how much I burned'均统一译为'燃烧了多少卡路里'，'numbers or macros'译为'数字或宏'虽直译但符合中文健身语境中对'宏量营养素（macros）'的通用简称，无歧义或信息遗漏。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式结构与逻辑流向：因果关系（'that means...'）、并列否定（'don't care... and don't change...'）及原因状语（'because of...'）均被清晰保留，未添加、删减或错置任何提示性成分，指令意图完整映射。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"术语'macros'译为'宏'在中文健身圈属常见缩略用法，可接受；但'numbers'译为'数字'略显宽泛（此处特指热量/营养目标数值，如每日卡路里配额），若译为'目标数值'或'设定数值'则文化适配更精准；整体未引发误解，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定健身/营养管理语境：'work out'译为'锻炼'自然贴切，'calories it burns'与'how much I burned'统一处理体现动作主体一致性（运动本身vs. 我的消耗），'change my numbers or macros'准确反映饮食计划动态调整的真实行为，语境连贯且专业感得当。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816576,
+   "id": "chatcmpl-7234f9d1-1a47-9614-9887-03c04f55b425",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 416,
+    "prompt_tokens": 715,
+    "total_tokens": 1131
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文的语义：'Yes that means...'被恰当译为'是的，这意味着...'，'how many calories it burns'和'how much I burned'均统一译为'燃烧了多少卡路里'，'numbers or macros'译为'数字或宏'虽直译但符合中文健身语境中对'宏量营养素（macros）'的通用简称，无歧义或信息遗漏。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式结构与逻辑流向：因果关系（'that means...'）、并列否定（'don't care... and don't change...'）及原因状语（'because of...'）均被清晰保留，未添加、删减或错置任何提示性成分，指令意图完整映射。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"术语'macros'译为'宏'在中文健身圈属常见缩略用法，可接受；但'numbers'译为'数字'略显宽泛（此处特指热量/营养目标数值，如每日卡路里配额），若译为'目标数值'或'设定数值'则文化适配更精准；整体未引发误解，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定健身/营养管理语境：'work out'译为'锻炼'自然贴切，'calories it burns'与'how much I burned'统一处理体现动作主体一致性（运动本身vs. 我的消耗），'change my numbers or macros'准确反映饮食计划动态调整的真实行为，语境连贯且专业感得当。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文完整准确传达了源文的语义：'Yes that means...'被恰当译为'是的，这意味着...'，'how many calories it burns'和'how much I burned'均统一译为'燃烧了多少卡路里'，'numbers or macros'译为'数字或宏'虽直译但符合中文健身语境中对'宏量营养素（macros）'的通用简称，无歧义或信息遗漏。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文的句式结构与逻辑流向：因果关系（'that means...'）、并列否定（'don't care... and don't change...'）及原因状语（'because of...'）均被清晰保留，未添加、删减或错置任何提示性成分，指令意图完整映射。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"术语'macros'译为'宏'在中文健身圈属常见缩略用法，可接受；但'numbers'译为'数字'略显宽泛（此处特指热量/营养目标数值，如每日卡路里配额），若译为'目标数值'或'设定数值'则文化适配更精准；整体未引发误解，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文紧密锚定健身/营养管理语境：'work out'译为'锻炼'自然贴切，'calories it burns'与'how much I burned'统一处理体现动作主体一致性（运动本身vs. 我的消耗），'change my numbers or macros'准确反映饮食计划动态调整的真实行为，语境连贯且专业感得当。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001404,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

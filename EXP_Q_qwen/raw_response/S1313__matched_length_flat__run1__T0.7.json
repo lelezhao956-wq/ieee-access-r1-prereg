@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1313",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "920bc454b9d8df990141fdfa01d22d8cfddf7e12bdffb25e519c24a985a692e4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "28363e9d187db153b4239dd0859c2694d845cc07054bc54da942344627933f4e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:01.431+00:00",
+  "response_received_utc": "2026-11-27T22:35:12.282+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:01.431+00:00",
+  "latency_seconds": 10.85,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:01.431+00:00",
+    "received_utc": "2026-11-27T22:35:12.282+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.85,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'国行'误译为'National Bank'（应为'official domestic version'或'China mainland version'），'物廉价美'直译为'price is cheap and beautiful'完全失义（应为'good value for money'），'等使用一段时间后再做评价'被错误重构为条件句'If the machine performance is good, wait...'，扭曲原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的评价性语境——这是一条电商商品评论，需保持口语化、主观评价语气和逻辑连贯性，但译文将因果/时序关系（'等...再...'）处理为错误条件句，且关键评价短语'物廉价美'彻底失效，显示提示理解与任务目标严重脱节。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'国行'是中文电商特有概念，指中国大陆官方渠道销售的行货，译为'National Bank'属于跨域误植（银行vs.电子产品渠道），暴露出对目标语文化中无对应概念时缺乏合理补偿策略（如加注或意译），且'物廉价美'作为四字格习语未作符合英语评价语境的惯用表达转换。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始消费评论语境：未保留‘蛮不错的’‘还是很实惠的’等程度副词所承载的用户主观满意感，‘送了个鼠标以及转换器’译为被动式‘are also sent’弱化赠送的附加价值感，结尾句割裂时间逻辑，丧失原文明晰的分阶段评价意图（当前体验→后续性能验证）。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818902,
+   "id": "chatcmpl-8899693b-13db-9ae9-91b9-39853368aad4",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 431,
+    "prompt_tokens": 746,
+    "total_tokens": 1177
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'国行'误译为'National Bank'（应为'official domestic version'或'China mainland version'），'物廉价美'直译为'price is cheap and beautiful'完全失义（应为'good value for money'），'等使用一段时间后再做评价'被错误重构为条件句'If the machine performance is good, wait...'，扭曲原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的评价性语境——这是一条电商商品评论，需保持口语化、主观评价语气和逻辑连贯性，但译文将因果/时序关系（'等...再...'）处理为错误条件句，且关键评价短语'物廉价美'彻底失效，显示提示理解与任务目标严重脱节。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'国行'是中文电商特有概念，指中国大陆官方渠道销售的行货，译为'National Bank'属于跨域误植（银行vs.电子产品渠道），暴露出对目标语文化中无对应概念时缺乏合理补偿策略（如加注或意译），且'物廉价美'作为四字格习语未作符合英语评价语境的惯用表达转换。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始消费评论语境：未保留‘蛮不错的’‘还是很实惠的’等程度副词所承载的用户主观满意感，‘送了个鼠标以及转换器’译为被动式‘are also sent’弱化赠送的附加价值感，结尾句割裂时间逻辑，丧失原文明晰的分阶段评价意图（当前体验→后续性能验证）。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处严重语义偏差：'国行'误译为'National Bank'（应为'official domestic version'或'China mainland version'），'物廉价美'直译为'price is cheap and beautiful'完全失义（应为'good value for money'），'等使用一段时间后再做评价'被错误重构为条件句'If the machine performance is good, wait...'，扭曲原意。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确识别并路由源文的评价性语境——这是一条电商商品评论，需保持口语化、主观评价语气和逻辑连贯性，但译文将因果/时序关系（'等...再...'）处理为错误条件句，且关键评价短语'物廉价美'彻底失效，显示提示理解与任务目标严重脱节。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全失败的文化映射：'国行'是中文电商特有概念，指中国大陆官方渠道销售的行货，译为'National Bank'属于跨域误植（银行vs.电子产品渠道），暴露出对目标语文化中无对应概念时缺乏合理补偿策略（如加注或意译），且'物廉价美'作为四字格习语未作符合英语评价语境的惯用表达转换。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离原始消费评论语境：未保留‘蛮不错的’‘还是很实惠的’等程度副词所承载的用户主观满意感，‘送了个鼠标以及转换器’译为被动式‘are also sent’弱化赠送的附加价值感，结尾句割裂时间逻辑，丧失原文明晰的分阶段评价意图（当前体验→后续性能验证）。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014588,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

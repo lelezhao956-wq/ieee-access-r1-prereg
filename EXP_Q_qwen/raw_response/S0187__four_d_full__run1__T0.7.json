@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0187",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e67fcd2f24537755c0f187a349c910b2678571b5f4ded36353bdaa872a33479"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "86483321bed20c995c2d4dd229a2ac19c93df19dcb44117f11a3ea18f7521211",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:21.692+00:00",
+  "response_received_utc": "2026-11-27T21:47:30.229+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:21.692+00:00",
+  "latency_seconds": 8.537,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:21.692+00:00",
+    "received_utc": "2026-11-27T21:47:30.229+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.537,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文‘thing’所指代的具体事物（语义空缺），‘or what’生硬直译为‘或什么’未体现其口语中表不确定性的模糊收束功能，且缺少主语和谓语完整性导致逻辑断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘thing’未作指代消解，‘or what’未按语境转化为中文惯用模糊表达（如‘还是别的什么时候’）；语法上缺失主谓结构，准确性严重不足，段落结构无法传达原句的因果-不确定性逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘or what’作为英语口语填充式模糊表达，在中文需转为‘还是……反正’‘说不定……’等自然口语化处理，当前直译违反中文话语习惯，但未引入错误文化意象，属适应不足而非文化误植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现原句典型的口语语境（如对话/即兴表达），缺乏语用标记（如‘这事儿’‘它’的指代锚定），也未适配中文口语中常用模糊限定结构（如‘可能两分钟，也可能十分钟，甚至更久’），风格一致性弱。\"},\n  \"overall_score\": 2.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816042,
+   "id": "chatcmpl-f36de66b-a36b-91ad-a7be-fdf156c2b417",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 707,
+    "total_tokens": 1031
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文‘thing’所指代的具体事物（语义空缺），‘or what’生硬直译为‘或什么’未体现其口语中表不确定性的模糊收束功能，且缺少主语和谓语完整性导致逻辑断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘thing’未作指代消解，‘or what’未按语境转化为中文惯用模糊表达（如‘还是别的什么时候’）；语法上缺失主谓结构，准确性严重不足，段落结构无法传达原句的因果-不确定性逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘or what’作为英语口语填充式模糊表达，在中文需转为‘还是……反正’‘说不定……’等自然口语化处理，当前直译违反中文话语习惯，但未引入错误文化意象，属适应不足而非文化误植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现原句典型的口语语境（如对话/即兴表达），缺乏语用标记（如‘这事儿’‘它’的指代锚定），也未适配中文口语中常用模糊限定结构（如‘可能两分钟，也可能十分钟，甚至更久’），风格一致性弱。\"},\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了源文‘thing’所指代的具体事物（语义空缺），‘or what’生硬直译为‘或什么’未体现其口语中表不确定性的模糊收束功能，且缺少主语和谓语完整性导致逻辑断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘thing’未作指代消解，‘or what’未按语境转化为中文惯用模糊表达（如‘还是别的什么时候’）；语法上缺失主谓结构，准确性严重不足，段落结构无法传达原句的因果-不确定性逻辑链。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘or what’作为英语口语填充式模糊表达，在中文需转为‘还是……反正’‘说不定……’等自然口语化处理，当前直译违反中文话语习惯，但未引入错误文化意象，属适应不足而非文化误植。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未体现原句典型的口语语境（如对话/即兴表达），缺乏语用标记（如‘这事儿’‘它’的指代锚定），也未适配中文口语中常用模糊限定结构（如‘可能两分钟，也可能十分钟，甚至更久’），风格一致性弱。\"},\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012136,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

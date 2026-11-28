@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0143",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "723a40afcc839bd302b2f8b631a4fdab1544cedcf8cc7a80c59a203dafcfc0af"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "29ff7ada8d0981041ed5b01b0635c33250d70799edbeed584e725008d3591fc7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:11:18.344+00:00",
+  "response_received_utc": "2026-11-27T23:11:20.617+00:00",
+  "first_request_sent_utc": "2026-11-27T23:11:18.344+00:00",
+  "latency_seconds": 2.274,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:11:18.344+00:00",
+    "received_utc": "2026-11-27T23:11:20.617+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.274,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "17e8d4eb-6f81-4eb4-b19a-e9dee2379d6a",
+   "object": "chat.completion",
+   "created": 1795821078,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但“until 12:52”被误译为“到12:52”，丢失了“持续尝试直到”的持续含义，且“try to deliver”译为“试图交付”语气生硬，存在语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rider”译为“骑手”可接受，但“your location”译为“你的位置”略显直译，“try to deliver”未体现尝试未果的语境，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化冲突，但“你的位置”在中文配送语境中不够自然，宜用“您所在的位置”等更符合本地表达习惯的说法。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配配送/物流场景的专业表达，时间格式使用全角冒号“12：39”不符合中文技术文本惯例，且“试图将此订单交付到12：52”表述不清，难以让读者准确理解骑手持续尝试配送的语境。\"}, \"overall_score\": 2.2}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 268,
+    "total_tokens": 843,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 191
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但“until 12:52”被误译为“到12:52”，丢失了“持续尝试直到”的持续含义，且“try to deliver”译为“试图交付”语气生硬，存在语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rider”译为“骑手”可接受，但“your location”译为“你的位置”略显直译，“try to deliver”未体现尝试未果的语境，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化冲突，但“你的位置”在中文配送语境中不够自然，宜用“您所在的位置”等更符合本地表达习惯的说法。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配配送/物流场景的专业表达，时间格式使用全角冒号“12：39”不符合中文技术文本惯例，且“试图将此订单交付到12：52”表述不清，难以让读者准确理解骑手持续尝试配送的语境。\"}, \"overall_score\": 2.2}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文基本保留了主要信息，但“until 12:52”被误译为“到12:52”，丢失了“持续尝试直到”的持续含义，且“try to deliver”译为“试图交付”语气生硬，存在语义偏差。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“rider”译为“骑手”可接受，但“your location”译为“你的位置”略显直译，“try to deliver”未体现尝试未果的语境，整体准确性不足。\"}, \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文无明显文化冲突，但“你的位置”在中文配送语境中不够自然，宜用“您所在的位置”等更符合本地表达习惯的说法。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配配送/物流场景的专业表达，时间格式使用全角冒号“12：39”不符合中文技术文本惯例，且“试图将此订单交付到12：52”表述不清，难以让读者准确理解骑手持续尝试配送的语境。\"}, \"overall_score\": 2.2}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00127068,
+ "api_key_env_var": "LLM_API_KEY"
+}

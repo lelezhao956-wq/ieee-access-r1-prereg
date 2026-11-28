@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1099",
+ "condition": "filler_D4",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "121497de373d5eca1d8d05e6f4f4ac8c3072c092c4c119a3d57e4873784186a9"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "e651f3bd44e14363754140429f25f3a02799cc7735eaf4e526cf0544a91afdae",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:31:54.895+00:00",
+  "response_received_utc": "2026-11-27T22:31:58.109+00:00",
+  "first_request_sent_utc": "2026-11-27T22:31:54.895+00:00",
+  "latency_seconds": 3.214,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:31:54.895+00:00",
+    "received_utc": "2026-11-27T22:31:58.109+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.214,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "095cecdb-c9ae-4699-88ea-52179aab8ca0",
+   "object": "chat.completion",
+   "created": 1795818715,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义误译：'好不容易看中的房子'被误译为'It is not easy to see the house'（看房不容易），丢失了'好不容易看中'（费尽周折才选中）的语义；'临门一脚'被误译为'a foot in the door'（初步进入），完全歪曲了'关键最后一步'的比喻义；'卖方却不卖了'译为'but the seller does not sell'时态和语义不准确，未传达'反悔不卖'的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'临门一脚'译法不当，造成严重误译；整体语义传达不准确，误译和语义丢失并存；语法结构如'It is not easy to see the house'造成歧义，且'which makes Mr. Lu helpless and angry'结构虽可理解但不够自然；段落结构虽保留顺序，但核心意思传达失败。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语'临门一脚'被直译为'a foot in the door'，在目标文化中意为'初步进入/打开门路'，与源文'关键最后一步'的比喻义完全冲突，未做恰当文化调整；'好不容易'的艰辛含义未在译文中体现，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"通读全文后，译文虽大致复述了事件要素，但关键语义（好不容易看中、临门一脚、卖方反悔）传达错误或丢失，整体印象为机械直译，未能准确传达源文情感和逻辑。\"\n  },\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 702,
+    "completion_tokens": 420,
+    "total_tokens": 1122,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 446
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义误译：'好不容易看中的房子'被误译为'It is not easy to see the house'（看房不容易），丢失了'好不容易看中'（费尽周折才选中）的语义；'临门一脚'被误译为'a foot in the door'（初步进入），完全歪曲了'关键最后一步'的比喻义；'卖方却不卖了'译为'but the seller does not sell'时态和语义不准确，未传达'反悔不卖'的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'临门一脚'译法不当，造成严重误译；整体语义传达不准确，误译和语义丢失并存；语法结构如'It is not easy to see the house'造成歧义，且'which makes Mr. Lu helpless and angry'结构虽可理解但不够自然；段落结构虽保留顺序，但核心意思传达失败。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语'临门一脚'被直译为'a foot in the door'，在目标文化中意为'初步进入/打开门路'，与源文'关键最后一步'的比喻义完全冲突，未做恰当文化调整；'好不容易'的艰辛含义未在译文中体现，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"通读全文后，译文虽大致复述了事件要素，但关键语义（好不容易看中、临门一脚、卖方反悔）传达错误或丢失，整体印象为机械直译，未能准确传达源文情感和逻辑。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文存在关键语义误译：'好不容易看中的房子'被误译为'It is not easy to see the house'（看房不容易），丢失了'好不容易看中'（费尽周折才选中）的语义；'临门一脚'被误译为'a foot in the door'（初步进入），完全歪曲了'关键最后一步'的比喻义；'卖方却不卖了'译为'but the seller does not sell'时态和语义不准确，未传达'反悔不卖'的隐含意义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语'临门一脚'译法不当，造成严重误译；整体语义传达不准确，误译和语义丢失并存；语法结构如'It is not easy to see the house'造成歧义，且'which makes Mr. Lu helpless and angry'结构虽可理解但不够自然；段落结构虽保留顺序，但核心意思传达失败。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"文化习语'临门一脚'被直译为'a foot in the door'，在目标文化中意为'初步进入/打开门路'，与源文'关键最后一步'的比喻义完全冲突，未做恰当文化调整；'好不容易'的艰辛含义未在译文中体现，跨文化适应不足。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"通读全文后，译文虽大致复述了事件要素，但关键语义（好不容易看中、临门一脚、卖方反悔）传达错误或丢失，整体印象为机械直译，未能准确传达源文情感和逻辑。\"\n  },\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00213112,
+ "api_key_env_var": "LLM_API_KEY"
+}

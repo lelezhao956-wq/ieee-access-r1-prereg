@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0231",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "c9dbc7574a7937dc94440ec9d6d209845b8cc7e8922dda8695ae8ab06ba088ac"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dc38f5a898ad55649621004539231442815b3c0a7e3d4cf5d4700a1fa37b0453",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:29:19.661+00:00",
+  "response_received_utc": "2026-11-27T21:29:28.515+00:00",
+  "first_request_sent_utc": "2026-11-27T21:29:19.661+00:00",
+  "latency_seconds": 8.854,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:29:19.661+00:00",
+    "received_utc": "2026-11-27T21:29:28.515+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.854,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘close’误译为‘亲密无间’，完全曲解原意；源文‘had me close’是职场/工业语境中‘安排我负责关机/收尾工作’的惯用表达，属动词短语‘close (a shift)’，指结束当班，语义严重错位且遗漏动作主体与职能含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘close’未识别为动词性习语，误作形容词处理；语法层面将动宾结构‘had me close’错误解析为使役+形容词补足语，导致整句逻辑崩塌；准确性为零，整体一致性彻底失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘亲密无间’是中文情感化习语，与工业轮班场景的文化语境剧烈冲突；未映射英语职场中‘close the shift’这一标准化操作术语，也未进行任何目标文化适配，反而引入误导性文化联想。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离制造业/服务业排班语境，未体现‘first shift’（早班）与‘close’（执行关机、清点、交接等收尾职责）的专业约定；译文风格荒诞，违背中文职场文本的简洁性、功能性和客观性规范。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795814960,
+   "id": "chatcmpl-926fd0e7-e15f-9ccc-b7f2-f2f9b8a2ea71",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 341,
+    "prompt_tokens": 693,
+    "total_tokens": 1034
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘close’误译为‘亲密无间’，完全曲解原意；源文‘had me close’是职场/工业语境中‘安排我负责关机/收尾工作’的惯用表达，属动词短语‘close (a shift)’，指结束当班，语义严重错位且遗漏动作主体与职能含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘close’未识别为动词性习语，误作形容词处理；语法层面将动宾结构‘had me close’错误解析为使役+形容词补足语，导致整句逻辑崩塌；准确性为零，整体一致性彻底失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘亲密无间’是中文情感化习语，与工业轮班场景的文化语境剧烈冲突；未映射英语职场中‘close the shift’这一标准化操作术语，也未进行任何目标文化适配，反而引入误导性文化联想。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离制造业/服务业排班语境，未体现‘first shift’（早班）与‘close’（执行关机、清点、交接等收尾职责）的专业约定；译文风格荒诞，违背中文职场文本的简洁性、功能性和客观性规范。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘close’误译为‘亲密无间’，完全曲解原意；源文‘had me close’是职场/工业语境中‘安排我负责关机/收尾工作’的惯用表达，属动词短语‘close (a shift)’，指结束当班，语义严重错位且遗漏动作主体与职能含义。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘close’未识别为动词性习语，误作形容词处理；语法层面将动宾结构‘had me close’错误解析为使役+形容词补足语，导致整句逻辑崩塌；准确性为零，整体一致性彻底失效。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘亲密无间’是中文情感化习语，与工业轮班场景的文化语境剧烈冲突；未映射英语职场中‘close the shift’这一标准化操作术语，也未进行任何目标文化适配，反而引入误导性文化联想。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离制造业/服务业排班语境，未体现‘first shift’（早班）与‘close’（执行关机、清点、交接等收尾职责）的专业约定；译文风格荒诞，违背中文职场文本的简洁性、功能性和客观性规范。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012364,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

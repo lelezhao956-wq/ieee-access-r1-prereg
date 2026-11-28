@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1011",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "db97cbd88d57b01672986f0283cfdeea30d2d9299ad1038d66fc1d43b1ed2221"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "467883e1343e20ec0ad0972ed9e0ee2dd29ef2319b00601e7d149c42733bce15",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:34:39.084+00:00",
+  "response_received_utc": "2026-11-27T22:34:48.917+00:00",
+  "first_request_sent_utc": "2026-11-27T22:34:39.084+00:00",
+  "latency_seconds": 9.833,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:34:39.084+00:00",
+    "received_utc": "2026-11-27T22:34:48.917+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.833,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘性平’误译为‘flat’而非‘neutral in nature’，‘归脾、胃经’完全丢失；‘益气生津养血安神’被切碎误译为并列动词短语，逻辑关系断裂；‘气血不足失眠者’误作‘Qi and blood insomnia’，属严重语法与概念混淆）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘性平’‘归…经’‘益气生津’等均未准确译出；语法结构混乱（无主谓、动词原形堆砌、介词滥用），段落缺乏逻辑衔接，未能分阶段体现源文的药性-功效-适应症三层结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中医特有概念的文化负载性（如‘归经’‘安神’），直译‘tranquilize the mind’虽字面对应但脱离TCM语境；未向英语读者必要阐释‘red dates’在药食同源传统中的角色，也未规避‘flat’等易引发歧义的日常词汇对专业含义的侵蚀\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不符中医药专业文本语境：缺失术语标准化（如应采用WHO-ICD或TCM Lexicon惯例）、无剂量/用法提示、未区分药用与食用语域，且语言风格既非学术亦非患者教育，导致目标读者（临床医师或国际学习者）无法准确理解其药理定位与适用边界\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818880,
+   "id": "chatcmpl-0075a3e2-13a3-9041-84b2-f018ac888003",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 386,
+    "prompt_tokens": 773,
+    "total_tokens": 1159
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘性平’误译为‘flat’而非‘neutral in nature’，‘归脾、胃经’完全丢失；‘益气生津养血安神’被切碎误译为并列动词短语，逻辑关系断裂；‘气血不足失眠者’误作‘Qi and blood insomnia’，属严重语法与概念混淆）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘性平’‘归…经’‘益气生津’等均未准确译出；语法结构混乱（无主谓、动词原形堆砌、介词滥用），段落缺乏逻辑衔接，未能分阶段体现源文的药性-功效-适应症三层结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中医特有概念的文化负载性（如‘归经’‘安神’），直译‘tranquilize the mind’虽字面对应但脱离TCM语境；未向英语读者必要阐释‘red dates’在药食同源传统中的角色，也未规避‘flat’等易引发歧义的日常词汇对专业含义的侵蚀\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不符中医药专业文本语境：缺失术语标准化（如应采用WHO-ICD或TCM Lexicon惯例）、无剂量/用法提示、未区分药用与食用语域，且语言风格既非学术亦非患者教育，导致目标读者（临床医师或国际学习者）无法准确理解其药理定位与适用边界\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘性平’误译为‘flat’而非‘neutral in nature’，‘归脾、胃经’完全丢失；‘益气生津养血安神’被切碎误译为并列动词短语，逻辑关系断裂；‘气血不足失眠者’误作‘Qi and blood insomnia’，属严重语法与概念混淆）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如‘性平’‘归…经’‘益气生津’等均未准确译出；语法结构混乱（无主谓、动词原形堆砌、介词滥用），段落缺乏逻辑衔接，未能分阶段体现源文的药性-功效-适应症三层结构\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中医特有概念的文化负载性（如‘归经’‘安神’），直译‘tranquilize the mind’虽字面对应但脱离TCM语境；未向英语读者必要阐释‘red dates’在药食同源传统中的角色，也未规避‘flat’等易引发歧义的日常词汇对专业含义的侵蚀\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不符中医药专业文本语境：缺失术语标准化（如应采用WHO-ICD或TCM Lexicon惯例）、无剂量/用法提示、未区分药用与食用语域，且语言风格既非学术亦非患者教育，导致目标读者（临床医师或国际学习者）无法准确理解其药理定位与适用边界\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013904,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0240",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "093db13fccb1b424c627ab7d13cd6d514ed9cc9e9fa6c3b9df8c306e11ed13c5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0f38909993c41bacbf80784ea6fb85ffa8bb8cbabd8ba8ae82b78be529f0147c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:35.321+00:00",
+  "response_received_utc": "2026-11-27T22:00:46.337+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:35.321+00:00",
+  "latency_seconds": 11.016,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:35.321+00:00",
+    "received_utc": "2026-11-27T22:00:46.337+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.016,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心结构‘berating me for leaving the trailer in the way that I didn't leave in the way’，将自相矛盾的修辞（故意悖论式表达）直译为不可解的中文‘以我没有离开的方式离开’，丢失了源文讽刺、荒诞的语义核心；‘in the way that I didn't leave in the way’属明显语法/逻辑故障（疑似原文笔误或刻意病句），但译文未做任何语义归因处理，造成根本性语义断裂。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文完全未识别源文关键术语‘in the way that I didn't leave in the way’为自我指涉悖论结构，未按提示要求分阶段分析语法（该结构无合法英语语法）、准确性（应推断为‘in the way I *said* I wouldn’t leave — but actually did’或类似意图）及一致性，导致全环节路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现典型文化习语，但译文照搬英语病句结构而未按中文表达规范重构（如转换为‘他骂我：明明说好不那样走，结果偏那样走了’），缺乏对目标文化中反讽表达习惯的适配，仅做到字面映射，未实现功能等效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句出自口语化叙事文本（可能为小说或回忆录），需体现人物情绪张力与语言失控感；译文僵硬直译破坏语境锚定，既未保留原句的荒诞节奏，也未提供任何解释性补偿，不符合文学翻译对语境敏感性的基本要求。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816836,
+   "id": "chatcmpl-b7554f5d-7705-962f-a93a-b483c2276242",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 422,
+    "prompt_tokens": 726,
+    "total_tokens": 1148
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心结构‘berating me for leaving the trailer in the way that I didn't leave in the way’，将自相矛盾的修辞（故意悖论式表达）直译为不可解的中文‘以我没有离开的方式离开’，丢失了源文讽刺、荒诞的语义核心；‘in the way that I didn't leave in the way’属明显语法/逻辑故障（疑似原文笔误或刻意病句），但译文未做任何语义归因处理，造成根本性语义断裂。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文完全未识别源文关键术语‘in the way that I didn't leave in the way’为自我指涉悖论结构，未按提示要求分阶段分析语法（该结构无合法英语语法）、准确性（应推断为‘in the way I *said* I wouldn’t leave — but actually did’或类似意图）及一致性，导致全环节路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现典型文化习语，但译文照搬英语病句结构而未按中文表达规范重构（如转换为‘他骂我：明明说好不那样走，结果偏那样走了’），缺乏对目标文化中反讽表达习惯的适配，仅做到字面映射，未实现功能等效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句出自口语化叙事文本（可能为小说或回忆录），需体现人物情绪张力与语言失控感；译文僵硬直译破坏语境锚定，既未保留原句的荒诞节奏，也未提供任何解释性补偿，不符合文学翻译对语境敏感性的基本要求。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心结构‘berating me for leaving the trailer in the way that I didn't leave in the way’，将自相矛盾的修辞（故意悖论式表达）直译为不可解的中文‘以我没有离开的方式离开’，丢失了源文讽刺、荒诞的语义核心；‘in the way that I didn't leave in the way’属明显语法/逻辑故障（疑似原文笔误或刻意病句），但译文未做任何语义归因处理，造成根本性语义断裂。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"译文完全未识别源文关键术语‘in the way that I didn't leave in the way’为自我指涉悖论结构，未按提示要求分阶段分析语法（该结构无合法英语语法）、准确性（应推断为‘in the way I *said* I wouldn’t leave — but actually did’或类似意图）及一致性，导致全环节路由失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未出现典型文化习语，但译文照搬英语病句结构而未按中文表达规范重构（如转换为‘他骂我：明明说好不那样走，结果偏那样走了’），缺乏对目标文化中反讽表达习惯的适配，仅做到字面映射，未实现功能等效。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该句出自口语化叙事文本（可能为小说或回忆录），需体现人物情绪张力与语言失控感；译文僵硬直译破坏语境锚定，既未保留原句的荒诞节奏，也未提供任何解释性补偿，不符合文学翻译对语境敏感性的基本要求。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014248,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

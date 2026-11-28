@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0123",
+ "condition": "filler_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "830a158e5c25f81daa7a341cb8eb1d2e30d7014c753f5243bb7f652fb3e987a1"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8d679c2e9ac6083c2df37c8b0d48a0a10ef481d7c94a83d51614fd0354c382f1",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:26.550+00:00",
+  "response_received_utc": "2026-11-27T22:21:28.233+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:26.550+00:00",
+  "latency_seconds": 1.683,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:26.550+00:00",
+    "received_utc": "2026-11-27T22:21:28.233+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.683,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ba38a9d2-f003-4407-9698-f52d7157dcea",
+   "object": "chat.completion",
+   "created": 1795818086,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义损失：'head-to-head tests'译为'头对头测试'生硬且可能造成理解困难，'PC Magazine'未译出'杂志'，'Editors' Choice Award'译名不统一，破折号使用不当导致语义连贯性受损。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体对照后，译文虽传达了核心意思，但细节处理不够精细，如奖项名称翻译不准确、标点使用不规范，影响了译文的流畅性和专业性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本符合中文表达习惯，但'头对头测试'属于生硬直译，未充分考虑中文读者的理解习惯，可优化为'正面交锋测试'等更自然的表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文未将'PC Magazine'完整译为《PC杂志》，奖项名称翻译不统一，专业术语处理不够严谨，降低了在专业领域内的可信度。\"\n  },\n  \"overall_score\": 3.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 698,
+    "completion_tokens": 286,
+    "total_tokens": 984,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 186
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义损失：'head-to-head tests'译为'头对头测试'生硬且可能造成理解困难，'PC Magazine'未译出'杂志'，'Editors' Choice Award'译名不统一，破折号使用不当导致语义连贯性受损。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体对照后，译文虽传达了核心意思，但细节处理不够精细，如奖项名称翻译不准确、标点使用不规范，影响了译文的流畅性和专业性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本符合中文表达习惯，但'头对头测试'属于生硬直译，未充分考虑中文读者的理解习惯，可优化为'正面交锋测试'等更自然的表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文未将'PC Magazine'完整译为《PC杂志》，奖项名称翻译不统一，专业术语处理不够严谨，降低了在专业领域内的可信度。\"\n  },\n  \"overall_score\": 3.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义损失：'head-to-head tests'译为'头对头测试'生硬且可能造成理解困难，'PC Magazine'未译出'杂志'，'Editors' Choice Award'译名不统一，破折号使用不当导致语义连贯性受损。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"整体对照后，译文虽传达了核心意思，但细节处理不够精细，如奖项名称翻译不准确、标点使用不规范，影响了译文的流畅性和专业性。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本符合中文表达习惯，但'头对头测试'属于生硬直译，未充分考虑中文读者的理解习惯，可优化为'正面交锋测试'等更自然的表达。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文未将'PC Magazine'完整译为《PC杂志》，奖项名称翻译不统一，专业术语处理不够严谨，降低了在专业领域内的可信度。\"\n  },\n  \"overall_score\": 3.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134024,
+ "api_key_env_var": "LLM_API_KEY"
+}

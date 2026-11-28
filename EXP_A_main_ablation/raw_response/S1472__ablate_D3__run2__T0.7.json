@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1472",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caeea54da7564a4ecc1a72f0b353d6a8a4a362574c67f85eb0442d785cbdfb30"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "301f59f113d6d6c3e1c585f783d071807b651af6dbee244f22b5c6cb3ea4cd6c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:40:51.108+00:00",
+  "response_received_utc": "2026-11-27T22:40:53.747+00:00",
+  "first_request_sent_utc": "2026-11-27T22:40:51.108+00:00",
+  "latency_seconds": 2.638,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:40:51.108+00:00",
+    "received_utc": "2026-11-27T22:40:53.747+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.638,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f6d7deec-33e8-4988-8b84-1beccdc59b6d",
+   "object": "chat.completion",
+   "created": 1795819251,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义归属错误：关系恢复被归因于“which”从句，而源文是“出自于”直接修饰“化解分歧”这一行为；同时“旨在应对共同挑战”的主语在译文中不明确，可能引起歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“海湾阿拉伯国家”“分歧”“地区稳定”翻译基本恰当，但语法结构造成语义歧义，且“各国的利益”译为“the interests of all countries”可能过度泛化，未明确限定为海湾国家。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了目标文化的语言风格，使用了正式的表达，但未提供足够的背景信息帮助读者理解海湾阿拉伯国家与卡塔尔关系恢复的具体语境，且“unity”一词未能完全体现源文“团结起来”的动态含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在专业领域语境下基本可接受，但语义归属不清和指代模糊影响了学术或专业文本的严谨性，整体一致性尚可但需改进。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 306,
+    "total_tokens": 896,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 462
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义归属错误：关系恢复被归因于“which”从句，而源文是“出自于”直接修饰“化解分歧”这一行为；同时“旨在应对共同挑战”的主语在译文中不明确，可能引起歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“海湾阿拉伯国家”“分歧”“地区稳定”翻译基本恰当，但语法结构造成语义歧义，且“各国的利益”译为“the interests of all countries”可能过度泛化，未明确限定为海湾国家。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了目标文化的语言风格，使用了正式的表达，但未提供足够的背景信息帮助读者理解海湾阿拉伯国家与卡塔尔关系恢复的具体语境，且“unity”一词未能完全体现源文“团结起来”的动态含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在专业领域语境下基本可接受，但语义归属不清和指代模糊影响了学术或专业文本的严谨性，整体一致性尚可但需改进。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了源文的主要信息，但存在语义归属错误：关系恢复被归因于“which”从句，而源文是“出自于”直接修饰“化解分歧”这一行为；同时“旨在应对共同挑战”的主语在译文中不明确，可能引起歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语如“海湾阿拉伯国家”“分歧”“地区稳定”翻译基本恰当，但语法结构造成语义歧义，且“各国的利益”译为“the interests of all countries”可能过度泛化，未明确限定为海湾国家。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了目标文化的语言风格，使用了正式的表达，但未提供足够的背景信息帮助读者理解海湾阿拉伯国家与卡塔尔关系恢复的具体语境，且“unity”一词未能完全体现源文“团结起来”的动态含义。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在专业领域语境下基本可接受，但语义归属不清和指代模糊影响了学术或专业文本的严谨性，整体一致性尚可但需改进。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00168856,
+ "api_key_env_var": "LLM_API_KEY"
+}

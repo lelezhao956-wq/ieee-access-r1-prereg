@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0183",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "634af75a35a122292c7d2f956ca1aca827e612080280ce8b15cffb6aff66fa92"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d8f1634d440ba3a4843b3dc0343e32cb7b584bd40da4725c9ca77f8b63b6b09e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:38:07.345+00:00",
+  "response_received_utc": "2026-11-27T22:38:09.253+00:00",
+  "first_request_sent_utc": "2026-11-27T22:38:07.345+00:00",
+  "latency_seconds": 1.909,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:38:07.345+00:00",
+    "received_utc": "2026-11-27T22:38:09.253+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.908,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "b9bea763-7bc0-4e57-9dcc-8b850d4f0423",
+   "object": "chat.completion",
+   "created": 1795819087,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“security”直译为“安全”（形容词），丢失了“安保人员/保安”的语境含义，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“security”译法不当，未按上下文识别其指代人员，导致整体含义传达不准确。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配目标语言中“security”作“安保人员”的常见表达，缺乏语境对应。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能提供足够的语境信息，读者易误解为状态描述而非身份说明。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 181,
+    "total_tokens": 710,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 145
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“security”直译为“安全”（形容词），丢失了“安保人员/保安”的语境含义，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“security”译法不当，未按上下文识别其指代人员，导致整体含义传达不准确。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配目标语言中“security”作“安保人员”的常见表达，缺乏语境对应。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能提供足够的语境信息，读者易误解为状态描述而非身份说明。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将“security”直译为“安全”（形容词），丢失了“安保人员/保安”的语境含义，造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语“security”译法不当，未按上下文识别其指代人员，导致整体含义传达不准确。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配目标语言中“security”作“安保人员”的常见表达，缺乏语境对应。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能提供足够的语境信息，读者易误解为状态描述而非身份说明。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00087668,
+ "api_key_env_var": "LLM_API_KEY"
+}

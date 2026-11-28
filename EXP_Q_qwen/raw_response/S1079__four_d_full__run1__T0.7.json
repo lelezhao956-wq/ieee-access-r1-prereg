@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1079",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "1f27a18ed5afe8f8b4d49e4aecec6d37f2f709e34168c1fa95a30cdbff74c8a3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f52f3c81a213c0d4fd71e721663546ac42025390e4a77c9bd8d611c1c1204757",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:53:27.960+00:00",
+  "response_received_utc": "2026-11-27T21:53:39.345+00:00",
+  "first_request_sent_utc": "2026-11-27T21:53:27.960+00:00",
+  "latency_seconds": 11.385,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:53:27.960+00:00",
+    "received_utc": "2026-11-27T21:53:39.345+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.385,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（‘骑手正在餐厅等待’实际指骑手在餐厅门口/取餐区等待，而非内部；‘没有见到骑手’主语应为餐厅人员而非‘I’，导致逻辑错位和责任主体混淆）；‘rider’虽可接受，但‘delivery rider’更精准；‘I didn’t see the rider’错误将第一人称视角强加于餐厅陈述，扭曲原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘骑手’译为‘rider’不够领域化（应为‘delivery rider’或‘courier’）；‘显示’译为‘which showed’语法正确但弱化了状态实时性（应为‘shows’或‘indicated’）；主语错置（餐厅说‘I didn’t see…’违反客观转述原则）；段落结构未清晰区分用户视角与餐厅反馈，造成归因混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语外卖语境中已被广泛接受（如 DoorDash/Uber Eats），虽非最正式但无文化冒犯；未使用中式直译习语，整体表达符合目标文化简洁、责任明确的客服沟通规范；唯一不足是未按英语惯例如实转述第三方陈述（应为‘the restaurant said the order was ready but they hadn’t seen the rider’）。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配O2O外卖平台的专业语境——‘rider’应统一为行业标准术语‘delivery courier’或‘driver’；‘waiting in the restaurant’易被理解为进入堂食区，违背现实流程（骑手通常在外卖取餐口等待），缺乏对目标文化中履约场景的本地化锚定；句式偏口语化但未体现客服工单所需的客观性与时效性标记。\"},\n  \"overall_score\": 3.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816408,
+   "id": "chatcmpl-68501151-540c-9c4a-a07c-d826a52d894c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 456,
+    "prompt_tokens": 735,
+    "total_tokens": 1191
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（‘骑手正在餐厅等待’实际指骑手在餐厅门口/取餐区等待，而非内部；‘没有见到骑手’主语应为餐厅人员而非‘I’，导致逻辑错位和责任主体混淆）；‘rider’虽可接受，但‘delivery rider’更精准；‘I didn’t see the rider’错误将第一人称视角强加于餐厅陈述，扭曲原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘骑手’译为‘rider’不够领域化（应为‘delivery rider’或‘courier’）；‘显示’译为‘which showed’语法正确但弱化了状态实时性（应为‘shows’或‘indicated’）；主语错置（餐厅说‘I didn’t see…’违反客观转述原则）；段落结构未清晰区分用户视角与餐厅反馈，造成归因混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语外卖语境中已被广泛接受（如 DoorDash/Uber Eats），虽非最正式但无文化冒犯；未使用中式直译习语，整体表达符合目标文化简洁、责任明确的客服沟通规范；唯一不足是未按英语惯例如实转述第三方陈述（应为‘the restaurant said the order was ready but they hadn’t seen the rider’）。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配O2O外卖平台的专业语境——‘rider’应统一为行业标准术语‘delivery courier’或‘driver’；‘waiting in the restaurant’易被理解为进入堂食区，违背现实流程（骑手通常在外卖取餐口等待），缺乏对目标文化中履约场景的本地化锚定；句式偏口语化但未体现客服工单所需的客观性与时效性标记。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（‘骑手正在餐厅等待’实际指骑手在餐厅门口/取餐区等待，而非内部；‘没有见到骑手’主语应为餐厅人员而非‘I’，导致逻辑错位和责任主体混淆）；‘rider’虽可接受，但‘delivery rider’更精准；‘I didn’t see the rider’错误将第一人称视角强加于餐厅陈述，扭曲原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘骑手’译为‘rider’不够领域化（应为‘delivery rider’或‘courier’）；‘显示’译为‘which showed’语法正确但弱化了状态实时性（应为‘shows’或‘indicated’）；主语错置（餐厅说‘I didn’t see…’违反客观转述原则）；段落结构未清晰区分用户视角与餐厅反馈，造成归因混乱。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"‘rider’在英语外卖语境中已被广泛接受（如 DoorDash/Uber Eats），虽非最正式但无文化冒犯；未使用中式直译习语，整体表达符合目标文化简洁、责任明确的客服沟通规范；唯一不足是未按英语惯例如实转述第三方陈述（应为‘the restaurant said the order was ready but they hadn’t seen the rider’）。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"未适配O2O外卖平台的专业语境——‘rider’应统一为行业标准术语‘delivery courier’或‘driver’；‘waiting in the restaurant’易被理解为进入堂食区，违背现实流程（骑手通常在外卖取餐口等待），缺乏对目标文化中履约场景的本地化锚定；句式偏口语化但未体现客服工单所需的客观性与时效性标记。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

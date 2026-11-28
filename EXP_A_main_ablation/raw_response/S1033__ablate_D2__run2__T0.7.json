@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1033",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "eb3c8df47730e8fa9934d34d1ebe62c6eb214a2a280eac301da7caea96e54e29"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d8ae600f8c2da5a25efb73ceba1915c562025a552dced6aa9b28c2da18ccaf6a",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:02.721+00:00",
+  "response_received_utc": "2026-11-27T22:08:05.247+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:02.721+00:00",
+  "latency_seconds": 2.526,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:02.721+00:00",
+    "received_utc": "2026-11-27T22:08:05.247+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.526,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "31270f9c-774a-4a40-819f-d1a6f3bbe06b",
+   "object": "chat.completion",
+   "created": 1795817282,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处语义问题：'教育厅'误译为'Education学院'（混合语言），'休学创业'被误译为'suspend study and start entrepreneurship'（应为'休学以创业'），'学制'误译为'educational structure'，且'休学创业时间可视为实践教育时间'的译文结构混乱，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合新闻翻译的任务背景，但术语处理不专业（如'教育厅'错误），且部分表达不符合英语新闻规范。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'弹性学制'、'休学创业'等中国教育政策概念进行了直译，但未考虑目标文化读者的理解，'Education学院'的混合表达更是文化映射失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文提供了基本背景，但专业术语翻译不准确，且'original educational structure'等表达不符合英语教育领域的语境要求。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 289,
+    "total_tokens": 975,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 174
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处语义问题：'教育厅'误译为'Education学院'（混合语言），'休学创业'被误译为'suspend study and start entrepreneurship'（应为'休学以创业'），'学制'误译为'educational structure'，且'休学创业时间可视为实践教育时间'的译文结构混乱，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合新闻翻译的任务背景，但术语处理不专业（如'教育厅'错误），且部分表达不符合英语新闻规范。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'弹性学制'、'休学创业'等中国教育政策概念进行了直译，但未考虑目标文化读者的理解，'Education学院'的混合表达更是文化映射失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文提供了基本背景，但专业术语翻译不准确，且'original educational structure'等表达不符合英语教育领域的语境要求。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处语义问题：'教育厅'误译为'Education学院'（混合语言），'休学创业'被误译为'suspend study and start entrepreneurship'（应为'休学以创业'），'学制'误译为'educational structure'，且'休学创业时间可视为实践教育时间'的译文结构混乱，造成语义模糊。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合新闻翻译的任务背景，但术语处理不专业（如'教育厅'错误），且部分表达不符合英语新闻规范。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文对'弹性学制'、'休学创业'等中国教育政策概念进行了直译，但未考虑目标文化读者的理解，'Education学院'的混合表达更是文化映射失败。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文提供了基本背景，但专业术语翻译不准确，且'original educational structure'等表达不符合英语教育领域的语境要求。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00134024,
+ "api_key_env_var": "LLM_API_KEY"
+}

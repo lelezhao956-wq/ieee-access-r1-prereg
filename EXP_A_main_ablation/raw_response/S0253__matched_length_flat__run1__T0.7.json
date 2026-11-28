@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0253",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "3e7debe97f165b06444d49057e09176d23293ad979e210e2bca47a343965e972"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ec3489cc642f79517930035bd6417bbff4a20054c8d8b25b3d06efd21fe96173",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:25:30.761+00:00",
+  "response_received_utc": "2026-11-27T22:25:32.484+00:00",
+  "first_request_sent_utc": "2026-11-27T22:25:30.761+00:00",
+  "latency_seconds": 1.724,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:25:30.761+00:00",
+    "received_utc": "2026-11-27T22:25:32.484+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.724,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "e2125942-9c38-48fd-b092-23f04bf3b852",
+   "object": "chat.completion",
+   "created": 1795818330,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文末尾的“went”误译为“去了”，导致语义完全扭曲，源文意为预订已确认，而译文却表达为预订去了。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文句子结构不完整，译文生硬直译且逻辑不通，无法实现有效的信息传递。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文和译文均未涉及显著文化专有项，但译文表达不符合中文习惯，文化映射基本无影响。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能正确锚定源文语境，将“went”误解为动作，破坏了整体语义连贯性。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 195,
+    "total_tokens": 821,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 626
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文末尾的“went”误译为“去了”，导致语义完全扭曲，源文意为预订已确认，而译文却表达为预订去了。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文句子结构不完整，译文生硬直译且逻辑不通，无法实现有效的信息传递。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文和译文均未涉及显著文化专有项，但译文表达不符合中文习惯，文化映射基本无影响。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能正确锚定源文语境，将“went”误解为动作，破坏了整体语义连贯性。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将源文末尾的“went”误译为“去了”，导致语义完全扭曲，源文意为预订已确认，而译文却表达为预订去了。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"源文句子结构不完整，译文生硬直译且逻辑不通，无法实现有效的信息传递。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"源文和译文均未涉及显著文化专有项，但译文表达不符合中文习惯，文化映射基本无影响。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未能正确锚定源文语境，将“went”误解为动作，破坏了整体语义连贯性。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001406,
+ "api_key_env_var": "LLM_API_KEY"
+}

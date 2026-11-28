@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1171",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "f8a07f4c2d5bfe3d6efbb37c0a1200eb88a9f71df45f7276e9fa6b4b7ab400a4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "fd25e960db4dae8e8e73956d9ada836c09c545b25d1bcaef52bd050bb0cc8d38",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:49:17.785+00:00",
+  "response_received_utc": "2026-11-27T21:49:29.220+00:00",
+  "first_request_sent_utc": "2026-11-27T21:49:17.785+00:00",
+  "latency_seconds": 11.435,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:49:17.785+00:00",
+    "received_utc": "2026-11-27T21:49:29.220+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.435,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如'拥有千元拍的享受不香吗？'完全丢失反问修辞与口语化调侃语气）、误译（'spend a similar price to play a better second-hand racket'中'play'应为'buy'，且'better'修饰错误；'don't have much reputation'曲解'没名气'为贬义，实为中性调侃；未译出'500、600就很好了'中的评价性判断和'二手的200块'的简洁口语节奏）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'二手好一点的球拍'错译为'better second-hand racket'（语法错误+语义偏移），'prince、或者邓禄普的'未处理品牌名大小写与并列逻辑，段落结构割裂源文递进式劝说逻辑，语法层面动词误用（play vs buy）、冠词缺失（a racket）、量词单位（yuan）未标注导致歧义\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文网络流行语'不香吗？'的文化负载，直译为陈述句彻底丧失反讽与社群认同感；将'没名气'译为'don't have much reputation'引入负面联想，而原文实为利用小众品牌性价比的理性调侃，目标文化（英语体育消费语境）中缺乏对应认知锚点，亦未添加必要文化补偿说明\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配羽毛球/网球装备消费的专业语境（如未区分racket类型、未体现'千元拍'作为行业价格锚点的参照意义），语言风格过度字面化，丢失原文面向业余爱好者的亲切、略带戏谑的导购口吻，不符合英语体育零售文案强调体验感与价值感的表达规范\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816158,
+   "id": "chatcmpl-43e70d37-a18b-9a9c-89f1-1b242ec8b4b8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 454,
+    "prompt_tokens": 815,
+    "total_tokens": 1269
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如'拥有千元拍的享受不香吗？'完全丢失反问修辞与口语化调侃语气）、误译（'spend a similar price to play a better second-hand racket'中'play'应为'buy'，且'better'修饰错误；'don't have much reputation'曲解'没名气'为贬义，实为中性调侃；未译出'500、600就很好了'中的评价性判断和'二手的200块'的简洁口语节奏）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'二手好一点的球拍'错译为'better second-hand racket'（语法错误+语义偏移），'prince、或者邓禄普的'未处理品牌名大小写与并列逻辑，段落结构割裂源文递进式劝说逻辑，语法层面动词误用（play vs buy）、冠词缺失（a racket）、量词单位（yuan）未标注导致歧义\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文网络流行语'不香吗？'的文化负载，直译为陈述句彻底丧失反讽与社群认同感；将'没名气'译为'don't have much reputation'引入负面联想，而原文实为利用小众品牌性价比的理性调侃，目标文化（英语体育消费语境）中缺乏对应认知锚点，亦未添加必要文化补偿说明\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配羽毛球/网球装备消费的专业语境（如未区分racket类型、未体现'千元拍'作为行业价格锚点的参照意义），语言风格过度字面化，丢失原文面向业余爱好者的亲切、略带戏谑的导购口吻，不符合英语体育零售文案强调体验感与价值感的表达规范\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如'拥有千元拍的享受不香吗？'完全丢失反问修辞与口语化调侃语气）、误译（'spend a similar price to play a better second-hand racket'中'play'应为'buy'，且'better'修饰错误；'don't have much reputation'曲解'没名气'为贬义，实为中性调侃；未译出'500、600就很好了'中的评价性判断和'二手的200块'的简洁口语节奏）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'二手好一点的球拍'错译为'better second-hand racket'（语法错误+语义偏移），'prince、或者邓禄普的'未处理品牌名大小写与并列逻辑，段落结构割裂源文递进式劝说逻辑，语法层面动词误用（play vs buy）、冠词缺失（a racket）、量词单位（yuan）未标注导致歧义\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未处理中文网络流行语'不香吗？'的文化负载，直译为陈述句彻底丧失反讽与社群认同感；将'没名气'译为'don't have much reputation'引入负面联想，而原文实为利用小众品牌性价比的理性调侃，目标文化（英语体育消费语境）中缺乏对应认知锚点，亦未添加必要文化补偿说明\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配羽毛球/网球装备消费的专业语境（如未区分racket类型、未体现'千元拍'作为行业价格锚点的参照意义），语言风格过度字面化，丢失原文面向业余爱好者的亲切、略带戏谑的导购口吻，不符合英语体育零售文案强调体验感与价值感的表达规范\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00156,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0054",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5d84501bf9b760934ed3c3af81c4a65952b5dacafa8e6342669492d4624c332f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5d51f5c38df575957e8020c4797162ff1ab7b3c6e50f1706d34a5c030439b6dd",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:23.126+00:00",
+  "response_received_utc": "2026-11-27T22:35:32.453+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:23.126+00:00",
+  "latency_seconds": 9.327,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:23.126+00:00",
+    "received_utc": "2026-11-27T22:35:32.453+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.327,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义偏差和语法错误，如‘漫画书的完美’生硬直译、‘它可能是最好的观看漫画’主谓宾混乱、缺少关键逻辑连接（‘before bidding’误译为‘在竞拍前’而未体现时间先后与目的关系），且漏译‘in person’这一重要信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的劝诱性话语功能（建议+条件假设+行动指引），将条件句‘If you are intent on...’弱化为泛泛陈述，祈使含义（‘it would probably be best to...’）被扭曲为不自然的中文表达，指令性语力严重流失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"CGC作为美国漫画收藏界公认的评级机构名称保留合理，但‘comic book perfection’在中文收藏语境中应意译为‘品相完美的漫画’或‘臻品级漫画’，直译‘漫画书的完美’缺乏行业术语意识，文化概念转换不到位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离拍卖场景的实际交际目的——原文强调‘亲临店铺验货’以规避CGC评级不确定性风险，而译文‘观看漫画在我们的商店’模糊了‘实物查验’的核心意图，且未体现‘竞拍前’这一关键决策时点，语境锚点严重偏移。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818924,
+   "id": "chatcmpl-3b533b78-b352-9ec6-844a-a15990c9f603",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 709,
+    "total_tokens": 1067
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义偏差和语法错误，如‘漫画书的完美’生硬直译、‘它可能是最好的观看漫画’主谓宾混乱、缺少关键逻辑连接（‘before bidding’误译为‘在竞拍前’而未体现时间先后与目的关系），且漏译‘in person’这一重要信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的劝诱性话语功能（建议+条件假设+行动指引），将条件句‘If you are intent on...’弱化为泛泛陈述，祈使含义（‘it would probably be best to...’）被扭曲为不自然的中文表达，指令性语力严重流失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"CGC作为美国漫画收藏界公认的评级机构名称保留合理，但‘comic book perfection’在中文收藏语境中应意译为‘品相完美的漫画’或‘臻品级漫画’，直译‘漫画书的完美’缺乏行业术语意识，文化概念转换不到位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离拍卖场景的实际交际目的——原文强调‘亲临店铺验货’以规避CGC评级不确定性风险，而译文‘观看漫画在我们的商店’模糊了‘实物查验’的核心意图，且未体现‘竞拍前’这一关键决策时点，语境锚点严重偏移。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义偏差和语法错误，如‘漫画书的完美’生硬直译、‘它可能是最好的观看漫画’主谓宾混乱、缺少关键逻辑连接（‘before bidding’误译为‘在竞拍前’而未体现时间先后与目的关系），且漏译‘in person’这一重要信息。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并响应源文的劝诱性话语功能（建议+条件假设+行动指引），将条件句‘If you are intent on...’弱化为泛泛陈述，祈使含义（‘it would probably be best to...’）被扭曲为不自然的中文表达，指令性语力严重流失。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"CGC作为美国漫画收藏界公认的评级机构名称保留合理，但‘comic book perfection’在中文收藏语境中应意译为‘品相完美的漫画’或‘臻品级漫画’，直译‘漫画书的完美’缺乏行业术语意识，文化概念转换不到位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离拍卖场景的实际交际目的——原文强调‘亲临店铺验货’以规避CGC评级不确定性风险，而译文‘观看漫画在我们的商店’模糊了‘实物查验’的核心意图，且未体现‘竞拍前’这一关键决策时点，语境锚点严重偏移。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012832,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

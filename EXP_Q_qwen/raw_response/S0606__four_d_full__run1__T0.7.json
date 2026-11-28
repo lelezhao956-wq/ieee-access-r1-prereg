@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0606",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "cca7e720fe7af5f336c7341a22975fa621be2a57bfde5b267eefd199f5b2f5cc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f37d995ee26a061c8b767eac067c1c52aacf1999add744a31fe3e39fd2430003",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:15.474+00:00",
+  "response_received_utc": "2026-11-27T21:51:27.108+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:15.474+00:00",
+  "latency_seconds": 11.634,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:15.474+00:00",
+    "received_utc": "2026-11-27T21:51:27.108+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.634,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在明显误译：'I had a line of customers' 被直译为'我有一条客户线'，严重违背中文表达习惯，应译为'我正接待一排顾客'或'我面前排着一队顾客'；'where something was' 译为'有什么东西在哪里'语义模糊且生硬，未准确传达'某商品/物品的具体位置'这一隐含意图；'skip the line' 译为'跳过这条线'虽字面可通，但未激活中文中'插队'的常规语义映射，丢失社会行为评价色彩。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'line of customers' 和 'skip the line' 译法不恰当，未按语境选择惯用表达；语法层面无重大错误但结构僵硬（如'我有一条客户线'违反中文量词与搭配规范）；准确性受词汇直译拖累；段落逻辑连贯但表达生硬，整体一致性尚可但局部断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'skip the line' 在中文文化中具有明确负面道德评价（插队），但译文'跳过这条线'弱化了该文化负载，未激活'插队'这一具社会共识的对应表达；'pretty busy' 译为'很忙'尚可，但未体现原文略带抱怨的语用语气；整体缺乏对中西方服务场景中排队规范及礼貌期待的跨文化调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"文本属日常服务场景，无需专业术语，但译文未能适配中文零售/客服语境下的自然表达风格（如'顾客在排队等候'、'她直接上前问我...'等）；未提供任何背景补充，虽非必需，但语义模糊处（如'something'）未通过上下文合理具化，影响理解效率。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816276,
+   "id": "chatcmpl-b005a535-90f6-9d41-a060-19f4f34468e5",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 468,
+    "prompt_tokens": 736,
+    "total_tokens": 1204
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在明显误译：'I had a line of customers' 被直译为'我有一条客户线'，严重违背中文表达习惯，应译为'我正接待一排顾客'或'我面前排着一队顾客'；'where something was' 译为'有什么东西在哪里'语义模糊且生硬，未准确传达'某商品/物品的具体位置'这一隐含意图；'skip the line' 译为'跳过这条线'虽字面可通，但未激活中文中'插队'的常规语义映射，丢失社会行为评价色彩。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'line of customers' 和 'skip the line' 译法不恰当，未按语境选择惯用表达；语法层面无重大错误但结构僵硬（如'我有一条客户线'违反中文量词与搭配规范）；准确性受词汇直译拖累；段落逻辑连贯但表达生硬，整体一致性尚可但局部断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'skip the line' 在中文文化中具有明确负面道德评价（插队），但译文'跳过这条线'弱化了该文化负载，未激活'插队'这一具社会共识的对应表达；'pretty busy' 译为'很忙'尚可，但未体现原文略带抱怨的语用语气；整体缺乏对中西方服务场景中排队规范及礼貌期待的跨文化调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"文本属日常服务场景，无需专业术语，但译文未能适配中文零售/客服语境下的自然表达风格（如'顾客在排队等候'、'她直接上前问我...'等）；未提供任何背景补充，虽非必需，但语义模糊处（如'something'）未通过上下文合理具化，影响理解效率。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在明显误译：'I had a line of customers' 被直译为'我有一条客户线'，严重违背中文表达习惯，应译为'我正接待一排顾客'或'我面前排着一队顾客'；'where something was' 译为'有什么东西在哪里'语义模糊且生硬，未准确传达'某商品/物品的具体位置'这一隐含意图；'skip the line' 译为'跳过这条线'虽字面可通，但未激活中文中'插队'的常规语义映射，丢失社会行为评价色彩。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语如 'line of customers' 和 'skip the line' 译法不恰当，未按语境选择惯用表达；语法层面无重大错误但结构僵硬（如'我有一条客户线'违反中文量词与搭配规范）；准确性受词汇直译拖累；段落逻辑连贯但表达生硬，整体一致性尚可但局部断裂。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'skip the line' 在中文文化中具有明确负面道德评价（插队），但译文'跳过这条线'弱化了该文化负载，未激活'插队'这一具社会共识的对应表达；'pretty busy' 译为'很忙'尚可，但未体现原文略带抱怨的语用语气；整体缺乏对中西方服务场景中排队规范及礼貌期待的跨文化调适。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"文本属日常服务场景，无需专业术语，但译文未能适配中文零售/客服语境下的自然表达风格（如'顾客在排队等候'、'她直接上前问我...'等）；未提供任何背景补充，虽非必需，但语义模糊处（如'something'）未通过上下文合理具化，影响理解效率。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015248,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1454",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ca24d45605d1255ad75ffbd998477d542deb641f378814b796f28e9b43cc760f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e2bb2ef1047a9e13bb0b523ccff6e03bdb37df02e46291bf3eaf8ade7ce8afad",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:11.142+00:00",
+  "response_received_utc": "2026-11-27T22:21:21.498+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:11.142+00:00",
+  "latency_seconds": 10.355,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:11.142+00:00",
+    "received_utc": "2026-11-27T22:21:21.498+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.355,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（未译出‘青春靓丽’的文化内涵，仅直译为‘young and beautiful’弱化了原文强调的朝气、时尚与青春气质；‘摆摊的女孩子’被误译为‘who set up a stall’，语法上暗示动作而非身份状态；‘20岁左右’译为‘of their 20s’不准确，应为‘in their early twenties’或‘around 20 years old’）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘天水派出所’译法恰当（proper noun transliteration + functional label），主干信息基本完整，但语法结构（定语从句嵌套）导致指代稍显松散；错误类型集中于措辞精度与数/格一致性，未出现结构性误读\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘青春靓丽’是典型中文媒体褒义修辞，承载青年文化审美与正面社会形象，直译‘young and beautiful’完全丢失其时代性、风格化及隐含的合法经营/积极形象语用功能；英语中无对应固定表达，需意译加文化补偿（如‘vibrant, fashion-conscious young women’），当前译法未做跨文化适配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般新闻语境，但未体现中文政法报道特有的客观中立中带温度的语体风格；‘民警接受采访时称’简化为‘police...told’削弱了官方信源层级（应体现‘officers on duty’或‘local police officers’以锚定执法主体身份），专业语境适配不足\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818072,
+   "id": "chatcmpl-73721cbd-f21b-95b9-ae70-36d55c962327",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 409,
+    "prompt_tokens": 746,
+    "total_tokens": 1155
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（未译出‘青春靓丽’的文化内涵，仅直译为‘young and beautiful’弱化了原文强调的朝气、时尚与青春气质；‘摆摊的女孩子’被误译为‘who set up a stall’，语法上暗示动作而非身份状态；‘20岁左右’译为‘of their 20s’不准确，应为‘in their early twenties’或‘around 20 years old’）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘天水派出所’译法恰当（proper noun transliteration + functional label），主干信息基本完整，但语法结构（定语从句嵌套）导致指代稍显松散；错误类型集中于措辞精度与数/格一致性，未出现结构性误读\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘青春靓丽’是典型中文媒体褒义修辞，承载青年文化审美与正面社会形象，直译‘young and beautiful’完全丢失其时代性、风格化及隐含的合法经营/积极形象语用功能；英语中无对应固定表达，需意译加文化补偿（如‘vibrant, fashion-conscious young women’），当前译法未做跨文化适配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般新闻语境，但未体现中文政法报道特有的客观中立中带温度的语体风格；‘民警接受采访时称’简化为‘police...told’削弱了官方信源层级（应体现‘officers on duty’或‘local police officers’以锚定执法主体身份），专业语境适配不足\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"存在语义遗漏（未译出‘青春靓丽’的文化内涵，仅直译为‘young and beautiful’弱化了原文强调的朝气、时尚与青春气质；‘摆摊的女孩子’被误译为‘who set up a stall’，语法上暗示动作而非身份状态；‘20岁左右’译为‘of their 20s’不准确，应为‘in their early twenties’或‘around 20 years old’）\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘天水派出所’译法恰当（proper noun transliteration + functional label），主干信息基本完整，但语法结构（定语从句嵌套）导致指代稍显松散；错误类型集中于措辞精度与数/格一致性，未出现结构性误读\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘青春靓丽’是典型中文媒体褒义修辞，承载青年文化审美与正面社会形象，直译‘young and beautiful’完全丢失其时代性、风格化及隐含的合法经营/积极形象语用功能；英语中无对应固定表达，需意译加文化补偿（如‘vibrant, fashion-conscious young women’），当前译法未做跨文化适配\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配一般新闻语境，但未体现中文政法报道特有的客观中立中带温度的语体风格；‘民警接受采访时称’简化为‘police...told’削弱了官方信源层级（应体现‘officers on duty’或‘local police officers’以锚定执法主体身份），专业语境适配不足\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014148,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

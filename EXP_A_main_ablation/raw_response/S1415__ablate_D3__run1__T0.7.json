@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1415",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8bf9f5325b810fa73cf4283617a3d1c95f3584e6cef79371ce9f3921d898fc21"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "cda1c199173f994a3316cf6a324e361c8937f1d455e86a64ef0f64663e3b736f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:52:54.507+00:00",
+  "response_received_utc": "2026-11-27T22:52:56.000+00:00",
+  "first_request_sent_utc": "2026-11-27T22:52:54.507+00:00",
+  "latency_seconds": 1.493,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:52:54.507+00:00",
+    "received_utc": "2026-11-27T22:52:56.000+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.493,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8fc070dc-8432-4672-98b2-773db73b6785",
+   "object": "chat.completion",
+   "created": 1795819974,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语误译如“大玻璃升降机”译为“Big Glass Elevator”（应为Great Glass Elevator），“任溶溶”误作“Ren Rong Rong”（应为Ren Rongrong），“三四五六”年级信息丢失，且“典藏”未体现，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语识别基本正确但译法不当，整体含义部分传达，但误译和语义丢失较多，段落结构虽清晰但准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译者姓名音译错误，年级表述未本地化，文化专有项处理不当，目标读者可能难以理解源文细节。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配图书销售背景但术语不专业，文化风格不符，缺乏必要背景信息，一致性差。\"\n  },\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 612,
+    "completion_tokens": 256,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 484
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语误译如“大玻璃升降机”译为“Big Glass Elevator”（应为Great Glass Elevator），“任溶溶”误作“Ren Rong Rong”（应为Ren Rongrong），“三四五六”年级信息丢失，且“典藏”未体现，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语识别基本正确但译法不当，整体含义部分传达，但误译和语义丢失较多，段落结构虽清晰但准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译者姓名音译错误，年级表述未本地化，文化专有项处理不当，目标读者可能难以理解源文细节。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配图书销售背景但术语不专业，文化风格不符，缺乏必要背景信息，一致性差。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语误译如“大玻璃升降机”译为“Big Glass Elevator”（应为Great Glass Elevator），“任溶溶”误作“Ren Rong Rong”（应为Ren Rongrong），“三四五六”年级信息丢失，且“典藏”未体现，语义传达不准确。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"关键术语识别基本正确但译法不当，整体含义部分传达，但误译和语义丢失较多，段落结构虽清晰但准确性不足。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 2,\n    \"rationale\": \"译者姓名音译错误，年级表述未本地化，文化专有项处理不当，目标读者可能难以理解源文细节。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 2,\n    \"rationale\": \"译文适配图书销售背景但术语不专业，文化风格不符，缺乏必要背景信息，一致性差。\"\n  },\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151056,
+ "api_key_env_var": "LLM_API_KEY"
+}

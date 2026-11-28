@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0262",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6e1a92ebe7eca0dd3e1c633a20103d4c414ef8423f4d1ab9a504a2c9899f0920"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "5af6973eb9157544ab1509425cc6329f07bef680d13153d306aea670da685af8",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:35:45.914+00:00",
+  "response_received_utc": "2026-11-27T22:35:47.095+00:00",
+  "first_request_sent_utc": "2026-11-27T22:35:45.914+00:00",
+  "latency_seconds": 1.181,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:35:45.914+00:00",
+    "received_utc": "2026-11-27T22:35:47.095+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.181,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "f82c9200-3502-426f-b5c7-d11574c1da73",
+   "object": "chat.completion",
+   "created": 1795818946,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将源文中的'went'误译为'去了'，导致语义混乱，且'confirmed reservation'译为'确认的预约'不够准确，整体语义传达错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"源文句子结构不完整，译文未能识别并处理这一异常，翻译任务路由不当。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合中文表达习惯，但'预约'一词在中文语境中可能不如'预订'自然，文化映射一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未能适配源文可能存在的语境（如旅行预订场景），且未提供必要的背景信息，语境锚定差。\"\n  },\n  \"overall_score\": 1.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 220,
+    "total_tokens": 749,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 529
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将源文中的'went'误译为'去了'，导致语义混乱，且'confirmed reservation'译为'确认的预约'不够准确，整体语义传达错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"源文句子结构不完整，译文未能识别并处理这一异常，翻译任务路由不当。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合中文表达习惯，但'预约'一词在中文语境中可能不如'预订'自然，文化映射一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未能适配源文可能存在的语境（如旅行预订场景），且未提供必要的背景信息，语境锚定差。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 1,\n    \"rationale\": \"译文将源文中的'went'误译为'去了'，导致语义混乱，且'confirmed reservation'译为'确认的预约'不够准确，整体语义传达错误。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 1,\n    \"rationale\": \"源文句子结构不完整，译文未能识别并处理这一异常，翻译任务路由不当。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本符合中文表达习惯，但'预约'一词在中文语境中可能不如'预订'自然，文化映射一般。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 1,\n    \"rationale\": \"译文未能适配源文可能存在的语境（如旅行预订场景），且未提供必要的背景信息，语境锚定差。\"\n  },\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001409,
+ "api_key_env_var": "LLM_API_KEY"
+}

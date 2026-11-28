@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1208",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d19433af00190e3fd3fa1bde6c6eacc603a029fcfd6159bfa8650c29b39ad97e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "5d8a467e821b1deaaf73488cd64bb4b2975806602487f400b644098305acf489",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:47:31.568+00:00",
+  "response_received_utc": "2026-11-27T21:47:42.716+00:00",
+  "first_request_sent_utc": "2026-11-27T21:47:31.568+00:00",
+  "latency_seconds": 11.149,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:47:31.568+00:00",
+    "received_utc": "2026-11-27T21:47:42.716+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.149,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'裸鲤'被直译为'naked carp'（字面荒谬），正确学名应为'Qinghai lake naked carp'或标准译名'Gymnocypris przewalskii'，且'0.71万吨'误译为'0.71 million tons'（应为'7,100 tons'，因'万吨'=10,000 tons）；'资源蕴藏量'译为'reserves of ... resources'语义冗余且不专业，应为'stock biomass'或'population biomass'\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'裸鲤'和'万吨'处理错误；语法结构虽通顺但掩盖了事实性错误；未分阶段核查单位换算与物种命名，导致准确性崩塌；标题式简洁结构被保留但内容失真\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Qinghai Lake'和'Xinhua Net'符合目标文化地名与媒体名称规范，但'naked carp'未做文化调适——该鱼是青海湖特有濒危物种，英文报道中惯例使用'Qinghai Lake naked carp'（带引号或首字母大写）并首次出现时加注学名，此处完全缺失文化解释与专业惯例\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配渔业资源管理专业语境：'reserves'在生态学中指矿产/能源储量，鱼类资源应译为'stock', 'biomass', or 'resource stock'；'Xinhua Net'应为'Xinhua News Agency'（官方英文名），且'increased by'未体现统计口径（如'compared to last year'），缺乏必要语境锚定\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816052,
+   "id": "chatcmpl-703b61a6-b70a-94a0-8016-94c66c87f2c2",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 443,
+    "prompt_tokens": 721,
+    "total_tokens": 1164
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'裸鲤'被直译为'naked carp'（字面荒谬），正确学名应为'Qinghai lake naked carp'或标准译名'Gymnocypris przewalskii'，且'0.71万吨'误译为'0.71 million tons'（应为'7,100 tons'，因'万吨'=10,000 tons）；'资源蕴藏量'译为'reserves of ... resources'语义冗余且不专业，应为'stock biomass'或'population biomass'\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'裸鲤'和'万吨'处理错误；语法结构虽通顺但掩盖了事实性错误；未分阶段核查单位换算与物种命名，导致准确性崩塌；标题式简洁结构被保留但内容失真\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Qinghai Lake'和'Xinhua Net'符合目标文化地名与媒体名称规范，但'naked carp'未做文化调适——该鱼是青海湖特有濒危物种，英文报道中惯例使用'Qinghai Lake naked carp'（带引号或首字母大写）并首次出现时加注学名，此处完全缺失文化解释与专业惯例\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配渔业资源管理专业语境：'reserves'在生态学中指矿产/能源储量，鱼类资源应译为'stock', 'biomass', or 'resource stock'；'Xinhua Net'应为'Xinhua News Agency'（官方英文名），且'increased by'未体现统计口径（如'compared to last year'），缺乏必要语境锚定\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'裸鲤'被直译为'naked carp'（字面荒谬），正确学名应为'Qinghai lake naked carp'或标准译名'Gymnocypris przewalskii'，且'0.71万吨'误译为'0.71 million tons'（应为'7,100 tons'，因'万吨'=10,000 tons）；'资源蕴藏量'译为'reserves of ... resources'语义冗余且不专业，应为'stock biomass'或'population biomass'\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'裸鲤'和'万吨'处理错误；语法结构虽通顺但掩盖了事实性错误；未分阶段核查单位换算与物种命名，导致准确性崩塌；标题式简洁结构被保留但内容失真\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'Qinghai Lake'和'Xinhua Net'符合目标文化地名与媒体名称规范，但'naked carp'未做文化调适——该鱼是青海湖特有濒危物种，英文报道中惯例使用'Qinghai Lake naked carp'（带引号或首字母大写）并首次出现时加注学名，此处完全缺失文化解释与专业惯例\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配渔业资源管理专业语境：'reserves'在生态学中指矿产/能源储量，鱼类资源应译为'stock', 'biomass', or 'resource stock'；'Xinhua Net'应为'Xinhua News Agency'（官方英文名），且'increased by'未体现统计口径（如'compared to last year'），缺乏必要语境锚定\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014628,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

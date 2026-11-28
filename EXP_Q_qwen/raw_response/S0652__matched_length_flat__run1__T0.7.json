@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0652",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a6f3d00674fb4ceeb2ecd333a798237d2bed5858cd07e1ef35148f18483cdbdf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0b7c8be0bd37258ed9d3f5595866bc9cab013f47f8149a52f02cb126d2766f88",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:21:48.272+00:00",
+  "response_received_utc": "2026-11-27T22:21:57.581+00:00",
+  "first_request_sent_utc": "2026-11-27T22:21:48.272+00:00",
+  "latency_seconds": 9.309,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:21:48.272+00:00",
+    "received_utc": "2026-11-27T22:21:57.581+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.309,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的请求语气和动作顺序（先读、后执行），但'performing them'译为'演奏'属于过度具体化，原文中'them'指代前文未出现的复数名词（可能为乐谱、指令、任务等），'performing'在无上下文时更宜译为'执行'或'完成'，存在指代消解不充分问题。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实遵循源文的祈使结构与语序逻辑，'Please, do me the favor to...'被自然转化为中文礼貌请求句式'拜托，请帮我...'，动词时态与动作先后关系（first... then...）清晰对应，指令性语用功能完整保留。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文请求表达均采用得体、谦和的社交策略，'Please, do me the favor'与'拜托，请帮我'在各自文化语境中具有等效礼貌层级和人际距离适配度，无文化不适配或冗余增译。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文将'performing them'默认理解为'演奏'，暴露出对缺失上下文的强行补全——若前文未明确'them'指乐谱或音乐作品，则该译法属无依据的文化联想，削弱了语境中立性与指代开放性。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818109,
+   "id": "chatcmpl-d677197b-f098-9eaf-8ec1-361c4e426579",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 675,
+    "total_tokens": 1037
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的请求语气和动作顺序（先读、后执行），但'performing them'译为'演奏'属于过度具体化，原文中'them'指代前文未出现的复数名词（可能为乐谱、指令、任务等），'performing'在无上下文时更宜译为'执行'或'完成'，存在指代消解不充分问题。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实遵循源文的祈使结构与语序逻辑，'Please, do me the favor to...'被自然转化为中文礼貌请求句式'拜托，请帮我...'，动词时态与动作先后关系（first... then...）清晰对应，指令性语用功能完整保留。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文请求表达均采用得体、谦和的社交策略，'Please, do me the favor'与'拜托，请帮我'在各自文化语境中具有等效礼貌层级和人际距离适配度，无文化不适配或冗余增译。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文将'performing them'默认理解为'演奏'，暴露出对缺失上下文的强行补全——若前文未明确'them'指乐谱或音乐作品，则该译法属无依据的文化联想，削弱了语境中立性与指代开放性。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文的请求语气和动作顺序（先读、后执行），但'performing them'译为'演奏'属于过度具体化，原文中'them'指代前文未出现的复数名词（可能为乐谱、指令、任务等），'performing'在无上下文时更宜译为'执行'或'完成'，存在指代消解不充分问题。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文忠实遵循源文的祈使结构与语序逻辑，'Please, do me the favor to...'被自然转化为中文礼貌请求句式'拜托，请帮我...'，动词时态与动作先后关系（first... then...）清晰对应，指令性语用功能完整保留。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文请求表达均采用得体、谦和的社交策略，'Please, do me the favor'与'拜托，请帮我'在各自文化语境中具有等效礼貌层级和人际距离适配度，无文化不适配或冗余增译。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文将'performing them'默认理解为'演奏'，暴露出对缺失上下文的强行补全——若前文未明确'them'指乐谱或音乐作品，则该译法属无依据的文化联想，削弱了语境中立性与指代开放性。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001264,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

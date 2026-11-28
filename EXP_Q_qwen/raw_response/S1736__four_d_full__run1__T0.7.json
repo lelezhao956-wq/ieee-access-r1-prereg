@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1736",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8e9f31b8cac086258792d323f8ac8f9bdddfa9b6263dea71f17c654833fb865d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "94f5d2a55d0b6dffb74a695094107f959dba4f98dc504dc88e33d7de64de606e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:05.389+00:00",
+  "response_received_utc": "2026-11-27T22:20:14.568+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:05.389+00:00",
+  "latency_seconds": 9.179,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:05.389+00:00",
+    "received_utc": "2026-11-27T22:20:14.568+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.179,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了‘价值千万’的核心语义焦点（即事故涉及约1000万元人民币的财产/赔偿损失），'tens of millions'未指明货币单位、未体现中文中‘千万’特指10^7量级的精确性，且模糊了‘牵扯到’所含的责任关联与严重性；‘involving’弱化了源文隐含的法律/经济后果张力。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘价值千万’被泛化为‘tens of millions’，未标注货币（CNY）或上下文锚定；语法正确但准确性不足，结构简短却牺牲关键限定信息，整体一致性尚可但语义密度严重下降。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英文媒体常用‘millions’表高额事故损失，属合理文化适配，但未按英语新闻惯例补充‘in damages’或‘in losses’以明确性质，也未处理中文‘牵扯到’隐含的多方责任文化预设，跨文化显化不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为突发新闻标题，译文符合英语简洁风格，但未适配专业法律/保险语境所需的精确金额表达（如‘RMB 10 million’），也未提供足够语境线索提示读者该数值属赔偿额、车损额还是总经济损失。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818006,
+   "id": "chatcmpl-577f5000-b4b2-9244-b1c7-5c557cebd220",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 357,
+    "prompt_tokens": 693,
+    "total_tokens": 1050
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了‘价值千万’的核心语义焦点（即事故涉及约1000万元人民币的财产/赔偿损失），'tens of millions'未指明货币单位、未体现中文中‘千万’特指10^7量级的精确性，且模糊了‘牵扯到’所含的责任关联与严重性；‘involving’弱化了源文隐含的法律/经济后果张力。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘价值千万’被泛化为‘tens of millions’，未标注货币（CNY）或上下文锚定；语法正确但准确性不足，结构简短却牺牲关键限定信息，整体一致性尚可但语义密度严重下降。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英文媒体常用‘millions’表高额事故损失，属合理文化适配，但未按英语新闻惯例补充‘in damages’或‘in losses’以明确性质，也未处理中文‘牵扯到’隐含的多方责任文化预设，跨文化显化不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为突发新闻标题，译文符合英语简洁风格，但未适配专业法律/保险语境所需的精确金额表达（如‘RMB 10 million’），也未提供足够语境线索提示读者该数值属赔偿额、车损额还是总经济损失。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文遗漏了‘价值千万’的核心语义焦点（即事故涉及约1000万元人民币的财产/赔偿损失），'tens of millions'未指明货币单位、未体现中文中‘千万’特指10^7量级的精确性，且模糊了‘牵扯到’所含的责任关联与严重性；‘involving’弱化了源文隐含的法律/经济后果张力。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语‘价值千万’被泛化为‘tens of millions’，未标注货币（CNY）或上下文锚定；语法正确但准确性不足，结构简短却牺牲关键限定信息，整体一致性尚可但语义密度严重下降。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"英文媒体常用‘millions’表高额事故损失，属合理文化适配，但未按英语新闻惯例补充‘in damages’或‘in losses’以明确性质，也未处理中文‘牵扯到’隐含的多方责任文化预设，跨文化显化不足。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为突发新闻标题，译文符合英语简洁风格，但未适配专业法律/保险语境所需的精确金额表达（如‘RMB 10 million’），也未提供足够语境线索提示读者该数值属赔偿额、车损额还是总经济损失。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012684,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

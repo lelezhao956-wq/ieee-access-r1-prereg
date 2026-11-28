@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0220",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "12bf0fe2f399eea52d77d5b9ae45323b99e71e5d22c9b505e41090a61c091217"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bb2eebb53f1b45c97114d49dd5c2a725fb6fc55c865421742a3c8676afb936a7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:14:01.268+00:00",
+  "response_received_utc": "2026-11-27T22:14:11.676+00:00",
+  "first_request_sent_utc": "2026-11-27T22:14:01.268+00:00",
+  "latency_seconds": 10.409,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:14:01.268+00:00",
+    "received_utc": "2026-11-27T22:14:11.676+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.409,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'positive results'直译为'积极成绩'，严重误译（应为'核酸检测阳性结果'）；'struggling with the virus'被泛化为'与病毒作斗争'，弱化了具体疫情背景；未明确'virus'指代新冠，且'already been struggling'的完成进行时态和语义强度未体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'positive results'处理错误；语法上'取得积极成绩'违反中文搭配习惯，造成严重歧义；段落结构虽保留因果顺序，但核心信息失真导致逻辑锚点失效；分阶段评估显示语法错误（中式英语式表达）、准确性崩塌（医学/体育报道专业语义全失）、一致性归零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'与病毒作斗争'是中文常见政治修辞，但在此体育新闻语境中过度拔高且偏离事实（实际是防疫管控措施），未适配目标文化对足球报道的客观、中立语用期待；未按中国媒体惯例补充'新冠病毒'或'防疫政策'等必要文化锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏体育新闻及公共卫生领域的专业语境适配：'postponed'未体现英超官方防疫规程背景，'eight players and five members of staff'未按中文体育报道惯例译为'8名球员及5名工作人员'（量词'名'缺失），整体不符合国内主流体育媒体（如懂球帝、直播吧）的术语规范与读者认知预期。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817642,
+   "id": "chatcmpl-3668ee0c-f05f-9fe9-8271-835f9ec125ae",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 393,
+    "prompt_tokens": 745,
+    "total_tokens": 1138
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'positive results'直译为'积极成绩'，严重误译（应为'核酸检测阳性结果'）；'struggling with the virus'被泛化为'与病毒作斗争'，弱化了具体疫情背景；未明确'virus'指代新冠，且'already been struggling'的完成进行时态和语义强度未体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'positive results'处理错误；语法上'取得积极成绩'违反中文搭配习惯，造成严重歧义；段落结构虽保留因果顺序，但核心信息失真导致逻辑锚点失效；分阶段评估显示语法错误（中式英语式表达）、准确性崩塌（医学/体育报道专业语义全失）、一致性归零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'与病毒作斗争'是中文常见政治修辞，但在此体育新闻语境中过度拔高且偏离事实（实际是防疫管控措施），未适配目标文化对足球报道的客观、中立语用期待；未按中国媒体惯例补充'新冠病毒'或'防疫政策'等必要文化锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏体育新闻及公共卫生领域的专业语境适配：'postponed'未体现英超官方防疫规程背景，'eight players and five members of staff'未按中文体育报道惯例译为'8名球员及5名工作人员'（量词'名'缺失），整体不符合国内主流体育媒体（如懂球帝、直播吧）的术语规范与读者认知预期。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'positive results'直译为'积极成绩'，严重误译（应为'核酸检测阳性结果'）；'struggling with the virus'被泛化为'与病毒作斗争'，弱化了具体疫情背景；未明确'virus'指代新冠，且'already been struggling'的完成进行时态和语义强度未体现。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语如'positive results'处理错误；语法上'取得积极成绩'违反中文搭配习惯，造成严重歧义；段落结构虽保留因果顺序，但核心信息失真导致逻辑锚点失效；分阶段评估显示语法错误（中式英语式表达）、准确性崩塌（医学/体育报道专业语义全失）、一致性归零。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'与病毒作斗争'是中文常见政治修辞，但在此体育新闻语境中过度拔高且偏离事实（实际是防疫管控措施），未适配目标文化对足球报道的客观、中立语用期待；未按中国媒体惯例补充'新冠病毒'或'防疫政策'等必要文化锚点。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重缺乏体育新闻及公共卫生领域的专业语境适配：'postponed'未体现英超官方防疫规程背景，'eight players and five members of staff'未按中文体育报道惯例译为'8名球员及5名工作人员'（量词'名'缺失），整体不符合国内主流体育媒体（如懂球帝、直播吧）的术语规范与读者认知预期。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001382,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

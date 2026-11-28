@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1293",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a7233e6ff7a77c32e574f26d4fa04d4e628f778b13fb95fa30cd528f49d7a377"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "21e90bb33db90421d3a664c40b0e7a8536d2bfffa2fd7f36cdcbc683fb6ea8b6",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:52.224+00:00",
+  "response_received_utc": "2026-11-27T21:47:02.205+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:52.224+00:00",
+  "latency_seconds": 9.981,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:52.224+00:00",
+    "received_utc": "2026-11-27T21:47:02.205+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.981,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'returned to South Africa' 错将 '曾前往南非后返回（毛里求斯）' 译为 '返回南非'，导致地理逻辑颠倒；'nucleic acid test' 应译为 'PCR test' 或 'RT-PCR test' 更符合英语医学惯例；'Mao's health minister' 错误归因国名，'毛'指毛里求斯（Mauritius），非中国（Mao 是人名 Kales Jagutpar 的误拼，实为 Kailesh Jagutpal）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全错：'毛'被误作国家代称而非音译姓氏，'核酸检测'直译失当，'接触后感染'的时间因果链被弱化；语法上分号连接两个独立事件但第二句主谓宾混乱，导致逻辑断裂\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未做文化适配：将毛里求斯卫生部长姓名音译错误（Jagutpal → Jagutpar），且未按英语新闻惯例使用全名+职务（如 'Health Minister Kailesh Jagutpal of Mauritius'）；'核酸检测'未本地化为国际通用的 'PCR test'，暴露对目标文化专业语境认知缺失\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符公共卫生报道语境：地名、人名、检测术语、时间逻辑均违背WHO及国际媒体标准表述；未体现疫情通报所需的精确性、权威性和跨文化可理解性\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816013,
+   "id": "chatcmpl-98e6b427-2723-98e1-885d-65c24d418003",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 814,
+    "total_tokens": 1202
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'returned to South Africa' 错将 '曾前往南非后返回（毛里求斯）' 译为 '返回南非'，导致地理逻辑颠倒；'nucleic acid test' 应译为 'PCR test' 或 'RT-PCR test' 更符合英语医学惯例；'Mao's health minister' 错误归因国名，'毛'指毛里求斯（Mauritius），非中国（Mao 是人名 Kales Jagutpar 的误拼，实为 Kailesh Jagutpal）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全错：'毛'被误作国家代称而非音译姓氏，'核酸检测'直译失当，'接触后感染'的时间因果链被弱化；语法上分号连接两个独立事件但第二句主谓宾混乱，导致逻辑断裂\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未做文化适配：将毛里求斯卫生部长姓名音译错误（Jagutpal → Jagutpar），且未按英语新闻惯例使用全名+职务（如 'Health Minister Kailesh Jagutpal of Mauritius'）；'核酸检测'未本地化为国际通用的 'PCR test'，暴露对目标文化专业语境认知缺失\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符公共卫生报道语境：地名、人名、检测术语、时间逻辑均违背WHO及国际媒体标准表述；未体现疫情通报所需的精确性、权威性和跨文化可理解性\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'returned to South Africa' 错将 '曾前往南非后返回（毛里求斯）' 译为 '返回南非'，导致地理逻辑颠倒；'nucleic acid test' 应译为 'PCR test' 或 'RT-PCR test' 更符合英语医学惯例；'Mao's health minister' 错误归因国名，'毛'指毛里求斯（Mauritius），非中国（Mao 是人名 Kales Jagutpar 的误拼，实为 Kailesh Jagutpal）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语全错：'毛'被误作国家代称而非音译姓氏，'核酸检测'直译失当，'接触后感染'的时间因果链被弱化；语法上分号连接两个独立事件但第二句主谓宾混乱，导致逻辑断裂\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未做文化适配：将毛里求斯卫生部长姓名音译错误（Jagutpal → Jagutpar），且未按英语新闻惯例使用全名+职务（如 'Health Minister Kailesh Jagutpal of Mauritius'）；'核酸检测'未本地化为国际通用的 'PCR test'，暴露对目标文化专业语境认知缺失\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重不符公共卫生报道语境：地名、人名、检测术语、时间逻辑均违背WHO及国际媒体标准表述；未体现疫情通报所需的精确性、权威性和跨文化可理解性\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014272,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

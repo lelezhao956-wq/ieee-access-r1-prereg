@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1158",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "79fd6973ee5954bafd816095fda099d728276d25464f9ebf1d79131bcec97c51"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "15322ceb1ddccb99485350c69a2f04b2ecc50631908faed192754d760a4d117b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:36:53.281+00:00",
+  "response_received_utc": "2026-11-27T21:37:04.025+00:00",
+  "first_request_sent_utc": "2026-11-27T21:36:53.281+00:00",
+  "latency_seconds": 10.744,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:36:53.281+00:00",
+    "received_utc": "2026-11-27T21:37:04.025+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.744,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘木本花鸟谱’直译为‘Woody Flower and Bird Recipes’，严重失实：‘谱’在此指图谱、画谱（illustrated manual/album），非‘食谱（recipes）’；‘木本’是植物学术语（woody plants），但在此书名中实指传统中国画中以木本植物（如梅、竹、松）为主题的花鸟画类别，不宜直译为‘woody’；整体语义完全偏离原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构基本对应源文三段式构成（主标题+副标题），但‘【正版书籍闪电发货】’作为电商营销话术被机械直译为‘【Genuine Books Lightning Delivery】’，虽保留了功能层级，却未适配英语电商惯用表达（如‘Authentic Edition · Fast Shipping’），路由逻辑存在局部僵化。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全丢失中国文化语境：‘花鸟谱’是中国传统绘画经典体裁（如《芥子园画传》花鸟部分），承载特定艺术史内涵；‘木本’暗含文人画‘岁寒三友’等象征体系，而‘Woody Flower’在英语中无文化对应，甚至引发植物学误解，文化空洞且产生负迁移。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未锚定图书类电商语境——中文‘【正版书籍闪电发货】’是面向国内消费者的信任提示与物流承诺，英文应转化为符合目标市场认知的合规表述（如‘Official Edition · Expedited Shipping’），当前译文用词生硬、领域不适配，语境脱节明显。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815414,
+   "id": "chatcmpl-17cdcd39-73c7-9ed9-9fb8-ffee52156443",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 424,
+    "prompt_tokens": 674,
+    "total_tokens": 1098
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘木本花鸟谱’直译为‘Woody Flower and Bird Recipes’，严重失实：‘谱’在此指图谱、画谱（illustrated manual/album），非‘食谱（recipes）’；‘木本’是植物学术语（woody plants），但在此书名中实指传统中国画中以木本植物（如梅、竹、松）为主题的花鸟画类别，不宜直译为‘woody’；整体语义完全偏离原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构基本对应源文三段式构成（主标题+副标题），但‘【正版书籍闪电发货】’作为电商营销话术被机械直译为‘【Genuine Books Lightning Delivery】’，虽保留了功能层级，却未适配英语电商惯用表达（如‘Authentic Edition · Fast Shipping’），路由逻辑存在局部僵化。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全丢失中国文化语境：‘花鸟谱’是中国传统绘画经典体裁（如《芥子园画传》花鸟部分），承载特定艺术史内涵；‘木本’暗含文人画‘岁寒三友’等象征体系，而‘Woody Flower’在英语中无文化对应，甚至引发植物学误解，文化空洞且产生负迁移。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未锚定图书类电商语境——中文‘【正版书籍闪电发货】’是面向国内消费者的信任提示与物流承诺，英文应转化为符合目标市场认知的合规表述（如‘Official Edition · Expedited Shipping’），当前译文用词生硬、领域不适配，语境脱节明显。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘木本花鸟谱’直译为‘Woody Flower and Bird Recipes’，严重失实：‘谱’在此指图谱、画谱（illustrated manual/album），非‘食谱（recipes）’；‘木本’是植物学术语（woody plants），但在此书名中实指传统中国画中以木本植物（如梅、竹、松）为主题的花鸟画类别，不宜直译为‘woody’；整体语义完全偏离原意。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构基本对应源文三段式构成（主标题+副标题），但‘【正版书籍闪电发货】’作为电商营销话术被机械直译为‘【Genuine Books Lightning Delivery】’，虽保留了功能层级，却未适配英语电商惯用表达（如‘Authentic Edition · Fast Shipping’），路由逻辑存在局部僵化。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全丢失中国文化语境：‘花鸟谱’是中国传统绘画经典体裁（如《芥子园画传》花鸟部分），承载特定艺术史内涵；‘木本’暗含文人画‘岁寒三友’等象征体系，而‘Woody Flower’在英语中无文化对应，甚至引发植物学误解，文化空洞且产生负迁移。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未锚定图书类电商语境——中文‘【正版书籍闪电发货】’是面向国内消费者的信任提示与物流承诺，英文应转化为符合目标市场认知的合规表述（如‘Official Edition · Expedited Shipping’），当前译文用词生硬、领域不适配，语境脱节明显。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013872,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

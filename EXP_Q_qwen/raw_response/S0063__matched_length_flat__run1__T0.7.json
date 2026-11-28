@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0063",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "292e04a669333f1bdda4b9b60af5992e53a776eb279224bb835ff9afec156126"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6208f18cfd55e0d364fb032d8d67396da7ab35b98c65131f4162a528d96c0feb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:26.071+00:00",
+  "response_received_utc": "2026-11-27T21:46:35.821+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:26.071+00:00",
+  "latency_seconds": 9.75,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:26.071+00:00",
+    "received_utc": "2026-11-27T21:46:35.821+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.75,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但关键术语严重失准：'place the items on hold'误译为‘放置物品’（应为‘暂留/预留/冻结库存’），‘on hold for three months’被直译为‘放置三个月’，完全丢失‘暂留有效期’的语义；此外‘we would then we can’语法错误未在译文中体现或处理，影响逻辑连贯性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构和对话意图（否定→解释流程→说明时限），句序与功能模块对应良好，仅‘you would need to place the order’译为‘你需要下订单’略显生硬但未扭曲指令性，属可接受范围内的表达调整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文商务服务语境中‘on hold’对应‘暂留’是行业通用译法，虽译文未采用最优词，但‘放置’在中文客服语境中仍属可理解的模糊对应，无文化禁忌、身份错位或价值观冲突，未引入源文不存在的隐含文化预设。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定‘预约日期’与‘订单处理流程’之间的服务逻辑关系，‘不能输入预约日期’未说明原因（系统限制？政策规定？），‘放置物品’缺乏上下文支撑，导致读者难以判断这是库存管理动作还是物流动作，削弱了操作指导性。\"},\n  \"overall_score\": 3.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815987,
+   "id": "chatcmpl-742f46f9-2b6f-9bde-a52e-32256686930e",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 377,
+    "prompt_tokens": 719,
+    "total_tokens": 1096
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但关键术语严重失准：'place the items on hold'误译为‘放置物品’（应为‘暂留/预留/冻结库存’），‘on hold for three months’被直译为‘放置三个月’，完全丢失‘暂留有效期’的语义；此外‘we would then we can’语法错误未在译文中体现或处理，影响逻辑连贯性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构和对话意图（否定→解释流程→说明时限），句序与功能模块对应良好，仅‘you would need to place the order’译为‘你需要下订单’略显生硬但未扭曲指令性，属可接受范围内的表达调整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文商务服务语境中‘on hold’对应‘暂留’是行业通用译法，虽译文未采用最优词，但‘放置’在中文客服语境中仍属可理解的模糊对应，无文化禁忌、身份错位或价值观冲突，未引入源文不存在的隐含文化预设。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定‘预约日期’与‘订单处理流程’之间的服务逻辑关系，‘不能输入预约日期’未说明原因（系统限制？政策规定？），‘放置物品’缺乏上下文支撑，导致读者难以判断这是库存管理动作还是物流动作，削弱了操作指导性。\"},\n  \"overall_score\": 3.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思，但关键术语严重失准：'place the items on hold'误译为‘放置物品’（应为‘暂留/预留/冻结库存’），‘on hold for three months’被直译为‘放置三个月’，完全丢失‘暂留有效期’的语义；此外‘we would then we can’语法错误未在译文中体现或处理，影响逻辑连贯性。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"译文整体遵循源文信息结构和对话意图（否定→解释流程→说明时限），句序与功能模块对应良好，仅‘you would need to place the order’译为‘你需要下订单’略显生硬但未扭曲指令性，属可接受范围内的表达调整。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"中英文商务服务语境中‘on hold’对应‘暂留’是行业通用译法，虽译文未采用最优词，但‘放置’在中文客服语境中仍属可理解的模糊对应，无文化禁忌、身份错位或价值观冲突，未引入源文不存在的隐含文化预设。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文未能锚定‘预约日期’与‘订单处理流程’之间的服务逻辑关系，‘不能输入预约日期’未说明原因（系统限制？政策规定？），‘放置物品’缺乏上下文支撑，导致读者难以判断这是库存管理动作还是物流动作，削弱了操作指导性。\"},\n  \"overall_score\": 3.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013292,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

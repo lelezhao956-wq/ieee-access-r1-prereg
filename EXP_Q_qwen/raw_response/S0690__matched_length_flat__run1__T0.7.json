@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0690",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "e113e69b67644e5513aa6a4bc3557dbecd5de0228c837a3c0ecbf84693a16a78"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e6007526696bf73d4e8d006203feeb6d54c51e5602382509e5fbf17dd170963c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:17:59.318+00:00",
+  "response_received_utc": "2026-11-27T22:18:08.579+00:00",
+  "first_request_sent_utc": "2026-11-27T22:17:59.318+00:00",
+  "latency_seconds": 9.261,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:17:59.318+00:00",
+    "received_utc": "2026-11-27T22:18:08.579+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.261,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'Security' 被误译为‘保证金’（应为‘安保人员’或‘保安处’），且‘leave the order on the Security’属典型搭配错误，正确理解应为‘试图把订单交给安保人员但被拒绝’；‘he did not accept it’主语指代模糊，译文未澄清‘他’是谁（应是安保人员），导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文中的关键动作主体与逻辑关系：‘the rider’‘the Security’‘he’三者指代关系混乱，未按中文表达习惯进行合理显化或重构，导致指令性语义（尝试交付→遭拒）传递失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Security’在物流/外卖场景中通常指现场安保人员或前台安保岗，中文对应‘保安’或‘安保人员’更自然；‘保证金’属金融术语，文化语境错配，但尚属可识别的误译，未引发完全不可解的文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实业务语境——外卖骑手交接订单时常见于物业门禁、公司前台或安保岗，而非抽象‘保证金’；未锚定到该典型场景，导致整个事件逻辑失据，无法支撑后续操作理解。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817880,
+   "id": "chatcmpl-f8587ce0-00a1-95d0-a138-98edbb799d03",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 679,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'Security' 被误译为‘保证金’（应为‘安保人员’或‘保安处’），且‘leave the order on the Security’属典型搭配错误，正确理解应为‘试图把订单交给安保人员但被拒绝’；‘he did not accept it’主语指代模糊，译文未澄清‘他’是谁（应是安保人员），导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文中的关键动作主体与逻辑关系：‘the rider’‘the Security’‘he’三者指代关系混乱，未按中文表达习惯进行合理显化或重构，导致指令性语义（尝试交付→遭拒）传递失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Security’在物流/外卖场景中通常指现场安保人员或前台安保岗，中文对应‘保安’或‘安保人员’更自然；‘保证金’属金融术语，文化语境错配，但尚属可识别的误译，未引发完全不可解的文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实业务语境——外卖骑手交接订单时常见于物业门禁、公司前台或安保岗，而非抽象‘保证金’；未锚定到该典型场景，导致整个事件逻辑失据，无法支撑后续操作理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'Security' 被误译为‘保证金’（应为‘安保人员’或‘保安处’），且‘leave the order on the Security’属典型搭配错误，正确理解应为‘试图把订单交给安保人员但被拒绝’；‘he did not accept it’主语指代模糊，译文未澄清‘他’是谁（应是安保人员），导致语义断裂。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并映射源文中的关键动作主体与逻辑关系：‘the rider’‘the Security’‘he’三者指代关系混乱，未按中文表达习惯进行合理显化或重构，导致指令性语义（尝试交付→遭拒）传递失败。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Security’在物流/外卖场景中通常指现场安保人员或前台安保岗，中文对应‘保安’或‘安保人员’更自然；‘保证金’属金融术语，文化语境错配，但尚属可识别的误译，未引发完全不可解的文化障碍。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离真实业务语境——外卖骑手交接订单时常见于物业门禁、公司前台或安保岗，而非抽象‘保证金’；未锚定到该典型场景，导致整个事件逻辑失据，无法支撑后续操作理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012612,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

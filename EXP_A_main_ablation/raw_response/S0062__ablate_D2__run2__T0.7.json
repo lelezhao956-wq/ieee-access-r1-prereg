@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0062",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2590e00b50f092483be2dc585a50f9028ac9310c5c7aad831fe274362acdc6e5"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ad2ed8fae5da30f3722c9eeadf4bf0ccdaf31edf8cf37ecead9707bdad6aab8e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:11:56.980+00:00",
+  "response_received_utc": "2026-11-27T22:11:59.619+00:00",
+  "first_request_sent_utc": "2026-11-27T22:11:56.980+00:00",
+  "latency_seconds": 2.639,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:11:56.980+00:00",
+    "received_utc": "2026-11-27T22:11:59.619+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.639,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "c5e35129-fc2b-4038-9c0b-0e63a9feea53",
+   "object": "chat.completion",
+   "created": 1795817517,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译：'dressed up with tinsel'译成'打扮得花枝招展'丢失了'tinsel'装饰的细节；'mixing households'（不同家庭混合）误译为'混日子'；'not socially distanced'译为'在社交上并没有疏远'不够准确，应指未保持社交距离；'two aides'仅译为'两个助手'，未体现'were dressed up'的被动和装饰细节。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体语义方向基本正确，但关键信息如'tinsel'和'mixing households'处理不当，导致部分语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'mixing households'是英国疫情语境下的特定表达，指不同家庭的人聚集，译文'混日子'完全偏离原意，未考虑文化背景；'socially distanced'译为'在社交上并没有疏远'也未准确传达'保持社交距离'的防疫含义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未充分体现疫情社交距离的语境，'混日子'与原文'混合家庭'的语境不符，缺乏对英国防疫背景的适配。\"},\n  \"overall_score\": 2.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 597,
+    "completion_tokens": 313,
+    "total_tokens": 910,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 469
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译：'dressed up with tinsel'译成'打扮得花枝招展'丢失了'tinsel'装饰的细节；'mixing households'（不同家庭混合）误译为'混日子'；'not socially distanced'译为'在社交上并没有疏远'不够准确，应指未保持社交距离；'two aides'仅译为'两个助手'，未体现'were dressed up'的被动和装饰细节。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体语义方向基本正确，但关键信息如'tinsel'和'mixing households'处理不当，导致部分语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'mixing households'是英国疫情语境下的特定表达，指不同家庭的人聚集，译文'混日子'完全偏离原意，未考虑文化背景；'socially distanced'译为'在社交上并没有疏远'也未准确传达'保持社交距离'的防疫含义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未充分体现疫情社交距离的语境，'混日子'与原文'混合家庭'的语境不符，缺乏对英国防疫背景的适配。\"},\n  \"overall_score\": 2.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在多处语义遗漏和误译：'dressed up with tinsel'译成'打扮得花枝招展'丢失了'tinsel'装饰的细节；'mixing households'（不同家庭混合）误译为'混日子'；'not socially distanced'译为'在社交上并没有疏远'不够准确，应指未保持社交距离；'two aides'仅译为'两个助手'，未体现'were dressed up'的被动和装饰细节。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"整体语义方向基本正确，但关键信息如'tinsel'和'mixing households'处理不当，导致部分语义偏差。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'mixing households'是英国疫情语境下的特定表达，指不同家庭的人聚集，译文'混日子'完全偏离原意，未考虑文化背景；'socially distanced'译为'在社交上并没有疏远'也未准确传达'保持社交距离'的防疫含义。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未充分体现疫情社交距离的语境，'混日子'与原文'混合家庭'的语境不符，缺乏对英国防疫背景的适配。\"},\n  \"overall_score\": 2.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00172356,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1220",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9c1261d04b0bc99990f015c97b71bc61e6101cdd3d4b560c3fcc8e0b540da1d4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "bad442b37c79bbab4d173d8fac5c715f232d92176f12ff5f26cef5c80f61d94d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:36.500+00:00",
+  "response_received_utc": "2026-11-27T22:30:48.324+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:36.500+00:00",
+  "latency_seconds": 11.824,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:36.500+00:00",
+    "received_utc": "2026-11-27T22:30:48.324+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.824,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘抛开……仅从……’的逻辑关系被错误拆解为并列状语，导致因果/条件关系消失），'black public relations' 是生硬直译且无对应英语概念，'nowhere to hide' 虽达意但脱离原文‘无处遁形’的修辞力度与贬义语境；‘仅从客观数据’误译为‘only from objective data’，语法错误且语义扭曲（应为‘solely on the basis of’或‘using only’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘黑公关’译为‘black public relations’属未加解释的字面误译，未识别其作为中国网络治理语境下的专有贬义术语；句式结构破坏源文严谨递进逻辑（科学性→排除主观→依赖客观数据→结论），第二句语法残缺（‘Aside from…, only from…’无主谓一致，逻辑主语缺失），整体信息流断裂\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘黑公关’是中文互联网监管语境下特指恶意操纵舆论、编造负面信息的非法公关行为，英语无直接对应词，需意译+必要解释（如‘malicious PR campaigns’或‘covert smear campaigns’），直译‘black public relations’在英语中毫无文化映射，易被误解为‘黑色公关部门’或产生种族歧义，完全忽视目标文化对术语合法性和语用敏感性的要求\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配公共传播/网络治理专业语境，缺乏领域内惯用表述（如‘astroturfing’, ‘reputational sabotage’, ‘coordinated disinformation’），风格上既非学术严谨亦非媒体通俗，句式不符合英语政论或监管文本的正式表达规范，也未提供任何背景锚定以帮助国际读者理解该中国特色概念\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818637,
+   "id": "chatcmpl-4e6bf574-409f-957a-ae38-09c637c988db",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 475,
+    "prompt_tokens": 732,
+    "total_tokens": 1207
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘抛开……仅从……’的逻辑关系被错误拆解为并列状语，导致因果/条件关系消失），'black public relations' 是生硬直译且无对应英语概念，'nowhere to hide' 虽达意但脱离原文‘无处遁形’的修辞力度与贬义语境；‘仅从客观数据’误译为‘only from objective data’，语法错误且语义扭曲（应为‘solely on the basis of’或‘using only’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘黑公关’译为‘black public relations’属未加解释的字面误译，未识别其作为中国网络治理语境下的专有贬义术语；句式结构破坏源文严谨递进逻辑（科学性→排除主观→依赖客观数据→结论），第二句语法残缺（‘Aside from…, only from…’无主谓一致，逻辑主语缺失），整体信息流断裂\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘黑公关’是中文互联网监管语境下特指恶意操纵舆论、编造负面信息的非法公关行为，英语无直接对应词，需意译+必要解释（如‘malicious PR campaigns’或‘covert smear campaigns’），直译‘black public relations’在英语中毫无文化映射，易被误解为‘黑色公关部门’或产生种族歧义，完全忽视目标文化对术语合法性和语用敏感性的要求\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配公共传播/网络治理专业语境，缺乏领域内惯用表述（如‘astroturfing’, ‘reputational sabotage’, ‘coordinated disinformation’），风格上既非学术严谨亦非媒体通俗，句式不符合英语政论或监管文本的正式表达规范，也未提供任何背景锚定以帮助国际读者理解该中国特色概念\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘抛开……仅从……’的逻辑关系被错误拆解为并列状语，导致因果/条件关系消失），'black public relations' 是生硬直译且无对应英语概念，'nowhere to hide' 虽达意但脱离原文‘无处遁形’的修辞力度与贬义语境；‘仅从客观数据’误译为‘only from objective data’，语法错误且语义扭曲（应为‘solely on the basis of’或‘using only’）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘黑公关’译为‘black public relations’属未加解释的字面误译，未识别其作为中国网络治理语境下的专有贬义术语；句式结构破坏源文严谨递进逻辑（科学性→排除主观→依赖客观数据→结论），第二句语法残缺（‘Aside from…, only from…’无主谓一致，逻辑主语缺失），整体信息流断裂\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘黑公关’是中文互联网监管语境下特指恶意操纵舆论、编造负面信息的非法公关行为，英语无直接对应词，需意译+必要解释（如‘malicious PR campaigns’或‘covert smear campaigns’），直译‘black public relations’在英语中毫无文化映射，易被误解为‘黑色公关部门’或产生种族歧义，完全忽视目标文化对术语合法性和语用敏感性的要求\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配公共传播/网络治理专业语境，缺乏领域内惯用表述（如‘astroturfing’, ‘reputational sabotage’, ‘coordinated disinformation’），风格上既非学术严谨亦非媒体通俗，句式不符合英语政论或监管文本的正式表达规范，也未提供任何背景锚定以帮助国际读者理解该中国特色概念\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015356,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

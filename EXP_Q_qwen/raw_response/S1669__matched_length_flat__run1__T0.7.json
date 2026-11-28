@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1669",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8519d3d7729cf0202147a3263367f4b67fd07397251dbed16dc60a6147a238b0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "8611be42ab522bf205dd0a8eb171c8d6b87a57912c420a88c45ae95d7f5acbc0",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:00:02.606+00:00",
+  "response_received_utc": "2026-11-27T22:00:12.712+00:00",
+  "first_request_sent_utc": "2026-11-27T22:00:02.606+00:00",
+  "latency_seconds": 10.106,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:00:02.606+00:00",
+    "received_utc": "2026-11-27T22:00:12.712+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.106,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的语义，但‘您的骑手很有问题’被弱化为‘your rider has a problem’，丢失了源文中隐含的严重性、责备语气和对服务方的不满强度，‘很有问题’在中文中常暗示失职或不可靠，而英文直译未体现该层含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的指令性语用功能：前半句‘Yes’对应‘可以’的让步确认，后半句‘please deal with it’完整承载了‘麻烦好好处理’的礼貌但坚定的诉求，句式结构与语力层级匹配良好。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘rider’在英语中易被理解为摩托车手/骑行者而非外卖/快递配送员（即中文‘骑手’在此语境下的行业专指义），缺乏本地化适配；且‘has a problem’在英语服务语境中显得模糊、非专业，母语者更倾向使用‘is unreliable’, ‘failed to deliver properly’, 或‘there’s an issue with your delivery rider’等具象表达。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在客户服务投诉语境中，保留了对话的交互性（yes + imperative）和责任指向（your rider），但未显化‘骑手’所属平台/订单背景，略失部分情境特异性，不过整体仍可被合理推断为外卖/即时配送场景。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816803,
+   "id": "chatcmpl-1c760b50-84c3-92a4-83e5-f2f5fd96a19f",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 383,
+    "prompt_tokens": 676,
+    "total_tokens": 1059
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的语义，但‘您的骑手很有问题’被弱化为‘your rider has a problem’，丢失了源文中隐含的严重性、责备语气和对服务方的不满强度，‘很有问题’在中文中常暗示失职或不可靠，而英文直译未体现该层含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的指令性语用功能：前半句‘Yes’对应‘可以’的让步确认，后半句‘please deal with it’完整承载了‘麻烦好好处理’的礼貌但坚定的诉求，句式结构与语力层级匹配良好。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘rider’在英语中易被理解为摩托车手/骑行者而非外卖/快递配送员（即中文‘骑手’在此语境下的行业专指义），缺乏本地化适配；且‘has a problem’在英语服务语境中显得模糊、非专业，母语者更倾向使用‘is unreliable’, ‘failed to deliver properly’, 或‘there’s an issue with your delivery rider’等具象表达。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在客户服务投诉语境中，保留了对话的交互性（yes + imperative）和责任指向（your rider），但未显化‘骑手’所属平台/订单背景，略失部分情境特异性，不过整体仍可被合理推断为外卖/即时配送场景。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的语义，但‘您的骑手很有问题’被弱化为‘your rider has a problem’，丢失了源文中隐含的严重性、责备语气和对服务方的不满强度，‘很有问题’在中文中常暗示失职或不可靠，而英文直译未体现该层含义。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文准确响应了源文的指令性语用功能：前半句‘Yes’对应‘可以’的让步确认，后半句‘please deal with it’完整承载了‘麻烦好好处理’的礼貌但坚定的诉求，句式结构与语力层级匹配良好。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘rider’在英语中易被理解为摩托车手/骑行者而非外卖/快递配送员（即中文‘骑手’在此语境下的行业专指义），缺乏本地化适配；且‘has a problem’在英语服务语境中显得模糊、非专业，母语者更倾向使用‘is unreliable’, ‘failed to deliver properly’, 或‘there’s an issue with your delivery rider’等具象表达。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文锚定在客户服务投诉语境中，保留了对话的交互性（yes + imperative）和责任指向（your rider），但未显化‘骑手’所属平台/订单背景，略失部分情境特异性，不过整体仍可被合理推断为外卖/即时配送场景。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013068,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

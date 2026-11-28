@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0473",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4cc872bc2779275f69f0ee9fcf8032b246b40216703509528707f63ba730ee73"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "56317a254df37062effa56b326c88d9f36c1a37c8c9d054680fdfcf8f39747c5",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:28.825+00:00",
+  "response_received_utc": "2026-11-27T21:48:38.261+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:28.825+00:00",
+  "latency_seconds": 9.436,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:28.825+00:00",
+    "received_utc": "2026-11-27T21:48:38.261+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.436,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义信息：'On the show'译为'在剧中'恰当，'Shuttlebays 2 and 3'对应'2号和3号穿梭舱'，'on decks 12 and 13'译为'位于12和13层'符合英语中deck指星舰甲板的行业惯例，语序与逻辑关系完整保留。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构与信息焦点，未增删、未倒置、未泛化——'always see'译为'总能看到'准确体现频度副词+动词结构，主谓宾及介词短语位置与功能完全对应，提示意图无偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"术语'穿梭舱'是《星际迷航》中文圈通用译法，'deck'译为'层'虽为意译但符合中文科技语境习惯；若严格按科幻粉丝文化偏好，'甲板'更贴近原词军事/航海隐喻，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文自然嵌入中文科幻语境：'剧中'明确限定虚构叙事框架，'2号和3号'序数表达符合中文技术编号习惯，'12和13层'清晰传递空间层级关系，无需额外语境即可理解其在星舰结构中的相对位置。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816109,
+   "id": "chatcmpl-2c8f1f31-8609-96ee-8437-e36bf21edf3c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 366,
+    "prompt_tokens": 696,
+    "total_tokens": 1062
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义信息：'On the show'译为'在剧中'恰当，'Shuttlebays 2 and 3'对应'2号和3号穿梭舱'，'on decks 12 and 13'译为'位于12和13层'符合英语中deck指星舰甲板的行业惯例，语序与逻辑关系完整保留。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构与信息焦点，未增删、未倒置、未泛化——'always see'译为'总能看到'准确体现频度副词+动词结构，主谓宾及介词短语位置与功能完全对应，提示意图无偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"术语'穿梭舱'是《星际迷航》中文圈通用译法，'deck'译为'层'虽为意译但符合中文科技语境习惯；若严格按科幻粉丝文化偏好，'甲板'更贴近原词军事/航海隐喻，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文自然嵌入中文科幻语境：'剧中'明确限定虚构叙事框架，'2号和3号'序数表达符合中文技术编号习惯，'12和13层'清晰传递空间层级关系，无需额外语境即可理解其在星舰结构中的相对位置。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 5, \"rationale\": \"译文准确传达了源文全部语义信息：'On the show'译为'在剧中'恰当，'Shuttlebays 2 and 3'对应'2号和3号穿梭舱'，'on decks 12 and 13'译为'位于12和13层'符合英语中deck指星舰甲板的行业惯例，语序与逻辑关系完整保留。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文结构与信息焦点，未增删、未倒置、未泛化——'always see'译为'总能看到'准确体现频度副词+动词结构，主谓宾及介词短语位置与功能完全对应，提示意图无偏移。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"术语'穿梭舱'是《星际迷航》中文圈通用译法，'deck'译为'层'虽为意译但符合中文科技语境习惯；若严格按科幻粉丝文化偏好，'甲板'更贴近原词军事/航海隐喻，故扣1分。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文自然嵌入中文科幻语境：'剧中'明确限定虚构叙事框架，'2号和3号'序数表达符合中文技术编号习惯，'12和13层'清晰传递空间层级关系，无需额外语境即可理解其在星舰结构中的相对位置。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012888,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

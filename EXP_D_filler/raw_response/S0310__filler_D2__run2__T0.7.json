@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S0310",
+ "condition": "filler_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6c57064c4fa93d0ff91703d3c4051d6f71ba906b8846c1dc4141a30369a9d831"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "72a3a6e716ebeac5c4c54475770ed9796164b9a2f8198dc5384b4407526d8a29",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:11:42.595+00:00",
+  "response_received_utc": "2026-11-27T23:11:44.755+00:00",
+  "first_request_sent_utc": "2026-11-27T23:11:42.595+00:00",
+  "latency_seconds": 2.161,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:11:42.595+00:00",
+    "received_utc": "2026-11-27T23:11:44.755+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.161,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "64de34dc-f300-4fd5-9aeb-03192783597b",
+   "object": "chat.completion",
+   "created": 1795821102,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文的核心语义，但“anything else”的“其他”含义在中文中未明确译出（“else”的语义有轻微弱化），且“帮你的”比“help you with”略显口语化，但整体无重大误译或歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后整体印象一致，译文简洁自然，但略去了“else”的明确对应，属于局部轻微信息省略。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文符合中文日常服务场景的表达习惯，“有什么我可以帮你的吗”是自然得体的客套用语，无需特殊文化调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般服务对话语境，风格口语化且一致，但“else”未显性译出可能使“其他”的语境暗示稍弱。\"\n  },\n  \"overall_score\": 4.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 630,
+    "completion_tokens": 263,
+    "total_tokens": 893,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 630
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文的核心语义，但“anything else”的“其他”含义在中文中未明确译出（“else”的语义有轻微弱化），且“帮你的”比“help you with”略显口语化，但整体无重大误译或歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后整体印象一致，译文简洁自然，但略去了“else”的明确对应，属于局部轻微信息省略。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文符合中文日常服务场景的表达习惯，“有什么我可以帮你的吗”是自然得体的客套用语，无需特殊文化调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般服务对话语境，风格口语化且一致，但“else”未显性译出可能使“其他”的语境暗示稍弱。\"\n  },\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 4,\n    \"rationale\": \"译文基本传达了源文的核心语义，但“anything else”的“其他”含义在中文中未明确译出（“else”的语义有轻微弱化），且“帮你的”比“help you with”略显口语化，但整体无重大误译或歧义。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 4,\n    \"rationale\": \"通读源文和译文后整体印象一致，译文简洁自然，但略去了“else”的明确对应，属于局部轻微信息省略。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 5,\n    \"rationale\": \"译文符合中文日常服务场景的表达习惯，“有什么我可以帮你的吗”是自然得体的客套用语，无需特殊文化调整。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 4,\n    \"rationale\": \"译文适配一般服务对话语境，风格口语化且一致，但“else”未显性译出可能使“其他”的语境暗示稍弱。\"\n  },\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001682,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0051",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "7391f03573aea68a0ba419c1f3a112c6a179bd54c868fced5cc32877678993ee"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "108374e63e913fc5134d9900c51f40304fbaecfdc77c5ce98d3722e03706c544",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:46:10.394+00:00",
+  "response_received_utc": "2026-11-27T22:46:12.773+00:00",
+  "first_request_sent_utc": "2026-11-27T22:46:10.394+00:00",
+  "latency_seconds": 2.379,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:46:10.394+00:00",
+    "received_utc": "2026-11-27T22:46:12.773+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.379,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "2a93f0ae-ebea-45d5-aba3-d63409555568",
+   "object": "chat.completion",
+   "created": 1795819570,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处误译和语义偏差，如将“deter”译为“阻止”不够准确，“bothered/deterred approximately no one”误译为“几乎没有人打扰/阻止过”，且“at the very least”的强调语气丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“morbidly obese”“excess skin”翻译正确，但“deter”和“bothered”处理不当，导致语义传达不准确，且句子结构生硬，影响理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化，但“在我的经验中”表达不自然，且对“approximately no one”的处理未能体现原文的强调意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在专业领域（肥胖、减肥）术语使用正确，但语言风格不够自然，背景信息传达基本足够，但整体一致性有待提升。\"\n  },\n  \"overall_score\": 2.5\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 648,
+    "completion_tokens": 275,
+    "total_tokens": 923,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 648
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处误译和语义偏差，如将“deter”译为“阻止”不够准确，“bothered/deterred approximately no one”误译为“几乎没有人打扰/阻止过”，且“at the very least”的强调语气丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“morbidly obese”“excess skin”翻译正确，但“deter”和“bothered”处理不当，导致语义传达不准确，且句子结构生硬，影响理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化，但“在我的经验中”表达不自然，且对“approximately no one”的处理未能体现原文的强调意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在专业领域（肥胖、减肥）术语使用正确，但语言风格不够自然，背景信息传达基本足够，但整体一致性有待提升。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 2,\n    \"rationale\": \"译文基本传达了主要信息，但存在多处误译和语义偏差，如将“deter”译为“阻止”不够准确，“bothered/deterred approximately no one”误译为“几乎没有人打扰/阻止过”，且“at the very least”的强调语气丢失。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 2,\n    \"rationale\": \"关键术语如“morbidly obese”“excess skin”翻译正确，但“deter”和“bothered”处理不当，导致语义传达不准确，且句子结构生硬，影响理解。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本适配目标文化，但“在我的经验中”表达不自然，且对“approximately no one”的处理未能体现原文的强调意味。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文在专业领域（肥胖、减肥）术语使用正确，但语言风格不够自然，背景信息传达基本足够，但整体一致性有待提升。\"\n  },\n  \"overall_score\": 2.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001748,
+ "api_key_env_var": "LLM_API_KEY"
+}

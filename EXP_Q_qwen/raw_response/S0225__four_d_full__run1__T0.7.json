@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0225",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "32fcaa0b27e67d3430d6214af9db45fa31fa5775a9f2dab09b34251c3464a15f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "aed6546f5dd79ca6bf358e205b6f7543a3022f5fe5c6d5a1903844ecb5d4124c",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:20:52.320+00:00",
+  "response_received_utc": "2026-11-27T22:21:04.607+00:00",
+  "first_request_sent_utc": "2026-11-27T22:20:52.320+00:00",
+  "latency_seconds": 12.286,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:20:52.320+00:00",
+    "received_utc": "2026-11-27T22:21:04.607+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.286,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（故意悖论式表达）直译为不通顺的字面句，丢失了源文讽刺、荒诞和语义循环的修辞意图；'in the way that I didn't leave in the way' 属于典型英语元语言自我指涉结构，未被识别为修辞故障（malapropism/tautological mockery），导致语义归因完全失效。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'in the way that I didn't leave in the way' 被机械直译为‘是我没有离开的方式’，未作任何语法重构或语义解耦；译文未识别该短语是嵌套式逻辑谬误（否定性重述），也未按提示路由要求分阶段处理语法—准确性—一致性；段落结构虽保留原句框架，但因核心结构坍塌而丧失传达功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文运用美式口语中常见的反讽性责备修辞（mock-logical scolding），依赖英语母语者对冗余否定与伪因果结构的即时感知；译文未映射该文化语用机制，亦未采用中文等效策略（如‘你这哪叫离开拖车啊？你这叫没离开！’），既未本土化，也未加注说明，造成文化解码失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配文学/对话体语境所需的表现力与语用真实性；缺乏对人物关系（如权力不对等、情绪化争执）、场景（移动居所/拖车生活隐含的边缘性）等隐性语境要素的锚定；未通过措辞选择（如‘数落’‘嚷嚷’‘嘴上说离开实则赖着不走’）补偿语境信息缺失，导致角色动机与文本张力完全湮灭。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818053,
+   "id": "chatcmpl-af98c6be-d24b-968e-875d-e1d82ba07e92",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 498,
+    "prompt_tokens": 727,
+    "total_tokens": 1225
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（故意悖论式表达）直译为不通顺的字面句，丢失了源文讽刺、荒诞和语义循环的修辞意图；'in the way that I didn't leave in the way' 属于典型英语元语言自我指涉结构，未被识别为修辞故障（malapropism/tautological mockery），导致语义归因完全失效。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'in the way that I didn't leave in the way' 被机械直译为‘是我没有离开的方式’，未作任何语法重构或语义解耦；译文未识别该短语是嵌套式逻辑谬误（否定性重述），也未按提示路由要求分阶段处理语法—准确性—一致性；段落结构虽保留原句框架，但因核心结构坍塌而丧失传达功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文运用美式口语中常见的反讽性责备修辞（mock-logical scolding），依赖英语母语者对冗余否定与伪因果结构的即时感知；译文未映射该文化语用机制，亦未采用中文等效策略（如‘你这哪叫离开拖车啊？你这叫没离开！’），既未本土化，也未加注说明，造成文化解码失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配文学/对话体语境所需的表现力与语用真实性；缺乏对人物关系（如权力不对等、情绪化争执）、场景（移动居所/拖车生活隐含的边缘性）等隐性语境要素的锚定；未通过措辞选择（如‘数落’‘嚷嚷’‘嘴上说离开实则赖着不走’）补偿语境信息缺失，导致角色动机与文本张力完全湮灭。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重误译核心句式 'berating me for leaving the trailer in the way that I didn't leave in the way'，将自相矛盾的修辞（故意悖论式表达）直译为不通顺的字面句，丢失了源文讽刺、荒诞和语义循环的修辞意图；'in the way that I didn't leave in the way' 属于典型英语元语言自我指涉结构，未被识别为修辞故障（malapropism/tautological mockery），导致语义归因完全失效。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语 'in the way that I didn't leave in the way' 被机械直译为‘是我没有离开的方式’，未作任何语法重构或语义解耦；译文未识别该短语是嵌套式逻辑谬误（否定性重述），也未按提示路由要求分阶段处理语法—准确性—一致性；段落结构虽保留原句框架，但因核心结构坍塌而丧失传达功能。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"源文运用美式口语中常见的反讽性责备修辞（mock-logical scolding），依赖英语母语者对冗余否定与伪因果结构的即时感知；译文未映射该文化语用机制，亦未采用中文等效策略（如‘你这哪叫离开拖车啊？你这叫没离开！’），既未本土化，也未加注说明，造成文化解码失败。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配文学/对话体语境所需的表现力与语用真实性；缺乏对人物关系（如权力不对等、情绪化争执）、场景（移动居所/拖车生活隐含的边缘性）等隐性语境要素的锚定；未通过措辞选择（如‘数落’‘嚷嚷’‘嘴上说离开实则赖着不走’）补偿语境信息缺失，导致角色动机与文本张力完全湮灭。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015776,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

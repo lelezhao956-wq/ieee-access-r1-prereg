@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0053",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dc0581d41cf5594a2e12c73c6bbb64e9c885aa8d8d3ba9154314977f717ba252"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "f02136187f1c4972b6c38a80cee0e16fc4f1ad57b50ec8b8df985c405b7d48d3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:02:53.072+00:00",
+  "response_received_utc": "2026-11-27T22:03:04.493+00:00",
+  "first_request_sent_utc": "2026-11-27T22:02:53.072+00:00",
+  "latency_seconds": 11.421,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:02:53.072+00:00",
+    "received_utc": "2026-11-27T22:03:04.493+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.421,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘it was reduced’未译出具体动作主体和方式）、误译（‘this will not be the price of the article’直译为‘这篇文章的价格’，混淆‘article’指代商品而非文本）、隐含逻辑（价格可能恢复原价或另定）未传达，且‘it is likely this will not be the price...’被错误处理为因果关系，导致语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘winter sale’译为‘冬季促销’恰当，但‘article’误译为‘文章’暴露术语识别失败；整体含义严重失准，段落结构松散，未能分阶段厘清‘无法确认价格→因已降价→故返架价未知’的逻辑链；语法层面存在主谓不一致、指代不明（‘it’多次模糊）及冗余连接。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘winter sale’本地化为‘冬季促销’符合中文电商语境，但未按中文客服话术习惯调整语气（如缺乏‘目前’‘暂’‘预计’等缓释词），也未将英文被动委婉（‘I am afraid’）转化为中文得体表达（如‘很抱歉’‘暂时无法’），文化适配停留在字面，未实现服务场景下的礼貌迁移。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商客服专业语境：‘bed’应明确为‘床具/床款’而非泛称‘床’，‘added back to the website’宜译为‘重新上架’而非生硬‘重新添加到网站’；语言风格过于直译，缺乏中文消费者熟悉的简洁、确定性提示（如‘届时价格以页面显示为准’），也未补充必要背景（如促销价通常限时失效）来支撑理解。\"},\n  \"overall_score\": 2.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816974,
+   "id": "chatcmpl-d7d510e1-fead-9548-8f40-050b0aec4a87",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 453,
+    "prompt_tokens": 764,
+    "total_tokens": 1217
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘it was reduced’未译出具体动作主体和方式）、误译（‘this will not be the price of the article’直译为‘这篇文章的价格’，混淆‘article’指代商品而非文本）、隐含逻辑（价格可能恢复原价或另定）未传达，且‘it is likely this will not be the price...’被错误处理为因果关系，导致语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘winter sale’译为‘冬季促销’恰当，但‘article’误译为‘文章’暴露术语识别失败；整体含义严重失准，段落结构松散，未能分阶段厘清‘无法确认价格→因已降价→故返架价未知’的逻辑链；语法层面存在主谓不一致、指代不明（‘it’多次模糊）及冗余连接。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘winter sale’本地化为‘冬季促销’符合中文电商语境，但未按中文客服话术习惯调整语气（如缺乏‘目前’‘暂’‘预计’等缓释词），也未将英文被动委婉（‘I am afraid’）转化为中文得体表达（如‘很抱歉’‘暂时无法’），文化适配停留在字面，未实现服务场景下的礼貌迁移。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商客服专业语境：‘bed’应明确为‘床具/床款’而非泛称‘床’，‘added back to the website’宜译为‘重新上架’而非生硬‘重新添加到网站’；语言风格过于直译，缺乏中文消费者熟悉的简洁、确定性提示（如‘届时价格以页面显示为准’），也未补充必要背景（如促销价通常限时失效）来支撑理解。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在多处语义遗漏（如‘it was reduced’未译出具体动作主体和方式）、误译（‘this will not be the price of the article’直译为‘这篇文章的价格’，混淆‘article’指代商品而非文本）、隐含逻辑（价格可能恢复原价或另定）未传达，且‘it is likely this will not be the price...’被错误处理为因果关系，导致语义扭曲。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘winter sale’译为‘冬季促销’恰当，但‘article’误译为‘文章’暴露术语识别失败；整体含义严重失准，段落结构松散，未能分阶段厘清‘无法确认价格→因已降价→故返架价未知’的逻辑链；语法层面存在主谓不一致、指代不明（‘it’多次模糊）及冗余连接。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘winter sale’本地化为‘冬季促销’符合中文电商语境，但未按中文客服话术习惯调整语气（如缺乏‘目前’‘暂’‘预计’等缓释词），也未将英文被动委婉（‘I am afraid’）转化为中文得体表达（如‘很抱歉’‘暂时无法’），文化适配停留在字面，未实现服务场景下的礼貌迁移。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电商客服专业语境：‘bed’应明确为‘床具/床款’而非泛称‘床’，‘added back to the website’宜译为‘重新上架’而非生硬‘重新添加到网站’；语言风格过于直译，缺乏中文消费者熟悉的简洁、确定性提示（如‘届时价格以页面显示为准’），也未补充必要背景（如促销价通常限时失效）来支撑理解。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015172,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

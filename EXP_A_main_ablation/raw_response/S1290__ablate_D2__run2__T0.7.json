@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1290",
+ "condition": "ablate_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "91722ca882f3e5cf38f5b0bffd683deed51921d5af765949440d3623dbc9f403"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ce0a33105c8706166076da07ad0ce86cee3a1bdaf968c4bd5e74a29c64b516e3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T23:12:54.991+00:00",
+  "response_received_utc": "2026-11-27T23:12:57.430+00:00",
+  "first_request_sent_utc": "2026-11-27T23:12:54.991+00:00",
+  "latency_seconds": 2.439,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T23:12:54.991+00:00",
+    "received_utc": "2026-11-27T23:12:57.430+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.439,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8b8790e8-3d66-4c3f-af8d-81efc048b258",
+   "object": "chat.completion",
+   "created": 1795821175,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'上首页了'处理为'On the home page'，丢失了'上了'(made it onto)的达成含义，且'也来看看Queenie吧'的邀请语气被译为'let's take a look'，主语和语气偏移，隐含的'顺便/也'未体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本匹配社交媒体/推广语境的非正式风格，但'On the home page'作为独立短语略显生硬，未完全再现原文的轻快邀请感。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'上首页'译为'On the home page'虽可理解，但未传达中文网络文化中'登上首页'的流行/曝光含义，目标文化读者可能缺少相应联想。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配社交媒体推广的轻量语境，但'Queenie'作为人名保留合理，整体未提供额外背景帮助理解'上首页'的社交动态细节。\"},\n  \"overall_score\": 2.7\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 540,
+    "completion_tokens": 265,
+    "total_tokens": 805,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 540
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'上首页了'处理为'On the home page'，丢失了'上了'(made it onto)的达成含义，且'也来看看Queenie吧'的邀请语气被译为'let's take a look'，主语和语气偏移，隐含的'顺便/也'未体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本匹配社交媒体/推广语境的非正式风格，但'On the home page'作为独立短语略显生硬，未完全再现原文的轻快邀请感。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'上首页'译为'On the home page'虽可理解，但未传达中文网络文化中'登上首页'的流行/曝光含义，目标文化读者可能缺少相应联想。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配社交媒体推广的轻量语境，但'Queenie'作为人名保留合理，整体未提供额外背景帮助理解'上首页'的社交动态细节。\"},\n  \"overall_score\": 2.7\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'上首页了'处理为'On the home page'，丢失了'上了'(made it onto)的达成含义，且'也来看看Queenie吧'的邀请语气被译为'let's take a look'，主语和语气偏移，隐含的'顺便/也'未体现。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文基本匹配社交媒体/推广语境的非正式风格，但'On the home page'作为独立短语略显生硬，未完全再现原文的轻快邀请感。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'上首页'译为'On the home page'虽可理解，但未传达中文网络文化中'登上首页'的流行/曝光含义，目标文化读者可能缺少相应联想。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文适配社交媒体推广的轻量语境，但'Queenie'作为人名保留合理，整体未提供额外背景帮助理解'上首页'的社交动态细节。\"},\n  \"overall_score\": 2.7\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.7,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0016,
+ "api_key_env_var": "LLM_API_KEY"
+}

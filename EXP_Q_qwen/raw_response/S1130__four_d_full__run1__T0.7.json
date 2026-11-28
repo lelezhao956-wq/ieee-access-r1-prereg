@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1130",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "6f6942044702f5d12beee7c47516b4be0fe110844a473ff610e2a5d4f0a0da39"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "3c77122884c0db6a70c598f4e249b6108f63ecde20576f023968ffb6a7190564",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:09:36.169+00:00",
+  "response_received_utc": "2026-11-27T22:09:47.614+00:00",
+  "first_request_sent_utc": "2026-11-27T22:09:36.169+00:00",
+  "latency_seconds": 11.445,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:09:36.169+00:00",
+    "received_utc": "2026-11-27T22:09:47.614+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.445,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘显示骑手正在餐厅等待’译为‘it showed the rider is waiting at the restaurant’存在时态不一致（源文为现在进行时描述实时状态，英语宜用present continuous + present perfect context；‘no rider was seen’略显生硬，未准确传递‘餐厅方声称未见到骑手’的主观转述语气，且遗漏‘正在等待’的持续性与实时性；‘已准备好’译为‘was ready’弱化了完成态语义，应为‘had been prepared’或更自然的‘was already ready’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘骑手’（rider）译法恰当且符合外卖平台英语惯例；‘订单已准备好’准确对应语义核心；但句式结构将两个分句用but连接略显逻辑扁平，未凸显源文隐含的矛盾张力（系统状态vs人工确认），段落结构清晰但语义层级稍欠；语法上主谓一致和时态处理基本正确，准确性良好，整体一致性尚可\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’是Uber Eats/DoorDash等国际外卖平台通用术语，完全适配英语文化语境；‘waiting at the restaurant’符合英语母语者对履约节点的理解；无中式直译或文化冗余，表达简洁中性，符合目标文化对客服/投诉类文本的客观、非情绪化规范\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配外卖平台用户反馈场景，语言风格符合英语APP内通知/客服对话体（简洁、主语常省略、信息前置）；虽未显式添加‘according to the app’等背景提示，但上下文足以支撑理解；未过度本地化亦未保留中文思维痕迹，满足数字生活服务领域的实用语境要求\"},\n  \"overall_score\": 4.3\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817377,
+   "id": "chatcmpl-1f321f36-8f67-9f55-bf68-8774c703807d",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 457,
+    "prompt_tokens": 728,
+    "total_tokens": 1185
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘显示骑手正在餐厅等待’译为‘it showed the rider is waiting at the restaurant’存在时态不一致（源文为现在进行时描述实时状态，英语宜用present continuous + present perfect context；‘no rider was seen’略显生硬，未准确传递‘餐厅方声称未见到骑手’的主观转述语气，且遗漏‘正在等待’的持续性与实时性；‘已准备好’译为‘was ready’弱化了完成态语义，应为‘had been prepared’或更自然的‘was already ready’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘骑手’（rider）译法恰当且符合外卖平台英语惯例；‘订单已准备好’准确对应语义核心；但句式结构将两个分句用but连接略显逻辑扁平，未凸显源文隐含的矛盾张力（系统状态vs人工确认），段落结构清晰但语义层级稍欠；语法上主谓一致和时态处理基本正确，准确性良好，整体一致性尚可\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’是Uber Eats/DoorDash等国际外卖平台通用术语，完全适配英语文化语境；‘waiting at the restaurant’符合英语母语者对履约节点的理解；无中式直译或文化冗余，表达简洁中性，符合目标文化对客服/投诉类文本的客观、非情绪化规范\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配外卖平台用户反馈场景，语言风格符合英语APP内通知/客服对话体（简洁、主语常省略、信息前置）；虽未显式添加‘according to the app’等背景提示，但上下文足以支撑理解；未过度本地化亦未保留中文思维痕迹，满足数字生活服务领域的实用语境要求\"},\n  \"overall_score\": 4.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但‘显示骑手正在餐厅等待’译为‘it showed the rider is waiting at the restaurant’存在时态不一致（源文为现在进行时描述实时状态，英语宜用present continuous + present perfect context；‘no rider was seen’略显生硬，未准确传递‘餐厅方声称未见到骑手’的主观转述语气，且遗漏‘正在等待’的持续性与实时性；‘已准备好’译为‘was ready’弱化了完成态语义，应为‘had been prepared’或更自然的‘was already ready’\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如‘骑手’（rider）译法恰当且符合外卖平台英语惯例；‘订单已准备好’准确对应语义核心；但句式结构将两个分句用but连接略显逻辑扁平，未凸显源文隐含的矛盾张力（系统状态vs人工确认），段落结构清晰但语义层级稍欠；语法上主谓一致和时态处理基本正确，准确性良好，整体一致性尚可\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘rider’是Uber Eats/DoorDash等国际外卖平台通用术语，完全适配英语文化语境；‘waiting at the restaurant’符合英语母语者对履约节点的理解；无中式直译或文化冗余，表达简洁中性，符合目标文化对客服/投诉类文本的客观、非情绪化规范\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配外卖平台用户反馈场景，语言风格符合英语APP内通知/客服对话体（简洁、主语常省略、信息前置）；虽未显式添加‘according to the app’等背景提示，但上下文足以支撑理解；未过度本地化亦未保留中文思维痕迹，满足数字生活服务领域的实用语境要求\"},\n  \"overall_score\": 4.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014964,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

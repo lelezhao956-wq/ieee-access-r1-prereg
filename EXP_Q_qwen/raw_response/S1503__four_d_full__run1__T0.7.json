@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1503",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "080c76be6f11ff7fcdff19c7cacd7ea201c0c8f9007d7b579e98159510af6cba"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "b739288793aa6490b1891a8662d1dc83683d5c5d9497f3b30344b32b70a9257b",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:05:10.878+00:00",
+  "response_received_utc": "2026-11-27T22:05:21.350+00:00",
+  "first_request_sent_utc": "2026-11-27T22:05:10.878+00:00",
+  "latency_seconds": 10.473,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:05:10.878+00:00",
+    "received_utc": "2026-11-27T22:05:21.350+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.473,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘科普’直译为‘popularize the science’属严重误译（‘科普’是‘普及科学知识’的缩略语，非字面‘使科学流行’），且‘给不知道的男性’被僵硬处理为‘for men who don't know’，丢失了源文口语化、略带调侃/教育意图的语用功能，未指明‘不知道什么’，造成语义空缺和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘科普’译为‘popularize the science’完全偏离中文网络语境中该词作为动宾短语（‘普及科学’）的固定用法；语法上虽无错误，但准确性崩溃，导致整体结构无法传递源文轻量级知识提醒+性别指向+语境化提示的复合功能。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘科普’在中文网络语境中是高频、去学术化的公共传播行为，常含善意提醒或温和纠正意味；英文无直接对应习语，‘I'm going to popularize the science’带有学术权威感甚至讽刺感，与源文轻松、略带自嘲/共情的语气严重冲突，未做任何目标文化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中文社交媒体语境（如微博、小红书、知乎评论区）中该句典型的轻量科普开场白功能，缺乏英语中自然对应的惯用表达（如‘FYI for guys unfamiliar with this’或‘Quick science refresher for those not in the know’），也未体现对目标读者认知背景的预设调整。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817111,
+   "id": "chatcmpl-72b0eb85-89dd-9cd1-876e-17ff9d4ae1a9",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 411,
+    "prompt_tokens": 698,
+    "total_tokens": 1109
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘科普’直译为‘popularize the science’属严重误译（‘科普’是‘普及科学知识’的缩略语，非字面‘使科学流行’），且‘给不知道的男性’被僵硬处理为‘for men who don't know’，丢失了源文口语化、略带调侃/教育意图的语用功能，未指明‘不知道什么’，造成语义空缺和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘科普’译为‘popularize the science’完全偏离中文网络语境中该词作为动宾短语（‘普及科学’）的固定用法；语法上虽无错误，但准确性崩溃，导致整体结构无法传递源文轻量级知识提醒+性别指向+语境化提示的复合功能。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘科普’在中文网络语境中是高频、去学术化的公共传播行为，常含善意提醒或温和纠正意味；英文无直接对应习语，‘I'm going to popularize the science’带有学术权威感甚至讽刺感，与源文轻松、略带自嘲/共情的语气严重冲突，未做任何目标文化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中文社交媒体语境（如微博、小红书、知乎评论区）中该句典型的轻量科普开场白功能，缺乏英语中自然对应的惯用表达（如‘FYI for guys unfamiliar with this’或‘Quick science refresher for those not in the know’），也未体现对目标读者认知背景的预设调整。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将‘科普’直译为‘popularize the science’属严重误译（‘科普’是‘普及科学知识’的缩略语，非字面‘使科学流行’），且‘给不知道的男性’被僵硬处理为‘for men who don't know’，丢失了源文口语化、略带调侃/教育意图的语用功能，未指明‘不知道什么’，造成语义空缺和歧义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘科普’译为‘popularize the science’完全偏离中文网络语境中该词作为动宾短语（‘普及科学’）的固定用法；语法上虽无错误，但准确性崩溃，导致整体结构无法传递源文轻量级知识提醒+性别指向+语境化提示的复合功能。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘科普’在中文网络语境中是高频、去学术化的公共传播行为，常含善意提醒或温和纠正意味；英文无直接对应习语，‘I'm going to popularize the science’带有学术权威感甚至讽刺感，与源文轻松、略带自嘲/共情的语气严重冲突，未做任何目标文化适配。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配中文社交媒体语境（如微博、小红书、知乎评论区）中该句典型的轻量科普开场白功能，缺乏英语中自然对应的惯用表达（如‘FYI for guys unfamiliar with this’或‘Quick science refresher for those not in the know’），也未体现对目标读者认知背景的预设调整。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013804,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

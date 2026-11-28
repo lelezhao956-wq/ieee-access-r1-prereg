@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "D",
+ "provider": "deepseek",
+ "item_id": "S1563",
+ "condition": "filler_D2",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "11abef6fc304b4ef107c543d837fe834a18eafbbfdce358822ae97c702db47bb"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "43f9061462c9bf37a53c2533c3130c6d5b15d264b913f28e1ac06a0b1521a1c3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:08:45.838+00:00",
+  "response_received_utc": "2026-11-27T22:08:48.843+00:00",
+  "first_request_sent_utc": "2026-11-27T22:08:45.838+00:00",
+  "latency_seconds": 3.005,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:08:45.838+00:00",
+    "received_utc": "2026-11-27T22:08:48.843+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.005,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "aacfc766-a1c0-43ed-84c4-63c09e6b8577",
+   "object": "chat.completion",
+   "created": 1795817326,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"语义错误：源文“订单多等20分钟都没有送到”指订单等待20分钟仍未送达，译文“orders waiting longer than 20 minutes without being delivered”可理解为订单等待超过20分钟而未送达，但“I guess I can't accept”未能准确表达“我不能接受订单多等20分钟”的抱怨语气，且“accept orders”有歧义（接受订单而非接受订单等待），造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体对照后，译文虽大致对应源文，但关键语义“多等20分钟都没有送到”被处理为“等待超过20分钟未送达”，与源文“多等20分钟都没有送到”的强调重点不同，且“I guess”添加了源文没有的不确定语气。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文没有涉及特殊文化习语，直译基本可理解，但“accept orders”在目标文化中可能被误解为接受订单，而非接受订单等待，跨文化表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在点餐/配送语境下，“orders waiting longer than 20 minutes”表述不够地道，且“without being delivered”略显冗余，未能准确适配目标语言在服务投诉场景的表达习惯。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 326,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 509
+    },
+    "prompt_cache_hit_tokens": 509,
+    "prompt_cache_miss_tokens": 134
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"语义错误：源文“订单多等20分钟都没有送到”指订单等待20分钟仍未送达，译文“orders waiting longer than 20 minutes without being delivered”可理解为订单等待超过20分钟而未送达，但“I guess I can't accept”未能准确表达“我不能接受订单多等20分钟”的抱怨语气，且“accept orders”有歧义（接受订单而非接受订单等待），造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体对照后，译文虽大致对应源文，但关键语义“多等20分钟都没有送到”被处理为“等待超过20分钟未送达”，与源文“多等20分钟都没有送到”的强调重点不同，且“I guess”添加了源文没有的不确定语气。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文没有涉及特殊文化习语，直译基本可理解，但“accept orders”在目标文化中可能被误解为接受订单，而非接受订单等待，跨文化表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在点餐/配送语境下，“orders waiting longer than 20 minutes”表述不够地道，且“without being delivered”略显冗余，未能准确适配目标语言在服务投诉场景的表达习惯。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"语义错误：源文“订单多等20分钟都没有送到”指订单等待20分钟仍未送达，译文“orders waiting longer than 20 minutes without being delivered”可理解为订单等待超过20分钟而未送达，但“I guess I can't accept”未能准确表达“我不能接受订单多等20分钟”的抱怨语气，且“accept orders”有歧义（接受订单而非接受订单等待），造成语义偏差。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"整体对照后，译文虽大致对应源文，但关键语义“多等20分钟都没有送到”被处理为“等待超过20分钟未送达”，与源文“多等20分钟都没有送到”的强调重点不同，且“I guess”添加了源文没有的不确定语气。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"译文没有涉及特殊文化习语，直译基本可理解，但“accept orders”在目标文化中可能被误解为接受订单，而非接受订单等待，跨文化表达不够自然。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文在点餐/配送语境下，“orders waiting longer than 20 minutes”表述不够地道，且“without being delivered”略显冗余，未能准确适配目标语言在服务投诉场景的表达习惯。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00144818,
+ "api_key_env_var": "LLM_API_KEY"
+}

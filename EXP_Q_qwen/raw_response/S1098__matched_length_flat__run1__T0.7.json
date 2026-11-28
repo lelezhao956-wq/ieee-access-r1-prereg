@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1098",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4945c98307a3955dc7966bb379d5611ad7707c87627308dab1024b2da0f1fc4e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "1b0cf07b4e67eb29ccb089137bd714f6f63f453a03deaa4c8a36905df1023587",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:30:24.311+00:00",
+  "response_received_utc": "2026-11-27T22:30:33.676+00:00",
+  "first_request_sent_utc": "2026-11-27T22:30:24.311+00:00",
+  "latency_seconds": 9.365,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:30:24.311+00:00",
+    "received_utc": "2026-11-27T22:30:33.676+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.365,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思（主味偏差、底咸不足导致甜味突出），但‘味道有点偏差’译为‘taste is a bit biased’语义不自然；‘脑补一下’被直译为‘make up for’，完全曲解为‘弥补’而非‘在脑海中想象/联想’，造成关键语义损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构对应源文顺序，但未有效识别并处理源文的口语化提示功能（‘大家可以脑补一下…’实为引导读者具象化体验的修辞指令），译成‘You can make up for…’变成不合逻辑的动作建议，提示意图严重错位。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘脑补’是中文网络流行语，承载轻松调侃、共情互动的本土语用功能；译文用字面义‘make up for’不仅无对应文化负载，还引入负面语义（暗示缺陷需补偿），彻底丢失原句的幽默感和社群化表达色彩。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能反映美食评价语境，但‘sweetness+various spice side dishes’将原文比喻性描述（甜+香料配菜）处理为生硬拼接式短语，缺乏英语中同类表达（如‘think sweet notes paired with aromatic spices and garnishes’）应有的语境适配与可读性。\"},\n  \"overall_score\": 2.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818625,
+   "id": "chatcmpl-126f1944-5445-9f96-bdfc-790d1c505348",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 365,
+    "prompt_tokens": 719,
+    "total_tokens": 1084
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思（主味偏差、底咸不足导致甜味突出），但‘味道有点偏差’译为‘taste is a bit biased’语义不自然；‘脑补一下’被直译为‘make up for’，完全曲解为‘弥补’而非‘在脑海中想象/联想’，造成关键语义损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构对应源文顺序，但未有效识别并处理源文的口语化提示功能（‘大家可以脑补一下…’实为引导读者具象化体验的修辞指令），译成‘You can make up for…’变成不合逻辑的动作建议，提示意图严重错位。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘脑补’是中文网络流行语，承载轻松调侃、共情互动的本土语用功能；译文用字面义‘make up for’不仅无对应文化负载，还引入负面语义（暗示缺陷需补偿），彻底丢失原句的幽默感和社群化表达色彩。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能反映美食评价语境，但‘sweetness+various spice side dishes’将原文比喻性描述（甜+香料配菜）处理为生硬拼接式短语，缺乏英语中同类表达（如‘think sweet notes paired with aromatic spices and garnishes’）应有的语境适配与可读性。\"},\n  \"overall_score\": 2.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文基本传达了源文核心意思（主味偏差、底咸不足导致甜味突出），但‘味道有点偏差’译为‘taste is a bit biased’语义不自然；‘脑补一下’被直译为‘make up for’，完全曲解为‘弥补’而非‘在脑海中想象/联想’，造成关键语义损失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"译文结构对应源文顺序，但未有效识别并处理源文的口语化提示功能（‘大家可以脑补一下…’实为引导读者具象化体验的修辞指令），译成‘You can make up for…’变成不合逻辑的动作建议，提示意图严重错位。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"‘脑补’是中文网络流行语，承载轻松调侃、共情互动的本土语用功能；译文用字面义‘make up for’不仅无对应文化负载，还引入负面语义（暗示缺陷需补偿），彻底丢失原句的幽默感和社群化表达色彩。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文能反映美食评价语境，但‘sweetness+various spice side dishes’将原文比喻性描述（甜+香料配菜）处理为生硬拼接式短语，缺乏英语中同类表达（如‘think sweet notes paired with aromatic spices and garnishes’）应有的语境适配与可读性。\"},\n  \"overall_score\": 2.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013052,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

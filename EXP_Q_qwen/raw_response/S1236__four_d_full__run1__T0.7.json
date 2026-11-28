@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1236",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "afc2cbdb1ff6805dc0a2bf7e61a72682121bba4be9289c367cfe089e56c6452a"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "ab295df9cc2a1bd214d25b0a35182e078743e70b1c76ae1125f164fc2b4aa0ce",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:48:24.658+00:00",
+  "response_received_utc": "2026-11-27T21:48:34.123+00:00",
+  "first_request_sent_utc": "2026-11-27T21:48:24.658+00:00",
+  "latency_seconds": 9.465,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:48:24.658+00:00",
+    "received_utc": "2026-11-27T21:48:34.123+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.465,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的疑问语气和核心语义（责备/质疑对方未写清楚），但‘#NAME#’在中文中是典型占位符（如Excel错误值或模板变量），英语中应保留原格式‘#NAME#’而非插入空格，且‘be written clearly’略显被动生硬，不如‘not write it clearly’更贴近源文主语隐含的施事性；无实质信息遗漏或文化误读。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘#NAME#’作为技术占位符被准确保留（仅多加空格属排版瑕疵，非语义误译）；译文准确传达‘质疑未明确表达’的语义；语法正确，结构清晰对应源文疑问句式；分阶段评估显示语法无误、准确性高、整体一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘#NAME#’是跨语言通用的技术符号，无需文化转换；英语疑问句‘Why can’t…?’自然承载中文口语化责问语气，符合目标文化对非正式质询的表达规范，无文化冲突或过度归化。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配软件界面、文档模板等技术语境，保留占位符格式符合IT本地化惯例；语言风格简洁直接，契合英文技术沟通习惯；全文无歧义，无需额外背景即可理解。\"},\n  \"overall_score\": 4.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816105,
+   "id": "chatcmpl-15049e0e-aec2-9781-b869-a02e1ccd6852",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 694,
+    "total_tokens": 1056
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的疑问语气和核心语义（责备/质疑对方未写清楚），但‘#NAME#’在中文中是典型占位符（如Excel错误值或模板变量），英语中应保留原格式‘#NAME#’而非插入空格，且‘be written clearly’略显被动生硬，不如‘not write it clearly’更贴近源文主语隐含的施事性；无实质信息遗漏或文化误读。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘#NAME#’作为技术占位符被准确保留（仅多加空格属排版瑕疵，非语义误译）；译文准确传达‘质疑未明确表达’的语义；语法正确，结构清晰对应源文疑问句式；分阶段评估显示语法无误、准确性高、整体一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘#NAME#’是跨语言通用的技术符号，无需文化转换；英语疑问句‘Why can’t…?’自然承载中文口语化责问语气，符合目标文化对非正式质询的表达规范，无文化冲突或过度归化。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配软件界面、文档模板等技术语境，保留占位符格式符合IT本地化惯例；语言风格简洁直接，契合英文技术沟通习惯；全文无歧义，无需额外背景即可理解。\"},\n  \"overall_score\": 4.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达了源文的疑问语气和核心语义（责备/质疑对方未写清楚），但‘#NAME#’在中文中是典型占位符（如Excel错误值或模板变量），英语中应保留原格式‘#NAME#’而非插入空格，且‘be written clearly’略显被动生硬，不如‘not write it clearly’更贴近源文主语隐含的施事性；无实质信息遗漏或文化误读。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"关键术语‘#NAME#’作为技术占位符被准确保留（仅多加空格属排版瑕疵，非语义误译）；译文准确传达‘质疑未明确表达’的语义；语法正确，结构清晰对应源文疑问句式；分阶段评估显示语法无误、准确性高、整体一致。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"‘#NAME#’是跨语言通用的技术符号，无需文化转换；英语疑问句‘Why can’t…?’自然承载中文口语化责问语气，符合目标文化对非正式质询的表达规范，无文化冲突或过度归化。\"},\n  \"contextual_grounding\": {\"score\": 5, \"rationale\": \"译文适配软件界面、文档模板等技术语境，保留占位符格式符合IT本地化惯例；语言风格简洁直接，契合英文技术沟通习惯；全文无歧义，无需额外背景即可理解。\"},\n  \"overall_score\": 4.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012792,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

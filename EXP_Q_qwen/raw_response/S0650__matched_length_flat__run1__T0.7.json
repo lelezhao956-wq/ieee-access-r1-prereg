@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0650",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "892c574a40f8dcf9072e7574806d9b4d3c47687f11b0be3ce0f65c9a61f415f0"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "beb66171ecebb93e687169f0c871a997f7b7d173303b33f5585225910e4de16d",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:19:39.175+00:00",
+  "response_received_utc": "2026-11-27T22:19:48.764+00:00",
+  "first_request_sent_utc": "2026-11-27T22:19:39.175+00:00",
+  "latency_seconds": 9.588,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:19:39.175+00:00",
+    "received_utc": "2026-11-27T22:19:48.764+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.588,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文因果逻辑（因Android版本众多且各占高份额，故谷歌被迫脱钩），但'in the wild'直译为'在野外'属字面硬译，未准确传递其技术语境中'已广泛发布并被用户实际使用'的含义，语义略有损耗。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和焦点分布：主语（Google/谷歌）、谓语（had to delink/不得不脱钩）、原因状语（because...）、并列细节（a lot of Android versions... each with...）均一一对应，无增删、无重组、无焦点偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'脱钩'在中文科技语境中虽偶用于描述系统解耦，但更常带政治化或对抗性联想（如中美科技脱钩），而原文'delink'在此处是中性技术决策术语；'在野外'完全照搬英文习语，缺乏中文技术社区惯用表达（如'已大规模部署''已广泛流通'），文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能识别出这是关于Android生态碎片化导致谷歌技术策略调整的行业语境，'巨大市场份额'合理对应'huge market share'，但未将'in the wild'锚定到移动操作系统版本分发与兼容性管理的具体技术场景，语境具象化程度稍弱。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795817980,
+   "id": "chatcmpl-76adf68d-e456-9590-b47a-788b6bf1cef1",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 373,
+    "prompt_tokens": 694,
+    "total_tokens": 1067
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文因果逻辑（因Android版本众多且各占高份额，故谷歌被迫脱钩），但'in the wild'直译为'在野外'属字面硬译，未准确传递其技术语境中'已广泛发布并被用户实际使用'的含义，语义略有损耗。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和焦点分布：主语（Google/谷歌）、谓语（had to delink/不得不脱钩）、原因状语（because...）、并列细节（a lot of Android versions... each with...）均一一对应，无增删、无重组、无焦点偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'脱钩'在中文科技语境中虽偶用于描述系统解耦，但更常带政治化或对抗性联想（如中美科技脱钩），而原文'delink'在此处是中性技术决策术语；'在野外'完全照搬英文习语，缺乏中文技术社区惯用表达（如'已大规模部署''已广泛流通'），文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能识别出这是关于Android生态碎片化导致谷歌技术策略调整的行业语境，'巨大市场份额'合理对应'huge market share'，但未将'in the wild'锚定到移动操作系统版本分发与兼容性管理的具体技术场景，语境具象化程度稍弱。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文因果逻辑（因Android版本众多且各占高份额，故谷歌被迫脱钩），但'in the wild'直译为'在野外'属字面硬译，未准确传递其技术语境中'已广泛发布并被用户实际使用'的含义，语义略有损耗。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文严格遵循源文信息结构和焦点分布：主语（Google/谷歌）、谓语（had to delink/不得不脱钩）、原因状语（because...）、并列细节（a lot of Android versions... each with...）均一一对应，无增删、无重组、无焦点偏移。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"'脱钩'在中文科技语境中虽偶用于描述系统解耦，但更常带政治化或对抗性联想（如中美科技脱钩），而原文'delink'在此处是中性技术决策术语；'在野外'完全照搬英文习语，缺乏中文技术社区惯用表达（如'已大规模部署''已广泛流通'），文化适配度不足。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文能识别出这是关于Android生态碎片化导致谷歌技术策略调整的行业语境，'巨大市场份额'合理对应'huge market share'，但未将'in the wild'锚定到移动操作系统版本分发与兼容性管理的具体技术场景，语境具象化程度稍弱。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013012,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

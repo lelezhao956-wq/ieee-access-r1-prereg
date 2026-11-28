@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1085",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "5507180b054cc6d381050b02e591a62aaaf91b472e100ccd5fc9ccdea39cd8d7"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "afbc6b42f7dc8f4d40d8dbfd02e6055f3cd13043f5cd5f9eabf37447fb7eebab",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:42:51.014+00:00",
+  "response_received_utc": "2026-11-27T21:42:54.299+00:00",
+  "first_request_sent_utc": "2026-11-27T21:42:51.014+00:00",
+  "latency_seconds": 3.284,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:42:51.014+00:00",
+    "received_utc": "2026-11-27T21:42:54.299+00:00",
+    "http_status": 200,
+    "latency_seconds": 3.284,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "ee57f0f7-bbc9-475c-a272-a08b1c26662b",
+   "object": "chat.completion",
+   "created": 1795815771,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文误译了多个关键成分：'都是泪'直译为'all of them are tears'丢失了'令人心酸'的隐含意义；'后期给你算各种费用'被错误译为'I will calculate all kinds of expenses for you later'，主语和时态均错，应为装修方事后追加各种费用；'朋友找他们装修的房子'结构混乱，语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文将'都是泪'按字面直译，未识别其为中文网络习语（表示令人心酸/无奈），也未对'装修'、'算费用'等生活语境表达做恰当转换，习语处理和文化适配均不到位。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'都是泪'这一中文情感习语的文化内涵，直译后在目标文化中不可理解；'找他们装修'的使役关系被误译为'asked them to decorate'，未体现'委托装修公司施工'的常见消费语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文虽保留了投诉装修公司的基本语境，但'后期给你算各种费用'的人称和时态错误造成责任主体混乱，读者无法准确理解'事后追加收费'这一核心投诉点，背景信息传递不足。\"}, \"overall_score\": 2.0}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 611,
+    "completion_tokens": 319,
+    "total_tokens": 930,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 227
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文误译了多个关键成分：'都是泪'直译为'all of them are tears'丢失了'令人心酸'的隐含意义；'后期给你算各种费用'被错误译为'I will calculate all kinds of expenses for you later'，主语和时态均错，应为装修方事后追加各种费用；'朋友找他们装修的房子'结构混乱，语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文将'都是泪'按字面直译，未识别其为中文网络习语（表示令人心酸/无奈），也未对'装修'、'算费用'等生活语境表达做恰当转换，习语处理和文化适配均不到位。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'都是泪'这一中文情感习语的文化内涵，直译后在目标文化中不可理解；'找他们装修'的使役关系被误译为'asked them to decorate'，未体现'委托装修公司施工'的常见消费语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文虽保留了投诉装修公司的基本语境，但'后期给你算各种费用'的人称和时态错误造成责任主体混乱，读者无法准确理解'事后追加收费'这一核心投诉点，背景信息传递不足。\"}, \"overall_score\": 2.0}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文误译了多个关键成分：'都是泪'直译为'all of them are tears'丢失了'令人心酸'的隐含意义；'后期给你算各种费用'被错误译为'I will calculate all kinds of expenses for you later'，主语和时态均错，应为装修方事后追加各种费用；'朋友找他们装修的房子'结构混乱，语义不清。\"}, \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文将'都是泪'按字面直译，未识别其为中文网络习语（表示令人心酸/无奈），也未对'装修'、'算费用'等生活语境表达做恰当转换，习语处理和文化适配均不到位。\"}, \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未识别'都是泪'这一中文情感习语的文化内涵，直译后在目标文化中不可理解；'找他们装修'的使役关系被误译为'asked them to decorate'，未体现'委托装修公司施工'的常见消费语境。\"}, \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文虽保留了投诉装修公司的基本语境，但'后期给你算各种费用'的人称和时态错误造成责任主体混乱，读者无法准确理解'事后追加收费'这一核心投诉点，背景信息传递不足。\"}, \"overall_score\": 2.0}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00151068,
+ "api_key_env_var": "LLM_API_KEY"
+}

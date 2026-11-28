@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0013",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "8eb72cdb1d0fc15a30b69f939d73341f20f0236c55874a1c012e52359796e29d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "645bfb2862bd3c6f2dab7b41179e87f4999e13e1cc143063761b69d8ce7e9b53",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:35:28.626+00:00",
+  "response_received_utc": "2026-11-27T21:35:38.746+00:00",
+  "first_request_sent_utc": "2026-11-27T21:35:28.626+00:00",
+  "latency_seconds": 10.121,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:35:28.626+00:00",
+    "received_utc": "2026-11-27T21:35:38.746+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.121,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如'as long as'条件逻辑、'refunded'动词性缺失）、误译（'a 30 day refund policy for items'被直译为'一个30天退款政策的项目'，完全扭曲语法关系），且句法混乱导致语义歧义，未传达‘原状退回+完整包装+未拆封/未使用’的核心退款前提。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'refund policy'译为'退款政策'正确，但'original condition they were shipped in'误作'原始条件，他们被运到'，暴露语法结构彻底崩溃；整句未按条件从句逻辑重组，段落结构失效，语法错误优先级未处理，准确性与一致性全盘失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配中文电商语境惯用表达（如'7天无理由退货'或'保持商品完好'等合规表述），生硬直译'not been tampered with'为'没有被篡改'引发负面文化联想（暗示恶意破坏），违背中文消费者条款中'未拆封、未使用、包装完好'的中性规范表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电子商务领域专业语境，缺乏行业标准术语（如'退货运费承担方'、'退款时效'等隐含要素未体现），语言风格不符合中文平台用户协议的正式简明要求，也未考虑目标用户对‘30天’起算点（签收日/下单日）等关键语境信息的认知预期。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815329,
+   "id": "chatcmpl-dc4f5a6b-691f-932b-a23b-6b7d6838f9e7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 747,
+    "total_tokens": 1146
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如'as long as'条件逻辑、'refunded'动词性缺失）、误译（'a 30 day refund policy for items'被直译为'一个30天退款政策的项目'，完全扭曲语法关系），且句法混乱导致语义歧义，未传达‘原状退回+完整包装+未拆封/未使用’的核心退款前提。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'refund policy'译为'退款政策'正确，但'original condition they were shipped in'误作'原始条件，他们被运到'，暴露语法结构彻底崩溃；整句未按条件从句逻辑重组，段落结构失效，语法错误优先级未处理，准确性与一致性全盘失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配中文电商语境惯用表达（如'7天无理由退货'或'保持商品完好'等合规表述），生硬直译'not been tampered with'为'没有被篡改'引发负面文化联想（暗示恶意破坏），违背中文消费者条款中'未拆封、未使用、包装完好'的中性规范表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电子商务领域专业语境，缺乏行业标准术语（如'退货运费承担方'、'退款时效'等隐含要素未体现），语言风格不符合中文平台用户协议的正式简明要求，也未考虑目标用户对‘30天’起算点（签收日/下单日）等关键语境信息的认知预期。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重语义遗漏（如'as long as'条件逻辑、'refunded'动词性缺失）、误译（'a 30 day refund policy for items'被直译为'一个30天退款政策的项目'，完全扭曲语法关系），且句法混乱导致语义歧义，未传达‘原状退回+完整包装+未拆封/未使用’的核心退款前提。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语如'refund policy'译为'退款政策'正确，但'original condition they were shipped in'误作'原始条件，他们被运到'，暴露语法结构彻底崩溃；整句未按条件从句逻辑重组，段落结构失效，语法错误优先级未处理，准确性与一致性全盘失败。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配中文电商语境惯用表达（如'7天无理由退货'或'保持商品完好'等合规表述），生硬直译'not been tampered with'为'没有被篡改'引发负面文化联想（暗示恶意破坏），违背中文消费者条款中'未拆封、未使用、包装完好'的中性规范表达。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配电子商务领域专业语境，缺乏行业标准术语（如'退货运费承担方'、'退款时效'等隐含要素未体现），语言风格不符合中文平台用户协议的正式简明要求，也未考虑目标用户对‘30天’起算点（签收日/下单日）等关键语境信息的认知预期。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013956,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

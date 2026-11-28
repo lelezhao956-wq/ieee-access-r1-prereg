@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0684",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9ba2957e4bb8b282b6c965467670f7feabee6594966e5ed061611cac20c1dc87"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "ebd714568b531ea9e04961cae9dad6f3c79e03446d71a414d729313664ce3440",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:59:16.957+00:00",
+  "response_received_utc": "2026-11-27T21:59:18.960+00:00",
+  "first_request_sent_utc": "2026-11-27T21:59:16.957+00:00",
+  "latency_seconds": 2.003,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:59:16.957+00:00",
+    "received_utc": "2026-11-27T21:59:18.960+00:00",
+    "http_status": 200,
+    "latency_seconds": 2.003,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "04da05b2-92be-4f23-b2a8-990f23493827",
+   "object": "chat.completion",
+   "created": 1795816757,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了“anything else”和“please”的语义，将询问进一步需求弱化为一般性帮助询问，且未体现礼貌语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按指令要求输出prompt_routing维度，但鉴于评分对象为译文质量，此处从译文对源文请求语气的传达角度给予中等评价。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文服务场景的简洁表达习惯，文化适应基本恰当，但礼貌层级略有降低。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为服务场景用语基本适配，但缺少“还要/其他”和“请”的语境信息，未完全满足原文的礼貌与递进询问意图。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 532,
+    "completion_tokens": 210,
+    "total_tokens": 742,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 148
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了“anything else”和“please”的语义，将询问进一步需求弱化为一般性帮助询问，且未体现礼貌语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按指令要求输出prompt_routing维度，但鉴于评分对象为译文质量，此处从译文对源文请求语气的传达角度给予中等评价。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文服务场景的简洁表达习惯，文化适应基本恰当，但礼貌层级略有降低。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为服务场景用语基本适配，但缺少“还要/其他”和“请”的语境信息，未完全满足原文的礼貌与递进询问意图。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"译文遗漏了“anything else”和“please”的语义，将询问进一步需求弱化为一般性帮助询问，且未体现礼貌语气。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"未按指令要求输出prompt_routing维度，但鉴于评分对象为译文质量，此处从译文对源文请求语气的传达角度给予中等评价。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文符合中文服务场景的简洁表达习惯，文化适应基本恰当，但礼貌层级略有降低。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"作为服务场景用语基本适配，但缺少“还要/其他”和“请”的语境信息，未完全满足原文的礼貌与递进询问意图。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00099568,
+ "api_key_env_var": "LLM_API_KEY"
+}

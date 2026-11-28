@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0628",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "ee1b0422e304b92fa8cab99f06c49a196b1f5dbd9e828ebea9d25d524f344630"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "43ebf94595b47c287331a08d8f5d88fa75f9f97ffe7dfd3aa8b09b6646df859f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:26.414+00:00",
+  "response_received_utc": "2026-11-27T21:54:36.395+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:26.414+00:00",
+  "latency_seconds": 9.982,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:26.414+00:00",
+    "received_utc": "2026-11-27T21:54:36.395+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.981,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Encore Deluxe Manual/ Battery powered'被错误切分为'手册/电池供电的'，实为'Encore Deluxe（型号名）+ 手动/电池供电型'；'Vacuum Erection Penis Pump'直译生硬且未作医学术语适配，应为'真空负压阴茎勃起辅助泵'；'plain box'译为'普通盒子'语义模糊，应体现隐私保护意图（如'无标识保密包装'）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语处理失当（如未识别'Manual/Battery powered'为并列动力类型而非'手册'），语法结构未重构导致歧义（斜杠被译为'/'而非'或'），但基本句序与主干信息保留完整\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文医疗健康类产品敏感语境：未规避直白解剖学术语（如'阴茎泵'易引发不适）、未采用国内医疗器械惯用表述（如'勃起功能障碍辅助装置'）、未适配隐私保护文化预期（'plain box'未转化为符合中国消费者对私密配送的认知表达）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离医疗器械专业语境：未使用《医疗器械分类目录》标准术语（如'负压勃起治疗仪'），未遵循CFDA文案规范（禁止将'penis pump'直译为含贬义或低俗联想的词汇），语言风格不符合B2C健康消费场景的合规性与人文关怀要求\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816467,
+   "id": "chatcmpl-8ccf9ae6-561b-9bf6-9466-97dec6e50967",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 389,
+    "prompt_tokens": 723,
+    "total_tokens": 1112
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Encore Deluxe Manual/ Battery powered'被错误切分为'手册/电池供电的'，实为'Encore Deluxe（型号名）+ 手动/电池供电型'；'Vacuum Erection Penis Pump'直译生硬且未作医学术语适配，应为'真空负压阴茎勃起辅助泵'；'plain box'译为'普通盒子'语义模糊，应体现隐私保护意图（如'无标识保密包装'）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语处理失当（如未识别'Manual/Battery powered'为并列动力类型而非'手册'），语法结构未重构导致歧义（斜杠被译为'/'而非'或'），但基本句序与主干信息保留完整\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文医疗健康类产品敏感语境：未规避直白解剖学术语（如'阴茎泵'易引发不适）、未采用国内医疗器械惯用表述（如'勃起功能障碍辅助装置'）、未适配隐私保护文化预期（'plain box'未转化为符合中国消费者对私密配送的认知表达）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离医疗器械专业语境：未使用《医疗器械分类目录》标准术语（如'负压勃起治疗仪'），未遵循CFDA文案规范（禁止将'penis pump'直译为含贬义或低俗联想的词汇），语言风格不符合B2C健康消费场景的合规性与人文关怀要求\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'Encore Deluxe Manual/ Battery powered'被错误切分为'手册/电池供电的'，实为'Encore Deluxe（型号名）+ 手动/电池供电型'；'Vacuum Erection Penis Pump'直译生硬且未作医学术语适配，应为'真空负压阴茎勃起辅助泵'；'plain box'译为'普通盒子'语义模糊，应体现隐私保护意图（如'无标识保密包装'）\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语处理失当（如未识别'Manual/Battery powered'为并列动力类型而非'手册'），语法结构未重构导致歧义（斜杠被译为'/'而非'或'），但基本句序与主干信息保留完整\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"完全忽略中文医疗健康类产品敏感语境：未规避直白解剖学术语（如'阴茎泵'易引发不适）、未采用国内医疗器械惯用表述（如'勃起功能障碍辅助装置'）、未适配隐私保护文化预期（'plain box'未转化为符合中国消费者对私密配送的认知表达）\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"严重脱离医疗器械专业语境：未使用《医疗器械分类目录》标准术语（如'负压勃起治疗仪'），未遵循CFDA文案规范（禁止将'penis pump'直译为含贬义或低俗联想的词汇），语言风格不符合B2C健康消费场景的合规性与人文关怀要求\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013564,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

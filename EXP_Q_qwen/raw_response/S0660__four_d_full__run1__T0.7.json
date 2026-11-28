@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0660",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "d26bdf10c730dc299f4abfc7b4473dbbe60bc29de2bc1980f65fd5b47b80790b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "e4c835c815bc6f5ef277521490ae692c3e85e2922c94cd4cd058d8b0c4d967af",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:55:25.250+00:00",
+  "response_received_utc": "2026-11-27T21:55:34.413+00:00",
+  "first_request_sent_utc": "2026-11-27T21:55:25.250+00:00",
+  "latency_seconds": 9.163,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:55:25.250+00:00",
+    "received_utc": "2026-11-27T21:55:34.413+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.163,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'tank'直译为'坦克'，严重误译；此处应为美式英语中对小型热水器（water heater）的俗称，属典型一词多义语境误判；'pre-war'未明确指代'二战前'，文化隐含信息丢失；'old pre-war apartment'的年代质感与居住现实感被弱化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'tank'和'pre-war'处理失当；语法结构虽通顺但导致语义完全偏离；未分阶段校验词汇、句法与语境一致性，造成基础准确性崩塌。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'tank'在美式住宅语境中特指储水式电/燃气热水器，是常见生活常识，中文应译为'热水器'或加注说明；'pre-war apartment'特指纽约等地1930年代前建造的老公寓，承载特定历史/房产文化，直译'战前'未锚定二战语境且缺失地域文化提示，引发目标读者认知错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离住宅设施与城市住房文化语境，未适配日常生活翻译场景；缺乏对目标读者（中文母语者）关于美式房屋设备常识的预设调整，亦未通过括号补充提供必要背景，导致理解障碍。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816526,
+   "id": "chatcmpl-32fb482f-9b54-949b-843b-0b374d2195f8",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 711,
+    "total_tokens": 1064
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'tank'直译为'坦克'，严重误译；此处应为美式英语中对小型热水器（water heater）的俗称，属典型一词多义语境误判；'pre-war'未明确指代'二战前'，文化隐含信息丢失；'old pre-war apartment'的年代质感与居住现实感被弱化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'tank'和'pre-war'处理失当；语法结构虽通顺但导致语义完全偏离；未分阶段校验词汇、句法与语境一致性，造成基础准确性崩塌。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'tank'在美式住宅语境中特指储水式电/燃气热水器，是常见生活常识，中文应译为'热水器'或加注说明；'pre-war apartment'特指纽约等地1930年代前建造的老公寓，承载特定历史/房产文化，直译'战前'未锚定二战语境且缺失地域文化提示，引发目标读者认知错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离住宅设施与城市住房文化语境，未适配日常生活翻译场景；缺乏对目标读者（中文母语者）关于美式房屋设备常识的预设调整，亦未通过括号补充提供必要背景，导致理解障碍。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'tank'直译为'坦克'，严重误译；此处应为美式英语中对小型热水器（water heater）的俗称，属典型一词多义语境误判；'pre-war'未明确指代'二战前'，文化隐含信息丢失；'old pre-war apartment'的年代质感与居住现实感被弱化。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'tank'和'pre-war'处理失当；语法结构虽通顺但导致语义完全偏离；未分阶段校验词汇、句法与语境一致性，造成基础准确性崩塌。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'tank'在美式住宅语境中特指储水式电/燃气热水器，是常见生活常识，中文应译为'热水器'或加注说明；'pre-war apartment'特指纽约等地1930年代前建造的老公寓，承载特定历史/房产文化，直译'战前'未锚定二战语境且缺失地域文化提示，引发目标读者认知错位。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文完全脱离住宅设施与城市住房文化语境，未适配日常生活翻译场景；缺乏对目标读者（中文母语者）关于美式房屋设备常识的预设调整，亦未通过括号补充提供必要背景，导致理解障碍。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012748,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

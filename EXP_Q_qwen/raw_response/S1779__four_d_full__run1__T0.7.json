@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1779",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "valid",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "827e7066da4c7f7499792518a18044465463e9f74756d80268b45cceb5721ad2"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "011e67ddad6527edbed717f7b5ba3bbcefe79b8fa4b74d09e665ca0e8e328d65",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:39:01.104+00:00",
+  "response_received_utc": "2026-11-27T21:39:11.386+00:00",
+  "first_request_sent_utc": "2026-11-27T21:39:01.104+00:00",
+  "latency_seconds": 10.281,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:39:01.104+00:00",
+    "received_utc": "2026-11-27T21:39:11.386+00:00",
+    "http_status": 200,
+    "latency_seconds": 10.281,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但'此范围'指代模糊（源文未明示是粘稠度范围还是操作参数范围），且'will cause leakage'过于绝对化，原文'会引起'含可能性语气，未体现条件性与程度；无实质性语义遗漏或误词，'viscosity'和'leakage'准确，'do not exceed this range'略显生硬但可接受。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'溶液粘稠度'译为'viscosity of the solution'恰当；含义整体准确，但'otherwise it will cause leakage'存在逻辑衔接生硬问题（未明确'此范围'所指，缺乏前文锚定）；语法正确但因果连接不够严谨；段落结构简洁，但专业指令的权威性与警示力度稍弱于中文源文。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"无文化习语或地域特有表达，'leakage'是技术文档通用术语，符合英语母语读者对设备安全警告的预期表达规范；被动/客观语气、祈使句结构（'please consider... do not exceed...'）完全适配国际医疗器械/实验室耗材说明书的跨文化惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配实验室/工业流体处理场景，术语准确；但'consider the viscosity'略显口语化，专业文档更倾向直接限定（e.g., 'adjust usage according to solution viscosity' or 'ensure viscosity remains within X–Y cP'）；未提供'此范围'的具体数值或参照系，削弱了在技术语境下的可操作性。\"},\n  \"overall_score\": 4.2\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815542,
+   "id": "chatcmpl-4e3406f9-89ec-9ff0-b956-714aab097da7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 719,
+    "total_tokens": 1126
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但'此范围'指代模糊（源文未明示是粘稠度范围还是操作参数范围），且'will cause leakage'过于绝对化，原文'会引起'含可能性语气，未体现条件性与程度；无实质性语义遗漏或误词，'viscosity'和'leakage'准确，'do not exceed this range'略显生硬但可接受。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'溶液粘稠度'译为'viscosity of the solution'恰当；含义整体准确，但'otherwise it will cause leakage'存在逻辑衔接生硬问题（未明确'此范围'所指，缺乏前文锚定）；语法正确但因果连接不够严谨；段落结构简洁，但专业指令的权威性与警示力度稍弱于中文源文。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"无文化习语或地域特有表达，'leakage'是技术文档通用术语，符合英语母语读者对设备安全警告的预期表达规范；被动/客观语气、祈使句结构（'please consider... do not exceed...'）完全适配国际医疗器械/实验室耗材说明书的跨文化惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配实验室/工业流体处理场景，术语准确；但'consider the viscosity'略显口语化，专业文档更倾向直接限定（e.g., 'adjust usage according to solution viscosity' or 'ensure viscosity remains within X–Y cP'）；未提供'此范围'的具体数值或参照系，削弱了在技术语境下的可操作性。\"},\n  \"overall_score\": 4.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本传达原意，但'此范围'指代模糊（源文未明示是粘稠度范围还是操作参数范围），且'will cause leakage'过于绝对化，原文'会引起'含可能性语气，未体现条件性与程度；无实质性语义遗漏或误词，'viscosity'和'leakage'准确，'do not exceed this range'略显生硬但可接受。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语'溶液粘稠度'译为'viscosity of the solution'恰当；含义整体准确，但'otherwise it will cause leakage'存在逻辑衔接生硬问题（未明确'此范围'所指，缺乏前文锚定）；语法正确但因果连接不够严谨；段落结构简洁，但专业指令的权威性与警示力度稍弱于中文源文。\"},\n  \"cultural_mapping\": {\"score\": 5, \"rationale\": \"无文化习语或地域特有表达，'leakage'是技术文档通用术语，符合英语母语读者对设备安全警告的预期表达规范；被动/客观语气、祈使句结构（'please consider... do not exceed...'）完全适配国际医疗器械/实验室耗材说明书的跨文化惯例。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"适配实验室/工业流体处理场景，术语准确；但'consider the viscosity'略显口语化，专业文档更倾向直接限定（e.g., 'adjust usage according to solution viscosity' or 'ensure viscosity remains within X–Y cP'）；未提供'此范围'的具体数值或参照系，削弱了在技术语境下的可操作性。\"},\n  \"overall_score\": 4.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013892,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

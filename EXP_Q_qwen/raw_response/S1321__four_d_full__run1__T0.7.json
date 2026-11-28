@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1321",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "916b8199dc594f2320e0c4b8bf02e89bf01e97e452141b15e0b20d67c3baf20d"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6961e3e542ee6ac070fce59ebab24fa7d8cf4a3a78a5f4736da5a26a58b01fbf",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:32:10.919+00:00",
+  "response_received_utc": "2026-11-27T21:32:22.073+00:00",
+  "first_request_sent_utc": "2026-11-27T21:32:10.919+00:00",
+  "latency_seconds": 11.155,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:32:10.919+00:00",
+    "received_utc": "2026-11-27T21:32:22.073+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.155,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将‘小孩’直译为‘a kid’，严重误译为‘购买一个孩子’，完全曲解源文‘给小孩用的（电脑）’这一所有格关系；‘软件己装’错译为过去时被动语态‘was installed’，忽略主语缺失及口语化语境；‘可以使用没问题’被拟人化归因于小孩而非电脑，造成逻辑荒谬；‘性能可以’弱化为‘was OK’，丢失原文对3D设计工作能力的肯定语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘小孩’未识别为受益者而非受事者，导致核心语义崩溃；语法上主谓宾错配（‘I bought a kid’）、时态误用、代词指代混乱（‘it’指代不清）；准确性全面失效；段落结构虽保留分句形式，但语义链条断裂；语法错误前置即已摧毁后续所有理解基础。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未做任何文化调适，将中文口语中常见的省略主语+所有格隐含逻辑（‘买了[给]小孩[用]的’）强行按字面英语语法直译，引发严重文化冒犯与伦理歧义；目标文化中‘buying a kid’触犯基本法律与道德禁忌，完全违背本地化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离IT硬件评测语境：未识别‘3D渲染’‘3D设计工作’为专业场景，未采用领域惯用表述（如‘for 3D rendering tasks’‘handles 3D design work well’）；语言风格未适配英文电商评论体（应简洁、客观、以设备为中心），反而制造荒诞人格化叙述。\"},\n  \"overall_score\": 1.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815131,
+   "id": "chatcmpl-4f510b8f-a2f0-99e0-945f-c81f2df7efd0",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 444,
+    "prompt_tokens": 752,
+    "total_tokens": 1196
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将‘小孩’直译为‘a kid’，严重误译为‘购买一个孩子’，完全曲解源文‘给小孩用的（电脑）’这一所有格关系；‘软件己装’错译为过去时被动语态‘was installed’，忽略主语缺失及口语化语境；‘可以使用没问题’被拟人化归因于小孩而非电脑，造成逻辑荒谬；‘性能可以’弱化为‘was OK’，丢失原文对3D设计工作能力的肯定语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘小孩’未识别为受益者而非受事者，导致核心语义崩溃；语法上主谓宾错配（‘I bought a kid’）、时态误用、代词指代混乱（‘it’指代不清）；准确性全面失效；段落结构虽保留分句形式，但语义链条断裂；语法错误前置即已摧毁后续所有理解基础。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未做任何文化调适，将中文口语中常见的省略主语+所有格隐含逻辑（‘买了[给]小孩[用]的’）强行按字面英语语法直译，引发严重文化冒犯与伦理歧义；目标文化中‘buying a kid’触犯基本法律与道德禁忌，完全违背本地化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离IT硬件评测语境：未识别‘3D渲染’‘3D设计工作’为专业场景，未采用领域惯用表述（如‘for 3D rendering tasks’‘handles 3D design work well’）；语言风格未适配英文电商评论体（应简洁、客观、以设备为中心），反而制造荒诞人格化叙述。\"},\n  \"overall_score\": 1.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 1, \"rationale\": \"译文将‘小孩’直译为‘a kid’，严重误译为‘购买一个孩子’，完全曲解源文‘给小孩用的（电脑）’这一所有格关系；‘软件己装’错译为过去时被动语态‘was installed’，忽略主语缺失及口语化语境；‘可以使用没问题’被拟人化归因于小孩而非电脑，造成逻辑荒谬；‘性能可以’弱化为‘was OK’，丢失原文对3D设计工作能力的肯定语气。\"},\n  \"prompt_routing\": {\"score\": 1, \"rationale\": \"关键术语‘小孩’未识别为受益者而非受事者，导致核心语义崩溃；语法上主谓宾错配（‘I bought a kid’）、时态误用、代词指代混乱（‘it’指代不清）；准确性全面失效；段落结构虽保留分句形式，但语义链条断裂；语法错误前置即已摧毁后续所有理解基础。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"译文未做任何文化调适，将中文口语中常见的省略主语+所有格隐含逻辑（‘买了[给]小孩[用]的’）强行按字面英语语法直译，引发严重文化冒犯与伦理歧义；目标文化中‘buying a kid’触犯基本法律与道德禁忌，完全违背本地化表达规范。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"完全脱离IT硬件评测语境：未识别‘3D渲染’‘3D设计工作’为专业场景，未采用领域惯用表述（如‘for 3D rendering tasks’‘handles 3D design work well’）；语言风格未适配英文电商评论体（应简洁、客观、以设备为中心），反而制造荒诞人格化叙述。\"},\n  \"overall_score\": 1.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014896,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

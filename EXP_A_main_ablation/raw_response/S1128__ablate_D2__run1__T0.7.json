@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1128",
+ "condition": "ablate_D2",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a2e78717c9f5fb8dd8da58bc1048ff49dc9f815d3dd3b6c96bd6503e4822747e"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "8b1f152adac5666b02012a4afc9d3354425cd085a0cfd676405d1c3d24b1dafb",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:13:07.536+00:00",
+  "response_received_utc": "2026-11-27T22:13:09.176+00:00",
+  "first_request_sent_utc": "2026-11-27T22:13:07.536+00:00",
+  "latency_seconds": 1.641,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:13:07.536+00:00",
+    "received_utc": "2026-11-27T22:13:09.176+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.641,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "d37837fe-1809-44a1-9fbe-48d27c0777c8",
+   "object": "chat.completion",
+   "created": 1795817587,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但人称代词“they”与源文隐含的单数作者不一致，且“suspense geeks”可能带有贬义，与“悬疑怪才”的褒义色彩有偏差；“serious nonsense”较好地传达了“一本正经地胡说八道”的幽默意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未启用提示路由维度，但译文未涉及复杂指令，仅需直接翻译，故给中等分。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“suspense geeks”试图映射“悬疑怪才”，但“geek”在目标文化中可能带有书呆子气，不完全对应“怪才”的褒义；书名翻译“Strange Stories”虽可理解，但“异闻录”的文化内涵（奇闻异事录）未充分体现。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了出版行业的背景，但“Foreign Code”系列名可能让目标读者困惑，缺乏必要的文化背景说明；整体语言风格平实，但专业术语处理不够精准。\"\n  },\n  \"overall_score\": 3.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 632,
+    "completion_tokens": 309,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 248
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但人称代词“they”与源文隐含的单数作者不一致，且“suspense geeks”可能带有贬义，与“悬疑怪才”的褒义色彩有偏差；“serious nonsense”较好地传达了“一本正经地胡说八道”的幽默意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未启用提示路由维度，但译文未涉及复杂指令，仅需直接翻译，故给中等分。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“suspense geeks”试图映射“悬疑怪才”，但“geek”在目标文化中可能带有书呆子气，不完全对应“怪才”的褒义；书名翻译“Strange Stories”虽可理解，但“异闻录”的文化内涵（奇闻异事录）未充分体现。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了出版行业的背景，但“Foreign Code”系列名可能让目标读者困惑，缺乏必要的文化背景说明；整体语言风格平实，但专业术语处理不够精准。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\n    \"score\": 3,\n    \"rationale\": \"译文基本传达了主要信息，但人称代词“they”与源文隐含的单数作者不一致，且“suspense geeks”可能带有贬义，与“悬疑怪才”的褒义色彩有偏差；“serious nonsense”较好地传达了“一本正经地胡说八道”的幽默意味。\"\n  },\n  \"prompt_routing\": {\n    \"score\": 3,\n    \"rationale\": \"未启用提示路由维度，但译文未涉及复杂指令，仅需直接翻译，故给中等分。\"\n  },\n  \"cultural_mapping\": {\n    \"score\": 3,\n    \"rationale\": \"“suspense geeks”试图映射“悬疑怪才”，但“geek”在目标文化中可能带有书呆子气，不完全对应“怪才”的褒义；书名翻译“Strange Stories”虽可理解，但“异闻录”的文化内涵（奇闻异事录）未充分体现。\"\n  },\n  \"contextual_grounding\": {\n    \"score\": 3,\n    \"rationale\": \"译文适配了出版行业的背景，但“Foreign Code”系列名可能让目标读者困惑，缺乏必要的文化背景说明；整体语言风格平实，但专业术语处理不够精准。\"\n  },\n  \"overall_score\": 3.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00149168,
+ "api_key_env_var": "LLM_API_KEY"
+}

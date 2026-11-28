@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1060",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "42aeaf18e0546f3987be15a01aa3c366620c88dd2fdf1575baec07142b4fd1c3"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "10fb691717932abd6615725edb68ed698bb9c46e3064be1d4edb54ea5f1058a4",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:32:24.575+00:00",
+  "response_received_utc": "2026-11-27T22:32:35.861+00:00",
+  "first_request_sent_utc": "2026-11-27T22:32:24.575+00:00",
+  "latency_seconds": 11.285,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:32:24.575+00:00",
+    "received_utc": "2026-11-27T22:32:35.861+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.285,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误，如'public review'误译'大众点评'（应为Dazhong Dianping或Meituan Dianping），'high iron actually home'是'高铁居然之家'的逐字错译，完全丢失品牌名'Gao Tie Juran Home'及专有名词属性；'looking for decoration company, on the public review'语法破碎、逻辑断裂，未传达'就上大众点评'的号召性语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并路由源文中的核心功能信息（商户信息查询、平台导流）和行动指令（找公司→上平台），将'装修公司'直译为'decoration company'虽可接受，但未采用更地道的'home renovation contractor'，且缺失'就上…'这一关键提示动词，导致用户行动路径断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"严重缺乏文化适配：'居然之家'作为全国知名家居连锁品牌，必须音译+必要释义（e.g., Juran Home — a leading Chinese home furnishing retail chain），而译文用'actually home'造成荒谬歧义；'大众点评'作为本土O2O平台，不应译作字面意义的'public review'，需保留品牌名并加简要说明，否则海外读者无法识别其平台属性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离本地化服务语境：未体现乌鲁木齐地域性（Urumqi）与高铁站商圈关联，'高铁居然之家'实指'位于高铁站区域的居然之家门店'，而非字面‘高铁’+‘居然’，译文未通过介词结构（e.g., Juran Home near Urumqi High-Speed Railway Station）锚定真实地理与商业语境。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818745,
+   "id": "chatcmpl-eb72b0d5-7ed4-9745-9c6b-935b53c23468",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 450,
+    "prompt_tokens": 719,
+    "total_tokens": 1169
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误，如'public review'误译'大众点评'（应为Dazhong Dianping或Meituan Dianping），'high iron actually home'是'高铁居然之家'的逐字错译，完全丢失品牌名'Gao Tie Juran Home'及专有名词属性；'looking for decoration company, on the public review'语法破碎、逻辑断裂，未传达'就上大众点评'的号召性语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并路由源文中的核心功能信息（商户信息查询、平台导流）和行动指令（找公司→上平台），将'装修公司'直译为'decoration company'虽可接受，但未采用更地道的'home renovation contractor'，且缺失'就上…'这一关键提示动词，导致用户行动路径断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"严重缺乏文化适配：'居然之家'作为全国知名家居连锁品牌，必须音译+必要释义（e.g., Juran Home — a leading Chinese home furnishing retail chain），而译文用'actually home'造成荒谬歧义；'大众点评'作为本土O2O平台，不应译作字面意义的'public review'，需保留品牌名并加简要说明，否则海外读者无法识别其平台属性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离本地化服务语境：未体现乌鲁木齐地域性（Urumqi）与高铁站商圈关联，'高铁居然之家'实指'位于高铁站区域的居然之家门店'，而非字面‘高铁’+‘居然’，译文未通过介词结构（e.g., Juran Home near Urumqi High-Speed Railway Station）锚定真实地理与商业语境。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误，如'public review'误译'大众点评'（应为Dazhong Dianping或Meituan Dianping），'high iron actually home'是'高铁居然之家'的逐字错译，完全丢失品牌名'Gao Tie Juran Home'及专有名词属性；'looking for decoration company, on the public review'语法破碎、逻辑断裂，未传达'就上大众点评'的号召性语义。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未能准确识别并路由源文中的核心功能信息（商户信息查询、平台导流）和行动指令（找公司→上平台），将'装修公司'直译为'decoration company'虽可接受，但未采用更地道的'home renovation contractor'，且缺失'就上…'这一关键提示动词，导致用户行动路径断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"严重缺乏文化适配：'居然之家'作为全国知名家居连锁品牌，必须音译+必要释义（e.g., Juran Home — a leading Chinese home furnishing retail chain），而译文用'actually home'造成荒谬歧义；'大众点评'作为本土O2O平台，不应译作字面意义的'public review'，需保留品牌名并加简要说明，否则海外读者无法识别其平台属性。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离本地化服务语境：未体现乌鲁木齐地域性（Urumqi）与高铁站商圈关联，'高铁居然之家'实指'位于高铁站区域的居然之家门店'，而非字面‘高铁’+‘居然’，译文未通过介词结构（e.g., Juran Home near Urumqi High-Speed Railway Station）锚定真实地理与商业语境。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0014752,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

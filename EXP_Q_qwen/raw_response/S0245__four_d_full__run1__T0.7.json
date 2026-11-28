@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0245",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "4221bdaf9c9a28526d9c52da139d36aa48dc59336baf841b2750fc2600d52ece"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "208731d90650882daacc8f2034c340252396a34a34b468ac6a9c07f42e7e3571",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:52:19.687+00:00",
+  "response_received_utc": "2026-11-27T21:52:29.600+00:00",
+  "first_request_sent_utc": "2026-11-27T21:52:19.687+00:00",
+  "latency_seconds": 9.914,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:52:19.687+00:00",
+    "received_utc": "2026-11-27T21:52:29.600+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.914,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'moment'被直译为'时刻'，完全偏离源文口语化催促语境下的'稍等一下/立刻'含义；'Pleaae'明显是'Please'的拼写错误，但译文未做任何纠错或语境补偿，导致语义失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'moment'译为'时刻'属典型一词多义误判（此处应译作'稍候/马上/即刻'），语法结构虽表面完整，但准确性崩塌；段落结构单一且未体现原句的即时性语气，整体反馈链条断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行任何文化映射：英语中'check your mail moment'是IT支持场景下非正式、高时效性的提示语，中文对应应为'请立即查收邮件'或'稍等，正在检查您的邮件'，而'时刻'生硬僵化，违背中文服务用语的自然节奏与礼貌惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配技术客服语境——该句极可能出自系统自动提示或人工响应，需兼顾清晰性、紧迫感与用户友好度，译文既无专业领域适配（如'邮件'未明确是'收件箱'还是'系统通知'），也缺失中文数字服务场景惯用的动词动态（如'查收''查看''刷新'）和语气助词（'请稍候''马上为您...'）。\"},\n  \"overall_score\": 1.5\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816340,
+   "id": "chatcmpl-9471d11f-f694-913e-807d-5f899a922ade",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 692,
+    "total_tokens": 1077
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'moment'被直译为'时刻'，完全偏离源文口语化催促语境下的'稍等一下/立刻'含义；'Pleaae'明显是'Please'的拼写错误，但译文未做任何纠错或语境补偿，导致语义失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'moment'译为'时刻'属典型一词多义误判（此处应译作'稍候/马上/即刻'），语法结构虽表面完整，但准确性崩塌；段落结构单一且未体现原句的即时性语气，整体反馈链条断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行任何文化映射：英语中'check your mail moment'是IT支持场景下非正式、高时效性的提示语，中文对应应为'请立即查收邮件'或'稍等，正在检查您的邮件'，而'时刻'生硬僵化，违背中文服务用语的自然节奏与礼貌惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配技术客服语境——该句极可能出自系统自动提示或人工响应，需兼顾清晰性、紧迫感与用户友好度，译文既无专业领域适配（如'邮件'未明确是'收件箱'还是'系统通知'），也缺失中文数字服务场景惯用的动词动态（如'查收''查看''刷新'）和语气助词（'请稍候''马上为您...'）。\"},\n  \"overall_score\": 1.5\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"存在严重误译：'moment'被直译为'时刻'，完全偏离源文口语化催促语境下的'稍等一下/立刻'含义；'Pleaae'明显是'Please'的拼写错误，但译文未做任何纠错或语境补偿，导致语义失真。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'moment'译为'时刻'属典型一词多义误判（此处应译作'稍候/马上/即刻'），语法结构虽表面完整，但准确性崩塌；段落结构单一且未体现原句的即时性语气，整体反馈链条断裂。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"未进行任何文化映射：英语中'check your mail moment'是IT支持场景下非正式、高时效性的提示语，中文对应应为'请立即查收邮件'或'稍等，正在检查您的邮件'，而'时刻'生硬僵化，违背中文服务用语的自然节奏与礼貌惯例。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"完全不适配技术客服语境——该句极可能出自系统自动提示或人工响应，需兼顾清晰性、紧迫感与用户友好度，译文既无专业领域适配（如'邮件'未明确是'收件箱'还是'系统通知'），也缺失中文数字服务场景惯用的动词动态（如'查收''查看''刷新'）和语气助词（'请稍候''马上为您...'）。\"},\n  \"overall_score\": 1.5\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.5,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013236,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

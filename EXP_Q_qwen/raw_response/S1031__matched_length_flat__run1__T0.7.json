@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1031",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "9cf40a585a2be2a3ff151b61345bfdc7491609efd5f7c73d9d80a7bf9537548f"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "66b03af8bfbf5d248bba06ea0abcda15421d92e814575a29d777694d2bb1980e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:46:23.023+00:00",
+  "response_received_utc": "2026-11-27T21:46:32.474+00:00",
+  "first_request_sent_utc": "2026-11-27T21:46:23.023+00:00",
+  "latency_seconds": 9.452,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:46:23.023+00:00",
+    "received_utc": "2026-11-27T21:46:32.474+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.452,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误，如'not famous enough'曲解了'没名气'的褒义调侃语境，'can not sell the price'语法与语义皆错，'thousand yuan beat of the enjoyment is not fragrant'完全无法传达原文幽默反问语气和'不香吗'的网络流行语效果。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文劝说性、口语化、带调侃语气的指令意图，将建议性表达处理为生硬直译，丢失'建议…不如…何乐不为'的逻辑脉络与修辞节奏，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'不香吗'作为中文互联网高频反问修辞，承载强烈情感共鸣与轻松调侃文化负载，译文直译'is not fragrant'彻底误读文化语用，且'prince'未大写品牌名、'Dunlop's'错误加所有格，暴露对国际体育品牌惯例缺乏认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离羽毛球消费语境：未识别'二手好球拍'隐含的性价比决策逻辑，'500、600就很好了'指人民币而非美元，'千元拍'特指¥1000级性能体验，但译文模糊货币单位、混淆价值锚点，导致目标读者无法建立真实购买参照。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815984,
+   "id": "chatcmpl-9f25e2eb-3cf1-94f7-b505-e46ab1fbf67c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 797,
+    "total_tokens": 1160
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误，如'not famous enough'曲解了'没名气'的褒义调侃语境，'can not sell the price'语法与语义皆错，'thousand yuan beat of the enjoyment is not fragrant'完全无法传达原文幽默反问语气和'不香吗'的网络流行语效果。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文劝说性、口语化、带调侃语气的指令意图，将建议性表达处理为生硬直译，丢失'建议…不如…何乐不为'的逻辑脉络与修辞节奏，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'不香吗'作为中文互联网高频反问修辞，承载强烈情感共鸣与轻松调侃文化负载，译文直译'is not fragrant'彻底误读文化语用，且'prince'未大写品牌名、'Dunlop's'错误加所有格，暴露对国际体育品牌惯例缺乏认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离羽毛球消费语境：未识别'二手好球拍'隐含的性价比决策逻辑，'500、600就很好了'指人民币而非美元，'千元拍'特指¥1000级性能体验，但译文模糊货币单位、混淆价值锚点，导致目标读者无法建立真实购买参照。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在大量语义错误，如'not famous enough'曲解了'没名气'的褒义调侃语境，'can not sell the price'语法与语义皆错，'thousand yuan beat of the enjoyment is not fragrant'完全无法传达原文幽默反问语气和'不香吗'的网络流行语效果。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未遵循源文劝说性、口语化、带调侃语气的指令意图，将建议性表达处理为生硬直译，丢失'建议…不如…何乐不为'的逻辑脉络与修辞节奏，提示意图严重偏移。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"'不香吗'作为中文互联网高频反问修辞，承载强烈情感共鸣与轻松调侃文化负载，译文直译'is not fragrant'彻底误读文化语用，且'prince'未大写品牌名、'Dunlop's'错误加所有格，暴露对国际体育品牌惯例缺乏认知。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离羽毛球消费语境：未识别'二手好球拍'隐含的性价比决策逻辑，'500、600就很好了'指人民币而非美元，'千元拍'特指¥1000级性能体验，但译文模糊货币单位、混淆价值锚点，导致目标读者无法建立真实购买参照。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0013636,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

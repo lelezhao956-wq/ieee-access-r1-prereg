@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0137",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "holdout",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "10ad817ec1b1dc94ac37053c5c02091a32e4d75f4376d1b8c9c62bbaf01fba84"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "0732fbaab9e990222734d2f20dc4c294e67943bf54258bd1e9f6a2f3435a832f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:54:34.041+00:00",
+  "response_received_utc": "2026-11-27T21:54:42.541+00:00",
+  "first_request_sent_utc": "2026-11-27T21:54:34.041+00:00",
+  "latency_seconds": 8.5,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:54:34.041+00:00",
+    "received_utc": "2026-11-27T21:54:42.541+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.5,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘sign out and sign in back’被误译为‘签署并返回登录’，完全丢失‘退出再重新登录’的动作逻辑）和误译（‘sign out’译作‘签署’属根本性术语错误；‘back from your ereader’结构错解导致‘从电子阅读器返回登录’语义荒谬）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘sign out’‘sign in’未按技术场景正确译为‘退出’‘重新登录’；语法结构混乱（插入逗号割裂指令、动词搭配失当），准确性严重不足，段落逻辑断裂，整体一致性缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用中文数字产品用户熟悉的标准化提示语（如‘请先退出，再重新登录’），但‘电子阅读器’一词符合目标文化技术认知，无明显文化习语误用，文化适配处于基础合格线边缘\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配人机交互界面（UI）提示语的简洁性、指令性与用户友好性规范，不符合中文数字产品本地化惯例（如缺少‘请’字礼貌结构失衡、动词顺序违背中文操作流程直觉）\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816475,
+   "id": "chatcmpl-9e388592-d0e4-9391-a639-d093e01942d7",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 713,
+    "total_tokens": 1038
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘sign out and sign in back’被误译为‘签署并返回登录’，完全丢失‘退出再重新登录’的动作逻辑）和误译（‘sign out’译作‘签署’属根本性术语错误；‘back from your ereader’结构错解导致‘从电子阅读器返回登录’语义荒谬）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘sign out’‘sign in’未按技术场景正确译为‘退出’‘重新登录’；语法结构混乱（插入逗号割裂指令、动词搭配失当），准确性严重不足，段落逻辑断裂，整体一致性缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用中文数字产品用户熟悉的标准化提示语（如‘请先退出，再重新登录’），但‘电子阅读器’一词符合目标文化技术认知，无明显文化习语误用，文化适配处于基础合格线边缘\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配人机交互界面（UI）提示语的简洁性、指令性与用户友好性规范，不符合中文数字产品本地化惯例（如缺少‘请’字礼貌结构失衡、动词顺序违背中文操作流程直觉）\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文存在严重语义遗漏（如‘sign out and sign in back’被误译为‘签署并返回登录’，完全丢失‘退出再重新登录’的动作逻辑）和误译（‘sign out’译作‘签署’属根本性术语错误；‘back from your ereader’结构错解导致‘从电子阅读器返回登录’语义荒谬）\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘sign out’‘sign in’未按技术场景正确译为‘退出’‘重新登录’；语法结构混乱（插入逗号割裂指令、动词搭配失当），准确性严重不足，段落逻辑断裂，整体一致性缺失\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"未使用中文数字产品用户熟悉的标准化提示语（如‘请先退出，再重新登录’），但‘电子阅读器’一词符合目标文化技术认知，无明显文化习语误用，文化适配处于基础合格线边缘\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"未适配人机交互界面（UI）提示语的简洁性、指令性与用户友好性规范，不符合中文数字产品本地化惯例（如缺少‘请’字礼貌结构失衡、动词顺序违背中文操作流程直觉）\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012204,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

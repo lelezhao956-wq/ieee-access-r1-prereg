@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1372",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "a54b78a936a0be227a34d0d7862afe4a2033025f3749eceb2087fcd6545f93c6"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6277370993e3a663992a6cb6efa295570ada3a5e8c4c9403a5e449002ba03a87",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:03:04.495+00:00",
+  "response_received_utc": "2026-11-27T22:03:16.311+00:00",
+  "first_request_sent_utc": "2026-11-27T22:03:04.495+00:00",
+  "latency_seconds": 11.816,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:03:04.495+00:00",
+    "received_utc": "2026-11-27T22:03:16.311+00:00",
+    "http_status": 200,
+    "latency_seconds": 11.816,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义，如'版800个拓展知识1000篇权威美文2000句经典语录3'被机械直译为混乱无语法的英文短语，未识别其作为图书副标题的结构化信息（如‘第8版’‘含800个拓展知识点’等），且重复‘[genuine book]’未处理中文重复强调的修辞意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确解析源文的信息层级与功能：将书名、卷名、版本说明、内容亮点、营销标签混作一串无标点堆砌，完全丢失原书名应有的出版元数据逻辑（如‘书信卷’应译为‘Letters Volume’而非括号内孤立词），提示意图（图书宣传语）未被有效路由到目标语言表达规范。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语出版语境中同类图书标题惯例——中文强调‘正版’反映盗版焦虑，英语对应应为‘Authentic Edition’或出版社官方标识，而非字面重复‘genuine book’；‘美得令人窒息’直译‘breathtakingly beautiful’虽字面可通，但用于书信集标题显得浮夸失当，缺乏英语人文类读物标题的克制与文雅。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文彻底脱离图书营销文本的实际使用场景：无空格分隔数字与名词（如‘800 expanded knowledge’）、缺失冠词和介词、大小写随意（‘Letters Volume’首字母大写不一致）、重复标签未合并，导致无法被英语读者识别为真实出版物标题，丧失基本可读性与可信度。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816985,
+   "id": "chatcmpl-93d53cea-8eaf-926f-a3c7-9f291fcf6749",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 436,
+    "prompt_tokens": 745,
+    "total_tokens": 1181
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义，如'版800个拓展知识1000篇权威美文2000句经典语录3'被机械直译为混乱无语法的英文短语，未识别其作为图书副标题的结构化信息（如‘第8版’‘含800个拓展知识点’等），且重复‘[genuine book]’未处理中文重复强调的修辞意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确解析源文的信息层级与功能：将书名、卷名、版本说明、内容亮点、营销标签混作一串无标点堆砌，完全丢失原书名应有的出版元数据逻辑（如‘书信卷’应译为‘Letters Volume’而非括号内孤立词），提示意图（图书宣传语）未被有效路由到目标语言表达规范。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语出版语境中同类图书标题惯例——中文强调‘正版’反映盗版焦虑，英语对应应为‘Authentic Edition’或出版社官方标识，而非字面重复‘genuine book’；‘美得令人窒息’直译‘breathtakingly beautiful’虽字面可通，但用于书信集标题显得浮夸失当，缺乏英语人文类读物标题的克制与文雅。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文彻底脱离图书营销文本的实际使用场景：无空格分隔数字与名词（如‘800 expanded knowledge’）、缺失冠词和介词、大小写随意（‘Letters Volume’首字母大写不一致）、重复标签未合并，导致无法被英语读者识别为真实出版物标题，丧失基本可读性与可信度。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重偏离源文语义，如'版800个拓展知识1000篇权威美文2000句经典语录3'被机械直译为混乱无语法的英文短语，未识别其作为图书副标题的结构化信息（如‘第8版’‘含800个拓展知识点’等），且重复‘[genuine book]’未处理中文重复强调的修辞意图。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未正确解析源文的信息层级与功能：将书名、卷名、版本说明、内容亮点、营销标签混作一串无标点堆砌，完全丢失原书名应有的出版元数据逻辑（如‘书信卷’应译为‘Letters Volume’而非括号内孤立词），提示意图（图书宣传语）未被有效路由到目标语言表达规范。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"未适配英语出版语境中同类图书标题惯例——中文强调‘正版’反映盗版焦虑，英语对应应为‘Authentic Edition’或出版社官方标识，而非字面重复‘genuine book’；‘美得令人窒息’直译‘breathtakingly beautiful’虽字面可通，但用于书信集标题显得浮夸失当，缺乏英语人文类读物标题的克制与文雅。\"},\n  \"contextual_grounding\": {\"score\": 1, \"rationale\": \"译文彻底脱离图书营销文本的实际使用场景：无空格分隔数字与名词（如‘800 expanded knowledge’）、缺失冠词和介词、大小写随意（‘Letters Volume’首字母大写不一致）、重复标签未合并，导致无法被英语读者识别为真实出版物标题，丧失基本可读性与可信度。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.001468,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

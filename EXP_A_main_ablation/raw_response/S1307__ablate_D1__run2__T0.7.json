@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1307",
+ "condition": "ablate_D1",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "434fd64eba9ce167721d94bcd97deaf1aad49f8e631e644e206a93d0edfe18bc"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "74e454e207442f29a2f38c48166f98b65b4ea5eb099ac8ab34afdf7650afc086",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:50:41.912+00:00",
+  "response_received_utc": "2026-11-27T22:50:43.083+00:00",
+  "first_request_sent_utc": "2026-11-27T22:50:41.912+00:00",
+  "latency_seconds": 1.171,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:50:41.912+00:00",
+    "received_utc": "2026-11-27T22:50:43.083+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.171,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "7ef8f97c-d939-4b5f-a809-be419c4b194c",
+   "object": "chat.completion",
+   "created": 1795819842,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'个'字型被误译为'G'，'人肉靶子'译为'Human flesh target'不自然，且引号位置错误造成语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未正确识别'个'字型等关键术语，译文准确性差，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'个'字型是中文特有表达，译文未做文化调整，导致目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络传闻的语境，引号错误和生硬表达影响理解。\"},\n  \"overall_score\": 2.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 661,
+    "completion_tokens": 192,
+    "total_tokens": 853,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 149
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'个'字型被误译为'G'，'人肉靶子'译为'Human flesh target'不自然，且引号位置错误造成语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未正确识别'个'字型等关键术语，译文准确性差，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'个'字型是中文特有表达，译文未做文化调整，导致目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络传闻的语境，引号错误和生硬表达影响理解。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"关键术语'个'字型被误译为'G'，'人肉靶子'译为'Human flesh target'不自然，且引号位置错误造成语义混乱。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"未正确识别'个'字型等关键术语，译文准确性差，错误类型包括误译和语义丢失。\"},\n  \"cultural_mapping\": {\"score\": 2, \"rationale\": \"'个'字型是中文特有表达，译文未做文化调整，导致目标读者难以理解。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文未适配网络传闻的语境，引号错误和生硬表达影响理解。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00092724,
+ "api_key_env_var": "LLM_API_KEY"
+}

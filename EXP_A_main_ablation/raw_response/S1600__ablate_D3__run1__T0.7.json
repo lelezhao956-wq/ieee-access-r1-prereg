@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1600",
+ "condition": "ablate_D3",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "2d5904884f9aaf6339287145cd4978c30a7452a10554910b1857fbbae527906b"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "c7d7cad7c38c177d644f5404c11852ca6817dd48170a51ffa6c08b8ed93fa0e7",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:40:33.510+00:00",
+  "response_received_utc": "2026-11-27T21:40:35.225+00:00",
+  "first_request_sent_utc": "2026-11-27T21:40:33.510+00:00",
+  "latency_seconds": 1.714,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:40:33.510+00:00",
+    "received_utc": "2026-11-27T21:40:35.225+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.714,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "aeb7bb6a-7c20-4027-ab5a-34a3927f68e1",
+   "object": "chat.completion",
+   "created": 1795815633,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要信息，但'很难再拿到'译为'it is difficult to acquire'弱化了'再'的持续否定含义，且'广告投放'译为'advertising delivery'虽可接受但不如'ad delivery'或'advertising placement'专业。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'隐私政策'、'用户数据信息'、'广告投放效率'基本译出，但'广告投放'的译法不够地道，整体语义传达准确，语法结构清晰，无明显歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的技术语境，Apple和Meta作为专有名词无需文化转换，但'广告投放'的翻译在英语广告技术领域不够本地化。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文符合专业领域要求，术语使用基本恰当，但'advertising delivery'在广告技术语境中不如'ad delivery'常见，且未明确体现'再'的语义，背景信息传达足够。\"},\n  \"overall_score\": 4.0\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 572,
+    "completion_tokens": 270,
+    "total_tokens": 842,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 444
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要信息，但'很难再拿到'译为'it is difficult to acquire'弱化了'再'的持续否定含义，且'广告投放'译为'advertising delivery'虽可接受但不如'ad delivery'或'advertising placement'专业。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'隐私政策'、'用户数据信息'、'广告投放效率'基本译出，但'广告投放'的译法不够地道，整体语义传达准确，语法结构清晰，无明显歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的技术语境，Apple和Meta作为专有名词无需文化转换，但'广告投放'的翻译在英语广告技术领域不够本地化。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文符合专业领域要求，术语使用基本恰当，但'advertising delivery'在广告技术语境中不如'ad delivery'常见，且未明确体现'再'的语义，背景信息传达足够。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文准确传达了源文的主要信息，但'很难再拿到'译为'it is difficult to acquire'弱化了'再'的持续否定含义，且'广告投放'译为'advertising delivery'虽可接受但不如'ad delivery'或'advertising placement'专业。\"},\n  \"prompt_routing\": {\"score\": 4, \"rationale\": \"关键术语如'隐私政策'、'用户数据信息'、'广告投放效率'基本译出，但'广告投放'的译法不够地道，整体语义传达准确，语法结构清晰，无明显歧义。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化的技术语境，Apple和Meta作为专有名词无需文化转换，但'广告投放'的翻译在英语广告技术领域不够本地化。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文符合专业领域要求，术语使用基本恰当，但'advertising delivery'在广告技术语境中不如'ad delivery'常见，且未明确体现'再'的语义，背景信息传达足够。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00152656,
+ "api_key_env_var": "LLM_API_KEY"
+}

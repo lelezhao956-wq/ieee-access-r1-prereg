@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0688",
+ "condition": "four_d_full",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "01b5ab5d05f2c3815815440351a35a22b20da16719c4055ea4801e055803bef4"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "6d3f25b90f31123157b6ea308dd966c72758362ca4eaf85ff17c39474b06c8ba",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:26:45.142+00:00",
+  "response_received_utc": "2026-11-27T22:26:54.143+00:00",
+  "first_request_sent_utc": "2026-11-27T22:26:45.142+00:00",
+  "latency_seconds": 9.001,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:26:45.142+00:00",
+    "received_utc": "2026-11-27T22:26:54.143+00:00",
+    "http_status": 200,
+    "latency_seconds": 9.001,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'pet and smoke free environment' 直译为‘宠物和无烟环境’，严重误读逻辑关系：源文实指‘无宠物、无烟的生产环境’（即宠物禁入+禁止吸烟），而非‘有宠物且无烟’；‘pet free’被错误处理为‘宠物环境中’，造成语义完全颠倒。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘pet free’未识别为固定表达（意为‘无宠物’），误作名词性成分‘宠物环境’；语法结构错误导致主谓宾关系错置，准确性与结构清晰度均失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文无完全对应习语，但‘无宠物、无烟环境’是制造业/食品/美妆行业通用合规表述，译文未采用目标文化中惯用的否定前置式（如‘非宠物接触、无烟洁净环境’），仅字面直译，跨文化专业表达适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该短语典型用于产品标签或合规声明（如宠物用品、婴儿用品、医疗器械包材），需体现GMP/ISO洁净生产语境；译文未传递‘洁净生产条件’的专业内涵，也未适配中文消费者对‘无宠物’即防过敏原、防污染的认知期待。\"},\n  \"overall_score\": 2.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795818406,
+   "id": "chatcmpl-603b9729-444d-907a-9a9f-74286e5b383c",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 696,
+    "total_tokens": 1042
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'pet and smoke free environment' 直译为‘宠物和无烟环境’，严重误读逻辑关系：源文实指‘无宠物、无烟的生产环境’（即宠物禁入+禁止吸烟），而非‘有宠物且无烟’；‘pet free’被错误处理为‘宠物环境中’，造成语义完全颠倒。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘pet free’未识别为固定表达（意为‘无宠物’），误作名词性成分‘宠物环境’；语法结构错误导致主谓宾关系错置，准确性与结构清晰度均失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文无完全对应习语，但‘无宠物、无烟环境’是制造业/食品/美妆行业通用合规表述，译文未采用目标文化中惯用的否定前置式（如‘非宠物接触、无烟洁净环境’），仅字面直译，跨文化专业表达适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该短语典型用于产品标签或合规声明（如宠物用品、婴儿用品、医疗器械包材），需体现GMP/ISO洁净生产语境；译文未传递‘洁净生产条件’的专业内涵，也未适配中文消费者对‘无宠物’即防过敏原、防污染的认知期待。\"},\n  \"overall_score\": 2.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将 'pet and smoke free environment' 直译为‘宠物和无烟环境’，严重误读逻辑关系：源文实指‘无宠物、无烟的生产环境’（即宠物禁入+禁止吸烟），而非‘有宠物且无烟’；‘pet free’被错误处理为‘宠物环境中’，造成语义完全颠倒。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语‘pet free’未识别为固定表达（意为‘无宠物’），误作名词性成分‘宠物环境’；语法结构错误导致主谓宾关系错置，准确性与结构清晰度均失效。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"虽中文无完全对应习语，但‘无宠物、无烟环境’是制造业/食品/美妆行业通用合规表述，译文未采用目标文化中惯用的否定前置式（如‘非宠物接触、无烟洁净环境’），仅字面直译，跨文化专业表达适配不足。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"该短语典型用于产品标签或合规声明（如宠物用品、婴儿用品、医疗器械包材），需体现GMP/ISO洁净生产语境；译文未传递‘洁净生产条件’的专业内涵，也未适配中文消费者对‘无宠物’即防过敏原、防污染的认知期待。\"},\n  \"overall_score\": 2.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012488,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

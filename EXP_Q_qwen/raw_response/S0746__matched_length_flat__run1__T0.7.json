@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S0746",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "dea5581348f8d56aa380baa2180a32b7690cd350b0c6f1ecf4d188027faf784c"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "dcdb097b23feb6dd56d45c33373743fe96869e1e3f91e572e12e989659aa76e3",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:44:33.834+00:00",
+  "response_received_utc": "2026-11-27T21:44:42.499+00:00",
+  "first_request_sent_utc": "2026-11-27T21:44:33.834+00:00",
+  "latency_seconds": 8.664,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:44:33.834+00:00",
+    "received_utc": "2026-11-27T21:44:42.499+00:00",
+    "http_status": 200,
+    "latency_seconds": 8.664,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘trusted mounts’被误译为‘值得信赖的骑兵’（骑兵是兵种，而mounts指坐骑如马、战象等），属关键术语误译，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文结构清晰对应源文逻辑：标题‘Mounted Combat’→‘骑兵战斗’，动词短语‘Utilize…’→‘使用…并利用…’，功能描述完整映射，信息组织与源文提示意图高度一致。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Mounted Combat’在中文游戏/军事语境中惯用‘骑乘作战’或‘乘骑战斗’以强调人与坐骑协同；‘骑兵战斗’易被理解为骑兵兵种之间的对抗，弱化了‘驾驭坐骑作战’的跨物种协作文化内涵，存在术语惯例错位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于游戏或战术说明语境下整体可接受，‘战场’‘机动性’‘有效性’等关键词符合军事/游戏文本语域，但‘值得信赖的骑兵’可能引发玩家对单位类型（是兵种还是坐骑）的困惑，轻微削弱语境适配度。\"},\n  \"overall_score\": 4.0\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795815874,
+   "id": "chatcmpl-ac18424f-08e9-977b-91ca-ab6b71cd1b6a",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 692,
+    "total_tokens": 1022
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘trusted mounts’被误译为‘值得信赖的骑兵’（骑兵是兵种，而mounts指坐骑如马、战象等），属关键术语误译，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文结构清晰对应源文逻辑：标题‘Mounted Combat’→‘骑兵战斗’，动词短语‘Utilize…’→‘使用…并利用…’，功能描述完整映射，信息组织与源文提示意图高度一致。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Mounted Combat’在中文游戏/军事语境中惯用‘骑乘作战’或‘乘骑战斗’以强调人与坐骑协同；‘骑兵战斗’易被理解为骑兵兵种之间的对抗，弱化了‘驾驭坐骑作战’的跨物种协作文化内涵，存在术语惯例错位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于游戏或战术说明语境下整体可接受，‘战场’‘机动性’‘有效性’等关键词符合军事/游戏文本语域，但‘值得信赖的骑兵’可能引发玩家对单位类型（是兵种还是坐骑）的困惑，轻微削弱语境适配度。\"},\n  \"overall_score\": 4.0\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 4, \"rationale\": \"译文基本准确传达了源文核心语义，但‘trusted mounts’被误译为‘值得信赖的骑兵’（骑兵是兵种，而mounts指坐骑如马、战象等），属关键术语误译，导致语义偏差。\"},\n  \"prompt_routing\": {\"score\": 5, \"rationale\": \"译文结构清晰对应源文逻辑：标题‘Mounted Combat’→‘骑兵战斗’，动词短语‘Utilize…’→‘使用…并利用…’，功能描述完整映射，信息组织与源文提示意图高度一致。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"‘Mounted Combat’在中文游戏/军事语境中惯用‘骑乘作战’或‘乘骑战斗’以强调人与坐骑协同；‘骑兵战斗’易被理解为骑兵兵种之间的对抗，弱化了‘驾驭坐骑作战’的跨物种协作文化内涵，存在术语惯例错位。\"},\n  \"contextual_grounding\": {\"score\": 4, \"rationale\": \"译文置于游戏或战术说明语境下整体可接受，‘战场’‘机动性’‘有效性’等关键词符合军事/游戏文本语域，但‘值得信赖的骑兵’可能引发玩家对单位类型（是兵种还是坐骑）的困惑，轻微削弱语境适配度。\"},\n  \"overall_score\": 4.0\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 4.0,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0012136,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}

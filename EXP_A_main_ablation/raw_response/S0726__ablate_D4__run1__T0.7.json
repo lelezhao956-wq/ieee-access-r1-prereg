@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S0726",
+ "condition": "ablate_D4",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "enzh",
+ "split": "valid",
+ "src_lang_label": "英语",
+ "tgt_lang_label": "中文",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "98f3cbaad5f7f7878da62add6cec2d9259f1147e02a23e7b4d190719094ae2e8"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "d73537d29fea9b1f51d102d37876b03527de5912975756ce70ab35e3a6e9a56e",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:50:32.797+00:00",
+  "response_received_utc": "2026-11-27T21:50:34.643+00:00",
+  "first_request_sent_utc": "2026-11-27T21:50:32.797+00:00",
+  "latency_seconds": 1.845,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:50:32.797+00:00",
+    "received_utc": "2026-11-27T21:50:34.643+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.845,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "8ac633a1-9ae9-4f5d-a5b0-a9f2f7393f67",
+   "object": "chat.completion",
+   "created": 1795816232,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'18-year-old'仅译为'18岁'，丢失了'人'的语义，导致中文表达不完整且产生歧义；'digital marketing specialist'译法正确，但整体语义传达不充分。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'18-year-old'应译为'18岁的年轻人'，译法不当；语法上缺少中心词，准确性受损，整体一致性因结构问题而模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特定文化习语，但中文表达习惯要求年龄后接中心词，译文不符合目标文化表达规范，跨文化适应一般。\"},\n  \"overall_score\": 2.3\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 183,
+    "total_tokens": 734,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 295
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'18-year-old'仅译为'18岁'，丢失了'人'的语义，导致中文表达不完整且产生歧义；'digital marketing specialist'译法正确，但整体语义传达不充分。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'18-year-old'应译为'18岁的年轻人'，译法不当；语法上缺少中心词，准确性受损，整体一致性因结构问题而模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特定文化习语，但中文表达习惯要求年龄后接中心词，译文不符合目标文化表达规范，跨文化适应一般。\"},\n  \"overall_score\": 2.3\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文将'18-year-old'仅译为'18岁'，丢失了'人'的语义，导致中文表达不完整且产生歧义；'digital marketing specialist'译法正确，但整体语义传达不充分。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"关键术语'18-year-old'应译为'18岁的年轻人'，译法不当；语法上缺少中心词，准确性受损，整体一致性因结构问题而模糊。\"},\n  \"cultural_mapping\": {\"score\": 3, \"rationale\": \"无特定文化习语，但中文表达习惯要求年龄后接中心词，译文不符合目标文化表达规范，跨文化适应一般。\"},\n  \"overall_score\": 2.3\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 2.3,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00103212,
+ "api_key_env_var": "LLM_API_KEY"
+}

@@ -1,0 +1,100 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "A",
+ "provider": "deepseek",
+ "item_id": "S1339",
+ "condition": "ablate_D3",
+ "run": 2,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "deepseek-flash",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "68036ed3b5719b4fabcb777ebf0efdd28e653b032817a60254b66ebe2fabb7aa"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "196b3bba7fc3413d5733a4a0a894e4290e4ab41ca3d6c35f06e131f9b34eb3cf"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "thinking": {
+    "type": "disabled"
+   }
+  },
+  "prompt_sha256": "684934fd771c9506f49576b933d4e91285e146ce415afe00331651ca16e6bb11",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T22:43:44.918+00:00",
+  "response_received_utc": "2026-11-27T22:43:46.452+00:00",
+  "first_request_sent_utc": "2026-11-27T22:43:44.918+00:00",
+  "latency_seconds": 1.534,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T22:43:44.918+00:00",
+    "received_utc": "2026-11-27T22:43:46.452+00:00",
+    "http_status": 200,
+    "latency_seconds": 1.534,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "id": "5bf25d25-2faa-493a-a2f7-a9bc446480e8",
+   "object": "chat.completion",
+   "created": 1795819425,
+   "model": "deepseek-flash",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文“几个小时”译为“a few hours”存在语义偏差，中文“几”可指大于一的少量，但英语“a few”通常指三个左右，可能丢失“等待时间较长”的隐含意味，且译文省略主语，造成信息缺失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“几个小时”译法不够准确，整体含义传达基本但偏差明显，存在语义丢失（主语省略）和轻微误译（数量模糊），结构简单但未完全传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化语言风格，无复杂文化要素，前后一致，但背景信息不足（未体现等待语境）。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配日常语境，但未提供足够背景信息帮助理解源文细节，且专业领域要求不高，整体一致性尚可。\"},\n  \"overall_score\": 3.2\n}"
+     },
+     "logprobs": null,
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 243,
+    "total_tokens": 772,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 145
+   },
+   "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文“几个小时”译为“a few hours”存在语义偏差，中文“几”可指大于一的少量，但英语“a few”通常指三个左右，可能丢失“等待时间较长”的隐含意味，且译文省略主语，造成信息缺失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“几个小时”译法不够准确，整体含义传达基本但偏差明显，存在语义丢失（主语省略）和轻微误译（数量模糊），结构简单但未完全传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化语言风格，无复杂文化要素，前后一致，但背景信息不足（未体现等待语境）。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配日常语境，但未提供足够背景信息帮助理解源文细节，且专业领域要求不高，整体一致性尚可。\"},\n  \"overall_score\": 3.2\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 3, \"rationale\": \"源文“几个小时”译为“a few hours”存在语义偏差，中文“几”可指大于一的少量，但英语“a few”通常指三个左右，可能丢失“等待时间较长”的隐含意味，且译文省略主语，造成信息缺失。\"},\n  \"prompt_routing\": {\"score\": 3, \"rationale\": \"关键术语“几个小时”译法不够准确，整体含义传达基本但偏差明显，存在语义丢失（主语省略）和轻微误译（数量模糊），结构简单但未完全传达源文意思。\"},\n  \"cultural_mapping\": {\"score\": 4, \"rationale\": \"译文适配目标文化语言风格，无复杂文化要素，前后一致，但背景信息不足（未体现等待语境）。\"},\n  \"contextual_grounding\": {\"score\": 3, \"rationale\": \"译文基本适配日常语境，但未提供足够背景信息帮助理解源文细节，且专业领域要求不高，整体一致性尚可。\"},\n  \"overall_score\": 3.2\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 3.2,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.00112468,
+ "api_key_env_var": "LLM_API_KEY"
+}

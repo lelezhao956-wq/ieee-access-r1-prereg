@@ -1,0 +1,91 @@
+{
+ "_redaction_note": "Prompt text removed before publication: it embeds WMT22 source and translation text, which is licensed for research use without explicit permission to redistribute. Rebuild it from FROZEN_CONFIG_R1/prompts + scripts/fetch_wmt22.py; main_call.prompt_sha256 verifies the result.",
+ "experiment": "Q",
+ "provider": "qwen",
+ "item_id": "S1112",
+ "condition": "matched_length_flat",
+ "run": 1,
+ "temperature": 0.7,
+ "direction": "zhen",
+ "split": "holdout",
+ "src_lang_label": "中文",
+ "tgt_lang_label": "英语",
+ "status": "completed",
+ "main_call": {
+  "ok": true,
+  "request": {
+   "model": "qwen-plus-2025-12-01",
+   "messages": [
+    {
+     "role": "system",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "caf8eb760b26fbec869c54dc9fc99376bcc54d1b2278d23b7fb2d3e70eeadd71"
+    },
+    {
+     "role": "user",
+     "content": null,
+     "content_redacted": true,
+     "content_sha256": "b26abc76e00938feb5c0ebf19ac941115795288257a182fba6994b281891feab"
+    }
+   ],
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 1024,
+   "stream": false,
+   "enable_thinking": false
+  },
+  "prompt_sha256": "a86536b451018876b49348e3e98e3f1571ffd19e53a3827ce08cdb83c3567a9f",
+  "http_status": 200,
+  "request_sent_utc": "2026-11-27T21:51:27.109+00:00",
+  "response_received_utc": "2026-11-27T21:51:39.544+00:00",
+  "first_request_sent_utc": "2026-11-27T21:51:27.109+00:00",
+  "latency_seconds": 12.434,
+  "attempts": [
+   {
+    "attempt": 1,
+    "sent_utc": "2026-11-27T21:51:27.109+00:00",
+    "received_utc": "2026-11-27T21:51:39.544+00:00",
+    "http_status": 200,
+    "latency_seconds": 12.434,
+    "error": ""
+   }
+  ],
+  "response_envelope": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "content": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'suffocating letters'错误直译‘美得令人窒息’，实为褒义修辞，应译作‘breathtakingly beautiful’；‘letter volumes’混淆‘书信卷’（a volume of letters）为‘书信的体积’；‘800 editions’误将‘800个拓展知识’译成‘800个版本’；‘authoritative American’无中生有，源文‘权威美文’指风格优美的英文范文，非‘美国的’；标点、括号、重复‘[genuine books]’均破坏语义连贯性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为图书标题+营销副标题的复合结构，错误将括号内信息当作并列主干成分处理，导致层级混乱；未区分核心书名（Beautiful English: Letters That Take Your Breath Away）、副标题（The Letter Volume）与宣传性数据（800 knowledge expansions...），完全丢失原文的信息路由逻辑。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘正版书’重复强调属中文电商语境特有信任提示，直译为‘[genuine books]’在英语出版语境中不仅冗余且语义失当（易被理解为‘非盗版’而非‘官方授权’），且未采用英语市场惯用表达如‘authentic edition’或‘officially licensed’；‘美得令人窒息’是中文诗意夸张，英语需文化适配为‘breathtaking’或‘exquisitely crafted’，而非字面窒息感。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离图书商品语境：未体现这是中文图书封面/详情页标题，包含典型电商关键词堆砌特征（如重复‘正版书’强化可信度），却译成无语法、无冠词、无大小写规范的碎片化短语，无法作为真实英文图书标题使用，也不符合Amazon/Barnes & Noble等平台的标题惯例。\"},\n  \"overall_score\": 1.8\n}",
+      "role": "assistant"
+     }
+    }
+   ],
+   "created": 1795816288,
+   "id": "chatcmpl-15639b97-7352-9ea1-8b00-a6438624c4ce",
+   "model": "qwen-plus-2025-12-01",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 501,
+    "prompt_tokens": 742,
+    "total_tokens": 1243
+   }
+  },
+  "error": ""
+ },
+ "gemba_truncation_retries": [],
+ "repair_attempted": false,
+ "repair_call": null,
+ "repair_used": false,
+ "repair_score_changed": false,
+ "original_response": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'suffocating letters'错误直译‘美得令人窒息’，实为褒义修辞，应译作‘breathtakingly beautiful’；‘letter volumes’混淆‘书信卷’（a volume of letters）为‘书信的体积’；‘800 editions’误将‘800个拓展知识’译成‘800个版本’；‘authoritative American’无中生有，源文‘权威美文’指风格优美的英文范文，非‘美国的’；标点、括号、重复‘[genuine books]’均破坏语义连贯性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为图书标题+营销副标题的复合结构，错误将括号内信息当作并列主干成分处理，导致层级混乱；未区分核心书名（Beautiful English: Letters That Take Your Breath Away）、副标题（The Letter Volume）与宣传性数据（800 knowledge expansions...），完全丢失原文的信息路由逻辑。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘正版书’重复强调属中文电商语境特有信任提示，直译为‘[genuine books]’在英语出版语境中不仅冗余且语义失当（易被理解为‘非盗版’而非‘官方授权’），且未采用英语市场惯用表达如‘authentic edition’或‘officially licensed’；‘美得令人窒息’是中文诗意夸张，英语需文化适配为‘breathtaking’或‘exquisitely crafted’，而非字面窒息感。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离图书商品语境：未体现这是中文图书封面/详情页标题，包含典型电商关键词堆砌特征（如重复‘正版书’强化可信度），却译成无语法、无冠词、无大小写规范的碎片化短语，无法作为真实英文图书标题使用，也不符合Amazon/Barnes & Noble等平台的标题惯例。\"},\n  \"overall_score\": 1.8\n}",
+ "reasoning_content_main": "",
+ "final_response_used_for_scoring": "{\n  \"semantic_attribution\": {\"score\": 2, \"rationale\": \"译文严重曲解源文语义：'suffocating letters'错误直译‘美得令人窒息’，实为褒义修辞，应译作‘breathtakingly beautiful’；‘letter volumes’混淆‘书信卷’（a volume of letters）为‘书信的体积’；‘800 editions’误将‘800个拓展知识’译成‘800个版本’；‘authoritative American’无中生有，源文‘权威美文’指风格优美的英文范文，非‘美国的’；标点、括号、重复‘[genuine books]’均破坏语义连贯性。\"},\n  \"prompt_routing\": {\"score\": 2, \"rationale\": \"译文未识别源文作为图书标题+营销副标题的复合结构，错误将括号内信息当作并列主干成分处理，导致层级混乱；未区分核心书名（Beautiful English: Letters That Take Your Breath Away）、副标题（The Letter Volume）与宣传性数据（800 knowledge expansions...），完全丢失原文的信息路由逻辑。\"},\n  \"cultural_mapping\": {\"score\": 1, \"rationale\": \"‘正版书’重复强调属中文电商语境特有信任提示，直译为‘[genuine books]’在英语出版语境中不仅冗余且语义失当（易被理解为‘非盗版’而非‘官方授权’），且未采用英语市场惯用表达如‘authentic edition’或‘officially licensed’；‘美得令人窒息’是中文诗意夸张，英语需文化适配为‘breathtaking’或‘exquisitely crafted’，而非字面窒息感。\"},\n  \"contextual_grounding\": {\"score\": 2, \"rationale\": \"译文脱离图书商品语境：未体现这是中文图书封面/详情页标题，包含典型电商关键词堆砌特征（如重复‘正版书’强化可信度），却译成无语法、无冠词、无大小写规范的碎片化短语，无法作为真实英文图书标题使用，也不符合Amazon/Barnes & Noble等平台的标题惯例。\"},\n  \"overall_score\": 1.8\n}",
+ "parse_ok": true,
+ "is_valid_schema": true,
+ "overall_score": 1.8,
+ "gemba_raw_score": null,
+ "cost_cny_all_calls": 0.0015956,
+ "api_key_env_var": "DASHSCOPE_API_KEY"
+}
