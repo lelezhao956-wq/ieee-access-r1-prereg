@@ -2,7 +2,7 @@
 
 数据来源：EXP_{A,G,H,Q}/raw_response/*.json 的 final_response_used_for_scoring；7 月：B_逐条分数与校准/7.25eswa__{valid,holdout}_run.csv 的 raw_json
 
-关键词：scripts/32_error_analysis_selection.py:97-102 的 5 条正则：未翻译成中文 | 译文是英文.{0,20}(错误 | 丢失 | 未) | 应.{0,10}翻译.{0,10}中文 | 源文是中文.{0,15}译文.{0,10}英文 | 翻译方向.{0,10}反
+关键词：scripts/32_error_analysis_selection.py 第 101–102 行的 5 条正则（DIRECTION_CONFUSION_PATTERNS，定义在第 99–104 行）：未翻译成中文 | 译文是英文.{0,20}(错误 | 丢失 | 未) | 应.{0,10}翻译.{0,10}中文 | 源文是中文.{0,15}译文.{0,10}英文 | 翻译方向.{0,10}反
 
 | source                                | condition                      |   n_zhen |   hits |   rate |
 |:--------------------------------------|:-------------------------------|---------:|-------:|-------:|

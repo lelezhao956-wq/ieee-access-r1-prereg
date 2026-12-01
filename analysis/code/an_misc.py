@@ -15,7 +15,7 @@ from an_primary import COLS, endpoints
 from common import (ANA, API, EXP_DIRS, MAIN3, OUT, R1, TAB, hs_from_p, items, metrics, paired, results, src, wide, write_table, dump)
 
 KW = re.compile("|".join([r"未翻译成中文", r"译文是英文.{0,20}(错误|丢失|未)", r"应.{0,10}翻译.{0,10}中文",
-                          r"源文是中文.{0,15}译文.{0,10}英文", r"翻译方向.{0,10}反"]))   # scripts/32_error_analysis_selection.py:97-102
+                          r"源文是中文.{0,15}译文.{0,10}英文", r"翻译方向.{0,10}反"]))   # scripts/32_error_analysis_selection.py lines 101-102 (DIRECTION_CONFUSION_PATTERNS, defined on lines 99-104)
 JULY = os.path.join(R1, "B_逐条分数与校准")
 
 
@@ -93,7 +93,7 @@ def main():
         rows.append(dict(source="July VALID+HOLDOUT (对照 49/798、46/798)", condition=c, n_zhen=len(g), hits=int(hits), rate=hits / len(g)))
     write_table(pd.DataFrame(rows), "T53_N8_direction_keywords", "N8 方向混淆关键词命中率（ZH→EN，VALID+HOLDOUT）",
                 "数据来源：EXP_{A,G,H,Q}/raw_response/*.json 的 final_response_used_for_scoring；7 月：B_逐条分数与校准/7.25eswa__{valid,holdout}_run.csv 的 raw_json",
-                "关键词：scripts/32_error_analysis_selection.py:97-102 的 5 条正则：" + " | ".join(p for p in KW.pattern.split("|")))
+                "关键词：scripts/32_error_analysis_selection.py 第 101–102 行的 5 条正则（DIRECTION_CONFUSION_PATTERNS，定义在第 99–104 行）：" + " | ".join(p for p in KW.pattern.split("|")))
     union = set().union(*flagged.values()) if flagged else set()
     E8, _ = endpoints(W1.drop(index=[i for i in union if i in W1.index]), H, scope=f"HOLDOUT，剔除 A run1 所有条件被标记条目的并集（{len(union)} 条，VALID+HOLDOUT）", label="EXP_A run1")
     write_table(E8[[c for c in COLS if c in E8]], "T54_N8_endpoints_excluding_flagged", "N8 剔除被标记条目后的 P1–P4", src("A", run=1, temperature=0.7))
