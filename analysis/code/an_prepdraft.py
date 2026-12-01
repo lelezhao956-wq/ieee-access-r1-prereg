@@ -14,9 +14,11 @@ from common import B, MAIN3, MID, OUT, R1, SEED, boot, boot_p, holm, items, metr
 
 TAB = os.path.join(OUT, "tables")
 SRC = src("A", run=1, temperature=0.7)
-# WMT22 MQM pool, non-QC candidates per direction x quality band (30_稿件修改/verify_code/v1_corpus_vs_pool_output.json;
-# google/wmt-mqm-human-evaluation@29acd69; bands by mqm_penalty: 0 / (0,2] / (2,6] / (6,15] / >15)
-POOL = {("enzh", "perfect"): 2777, ("enzh", "low"): 14695, ("enzh", "medium"): 6957, ("enzh", "high"): 1971, ("enzh", "severe"): 81,
+# WMT22 MQM pool, non-QC candidates per direction x quality band (analysis/verify/v1_corpus_vs_pool_output.json, key
+# pool_band_counts_nonqc; google/wmt-mqm-human-evaluation@29acd69; bands by mqm_penalty: 0 / (0,2] / (2,6] / (6,15] / >15).
+# EN->ZH counts corrected 2026-11-29: the EN->ZH TSV spells the category "non_translation" (underscore), which the
+# first version of v1_corpus_vs_pool.py did not weight as 25.
+POOL = {("enzh", "perfect"): 2777, ("enzh", "low"): 14688, ("enzh", "medium"): 6930, ("enzh", "high"): 2001, ("enzh", "severe"): 85,
         ("zhen", "perfect"): 13967, ("zhen", "low"): 5179, ("zhen", "medium"): 5782, ("zhen", "high"): 3091, ("zhen", "severe"): 1005}
 REF_SYSTEMS = {"refB", "refA.en", "refB.en"}
 
@@ -128,7 +130,7 @@ def main():
                                 pool_share=POOL[(d, bd)] / Npool, sample_share=n / len(W), weight=w[(d, bd)]))
         wser[scheme] = pd.Series([w[c] for c in cell], index=W.index)
     write_table(pd.DataFrame(wt_rows), "T66a_poststrat_weights", "T66a：事后分层的权重表（HOLDOUT，1,184 条）",
-                "总体：WMT22 MQM 全部非 QC 候选（EN→ZH 26,481，ZH→EN 29,024；30_稿件修改/verify_code/v1_corpus_vs_pool_output.json）；样本：HOLDOUT 条目",
+                "总体：WMT22 MQM 全部非 QC 候选（EN→ZH 26,481，ZH→EN 29,024；analysis/verify/v1_corpus_vs_pool_output.json 中的 pool_band_counts_nonqc，由 analysis/verify/v1_corpus_vs_pool.py 生成）；样本：HOLDOUT 条目",
                 "权重 = 总体中该格占比 ÷ 样本中该格占比。方案 A 同时把方向比例调到总体（EN→ZH 47.7% / ZH→EN 52.3%）；方案 B 只在每个方向内按质量档调整。", floatfmt=".4f")
     mrows, erows = [], []
     for scheme, w in [("未加权", pd.Series(1.0, index=W.index))] + list(wser.items()):

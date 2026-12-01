@@ -35,7 +35,7 @@ def main():
     write_table(T[cols], "T54b_N8_July_endpoints_excluding_flagged",
                 "T54b：7 月数据剔除方向混淆关键词标记条目后的 P1–P4（ZH→EN 与两方向；HOLDOUT 为主，VALID 为补充）",
                 "数据来源：B_逐条分数与校准/7.25eswa__{valid,holdout}_run.csv（overall_score、raw_json）；人工分数：7.25eswa__clean_corpus_v2.xlsx / 7.25eswa__holdout_clean.xlsx（human_score）",
-                "关键词：scripts/32_error_analysis_selection.py:97-102 的 5 条正则，扫描 raw_json；ZH→EN VALID+HOLDOUT 被标记条目数："
+                "关键词：scripts/32_error_analysis_selection.py 第 101–102 行的 5 条正则（DIRECTION_CONFUSION_PATTERNS，定义在第 99–104 行），扫描 raw_json；ZH→EN VALID+HOLDOUT 被标记条目数："
                 + "，".join(f"{c} {n}" for c, n in sorted(counts.items())) + f"；并集 {len(union)}。"
                 "T54（新数据）被标记 0 条，所以没有剔除任何条目；本表是对 7 月数据的补做。Holm 校正在每个 scope 的 P1–P4 内进行。")
     return counts, len(union)

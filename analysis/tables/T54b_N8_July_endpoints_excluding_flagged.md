@@ -2,7 +2,7 @@
 
 数据来源：B_逐条分数与校准/7.25eswa__{valid,holdout}_run.csv（overall_score、raw_json）；人工分数：7.25eswa__clean_corpus_v2.xlsx / 7.25eswa__holdout_clean.xlsx（human_score）
 
-关键词：scripts/32_error_analysis_selection.py:97-102 的 5 条正则，扫描 raw_json；ZH→EN VALID+HOLDOUT 被标记条目数：baseline_flat 0，four_d_full 49，matched_length_flat 46；并集 80。T54（新数据）被标记 0 条，所以没有剔除任何条目；本表是对 7 月数据的补做。Holm 校正在每个 scope 的 P1–P4 内进行。
+关键词：scripts/32_error_analysis_selection.py 第 101–102 行的 5 条正则（DIRECTION_CONFUSION_PATTERNS，定义在第 99–104 行），扫描 raw_json；ZH→EN VALID+HOLDOUT 被标记条目数：baseline_flat 0，four_d_full 49，matched_length_flat 46；并集 80。T54（新数据）被标记 0 条，所以没有剔除任何条目；本表是对 7 月数据的补做。Holm 校正在每个 scope 的 P1–P4 内进行。
 
 | scope                                                  | scores                  |   n_excluded_in_scope | endpoint   | comparison                         | stat     |    n |   estimate |   ci95_lo |   ci95_hi |   ci90_lo |   ci90_hi |   p_raw |   p_holm | equiv_0.10   | equiv_0.05   | verdict   |   cohens_dz |   bias_target |   bias_cmp |   mae_target |   mae_cmp |
 |:-------------------------------------------------------|:------------------------|----------------------:|:-----------|:-----------------------------------|:---------|-----:|-----------:|----------:|----------:|----------:|----------:|--------:|---------:|:-------------|:-------------|:----------|------------:|--------------:|-----------:|-------------:|----------:|
